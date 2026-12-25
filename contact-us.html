@@ -12,6 +12,7 @@
 <a class="skip-link" href="#main">Skip to main content</a>
 <header class="site-header">
   <div class="wrap">
+    <div class="header-top">
     <p class="site-name"><a href="index.html">Accessible Study Hub</a></p>
     <div class="account-bar">
       <p id="account-bar-status" class="account-status-text" data-hi="साइन इन नहीं हैं।">Not signed in.</p>
@@ -26,6 +27,7 @@
         <li><a href="#" class="lang-option" data-lang="en" lang="en" aria-current="true">English</a></li>
         <li><a href="#" class="lang-option" data-lang="hi" lang="hi">हिंदी</a></li>
       </ul>
+    </div>
     </div>
     <nav aria-label="Main">
       <ul class="nav-list" role="list">
@@ -115,9 +117,11 @@
 <p id="lang-status" class="visually-hidden" role="status"></p>
 <main id="main">
   <div class="wrap">
-      <h1 data-hi="संपर्क करें">Contact us</h1>
+            <div class="page-header">
+<h1 data-hi="संपर्क करें">Contact us</h1>
       <p class="lead"><span data-hi="Accessible Study Hub तक पहुँचने का तरीका ईमेल है: ">The way to reach Accessible Study Hub is email: </span><a href="mailto:accessibleknowledgehub@gmail.com">accessibleknowledgehub@gmail.com</a>.</p>
-      <p data-hi="हम हर संदेश पढ़ते हैं। अंग्रेज़ी में लिखें या हिंदी में, जो आपके लिए आसान हो।">We read every message. Write in English or in Hindi, whichever is easier for you.</p>
+            </div>
+<p data-hi="हम हर संदेश पढ़ते हैं। अंग्रेज़ी में लिखें या हिंदी में, जो आपके लिए आसान हो।">We read every message. Write in English or in Hindi, whichever is easier for you.</p>
 
       <h2 data-hi="किस बारे में लिखें">What to write to us about</h2>
       <ul>
@@ -148,8 +152,34 @@
 </main>
 <footer class="site-footer">
   <div class="wrap">
-    <p>Accessible Study Hub, Hyderabad, India. Email <a href="mailto:accessibleknowledgehub@gmail.com">accessibleknowledgehub@gmail.com</a>.</p>
-    <p>The menu at the top of this page links to all ten pages of this site.</p>
+    <div class="footer-grid">
+      <div>
+        <p class="footer-title">Accessible Study Hub</p>
+        <p><span data-hi="हैदराबाद, भारत। ईमेल ">Hyderabad, India. Email </span><a href="mailto:accessibleknowledgehub@gmail.com">accessibleknowledgehub@gmail.com</a></p>
+      </div>
+      <nav aria-label="All pages" data-aria-hi="सभी पृष्ठ">
+        <h2 class="footer-heading" data-hi="पृष्ठ">Pages</h2>
+        <ul role="list" class="footer-links">
+          <li><a href="index.html" data-hi="होम">Home</a></li>
+          <li><a href="about-us.html" data-hi="हमारे बारे में">About us</a></li>
+          <li><a href="courses.html" data-hi="कोर्स">Courses</a></li>
+          <li><a href="registrations.html" data-hi="रजिस्ट्रेशन">Registrations</a></li>
+          <li><a href="download-the-app.html" data-hi="ऐप डाउनलोड करें">Download the app</a></li>
+          <li><a href="blog.html" data-hi="ब्लॉग">Blog</a></li>
+          <li><a href="contact-us.html" data-hi="संपर्क करें">Contact us</a></li>
+          <li><a href="accessibility-statement.html" data-hi="एक्सेसिबिलिटी विवरण">Accessibility Statement</a></li>
+          <li><a href="privacy-policy.html" data-hi="गोपनीयता नीति">Privacy Policy</a></li>
+          <li><a href="terms-and-conditions.html" data-hi="नियम और शर्तें">Terms and Conditions</a></li>
+        </ul>
+      </nav>
+      <div>
+        <h2 class="footer-heading" data-hi="सुगम्यता">Accessibility</h2>
+        <ul role="list" class="footer-links">
+          <li><a href="accessibility-statement.html" data-hi="एक्सेसिबिलिटी विवरण">Accessibility Statement</a></li>
+        </ul>
+        <p data-hi="यह साइट WCAG 2.2 स्तर AA को पूरा करने का लक्ष्य रखती है।">This site aims to meet WCAG 2.2 Level AA.</p>
+      </div>
+    </div>
   </div>
 </footer>
 <script src="site.js"></script>
