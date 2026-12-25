@@ -374,4 +374,4 @@ main dl { margin: 0 0 var(--space-3); }
 }
 
 /* A long address must wrap, not push the page sideways at 320px */
-main a { overflow-wrap: anywhere; }
+main a { overflow-wrap: break-word; }
