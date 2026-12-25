@@ -16,6 +16,8 @@ import {
 } from 'https://www.gstatic.com/firebasejs/11.6.0/firebase-auth.js';
 import { getFirestore, collection, addDoc, serverTimestamp, doc, getDoc, query, where, getDocs }
   from 'https://www.gstatic.com/firebasejs/11.6.0/firebase-firestore.js';
+import { describeCourses, describeRegistrations } from './account-format.js';
+import { courseTitles } from './course-titles.js';
 
 var app = initializeApp(firebaseConfig);
 var auth = getAuth(app);
@@ -220,16 +222,13 @@ function loadAccountData(user) {
   var coursesLine = document.getElementById('account-courses');
   if (coursesLine) {
     getDocs(query(collection(db, 'enrollments'), where('uid', '==', user.uid))).then(function (snapshot) {
-      if (snapshot.empty) {
-        explainBlocked(coursesLine, 'The courses you are enrolled in');
+      var docs = [];
+      snapshot.forEach(function (item) { docs.push({ id: item.id, data: item.data() }); });
+      if (docs.length === 0) {
+        coursesLine.textContent = 'You are not enrolled in any course yet. The courses are on the Courses page.';
         return;
       }
-      var names = [];
-      snapshot.forEach(function (item) {
-        var data = item.data();
-        names.push(data.courseTitle || data.course || data.title || item.id);
-      });
-      coursesLine.textContent = 'Your courses: ' + names.join('; ') + '.';
+      coursesLine.textContent = 'Your courses: ' + describeCourses(docs, courseTitles).join('; ') + '.';
     }).catch(function () {
       explainBlocked(coursesLine, 'The courses you are enrolled in');
     });
@@ -238,18 +237,13 @@ function loadAccountData(user) {
   var registrationsLine = document.getElementById('account-registrations');
   if (registrationsLine) {
     getDocs(query(collection(db, 'website_registrations'), where('uid', '==', user.uid))).then(function (snapshot) {
-      if (snapshot.empty) {
-        explainBlocked(registrationsLine, 'The registrations you have sent');
+      var docs = [];
+      snapshot.forEach(function (item) { docs.push({ id: item.id, data: item.data() }); });
+      if (docs.length === 0) {
+        registrationsLine.textContent = 'You have not sent a registration from this website yet.';
         return;
       }
-      var lines = [];
-      snapshot.forEach(function (item) {
-        var data = item.data();
-        var when = readField(data.submittedAt) || readField(data.createdAt);
-        var what = data.course || data.courseTitle || data.kind || 'Registration';
-        lines.push(what + (when ? ' (' + when + ')' : ''));
-      });
-      registrationsLine.textContent = 'Your registrations: ' + lines.join('; ') + '.';
+      registrationsLine.textContent = 'Your registrations: ' + describeRegistrations(docs).join('; ') + '.';
     }).catch(function () {
       explainBlocked(registrationsLine, 'The registrations you have sent');
     });
