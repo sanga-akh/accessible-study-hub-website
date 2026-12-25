@@ -7,6 +7,67 @@
   'use strict';
 
   var EMAIL = 'accessibleknowledgehub@gmail.com';
+  var LANG_KEY = 'ash-language';
+
+  /* ---------- Language: English by default, Hindi where the page has it ---------- */
+
+  var languageStatus = document.getElementById('lang-status');
+
+  var applyLanguage = function (language, announce) {
+    var hindi = language === 'hi';
+    document.documentElement.lang = hindi ? 'hi' : 'en-IN';
+    document.documentElement.setAttribute('data-lang', hindi ? 'hi' : 'en');
+
+    Array.prototype.forEach.call(document.querySelectorAll('[data-hi]'), function (element) {
+      if (!element.hasAttribute('data-en')) {
+        element.setAttribute('data-en', element.textContent);
+      }
+      element.textContent = hindi ? element.getAttribute('data-hi') : element.getAttribute('data-en');
+    });
+
+    Array.prototype.forEach.call(document.querySelectorAll('[data-aria-hi]'), function (element) {
+      if (!element.hasAttribute('data-aria-en')) {
+        element.setAttribute('data-aria-en', element.getAttribute('aria-label') || '');
+      }
+      element.setAttribute('aria-label', hindi ? element.getAttribute('data-aria-hi') : element.getAttribute('data-aria-en'));
+    });
+
+    var title = document.querySelector('title');
+    if (title && title.hasAttribute('data-hi')) {
+      if (!title.hasAttribute('data-en')) { title.setAttribute('data-en', title.textContent); }
+      document.title = hindi ? title.getAttribute('data-hi') : title.getAttribute('data-en');
+    }
+
+    Array.prototype.forEach.call(document.querySelectorAll('.lang-option'), function (option) {
+      if (option.getAttribute('data-lang') === (hindi ? 'hi' : 'en')) {
+        option.setAttribute('aria-current', 'true');
+      } else {
+        option.removeAttribute('aria-current');
+      }
+    });
+
+    if (announce && languageStatus) {
+      languageStatus.textContent = hindi ? 'भाषा बदलकर हिंदी कर दी गई है।' : 'Language changed to English.';
+    }
+  };
+
+  var saved = null;
+  try { saved = window.localStorage.getItem(LANG_KEY); } catch (error) { saved = null; }
+
+  if (document.querySelector('.lang-switch')) {
+    applyLanguage(saved === 'hi' ? 'hi' : 'en', false);
+
+    Array.prototype.forEach.call(document.querySelectorAll('.lang-option'), function (option) {
+      option.addEventListener('click', function (event) {
+        event.preventDefault();
+        var language = option.getAttribute('data-lang');
+        try { window.localStorage.setItem(LANG_KEY, language); } catch (error) { /* private mode */ }
+        applyLanguage(language, true);
+        var heading = document.querySelector('main h1');
+        if (heading) { heading.setAttribute('tabindex', '-1'); heading.focus(); }
+      });
+    });
+  }
 
   /* ---------- Courses: group and level filters ---------- */
 

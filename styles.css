@@ -66,7 +66,7 @@ a:focus { background: #ffe98a; color: #14161a; }
 
 .site-header { border-bottom: 3px solid var(--rule); padding: 0.75rem 0 1rem; }
 .site-name { margin: 0 0 0.75rem; font-size: 1.5rem; font-weight: 700; max-width: none; }
-.site-name a { color: var(--ink); text-decoration: none; }
+.site-name a { display: inline-flex; align-items: center; min-height: 48px; color: var(--ink); text-decoration: none; }
 .site-name a:hover, .site-name a:focus { text-decoration: underline; }
 
 .nav-list { list-style: none; display: flex; flex-wrap: wrap; gap: 0.25rem 0.5rem; margin: 0; padding: 0; }
@@ -82,6 +82,12 @@ a:focus { background: #ffe98a; color: #14161a; }
 }
 .nav-list a:hover { border-color: var(--rule); }
 .nav-list a[aria-current="page"] { font-weight: 700; border-color: var(--rule); background: var(--panel); }
+
+.lang-switch { display: flex; flex-wrap: wrap; align-items: center; gap: 0.5rem; margin: 0 0 0.5rem; }
+.lang-label { font-weight: 700; }
+.lang-switch ul { display: flex; gap: 0.25rem; list-style: none; margin: 0; padding: 0; }
+.lang-switch a { display: inline-flex; align-items: center; min-height: 48px; padding: 0.4rem 0.75rem; border: 2px solid var(--rule); border-radius: 4px; text-decoration: none; }
+.lang-switch a[aria-current="true"] { background: var(--panel); font-weight: 700; }
 
 .site-footer { border-top: 3px solid var(--rule); padding: 1.5rem 0 2.5rem; margin-top: 2rem; }
 .site-footer p { max-width: 40em; }
@@ -134,8 +140,8 @@ input, select, textarea {
 textarea { min-height: 9rem; }
 select { max-width: 34rem; }
 input[type="radio"] { width: 1.5rem; height: 1.5rem; min-height: 0; margin-right: 0.6rem; vertical-align: middle; }
-.radio-row { display: flex; align-items: center; margin-bottom: 0.75rem; }
-.radio-row label { display: inline; margin: 0; font-weight: 400; }
+.radio-row { margin-bottom: 0.25rem; }
+.radio-row label { display: flex; align-items: center; gap: 0.6rem; min-height: 48px; margin: 0; font-weight: 400; }
 
 .hint { display: block; color: var(--muted); font-size: 1.05rem; margin: 0.35rem 0 0; max-width: 34rem; }
 .field-error { display: block; font-weight: 700; margin: 0.4rem 0 0; border-left: 5px solid #14161a; padding-left: 0.6rem; max-width: 34rem; }
@@ -167,6 +173,9 @@ button.secondary { background: #ffffff; color: var(--ink); }
 .article-meta { color: var(--muted); margin-bottom: 1rem; }
 
 .list-plain { list-style: none; padding-left: 0; }
+
+/* A link that stands on its own line is a touch target: give it 48 pixels. */
+main p > a:only-child { display: inline-block; min-height: 48px; padding: 0.6rem 0; }
 
 @media (max-width: 34em) {
   .course-facts { grid-template-columns: 1fr; gap: 0; }
