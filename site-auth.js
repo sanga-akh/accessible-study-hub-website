@@ -12,9 +12,11 @@ import {
   createUserWithEmailAndPassword,
   sendPasswordResetEmail,
   signOut,
-  updateProfile
+  updateProfile,
+  GoogleAuthProvider,
+  signInWithPopup
 } from 'https://www.gstatic.com/firebasejs/11.6.0/firebase-auth.js';
-import { getFirestore, collection, addDoc, serverTimestamp, doc, getDoc, query, where, getDocs }
+import { getFirestore, collection, addDoc, serverTimestamp, doc, getDoc, setDoc, query, where, getDocs }
   from 'https://www.gstatic.com/firebasejs/11.6.0/firebase-firestore.js';
 import { describeCourses, describeRegistrations, describeSubmissions } from './account-format.js';
 import { courseTitles } from './course-titles.js';
@@ -119,6 +121,28 @@ function explain(code) {
   }
 }
 
+
+/* Creates the same users/{uid} document the app creates, for an account that
+   has only ever been used on the website. An existing document is never
+   overwritten: app users keep exactly what the app wrote. */
+function ensureUserDocument(user) {
+  if (!user) { return Promise.resolve(); }
+  var ref = doc(db, 'users', user.uid);
+  return getDoc(ref).then(function (snapshot) {
+    if (snapshot.exists()) { return null; }
+    return setDoc(ref, {
+      name: user.displayName || '',
+      email: user.email || '',
+      accountType: 'student',
+      accountStatus: 'active',
+      createdAt: serverTimestamp(),
+      source: 'web'
+    });
+  }).catch(function () {
+    return null;
+  });
+}
+
 function prefill(account) {
   PREFILL.forEach(function (pair) {
     var field = document.getElementById(pair[0]);
@@ -168,6 +192,7 @@ function showSignedIn(user) {
   signedOutBox.hidden = true;
   emailLine.textContent = account.email;
   say(statusLine, 'You are signed in.');
+  ensureUserDocument(user);
   prefill(account);
   loadAccountData(user);
 }
@@ -189,7 +214,7 @@ var PROFILE_LABELS = {
   email: 'Email', phone: 'Phone', mobile: 'Phone', mobileNumber: 'Phone',
   state: 'State', country: 'Country', gender: 'Gender', dob: 'Date of birth',
   dateOfBirth: 'Date of birth', accountType: 'Account type', role: 'Role',
-  language: 'Language', coins: 'Coins'
+  language: 'Language'
 };
 
 var PROFILE_SKIP = ['uid', 'id', 'token', 'fcmToken', 'password', 'createdAt', 'updatedAt'];
@@ -397,6 +422,57 @@ if (signOutButton) {
   signOutButton.addEventListener('click', function () {
     signOut(auth).then(function () {
       say(statusLine, 'You are signed out.');
+    });
+  });
+}
+
+/* ---- Sign in with Google: the same Firebase project, so the same account ---- */
+
+var googleButton = document.getElementById('google-signin');
+var googleNote = document.getElementById('google-note');
+
+function explainGoogle(code) {
+  switch (code) {
+    case 'auth/popup-closed-by-user':
+    case 'auth/cancelled-popup-request':
+      return 'The Google window was closed before sign-in finished. Choose Sign in with Google again when you are ready.';
+    case 'auth/popup-blocked':
+      return 'Your browser blocked the Google window. Allow pop-ups for this site, or use your email address and password below.';
+    case 'auth/operation-not-allowed':
+      return 'Signing in with Google is not switched on for this website yet. Please write to accessibleknowledgehub@gmail.com and use your email address and password for now.';
+    case 'auth/unauthorized-domain':
+      return 'This website is not yet allowed to use Google sign-in. Please write to accessibleknowledgehub@gmail.com and use your email address and password for now.';
+    case 'auth/network-request-failed':
+      return 'The Google sign-in could not reach the server. Check your internet connection and try again.';
+    case 'auth/account-exists-with-different-credential':
+      return 'This email address already has an account with a password. Sign in with your email address and password below.';
+    default:
+      return 'Google sign-in did not work. Please try again, or use your email address and password below.';
+  }
+}
+
+if (googleButton) {
+  googleButton.addEventListener('click', function () {
+    clearError(signInError);
+    say(googleNote, 'Opening Google. Choose your account in the Google window and you will come back here.');
+    googleButton.setAttribute('aria-disabled', 'true');
+    var stuck = window.setTimeout(function () {
+      googleButton.removeAttribute('aria-disabled');
+      say(googleNote, 'The Google window is taking a long time. If it did not open, allow pop-ups for this site and choose Sign in with Google again.');
+    }, 60000);
+    var provider = new GoogleAuthProvider();
+    provider.setCustomParameters({ prompt: 'select_account' });
+    signInWithPopup(auth, provider).then(function (result) {
+      window.clearTimeout(stuck);
+      googleButton.removeAttribute('aria-disabled');
+      return ensureUserDocument(result.user).then(function () {
+        say(googleNote, 'You are signed in with Google as ' + (result.user.email || 'your Google account') + '.');
+      });
+    }).catch(function (error) {
+      window.clearTimeout(stuck);
+      googleButton.removeAttribute('aria-disabled');
+      say(googleNote, '');
+      showError(signInError, explainGoogle(error.code));
     });
   });
 }
