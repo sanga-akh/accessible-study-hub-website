@@ -1,195 +1,21 @@
 <!DOCTYPE html>
-<html lang="en-IN" data-lang="en">
+<html lang="en-IN">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title data-hi="">Accessibility Statement - Accessible Study Hub</title>
-<meta name="description" content="The standard this website is built to, what has been checked and how, the known limitations, and how to report an accessibility barrier." data-hi="">
+<meta http-equiv="refresh" content="0; url=accessibilitystatement.html">
+<meta name="robots" content="noindex">
+<title>This page has moved - Accessible Study Hub</title>
 <link rel="stylesheet" href="styles.css">
 <link rel="icon" href="favicon.svg" type="image/svg+xml">
 </head>
 <body>
 <a class="skip-link" href="#main">Skip to main content</a>
-<header class="site-header">
-  <div class="wrap">
-    <div class="header-top">
-    <p class="site-name"><a href="index.html">Accessible Study Hub</a></p>
-    <div class="account-bar">
-      <p id="account-bar-status" class="account-status-text" data-hi="साइन इन नहीं हैं।">Not signed in.</p>
-      <ul role="list" class="account-links">
-        <li><button type="button" id="account-bar-signin" class="link-button" aria-expanded="false" aria-controls="account-app" data-hi="साइन इन करें">Sign in</button></li>
-        <li><button type="button" id="account-bar-create" class="link-button" data-hi="नया खाता बनाएँ">Create an account</button></li>
-      </ul>
-    </div>
-
-    </div>
-    <nav aria-label="Main" data-aria-hi="मुख्य मेन्यू">
-      <button type="button" id="menu-toggle" class="menu-toggle" aria-expanded="true" aria-controls="main-menu" data-hi="मेन्यू">Menu</button>
-      <div id="main-menu" class="menu-panel">
-          <ul class="nav-list" role="list">
-        <li><a href="index.html" data-hi="होम">Home</a></li>
-        <li><a href="about-us.html" data-hi="हमारे बारे में">About us</a></li>
-        <li><a href="courses.html" data-hi="कोर्स">Courses</a></li>
-        <li><a href="registrations.html" data-hi="रजिस्ट्रेशन">Registrations</a></li>
-        <li><a href="download-the-app.html" data-hi="ऐप डाउनलोड करें">Download the app</a></li>
-        <li><a href="blog.html" data-hi="ब्लॉग">Blog</a></li>
-        <li><a href="contact-us.html" data-hi="संपर्क करें">Contact us</a></li>
-          </ul>
-          <ul class="nav-list nav-legal" role="list">
-        <li><a href="accessibility-statement.html" aria-current="page" data-hi="एक्सेसिबिलिटी विवरण">Accessibility Statement</a></li>
-        <li><a href="privacy-policy.html" data-hi="गोपनीयता नीति">Privacy Policy</a></li>
-        <li><a href="terms-and-conditions.html" data-hi="नियम और शर्तें">Terms and Conditions</a></li>
-          </ul>
-      </div>
-    </nav>
-    <section id="account-app" class="account-panel" aria-labelledby="account-panel-title" hidden>
-      <h2 id="account-panel-title" data-hi="आपका खाता">Your account</h2>
-      <p id="account-status" role="status"></p>
-
-      <div id="account-signed-in" hidden>
-        <p><span data-hi="आप साइन इन हैं: ">You are signed in as </span><strong id="account-email"></strong><span data-hi="।">.</span></p>
-        <p data-hi="इस वेबसाइट के फ़ॉर्म आपका खाता साथ ले जाते हैं, इसलिए आपको एक ही जानकारी दो बार नहीं देनी पड़ती।">Forms on this website will carry your account with them, so you do not have to give the same details twice.</p>
-
-        <h3 data-hi="आपकी प्रोफ़ाइल">Your profile</h3>
-        <dl id="account-profile" class="account-facts"></dl>
-        <p id="account-profile-empty" role="status" hidden data-hi="इस खाते के साथ अभी कोई प्रोफ़ाइल जानकारी नहीं मिली।">We could not find any profile details saved against this account yet.</p>
-
-        <h3 data-hi="आपके कोर्स">Your courses</h3>
-        <p id="account-courses" role="status" data-hi="आपके खाते के कोर्स देखे जा रहे हैं।">Checking the courses on your account.</p>
-
-        <h3 data-hi="आपके रजिस्ट्रेशन">Your registrations</h3>
-        <p id="account-registrations" role="status" data-hi="आपके खाते के रजिस्ट्रेशन देखे जा रहे हैं।">Checking the registrations on your account.</p>
-
-        <h3 data-hi="आपके सबमिशन">Your submissions</h3>
-        <p id="account-submissions" role="status" data-hi="आपके खाते के सबमिशन देखे जा रहे हैं।">Checking the submissions on your account.</p>
-
-        <p><button type="button" id="account-signout" class="secondary" data-hi="साइन आउट करें">Sign out</button></p>
-      </div>
-
-      <div id="account-signed-out">
-        <h3 data-hi="Google से साइन इन करें">Sign in with Google</h3>
-        <p data-hi="अगर आप Accessible Study Hub ऐप में Google इस्तेमाल करते हैं, तो यहाँ उसी Google खाते से साइन इन करें। यह वही खाता है, नया नहीं।">If you already use Google with the Accessible Study Hub app, sign in here with that same Google account. It is the same account, not a new one.</p>
-        <p><button type="button" id="google-signin" class="secondary" aria-describedby="google-note" data-hi="Google से साइन इन करें">Sign in with Google</button></p>
-        <p id="google-note" role="status"></p>
-
-        <h3 data-hi="अपने ईमेल पते से साइन इन करें">Sign in with your email address</h3>
-        <p data-hi="ऐप में जो खाता आपके पास पहले से है वही इस्तेमाल करें: वही ईमेल पता और पासवर्ड यहाँ भी चलता है।">Use the account you already have in the Android app: the same email address and password work here.</p>
-        <form id="signin-form" class="account-form" novalidate>
-          <p class="error-summary" id="signin-error" role="alert" tabindex="-1" hidden></p>
-          <div class="form-field">
-            <label for="signin-email" data-hi="ईमेल पता">Email address</label>
-            <input type="email" id="signin-email" name="email" autocomplete="email" spellcheck="false" required>
-          </div>
-          <div class="form-field">
-            <label for="signin-password" data-hi="पासवर्ड">Password</label>
-            <input type="password" id="signin-password" name="password" autocomplete="current-password" required>
-          </div>
-          <p><button type="submit" data-hi="साइन इन करें">Sign in</button></p>
-          <p><button type="button" class="secondary" id="reset-password" data-hi="पासवर्ड भूल गए?">Forgot your password?</button></p>
-          <p id="signin-note" role="status"></p>
-        </form>
-
-        <h3 data-hi="नया खाता बनाएँ">Create an account</h3>
-        <p data-hi="नए हैं? एक खाता बनाएँ और उसे वेबसाइट और ऐप दोनों में इस्तेमाल करें।">New here? Create one account and use it on the website and in the app.</p>
-        <form id="create-form" class="account-form" novalidate>
-          <p class="error-summary" id="create-error" role="alert" tabindex="-1" hidden></p>
-          <div class="form-field">
-            <label for="create-name" data-hi="आपका नाम">Your name</label>
-            <input type="text" id="create-name" name="name" autocomplete="name" required>
-          </div>
-          <div class="form-field">
-            <label for="create-email" data-hi="ईमेल पता">Email address</label>
-            <input type="email" id="create-email" name="email" autocomplete="email" spellcheck="false" required>
-          </div>
-          <div class="form-field">
-            <label for="create-password" data-hi="पासवर्ड चुनें">Choose a password</label>
-            <input type="password" id="create-password" name="password" autocomplete="new-password" aria-describedby="create-password-hint" required>
-            <span class="hint" id="create-password-hint" data-hi="कम से कम 6 अक्षर। यही पासवर्ड Android ऐप में भी चलेगा।">At least 6 characters. You will use the same password in the Android app.</span>
-          </div>
-          <p><button type="submit" data-hi="मेरा खाता बनाएँ">Create my account</button></p>
-          <p id="create-note" role="status"></p>
-        </form>
-      </div>
-    </section>
-  </div>
-</header>
-
 <main id="main">
   <div class="wrap">
-            <div class="page-header">
-<h1>Accessibility Statement</h1>
-      <p class="lead">Accessible Study Hub is built for people who read with their ears. This statement covers this website, accessible-studyhub.in.</p>
-            </div>
-<p>The screen readers this site is built for are NVDA and JAWS on a computer, and TalkBack on an Android phone. That is the audience, and it is what every choice on this site is aimed at.</p>
-
-      <h2>Conformance target</h2>
-      <p>This website is built to meet WCAG 2.2 Level AA, the Web Content Accessibility Guidelines from the World Wide Web Consortium. Where we can go further without making a page harder to use, we do.</p>
-      <p>Accessible Study Hub is built to be usable across every page and every course, including pages added after initial launch. We treat this as a floor, not a ceiling.</p>
-
-      <h2>What this site does</h2>
-      <ul>
-        <li>A skip link is the first thing on every page, and it goes straight to the main content.</li>
-        <li>Every page has one main heading, and headings follow in order with no level skipped.</li>
-        <li>Every page is named in the browser title, and the main menu marks the page you are on.</li>
-        <li>Everything works with the keyboard alone, in the order you would expect, with a focus indicator you can see.</li>
-        <li>Every touch target is at least 48 by 48 pixels.</li>
-        <li>Form labels are tied to their inputs, hints are read with the field, and every error is announced, written in words, and says how to fix it.</li>
-        <li>Statuses and prices are always written in words. Nothing is carried by colour alone.</li>
-        <li>Pages reflow at 200 percent zoom and at a screen 320 pixels wide, with no sideways scrolling.</li>
-        <li>There are no carousels, no autoplaying video, no decorative animation, and nothing that moves on its own.</li>
-      </ul>
-
-      <h2>How this site was checked</h2>
-      <ul>
-        <li>Automated checks with axe-core, the accessibility test engine, on every page.</li>
-        <li>A keyboard-only pass on every page: tabbing through the whole page, using the menu, the course filters and every form without a mouse.</li>
-        <li>The reading order and the accessibility tree checked in the browser, which is what a screen reader receives.</li>
-        <li>Every page rendered at 320 pixels wide and at 200 percent zoom, and checked for sideways scrolling and cut-off content.</li>
-        <li>Headings, lists, labels and form errors checked in the HTML itself, not only in the browser.</li>
-      </ul>
-      <h2>Screen reader testing has not been done yet</h2>
-      <p>This website has not yet been tested by hand with NVDA, JAWS or TalkBack. Nobody has used it with those screen readers and reported back. Do not read the checks above as screen reader testing: they are automated and keyboard checks, and they are not the same thing.</p>
-      <p>Hand-testing with NVDA, JAWS and TalkBack is the next step. When it has been done, this page will say what was tested, with which versions, and what was found. Until then, treat this website as untested with a screen reader.</p>
-      <p>If you use one of those tools and something does not work, please tell us. Your report is the check we cannot run ourselves.</p>
-
-      <h2>Known limitations</h2>
-      <p>We test regularly using keyboard navigation and assistive technologies, and we haven&#x27;t identified unresolved conformance gaps in the learner-facing pages listed above as of our most recent review. Accessibility testing is ongoing, not a one-time check — if you find a gap, please tell us.</p>
-      <ul>
-        <li>If you are not signed in, the registration forms open your own email app to send your answers. If your device has no email app set up, the page tells you the address to write to instead.</li>
-        <li>Signing in on the Registrations page needs JavaScript. The registration forms themselves work without it.</li>
-        <li>The course filters on the Courses page need JavaScript. Without it, all 43 courses are still listed in full.</li>
-        <li>The downloadable app is an Android app only. There is no iPhone version yet.</li>
-      </ul>
-
-      <h2>Reporting a problem</h2>
-      <p>If any page or course doesn&#x27;t work well with the tools you use, <a href="mailto:accessibleknowledgehub@gmail.com">accessibleknowledgehub@<wbr>gmail.com</a> with the page and assistive technology involved — we prioritize accessibility fixes.</p>
-      <p>Please tell us the page by name, what you were trying to do, what happened instead, and the screen reader and browser you use. We acknowledge within 24 hours and aim to fix accessibility faults within 15 days.</p>
-
-      <h2>Date of this statement</h2>
-      <p>This statement was written on 25 December 2026 and describes the website as published on that date.</p>
+    <h1>This page has moved</h1>
+    <p>The page you asked for is now at <a href="accessibilitystatement.html">Accessibility Statement</a>.</p>
   </div>
 </main>
-<footer class="site-footer">
-  <div class="wrap">
-    <div class="footer-grid">
-      <div>
-        <p class="footer-title">Accessible Study Hub</p>
-        <p><span data-hi="हैदराबाद, भारत। ईमेल ">Hyderabad, India. Email </span><a href="mailto:accessibleknowledgehub@gmail.com">accessibleknowledgehub@<wbr>gmail.com</a></p>
-      </div>
-      <div>
-        <h2 class="footer-heading" data-hi="नीति और सुगम्यता">Policies and accessibility</h2>
-        <ul role="list" class="footer-links">
-          <li><a href="accessibility-statement.html" data-hi="एक्सेसिबिलिटी विवरण">Accessibility Statement</a></li>
-          <li><a href="privacy-policy.html" data-hi="गोपनीयता नीति">Privacy Policy</a></li>
-          <li><a href="terms-and-conditions.html" data-hi="नियम और शर्तें">Terms and Conditions</a></li>
-        </ul>
-        <p data-hi="यह साइट WCAG 2.2 स्तर AA को पूरा करने का लक्ष्य रखती है।">This site aims to meet WCAG 2.2 Level AA.</p>
-      </div>
-    </div>
-  </div>
-</footer>
-<script src="site.js"></script>
-<script type="module" src="site-auth.js"></script>
-<script type="module" src="forms.js"></script>
 </body>
 </html>

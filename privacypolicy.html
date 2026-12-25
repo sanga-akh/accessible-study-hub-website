@@ -1,0 +1,226 @@
+<!DOCTYPE html>
+<html lang="en-IN" data-lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title data-hi="">Privacy Policy - Accessible Study Hub</title>
+<meta name="description" content="What the Accessible Study Hub website and Android app collect, why, who it goes to, how long it is kept, and your rights under the DPDP Act." data-hi="">
+<link rel="stylesheet" href="styles.css">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+</head>
+<body>
+<a class="skip-link" href="#main">Skip to main content</a>
+<header class="site-header">
+  <div class="wrap">
+    <div class="header-top">
+    <p class="site-name"><a href="index.html">Accessible Study Hub</a></p>
+    <div class="account-bar">
+      <p id="account-bar-status" class="account-status-text" data-hi="साइन इन नहीं हैं।">Not signed in.</p>
+      <ul role="list" class="account-links">
+        <li><button type="button" id="account-bar-signin" class="link-button" aria-expanded="false" aria-controls="account-app" data-hi="साइन इन करें">Sign in</button></li>
+        <li><button type="button" id="account-bar-create" class="link-button" data-hi="नया खाता बनाएँ">Create an account</button></li>
+      </ul>
+    </div>
+
+    </div>
+    <nav aria-label="Main" data-aria-hi="मुख्य मेन्यू">
+      <button type="button" id="menu-toggle" class="menu-toggle" aria-expanded="true" aria-controls="main-menu" data-hi="मेन्यू">Menu</button>
+      <div id="main-menu" class="menu-panel">
+          <ul class="nav-list" role="list">
+        <li><a href="index.html" data-hi="होम">Home</a></li>
+        <li><a href="aboutus.html" data-hi="हमारे बारे में">About us</a></li>
+        <li><a href="courses.html" data-hi="कोर्स">Courses</a></li>
+        <li><a href="registrations.html" data-hi="रजिस्ट्रेशन">Registrations</a></li>
+        <li><a href="downloadtheapp.html" data-hi="ऐप डाउनलोड करें">Download the app</a></li>
+        <li><a href="blog.html" data-hi="ब्लॉग">Blog</a></li>
+        <li><a href="contactus.html" data-hi="संपर्क करें">Contact us</a></li>
+          </ul>
+          <ul class="nav-list nav-legal" role="list">
+        <li><a href="accessibilitystatement.html" data-hi="एक्सेसिबिलिटी विवरण">Accessibility Statement</a></li>
+        <li><a href="privacypolicy.html" aria-current="page" data-hi="गोपनीयता नीति">Privacy Policy</a></li>
+        <li><a href="termsandconditions.html" data-hi="नियम और शर्तें">Terms and Conditions</a></li>
+          </ul>
+      </div>
+    </nav>
+    <section id="account-app" class="account-panel" aria-labelledby="account-panel-title" hidden>
+      <h2 id="account-panel-title" data-hi="आपका खाता">Your account</h2>
+      <p id="account-status" role="status"></p>
+
+      <div id="account-signed-in" hidden>
+        <p><span data-hi="आप साइन इन हैं: ">You are signed in as </span><strong id="account-email"></strong><span data-hi="।">.</span></p>
+        <p data-hi="इस वेबसाइट के फ़ॉर्म आपका खाता साथ ले जाते हैं, इसलिए आपको एक ही जानकारी दो बार नहीं देनी पड़ती।">Forms on this website will carry your account with them, so you do not have to give the same details twice.</p>
+
+        <h3 data-hi="आपकी प्रोफ़ाइल">Your profile</h3>
+        <dl id="account-profile" class="account-facts"></dl>
+        <p id="account-profile-empty" role="status" hidden data-hi="इस खाते के साथ अभी कोई प्रोफ़ाइल जानकारी नहीं मिली।">We could not find any profile details saved against this account yet.</p>
+
+        <h3 data-hi="आपके कोर्स">Your courses</h3>
+        <p id="account-courses" role="status" data-hi="आपके खाते के कोर्स देखे जा रहे हैं।">Checking the courses on your account.</p>
+
+        <h3 data-hi="आपके रजिस्ट्रेशन">Your registrations</h3>
+        <p id="account-registrations" role="status" data-hi="आपके खाते के रजिस्ट्रेशन देखे जा रहे हैं।">Checking the registrations on your account.</p>
+
+        <h3 data-hi="आपके सबमिशन">Your submissions</h3>
+        <p id="account-submissions" role="status" data-hi="आपके खाते के सबमिशन देखे जा रहे हैं।">Checking the submissions on your account.</p>
+
+        <p><button type="button" id="account-signout" class="secondary" data-hi="साइन आउट करें">Sign out</button></p>
+      </div>
+
+      <div id="account-signed-out">
+        <h3 data-hi="Google से साइन इन करें">Sign in with Google</h3>
+        <p data-hi="अगर आप Accessible Study Hub ऐप में Google इस्तेमाल करते हैं, तो यहाँ उसी Google खाते से साइन इन करें। यह वही खाता है, नया नहीं।">If you already use Google with the Accessible Study Hub app, sign in here with that same Google account. It is the same account, not a new one.</p>
+        <p><button type="button" id="google-signin" class="secondary" aria-describedby="google-note" data-hi="Google से साइन इन करें">Sign in with Google</button></p>
+        <p id="google-note" role="status"></p>
+
+        <h3 data-hi="अपने ईमेल पते से साइन इन करें">Sign in with your email address</h3>
+        <p data-hi="ऐप में जो खाता आपके पास पहले से है वही इस्तेमाल करें: वही ईमेल पता और पासवर्ड यहाँ भी चलता है।">Use the account you already have in the Android app: the same email address and password work here.</p>
+        <form id="signin-form" class="account-form" novalidate>
+          <p class="error-summary" id="signin-error" role="alert" tabindex="-1" hidden></p>
+          <div class="form-field">
+            <label for="signin-email" data-hi="ईमेल पता">Email address</label>
+            <input type="email" id="signin-email" name="email" autocomplete="email" spellcheck="false" required>
+          </div>
+          <div class="form-field">
+            <label for="signin-password" data-hi="पासवर्ड">Password</label>
+            <input type="password" id="signin-password" name="password" autocomplete="current-password" required>
+          </div>
+          <p><button type="submit" data-hi="साइन इन करें">Sign in</button></p>
+          <p><button type="button" class="secondary" id="reset-password" data-hi="पासवर्ड भूल गए?">Forgot your password?</button></p>
+          <p id="signin-note" role="status"></p>
+        </form>
+
+        <h3 data-hi="नया खाता बनाएँ">Create an account</h3>
+        <p data-hi="नए हैं? एक खाता बनाएँ और उसे वेबसाइट और ऐप दोनों में इस्तेमाल करें।">New here? Create one account and use it on the website and in the app.</p>
+        <form id="create-form" class="account-form" novalidate>
+          <p class="error-summary" id="create-error" role="alert" tabindex="-1" hidden></p>
+          <div class="form-field">
+            <label for="create-name" data-hi="आपका नाम">Your name</label>
+            <input type="text" id="create-name" name="name" autocomplete="name" required>
+          </div>
+          <div class="form-field">
+            <label for="create-email" data-hi="ईमेल पता">Email address</label>
+            <input type="email" id="create-email" name="email" autocomplete="email" spellcheck="false" required>
+          </div>
+          <div class="form-field">
+            <label for="create-password" data-hi="पासवर्ड चुनें">Choose a password</label>
+            <input type="password" id="create-password" name="password" autocomplete="new-password" aria-describedby="create-password-hint" required>
+            <span class="hint" id="create-password-hint" data-hi="कम से कम 6 अक्षर। यही पासवर्ड Android ऐप में भी चलेगा।">At least 6 characters. You will use the same password in the Android app.</span>
+          </div>
+          <p><button type="submit" data-hi="मेरा खाता बनाएँ">Create my account</button></p>
+          <p id="create-note" role="status"></p>
+        </form>
+      </div>
+    </section>
+  </div>
+</header>
+
+<main id="main">
+  <div class="wrap">
+            <div class="page-header">
+<h1>Privacy Policy</h1>
+      <p class="lead">Last updated 25 December 2026. This policy covers this website, accessible-studyhub.in, and the Accessible Study Hub Android app.</p>
+            </div>
+<p>This is the privacy notice the Digital Personal Data Protection Act, 2023 asks us to give you. In plain language it says what we collect, why we are allowed to collect it, where it goes, how long we keep it, and how to have it corrected or deleted.</p>
+
+      <h2>Who we are</h2>
+      <p>Accessible Study Hub is an education platform for blind and low-vision learners, based in Hyderabad, India. The contact address for privacy questions and for grievances is <a href="mailto:accessibleknowledgehub@gmail.com">accessibleknowledgehub@<wbr>gmail.com</a>.</p>
+      <p>This page names a contact email rather than a postal address. If you need a postal address for a legal notice, write to that email address and we will give it to you.</p>
+
+      <h2>What this website collects</h2>
+      <ul>
+        <li><strong>Nothing to read it.</strong> This website does not use cookies, advertising, analytics or tracking pixels.</li>
+        <li><strong>Hosting.</strong> The site is served by GitHub Pages. Like any web host, GitHub receives the technical data a browser sends, such as your IP address and browser version, in order to deliver the page. GitHub's own privacy statement applies to that.</li>
+        <li><strong>Email you send us.</strong> If you write to us, we hold your email address, your message and anything you attach.</li>
+        <li><strong>If you sign in.</strong> Signing in uses Google Firebase Authentication, the same sign-in the Android app uses. Firebase holds your email address and a password hash; we never see your password. The website keeps your signed-in session in your browser's local storage until you sign out.</li>
+        <li><strong>The registration forms.</strong> If you are signed in, your registration is saved in our database, Google Firebase, attached to your account: your name, phone number, email address, what you registered for, and the time you sent it. Only an administrator can read it. If you are not signed in, the form instead opens your own email app with your answers written in, and nothing is sent to a server by this website until you press Send in that app.</li>
+      </ul>
+
+      <h2>What we collect</h2>
+      <p>Account details you provide (name, email), course progress, and wishlist selections. There is no backend account system yet, so this data is currently stored locally in your browser (local storage) rather than on a server — it is used to run your dashboard on this device.</p>
+
+      <h2>What stays on your phone</h2>
+      <p>What this means in practice:</p>
+      <p>your account, progress, and certificates currently exist only on the device and browser you used to create them. Clearing your browser&#x27;s site data, switching browsers, or switching devices will remove this information, and there is no cloud backup or account recovery yet. We&#x27;ll update this policy — and this notice — once a real backend account system is in place.</p>
+
+      <h2>How we use it</h2>
+      <p>To run your dashboard, track course completion for certificates, and — once payments are live — to process orders and receipts.</p>
+      <p>For this website, the only outside service that receives anything about you is GitHub, which serves the pages, and Google Firebase Authentication, which handles signing in. We do not share your personal data with anyone else, except where a law, a court or a lawful government request requires it.</p>
+
+      <h2>Why we are allowed to process it</h2>
+      <ul>
+        <li><strong>Your consent</strong>, for creating an account and for the optional details in your profile. You give it when you register, and you can take it back at any time by asking us to delete your account.</li>
+        <li><strong>Legitimate uses</strong> the DPDP Act allows, such as keeping records we are legally required to keep, and answering a complaint you have made.</li>
+      </ul>
+      <p>We do not use your data for advertising, we do not sell it, and we do not use it to make automated decisions that have a legal effect on you.</p>
+
+      <h2>How long we keep it</h2>
+      <ul>
+        <li>Account data: while your account exists.</li>
+        <li>Registrations and applications you email us: for as long as needed to answer you and to run the course, workshop or internship you applied for.</li>
+        <li>Settings and other local data on your phone: until you clear the app's data or uninstall the app.</li>
+      </ul>
+      <p>When you delete your account, we delete your profile and your learning records. Records we must keep for tax, accounting or legal reasons are kept only for as long as the law requires.</p>
+
+      <h2>Your choices</h2>
+      <p>You can delete your account and all associated data at any time from Dashboard → Settings.</p>
+      <p>To have your website account deleted, write to <a href="mailto:accessibleknowledgehub@gmail.com">accessibleknowledgehub@<wbr>gmail.com</a> from the email address of the account, or ask in the app.</p>
+
+      <h2>Your rights under the DPDP Act</h2>
+      <ul>
+        <li><strong>Ask what we hold.</strong> You can ask for a summary of the personal data we hold about you and who we shared it with.</li>
+        <li><strong>Correct it.</strong> If your name, email or other details are wrong, you can fix them, or ask us to.</li>
+        <li><strong>Delete it.</strong> You can ask us to erase your data, subject to records we must keep by law.</li>
+        <li><strong>Withdraw consent.</strong> You can take back the consent you gave, at any time, as easily as you gave it.</li>
+        <li><strong>Nominate someone.</strong> You can name a person who may exercise these rights for you if you die or become unable to act.</li>
+        <li><strong>Complain.</strong> First to us at <a href="mailto:accessibleknowledgehub@gmail.com">accessibleknowledgehub@<wbr>gmail.com</a>, and if you are not satisfied, to the Data Protection Board of India.</li>
+      </ul>
+      <p>We answer a request within 30 days. There is no charge for making one.</p>
+
+      <h2>Children's data</h2>
+      <p>The platform is intended for learners aged 18 and over. Because the audience includes students, some users may be under 18. Under the DPDP Act, processing a child's personal data needs verifiable consent from a parent or guardian, and behavioural advertising and tracking directed at children is not permitted.</p>
+      <ul>
+        <li>We do not knowingly create accounts for children without a parent's or guardian's consent.</li>
+        <li>We do not carry advertising or behavioural tracking of any user, child or adult.</li>
+        <li>If a school, college or guardian registers a learner under 18, the guardian is responsible for giving that consent.</li>
+        <li>If we learn that we hold a child's data without the required consent, we delete it.</li>
+      </ul>
+
+      <h2>Security</h2>
+      <ul>
+        <li>Sign-in is handled by Google Firebase Authentication; we do not store passwords in readable form.</li>
+        <li>Data in transit uses HTTPS.</li>
+        <li>Access to the app's admin screens is limited to the accounts listed inside the app; it is not decided by an email address alone.</li>
+        <li>No system is perfectly secure. If a breach affects you, we will tell you and the Data Protection Board of India as the DPDP Act and the CERT-In directions require.</li>
+      </ul>
+
+      <h2>Grievances</h2>
+      <p>Grievance contact: <a href="mailto:accessibleknowledgehub@gmail.com">accessibleknowledgehub@<wbr>gmail.com</a>. Write with the subject "Grievance". We acknowledge every grievance within 24 hours and resolve it within 15 days, as the Information Technology (Intermediary Guidelines and Digital Media Ethics Code) Rules, 2021 require.</p>
+
+      <h2>Changes to this notice</h2>
+      <p>If this notice changes, the new version appears on this page with a new date. If the change is material, we will announce it in the app.</p>
+  </div>
+</main>
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div>
+        <p class="footer-title">Accessible Study Hub</p>
+        <p><span data-hi="हैदराबाद, भारत। ईमेल ">Hyderabad, India. Email </span><a href="mailto:accessibleknowledgehub@gmail.com">accessibleknowledgehub@<wbr>gmail.com</a></p>
+      </div>
+      <div>
+        <h2 class="footer-heading" data-hi="नीति और सुगम्यता">Policies and accessibility</h2>
+        <ul role="list" class="footer-links">
+          <li><a href="accessibilitystatement.html" data-hi="एक्सेसिबिलिटी विवरण">Accessibility Statement</a></li>
+          <li><a href="privacypolicy.html" data-hi="गोपनीयता नीति">Privacy Policy</a></li>
+          <li><a href="termsandconditions.html" data-hi="नियम और शर्तें">Terms and Conditions</a></li>
+        </ul>
+        <p data-hi="यह साइट WCAG 2.2 स्तर AA को पूरा करने का लक्ष्य रखती है।">This site aims to meet WCAG 2.2 Level AA.</p>
+      </div>
+    </div>
+  </div>
+</footer>
+<script src="site.js"></script>
+<script type="module" src="site-auth.js"></script>
+<script type="module" src="forms.js"></script>
+</body>
+</html>

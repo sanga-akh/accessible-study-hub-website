@@ -1,0 +1,181 @@
+<!DOCTYPE html>
+<html lang="en-IN" data-lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title data-hi="संपर्क करें - Accessible Study Hub">Contact us - Accessible Study Hub</title>
+<meta name="description" content="How to contact Accessible Study Hub by email, including how to report an accessibility barrier on this website." data-hi="Accessible Study Hub से ईमेल पर संपर्क कैसे करें, और इस वेबसाइट पर सुगम्यता की रुकावट की शिकायत कैसे करें।">
+<link rel="stylesheet" href="styles.css">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+</head>
+<body>
+<a class="skip-link" href="#main">Skip to main content</a>
+<header class="site-header">
+  <div class="wrap">
+    <div class="header-top">
+    <p class="site-name"><a href="index.html">Accessible Study Hub</a></p>
+    <div class="account-bar">
+      <p id="account-bar-status" class="account-status-text" data-hi="साइन इन नहीं हैं।">Not signed in.</p>
+      <ul role="list" class="account-links">
+        <li><button type="button" id="account-bar-signin" class="link-button" aria-expanded="false" aria-controls="account-app" data-hi="साइन इन करें">Sign in</button></li>
+        <li><button type="button" id="account-bar-create" class="link-button" data-hi="नया खाता बनाएँ">Create an account</button></li>
+      </ul>
+    </div>
+    <div class="lang-switch" role="group" aria-label="Language" data-aria-hi="भाषा">
+      <span class="lang-label" data-hi="भाषा">Language</span>
+      <ul role="list">
+        <li><a href="#" class="lang-option" data-lang="en" lang="en" aria-current="true">English</a></li>
+        <li><a href="#" class="lang-option" data-lang="hi" lang="hi">हिंदी</a></li>
+      </ul>
+    </div>
+    </div>
+    <nav aria-label="Main" data-aria-hi="मुख्य मेन्यू">
+      <button type="button" id="menu-toggle" class="menu-toggle" aria-expanded="true" aria-controls="main-menu" data-hi="मेन्यू">Menu</button>
+      <div id="main-menu" class="menu-panel">
+          <ul class="nav-list" role="list">
+        <li><a href="index.html" data-hi="होम">Home</a></li>
+        <li><a href="aboutus.html" data-hi="हमारे बारे में">About us</a></li>
+        <li><a href="courses.html" data-hi="कोर्स">Courses</a></li>
+        <li><a href="registrations.html" data-hi="रजिस्ट्रेशन">Registrations</a></li>
+        <li><a href="downloadtheapp.html" data-hi="ऐप डाउनलोड करें">Download the app</a></li>
+        <li><a href="blog.html" data-hi="ब्लॉग">Blog</a></li>
+        <li><a href="contactus.html" aria-current="page" data-hi="संपर्क करें">Contact us</a></li>
+          </ul>
+          <ul class="nav-list nav-legal" role="list">
+        <li><a href="accessibilitystatement.html" data-hi="एक्सेसिबिलिटी विवरण">Accessibility Statement</a></li>
+        <li><a href="privacypolicy.html" data-hi="गोपनीयता नीति">Privacy Policy</a></li>
+        <li><a href="termsandconditions.html" data-hi="नियम और शर्तें">Terms and Conditions</a></li>
+          </ul>
+      </div>
+    </nav>
+    <section id="account-app" class="account-panel" aria-labelledby="account-panel-title" hidden>
+      <h2 id="account-panel-title" data-hi="आपका खाता">Your account</h2>
+      <p id="account-status" role="status"></p>
+
+      <div id="account-signed-in" hidden>
+        <p><span data-hi="आप साइन इन हैं: ">You are signed in as </span><strong id="account-email"></strong><span data-hi="।">.</span></p>
+        <p data-hi="इस वेबसाइट के फ़ॉर्म आपका खाता साथ ले जाते हैं, इसलिए आपको एक ही जानकारी दो बार नहीं देनी पड़ती।">Forms on this website will carry your account with them, so you do not have to give the same details twice.</p>
+
+        <h3 data-hi="आपकी प्रोफ़ाइल">Your profile</h3>
+        <dl id="account-profile" class="account-facts"></dl>
+        <p id="account-profile-empty" role="status" hidden data-hi="इस खाते के साथ अभी कोई प्रोफ़ाइल जानकारी नहीं मिली।">We could not find any profile details saved against this account yet.</p>
+
+        <h3 data-hi="आपके कोर्स">Your courses</h3>
+        <p id="account-courses" role="status" data-hi="आपके खाते के कोर्स देखे जा रहे हैं।">Checking the courses on your account.</p>
+
+        <h3 data-hi="आपके रजिस्ट्रेशन">Your registrations</h3>
+        <p id="account-registrations" role="status" data-hi="आपके खाते के रजिस्ट्रेशन देखे जा रहे हैं।">Checking the registrations on your account.</p>
+
+        <h3 data-hi="आपके सबमिशन">Your submissions</h3>
+        <p id="account-submissions" role="status" data-hi="आपके खाते के सबमिशन देखे जा रहे हैं।">Checking the submissions on your account.</p>
+
+        <p><button type="button" id="account-signout" class="secondary" data-hi="साइन आउट करें">Sign out</button></p>
+      </div>
+
+      <div id="account-signed-out">
+        <h3 data-hi="Google से साइन इन करें">Sign in with Google</h3>
+        <p data-hi="अगर आप Accessible Study Hub ऐप में Google इस्तेमाल करते हैं, तो यहाँ उसी Google खाते से साइन इन करें। यह वही खाता है, नया नहीं।">If you already use Google with the Accessible Study Hub app, sign in here with that same Google account. It is the same account, not a new one.</p>
+        <p><button type="button" id="google-signin" class="secondary" aria-describedby="google-note" data-hi="Google से साइन इन करें">Sign in with Google</button></p>
+        <p id="google-note" role="status"></p>
+
+        <h3 data-hi="अपने ईमेल पते से साइन इन करें">Sign in with your email address</h3>
+        <p data-hi="ऐप में जो खाता आपके पास पहले से है वही इस्तेमाल करें: वही ईमेल पता और पासवर्ड यहाँ भी चलता है।">Use the account you already have in the Android app: the same email address and password work here.</p>
+        <form id="signin-form" class="account-form" novalidate>
+          <p class="error-summary" id="signin-error" role="alert" tabindex="-1" hidden></p>
+          <div class="form-field">
+            <label for="signin-email" data-hi="ईमेल पता">Email address</label>
+            <input type="email" id="signin-email" name="email" autocomplete="email" spellcheck="false" required>
+          </div>
+          <div class="form-field">
+            <label for="signin-password" data-hi="पासवर्ड">Password</label>
+            <input type="password" id="signin-password" name="password" autocomplete="current-password" required>
+          </div>
+          <p><button type="submit" data-hi="साइन इन करें">Sign in</button></p>
+          <p><button type="button" class="secondary" id="reset-password" data-hi="पासवर्ड भूल गए?">Forgot your password?</button></p>
+          <p id="signin-note" role="status"></p>
+        </form>
+
+        <h3 data-hi="नया खाता बनाएँ">Create an account</h3>
+        <p data-hi="नए हैं? एक खाता बनाएँ और उसे वेबसाइट और ऐप दोनों में इस्तेमाल करें।">New here? Create one account and use it on the website and in the app.</p>
+        <form id="create-form" class="account-form" novalidate>
+          <p class="error-summary" id="create-error" role="alert" tabindex="-1" hidden></p>
+          <div class="form-field">
+            <label for="create-name" data-hi="आपका नाम">Your name</label>
+            <input type="text" id="create-name" name="name" autocomplete="name" required>
+          </div>
+          <div class="form-field">
+            <label for="create-email" data-hi="ईमेल पता">Email address</label>
+            <input type="email" id="create-email" name="email" autocomplete="email" spellcheck="false" required>
+          </div>
+          <div class="form-field">
+            <label for="create-password" data-hi="पासवर्ड चुनें">Choose a password</label>
+            <input type="password" id="create-password" name="password" autocomplete="new-password" aria-describedby="create-password-hint" required>
+            <span class="hint" id="create-password-hint" data-hi="कम से कम 6 अक्षर। यही पासवर्ड Android ऐप में भी चलेगा।">At least 6 characters. You will use the same password in the Android app.</span>
+          </div>
+          <p><button type="submit" data-hi="मेरा खाता बनाएँ">Create my account</button></p>
+          <p id="create-note" role="status"></p>
+        </form>
+      </div>
+    </section>
+  </div>
+</header>
+<p id="lang-status" class="visually-hidden" role="status"></p>
+<main id="main">
+  <div class="wrap">
+            <div class="page-header">
+<h1 data-hi="संपर्क करें">Contact us</h1>
+      <p class="lead"><span data-hi="Accessible Study Hub तक पहुँचने का तरीका ईमेल है: ">The way to reach Accessible Study Hub is email: </span><a href="mailto:accessibleknowledgehub@gmail.com">accessibleknowledgehub@<wbr>gmail.com</a>.</p>
+            </div>
+<p data-hi="हम हर संदेश पढ़ते हैं। अंग्रेज़ी में लिखें या हिंदी में, जो आपके लिए आसान हो।">We read every message. Write in English or in Hindi, whichever is easier for you.</p>
+
+      <h2 data-hi="किस बारे में लिखें">What to write to us about</h2>
+      <ul>
+        <li data-hi="कोर्स: उसमें क्या सिखाया जाता है, उसकी कीमत, उसका स्तर, या जल्द आ रहा कोर्स कब शुरू होगा।">A course: what it covers, its price, its level, or when a Coming Soon course will open.</li>
+        <li data-hi="रजिस्ट्रेशन: कोर्स में दाख़िला, वर्कशॉप, या इंटर्नशिप का आवेदन।">A registration: a course enrolment, a workshop, or an internship application.</li>
+        <li data-hi="आपका खाता, अगर आप वेबसाइट या ऐप में साइन इन नहीं कर पा रहे हैं।">Your account, if you cannot sign in on the website or in the app.</li>
+        <li data-hi="यह वेबसाइट: कोई भी चीज़ जो आपके स्क्रीन रीडर, कीबोर्ड या ज़ूम स्तर के साथ काम नहीं करती।">This website: anything that does not work with your screen reader, your keyboard or your zoom level.</li>
+        <li data-hi="गोपनीयता का अनुरोध: हमारे पास आपके बारे में जो जानकारी है, उसे देखने, ठीक कराने या मिटवाने के लिए।">A privacy request: to see, correct or delete the information we hold about you.</li>
+        <li data-hi="शिकायत, जिसे हम औपचारिक शिकायत की तरह संभालते हैं।">A complaint, which we handle as a grievance.</li>
+      </ul>
+
+      <h2 data-hi="सुगम्यता की रुकावट की शिकायत">Reporting an accessibility barrier</h2>
+      <p data-hi="अगर इस साइट का कोई पेज आपके इस्तेमाल किए जाने वाले टूल के साथ काम नहीं करता, तो हमें ईमेल करके बताइए:">If any page on this site does not work with the tools you use, email us and tell us:</p>
+      <ul>
+        <li data-hi="पेज का नाम, जैसे कोर्स या रजिस्ट्रेशन;">the page, by its name, such as Courses or Registrations;</li>
+        <li data-hi="आप क्या करना चाह रहे थे;">what you were trying to do;</li>
+        <li data-hi="उसकी जगह क्या हुआ;">what happened instead;</li>
+        <li data-hi="आप कौन सा स्क्रीन रीडर और ब्राउज़र इस्तेमाल करते हैं, जैसे NVDA के साथ Firefox, या TalkBack के साथ Chrome।">the screen reader and browser you use, such as NVDA with Firefox, or TalkBack with Chrome.</li>
+      </ul>
+      <p data-hi="हम सुगम्यता की समस्याओं को खराबी मानते हैं, नई सुविधा का अनुरोध नहीं, और उन्हें सबसे पहले ठीक करते हैं। हम किसी शिकायत की पुष्टि 24 घंटे के भीतर करते हैं और 15 दिन में हल करने का प्रयास करते हैं।">We treat accessibility problems as faults, not as feature requests, and we fix them first. We acknowledge a grievance within 24 hours and aim to resolve it within 15 days.</p>
+
+      <h2 data-hi="गोपनीयता के अनुरोध">Privacy requests</h2>
+      <p><span data-hi="हमारे पास आपके बारे में जो जानकारी है उसे देखने, ठीक कराने या मिटवाने के लिए उसी पते पर विषय Privacy के साथ लिखें। ">To ask what we hold about you, to correct it, or to have it deleted, write to the same address with the subject "Privacy". </span><a href="privacypolicy.html" data-hi="गोपनीयता नीति">Privacy Policy</a><span data-hi=" में आपके अधिकार और हम उनका जवाब कैसे देते हैं, यह लिखा है।"> sets out your rights and how we answer them.</span></p>
+
+      <h2 data-hi="यहाँ हम क्या प्रकाशित नहीं करते">What we do not publish here</h2>
+      <p data-hi="यह साइट सिर्फ़ एक संपर्क पता देती है। यह फ़ोन नंबर या डाक पता प्रकाशित नहीं करती, और टीम आपसे ईमेल पर पासवर्ड, कार्ड नंबर या UPI पिन कभी नहीं माँगेगी।">This site gives one contact address only. It does not publish a phone number or a postal address, and the team will not ask you for a password, a card number or a UPI PIN by email.</p>
+  </div>
+</main>
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div>
+        <p class="footer-title">Accessible Study Hub</p>
+        <p><span data-hi="हैदराबाद, भारत। ईमेल ">Hyderabad, India. Email </span><a href="mailto:accessibleknowledgehub@gmail.com">accessibleknowledgehub@<wbr>gmail.com</a></p>
+      </div>
+      <div>
+        <h2 class="footer-heading" data-hi="नीति और सुगम्यता">Policies and accessibility</h2>
+        <ul role="list" class="footer-links">
+          <li><a href="accessibilitystatement.html" data-hi="एक्सेसिबिलिटी विवरण">Accessibility Statement</a></li>
+          <li><a href="privacypolicy.html" data-hi="गोपनीयता नीति">Privacy Policy</a></li>
+          <li><a href="termsandconditions.html" data-hi="नियम और शर्तें">Terms and Conditions</a></li>
+        </ul>
+        <p data-hi="यह साइट WCAG 2.2 स्तर AA को पूरा करने का लक्ष्य रखती है।">This site aims to meet WCAG 2.2 Level AA.</p>
+      </div>
+    </div>
+  </div>
+</footer>
+<script src="site.js"></script>
+<script type="module" src="site-auth.js"></script>
+<script type="module" src="forms.js"></script>
+</body>
+</html>

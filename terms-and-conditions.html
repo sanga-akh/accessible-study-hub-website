@@ -1,206 +1,21 @@
 <!DOCTYPE html>
-<html lang="en-IN" data-lang="en">
+<html lang="en-IN">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title data-hi="">Terms and Conditions - Accessible Study Hub</title>
-<meta name="description" content="The terms for using the Accessible Study Hub website and Android app: accounts, courses, prices, certificates, conduct and complaints." data-hi="">
+<meta http-equiv="refresh" content="0; url=termsandconditions.html">
+<meta name="robots" content="noindex">
+<title>This page has moved - Accessible Study Hub</title>
 <link rel="stylesheet" href="styles.css">
 <link rel="icon" href="favicon.svg" type="image/svg+xml">
 </head>
 <body>
 <a class="skip-link" href="#main">Skip to main content</a>
-<header class="site-header">
-  <div class="wrap">
-    <div class="header-top">
-    <p class="site-name"><a href="index.html">Accessible Study Hub</a></p>
-    <div class="account-bar">
-      <p id="account-bar-status" class="account-status-text" data-hi="साइन इन नहीं हैं।">Not signed in.</p>
-      <ul role="list" class="account-links">
-        <li><button type="button" id="account-bar-signin" class="link-button" aria-expanded="false" aria-controls="account-app" data-hi="साइन इन करें">Sign in</button></li>
-        <li><button type="button" id="account-bar-create" class="link-button" data-hi="नया खाता बनाएँ">Create an account</button></li>
-      </ul>
-    </div>
-
-    </div>
-    <nav aria-label="Main" data-aria-hi="मुख्य मेन्यू">
-      <button type="button" id="menu-toggle" class="menu-toggle" aria-expanded="true" aria-controls="main-menu" data-hi="मेन्यू">Menu</button>
-      <div id="main-menu" class="menu-panel">
-          <ul class="nav-list" role="list">
-        <li><a href="index.html" data-hi="होम">Home</a></li>
-        <li><a href="about-us.html" data-hi="हमारे बारे में">About us</a></li>
-        <li><a href="courses.html" data-hi="कोर्स">Courses</a></li>
-        <li><a href="registrations.html" data-hi="रजिस्ट्रेशन">Registrations</a></li>
-        <li><a href="download-the-app.html" data-hi="ऐप डाउनलोड करें">Download the app</a></li>
-        <li><a href="blog.html" data-hi="ब्लॉग">Blog</a></li>
-        <li><a href="contact-us.html" data-hi="संपर्क करें">Contact us</a></li>
-          </ul>
-          <ul class="nav-list nav-legal" role="list">
-        <li><a href="accessibility-statement.html" data-hi="एक्सेसिबिलिटी विवरण">Accessibility Statement</a></li>
-        <li><a href="privacy-policy.html" data-hi="गोपनीयता नीति">Privacy Policy</a></li>
-        <li><a href="terms-and-conditions.html" aria-current="page" data-hi="नियम और शर्तें">Terms and Conditions</a></li>
-          </ul>
-      </div>
-    </nav>
-    <section id="account-app" class="account-panel" aria-labelledby="account-panel-title" hidden>
-      <h2 id="account-panel-title" data-hi="आपका खाता">Your account</h2>
-      <p id="account-status" role="status"></p>
-
-      <div id="account-signed-in" hidden>
-        <p><span data-hi="आप साइन इन हैं: ">You are signed in as </span><strong id="account-email"></strong><span data-hi="।">.</span></p>
-        <p data-hi="इस वेबसाइट के फ़ॉर्म आपका खाता साथ ले जाते हैं, इसलिए आपको एक ही जानकारी दो बार नहीं देनी पड़ती।">Forms on this website will carry your account with them, so you do not have to give the same details twice.</p>
-
-        <h3 data-hi="आपकी प्रोफ़ाइल">Your profile</h3>
-        <dl id="account-profile" class="account-facts"></dl>
-        <p id="account-profile-empty" role="status" hidden data-hi="इस खाते के साथ अभी कोई प्रोफ़ाइल जानकारी नहीं मिली।">We could not find any profile details saved against this account yet.</p>
-
-        <h3 data-hi="आपके कोर्स">Your courses</h3>
-        <p id="account-courses" role="status" data-hi="आपके खाते के कोर्स देखे जा रहे हैं।">Checking the courses on your account.</p>
-
-        <h3 data-hi="आपके रजिस्ट्रेशन">Your registrations</h3>
-        <p id="account-registrations" role="status" data-hi="आपके खाते के रजिस्ट्रेशन देखे जा रहे हैं।">Checking the registrations on your account.</p>
-
-        <h3 data-hi="आपके सबमिशन">Your submissions</h3>
-        <p id="account-submissions" role="status" data-hi="आपके खाते के सबमिशन देखे जा रहे हैं।">Checking the submissions on your account.</p>
-
-        <p><button type="button" id="account-signout" class="secondary" data-hi="साइन आउट करें">Sign out</button></p>
-      </div>
-
-      <div id="account-signed-out">
-        <h3 data-hi="Google से साइन इन करें">Sign in with Google</h3>
-        <p data-hi="अगर आप Accessible Study Hub ऐप में Google इस्तेमाल करते हैं, तो यहाँ उसी Google खाते से साइन इन करें। यह वही खाता है, नया नहीं।">If you already use Google with the Accessible Study Hub app, sign in here with that same Google account. It is the same account, not a new one.</p>
-        <p><button type="button" id="google-signin" class="secondary" aria-describedby="google-note" data-hi="Google से साइन इन करें">Sign in with Google</button></p>
-        <p id="google-note" role="status"></p>
-
-        <h3 data-hi="अपने ईमेल पते से साइन इन करें">Sign in with your email address</h3>
-        <p data-hi="ऐप में जो खाता आपके पास पहले से है वही इस्तेमाल करें: वही ईमेल पता और पासवर्ड यहाँ भी चलता है।">Use the account you already have in the Android app: the same email address and password work here.</p>
-        <form id="signin-form" class="account-form" novalidate>
-          <p class="error-summary" id="signin-error" role="alert" tabindex="-1" hidden></p>
-          <div class="form-field">
-            <label for="signin-email" data-hi="ईमेल पता">Email address</label>
-            <input type="email" id="signin-email" name="email" autocomplete="email" spellcheck="false" required>
-          </div>
-          <div class="form-field">
-            <label for="signin-password" data-hi="पासवर्ड">Password</label>
-            <input type="password" id="signin-password" name="password" autocomplete="current-password" required>
-          </div>
-          <p><button type="submit" data-hi="साइन इन करें">Sign in</button></p>
-          <p><button type="button" class="secondary" id="reset-password" data-hi="पासवर्ड भूल गए?">Forgot your password?</button></p>
-          <p id="signin-note" role="status"></p>
-        </form>
-
-        <h3 data-hi="नया खाता बनाएँ">Create an account</h3>
-        <p data-hi="नए हैं? एक खाता बनाएँ और उसे वेबसाइट और ऐप दोनों में इस्तेमाल करें।">New here? Create one account and use it on the website and in the app.</p>
-        <form id="create-form" class="account-form" novalidate>
-          <p class="error-summary" id="create-error" role="alert" tabindex="-1" hidden></p>
-          <div class="form-field">
-            <label for="create-name" data-hi="आपका नाम">Your name</label>
-            <input type="text" id="create-name" name="name" autocomplete="name" required>
-          </div>
-          <div class="form-field">
-            <label for="create-email" data-hi="ईमेल पता">Email address</label>
-            <input type="email" id="create-email" name="email" autocomplete="email" spellcheck="false" required>
-          </div>
-          <div class="form-field">
-            <label for="create-password" data-hi="पासवर्ड चुनें">Choose a password</label>
-            <input type="password" id="create-password" name="password" autocomplete="new-password" aria-describedby="create-password-hint" required>
-            <span class="hint" id="create-password-hint" data-hi="कम से कम 6 अक्षर। यही पासवर्ड Android ऐप में भी चलेगा।">At least 6 characters. You will use the same password in the Android app.</span>
-          </div>
-          <p><button type="submit" data-hi="मेरा खाता बनाएँ">Create my account</button></p>
-          <p id="create-note" role="status"></p>
-        </form>
-      </div>
-    </section>
-  </div>
-</header>
-
 <main id="main">
   <div class="wrap">
-            <div class="page-header">
-<h1>Terms and Conditions</h1>
-      <p class="lead">Last updated 25 December 2026. These terms cover this website, accessible-studyhub.in, and the Accessible Study Hub Android app.</p>
-
-            </div>
-<h2>The agreement</h2>
-      <p>These terms are an agreement between you and Accessible Study Hub, Hyderabad, India, for your use of this website and the Accessible Study Hub Android app. By creating an account or using either of them, you accept these terms. If you do not accept them, please do not use them.</p>
-
-      <h2>Who may use the platform</h2>
-      <ul>
-        <li>You must be 18 or older, or use the platform with the consent of a parent or guardian.</li>
-        <li>Give accurate information when you register, and keep your password to yourself.</li>
-        <li>You are responsible for activity on your account. Tell us at <a href="mailto:accessibleknowledgehub@gmail.com">accessibleknowledgehub@<wbr>gmail.com</a> if you think someone else has used it.</li>
-      </ul>
-
-      <h2>Your account</h2>
-      <p>One account works on this website and in the Android app. If you use the same email address in both, both lead to the same account and the same progress. You can ask us to delete your account at any time, and deleting it removes your profile and your learning records.</p>
-
-      <h2>Using the platform</h2>
-      <p>Courses are provided for personal, non-commercial learning. Certificates confirm course completion within this platform and are not accredited qualifications unless stated on the course page.</p>
-
-      <h2>Payments</h2>
-      <p>Online checkout is not live yet. Displayed prices are indicative and subject to change before payments launch.</p>
-      <p>No payment is taken on this website. There is no cart and no checkout here. A course marked Coming Soon cannot be bought at all. When online payment starts, the price shown before you pay will be the price you pay, including applicable taxes.</p>
-
-      <h2>Registrations</h2>
-      <p>When you register for a course, a workshop or an internship while signed in, the registration is saved to your account. When you register without signing in, it reaches us by email. Give accurate details either way, because we reply to the email address you give.</p>
-
-      <h2>Workshops and internships</h2>
-      <ul>
-        <li>You may ask to cancel a workshop registration or an internship application at any time before the session, by writing to us.</li>
-        <li>If we cancel a session, we will tell you, and where a fee was paid we will refund it.</li>
-        <li>An internship application does not create an offer of an internship, and an internship is not employment.</li>
-      </ul>
-
-      <h2>What you may not do</h2>
-      <ul>
-        <li>Attempt to break into accounts, probe or overload the service.</li>
-        <li>Upload unlawful content, or content that is not yours to upload.</li>
-        <li>Harass, deceive or harm anyone through the platform.</li>
-        <li>Copy, resell or republish course material.</li>
-        <li>Give false information in an internship or workshop application.</li>
-      </ul>
-      <p>We may suspend or close an account that breaks these rules, and will tell you why.</p>
-
-      <h2>Our content</h2>
-      <p>The courses, text, audio, images and design of this website and the app belong to us or are used with permission. You may use them for your own learning. You may not republish, resell or redistribute them.</p>
-
-      <h2>Availability</h2>
-      <p>We work to keep the website and the app available and to fix faults, but we do not promise uninterrupted or error-free service. Some parts of the app need your device's camera, microphone or an internet connection, and will not work without them.</p>
-
-      <h2>Limitation of liability</h2>
-      <p>To the extent the law allows, we are not liable for indirect or consequential loss, and our total liability for any claim connected with the platform is limited to the amount you paid us in the twelve months before the claim. Nothing in these terms limits any liability that cannot be limited under Indian law, including your rights under the Consumer Protection Act, 2019.</p>
-
-      <h2>Grievances and complaints</h2>
-      <p>Write to <a href="mailto:accessibleknowledgehub@gmail.com">accessibleknowledgehub@<wbr>gmail.com</a> with the subject "Grievance". We acknowledge within 24 hours and aim to resolve within 15 days. If you are not satisfied, you may approach the appropriate consumer commission, or the Data Protection Board of India for a data protection complaint.</p>
-
-      <h2>Governing law</h2>
-      <p>These terms are governed by the laws of India.</p>
-
-      <h2>Changes to these terms</h2>
-      <p>If these terms change, the new version appears on this page with a new date. If the change is material, we will announce it in the app. Continuing to use the website or the app after a change means you accept the new terms.</p>
+    <h1>This page has moved</h1>
+    <p>The page you asked for is now at <a href="termsandconditions.html">Terms and Conditions</a>.</p>
   </div>
 </main>
-<footer class="site-footer">
-  <div class="wrap">
-    <div class="footer-grid">
-      <div>
-        <p class="footer-title">Accessible Study Hub</p>
-        <p><span data-hi="हैदराबाद, भारत। ईमेल ">Hyderabad, India. Email </span><a href="mailto:accessibleknowledgehub@gmail.com">accessibleknowledgehub@<wbr>gmail.com</a></p>
-      </div>
-      <div>
-        <h2 class="footer-heading" data-hi="नीति और सुगम्यता">Policies and accessibility</h2>
-        <ul role="list" class="footer-links">
-          <li><a href="accessibility-statement.html" data-hi="एक्सेसिबिलिटी विवरण">Accessibility Statement</a></li>
-          <li><a href="privacy-policy.html" data-hi="गोपनीयता नीति">Privacy Policy</a></li>
-          <li><a href="terms-and-conditions.html" data-hi="नियम और शर्तें">Terms and Conditions</a></li>
-        </ul>
-        <p data-hi="यह साइट WCAG 2.2 स्तर AA को पूरा करने का लक्ष्य रखती है।">This site aims to meet WCAG 2.2 Level AA.</p>
-      </div>
-    </div>
-  </div>
-</footer>
-<script src="site.js"></script>
-<script type="module" src="site-auth.js"></script>
-<script type="module" src="forms.js"></script>
 </body>
 </html>

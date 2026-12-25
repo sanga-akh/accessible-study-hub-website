@@ -1,0 +1,200 @@
+<!DOCTYPE html>
+<html lang="en-IN" data-lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title data-hi="हमारे बारे में - Accessible Study Hub">About us - Accessible Study Hub</title>
+<meta name="description" content="How Accessible Study Hub started as a WhatsApp community of visually impaired learners and grew into courses, workshops and career support." data-hi="Accessible Study Hub कैसे दृष्टिबाधित शिक्षार्थियों के WhatsApp समुदाय से शुरू होकर कोर्स, वर्कशॉप और करियर सहायता तक पहुँचा।">
+<link rel="stylesheet" href="styles.css">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+</head>
+<body>
+<a class="skip-link" href="#main">Skip to main content</a>
+<header class="site-header">
+  <div class="wrap">
+    <div class="header-top">
+    <p class="site-name"><a href="index.html">Accessible Study Hub</a></p>
+    <div class="account-bar">
+      <p id="account-bar-status" class="account-status-text" data-hi="साइन इन नहीं हैं।">Not signed in.</p>
+      <ul role="list" class="account-links">
+        <li><button type="button" id="account-bar-signin" class="link-button" aria-expanded="false" aria-controls="account-app" data-hi="साइन इन करें">Sign in</button></li>
+        <li><button type="button" id="account-bar-create" class="link-button" data-hi="नया खाता बनाएँ">Create an account</button></li>
+      </ul>
+    </div>
+    <div class="lang-switch" role="group" aria-label="Language" data-aria-hi="भाषा">
+      <span class="lang-label" data-hi="भाषा">Language</span>
+      <ul role="list">
+        <li><a href="#" class="lang-option" data-lang="en" lang="en" aria-current="true">English</a></li>
+        <li><a href="#" class="lang-option" data-lang="hi" lang="hi">हिंदी</a></li>
+      </ul>
+    </div>
+    </div>
+    <nav aria-label="Main" data-aria-hi="मुख्य मेन्यू">
+      <button type="button" id="menu-toggle" class="menu-toggle" aria-expanded="true" aria-controls="main-menu" data-hi="मेन्यू">Menu</button>
+      <div id="main-menu" class="menu-panel">
+          <ul class="nav-list" role="list">
+        <li><a href="index.html" data-hi="होम">Home</a></li>
+        <li><a href="aboutus.html" aria-current="page" data-hi="हमारे बारे में">About us</a></li>
+        <li><a href="courses.html" data-hi="कोर्स">Courses</a></li>
+        <li><a href="registrations.html" data-hi="रजिस्ट्रेशन">Registrations</a></li>
+        <li><a href="downloadtheapp.html" data-hi="ऐप डाउनलोड करें">Download the app</a></li>
+        <li><a href="blog.html" data-hi="ब्लॉग">Blog</a></li>
+        <li><a href="contactus.html" data-hi="संपर्क करें">Contact us</a></li>
+          </ul>
+          <ul class="nav-list nav-legal" role="list">
+        <li><a href="accessibilitystatement.html" data-hi="एक्सेसिबिलिटी विवरण">Accessibility Statement</a></li>
+        <li><a href="privacypolicy.html" data-hi="गोपनीयता नीति">Privacy Policy</a></li>
+        <li><a href="termsandconditions.html" data-hi="नियम और शर्तें">Terms and Conditions</a></li>
+          </ul>
+      </div>
+    </nav>
+    <section id="account-app" class="account-panel" aria-labelledby="account-panel-title" hidden>
+      <h2 id="account-panel-title" data-hi="आपका खाता">Your account</h2>
+      <p id="account-status" role="status"></p>
+
+      <div id="account-signed-in" hidden>
+        <p><span data-hi="आप साइन इन हैं: ">You are signed in as </span><strong id="account-email"></strong><span data-hi="।">.</span></p>
+        <p data-hi="इस वेबसाइट के फ़ॉर्म आपका खाता साथ ले जाते हैं, इसलिए आपको एक ही जानकारी दो बार नहीं देनी पड़ती।">Forms on this website will carry your account with them, so you do not have to give the same details twice.</p>
+
+        <h3 data-hi="आपकी प्रोफ़ाइल">Your profile</h3>
+        <dl id="account-profile" class="account-facts"></dl>
+        <p id="account-profile-empty" role="status" hidden data-hi="इस खाते के साथ अभी कोई प्रोफ़ाइल जानकारी नहीं मिली।">We could not find any profile details saved against this account yet.</p>
+
+        <h3 data-hi="आपके कोर्स">Your courses</h3>
+        <p id="account-courses" role="status" data-hi="आपके खाते के कोर्स देखे जा रहे हैं।">Checking the courses on your account.</p>
+
+        <h3 data-hi="आपके रजिस्ट्रेशन">Your registrations</h3>
+        <p id="account-registrations" role="status" data-hi="आपके खाते के रजिस्ट्रेशन देखे जा रहे हैं।">Checking the registrations on your account.</p>
+
+        <h3 data-hi="आपके सबमिशन">Your submissions</h3>
+        <p id="account-submissions" role="status" data-hi="आपके खाते के सबमिशन देखे जा रहे हैं।">Checking the submissions on your account.</p>
+
+        <p><button type="button" id="account-signout" class="secondary" data-hi="साइन आउट करें">Sign out</button></p>
+      </div>
+
+      <div id="account-signed-out">
+        <h3 data-hi="Google से साइन इन करें">Sign in with Google</h3>
+        <p data-hi="अगर आप Accessible Study Hub ऐप में Google इस्तेमाल करते हैं, तो यहाँ उसी Google खाते से साइन इन करें। यह वही खाता है, नया नहीं।">If you already use Google with the Accessible Study Hub app, sign in here with that same Google account. It is the same account, not a new one.</p>
+        <p><button type="button" id="google-signin" class="secondary" aria-describedby="google-note" data-hi="Google से साइन इन करें">Sign in with Google</button></p>
+        <p id="google-note" role="status"></p>
+
+        <h3 data-hi="अपने ईमेल पते से साइन इन करें">Sign in with your email address</h3>
+        <p data-hi="ऐप में जो खाता आपके पास पहले से है वही इस्तेमाल करें: वही ईमेल पता और पासवर्ड यहाँ भी चलता है।">Use the account you already have in the Android app: the same email address and password work here.</p>
+        <form id="signin-form" class="account-form" novalidate>
+          <p class="error-summary" id="signin-error" role="alert" tabindex="-1" hidden></p>
+          <div class="form-field">
+            <label for="signin-email" data-hi="ईमेल पता">Email address</label>
+            <input type="email" id="signin-email" name="email" autocomplete="email" spellcheck="false" required>
+          </div>
+          <div class="form-field">
+            <label for="signin-password" data-hi="पासवर्ड">Password</label>
+            <input type="password" id="signin-password" name="password" autocomplete="current-password" required>
+          </div>
+          <p><button type="submit" data-hi="साइन इन करें">Sign in</button></p>
+          <p><button type="button" class="secondary" id="reset-password" data-hi="पासवर्ड भूल गए?">Forgot your password?</button></p>
+          <p id="signin-note" role="status"></p>
+        </form>
+
+        <h3 data-hi="नया खाता बनाएँ">Create an account</h3>
+        <p data-hi="नए हैं? एक खाता बनाएँ और उसे वेबसाइट और ऐप दोनों में इस्तेमाल करें।">New here? Create one account and use it on the website and in the app.</p>
+        <form id="create-form" class="account-form" novalidate>
+          <p class="error-summary" id="create-error" role="alert" tabindex="-1" hidden></p>
+          <div class="form-field">
+            <label for="create-name" data-hi="आपका नाम">Your name</label>
+            <input type="text" id="create-name" name="name" autocomplete="name" required>
+          </div>
+          <div class="form-field">
+            <label for="create-email" data-hi="ईमेल पता">Email address</label>
+            <input type="email" id="create-email" name="email" autocomplete="email" spellcheck="false" required>
+          </div>
+          <div class="form-field">
+            <label for="create-password" data-hi="पासवर्ड चुनें">Choose a password</label>
+            <input type="password" id="create-password" name="password" autocomplete="new-password" aria-describedby="create-password-hint" required>
+            <span class="hint" id="create-password-hint" data-hi="कम से कम 6 अक्षर। यही पासवर्ड Android ऐप में भी चलेगा।">At least 6 characters. You will use the same password in the Android app.</span>
+          </div>
+          <p><button type="submit" data-hi="मेरा खाता बनाएँ">Create my account</button></p>
+          <p id="create-note" role="status"></p>
+        </form>
+      </div>
+    </section>
+  </div>
+</header>
+<p id="lang-status" class="visually-hidden" role="status"></p>
+<main id="main">
+  <div class="wrap">
+            <div class="page-header">
+<h1 data-hi="हमारे बारे में">About us</h1>
+      <p class="lead" data-hi="Accessible Study Hub किसी कंपनी के रूप में शुरू नहीं हुआ। यह लगभग 100 दृष्टिबाधित शिक्षार्थियों के WhatsApp समूह से शुरू हुआ, जो एक-दूसरे को ऐसी डिजिटल दुनिया में काम चलाने के तरीके बता रहे थे जो उनके लिए नहीं बनी थी।">Accessible Study Hub didn&#x27;t start as a company. It started as a WhatsApp group of about 100 visually impaired learners, trading tips on how to get by in a digital world that wasn&#x27;t built for them.</p>
+
+            </div>
+<h2 data-hi="हम यहाँ तक कैसे पहुँचे">How we got here</h2>
+      <ol>
+        <li data-hi="2020: महामारी ने सब कुछ रातों-रात ऑनलाइन कर दिया। सह-संस्थापक Vishal Jain, जो उस समय अपने पारिवारिक व्यवसाय का कुछ हिस्सा चला रहे थे, ने देखा कि इस बदलाव ने दृष्टिबाधित शिक्षार्थियों को और पीछे छोड़ दिया।"><strong>2020</strong>: The pandemic pushed everything online almost overnight. Co-founder Vishal Jain, then running parts of his family business, noticed that the shift left visually impaired learners further behind rather than more included.</li>
+        <li data-hi="2021: बिना फ़ंडिंग, बिना दफ़्तर और बिना औपचारिक टीम के, Vishal और सह-संस्थापक Sanga Ram Chaudhary ने New Update for VI नाम का WhatsApp समुदाय शुरू किया, जहाँ लगभग 100 सदस्य संसाधन बाँटते थे और रोज़ की रुकावटों में एक-दूसरे की मदद करते थे।"><strong>2021</strong>: With no funding, no office, and no formal team, Vishal and co-founder Sanga Ram Chaudhary started a WhatsApp community called &quot;New Update for VI&quot; — a place for around 100 members to share resources and help each other navigate everyday obstacles.</li>
+        <li data-hi="2021 से 2024: समूह उसी तरह बढ़ा जैसे ज़ुबानी बात फैलती है: एक की जीत से अगला जुड़ता गया। कोई विज्ञापन बजट नहीं, बस लोगों का लोगों को बताना। 2024 तक सदस्यता 1,000 के क़रीब पहुँच गई।"><strong>2021 – 2024</strong>: The group grew the way word-of-mouth grows: one learner&#x27;s win convinced the next person to join. No advertising budget, just people telling people. By 2024, membership was approaching 1,000.</li>
+        <li data-hi="2024 से 2026: कई प्लेटफ़ॉर्म पर बढ़त तेज़ हुई और सदस्य लगभग 2,000 हो गए। अब समूह को एक चैट थ्रेड से ज़्यादा ढाँचे की ज़रूरत थी। उसी ज़रूरत से Accessible Study Hub बना: ऑडियो-पहले पाठ, असली असाइनमेंट वाले कौशल कोर्स, और हर पाठ के पीछे सलाहकारों और साथियों का सहारा।"><strong>2024 – 2026</strong>: Growth accelerated across platforms to nearly 2,000 members — and the group started needing more structure than a chat thread could offer. That need became Accessible Study Hub: audio-first lessons, skill-based courses with real assignments, and a support system of mentors and peers behind every lesson.</li>
+        <li data-hi="आज: जो कभी सलाह बाँटने से शुरू हुआ था, अब संरचित कोर्स, लाइव वर्कशॉप और प्लेसमेंट सहायता चलाता है, और इसे उसी समुदाय ने बनाया है जिसने इस समस्या को जिया है।"><strong>Today</strong>: What began as informal advice-sharing now runs structured courses, live workshops, and placement support — built by a community that has lived the problem it&#x27;s solving, not designed around assumptions about it.</li>
+      </ol>
+
+      <h2 data-hi="हम अलग क्यों हैं">Why we&#x27;re different</h2>
+      <h3 data-hi="अनुभव से बना">Built from lived experience</h3>
+      <p data-hi="हम समुदाय के भीतर से शुरू हुए, बाहर से नहीं, अपनी ही समस्याएँ सुलझाते एक समूह के रूप में, इसलिए हर कोर्स उसी पर टिका है जो शिक्षार्थियों को सचमुच चाहिए।">We started inside the community, not outside it — as a group solving our own problems, which keeps every course grounded in what learners actually need.</p>
+      <h3 data-hi="पहली पंक्ति से सुगम">Accessible from the first line</h3>
+      <p data-hi="स्क्रीन रीडर के साथ चलना, ऑडियो व्याख्या और साफ़ नेविगेशन शुरू से डिज़ाइन में हैं, बाद में जोड़े नहीं गए।">Screen reader compatibility, audio explanations, and clean navigation are designed in from day one, not retrofitted afterward.</p>
+      <h3 data-hi="करके सीखना">Learning by doing</h3>
+      <p data-hi="कोर्स असली असाइनमेंट और व्यावहारिक कामों पर टिके हैं, क्योंकि आत्मनिर्भरता किसी कौशल को लागू करने से आती है, सिर्फ़ सुनने से नहीं।">Courses lean on real assignments and practical tasks, because independence comes from applying a skill, not just hearing about it.</p>
+      <h3 data-hi="सिर्फ़ सूची नहीं, एक समुदाय">A community, not just a catalog</h3>
+      <p data-hi="हर पाठ के पीछे मेंटर और साथी हैं, इसलिए कोई भी शिक्षार्थी किसी समस्या से अकेला नहीं लड़ता।">Mentors and peers sit behind every lesson, so no learner is working through a problem alone.</p>
+      <h3 data-hi="लक्ष्य आत्मनिर्भरता है">Independence is the goal</h3>
+      <p data-hi="हर कोर्स और वर्कशॉप इस तरह बनाए जाते हैं कि सीखी हुई बात ज़िंदगी में काम आए, सिर्फ़ परीक्षा पास करने के लिए न हो।">Every course and workshop is designed to help someone apply what they&#x27;ve learned in real life, not just pass an assessment.</p>
+      <h3 data-hi="AI की दिशा में आगे">An AI-driven roadmap</h3>
+      <p data-hi="हम ऐसे AI और ऑटोमेशन की ओर बढ़ रहे हैं जो दृष्टिबाधित शिक्षार्थियों के लिए सीखना निजी बनाए और रोज़ के डिजिटल काम आसान करे।">We&#x27;re building toward AI and automation that personalize learning and simplify everyday digital tasks for visually impaired learners.</p>
+      <h3 data-hi="भरोसे से बढ़े, विज्ञापन से नहीं">Grown by trust, not marketing spend</h3>
+      <p data-hi="हमारी बढ़त असली नतीजों और समुदाय में ज़ुबानी प्रचार से आई है, विज्ञापन बजट से नहीं।">Our growth has come from real outcomes and word-of-mouth within the community — not advertising budgets.</p>
+
+      <h2 data-hi="सुगम्यता में हमारा अनुभव">Our accessibility expertise</h2>
+      <p data-hi="हर कोर्स पूरी सहायक तकनीक समीक्षा के बाद जाता है, सिर्फ़ ऑटोमेटेड स्कैन के बाद नहीं।">Every course ships after a full assistive-technology review, not just an automated scan.</p>
+      <ul>
+        <li data-hi="पूरा कीबोर्ड नेविगेशन, माउस की ज़रूरत नहीं">Full keyboard navigation, no mouse required</li>
+        <li data-hi="हर जगह सिमैंटिक HTML और सही ARIA">Semantic HTML and correct ARIA throughout</li>
+        <li data-hi="सुगम्यता डिज़ाइन में शुरू से, बाद में जोड़ी हुई नहीं">Accessible by design, not as an afterthought</li>
+        <li data-hi="स्क्रीन रीडर से जाँची गई डाउनलोड सामग्री">Screen-reader-tested downloadable materials</li>
+      </ul>
+
+      <h2 data-hi="संस्थापकों से मिलिए">Meet the founders</h2>
+      <h3 data-hi="Vishal Jain, सह-संस्थापक">Vishal Jain, Co-founder</h3>
+      <p data-hi="Vishal Jain एक उद्देश्यपूर्ण उद्यमी हैं जो तकनीक, शिक्षा और समुदाय के ज़रिए सुगम्यता सुधारने पर काम करते हैं, और Accessible Study Hub के सह-संस्थापक हैं।">Vishal Jain is a purpose-driven entrepreneur working to improve accessibility through technology, education, and community — and the co-founder of Accessible Study Hub.</p>
+      <h3 data-hi="Sanga Ram, सह-संस्थापक · मार्केटिंग और करियर मार्गदर्शन">Sanga Ram, Co-founder · Marketing &amp; Career Guidance</h3>
+      <p data-hi="Sanga Ram, Vishal के साथ मार्केटिंग और शिक्षार्थियों के करियर मार्गदर्शन पर काम करते हैं।">Sanga Ram works alongside Vishal on marketing and on career guidance for learners.</p>
+
+      <h2 data-hi="हम कहाँ जा रहे हैं">Where we&#x27;re headed</h2>
+      <p data-hi="हम AI से निजी बनने वाली सीख, रोज़ के डिजिटल कामों को आसान करने वाले ऑटोमेशन, और ऐसे करियर रास्ते बनाने की ओर बढ़ रहे हैं जहाँ सुगम्यता कभी असली नौकरी की रुकावट न बने।">We&#x27;re building toward AI-personalized learning, automation that simplifies everyday digital tasks, and career pathways where accessibility is never the barrier to a real job.</p>
+
+      <h2 data-hi="संपर्क करें">Contact us</h2>
+      <p><span data-hi="टीम तक आप यहाँ पहुँच सकते हैं: ">You can reach the team at </span><a href="mailto:accessibleknowledgehub@gmail.com">accessibleknowledgehub@<wbr>gmail.com</a><span data-hi="। कोर्स, वर्कशॉप या इंटर्नशिप के लिए ">. For a course, a workshop or an internship, use the </span><a href="registrations.html" data-hi="रजिस्ट्रेशन पेज">Registrations page</a><span data-hi=" का इस्तेमाल करें।">.</span></p>
+  </div>
+</main>
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div>
+        <p class="footer-title">Accessible Study Hub</p>
+        <p><span data-hi="हैदराबाद, भारत। ईमेल ">Hyderabad, India. Email </span><a href="mailto:accessibleknowledgehub@gmail.com">accessibleknowledgehub@<wbr>gmail.com</a></p>
+      </div>
+      <div>
+        <h2 class="footer-heading" data-hi="नीति और सुगम्यता">Policies and accessibility</h2>
+        <ul role="list" class="footer-links">
+          <li><a href="accessibilitystatement.html" data-hi="एक्सेसिबिलिटी विवरण">Accessibility Statement</a></li>
+          <li><a href="privacypolicy.html" data-hi="गोपनीयता नीति">Privacy Policy</a></li>
+          <li><a href="termsandconditions.html" data-hi="नियम और शर्तें">Terms and Conditions</a></li>
+        </ul>
+        <p data-hi="यह साइट WCAG 2.2 स्तर AA को पूरा करने का लक्ष्य रखती है।">This site aims to meet WCAG 2.2 Level AA.</p>
+      </div>
+    </div>
+  </div>
+</footer>
+<script src="site.js"></script>
+<script type="module" src="site-auth.js"></script>
+<script type="module" src="forms.js"></script>
+</body>
+</html>
