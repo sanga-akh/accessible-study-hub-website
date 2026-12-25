@@ -5,14 +5,20 @@
 
 import { firebaseConfig } from './firebase-config.js';
 import { initializeApp, getApps } from 'https://www.gstatic.com/firebasejs/11.6.0/firebase-app.js';
-import { getFirestore, collection, getDocs, addDoc, serverTimestamp }
-  from 'https://www.gstatic.com/firebasejs/11.6.0/firebase-firestore.js';
 import { getAuth, onAuthStateChanged } from 'https://www.gstatic.com/firebasejs/11.6.0/firebase-auth.js';
 
 var EMAIL = 'accessibleknowledgehub@gmail.com';
 var app = getApps().length ? getApps()[0] : initializeApp(firebaseConfig);
-var db = getFirestore(app);
 var auth = getAuth(app);
+var store = null;
+
+function firestore() {
+  if (!store) {
+    store = import('https://www.gstatic.com/firebasejs/11.6.0/firebase-firestore.js')
+      .then(function (mod) { return { mod: mod, db: mod.getFirestore(app) }; });
+  }
+  return store;
+}
 var signedInUser = null;
 onAuthStateChanged(auth, function (user) { signedInUser = user; });
 
@@ -208,10 +214,12 @@ function submitForm(def, form, summary, formStatus) {
       phone: phone,
       email: email,
       answers: answers,
-      submittedAt: serverTimestamp(),
       source: 'web'
     };
-    addDoc(collection(db, 'form_submissions'), record).then(function () {
+    firestore().then(function (s) {
+      record.submittedAt = s.mod.serverTimestamp();
+      return s.mod.addDoc(s.mod.collection(s.db, 'form_submissions'), record);
+    }).then(function () {
       formStatus.textContent = t('Your form has been sent. The team will see it.', 'आपका फ़ॉर्म भेज दिया गया है। टीम उसे देखेगी।');
       form.reset();
     }).catch(function (error) {
@@ -255,7 +263,8 @@ if (slot) {
     sayStatus('The list of workshops could not be read just now. Please try again in a few minutes, or write to ' + EMAIL + '.',
       'वर्कशॉप की सूची अभी पढ़ी नहीं जा सकी। कुछ मिनट बाद दोबारा कोशिश करें, या ' + EMAIL + ' पर लिखें।');
   }, 8000);
-  getDocs(collection(db, 'form_defs')).then(function (snapshot) {
+  firestore().then(function (s) {
+    return s.mod.getDocs(s.mod.collection(s.db, 'form_defs')).then(function (snapshot) {
     settled = true;
     window.clearTimeout(timer);
     var defs = [];
@@ -272,8 +281,9 @@ if (slot) {
       return;
     }
     if (statusEl) { statusEl.textContent = ''; }
-    defs.forEach(function (def) {
-      slot.appendChild(renderForm(def));
+      defs.forEach(function (def) {
+        slot.appendChild(renderForm(def));
+      });
     });
   }).catch(function () {
     settled = true;

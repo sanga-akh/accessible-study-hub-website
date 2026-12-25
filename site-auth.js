@@ -16,8 +16,6 @@ import {
   GoogleAuthProvider,
   signInWithPopup
 } from 'https://www.gstatic.com/firebasejs/11.6.0/firebase-auth.js';
-import { getFirestore, collection, addDoc, serverTimestamp, doc, getDoc, setDoc, query, where, getDocs }
-  from 'https://www.gstatic.com/firebasejs/11.6.0/firebase-firestore.js';
 import { describeCourses, describeRegistrations, describeSubmissions } from './account-format.js';
 import { courseTitles } from './course-titles.js';
 
@@ -28,7 +26,22 @@ function say2(english, hindi) {
   return document.documentElement.getAttribute('data-lang') === 'hi' ? hindi : english;
 }
 var auth = getAuth(app);
-var db = getFirestore(app);
+
+/* Firestore is half a megabyte. It is only needed when someone opens the account
+   panel or sends a form while signed in, so it is fetched at that moment and not
+   on every page view. Auth itself stays eager, because the header has to tell the
+   truth about whether you are signed in. */
+var firestoreModule = null;
+
+function firestore() {
+  if (!firestoreModule) {
+    firestoreModule = import('https://www.gstatic.com/firebasejs/11.6.0/firebase-firestore.js')
+      .then(function (mod) {
+        return { mod: mod, db: mod.getFirestore(app) };
+      });
+  }
+  return firestoreModule;
+}
 
 /* Writes one registration for the signed-in account. The field names below are
    the contract the database rules accept: any other name, or a missing uid,
@@ -37,6 +50,14 @@ window.ASH_SAVE = function (payload) {
   if (!auth.currentUser) {
     return Promise.reject(new Error('not-signed-in'));
   }
+  return firestore().then(function (store) {
+    return writeRegistration(store, payload);
+  });
+};
+
+function writeRegistration(store, payload) {
+  var mod = store.mod;
+  var db = store.db;
   var record = {
     uid: auth.currentUser.uid,
     kind: payload.kind,
@@ -44,8 +65,8 @@ window.ASH_SAVE = function (payload) {
     email: payload.email,
     phone: payload.phone,
     source: 'website',
-    submittedAt: serverTimestamp(),
-    createdAt: serverTimestamp()
+    submittedAt: mod.serverTimestamp(),
+    createdAt: mod.serverTimestamp()
   };
   if (payload.course) { record.course = payload.course; }
   if (payload.courseSlug) { record.courseSlug = payload.courseSlug; }
@@ -53,10 +74,10 @@ window.ASH_SAVE = function (payload) {
   if (payload.mode) { record.mode = payload.mode; }
   if (payload.message) { record.message = payload.message; }
 
-  return addDoc(collection(db, 'website_registrations'), record).then(function (ref) {
+  return mod.addDoc(mod.collection(db, 'website_registrations'), record).then(function (ref) {
     return ref.id;
   });
-};
+}
 
 var panel = document.getElementById('account-app');
 var statusLine = document.getElementById('account-status');
@@ -132,16 +153,20 @@ function explain(code) {
    overwritten: app users keep exactly what the app wrote. */
 function ensureUserDocument(user) {
   if (!user) { return Promise.resolve(); }
-  var ref = doc(db, 'users', user.uid);
-  return getDoc(ref).then(function (snapshot) {
-    if (snapshot.exists()) { return null; }
-    return setDoc(ref, {
-      name: user.displayName || '',
-      email: user.email || '',
-      accountType: 'personal',
-      accountStatus: 'active',
-      createdAt: serverTimestamp(),
-      source: 'web'
+  return firestore().then(function (store) {
+    var mod = store.mod;
+    var db = store.db;
+    var ref = mod.doc(db, 'users', user.uid);
+    return mod.getDoc(ref).then(function (snapshot) {
+      if (snapshot.exists()) { return null; }
+      return mod.setDoc(ref, {
+        name: user.displayName || '',
+        email: user.email || '',
+        accountType: 'personal',
+        accountStatus: 'active',
+        createdAt: mod.serverTimestamp(),
+        source: 'web'
+      });
     });
   }).catch(function () {
     return null;
@@ -269,19 +294,34 @@ function explainBlocked(element, what) {
 function loadAccountData(user) {
   var profileRecords = [];
 
-  getDoc(doc(db, 'users', user.uid)).then(function (snapshot) {
-    if (snapshot.exists()) { profileRecords.push(snapshot.data()); }
-    return getDoc(doc(db, 'profiles', user.uid));
-  }).then(function (snapshot) {
-    if (snapshot && snapshot.exists()) { profileRecords.push(snapshot.data()); }
-    renderProfile(profileRecords);
+  firestore().then(function (store) {
+    var mod = store.mod;
+    var db = store.db;
+    mod.getDoc(mod.doc(db, 'users', user.uid)).then(function (snapshot) {
+      if (snapshot.exists()) { profileRecords.push(snapshot.data()); }
+      return mod.getDoc(mod.doc(db, 'profiles', user.uid));
+    }).then(function (snapshot) {
+      if (snapshot && snapshot.exists()) { profileRecords.push(snapshot.data()); }
+      renderProfile(profileRecords);
+    }).catch(function () {
+      renderProfile(profileRecords);
+    });
+
+    readCollections(mod, db, user);
   }).catch(function () {
     renderProfile(profileRecords);
+    ['account-courses', 'account-registrations', 'account-submissions'].forEach(function (id) {
+      var line = document.getElementById(id);
+      if (line) { explainBlocked(line, id === 'account-courses' ? 'The courses you are enrolled in' : (id === 'account-registrations' ? 'The registrations you have sent' : 'The submissions you have sent')); }
+    });
   });
+}
+
+function readCollections(mod, db, user) {
 
   var coursesLine = document.getElementById('account-courses');
   if (coursesLine) {
-    getDocs(query(collection(db, 'enrollments'), where('uid', '==', user.uid))).then(function (snapshot) {
+    mod.getDocs(mod.query(mod.collection(db, 'enrollments'), mod.where('uid', '==', user.uid))).then(function (snapshot) {
       var docs = [];
       snapshot.forEach(function (item) { docs.push({ id: item.id, data: item.data() }); });
       if (docs.length === 0) {
@@ -296,7 +336,7 @@ function loadAccountData(user) {
 
   var submissionsLine = document.getElementById('account-submissions');
   if (submissionsLine) {
-    getDocs(query(collection(db, 'submissions'), where('userId', '==', user.uid))).then(function (snapshot) {
+    mod.getDocs(mod.query(mod.collection(db, 'submissions'), mod.where('userId', '==', user.uid))).then(function (snapshot) {
       var docs = [];
       snapshot.forEach(function (item) { docs.push({ id: item.id, data: item.data() }); });
       if (docs.length === 0) {
@@ -311,7 +351,7 @@ function loadAccountData(user) {
 
   var registrationsLine = document.getElementById('account-registrations');
   if (registrationsLine) {
-    getDocs(query(collection(db, 'website_registrations'), where('uid', '==', user.uid))).then(function (snapshot) {
+    mod.getDocs(mod.query(mod.collection(db, 'website_registrations'), mod.where('uid', '==', user.uid))).then(function (snapshot) {
       var docs = [];
       snapshot.forEach(function (item) { docs.push({ id: item.id, data: item.data() }); });
       if (docs.length === 0) {
