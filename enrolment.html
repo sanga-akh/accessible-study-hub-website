@@ -126,9 +126,12 @@
 <h1 data-hi="कोर्स में दाख़िला">Course enrolment</h1>
       <p class="lead" data-hi="किसी कोर्स में दाख़िला लें। आप कोर्स चुनते हैं, अपना नाम, फ़ोन नंबर और ईमेल पता देते हैं, और बताते हैं कि आप लाइव कोर्स चाहते हैं या रिकॉर्डेड।">Enrol in a course. You pick the course, give your name, phone number and email address, and say whether you want the live course or the recorded course.</p>
             </div>
-<p><span data-hi="खाता ज़रूरी नहीं है। अगर आप साइन इन हैं, तो आपका नाम और ईमेल पहले से भर जाता है और दाख़िला आपके खाते में सुरक्षित हो जाता है। ">You do not need an account. If you are signed in, your name and email are filled in for you and the enrolment is saved to your account. </span><a href="registrations.html" data-hi="सभी रजिस्ट्रेशन पर वापस जाएँ">Back to all registrations</a><span data-hi="।">.</span></p>
+<noscript>
+        <p><span data-hi="इस फ़ॉर्म को आपके जवाब जाँचने के लिए JavaScript चाहिए। इसके बिना आप ">This form needs JavaScript to check your answers. Without it, write to </span><a href="mailto:accessibleknowledgehub@gmail.com">accessibleknowledgehub@<wbr>gmail.com</a><span data-hi=" पर लिखकर अपना नाम, फ़ोन नंबर, ईमेल पता, कोर्स और यह बताएँ कि आप लाइव कोर्स चाहते हैं या रिकॉर्डेड।"> with your name, phone number, email address, the course, and whether you want the live or the recorded course.</span></p>
+      </noscript>
+      <p><span data-hi="खाता ज़रूरी नहीं है। अगर आप साइन इन हैं, तो आपका नाम और ईमेल पहले से भर जाता है और दाख़िला आपके खाते में सुरक्षित हो जाता है। ">You do not need an account. If you are signed in, your name and email are filled in for you and the enrolment is saved to your account. </span><a href="registrations.html" data-hi="सभी रजिस्ट्रेशन पर वापस जाएँ">Back to all registrations</a><span data-hi="।">.</span></p>
 
-      <form class="mailto-form" id="enrol-form" data-kind="Course enrolment" data-subject="Course enrolment" data-extra-course="yes" novalidate>
+      <form class="mailto-form" id="enrol-form" action="mailto:accessibleknowledgehub@gmail.com" method="post" enctype="text/plain" data-kind="Course enrolment" data-subject="Course enrolment" data-extra-course="yes" novalidate>
         <p class="error-summary" role="alert" tabindex="-1" hidden></p>
 
         <div class="form-field">
