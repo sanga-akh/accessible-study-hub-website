@@ -3,8 +3,8 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title data-hi="">Accessibility Statement - Accessible Study Hub</title>
-<meta name="description" content="The standard this website is built to, what has been checked and how, the known limitations, and how to report an accessibility barrier." data-hi="">
+<title data-hi="एक्सेसिबिलिटी विवरण - Accessible Study Hub">Accessibility Statement - Accessible Study Hub</title>
+<meta name="description" content="The standard this website is built to, what has been checked and how, the known limitations, and how to report an accessibility barrier." data-hi="यह वेबसाइट किस मानक पर बनी है, क्या जाँचा गया और कैसे, ज्ञात कमियाँ, और सुगम्यता की रुकावट की शिकायत कैसे करें।">
 <link rel="stylesheet" href="styles.css">
 <link rel="icon" href="favicon.svg" type="image/svg+xml">
 </head>
@@ -21,7 +21,13 @@
         <li><button type="button" id="account-bar-create" class="link-button" data-hi="नया खाता बनाएँ">Create an account</button></li>
       </ul>
     </div>
-
+    <div class="lang-switch" role="group" aria-label="Language" data-aria-hi="भाषा">
+      <span class="lang-label" data-hi="भाषा">Language</span>
+      <ul role="list">
+        <li><a href="#" class="lang-option" data-lang="en" lang="en" aria-current="true">English</a></li>
+        <li><a href="#" class="lang-option" data-lang="hi" lang="hi">हिंदी</a></li>
+      </ul>
+    </div>
     </div>
     <nav aria-label="Main" data-aria-hi="मुख्य मेन्यू">
       <button type="button" id="menu-toggle" class="menu-toggle" aria-expanded="true" aria-controls="main-menu" data-hi="मेन्यू">Menu</button>
@@ -113,60 +119,60 @@
     </section>
   </div>
 </header>
-
+<p id="lang-status" class="visually-hidden" role="status"></p>
 <main id="main">
   <div class="wrap">
             <div class="page-header">
-<h1>Accessibility Statement</h1>
-      <p class="lead">Accessible Study Hub is built for people who read with their ears. This statement covers this website, accessible-studyhub.in.</p>
+<h1 data-hi="एक्सेसिबिलिटी विवरण">Accessibility Statement</h1>
+      <p class="lead" data-hi="Accessible Study Hub उन लोगों के लिए बना है जो अपने कानों से पढ़ते हैं। यह विवरण इस वेबसाइट, accessible-studyhub.in, के बारे में है।">Accessible Study Hub is built for people who read with their ears. This statement covers this website, accessible-studyhub.in.</p>
             </div>
-<p>The screen readers this site is built for are NVDA and JAWS on a computer, and TalkBack on an Android phone. That is the audience, and it is what every choice on this site is aimed at.</p>
+<p data-hi="यह साइट जिन स्क्रीन रीडर के लिए बनी है वे हैं कंप्यूटर पर NVDA और JAWS, और Android फ़ोन पर TalkBack। यही हमारे पाठक हैं, और इस साइट का हर फ़ैसला उन्हीं को ध्यान में रखकर लिया गया है।">The screen readers this site is built for are NVDA and JAWS on a computer, and TalkBack on an Android phone. That is the audience, and it is what every choice on this site is aimed at.</p>
 
-      <h2>Conformance target</h2>
-      <p>This website is built to meet WCAG 2.2 Level AA, the Web Content Accessibility Guidelines from the World Wide Web Consortium. Where we can go further without making a page harder to use, we do.</p>
-      <p>Accessible Study Hub is built to be usable across every page and every course, including pages added after initial launch. We treat this as a floor, not a ceiling.</p>
+      <h2><span data-hi="अनुरूपता का लक्ष्य">Conformance target</span></h2>
+      <p data-hi="यह वेबसाइट WCAG 2.2 स्तर AA को पूरा करने के लिए बनाई गई है, जो World Wide Web Consortium की Web Content Accessibility Guidelines हैं। जहाँ बिना पेज को कठिन बनाए आगे जाना संभव है, हम जाते हैं।">This website is built to meet WCAG 2.2 Level AA, the Web Content Accessibility Guidelines from the World Wide Web Consortium. Where we can go further without making a page harder to use, we do.</p>
+      <p data-hi="Accessible Study Hub हर पेज और हर कोर्स पर काम करने लायक बनाया गया है, उन पेजों सहित जो शुरू होने के बाद जोड़े जाएँ। हम इसे न्यूनतम मानते हैं, अधिकतम नहीं।">Accessible Study Hub is built to be usable across every page and every course, including pages added after initial launch. We treat this as a floor, not a ceiling.</p>
 
-      <h2>What this site does</h2>
+      <h2 data-hi="यह साइट क्या करती है">What this site does</h2>
       <ul>
-        <li>A skip link is the first thing on every page, and it goes straight to the main content.</li>
-        <li>Every page has one main heading, and headings follow in order with no level skipped.</li>
-        <li>Every page is named in the browser title, and the main menu marks the page you are on.</li>
-        <li>Everything works with the keyboard alone, in the order you would expect, with a focus indicator you can see.</li>
-        <li>Every touch target is at least 48 by 48 pixels.</li>
-        <li>Form labels are tied to their inputs, hints are read with the field, and every error is announced, written in words, and says how to fix it.</li>
-        <li>Statuses and prices are always written in words. Nothing is carried by colour alone.</li>
-        <li>Pages reflow at 200 percent zoom and at a screen 320 pixels wide, with no sideways scrolling.</li>
-        <li>There are no carousels, no autoplaying video, no decorative animation, and nothing that moves on its own.</li>
+        <li data-hi="हर पेज पर सबसे पहले एक स्किप लिंक है, जो सीधे मुख्य सामग्री पर ले जाता है।">A skip link is the first thing on every page, and it goes straight to the main content.</li>
+        <li data-hi="हर पेज पर एक मुख्य शीर्षक है, और शीर्षक क्रम में चलते हैं, कोई स्तर नहीं छूटता।">Every page has one main heading, and headings follow in order with no level skipped.</li>
+        <li data-hi="हर पेज का नाम ब्राउज़र के शीर्षक में है, और मुख्य मेन्यू उस पेज को चिह्नित करता है जिस पर आप हैं।">Every page is named in the browser title, and the main menu marks the page you are on.</li>
+        <li data-hi="सब कुछ सिर्फ़ कीबोर्ड से चलता है, उसी क्रम में जिसकी आप अपेक्षा करेंगे, और फ़ोकस ऐसा दिखता है जिसे आप देख सकें।">Everything works with the keyboard alone, in the order you would expect, with a focus indicator you can see.</li>
+        <li data-hi="हर टच टारगेट कम से कम 48 गुणा 48 पिक्सेल है।">Every touch target is at least 48 by 48 pixels.</li>
+        <li data-hi="फ़ॉर्म के लेबल अपने इनपुट से जुड़े हैं, संकेत खाने के साथ पढ़े जाते हैं, और हर गलती की घोषणा होती है, वह शब्दों में लिखी होती है, और बताती है कि उसे कैसे ठीक करें।">Form labels are tied to their inputs, hints are read with the field, and every error is announced, written in words, and says how to fix it.</li>
+        <li data-hi="स्थिति और कीमतें हमेशा शब्दों में लिखी जाती हैं। कोई जानकारी सिर्फ़ रंग से नहीं दी जाती।">Statuses and prices are always written in words. Nothing is carried by colour alone.</li>
+        <li data-hi="पेज 200 प्रतिशत ज़ूम पर और 320 पिक्सेल चौड़ी स्क्रीन पर भी ठीक बैठते हैं, बग़ल में स्क्रॉल किए बिना।">Pages reflow at 200 percent zoom and at a screen 320 pixels wide, with no sideways scrolling.</li>
+        <li data-hi="कोई कैरोसेल नहीं, अपने आप चलने वाला वीडियो नहीं, सजावटी एनिमेशन नहीं, और कुछ भी अपने आप नहीं हिलता।">There are no carousels, no autoplaying video, no decorative animation, and nothing that moves on its own.</li>
       </ul>
 
-      <h2>How this site was checked</h2>
+      <h2 data-hi="इस साइट की जाँच कैसे की गई">How this site was checked</h2>
       <ul>
-        <li>Automated checks with axe-core, the accessibility test engine, on every page.</li>
-        <li>A keyboard-only pass on every page: tabbing through the whole page, using the menu, the course filters and every form without a mouse.</li>
-        <li>The reading order and the accessibility tree checked in the browser, which is what a screen reader receives.</li>
-        <li>Every page rendered at 320 pixels wide and at 200 percent zoom, and checked for sideways scrolling and cut-off content.</li>
-        <li>Headings, lists, labels and form errors checked in the HTML itself, not only in the browser.</li>
+        <li data-hi="हर पेज पर axe-core, सुगम्यता जाँचने वाले इंजन से स्वचालित जाँच।">Automated checks with axe-core, the accessibility test engine, on every page.</li>
+        <li data-hi="हर पेज पर सिर्फ़ कीबोर्ड से एक पूरा दौर: पूरे पेज में टैब करना, मेन्यू, कोर्स फ़िल्टर और हर फ़ॉर्म माउस के बिना चलाना।">A keyboard-only pass on every page: tabbing through the whole page, using the menu, the course filters and every form without a mouse.</li>
+        <li data-hi="ब्राउज़र में पढ़ने का क्रम और एक्सेसिबिलिटी ट्री देखा गया, जो स्क्रीन रीडर को मिलता है।">The reading order and the accessibility tree checked in the browser, which is what a screen reader receives.</li>
+        <li data-hi="हर पेज 320 पिक्सेल चौड़ाई और 200 प्रतिशत ज़ूम पर खोलकर देखा गया, बग़ल के स्क्रॉल और कटी सामग्री के लिए।">Every page rendered at 320 pixels wide and at 200 percent zoom, and checked for sideways scrolling and cut-off content.</li>
+        <li data-hi="शीर्षक, सूचियाँ, लेबल और फ़ॉर्म की गलतियाँ सिर्फ़ ब्राउज़र में नहीं, HTML में भी जाँची गईं।">Headings, lists, labels and form errors checked in the HTML itself, not only in the browser.</li>
       </ul>
-      <h2>Screen reader testing has not been done yet</h2>
-      <p>This website has not yet been tested by hand with NVDA, JAWS or TalkBack. Nobody has used it with those screen readers and reported back. Do not read the checks above as screen reader testing: they are automated and keyboard checks, and they are not the same thing.</p>
-      <p>Hand-testing with NVDA, JAWS and TalkBack is the next step. When it has been done, this page will say what was tested, with which versions, and what was found. Until then, treat this website as untested with a screen reader.</p>
-      <p>If you use one of those tools and something does not work, please tell us. Your report is the check we cannot run ourselves.</p>
+      <h2 data-hi="स्क्रीन रीडर से जाँच अभी नहीं हुई है">Screen reader testing has not been done yet</h2>
+      <p data-hi="इस वेबसाइट को अभी NVDA, JAWS या TalkBack के साथ हाथ से जाँचा नहीं गया है। इन स्क्रीन रीडर के साथ इसे अभी किसी ने इस्तेमाल करके बताया नहीं है। ऊपर दी गई जाँचों को स्क्रीन रीडर जाँच न समझें: वे स्वचालित और कीबोर्ड जाँचें हैं, और वे एक ही बात नहीं हैं।">This website has not yet been tested by hand with NVDA, JAWS or TalkBack. Nobody has used it with those screen readers and reported back. Do not read the checks above as screen reader testing: they are automated and keyboard checks, and they are not the same thing.</p>
+      <p data-hi="NVDA, JAWS और TalkBack के साथ हाथ से जाँच अगला कदम है। जब वह हो जाएगी, यह पेज बताएगा कि क्या जाँचा गया, किन संस्करणों के साथ, और क्या मिला। तब तक इस वेबसाइट को स्क्रीन रीडर के साथ अनजाँचा मानें।">Hand-testing with NVDA, JAWS and TalkBack is the next step. When it has been done, this page will say what was tested, with which versions, and what was found. Until then, treat this website as untested with a screen reader.</p>
+      <p data-hi="अगर आप इनमें से कोई टूल इस्तेमाल करते हैं और कुछ काम नहीं करता, तो हमें बताइए। आपकी सूचना वह जाँच है जो हम खुद नहीं कर सकते।">If you use one of those tools and something does not work, please tell us. Your report is the check we cannot run ourselves.</p>
 
-      <h2>Known limitations</h2>
-      <p>We test regularly using keyboard navigation and assistive technologies, and we haven&#x27;t identified unresolved conformance gaps in the learner-facing pages listed above as of our most recent review. Accessibility testing is ongoing, not a one-time check — if you find a gap, please tell us.</p>
+      <h2><span data-hi="ज्ञात कमियाँ">Known limitations</span></h2>
+      <p data-hi="हम कीबोर्ड और सहायक तकनीकों से नियमित जाँच करते हैं, और अपनी पिछली समीक्षा तक ऊपर बताए पाठक-वाले पेजों में कोई अनसुलझी कमी नहीं मिली। सुगम्यता की जाँच चलती रहती है, एक बार की जाँच नहीं — अगर आपको कोई कमी मिले, तो हमें बताइए।">We test regularly using keyboard navigation and assistive technologies, and we haven&#x27;t identified unresolved conformance gaps in the learner-facing pages listed above as of our most recent review. Accessibility testing is ongoing, not a one-time check — if you find a gap, please tell us.</p>
       <ul>
-        <li>If you are not signed in, the registration forms open your own email app to send your answers. If your device has no email app set up, the page tells you the address to write to instead.</li>
-        <li>Signing in on the Registrations page needs JavaScript. The registration forms themselves work without it.</li>
-        <li>The course filters on the Courses page need JavaScript. Without it, all 43 courses are still listed in full.</li>
-        <li>The downloadable app is an Android app only. There is no iPhone version yet.</li>
+        <li data-hi="अगर आप साइन इन नहीं हैं, तो रजिस्ट्रेशन के फ़ॉर्म आपके जवाब भेजने के लिए आपका ईमेल ऐप खोलते हैं। अगर आपके डिवाइस पर कोई ईमेल ऐप सेट नहीं है, तो पेज आपको वह पता बता देता है जिस पर लिखना है।">If you are not signed in, the registration forms open your own email app to send your answers. If your device has no email app set up, the page tells you the address to write to instead.</li>
+        <li data-hi="रजिस्ट्रेशन पेज पर साइन इन के लिए JavaScript ज़रूरी है। रजिस्ट्रेशन के फ़ॉर्म इसके बिना भी चलते हैं।">Signing in on the Registrations page needs JavaScript. The registration forms themselves work without it.</li>
+        <li data-hi="कोर्स पेज के फ़िल्टर के लिए JavaScript ज़रूरी है। इसके बिना भी सभी 43 कोर्स पूरे दिखाए जाते हैं।">The course filters on the Courses page need JavaScript. Without it, all 43 courses are still listed in full.</li>
+        <li data-hi="डाउनलोड करने वाला ऐप सिर्फ़ Android के लिए है। iPhone के लिए अभी कोई संस्करण नहीं है।">The downloadable app is an Android app only. There is no iPhone version yet.</li>
       </ul>
 
-      <h2>Reporting a problem</h2>
-      <p>If any page or course doesn&#x27;t work well with the tools you use, <a href="mailto:accessibleknowledgehub@gmail.com">accessibleknowledgehub@<wbr>gmail.com</a> with the page and assistive technology involved — we prioritize accessibility fixes.</p>
-      <p>Please tell us the page by name, what you were trying to do, what happened instead, and the screen reader and browser you use. We acknowledge within 24 hours and aim to fix accessibility faults within 15 days.</p>
+      <h2><span data-hi="समस्या बताना">Reporting a problem</span></h2>
+      <p><span data-hi="अगर कोई पेज या कोर्स आपके इस्तेमाल किए जाने वाले टूल के साथ ठीक से काम नहीं करता, तो ">If any page or course doesn&#x27;t work well with the tools you use, </span><a href="mailto:accessibleknowledgehub@gmail.com">accessibleknowledgehub@<wbr>gmail.com</a><span data-hi=" पर पेज और सहायक तकनीक के साथ लिखिए — हम सुगम्यता की गड़बड़ियों को सबसे पहले ठीक करते हैं।"> with the page and assistive technology involved — we prioritize accessibility fixes.</span></p>
+      <p data-hi="कृपया पेज का नाम, आप क्या करना चाह रहे थे, उसकी जगह क्या हुआ, और आप कौन सा स्क्रीन रीडर और ब्राउज़र इस्तेमाल करते हैं, यह बताइए। हम 24 घंटे के भीतर पुष्टि करते हैं और 15 दिन में सुगम्यता की गड़बड़ियाँ ठीक करने का प्रयास करते हैं।">Please tell us the page by name, what you were trying to do, what happened instead, and the screen reader and browser you use. We acknowledge within 24 hours and aim to fix accessibility faults within 15 days.</p>
 
-      <h2>Date of this statement</h2>
-      <p>This statement was written on 25 December 2026 and describes the website as published on that date.</p>
+      <h2 data-hi="इस विवरण की तारीख">Date of this statement</h2>
+      <p data-hi="यह विवरण 25 दिसंबर 2026 को लिखा गया और उसी दिन प्रकाशित वेबसाइट का वर्णन करता है।">This statement was written on 25 December 2026 and describes the website as published on that date.</p>
   </div>
 </main>
 <footer class="site-footer">

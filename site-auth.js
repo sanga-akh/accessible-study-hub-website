@@ -87,7 +87,7 @@ function say(element, message) {
 function showError(element, message) {
   element.textContent = '';
   var heading = document.createElement('h3');
-  heading.textContent = 'There is a problem';
+  heading.textContent = say2('There is a problem', 'एक समस्या है');
   var paragraph = document.createElement('p');
   paragraph.textContent = message;
   element.appendChild(heading);
@@ -106,23 +106,23 @@ function explain(code) {
     case 'auth/invalid-credential':
     case 'auth/wrong-password':
     case 'auth/user-not-found':
-      return 'That email address and password do not match an account. Check both and try again.';
+      return say2('That email address and password do not match an account. Check both and try again.', 'इस ईमेल पते और पासवर्ड से कोई खाता नहीं मिलता। दोनों जाँचें और दोबारा कोशिश करें।');
     case 'auth/invalid-email':
-      return 'Enter a valid email address, for example name@example.com.';
+      return say2('Enter a valid email address, for example name@example.com.', 'मान्य ईमेल पता लिखें, जैसे name@example.com।');
     case 'auth/missing-password':
-      return 'Enter your password.';
+      return say2('Enter your password.', 'अपना पासवर्ड लिखें।');
     case 'auth/too-many-requests':
-      return 'There have been too many attempts. Wait a few minutes and try again.';
+      return say2('There have been too many attempts. Wait a few minutes and try again.', 'बहुत बार कोशिश हो गई है। कुछ मिनट रुककर दोबारा कोशिश करें।');
     case 'auth/network-request-failed':
-      return 'The sign-in could not reach the server. Check your internet connection and try again.';
+      return say2('The sign-in could not reach the server. Check your internet connection and try again.', 'साइन इन सर्वर तक नहीं पहुँच सका। अपना इंटरनेट कनेक्शन जाँचें और दोबारा कोशिश करें।');
     case 'auth/email-already-in-use':
-      return 'There is already an account with this email address. Sign in instead, or use the password reset button.';
+      return say2('There is already an account with this email address. Sign in instead, or use the password reset button.', 'इस ईमेल पते से पहले से एक खाता है। उससे साइन इन करें, या पासवर्ड रीसेट का बटन इस्तेमाल करें।');
     case 'auth/weak-password':
-      return 'Choose a password of at least 6 characters.';
+      return say2('Choose a password of at least 6 characters.', 'कम से कम 6 अक्षरों का पासवर्ड चुनें।');
     case 'auth/operation-not-allowed':
-      return 'Signing in with email and password is not switched on for this service. Please write to us.';
+      return say2('Signing in with email and password is not switched on for this service. Please write to us.', 'इस सेवा के लिए ईमेल और पासवर्ड से साइन इन चालू नहीं है। कृपया हमें लिखें।');
     default:
-      return 'That did not work. Please try again, and if it keeps failing write to accessibleknowledgehub@gmail.com.';
+      return say2('That did not work. Please try again, and if it keeps failing write to accessibleknowledgehub@gmail.com.', 'यह नहीं हो सका। दोबारा कोशिश करें, और अगर बार-बार न हो तो accessibleknowledgehub@gmail.com पर लिखें।');
   }
 }
 
@@ -167,7 +167,7 @@ function updateBar(account) {
   var barCreate = document.getElementById('account-bar-create');
   if (!barStatus) { return; }
   if (account) {
-    barStatus.textContent = 'Signed in as ' + account.email + '.';
+    barStatus.textContent = say2('Signed in as ' + account.email + '.', account.email + ' से साइन इन हैं।');
     barStatus.setAttribute('data-hi', account.email + ' से साइन इन हैं।');
     if (barSignIn) {
       barSignIn.textContent = 'Sign out';
@@ -176,7 +176,7 @@ function updateBar(account) {
     }
     if (barCreate) { barCreate.parentNode.hidden = true; }
   } else {
-    barStatus.textContent = 'Not signed in.';
+    barStatus.textContent = say2('Not signed in.', 'साइन इन नहीं हैं।');
     barStatus.setAttribute('data-hi', 'साइन इन नहीं हैं।');
     if (barSignIn) {
       barSignIn.textContent = 'Sign in';
@@ -285,10 +285,10 @@ function loadAccountData(user) {
       var docs = [];
       snapshot.forEach(function (item) { docs.push({ id: item.id, data: item.data() }); });
       if (docs.length === 0) {
-        coursesLine.textContent = 'You are not enrolled in any course yet. The courses are on the Courses page.';
+        coursesLine.textContent = say2('You are not enrolled in any course yet. The courses are on the Courses page.', 'आपने अभी किसी कोर्स में दाख़िला नहीं लिया है। सभी कोर्स कोर्स पेज पर हैं।');
         return;
       }
-      coursesLine.textContent = 'Your courses: ' + describeCourses(docs, courseTitles).join('; ') + '.';
+      coursesLine.textContent = say2('Your courses: ' + describeCourses(docs, courseTitles).join('; ') + '.', 'आपके कोर्स: ' + describeCourses(docs, courseTitles).join('; ') + '।');
     }).catch(function () {
       explainBlocked(coursesLine, 'The courses you are enrolled in');
     });
@@ -300,10 +300,10 @@ function loadAccountData(user) {
       var docs = [];
       snapshot.forEach(function (item) { docs.push({ id: item.id, data: item.data() }); });
       if (docs.length === 0) {
-        submissionsLine.textContent = 'You have not sent any payment reference, feedback or internship application yet.';
+        submissionsLine.textContent = say2('You have not sent any payment reference, feedback or internship application yet.', 'आपने अभी कोई भुगतान संदर्भ, प्रतिक्रिया या इंटर्नशिप आवेदन नहीं भेजा है।');
         return;
       }
-      submissionsLine.textContent = 'Your submissions: ' + describeSubmissions(docs).join('; ') + '.';
+      submissionsLine.textContent = say2('Your submissions: ' + describeSubmissions(docs).join('; ') + '.', 'आपके सबमिशन: ' + describeSubmissions(docs).join('; ') + '।');
     }).catch(function () {
       explainBlocked(submissionsLine, 'The submissions you have sent');
     });
@@ -315,10 +315,10 @@ function loadAccountData(user) {
       var docs = [];
       snapshot.forEach(function (item) { docs.push({ id: item.id, data: item.data() }); });
       if (docs.length === 0) {
-        registrationsLine.textContent = 'You have not sent a registration from this website yet.';
+        registrationsLine.textContent = say2('You have not sent a registration from this website yet.', 'आपने इस वेबसाइट से अभी कोई रजिस्ट्रेशन नहीं भेजा है।');
         return;
       }
-      registrationsLine.textContent = 'Your registrations: ' + describeRegistrations(docs).join('; ') + '.';
+      registrationsLine.textContent = say2('Your registrations: ' + describeRegistrations(docs).join('; ') + '.', 'आपके रजिस्ट्रेशन: ' + describeRegistrations(docs).join('; ') + '।');
     }).catch(function () {
       explainBlocked(registrationsLine, 'The registrations you have sent');
     });
@@ -419,12 +419,12 @@ if (signInForm) {
     var email = document.getElementById('signin-email').value.trim();
     var password = document.getElementById('signin-password').value;
 
-    if (email === '') { showError(signInError, 'Enter your email address.'); return; }
-    if (password === '') { showError(signInError, 'Enter your password.'); return; }
+    if (email === '') { showError(signInError, say2('Enter your email address.', 'अपना ईमेल पता लिखें।')); return; }
+    if (password === '') { showError(signInError, say2('Enter your password.', 'अपना पासवर्ड लिखें।')); return; }
 
-    say(signInNote, 'Signing in.');
+    say(signInNote, say2('Signing in.', 'साइन इन किया जा रहा है।'));
     signInWithEmailAndPassword(auth, email, password).then(function () {
-      say(signInNote, 'You are signed in.');
+      say(signInNote, say2('You are signed in.', 'आप साइन इन हैं।'));
       signInForm.reset();
     }).catch(function (error) {
       say(signInNote, '');
@@ -443,15 +443,15 @@ if (createForm) {
     var email = document.getElementById('create-email').value.trim();
     var password = document.getElementById('create-password').value;
 
-    if (name === '') { showError(createError, 'Enter your name.'); return; }
-    if (email === '') { showError(createError, 'Enter your email address.'); return; }
-    if (password.length < 6) { showError(createError, 'Choose a password of at least 6 characters.'); return; }
+    if (name === '') { showError(createError, say2('Enter your name.', 'अपना नाम लिखें।')); return; }
+    if (email === '') { showError(createError, say2('Enter your email address.', 'अपना ईमेल पता लिखें।')); return; }
+    if (password.length < 6) { showError(createError, say2('Choose a password of at least 6 characters.', 'कम से कम 6 अक्षरों का पासवर्ड चुनें।')); return; }
 
-    say(createNote, 'Creating your account.');
+    say(createNote, say2('Creating your account.', 'आपका खाता बनाया जा रहा है।'));
     createUserWithEmailAndPassword(auth, email, password).then(function (result) {
       return updateProfile(result.user, { displayName: name }).then(function () {
         prefill({ email: email, name: name });
-        say(createNote, 'Your account is created and you are signed in. The forms below will use your details.');
+        say(createNote, say2('Your account is created and you are signed in. The forms below will use your details.', 'आपका खाता बन गया और आप साइन इन हैं। नीचे के फ़ॉर्म आपकी जानकारी इस्तेमाल करेंगे।'));
         createForm.reset();
       });
     }).catch(function (error) {
@@ -466,12 +466,12 @@ if (resetButton) {
     clearError(signInError);
     var email = document.getElementById('signin-email').value.trim();
     if (email === '') {
-      showError(signInError, 'Type your email address in the email field first, then ask for the reset link.');
+      showError(signInError, say2('Type your email address in the email field first, then ask for the reset link.', 'पहले ईमेल खाने में अपना ईमेल पता लिखें, फिर रीसेट लिंक माँगें।'));
       return;
     }
-    say(signInNote, 'Asking for a reset link.');
+    say(signInNote, say2('Asking for a reset link.', 'रीसेट लिंक माँगा जा रहा है।'));
     sendPasswordResetEmail(auth, email).then(function () {
-      say(signInNote, 'A password reset email has been sent to ' + email + '. Open it and follow the link to choose a new password.');
+      say(signInNote, say2('A password reset email has been sent to ' + email + '. Open it and follow the link to choose a new password.', email + ' पर पासवर्ड रीसेट का ईमेल भेज दिया गया है। उसे खोलें और नया पासवर्ड चुनने के लिए लिंक पर जाएँ।'));
     }).catch(function (error) {
       say(signInNote, '');
       showError(signInError, explain(error.code));
@@ -496,30 +496,30 @@ function explainGoogle(code) {
   switch (code) {
     case 'auth/popup-closed-by-user':
     case 'auth/cancelled-popup-request':
-      return 'The Google window was closed before sign-in finished. Choose Sign in with Google again when you are ready.';
+      return say2('The Google window was closed before sign-in finished. Choose Sign in with Google again when you are ready.', 'साइन इन पूरा होने से पहले Google की विंडो बंद हो गई। तैयार होने पर फिर Google से साइन इन करें चुनें।');
     case 'auth/popup-blocked':
-      return 'Your browser blocked the Google window. Allow pop-ups for this site, or use your email address and password below.';
+      return say2('Your browser blocked the Google window. Allow pop-ups for this site, or use your email address and password below.', 'आपके ब्राउज़र ने Google की विंडो रोक दी। इस साइट के लिए पॉप-अप की अनुमति दें, या नीचे अपना ईमेल पता और पासवर्ड इस्तेमाल करें।');
     case 'auth/operation-not-allowed':
-      return 'Signing in with Google is not switched on for this website yet. Please write to accessibleknowledgehub@gmail.com and use your email address and password for now.';
+      return say2('Signing in with Google is not switched on for this website yet. Please write to accessibleknowledgehub@gmail.com and use your email address and password for now.', 'इस वेबसाइट के लिए Google से साइन इन अभी चालू नहीं है। कृपया accessibleknowledgehub@gmail.com पर लिखें और अभी अपना ईमेल पता और पासवर्ड इस्तेमाल करें।');
     case 'auth/unauthorized-domain':
-      return 'This website is not yet allowed to use Google sign-in. Please write to accessibleknowledgehub@gmail.com and use your email address and password for now.';
+      return say2('This website is not yet allowed to use Google sign-in. Please write to accessibleknowledgehub@gmail.com and use your email address and password for now.', 'इस वेबसाइट को Google से साइन इन की अनुमति अभी नहीं है। कृपया accessibleknowledgehub@gmail.com पर लिखें और अभी अपना ईमेल पता और पासवर्ड इस्तेमाल करें।');
     case 'auth/network-request-failed':
-      return 'The Google sign-in could not reach the server. Check your internet connection and try again.';
+      return say2('The Google sign-in could not reach the server. Check your internet connection and try again.', 'Google साइन इन सर्वर तक नहीं पहुँच सका। अपना इंटरनेट कनेक्शन जाँचें और दोबारा कोशिश करें।');
     case 'auth/account-exists-with-different-credential':
-      return 'This email address already has an account with a password. Sign in with your email address and password below.';
+      return say2('This email address already has an account with a password. Sign in with your email address and password below.', 'इस ईमेल पते से पहले से पासवर्ड वाला खाता है। नीचे अपने ईमेल पते और पासवर्ड से साइन इन करें।');
     default:
-      return 'Google sign-in did not work. Please try again, or use your email address and password below.';
+      return say2('Google sign-in did not work. Please try again, or use your email address and password below.', 'Google से साइन इन नहीं हो सका। दोबारा कोशिश करें, या नीचे अपना ईमेल पता और पासवर्ड इस्तेमाल करें।');
   }
 }
 
 if (googleButton) {
   googleButton.addEventListener('click', function () {
     clearError(signInError);
-    say(googleNote, 'Opening Google. Choose your account in the Google window and you will come back here.');
+    say(googleNote, say2('Opening Google. Choose your account in the Google window and you will come back here.', 'Google खोला जा रहा है। Google की विंडो में अपना खाता चुनें और आप यहाँ वापस आ जाएँगे।'));
     googleButton.setAttribute('aria-disabled', 'true');
     var stuck = window.setTimeout(function () {
       googleButton.removeAttribute('aria-disabled');
-      say(googleNote, 'The Google window is taking a long time. If it did not open, allow pop-ups for this site and choose Sign in with Google again.');
+      say(googleNote, say2('The Google window is taking a long time. If it did not open, allow pop-ups for this site and choose Sign in with Google again.', 'Google की विंडो बहुत समय ले रही है। अगर वह खुली ही नहीं, तो इस साइट के लिए पॉप-अप की अनुमति दें और फिर Google से साइन इन करें चुनें।'));
     }, 60000);
     var provider = new GoogleAuthProvider();
     provider.setCustomParameters({ prompt: 'select_account' });
@@ -527,7 +527,7 @@ if (googleButton) {
       window.clearTimeout(stuck);
       googleButton.removeAttribute('aria-disabled');
       return ensureUserDocument(result.user).then(function () {
-        say(googleNote, 'You are signed in with Google as ' + (result.user.email || 'your Google account') + '.');
+        say(googleNote, say2('You are signed in with Google as ' + (result.user.email || 'your Google account') + '.', 'आप Google से ' + (result.user.email || 'अपने Google खाते') + ' से साइन इन हैं।'));
       });
     }).catch(function (error) {
       window.clearTimeout(stuck);
