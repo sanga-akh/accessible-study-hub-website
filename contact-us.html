@@ -3,8 +3,8 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title data-hi="">Contact us - Accessible Study Hub</title>
-<meta name="description" content="How to contact Accessible Study Hub by email, including how to report an accessibility barrier on this website." data-hi="">
+<title data-hi="संपर्क करें - Accessible Study Hub">Contact us - Accessible Study Hub</title>
+<meta name="description" content="How to contact Accessible Study Hub by email, including how to report an accessibility barrier on this website." data-hi="Accessible Study Hub से ईमेल पर संपर्क कैसे करें, और इस वेबसाइट पर सुगम्यता की रुकावट की शिकायत कैसे करें।">
 <link rel="stylesheet" href="styles.css">
 <link rel="icon" href="favicon.svg" type="image/svg+xml">
 </head>
@@ -13,7 +13,20 @@
 <header class="site-header">
   <div class="wrap">
     <p class="site-name"><a href="index.html">Accessible Study Hub</a></p>
-
+    <div class="account-bar">
+      <p id="account-bar-status" class="account-status-text" data-hi="साइन इन नहीं हैं।">Not signed in.</p>
+      <ul role="list" class="account-links">
+        <li><a href="registrations.html#account" id="account-bar-signin" data-hi="साइन इन करें">Sign in</a></li>
+        <li><a href="registrations.html#account" id="account-bar-create" data-hi="नया खाता बनाएँ">Create an account</a></li>
+      </ul>
+    </div>
+    <div class="lang-switch" role="group" aria-label="Language" data-aria-hi="भाषा">
+      <span class="lang-label">Language</span>
+      <ul role="list">
+        <li><a href="#" class="lang-option" data-lang="en" lang="en" aria-current="true">English</a></li>
+        <li><a href="#" class="lang-option" data-lang="hi" lang="hi">हिंदी</a></li>
+      </ul>
+    </div>
     <nav aria-label="Main">
       <ul class="nav-list" role="list">
         <li><a href="index.html" data-hi="होम">Home</a></li>
@@ -30,38 +43,38 @@
     </nav>
   </div>
 </header>
-
+<p id="lang-status" class="visually-hidden" role="status"></p>
 <main id="main">
   <div class="wrap">
-      <h1>Contact us</h1>
-      <p class="lead">The way to reach Accessible Study Hub is email: <a href="mailto:accessibleknowledgehub@gmail.com">accessibleknowledgehub@gmail.com</a>.</p>
-      <p>We read every message. Write in English or in Hindi, whichever is easier for you.</p>
+      <h1 data-hi="संपर्क करें">Contact us</h1>
+      <p class="lead"><span data-hi="Accessible Study Hub तक पहुँचने का तरीका ईमेल है: ">The way to reach Accessible Study Hub is email: </span><a href="mailto:accessibleknowledgehub@gmail.com">accessibleknowledgehub@gmail.com</a>.</p>
+      <p data-hi="हम हर संदेश पढ़ते हैं। अंग्रेज़ी में लिखें या हिंदी में, जो आपके लिए आसान हो।">We read every message. Write in English or in Hindi, whichever is easier for you.</p>
 
-      <h2>What to write to us about</h2>
+      <h2 data-hi="किस बारे में लिखें">What to write to us about</h2>
       <ul>
-        <li>A course: what it covers, its price, its level, or when a Coming Soon course will open.</li>
-        <li>A registration: a course enrolment, a workshop, or an internship application.</li>
-        <li>Your account, if you cannot sign in on the website or in the app.</li>
-        <li>This website: anything that does not work with your screen reader, your keyboard or your zoom level.</li>
-        <li>A privacy request: to see, correct or delete the information we hold about you.</li>
-        <li>A complaint, which we handle as a grievance.</li>
+        <li data-hi="कोर्स: उसमें क्या सिखाया जाता है, उसकी कीमत, उसका स्तर, या जल्द आ रहा कोर्स कब शुरू होगा।">A course: what it covers, its price, its level, or when a Coming Soon course will open.</li>
+        <li data-hi="रजिस्ट्रेशन: कोर्स में दाख़िला, वर्कशॉप, या इंटर्नशिप का आवेदन।">A registration: a course enrolment, a workshop, or an internship application.</li>
+        <li data-hi="आपका खाता, अगर आप वेबसाइट या ऐप में साइन इन नहीं कर पा रहे हैं।">Your account, if you cannot sign in on the website or in the app.</li>
+        <li data-hi="यह वेबसाइट: कोई भी चीज़ जो आपके स्क्रीन रीडर, कीबोर्ड या ज़ूम स्तर के साथ काम नहीं करती।">This website: anything that does not work with your screen reader, your keyboard or your zoom level.</li>
+        <li data-hi="गोपनीयता का अनुरोध: हमारे पास आपके बारे में जो जानकारी है, उसे देखने, ठीक कराने या मिटवाने के लिए।">A privacy request: to see, correct or delete the information we hold about you.</li>
+        <li data-hi="शिकायत, जिसे हम औपचारिक शिकायत की तरह संभालते हैं।">A complaint, which we handle as a grievance.</li>
       </ul>
 
-      <h2>Reporting an accessibility barrier</h2>
-      <p>If any page on this site does not work with the tools you use, email us and tell us:</p>
+      <h2 data-hi="सुगम्यता की रुकावट की शिकायत">Reporting an accessibility barrier</h2>
+      <p data-hi="अगर इस साइट का कोई पेज आपके इस्तेमाल किए जाने वाले टूल के साथ काम नहीं करता, तो हमें ईमेल करके बताइए:">If any page on this site does not work with the tools you use, email us and tell us:</p>
       <ul>
-        <li>the page, by its name, such as Courses or Registrations;</li>
-        <li>what you were trying to do;</li>
-        <li>what happened instead;</li>
-        <li>the screen reader and browser you use, such as NVDA with Firefox, or TalkBack with Chrome.</li>
+        <li data-hi="पेज का नाम, जैसे कोर्स या रजिस्ट्रेशन;">the page, by its name, such as Courses or Registrations;</li>
+        <li data-hi="आप क्या करना चाह रहे थे;">what you were trying to do;</li>
+        <li data-hi="उसकी जगह क्या हुआ;">what happened instead;</li>
+        <li data-hi="आप कौन सा स्क्रीन रीडर और ब्राउज़र इस्तेमाल करते हैं, जैसे NVDA के साथ Firefox, या TalkBack के साथ Chrome।">the screen reader and browser you use, such as NVDA with Firefox, or TalkBack with Chrome.</li>
       </ul>
-      <p>We treat accessibility problems as faults, not as feature requests, and we fix them first. We acknowledge a grievance within 24 hours and aim to resolve it within 15 days.</p>
+      <p data-hi="हम सुगम्यता की समस्याओं को खराबी मानते हैं, नई सुविधा का अनुरोध नहीं, और उन्हें सबसे पहले ठीक करते हैं। हम किसी शिकायत की पुष्टि 24 घंटे के भीतर करते हैं और 15 दिन में हल करने का प्रयास करते हैं।">We treat accessibility problems as faults, not as feature requests, and we fix them first. We acknowledge a grievance within 24 hours and aim to resolve it within 15 days.</p>
 
-      <h2>Privacy requests</h2>
-      <p>To ask what we hold about you, to correct it, or to have it deleted, write to the same address with the subject "Privacy". The <a href="privacy-policy.html">Privacy Policy</a> sets out your rights and how we answer them.</p>
+      <h2 data-hi="गोपनीयता के अनुरोध">Privacy requests</h2>
+      <p><span data-hi="हमारे पास आपके बारे में जो जानकारी है उसे देखने, ठीक कराने या मिटवाने के लिए उसी पते पर विषय Privacy के साथ लिखें। ">To ask what we hold about you, to correct it, or to have it deleted, write to the same address with the subject "Privacy". </span><a href="privacy-policy.html" data-hi="गोपनीयता नीति">Privacy Policy</a><span data-hi=" में आपके अधिकार और हम उनका जवाब कैसे देते हैं, यह लिखा है।"> sets out your rights and how we answer them.</span></p>
 
-      <h2>What we do not publish here</h2>
-      <p>This site gives one contact address only. It does not publish a phone number or a postal address, and the team will not ask you for a password, a card number or a UPI PIN by email.</p>
+      <h2 data-hi="यहाँ हम क्या प्रकाशित नहीं करते">What we do not publish here</h2>
+      <p data-hi="यह साइट सिर्फ़ एक संपर्क पता देती है। यह फ़ोन नंबर या डाक पता प्रकाशित नहीं करती, और टीम आपसे ईमेल पर पासवर्ड, कार्ड नंबर या UPI पिन कभी नहीं माँगेगी।">This site gives one contact address only. It does not publish a phone number or a postal address, and the team will not ask you for a password, a card number or a UPI PIN by email.</p>
   </div>
 </main>
 <footer class="site-footer">

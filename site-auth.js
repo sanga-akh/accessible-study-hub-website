@@ -130,9 +130,39 @@ function prefill(account) {
   });
 }
 
+var ACCOUNT_KEY = 'ash-account-email';
+
+function updateBar(account) {
+  var barStatus = document.getElementById('account-bar-status');
+  var barSignIn = document.getElementById('account-bar-signin');
+  var barCreate = document.getElementById('account-bar-create');
+  if (!barStatus) { return; }
+  if (account) {
+    barStatus.textContent = 'Signed in as ' + account.email + '.';
+    barStatus.setAttribute('data-hi', account.email + ' से साइन इन हैं।');
+    if (barSignIn) {
+      barSignIn.textContent = 'Sign out';
+      barSignIn.setAttribute('data-hi', 'साइन आउट करें');
+      barSignIn.setAttribute('href', '#signout');
+    }
+    if (barCreate) { barCreate.parentNode.hidden = true; }
+  } else {
+    barStatus.textContent = 'Not signed in.';
+    barStatus.setAttribute('data-hi', 'साइन इन नहीं हैं।');
+    if (barSignIn) {
+      barSignIn.textContent = 'Sign in';
+      barSignIn.setAttribute('data-hi', 'साइन इन करें');
+      barSignIn.setAttribute('href', '#account');
+    }
+    if (barCreate) { barCreate.parentNode.hidden = false; }
+  }
+}
+
 function showSignedIn(user) {
   var account = { email: user.email || '', uid: user.uid, name: user.displayName || '' };
   window.ASH_ACCOUNT = account;
+  try { window.localStorage.setItem(ACCOUNT_KEY, account.email); } catch (error) { /* ignore */ }
+  updateBar(account);
   panel.hidden = false;
   signedInBox.hidden = false;
   signedOutBox.hidden = true;
@@ -144,6 +174,8 @@ function showSignedIn(user) {
 
 function showSignedOut() {
   window.ASH_ACCOUNT = null;
+  try { window.localStorage.removeItem(ACCOUNT_KEY); } catch (error) { /* ignore */ }
+  updateBar(null);
   panel.hidden = false;
   signedInBox.hidden = true;
   signedOutBox.hidden = false;
@@ -265,12 +297,31 @@ function loadAccountData(user) {
   }
 }
 
+function focusTarget() {
+  if (window.location.hash === '#signout') {
+    signOut(auth).then(function () {
+      say(statusLine, 'You are signed out.');
+      var heading = document.getElementById('account-heading');
+      if (heading) { heading.setAttribute('tabindex', '-1'); heading.focus(); }
+    });
+    return;
+  }
+  if (window.location.hash === '#account') {
+    var target = document.getElementById('signin-email') || document.getElementById('account-heading');
+    if (target) {
+      if (target.tagName === 'H2') { target.setAttribute('tabindex', '-1'); }
+      target.focus();
+    }
+  }
+}
+
 onAuthStateChanged(auth, function (user) {
   if (user) {
     showSignedIn(user);
   } else {
     showSignedOut();
   }
+  focusTarget();
 });
 
 if (signInForm) {

@@ -13,6 +13,13 @@
 <header class="site-header">
   <div class="wrap">
     <p class="site-name"><a href="index.html">Accessible Study Hub</a></p>
+    <div class="account-bar">
+      <p id="account-bar-status" class="account-status-text" data-hi="साइन इन नहीं हैं।">Not signed in.</p>
+      <ul role="list" class="account-links">
+        <li><a href="registrations.html#account" id="account-bar-signin" data-hi="साइन इन करें">Sign in</a></li>
+        <li><a href="registrations.html#account" id="account-bar-create" data-hi="नया खाता बनाएँ">Create an account</a></li>
+      </ul>
+    </div>
 
     <nav aria-label="Main">
       <ul class="nav-list" role="list">
@@ -37,7 +44,7 @@
       <p class="lead">Three ways to register: a course, a workshop, or an internship. Each one has its own form with its own heading.</p>
       <p>You do not need an account to register. If you sign in first, your name and email are filled in for you, and your registration reaches us attached to the same account you use in the Android app.</p>
 
-      <h2>Your account</h2>
+      <h2 id="account-heading">Your account</h2>
       <p>Accessible Study Hub has one account for the website and the Android app. If you already signed up in the app, sign in here with the same email address and password. If you are new, create an account once and use it in both places.</p>
       <noscript>
         <p>Signing in on this page needs JavaScript. The three forms below work without it, and you can register without an account.</p>
@@ -68,6 +75,7 @@
 
         <div id="account-signed-out">
           <h3>Sign in</h3>
+          <p>Use the account you already have in the Android app: the same email address and password work here.</p>
           <form id="signin-form" class="account-form" novalidate>
             <p class="error-summary" id="signin-error" role="alert" tabindex="-1" hidden></p>
             <div class="form-field">
@@ -84,6 +92,7 @@
           </form>
 
           <h3>Create an account</h3>
+          <p>New here? Create one account and use it on the website and in the app.</p>
           <form id="create-form" class="account-form" novalidate>
             <p class="error-summary" id="create-error" role="alert" tabindex="-1" hidden></p>
             <div class="form-field">
@@ -124,7 +133,7 @@
                 <option value="Microsoft PowerPoint Advanced" data-slug="microsoft-powerpoint-advanced">Microsoft PowerPoint Advanced</option>
                 <option value="Outlook Complete" data-slug="outlook-complete">Outlook Complete</option>
               </optgroup>
-              <optgroup label="Data and Programming">
+              <optgroup label="डेटा और प्रोग्रामिंग">
                 <option value="Power BI Basic" data-slug="power-bi-basic">Power BI Basic</option>
                 <option value="Power BI Advanced" data-slug="power-bi-advanced">Power BI Advanced</option>
                 <option value="Power BI Complete" data-slug="power-bi-complete">Power BI Complete</option>
@@ -134,11 +143,11 @@
                 <option value="Python Advanced" data-slug="python-advanced">Python Advanced</option>
                 <option value="Python Complete" data-slug="python-complete">Python Complete</option>
               </optgroup>
-              <optgroup label="Computer Basics">
+              <optgroup label="कंप्यूटर बेसिक्स">
                 <option value="Basic Computer" data-slug="basic-computer">Basic Computer</option>
                 <option value="Advanced Computer" data-slug="advanced-computer">Advanced Computer</option>
               </optgroup>
-              <optgroup label="Screen Readers and Accessibility">
+              <optgroup label="स्क्रीन रीडर और सुगम्यता">
                 <option value="JAWS Mastery" data-slug="jaws-mastery">JAWS Mastery</option>
                 <option value="NVDA Mastery" data-slug="nvda-mastery">NVDA Mastery</option>
                 <option value="Android Basic with TalkBack" data-slug="android-basic-with-talkback">Android Basic with TalkBack</option>
@@ -152,27 +161,27 @@
                 <option value="Prompt Engineering" data-slug="prompt-engineering">Prompt Engineering</option>
                 <option value="Vibe Coding" data-slug="vibe-coding">Vibe Coding</option>
               </optgroup>
-              <optgroup label="Digital Marketing and Earning">
+              <optgroup label="डिजिटल मार्केटिंग और कमाई">
                 <option value="Digital Marketing Basics" data-slug="digital-marketing-basics">Digital Marketing Basics</option>
                 <option value="Digital Marketing Advanced" data-slug="digital-marketing-advanced">Digital Marketing Advanced</option>
                 <option value="WordPress Complete" data-slug="wordpress-complete">WordPress Complete</option>
                 <option value="Affiliate Marketing Complete" data-slug="affiliate-marketing-complete">Affiliate Marketing Complete</option>
                 <option value="Freelancing Complete" data-slug="freelancing-complete">Freelancing Complete</option>
               </optgroup>
-              <optgroup label="Finance and Stock Market">
+              <optgroup label="फ़ाइनेंस और शेयर बाज़ार">
                 <option value="Excel for Finance" data-slug="excel-for-finance">Excel for Finance</option>
                 <option value="Basics of Stock Market" data-slug="basics-of-stock-market">Basics of Stock Market</option>
                 <option value="Advanced Stock Market" data-slug="advanced-stock-market">Advanced Stock Market</option>
                 <option value="Fundamental and Technical Analysis" data-slug="fundamental-and-technical-analysis">Fundamental and Technical Analysis</option>
                 <option value="Mutual Funds, REITs, InvITs and ETFs" data-slug="mutual-funds-reits-invits-and-etfs">Mutual Funds, REITs, InvITs and ETFs</option>
               </optgroup>
-              <optgroup label="Career">
+              <optgroup label="करियर">
                 <option value="Resume, CV and LinkedIn Optimisation" data-slug="resume-cv-and-linkedin-optimisation">Resume, CV and LinkedIn Optimisation</option>
                 <option value="Interview Preparation and Business Communication" data-slug="interview-preparation-and-business-communication">Interview Preparation and Business Communication</option>
                 <option value="Google Workspace (Gmail, Drive, Docs, Sheets)" data-slug="google-workspace-gmail-drive-docs-sheets">Google Workspace (Gmail, Drive, Docs, Sheets)</option>
                 <option value="Management Skills" data-slug="management-skills">Management Skills</option>
               </optgroup>
-              <optgroup label="Business">
+              <optgroup label="व्यवसाय">
                 <option value="Business Start-up for Visually Impaired" data-slug="business-start-up-for-visually-impaired">Business Start-up for Visually Impaired</option>
               </optgroup>
           </select>
