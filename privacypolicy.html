@@ -3,8 +3,8 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title data-hi="">Privacy Policy - Accessible Study Hub</title>
-<meta name="description" content="What the Accessible Study Hub website and Android app collect, why, who it goes to, how long it is kept, and your rights under the DPDP Act." data-hi="">
+<title data-hi="गोपनीयता नीति - Accessible Study Hub">Privacy Policy - Accessible Study Hub</title>
+<meta name="description" content="What the Accessible Study Hub website and Android app collect, why, who it goes to, how long it is kept, and your rights under the DPDP Act." data-hi="Accessible Study Hub की वेबसाइट और Android ऐप क्या इकट्ठा करते हैं, क्यों, किसके पास जाता है, कितने समय रखा जाता है, और DPDP अधिनियम के तहत आपके अधिकार।">
 <link rel="stylesheet" href="styles.css">
 <link rel="icon" href="favicon.svg" type="image/svg+xml">
 </head>
@@ -21,7 +21,13 @@
         <li><button type="button" id="account-bar-create" class="link-button" data-hi="नया खाता बनाएँ">Create an account</button></li>
       </ul>
     </div>
-
+    <div class="lang-switch" role="group" aria-label="Language" data-aria-hi="भाषा">
+      <span class="lang-label" data-hi="भाषा">Language</span>
+      <ul role="list">
+        <li><button type="button" class="lang-option" data-lang="en" lang="en" aria-pressed="true" data-hi="English">English</button></li>
+        <li><button type="button" class="lang-option" data-lang="hi" lang="hi" aria-pressed="false" data-hi="हिंदी">हिंदी</button></li>
+      </ul>
+    </div>
     </div>
     <nav aria-label="Main" data-aria-hi="मुख्य मेन्यू">
       <button type="button" id="menu-toggle" class="menu-toggle" aria-expanded="true" aria-controls="main-menu" data-hi="मेन्यू">Menu</button>
@@ -113,91 +119,89 @@
     </section>
   </div>
 </header>
-
+<p id="lang-status" class="visually-hidden" role="status"></p>
 <main id="main">
   <div class="wrap">
             <div class="page-header">
-<h1>Privacy Policy</h1>
-      <p class="lead">Last updated 25 December 2026. This policy covers this website, accessible-studyhub.in, and the Accessible Study Hub Android app.</p>
+<h1 data-hi="गोपनीयता नीति">Privacy Policy</h1>
+      <p class="lead" data-hi="अंतिम अद्यतन 25 दिसंबर 2026। यह नीति इस वेबसाइट, accessible-studyhub.in, और Accessible Study Hub Android ऐप पर लागू होती है।">Last updated 25 December 2026. This policy covers this website, accessible-studyhub.in, and the Accessible Study Hub Android app.</p>
             </div>
-<p>This is the privacy notice the Digital Personal Data Protection Act, 2023 asks us to give you. In plain language it says what we collect, why we are allowed to collect it, where it goes, how long we keep it, and how to have it corrected or deleted.</p>
+<p data-hi="यह वह गोपनीयता सूचना है जो डिजिटल पर्सनल डेटा प्रोटेक्शन अधिनियम, 2023 हमें आपको देनी होती है। सरल भाषा में: हम क्या इकट्ठा करते हैं, क्यों कर सकते हैं, वह कहाँ जाता है, कितने समय रखा जाता है, और उसे ठीक या मिटवाने के लिए कैसे कहें।">This is the privacy notice the Digital Personal Data Protection Act, 2023 asks us to give you. In plain language it says what we collect, why we are allowed to collect it, where it goes, how long we keep it, and how to have it corrected or deleted.</p>
 
-      <h2>Who we are</h2>
-      <p>Accessible Study Hub is an education platform for blind and low-vision learners, based in Hyderabad, India. The contact address for privacy questions and for grievances is <a href="mailto:accessibleknowledgehub@gmail.com">accessibleknowledgehub@<wbr>gmail.com</a>.</p>
-      <p>This page names a contact email rather than a postal address. If you need a postal address for a legal notice, write to that email address and we will give it to you.</p>
+      <h2 data-hi="हम कौन हैं">Who we are</h2>
+      <p><span data-hi="Accessible Study Hub दृष्टिबाधित और कम दृष्टि वाले शिक्षार्थियों के लिए एक शिक्षा मंच है, जिसका केंद्र हैदराबाद, भारत में है। गोपनीयता के सवालों और शिकायतों का पता है ">Accessible Study Hub is an education platform for blind and low-vision learners, based in Hyderabad, India. The contact address for privacy questions and for grievances is </span><a href="mailto:accessibleknowledgehub@gmail.com">accessibleknowledgehub@<wbr>gmail.com</a><span data-hi="।">.</span></p>
+      <p data-hi="यह पेज डाक पते की जगह एक संपर्क ईमेल देता है। अगर किसी कानूनी सूचना के लिए डाक पता चाहिए, तो उसी ईमेल पर लिखें, हम दे देंगे।">This page names a contact email rather than a postal address. If you need a postal address for a legal notice, write to that email address and we will give it to you.</p>
 
-      <h2>What this website collects</h2>
+      <h2 data-hi="यह वेबसाइट क्या इकट्ठा करती है">What this website collects</h2>
       <ul>
-        <li><strong>Nothing to read it.</strong> This website does not use cookies, advertising, analytics or tracking pixels.</li>
-        <li><strong>Hosting.</strong> The site is served by GitHub Pages. Like any web host, GitHub receives the technical data a browser sends, such as your IP address and browser version, in order to deliver the page. GitHub's own privacy statement applies to that.</li>
-        <li><strong>Email you send us.</strong> If you write to us, we hold your email address, your message and anything you attach.</li>
-        <li><strong>If you sign in.</strong> Signing in uses Google Firebase Authentication, the same sign-in the Android app uses. Firebase holds your email address and a password hash; we never see your password. The website keeps your signed-in session in your browser's local storage until you sign out.</li>
-        <li><strong>The registration forms.</strong> If you are signed in, your registration is saved in our database, Google Firebase, attached to your account: your name, phone number, email address, what you registered for, and the time you sent it. Only an administrator can read it. If you are not signed in, the form instead opens your own email app with your answers written in, and nothing is sent to a server by this website until you press Send in that app.</li>
+        <li><span data-hi="पढ़ने के लिए कुछ नहीं। ">Nothing to read it. </span><span data-hi="यह वेबसाइट कुकीज़, विज्ञापन, एनालिटिक्स या ट्रैकिंग पिक्सेल इस्तेमाल नहीं करती।">This website does not use cookies, advertising, analytics or tracking pixels.</span></li>
+        <li><span data-hi="होस्टिंग। ">Hosting. </span><span data-hi="यह साइट GitHub Pages परोसता है। किसी भी वेब होस्ट की तरह GitHub को वह तकनीकी डेटा मिलता है जो ब्राउज़र भेजता है, जैसे आपका IP पता और ब्राउज़र संस्करण, ताकि पेज पहुँच सके। उस पर GitHub की अपनी गोपनीयता नीति लागू होती है।">The site is served by GitHub Pages. Like any web host, GitHub receives the technical data a browser sends, such as your IP address and browser version, in order to deliver the page. GitHub's own privacy statement applies to that.</span></li>
+        <li><span data-hi="आपका भेजा ईमेल। ">Email you send us. </span><span data-hi="अगर आप हमें लिखते हैं, तो हमारे पास आपका ईमेल पता, आपका संदेश और आपका भेजा हुआ हर अटैचमेंट रहता है।">If you write to us, we hold your email address, your message and anything you attach.</span></li>
+        <li><span data-hi="अगर आप साइन इन करते हैं। ">If you sign in. </span><span data-hi="साइन इन के लिए Google Firebase Authentication इस्तेमाल होता है, वही जो Android ऐप में है। Firebase के पास आपका ईमेल पता और पासवर्ड का हैश रहता है; आपका पासवर्ड हम कभी नहीं देखते। वेबसाइट आपका साइन-इन सत्र आपके ब्राउज़र के लोकल स्टोरेज में साइन आउट करने तक रखती है।">Signing in uses Google Firebase Authentication, the same sign-in the Android app uses. Firebase holds your email address and a password hash; we never see your password. The website keeps your signed-in session in your browser's local storage until you sign out.</span></li>
+        <li><span data-hi="रजिस्ट्रेशन के फ़ॉर्म। ">The registration forms. </span><span data-hi="अगर आप साइन इन हैं, तो आपका रजिस्ट्रेशन हमारे डेटाबेस Google Firebase में आपके खाते से जुड़कर सुरक्षित होता है: आपका नाम, फ़ोन नंबर, ईमेल पता, आपने किसके लिए रजिस्टर किया, और भेजने का समय। इसे सिर्फ़ एक एडमिन पढ़ सकता है। अगर आप साइन इन नहीं हैं, तो फ़ॉर्म आपका ही ईमेल ऐप आपके जवाबों के साथ खोलता है, और जब तक आप उस ऐप में भेजें नहीं दबाते, इस वेबसाइट से किसी सर्वर पर कुछ नहीं जाता।">If you are signed in, your registration is saved in our database, Google Firebase, attached to your account: your name, phone number, email address, what you registered for, and the time you sent it. Only an administrator can read it. If you are not signed in, the form instead opens your own email app with your answers written in, and nothing is sent to a server by this website until you press Send in that app.</span></li>
       </ul>
 
-      <h2>What we collect</h2>
-      <p>Account details you provide (name, email), course progress, and wishlist selections. There is no backend account system yet, so this data is currently stored locally in your browser (local storage) rather than on a server — it is used to run your dashboard on this device.</p>
+      <h2 data-hi="आपके ब्राउज़र में क्या रहता है">What is kept in your browser</h2>
+      <p data-hi="आपका साइन-इन सत्र इस ब्राउज़र के लोकल स्टोरेज में रहता है, ताकि पेज बदलने पर आप साइन इन रहें। इसमें आपका ईमेल पता और Firebase का साइन-इन टोकन रहता है। साइन आउट करने पर यह हट जाता है।">Your signed-in session is kept in this browser's local storage so that you stay signed in as you move between pages. It holds your email address and the sign-in token from Firebase. Signing out removes it.</p>
+      <p data-hi="आपकी भाषा का चुनाव, अंग्रेज़ी या हिंदी, भी वहीं रहता है, ताकि साइट उसी भाषा में खुले जो आपने चुनी थी।">Your language choice, English or Hindi, is kept in the same place, so the site opens in the language you chose.</p>
+      <p data-hi="इस ब्राउज़र का साइट डेटा साफ़ करने पर आप इस ब्राउज़र पर साइन आउट हो जाएँगे और भाषा का चुनाव भूल जाएगा। आपका खाता, आपके रजिस्ट्रेशन और आपके सबमिशन हमारे सर्वर पर बने रहते हैं, और आप किसी भी डिवाइस से फिर साइन इन कर सकते हैं।">Clearing this browser's site data signs you out on this browser and forgets your language choice. Your account, your registrations and your submissions stay on our servers, and you can sign in again from any device.</p>
 
-      <h2>What stays on your phone</h2>
-      <p>What this means in practice:</p>
-      <p>your account, progress, and certificates currently exist only on the device and browser you used to create them. Clearing your browser&#x27;s site data, switching browsers, or switching devices will remove this information, and there is no cloud backup or account recovery yet. We&#x27;ll update this policy — and this notice — once a real backend account system is in place.</p>
+      <h2 data-hi="हम इसका उपयोग कैसे करते हैं">How we use it</h2>
+      <p data-hi="आपको साइन इन कराने, रजिस्ट्रेशन के फ़ॉर्म में आपका नाम और ईमेल पहले से भरने, आपको आपके ही रजिस्ट्रेशन और सबमिशन दिखाने, और आपको जवाब देने के लिए। हम इसका उपयोग विज्ञापन के लिए नहीं करते और आपकी कोई प्रोफ़ाइल नहीं बनाते।">To sign you in, to fill your name and email into the registration forms for you, to show you your own registrations and submissions, and to answer you. We do not use it for advertising, and we do not build a profile of you.</p>
+      <p data-hi="इस वेबसाइट के लिए आपके बारे में कुछ पाने वाली बाहरी सेवाएँ सिर्फ़ GitHub हैं, जो पेज परोसता है, और Google Firebase Authentication, जो साइन इन संभालता है। हम आपका व्यक्तिगत डेटा किसी और के साथ साझा नहीं करते, सिवाय जहाँ कोई कानून, अदालत या वैध सरकारी अनुरोध इसकी माँग करे।">For this website, the only outside services that receive anything about you are GitHub, which serves the pages, and Google Firebase Authentication, which handles signing in. We do not share your personal data with anyone else, except where a law, a court or a lawful government request requires it.</p>
 
-      <h2>How we use it</h2>
-      <p>To run your dashboard, track course completion for certificates, and — once payments are live — to process orders and receipts.</p>
-      <p>For this website, the only outside service that receives anything about you is GitHub, which serves the pages, and Google Firebase Authentication, which handles signing in. We do not share your personal data with anyone else, except where a law, a court or a lawful government request requires it.</p>
-
-      <h2>Why we are allowed to process it</h2>
+      <h2 data-hi="हम इसे संसाधित करने के लिए अधिकृत क्यों हैं">Why we are allowed to process it</h2>
       <ul>
-        <li><strong>Your consent</strong>, for creating an account and for the optional details in your profile. You give it when you register, and you can take it back at any time by asking us to delete your account.</li>
-        <li><strong>Legitimate uses</strong> the DPDP Act allows, such as keeping records we are legally required to keep, and answering a complaint you have made.</li>
+        <li><span data-hi="आपकी सहमति, ">Your consent, </span><span data-hi="खाता बनाने और प्रोफ़ाइल की वैकल्पिक जानकारी के लिए। आप यह सहमति रजिस्टर करते समय देते हैं, और कभी भी खाता मिटवाने के लिए कहकर वापस ले सकते हैं।">for creating an account and for the optional details in your profile. You give it when you register, and you can take it back at any time by asking us to delete your account.</span></li>
+        <li><span data-hi="DPDP अधिनियम की अनुमत वैध उपयोग, ">Legitimate uses </span><span data-hi="जैसे वे रिकॉर्ड रखना जो कानूनी रूप से रखने होते हैं, और आपकी की हुई शिकायत का जवाब देना।">the DPDP Act allows, such as keeping records we are legally required to keep, and answering a complaint you have made.</span></li>
       </ul>
-      <p>We do not use your data for advertising, we do not sell it, and we do not use it to make automated decisions that have a legal effect on you.</p>
+      <p data-hi="हम आपका डेटा विज्ञापन के लिए इस्तेमाल नहीं करते, उसे बेचते नहीं, और उससे ऐसे स्वचालित फ़ैसले नहीं लेते जिनका आप पर कानूनी असर हो।">We do not use your data for advertising, we do not sell it, and we do not use it to make automated decisions that have a legal effect on you.</p>
 
-      <h2>How long we keep it</h2>
+      <h2 data-hi="हम इसे कितने समय रखते हैं">How long we keep it</h2>
       <ul>
-        <li>Account data: while your account exists.</li>
-        <li>Registrations and applications you email us: for as long as needed to answer you and to run the course, workshop or internship you applied for.</li>
-        <li>Settings and other local data on your phone: until you clear the app's data or uninstall the app.</li>
+        <li data-hi="खाते का डेटा: जब तक आपका खाता है।">Account data: while your account exists.</li>
+        <li data-hi="आपके भेजे रजिस्ट्रेशन और आवेदन: जब तक आपको जवाब देने और जिस कोर्स, वर्कशॉप या इंटर्नशिप के लिए आपने आवेदन किया उसे चलाने के लिए ज़रूरी हो।">Registrations and applications you email us: for as long as needed to answer you and to run the course, workshop or internship you applied for.</li>
+        <li data-hi="आपके फ़ोन पर सेटिंग्स और बाकी स्थानीय डेटा: जब तक आप ऐप का डेटा साफ़ नहीं करते या ऐप अनइंस्टॉल नहीं करते।">Settings and other local data on your phone: until you clear the app's data or uninstall the app.</li>
       </ul>
-      <p>When you delete your account, we delete your profile and your learning records. Records we must keep for tax, accounting or legal reasons are kept only for as long as the law requires.</p>
+      <p data-hi="जब आप अपना खाता मिटवाते हैं, तो हम आपकी प्रोफ़ाइल और आपके सीखने के रिकॉर्ड मिटा देते हैं। कर, लेखा या कानूनी कारणों से जो रिकॉर्ड रखने ज़रूरी हैं, वे सिर्फ़ उतने समय रखे जाते हैं जितना कानून कहता है।">When you delete your account, we delete your profile and your learning records. Records we must keep for tax, accounting or legal reasons are kept only for as long as the law requires.</p>
 
-      <h2>Your choices</h2>
-      <p>You can delete your account and all associated data at any time from Dashboard → Settings.</p>
-      <p>To have your website account deleted, write to <a href="mailto:accessibleknowledgehub@gmail.com">accessibleknowledgehub@<wbr>gmail.com</a> from the email address of the account, or ask in the app.</p>
+      <h2 data-hi="आपके विकल्प">Your choices</h2>
+      <p data-hi="आप कभी भी साइन आउट कर सकते हैं, और साइट की भाषा कभी भी बदल सकते हैं। अपना खाता और उससे जुड़ा डेटा मिटवाने के लिए खाते के ईमेल पते से लिखें, या ऐप में कहें।">You can sign out at any time, and switch the site between English and Hindi at any time. To have your account and the data attached to it deleted, write from the email address of the account, or ask in the app.</p>
+      <p><span data-hi="वेबसाइट का खाता मिटवाने के लिए खाते के ईमेल पते से ">To have your website account deleted, write to </span><a href="mailto:accessibleknowledgehub@gmail.com">accessibleknowledgehub@<wbr>gmail.com</a><span data-hi=" पर लिखें, या ऐप में कहें।"> from the email address of the account, or ask in the app.</span></p>
 
-      <h2>Your rights under the DPDP Act</h2>
+      <h2 data-hi="DPDP अधिनियम के तहत आपके अधिकार">Your rights under the DPDP Act</h2>
       <ul>
-        <li><strong>Ask what we hold.</strong> You can ask for a summary of the personal data we hold about you and who we shared it with.</li>
-        <li><strong>Correct it.</strong> If your name, email or other details are wrong, you can fix them, or ask us to.</li>
-        <li><strong>Delete it.</strong> You can ask us to erase your data, subject to records we must keep by law.</li>
-        <li><strong>Withdraw consent.</strong> You can take back the consent you gave, at any time, as easily as you gave it.</li>
-        <li><strong>Nominate someone.</strong> You can name a person who may exercise these rights for you if you die or become unable to act.</li>
-        <li><strong>Complain.</strong> First to us at <a href="mailto:accessibleknowledgehub@gmail.com">accessibleknowledgehub@<wbr>gmail.com</a>, and if you are not satisfied, to the Data Protection Board of India.</li>
+        <li><span data-hi="पूछें कि हमारे पास क्या है। ">Ask what we hold. </span><span data-hi="आप अपने बारे में हमारे पास मौजूद व्यक्तिगत डेटा का सार और वह किसके साथ साझा किया गया, यह माँग सकते हैं।">You can ask for a summary of the personal data we hold about you and who we shared it with.</span></li>
+        <li><span data-hi="उसे ठीक कराएँ। ">Correct it. </span><span data-hi="अगर आपका नाम, ईमेल या बाकी जानकारी गलत है, तो आप उसे खुद ठीक कर सकते हैं, या हमसे करा सकते हैं।">If your name, email or other details are wrong, you can fix them, or ask us to.</span></li>
+        <li><span data-hi="उसे मिटवाएँ। ">Delete it. </span><span data-hi="आप अपना डेटा मिटाने के लिए कह सकते हैं, उन रिकॉर्ड के अधीन जो हमें कानून से रखने होते हैं।">You can ask us to erase your data, subject to records we must keep by law.</span></li>
+        <li><span data-hi="सहमति वापस लें। ">Withdraw consent. </span><span data-hi="आप जो सहमति दी है, उसे कभी भी, उतनी ही आसानी से वापस ले सकते हैं जितनी आसानी से दी थी।">You can take back the consent you gave, at any time, as easily as you gave it.</span></li>
+        <li><span data-hi="किसी को नामित करें। ">Nominate someone. </span><span data-hi="आप किसी व्यक्ति का नाम दे सकते हैं जो आपकी मृत्यु के बाद या आपके कार्य करने में असमर्थ होने पर ये अधिकार आपके लिए इस्तेमाल कर सके।">You can name a person who may exercise these rights for you if you die or become unable to act.</span></li>
+        <li><span data-hi="शिकायत करें। ">Complain. </span><span data-hi="पहले हमसे, ऊपर दिए ईमेल पते पर, और अगर संतोष न हो तो भारत के डेटा प्रोटेक्शन बोर्ड से।">First to us at the address above, and if you are not satisfied, to the Data Protection Board of India.</span></li>
       </ul>
-      <p>We answer a request within 30 days. There is no charge for making one.</p>
+      <p data-hi="हम किसी अनुरोध का जवाब 30 दिन में देते हैं। इसका कोई शुल्क नहीं है।">We answer a request within 30 days. There is no charge for making one.</p>
 
-      <h2>Children's data</h2>
-      <p>The platform is intended for learners aged 18 and over. Because the audience includes students, some users may be under 18. Under the DPDP Act, processing a child's personal data needs verifiable consent from a parent or guardian, and behavioural advertising and tracking directed at children is not permitted.</p>
+      <h2 data-hi="बच्चों का डेटा">Children's data</h2>
+      <p data-hi="यह मंच 18 वर्ष और उससे अधिक उम्र के शिक्षार्थियों के लिए है। चूँकि इसमें विद्यार्थी भी आते हैं, कुछ उपयोगकर्ता 18 से कम हो सकते हैं। DPDP अधिनियम के तहत बच्चे का व्यक्तिगत डेटा संसाधित करने के लिए माता-पिता या अभिभावक की सत्यापन-योग्य सहमति चाहिए, और बच्चों पर लक्षित व्यवहार-आधारित विज्ञापन और ट्रैकिंग की अनुमति नहीं है।">The platform is intended for learners aged 18 and over. Because the audience includes students, some users may be under 18. Under the DPDP Act, processing a child's personal data needs verifiable consent from a parent or guardian, and behavioural advertising and tracking directed at children is not permitted.</p>
       <ul>
-        <li>We do not knowingly create accounts for children without a parent's or guardian's consent.</li>
-        <li>We do not carry advertising or behavioural tracking of any user, child or adult.</li>
-        <li>If a school, college or guardian registers a learner under 18, the guardian is responsible for giving that consent.</li>
-        <li>If we learn that we hold a child's data without the required consent, we delete it.</li>
+        <li data-hi="हम जान-बूझकर माता-पिता या अभिभावक की सहमति के बिना बच्चों के खाते नहीं बनाते।">We do not knowingly create accounts for children without a parent's or guardian's consent.</li>
+        <li data-hi="हम किसी भी उपयोगकर्ता का, बच्चा हो या बड़ा, विज्ञापन या व्यवहार-आधारित ट्रैकिंग नहीं करते।">We do not carry advertising or behavioural tracking of any user, child or adult.</li>
+        <li data-hi="अगर कोई स्कूल, कॉलेज या अभिभावक 18 से कम उम्र के शिक्षार्थी को रजिस्टर करता है, तो वह सहमति देने के लिए अभिभावक ज़िम्मेदार है।">If a school, college or guardian registers a learner under 18, the guardian is responsible for giving that consent.</li>
+        <li data-hi="अगर हमें पता चलता है कि हमारे पास बिना ज़रूरी सहमति के किसी बच्चे का डेटा है, तो हम उसे मिटा देते हैं।">If we learn that we hold a child's data without the required consent, we delete it.</li>
       </ul>
 
-      <h2>Security</h2>
+      <h2 data-hi="सुरक्षा">Security</h2>
       <ul>
-        <li>Sign-in is handled by Google Firebase Authentication; we do not store passwords in readable form.</li>
-        <li>Data in transit uses HTTPS.</li>
-        <li>Access to the app's admin screens is limited to the accounts listed inside the app; it is not decided by an email address alone.</li>
-        <li>No system is perfectly secure. If a breach affects you, we will tell you and the Data Protection Board of India as the DPDP Act and the CERT-In directions require.</li>
+        <li data-hi="साइन इन Google Firebase Authentication संभालता है; हम पासवर्ड पढ़ने लायक रूप में नहीं रखते।">Sign-in is handled by Google Firebase Authentication; we do not store passwords in readable form.</li>
+        <li data-hi="रास्ते में डेटा HTTPS से जाता है।">Data in transit uses HTTPS.</li>
+        <li data-hi="ऐप की एडमिन स्क्रीन तक पहुँच सिर्फ़ उन खातों तक है जो ऐप के अंदर सूचीबद्ध हैं; यह सिर्फ़ ईमेल पते से तय नहीं होती।">Access to the app's admin screens is limited to the accounts listed inside the app; it is not decided by an email address alone.</li>
+        <li data-hi="कोई भी सिस्टम पूरी तरह सुरक्षित नहीं होता। अगर कोई सेंध आपको प्रभावित करती है, तो हम आपको और भारत के डेटा प्रोटेक्शन बोर्ड को बताएँगे, जैसा DPDP अधिनियम और CERT-In के निर्देश माँगते हैं।">No system is perfectly secure. If a breach affects you, we will tell you and the Data Protection Board of India as the DPDP Act and the CERT-In directions require.</li>
       </ul>
 
-      <h2>Grievances</h2>
-      <p>Grievance contact: <a href="mailto:accessibleknowledgehub@gmail.com">accessibleknowledgehub@<wbr>gmail.com</a>. Write with the subject "Grievance". We acknowledge every grievance within 24 hours and resolve it within 15 days, as the Information Technology (Intermediary Guidelines and Digital Media Ethics Code) Rules, 2021 require.</p>
+      <h2 data-hi="शिकायतें">Grievances</h2>
+      <p><span data-hi="शिकायत का पता: ">Grievance contact: </span><a href="mailto:accessibleknowledgehub@gmail.com">accessibleknowledgehub@<wbr>gmail.com</a><span data-hi="। विषय में Grievance लिखें। हम हर शिकायत की पुष्टि 24 घंटे में करते हैं और 15 दिन में हल करते हैं, जैसा सूचना प्रौद्योगिकी (मध्यस्थ दिशानिर्देश और डिजिटल मीडिया आचार संहिता) नियम, 2021 माँगते हैं।">. Write with the subject "Grievance". We acknowledge every grievance within 24 hours and resolve it within 15 days, as the Information Technology (Intermediary Guidelines and Digital Media Ethics Code) Rules, 2021 require.</span></p>
 
-      <h2>Changes to this notice</h2>
-      <p>If this notice changes, the new version appears on this page with a new date. If the change is material, we will announce it in the app.</p>
+      <h2 data-hi="इस सूचना में बदलाव">Changes to this notice</h2>
+      <p data-hi="अगर यह सूचना बदलती है, तो नया संस्करण नई तारीख के साथ इसी पेज पर आएगा। अगर बदलाव महत्वपूर्ण है, तो हम उसकी सूचना ऐप में देंगे।">If this notice changes, the new version appears on this page with a new date. If the change is material, we will announce it in the app.</p>
   </div>
 </main>
 <footer class="site-footer">

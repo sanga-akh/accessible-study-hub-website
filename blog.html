@@ -3,8 +3,8 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title data-hi="">Blog - Accessible Study Hub</title>
-<meta name="description" content="Articles from Accessible Study Hub on screen readers, study habits, returning to work and choosing a phone for screen-reader work." data-hi="">
+<title data-hi="ब्लॉग - Accessible Study Hub">Blog - Accessible Study Hub</title>
+<meta name="description" content="Articles from Accessible Study Hub on screen readers, study habits, returning to work and choosing a phone for screen-reader work." data-hi="Accessible Study Hub के लेख: स्क्रीन रीडर, पढ़ाई की आदतें, काम पर लौटना, और स्क्रीन रीडर के काम के लिए फ़ोन चुनना।">
 <link rel="stylesheet" href="styles.css">
 <link rel="icon" href="favicon.svg" type="image/svg+xml">
 </head>
@@ -21,7 +21,13 @@
         <li><button type="button" id="account-bar-create" class="link-button" data-hi="नया खाता बनाएँ">Create an account</button></li>
       </ul>
     </div>
-
+    <div class="lang-switch" role="group" aria-label="Language" data-aria-hi="भाषा">
+      <span class="lang-label" data-hi="भाषा">Language</span>
+      <ul role="list">
+        <li><button type="button" class="lang-option" data-lang="en" lang="en" aria-pressed="true" data-hi="English">English</button></li>
+        <li><button type="button" class="lang-option" data-lang="hi" lang="hi" aria-pressed="false" data-hi="हिंदी">हिंदी</button></li>
+      </ul>
+    </div>
     </div>
     <nav aria-label="Main" data-aria-hi="मुख्य मेन्यू">
       <button type="button" id="menu-toggle" class="menu-toggle" aria-expanded="true" aria-controls="main-menu" data-hi="मेन्यू">Menu</button>
@@ -113,86 +119,86 @@
     </section>
   </div>
 </header>
-
+<p id="lang-status" class="visually-hidden" role="status"></p>
 <main id="main">
   <div class="wrap">
             <div class="page-header">
-<h1>Blog</h1>
-      <p class="lead">Articles on screen readers, study habits, work and the everyday practicalities of learning with your ears.</p>
+<h1 data-hi="ब्लॉग">Blog</h1>
+      <p class="lead" data-hi="स्क्रीन रीडर, पढ़ाई की आदतें, काम और कानों से सीखने की रोज़मर्रा की बातों पर लेख।">Articles on screen readers, study habits, work and the everyday practicalities of learning with your ears.</p>
             </div>
-<p>Every article is real text with real headings, so you can read it with your screen reader by heading and by paragraph. No article is a picture of text.</p>
+<p data-hi="हर लेख असली टेक्स्ट है, असली शीर्षकों के साथ, इसलिए आप उसे अपने स्क्रीन रीडर से शीर्षक और पैराग्राफ के हिसाब से पढ़ सकते हैं। कोई भी लेख टेक्स्ट की तस्वीर नहीं है।">Every article is real text with real headings, so you can read it with your screen reader by heading and by paragraph. No article is a picture of text.</p>
 
-      <h2>All articles</h2>
+      <h2 data-hi="सभी लेख">All articles</h2>
       <ul role="list">
-          <li><a href="#screen-reader-testing-vs-automated-scanners">What screen-reader testing actually catches that automated scanners miss</a> <span class="article-meta">(1 July 2026)</span></li>
-          <li><a href="#five-excel-habits-for-everyone">Five Excel habits that make spreadsheets easier for everyone to navigate</a> <span class="article-meta">(1 July 2026)</span></li>
-          <li><a href="#returning-to-work-90-day-plan">Returning to work after a career break: a realistic 90-day plan</a> <span class="article-meta">(1 June 2026)</span></li>
-          <li><a href="#reading-a-government-form-with-talkback">Reading a government form with TalkBack: what works, and what to ask for</a> <span class="article-meta">(13 December 2026)</span></li>
-          <li><a href="#choosing-a-phone-for-screen-reader-work">Choosing a phone for screen-reader work: what to check before you buy</a> <span class="article-meta">(13 December 2026)</span></li>
+          <li><a href="#screen-reader-testing-vs-automated-scanners" data-hi="स्क्रीन रीडर से जाँच और ऑटोमेटेड स्कैनर: स्कैनर क्या नहीं देख पाते">What screen-reader testing actually catches that automated scanners miss</a> <span class="article-meta" data-hi="(1 जुलाई 2026)">(1 July 2026)</span></li>
+          <li><a href="#five-excel-habits-for-everyone" data-hi="पाँच Excel आदतें जो स्प्रेडशीट को सबके लिए आसान बनाती हैं">Five Excel habits that make spreadsheets easier for everyone to navigate</a> <span class="article-meta" data-hi="(1 जुलाई 2026)">(1 July 2026)</span></li>
+          <li><a href="#returning-to-work-90-day-plan" data-hi="करियर ब्रेक के बाद काम पर लौटना: 90 दिन की असली योजना">Returning to work after a career break: a realistic 90-day plan</a> <span class="article-meta" data-hi="(1 जून 2026)">(1 June 2026)</span></li>
+          <li><a href="#reading-a-government-form-with-talkback" data-hi="TalkBack से सरकारी फ़ॉर्म पढ़ना: क्या काम करता है, और क्या माँगें">Reading a government form with TalkBack: what works, and what to ask for</a> <span class="article-meta" data-hi="(13 दिसंबर 2026)">(13 December 2026)</span></li>
+          <li><a href="#choosing-a-phone-for-screen-reader-work" data-hi="स्क्रीन रीडर के काम के लिए फ़ोन चुनना: खरीदने से पहले क्या देखें">Choosing a phone for screen-reader work: what to check before you buy</a> <span class="article-meta" data-hi="(13 दिसंबर 2026)">(13 December 2026)</span></li>
       </ul>
 
 <article class="article" id="screen-reader-testing-vs-automated-scanners">
-  <h2>What screen-reader testing actually catches that automated scanners miss</h2>
-  <p class="article-meta"><time datetime="2026-07-01">1 July 2026</time>, 6 minute read</p>
-  <p>Automated accessibility scanners are a good first pass — they catch missing alt text, low colour contrast, and unlabeled form fields in seconds. But they can only check what&#x27;s checkable by machine, and a page can pass every automated rule while still being unusable with a screen reader.</p>
-  <h3>What a scanner cannot check</h3>
-  <p>The gaps show up in things a scanner has no way to judge: does the reading order actually match the visual order, or does a screen reader jump from the footer to the middle of an article? Does a &quot;Submit&quot; button announce what it submits, or just say &quot;button&quot;? Does a live region actually get announced when new content loads, or does it silently update while the user hears nothing?</p>
-  <h3>How we test</h3>
-  <p>At Accessible Study Hub we test every course page and tool with NVDA and JAWS on desktop and TalkBack or VoiceOver on mobile, navigating the way a real learner would — by heading, by landmark, by tab order — not just clicking through visually first. That&#x27;s the only way we catch a menu that&#x27;s keyboard-reachable but never gets focus styling, or a modal that opens without moving focus into it.</p>
-  <h3>Scanners are still worth running</h3>
-  <p>None of this replaces automated scanning — it&#x27;s the first, fast filter. But if your accessibility testing stops there, you&#x27;re only checking the parts a machine can see, not the parts a real screen-reader user actually experiences.</p>
+  <h2 data-hi="स्क्रीन रीडर से जाँच और ऑटोमेटेड स्कैनर: स्कैनर क्या नहीं देख पाते">What screen-reader testing actually catches that automated scanners miss</h2>
+  <p class="article-meta" data-hi="1 जुलाई 2026, 6 मिनट का पढ़ना"><time datetime="2026-07-01">1 July 2026</time>, 6 minute read</p>
+  <p data-hi="ऑटोमेटिक सुगम्यता स्कैनर पहली अच्छी छँटाई हैं — वे कुछ सेकंड में मिसिंग alt टेक्स्ट, कम कंट्रास्ट और बिना लेबल वाले फ़ॉर्म खाने पकड़ लेते हैं। पर वे सिर्फ़ वही जाँच सकते हैं जो मशीन जाँच सके, और कोई पेज हर ऑटोमेटिक नियम पास करके भी स्क्रीन रीडर से बेकार हो सकता है।">Automated accessibility scanners are a good first pass — they catch missing alt text, low colour contrast, and unlabeled form fields in seconds. But they can only check what&#x27;s checkable by machine, and a page can pass every automated rule while still being unusable with a screen reader.</p>
+  <h3 data-hi="स्कैनर क्या नहीं जाँच सकता">What a scanner cannot check</h3>
+  <p data-hi="कमियाँ वहाँ दिखती हैं जहाँ स्कैनर के पास जज करने का कोई तरीका नहीं: क्या पढ़ने का क्रम वाकई दिखने के क्रम से मिलता है, या स्क्रीन रीडर फ़ुटर से सीधे लेख के बीच कूद जाता है? कोई सबमिट बटन बताता है कि वह क्या सबमिट कर रहा है, या सिर्फ़ बटन कहता है? नई सामग्री आने पर लाइव क्षेत्र की घोषणा होती है, या चुपचाप बदल जाता है और उपयोगकर्ता को कुछ सुनाई नहीं देता?">The gaps show up in things a scanner has no way to judge: does the reading order actually match the visual order, or does a screen reader jump from the footer to the middle of an article? Does a &quot;Submit&quot; button announce what it submits, or just say &quot;button&quot;? Does a live region actually get announced when new content loads, or does it silently update while the user hears nothing?</p>
+  <h3 data-hi="हम जाँच कैसे करते हैं">How we test</h3>
+  <p data-hi="Accessible Study Hub में हम हर कोर्स पेज और टूल को कंप्यूटर पर NVDA और JAWS से, और मोबाइल पर TalkBack या VoiceOver से जाँचते हैं, उसी तरह चलकर जैसे कोई असली शिक्षार्थी चलता है — शीर्षक से, लैंडमार्क से, टैब क्रम से — पहले देखकर क्लिक करके नहीं। यही एक तरीका है जिससे वह मेन्यू पकड़ में आता है जो कीबोर्ड से पहुँचता है पर कभी फ़ोकस नहीं दिखाता, या वह मॉडल जो खुलता है पर फ़ोकस अपने अंदर नहीं ले जाता।">At Accessible Study Hub we test every course page and tool with NVDA and JAWS on desktop and TalkBack or VoiceOver on mobile, navigating the way a real learner would — by heading, by landmark, by tab order — not just clicking through visually first. That&#x27;s the only way we catch a menu that&#x27;s keyboard-reachable but never gets focus styling, or a modal that opens without moving focus into it.</p>
+  <h3 data-hi="स्कैनर चलाना फिर भी ज़रूरी है">Scanners are still worth running</h3>
+  <p data-hi="यह सब ऑटोमेटिक स्कैनिंग की जगह नहीं लेता — वह पहली, तेज़ छँटाई है। पर अगर आपकी सुगम्यता जाँच वहीं रुक जाती है, तो आप सिर्फ़ वे हिस्से देख रहे हैं जो मशीन देख सकती है, वे नहीं जो असली स्क्रीन रीडर उपयोगकर्ता भुगतता है।">None of this replaces automated scanning — it&#x27;s the first, fast filter. But if your accessibility testing stops there, you&#x27;re only checking the parts a machine can see, not the parts a real screen-reader user actually experiences.</p>
 </article>
 <article class="article" id="five-excel-habits-for-everyone">
-  <h2>Five Excel habits that make spreadsheets easier for everyone to navigate</h2>
-  <p class="article-meta"><time datetime="2026-07-01">1 July 2026</time>, 4 minute read</p>
-  <p>A spreadsheet can look perfectly organized and still be nearly unreadable with a screen reader. A few small habits, built early, make a huge difference for every screen-reader user who opens the file later — and they make the sheet easier for everyone else too.</p>
-  <h3>Five habits worth building early</h3>
+  <h2 data-hi="पाँच Excel आदतें जो स्प्रेडशीट को सबके लिए आसान बनाती हैं">Five Excel habits that make spreadsheets easier for everyone to navigate</h2>
+  <p class="article-meta" data-hi="1 जुलाई 2026, 4 मिनट का पढ़ना"><time datetime="2026-07-01">1 July 2026</time>, 4 minute read</p>
+  <p data-hi="स्प्रेडशीट देखने में बिल्कुल साफ़ लग सकती है और स्क्रीन रीडर से लगभग अपठनीय हो सकती है। शुरू में बनाई कुछ छोटी आदतें हर उस स्क्रीन रीडर उपयोगकर्ता के लिए बड़ा फ़र्क लाती हैं जो बाद में फ़ाइल खोलता है — और बाकी सबके लिए भी शीट आसान कर देती हैं।">A spreadsheet can look perfectly organized and still be nearly unreadable with a screen reader. A few small habits, built early, make a huge difference for every screen-reader user who opens the file later — and they make the sheet easier for everyone else too.</p>
+  <h3 data-hi="पाँच आदतें जो शुरू में बना लेना ठीक है">Five habits worth building early</h3>
   <ol>
-    <li>Name your ranges and tables instead of relying on cell references alone — &quot;Q1_Sales&quot; reads far better out loud than &quot;B2:F14&quot;.</li>
-    <li>Use real header rows (mark the header row using Excel&#x27;s Table feature) so a screen reader announces the correct column header alongside every cell, instead of forcing the user to count columns from the edge.</li>
-    <li>Avoid merged cells wherever possible — they&#x27;re one of the most common sources of confusing, skipped, or misread data when navigating cell by cell.</li>
-    <li>Give charts a real title and a short alt-text description of the trend, not just &quot;Chart 1&quot; — a screen reader can&#x27;t see the shape of the line.</li>
-    <li>Use Excel&#x27;s built-in Accessibility Checker (Review tab) before sharing any file — it catches most of the above automatically and takes under a minute.</li>
+    <li data-hi="अपनी रेंज और टेबल के नाम रखें, सिर्फ़ सेल संदर्भ पर निर्भर न रहें — Q1_Sales बोलकर B2:F14 से कहीं बेहतर पढ़ा जाता है।">Name your ranges and tables instead of relying on cell references alone — &quot;Q1_Sales&quot; reads far better out loud than &quot;B2:F14&quot;.</li>
+    <li data-hi="असली हेडर पंक्ति इस्तेमाल करें (Excel की Table सुविधा से हेडर पंक्ति चिह्नित करें), ताकि स्क्रीन रीडर हर सेल के साथ सही कॉलम हेडर बोले, और उपयोगकर्ता को किनारे से कॉलम गिनने पर मजबूर न करे।">Use real header rows (mark the header row using Excel&#x27;s Table feature) so a screen reader announces the correct column header alongside every cell, instead of forcing the user to count columns from the edge.</li>
+    <li data-hi="जहाँ हो सके मर्ज किए सेल से बचें — सेल-दर-सेल चलते समय उलझने, छूटने या गलत पढ़े जाने वाले डेटा की सबसे आम वजह यही है।">Avoid merged cells wherever possible — they&#x27;re one of the most common sources of confusing, skipped, or misread data when navigating cell by cell.</li>
+    <li data-hi="चार्ट को असली शीर्षक और रुझान का छोटा alt विवरण दें, सिर्फ़ Chart 1 नहीं — स्क्रीन रीडर लाइन का आकार नहीं देख सकता।">Give charts a real title and a short alt-text description of the trend, not just &quot;Chart 1&quot; — a screen reader can&#x27;t see the shape of the line.</li>
+    <li data-hi="कोई भी फ़ाइल साझा करने से पहले Excel का अंदरूनी Accessibility Checker (Review टैब) चलाएँ — यह ऊपर की ज़्यादातर बातें अपने आप पकड़ लेता है और एक मिनट से कम लेता है।">Use Excel&#x27;s built-in Accessibility Checker (Review tab) before sharing any file — it catches most of the above automatically and takes under a minute.</li>
   </ol>
-  <h3>It costs nothing extra</h3>
-  <p>None of these habits slow down building the sheet — they just mean thinking about the data&#x27;s structure instead of only its appearance, and that habit pays off for every person who opens it after you, sighted or not.</p>
+  <h3 data-hi="इसमें कोई अतिरिक्त मेहनत नहीं लगती">It costs nothing extra</h3>
+  <p data-hi="इनमें से कोई आदत शीट बनाने को धीमा नहीं करती — बस डेटा के ढाँचे के बारे में सोचना पड़ता है, सिर्फ़ उसके दिखने के बारे में नहीं, और यह आदत आपके बाद फ़ाइल खोलने वाले हर व्यक्ति के काम आती है, चाहे वह देखता हो या नहीं।">None of these habits slow down building the sheet — they just mean thinking about the data&#x27;s structure instead of only its appearance, and that habit pays off for every person who opens it after you, sighted or not.</p>
 </article>
 <article class="article" id="returning-to-work-90-day-plan">
-  <h2>Returning to work after a career break: a realistic 90-day plan</h2>
-  <p class="article-meta"><time datetime="2026-06-01">1 June 2026</time>, 7 minute read</p>
-  <p>Coming back to work after a break — for caregiving, health, or any other reason — can feel like starting over, especially when tools and expectations have moved on without you. A realistic plan, taken 30 days at a time, makes it far more manageable than trying to catch up on everything at once.</p>
-  <h3>Days 1 to 30: refresh, do not panic</h3>
-  <p>Days 1-30: refresh, don&#x27;t panic. Revisit the core tools of your field at a comfortable pace — for many of our learners this means brushing up on screen-reader-friendly workflows in Excel, Word, or email, and getting comfortable again with keyboard shortcuts you may not have used in a while. This is also the right time to update your resume honestly, without over-explaining the gap.</p>
-  <h3>Days 31 to 60: rebuild visibility</h3>
-  <p>Days 31-60: rebuild visibility. Start reaching out — former colleagues, alumni networks, disability-focused professional groups — and apply steadily rather than in one big batch. Treat interviews as a two-way conversation: it&#x27;s reasonable to ask about accessibility accommodations and remote or flexible options directly, early, rather than discovering the answer after accepting an offer.</p>
-  <h3>Days 61 to 90: focus and follow through</h3>
-  <p>Days 61-90: focus and follow through. Narrow toward roles that are a genuine fit rather than applying everywhere, and give yourself permission to negotiate — for accommodations, for a flexible start date, for a slightly different scope while you rebuild momentum. A career break is a gap in employment, not a gap in ability, and a good employer will treat it that way.</p>
-  <h3>There is no fixed timeline</h3>
-  <p>There&#x27;s no fixed timeline that works for everyone, and 90 days can stretch longer depending on your field and circumstances — the point of breaking it into phases isn&#x27;t the deadline, it&#x27;s having a plan that turns &quot;I don&#x27;t know where to start&quot; into a concrete next step each week.</p>
+  <h2 data-hi="करियर ब्रेक के बाद काम पर लौटना: 90 दिन की असली योजना">Returning to work after a career break: a realistic 90-day plan</h2>
+  <p class="article-meta" data-hi="1 जून 2026, 7 मिनट का पढ़ना"><time datetime="2026-06-01">1 June 2026</time>, 7 minute read</p>
+  <p data-hi="देखभाल, स्वास्थ्य या किसी भी कारण से ब्रेक के बाद काम पर लौटना शुरू से शुरू करने जैसा लग सकता है, खासकर तब जब टूल और अपेक्षाएँ आपके बिना आगे बढ़ चुकी हों। 30-30 दिन में बँटी असली योजना सब कुछ एक साथ पकड़ने की कोशिश से कहीं आसान होती है।">Coming back to work after a break — for caregiving, health, or any other reason — can feel like starting over, especially when tools and expectations have moved on without you. A realistic plan, taken 30 days at a time, makes it far more manageable than trying to catch up on everything at once.</p>
+  <h3 data-hi="दिन 1 से 30: ताज़ा करें, घबराएँ नहीं">Days 1 to 30: refresh, do not panic</h3>
+  <p data-hi="दिन 1-30: ताज़ा करें, घबराएँ नहीं। अपने क्षेत्र के मुख्य टूल आराम से दोहराएँ — हमारे कई शिक्षार्थियों के लिए इसका मतलब है Excel, Word या ईमेल में स्क्रीन रीडर के साथ चलने वाले तरीके ताज़ा करना, और उन कीबोर्ड शॉर्टकट से फिर अभ्यस्त होना जो कुछ समय से इस्तेमाल नहीं किए। यही समय है अपना रिज़्यूमे ईमानदारी से अपडेट करने का, ब्रेक को ज़्यादा समझाए बिना।">Days 1-30: refresh, don&#x27;t panic. Revisit the core tools of your field at a comfortable pace — for many of our learners this means brushing up on screen-reader-friendly workflows in Excel, Word, or email, and getting comfortable again with keyboard shortcuts you may not have used in a while. This is also the right time to update your resume honestly, without over-explaining the gap.</p>
+  <h3 data-hi="दिन 31 से 60: फिर से दिखना शुरू करें">Days 31 to 60: rebuild visibility</h3>
+  <p data-hi="दिन 31-60: फिर से दिखना शुरू करें। लोगों तक पहुँचें — पुराने सहकर्मी, पूर्व छात्र समूह, विकलांगता पर काम करने वाले पेशेवर समूह — और एक साथ ढेर सारे आवेदन नहीं, लगातार आवेदन करें। इंटरव्यू को दोतरफ़ा बातचीत मानें: सुगम्यता के इंतज़ाम और दूर से या लचीले काम के विकल्प के बारे में सीधे और शुरू में पूछना जायज़ है, न कि ऑफ़र स्वीकार करने के बाद पता चले।">Days 31-60: rebuild visibility. Start reaching out — former colleagues, alumni networks, disability-focused professional groups — and apply steadily rather than in one big batch. Treat interviews as a two-way conversation: it&#x27;s reasonable to ask about accessibility accommodations and remote or flexible options directly, early, rather than discovering the answer after accepting an offer.</p>
+  <h3 data-hi="दिन 61 से 90: ध्यान और पूरा करना">Days 61 to 90: focus and follow through</h3>
+  <p data-hi="दिन 61-90: ध्यान और पूरा करना। हर जगह आवेदन करने के बजाय उन भूमिकाओं पर ध्यान दें जो सचमुच फ़िट हैं, और खुद को बातचीत की अनुमति दें — इंतज़ाम के लिए, लचीली शुरुआत की तारीख के लिए, गति फिर बनाते समय थोड़े अलग दायरे के लिए। करियर ब्रेक काम में रुकावट है, काबिलियत में नहीं, और एक अच्छा नियोक्ता इसे वैसे ही देखेगा।">Days 61-90: focus and follow through. Narrow toward roles that are a genuine fit rather than applying everywhere, and give yourself permission to negotiate — for accommodations, for a flexible start date, for a slightly different scope while you rebuild momentum. A career break is a gap in employment, not a gap in ability, and a good employer will treat it that way.</p>
+  <h3 data-hi="कोई तय समय-सीमा नहीं है">There is no fixed timeline</h3>
+  <p data-hi="ऐसी कोई तय समय-सीमा नहीं है जो सबके लिए चले, और आपके क्षेत्र और हालात के हिसाब से 90 दिन लंबे भी हो सकते हैं — चरणों में बाँटने का मतलब आख़िरी तारीख नहीं, बल्कि एक योजना है जो मुझे पता नहीं कहाँ से शुरू करूँ को हर हफ़्ते एक ठोस अगले कदम में बदल देती है।">There&#x27;s no fixed timeline that works for everyone, and 90 days can stretch longer depending on your field and circumstances — the point of breaking it into phases isn&#x27;t the deadline, it&#x27;s having a plan that turns &quot;I don&#x27;t know where to start&quot; into a concrete next step each week.</p>
 </article>
 <article class="article" id="reading-a-government-form-with-talkback">
-  <h2>Reading a government form with TalkBack: what works, and what to ask for</h2>
-  <p class="article-meta"><time datetime="2026-12-13">13 December 2026</time>, 6 minute read</p>
-  <p>Most government forms in India are a PDF, a scanned page, or a web form built without labels. With a screen reader you can still get through them, but the order you do things in matters more than the phone you use.</p>
-  <h3>Find out whether the PDF has a text layer</h3>
-  <p>First find out whether the PDF has a real text layer. If TalkBack reads the fields as text and you can move line by line, the file is readable. If it announces &quot;image&quot; for the whole page, it is a scan, and the text has to be recognised before you can read it. The Document Reader in the Accessible Study Hub app does that on the phone itself, with nothing uploaded.</p>
-  <h3>Photographing a scanned form</h3>
-  <p>For a scanned form, photograph the page flat, in good light, with the whole page inside the frame. Then read the recognised text before you fill anything in. On a two-column form the order often comes out as label, label, label, value, value, value, and you need to know that before you start, or you will fill the wrong box.</p>
-  <h3>When the form is a web page</h3>
-  <p>When the form is a web page, the labels decide whether it works at all. A field announced as &quot;edit box&quot; with no name is a field you cannot fill with confidence. Ask the office for a plain list of what the form needs, write the answers in a notes app first, then type them in one pass. If a CAPTCHA blocks you, ask for the counter or phone route rather than fighting it: it is a reasonable request and it is the one that gets an answer.</p>
+  <h2 data-hi="TalkBack से सरकारी फ़ॉर्म पढ़ना: क्या काम करता है, और क्या माँगें">Reading a government form with TalkBack: what works, and what to ask for</h2>
+  <p class="article-meta" data-hi="13 दिसंबर 2026, 6 मिनट का पढ़ना"><time datetime="2026-12-13">13 December 2026</time>, 6 minute read</p>
+  <p data-hi="भारत में ज़्यादातर सरकारी फ़ॉर्म PDF, स्कैन किया पेज, या बिना लेबल का वेब फ़ॉर्म होते हैं। स्क्रीन रीडर से आप इन्हें पूरा कर सकते हैं, पर काम करने का क्रम आपके फ़ोन से ज़्यादा मायने रखता है।">Most government forms in India are a PDF, a scanned page, or a web form built without labels. With a screen reader you can still get through them, but the order you do things in matters more than the phone you use.</p>
+  <h3 data-hi="पहले देखें कि PDF में टेक्स्ट की परत है या नहीं">Find out whether the PDF has a text layer</h3>
+  <p data-hi="पहले देखें कि PDF में सचमुच टेक्स्ट की परत है या नहीं। अगर TalkBack खानों को टेक्स्ट की तरह पढ़ता है और आप लाइन-दर-लाइन चल सकते हैं, तो फ़ाइल पढ़ी जा सकती है। अगर वह पूरे पेज के लिए image बोलता है, तो यह स्कैन है, और पढ़ने से पहले टेक्स्ट को पहचानना पड़ेगा। Accessible Study Hub ऐप का Document Reader यह काम फ़ोन पर ही करता है, कुछ भी अपलोड किए बिना।">First find out whether the PDF has a real text layer. If TalkBack reads the fields as text and you can move line by line, the file is readable. If it announces &quot;image&quot; for the whole page, it is a scan, and the text has to be recognised before you can read it. The Document Reader in the Accessible Study Hub app does that on the phone itself, with nothing uploaded.</p>
+  <h3 data-hi="स्कैन किए फ़ॉर्म की फ़ोटो लेना">Photographing a scanned form</h3>
+  <p data-hi="स्कैन किए फ़ॉर्म के लिए पेज की सीधी, अच्छी रोशनी में, पूरा पेज फ़्रेम में रखकर फ़ोटो लें। फिर कुछ भरने से पहले पहचाना गया टेक्स्ट पढ़ लें। दो-कॉलम वाले फ़ॉर्म में क्रम अक्सर लेबल, लेबल, लेबल, फिर मान, मान, मान आता है, और यह शुरू में जानना ज़रूरी है, वरना आप गलत खाना भर देंगे।">For a scanned form, photograph the page flat, in good light, with the whole page inside the frame. Then read the recognised text before you fill anything in. On a two-column form the order often comes out as label, label, label, value, value, value, and you need to know that before you start, or you will fill the wrong box.</p>
+  <h3 data-hi="जब फ़ॉर्म वेब पेज हो">When the form is a web page</h3>
+  <p data-hi="जब फ़ॉर्म वेब पेज हो, तो लेबल तय करते हैं कि वह चलेगा या नहीं। बिना नाम वाला edit box वह खाना है जिसे भरोसे से नहीं भरा जा सकता। दफ़्तर से फ़ॉर्म की ज़रूरतों की सादी सूची माँगें, जवाब पहले नोट्स ऐप में लिखें, फिर एक बार में भरें। अगर CAPTCHA रोके, तो उससे लड़ने के बजाय काउंटर या फ़ोन का रास्ता माँगें: यह जायज़ अनुरोध है और इसी का जवाब मिलता है।">When the form is a web page, the labels decide whether it works at all. A field announced as &quot;edit box&quot; with no name is a field you cannot fill with confidence. Ask the office for a plain list of what the form needs, write the answers in a notes app first, then type them in one pass. If a CAPTCHA blocks you, ask for the counter or phone route rather than fighting it: it is a reasonable request and it is the one that gets an answer.</p>
 </article>
 <article class="article" id="choosing-a-phone-for-screen-reader-work">
-  <h2>Choosing a phone for screen-reader work: what to check before you buy</h2>
-  <p class="article-meta"><time datetime="2026-12-13">13 December 2026</time>, 5 minute read</p>
-  <p>Almost any Android phone will run TalkBack. What separates a phone you can live with from one you cannot is rarely the processor. It is the keyboard, the speaker, the battery, and whether the buttons can be found by touch.</p>
-  <h3>Check the keyboard first</h3>
-  <p>Check the keyboard first. A physical keyboard, even a small Bluetooth one, turns a phone into something you can type a long form on. If you will be typing answers for hours, pair one in the shop before you pay, not after.</p>
-  <h3>Then the speaker</h3>
-  <p>Then the speaker. A screen reader is read aloud, in a bank queue, on a bus, in a government office. Take the phone somewhere noisy and listen at full volume. A phone that is loud but muddy is worse than one that is slightly quieter and clear.</p>
-  <h3>Battery matters more than it sounds</h3>
-  <p>Battery matters more than it sounds, because TalkBack, text recognition and a torch for photographing forms all draw power. A phone that lasts a working day with those three running is the real minimum, and a small power bank is worth more than a heavier phone.</p>
-  <h3>Ask before you buy</h3>
-  <p>Last, ask two questions the shop may not like: can this phone drive a braille display over Bluetooth, and will you let me use it with TalkBack on for ten minutes before I buy? If the second answer is no, buy somewhere that says yes.</p>
+  <h2 data-hi="स्क्रीन रीडर के काम के लिए फ़ोन चुनना: खरीदने से पहले क्या देखें">Choosing a phone for screen-reader work: what to check before you buy</h2>
+  <p class="article-meta" data-hi="13 दिसंबर 2026, 5 मिनट का पढ़ना"><time datetime="2026-12-13">13 December 2026</time>, 5 minute read</p>
+  <p data-hi="लगभग हर Android फ़ोन TalkBack चला लेगा। जो फ़ोन आपके साथ चल सकता है और जो नहीं, उसमें फ़र्क प्रोसेसर का कम ही होता है। फ़र्क कीबोर्ड, स्पीकर, बैटरी और यह कि बटन छूकर मिल सकते हैं या नहीं, का होता है।">Almost any Android phone will run TalkBack. What separates a phone you can live with from one you cannot is rarely the processor. It is the keyboard, the speaker, the battery, and whether the buttons can be found by touch.</p>
+  <h3 data-hi="पहले कीबोर्ड देखें">Check the keyboard first</h3>
+  <p data-hi="पहले कीबोर्ड देखें। भौतिक कीबोर्ड, छोटा Bluetooth वाला भी, फ़ोन को ऐसा बना देता है जिस पर लंबा फ़ॉर्म टाइप हो सके। अगर आप घंटों जवाब टाइप करेंगे, तो दुकान में भुगतान से पहले जोड़कर देखें, बाद में नहीं।">Check the keyboard first. A physical keyboard, even a small Bluetooth one, turns a phone into something you can type a long form on. If you will be typing answers for hours, pair one in the shop before you pay, not after.</p>
+  <h3 data-hi="फिर स्पीकर">Then the speaker</h3>
+  <p data-hi="फिर स्पीकर। स्क्रीन रीडर बैंक की कतार में, बस में, सरकारी दफ़्तर में बोलकर पढ़ा जाता है। फ़ोन को शोर वाली जगह ले जाकर पूरी आवाज़ पर सुनें। जो फ़ोन तेज़ पर धुँधला है, वह उससे बुरा है जो थोड़ा धीमा पर साफ़ है।">Then the speaker. A screen reader is read aloud, in a bank queue, on a bus, in a government office. Take the phone somewhere noisy and listen at full volume. A phone that is loud but muddy is worse than one that is slightly quieter and clear.</p>
+  <h3 data-hi="बैटरी सुनने से ज़्यादा मायने रखती है">Battery matters more than it sounds</h3>
+  <p data-hi="बैटरी सुनने से ज़्यादा मायने रखती है, क्योंकि TalkBack, टेक्स्ट पहचान और फ़ॉर्म की फ़ोटो के लिए टॉर्च, तीनों बिजली लेते हैं। जो फ़ोन ये तीनों चलाते हुए एक कामकाजी दिन निकाल दे, वही असली कम से कम है, और छोटा पावर बैंक भारी फ़ोन से ज़्यादा काम का है।">Battery matters more than it sounds, because TalkBack, text recognition and a torch for photographing forms all draw power. A phone that lasts a working day with those three running is the real minimum, and a small power bank is worth more than a heavier phone.</p>
+  <h3 data-hi="खरीदने से पहले पूछें">Ask before you buy</h3>
+  <p data-hi="आख़िर में दुकान से दो सवाल पूछें जो उसे पसंद न आएँ: क्या यह फ़ोन Bluetooth से ब्रेल डिस्प्ले चला सकता है, और क्या मैं खरीदने से पहले दस मिनट TalkBack चालू करके इसे इस्तेमाल कर सकता हूँ? अगर दूसरे का जवाब ना हो, तो वहाँ से खरीदें जो हाँ कहे।">Last, ask two questions the shop may not like: can this phone drive a braille display over Bluetooth, and will you let me use it with TalkBack on for ten minutes before I buy? If the second answer is no, buy somewhere that says yes.</p>
 </article>
 
   </div>
