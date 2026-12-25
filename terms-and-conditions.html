@@ -23,8 +23,10 @@
     </div>
 
     </div>
-    <nav aria-label="Main">
-      <ul class="nav-list" role="list">
+    <nav aria-label="Main" data-aria-hi="मुख्य मेन्यू">
+      <button type="button" id="menu-toggle" class="menu-toggle" aria-expanded="true" aria-controls="main-menu" data-hi="मेन्यू">Menu</button>
+      <div id="main-menu" class="menu-panel">
+          <ul class="nav-list" role="list">
         <li><a href="index.html" data-hi="होम">Home</a></li>
         <li><a href="about-us.html" data-hi="हमारे बारे में">About us</a></li>
         <li><a href="courses.html" data-hi="कोर्स">Courses</a></li>
@@ -32,10 +34,13 @@
         <li><a href="download-the-app.html" data-hi="ऐप डाउनलोड करें">Download the app</a></li>
         <li><a href="blog.html" data-hi="ब्लॉग">Blog</a></li>
         <li><a href="contact-us.html" data-hi="संपर्क करें">Contact us</a></li>
+          </ul>
+          <ul class="nav-list nav-legal" role="list">
         <li><a href="accessibility-statement.html" data-hi="एक्सेसिबिलिटी विवरण">Accessibility Statement</a></li>
         <li><a href="privacy-policy.html" data-hi="गोपनीयता नीति">Privacy Policy</a></li>
         <li><a href="terms-and-conditions.html" aria-current="page" data-hi="नियम और शर्तें">Terms and Conditions</a></li>
-      </ul>
+          </ul>
+      </div>
     </nav>
     <section id="account-app" class="account-panel" aria-labelledby="account-panel-title" hidden>
       <h2 id="account-panel-title">Your account</h2>
@@ -182,25 +187,12 @@
         <p class="footer-title">Accessible Study Hub</p>
         <p><span data-hi="हैदराबाद, भारत। ईमेल ">Hyderabad, India. Email </span><a href="mailto:accessibleknowledgehub@gmail.com">accessibleknowledgehub@gmail.com</a></p>
       </div>
-      <nav aria-label="All pages" data-aria-hi="सभी पृष्ठ">
-        <h2 class="footer-heading" data-hi="पृष्ठ">Pages</h2>
+      <div>
+        <h2 class="footer-heading" data-hi="नीति और सुगम्यता">Policies and accessibility</h2>
         <ul role="list" class="footer-links">
-          <li><a href="index.html" data-hi="होम">Home</a></li>
-          <li><a href="about-us.html" data-hi="हमारे बारे में">About us</a></li>
-          <li><a href="courses.html" data-hi="कोर्स">Courses</a></li>
-          <li><a href="registrations.html" data-hi="रजिस्ट्रेशन">Registrations</a></li>
-          <li><a href="download-the-app.html" data-hi="ऐप डाउनलोड करें">Download the app</a></li>
-          <li><a href="blog.html" data-hi="ब्लॉग">Blog</a></li>
-          <li><a href="contact-us.html" data-hi="संपर्क करें">Contact us</a></li>
           <li><a href="accessibility-statement.html" data-hi="एक्सेसिबिलिटी विवरण">Accessibility Statement</a></li>
           <li><a href="privacy-policy.html" data-hi="गोपनीयता नीति">Privacy Policy</a></li>
           <li><a href="terms-and-conditions.html" data-hi="नियम और शर्तें">Terms and Conditions</a></li>
-        </ul>
-      </nav>
-      <div>
-        <h2 class="footer-heading" data-hi="सुगम्यता">Accessibility</h2>
-        <ul role="list" class="footer-links">
-          <li><a href="accessibility-statement.html" data-hi="एक्सेसिबिलिटी विवरण">Accessibility Statement</a></li>
         </ul>
         <p data-hi="यह साइट WCAG 2.2 स्तर AA को पूरा करने का लक्ष्य रखती है।">This site aims to meet WCAG 2.2 Level AA.</p>
       </div>

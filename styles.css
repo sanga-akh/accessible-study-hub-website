@@ -340,3 +340,38 @@ main p > a:only-child { display: inline-block; min-height: 48px; padding: 0.6rem
 main dd { margin-left: 0; }
 main dt { font-weight: 700; color: var(--muted); }
 main dl { margin: 0 0 var(--space-3); }
+
+/* ---------- menu: a button on a phone, two tidy rows above that ---------- */
+
+.menu-toggle { display: none; }
+.nav-legal { margin-top: 0.35rem; padding-top: 0.35rem; border-top: 1px solid var(--rule); }
+.nav-legal a { font-size: var(--step-1); }
+
+@media (max-width: 34em) {
+  .menu-toggle {
+    display: inline-flex;
+    align-items: center;
+    min-height: 48px;
+    padding: 0.5rem 1.5rem;
+    margin: 0 0 var(--space-1);
+  }
+  .menu-panel[hidden] { display: none; }
+  .nav-list { display: grid; grid-template-columns: 1fr 1fr; gap: 0.15rem 0.5rem; }
+  .nav-list a { padding: 0.35rem 0.4rem; }
+}
+
+@media (min-width: 34.0625em) {
+  .menu-panel[hidden] { display: block !important; }
+  .nav-list { display: flex; flex-wrap: wrap; gap: 0.1rem 0.15rem; }
+}
+
+/* ---------- footer: identity, contact, then the three policy pages ---------- */
+
+.footer-grid { grid-template-columns: minmax(20rem, 1.4fr) minmax(16rem, 1fr); }
+.footer-links { display: grid; grid-template-columns: repeat(auto-fit, minmax(11rem, 1fr)); gap: 0 1rem; }
+@media (max-width: 60em) {
+  .footer-grid { grid-template-columns: 1fr; }
+}
+
+/* A long address must wrap, not push the page sideways at 320px */
+main a { overflow-wrap: anywhere; }

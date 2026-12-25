@@ -12,6 +12,7 @@
 <a class="skip-link" href="#main">Skip to main content</a>
 <header class="site-header">
   <div class="wrap">
+    <div class="header-top">
     <p class="site-name"><a href="index.html">Accessible Study Hub</a></p>
     <div class="account-bar">
       <p id="account-bar-status" class="account-status-text" data-hi="साइन इन नहीं हैं।">Not signed in.</p>
@@ -27,8 +28,11 @@
         <li><a href="#" class="lang-option" data-lang="hi" lang="hi">हिंदी</a></li>
       </ul>
     </div>
-    <nav aria-label="Main">
-      <ul class="nav-list" role="list">
+    </div>
+    <nav aria-label="Main" data-aria-hi="मुख्य मेन्यू">
+      <button type="button" id="menu-toggle" class="menu-toggle" aria-expanded="true" aria-controls="main-menu" data-hi="मेन्यू">Menu</button>
+      <div id="main-menu" class="menu-panel">
+          <ul class="nav-list" role="list">
         <li><a href="index.html" data-hi="होम">Home</a></li>
         <li><a href="about-us.html" aria-current="page" data-hi="हमारे बारे में">About us</a></li>
         <li><a href="courses.html" data-hi="कोर्स">Courses</a></li>
@@ -36,10 +40,13 @@
         <li><a href="download-the-app.html" data-hi="ऐप डाउनलोड करें">Download the app</a></li>
         <li><a href="blog.html" data-hi="ब्लॉग">Blog</a></li>
         <li><a href="contact-us.html" data-hi="संपर्क करें">Contact us</a></li>
+          </ul>
+          <ul class="nav-list nav-legal" role="list">
         <li><a href="accessibility-statement.html" data-hi="एक्सेसिबिलिटी विवरण">Accessibility Statement</a></li>
         <li><a href="privacy-policy.html" data-hi="गोपनीयता नीति">Privacy Policy</a></li>
         <li><a href="terms-and-conditions.html" data-hi="नियम और शर्तें">Terms and Conditions</a></li>
-      </ul>
+          </ul>
+      </div>
     </nav>
     <section id="account-app" class="account-panel" aria-labelledby="account-panel-title" hidden>
       <h2 id="account-panel-title">Your account</h2>
@@ -115,10 +122,12 @@
 <p id="lang-status" class="visually-hidden" role="status"></p>
 <main id="main">
   <div class="wrap">
-      <h1 data-hi="हमारे बारे में">About us</h1>
+            <div class="page-header">
+<h1 data-hi="हमारे बारे में">About us</h1>
       <p class="lead" data-hi="Accessible Study Hub किसी कंपनी के रूप में शुरू नहीं हुआ। यह लगभग 100 दृष्टिबाधित शिक्षार्थियों के WhatsApp समूह से शुरू हुआ, जो एक-दूसरे को ऐसी डिजिटल दुनिया में काम चलाने के तरीके बता रहे थे जो उनके लिए नहीं बनी थी।">Accessible Study Hub didn&#x27;t start as a company. It started as a WhatsApp group of about 100 visually impaired learners, trading tips on how to get by in a digital world that wasn&#x27;t built for them.</p>
 
-      <h2 data-hi="हम यहाँ तक कैसे पहुँचे">How we got here</h2>
+            </div>
+<h2 data-hi="हम यहाँ तक कैसे पहुँचे">How we got here</h2>
       <ol>
         <li data-hi="2020: महामारी ने सब कुछ रातों-रात ऑनलाइन कर दिया। सह-संस्थापक Vishal Jain, जो उस समय अपने पारिवारिक व्यवसाय का कुछ हिस्सा चला रहे थे, ने देखा कि इस बदलाव ने दृष्टिबाधित शिक्षार्थियों को और पीछे छोड़ दिया।"><strong>2020</strong>: The pandemic pushed everything online almost overnight. Co-founder Vishal Jain, then running parts of his family business, noticed that the shift left visually impaired learners further behind rather than more included.</li>
         <li data-hi="2021: बिना फ़ंडिंग, बिना दफ़्तर और बिना औपचारिक टीम के, Vishal और सह-संस्थापक Sanga Ram Chaudhary ने New Update for VI नाम का WhatsApp समुदाय शुरू किया, जहाँ लगभग 100 सदस्य संसाधन बाँटते थे और रोज़ की रुकावटों में एक-दूसरे की मदद करते थे।"><strong>2021</strong>: With no funding, no office, and no formal team, Vishal and co-founder Sanga Ram Chaudhary started a WhatsApp community called &quot;New Update for VI&quot; — a place for around 100 members to share resources and help each other navigate everyday obstacles.</li>
@@ -167,8 +176,21 @@
 </main>
 <footer class="site-footer">
   <div class="wrap">
-    <p>Accessible Study Hub, Hyderabad, India. Email <a href="mailto:accessibleknowledgehub@gmail.com">accessibleknowledgehub@gmail.com</a>.</p>
-    <p>The menu at the top of this page links to all ten pages of this site.</p>
+    <div class="footer-grid">
+      <div>
+        <p class="footer-title">Accessible Study Hub</p>
+        <p><span data-hi="हैदराबाद, भारत। ईमेल ">Hyderabad, India. Email </span><a href="mailto:accessibleknowledgehub@gmail.com">accessibleknowledgehub@gmail.com</a></p>
+      </div>
+      <div>
+        <h2 class="footer-heading" data-hi="नीति और सुगम्यता">Policies and accessibility</h2>
+        <ul role="list" class="footer-links">
+          <li><a href="accessibility-statement.html" data-hi="एक्सेसिबिलिटी विवरण">Accessibility Statement</a></li>
+          <li><a href="privacy-policy.html" data-hi="गोपनीयता नीति">Privacy Policy</a></li>
+          <li><a href="terms-and-conditions.html" data-hi="नियम और शर्तें">Terms and Conditions</a></li>
+        </ul>
+        <p data-hi="यह साइट WCAG 2.2 स्तर AA को पूरा करने का लक्ष्य रखती है।">This site aims to meet WCAG 2.2 Level AA.</p>
+      </div>
+    </div>
   </div>
 </footer>
 <script src="site.js"></script>

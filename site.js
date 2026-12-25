@@ -12,6 +12,41 @@
 
   /* ---------- Header: who is signed in, in plain words ---------- */
 
+
+  /* ---------- Menu: one button on a phone, the full menu from a tablet up ---------- */
+
+  var menuButton = document.getElementById('menu-toggle');
+  var menuPanel = document.getElementById('main-menu');
+  var phoneQuery = window.matchMedia('(max-width: 34em)');
+
+  function setMenuOpen(open) {
+    if (!menuButton || !menuPanel) { return; }
+    menuButton.setAttribute('aria-expanded', open ? 'true' : 'false');
+    menuPanel.hidden = phoneQuery.matches ? !open : false;
+  }
+
+  if (menuButton && menuPanel) {
+    setMenuOpen(!phoneQuery.matches);
+
+    menuButton.addEventListener('click', function () {
+      setMenuOpen(menuButton.getAttribute('aria-expanded') !== 'true');
+    });
+
+    document.addEventListener('keydown', function (event) {
+      if (event.key !== 'Escape' || !phoneQuery.matches) { return; }
+      if (menuButton.getAttribute('aria-expanded') !== 'true') { return; }
+      setMenuOpen(false);
+      menuButton.focus();
+    });
+
+    var onQueryChange = function () { setMenuOpen(!phoneQuery.matches); };
+    if (phoneQuery.addEventListener) {
+      phoneQuery.addEventListener('change', onQueryChange);
+    } else if (phoneQuery.addListener) {
+      phoneQuery.addListener(onQueryChange);
+    }
+  }
+
   /* ---------- Language: English by default, Hindi where the page has it ---------- */
 
   var languageStatus = document.getElementById('lang-status');
