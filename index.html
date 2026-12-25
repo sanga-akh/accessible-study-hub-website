@@ -22,7 +22,7 @@
       </ul>
     </div>
     <div class="lang-switch" role="group" aria-label="Language" data-aria-hi="भाषा">
-      <span class="lang-label">Language</span>
+      <span class="lang-label" data-hi="भाषा">Language</span>
       <ul role="list">
         <li><a href="#" class="lang-option" data-lang="en" lang="en" aria-current="true">English</a></li>
         <li><a href="#" class="lang-option" data-lang="hi" lang="hi">हिंदी</a></li>
@@ -49,70 +49,70 @@
       </div>
     </nav>
     <section id="account-app" class="account-panel" aria-labelledby="account-panel-title" hidden>
-      <h2 id="account-panel-title">Your account</h2>
+      <h2 id="account-panel-title" data-hi="आपका खाता">Your account</h2>
       <p id="account-status" role="status"></p>
 
       <div id="account-signed-in" hidden>
-        <p>You are signed in as <strong id="account-email"></strong>.</p>
-        <p>Forms on this website will carry your account with them, so you do not have to give the same details twice.</p>
+        <p><span data-hi="आप साइन इन हैं: ">You are signed in as </span><strong id="account-email"></strong><span data-hi="।">.</span></p>
+        <p data-hi="इस वेबसाइट के फ़ॉर्म आपका खाता साथ ले जाते हैं, इसलिए आपको एक ही जानकारी दो बार नहीं देनी पड़ती।">Forms on this website will carry your account with them, so you do not have to give the same details twice.</p>
 
-        <h3>Your profile</h3>
+        <h3 data-hi="आपकी प्रोफ़ाइल">Your profile</h3>
         <dl id="account-profile" class="account-facts"></dl>
-        <p id="account-profile-empty" role="status" hidden>We could not find any profile details saved against this account yet.</p>
+        <p id="account-profile-empty" role="status" hidden data-hi="इस खाते के साथ अभी कोई प्रोफ़ाइल जानकारी नहीं मिली।">We could not find any profile details saved against this account yet.</p>
 
-        <h3>Your courses</h3>
-        <p id="account-courses" role="status">Checking the courses on your account.</p>
+        <h3 data-hi="आपके कोर्स">Your courses</h3>
+        <p id="account-courses" role="status" data-hi="आपके खाते के कोर्स देखे जा रहे हैं।">Checking the courses on your account.</p>
 
-        <h3>Your registrations</h3>
-        <p id="account-registrations" role="status">Checking the registrations on your account.</p>
+        <h3 data-hi="आपके रजिस्ट्रेशन">Your registrations</h3>
+        <p id="account-registrations" role="status" data-hi="आपके खाते के रजिस्ट्रेशन देखे जा रहे हैं।">Checking the registrations on your account.</p>
 
-        <h3>Your submissions</h3>
-        <p id="account-submissions" role="status">Checking the submissions on your account.</p>
+        <h3 data-hi="आपके सबमिशन">Your submissions</h3>
+        <p id="account-submissions" role="status" data-hi="आपके खाते के सबमिशन देखे जा रहे हैं।">Checking the submissions on your account.</p>
 
-        <p><button type="button" id="account-signout" class="secondary">Sign out</button></p>
+        <p><button type="button" id="account-signout" class="secondary" data-hi="साइन आउट करें">Sign out</button></p>
       </div>
 
       <div id="account-signed-out">
-        <h3>Sign in with Google</h3>
-        <p>If you already use Google with the Accessible Study Hub app, sign in here with that same Google account. It is the same account, not a new one.</p>
-        <p><button type="button" id="google-signin" class="secondary" aria-describedby="google-note">Sign in with Google</button></p>
+        <h3 data-hi="Google से साइन इन करें">Sign in with Google</h3>
+        <p data-hi="अगर आप Accessible Study Hub ऐप में Google इस्तेमाल करते हैं, तो यहाँ उसी Google खाते से साइन इन करें। यह वही खाता है, नया नहीं।">If you already use Google with the Accessible Study Hub app, sign in here with that same Google account. It is the same account, not a new one.</p>
+        <p><button type="button" id="google-signin" class="secondary" aria-describedby="google-note" data-hi="Google से साइन इन करें">Sign in with Google</button></p>
         <p id="google-note" role="status"></p>
 
-        <h3>Sign in with your email address</h3>
-        <p>Use the account you already have in the Android app: the same email address and password work here.</p>
+        <h3 data-hi="अपने ईमेल पते से साइन इन करें">Sign in with your email address</h3>
+        <p data-hi="ऐप में जो खाता आपके पास पहले से है वही इस्तेमाल करें: वही ईमेल पता और पासवर्ड यहाँ भी चलता है।">Use the account you already have in the Android app: the same email address and password work here.</p>
         <form id="signin-form" class="account-form" novalidate>
           <p class="error-summary" id="signin-error" role="alert" tabindex="-1" hidden></p>
           <div class="form-field">
-            <label for="signin-email">Email address</label>
+            <label for="signin-email" data-hi="ईमेल पता">Email address</label>
             <input type="email" id="signin-email" name="email" autocomplete="email" spellcheck="false" required>
           </div>
           <div class="form-field">
-            <label for="signin-password">Password</label>
+            <label for="signin-password" data-hi="पासवर्ड">Password</label>
             <input type="password" id="signin-password" name="password" autocomplete="current-password" required>
           </div>
-          <p><button type="submit">Sign in</button></p>
-          <p><button type="button" class="secondary" id="reset-password">Forgot your password?</button></p>
+          <p><button type="submit" data-hi="साइन इन करें">Sign in</button></p>
+          <p><button type="button" class="secondary" id="reset-password" data-hi="पासवर्ड भूल गए?">Forgot your password?</button></p>
           <p id="signin-note" role="status"></p>
         </form>
 
-        <h3>Create an account</h3>
-        <p>New here? Create one account and use it on the website and in the app.</p>
+        <h3 data-hi="नया खाता बनाएँ">Create an account</h3>
+        <p data-hi="नए हैं? एक खाता बनाएँ और उसे वेबसाइट और ऐप दोनों में इस्तेमाल करें।">New here? Create one account and use it on the website and in the app.</p>
         <form id="create-form" class="account-form" novalidate>
           <p class="error-summary" id="create-error" role="alert" tabindex="-1" hidden></p>
           <div class="form-field">
-            <label for="create-name">Your name</label>
+            <label for="create-name" data-hi="आपका नाम">Your name</label>
             <input type="text" id="create-name" name="name" autocomplete="name" required>
           </div>
           <div class="form-field">
-            <label for="create-email">Email address</label>
+            <label for="create-email" data-hi="ईमेल पता">Email address</label>
             <input type="email" id="create-email" name="email" autocomplete="email" spellcheck="false" required>
           </div>
           <div class="form-field">
-            <label for="create-password">Choose a password</label>
+            <label for="create-password" data-hi="पासवर्ड चुनें">Choose a password</label>
             <input type="password" id="create-password" name="password" autocomplete="new-password" aria-describedby="create-password-hint" required>
-            <span class="hint" id="create-password-hint">At least 6 characters. You will use the same password in the Android app.</span>
+            <span class="hint" id="create-password-hint" data-hi="कम से कम 6 अक्षर। यही पासवर्ड Android ऐप में भी चलेगा।">At least 6 characters. You will use the same password in the Android app.</span>
           </div>
-          <p><button type="submit">Create my account</button></p>
+          <p><button type="submit" data-hi="मेरा खाता बनाएँ">Create my account</button></p>
           <p id="create-note" role="status"></p>
         </form>
       </div>

@@ -22,6 +22,11 @@ import { describeCourses, describeRegistrations, describeSubmissions } from './a
 import { courseTitles } from './course-titles.js';
 
 var app = getApps().length ? getApps()[0] : initializeApp(firebaseConfig);
+
+/* On a Hindi page the account line speaks Hindi too. */
+function say2(english, hindi) {
+  return document.documentElement.getAttribute('data-lang') === 'hi' ? hindi : english;
+}
 var auth = getAuth(app);
 var db = getFirestore(app);
 
@@ -190,7 +195,7 @@ function showSignedIn(user) {
   signedInBox.hidden = false;
   signedOutBox.hidden = true;
   emailLine.textContent = account.email;
-  say(statusLine, 'You are signed in.');
+  say(statusLine, say2('You are signed in.', 'आप साइन इन हैं।'));
   ensureUserDocument(user);
   prefill(account);
   loadAccountData(user);
@@ -202,7 +207,7 @@ function showSignedOut() {
   updateBar(null);
   signedInBox.hidden = true;
   signedOutBox.hidden = false;
-  say(statusLine, 'You are not signed in. You can still register without an account.');
+  say(statusLine, say2('You are not signed in. You can still register without an account.', 'आप साइन इन नहीं हैं। आप बिना खाते के भी रजिस्टर कर सकते हैं।'));
 }
 
 /* ---- the signed-in person's own data, read live from the app's collections ---- */
@@ -323,7 +328,7 @@ function loadAccountData(user) {
 function focusTarget() {
   if (window.location.hash === '#signout') {
     signOut(auth).then(function () {
-      say(statusLine, 'You are signed out.');
+      say(statusLine, say2('You are signed out.', 'आप साइन आउट हो गए हैं।'));
       var heading = document.getElementById('account-heading');
       if (heading) { heading.setAttribute('tabindex', '-1'); heading.focus(); }
     });
@@ -381,7 +386,7 @@ if (barSignIn) {
   barSignIn.addEventListener('click', function () {
     if (window.ASH_ACCOUNT) {
       signOut(auth).then(function () {
-        say(statusLine, 'You are signed out.');
+        say(statusLine, say2('You are signed out.', 'आप साइन आउट हो गए हैं।'));
         closePanel();
       });
       return;
@@ -477,7 +482,7 @@ if (resetButton) {
 if (signOutButton) {
   signOutButton.addEventListener('click', function () {
     signOut(auth).then(function () {
-      say(statusLine, 'You are signed out.');
+      say(statusLine, say2('You are signed out.', 'आप साइन आउट हो गए हैं।'));
     });
   });
 }

@@ -7,6 +7,18 @@
   'use strict';
 
   var EMAIL = 'accessibleknowledgehub@gmail.com';
+
+  var hindiNow = function () {
+    return document.documentElement.getAttribute('data-lang') === 'hi';
+  };
+  var say = function (english, hindi) {
+    return hindiNow() ? hindi : english;
+  };
+  var fieldMessage = function (field) {
+    var hindi = field.getAttribute('data-message-hi');
+    if (hindiNow() && hindi) { return hindi; }
+    return field.getAttribute('data-message') || '';
+  };
   var LANG_KEY = 'ash-language';
   var ACCOUNT_KEY = 'ash-account-email';
 
@@ -173,25 +185,25 @@
     if (kind === 'group') {
       var radios = document.querySelectorAll('input[name="' + field.getAttribute('data-group-name') + '"]');
       var checked = Array.prototype.some.call(radios, function (radio) { return radio.checked; });
-      return checked ? '' : (field.getAttribute('data-message') || 'Choose one of these options.');
+      return checked ? '' : (fieldMessage(field) || 'Choose one of these options.');
     }
     if (value === '') {
-      return field.getAttribute('data-message') || 'Fill in this field.';
+      return fieldMessage(field) || 'Fill in this field.';
     }
     if (kind === 'phone') {
       var digits = value.replace(/[^0-9]/g, '');
       if (digits.length < 7 || digits.length > 15 || /[^0-9 +()\-]/.test(value)) {
-        return field.getAttribute('data-message') || 'Enter a phone number using digits only.';
+        return fieldMessage(field) || 'Enter a phone number using digits only.';
       }
     }
     if (kind === 'email') {
       if (!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(value)) {
-        return field.getAttribute('data-message') || 'Enter an email address, for example name@example.com.';
+        return fieldMessage(field) || 'Enter an email address, for example name@example.com.';
       }
     }
     if (kind === 'choice') {
       if (field.value === '') {
-        return field.getAttribute('data-message') || 'Choose one of the options.';
+        return fieldMessage(field) || 'Choose one of the options.';
       }
     }
     return '';
@@ -231,10 +243,10 @@
   };
 
   var offerEmail = function (form, status, message) {
-    status.textContent = message + ' You can send the same details by email instead: ';
+    status.textContent = message + say(' You can send the same details by email instead: ', ' आप यही जानकारियाँ ईमेल से भी भेज सकते हैं: ');
     var link = document.createElement('a');
     link.href = buildMailto(form);
-    link.textContent = 'send this registration by email';
+    link.textContent = say('send this registration by email', 'यह रजिस्ट्रेशन ईमेल से भेजें');
     status.appendChild(link);
     status.appendChild(document.createTextNode('.'));
   };
@@ -304,7 +316,7 @@
           field.setAttribute('aria-invalid', 'true');
           var errorElement = document.getElementById(field.getAttribute('data-error-id'));
           if (errorElement) {
-            errorElement.textContent = 'Error: ' + message;
+            errorElement.textContent = say('Error: ', 'गलती: ') + message;
             errorElement.hidden = false;
           }
         }
@@ -313,7 +325,7 @@
       if (problems.length > 0) {
         summary.textContent = '';
         var heading = document.createElement('h3');
-        heading.textContent = 'There is a problem';
+        heading.textContent = say('There is a problem', 'एक समस्या है');
         summary.appendChild(heading);
         var list = document.createElement('ol');
         problems.forEach(function (problem) {
@@ -338,23 +350,25 @@
 
       if (window.ASH_ACCOUNT && typeof window.ASH_SAVE === 'function') {
         var payload = collectRegistration(form);
-        status.textContent = 'Saving your registration to your account.';
+        status.textContent = say('Saving your registration to your account.', 'आपका रजिस्ट्रेशन आपके खाते में सुरक्षित किया जा रहा है।');
         window.ASH_SAVE(payload).then(function (reference) {
-          status.textContent = 'Your registration is saved to your account. ' +
-            'The reference is ' + reference + '. We reply to ' + payload.email + '.';
+          status.textContent = say(
+            'Your registration is saved to your account. The reference is ' + reference + '. We reply to ' + payload.email + '.',
+            'आपका रजिस्ट्रेशन आपके खाते में सुरक्षित हो गया है। संदर्भ संख्या ' + reference + ' है। हम ' + payload.email + ' पर जवाब देते हैं।');
           form.reset();
         }).catch(function (error) {
           if (error && error.code === 'permission-denied') {
-            offerEmail(form, status, 'The registration could not be saved to your account just now.');
+            offerEmail(form, status, say('The registration could not be saved to your account just now.', 'रजिस्ट्रेशन अभी आपके खाते में सुरक्षित नहीं हो सका।'));
           } else {
-            offerEmail(form, status, 'The registration could not be saved to your account just now.');
+            offerEmail(form, status, say('The registration could not be saved to your account just now.', 'रजिस्ट्रेशन अभी आपके खाते में सुरक्षित नहीं हो सका।'));
           }
         });
         return;
       }
 
-      status.textContent = 'Opening your email app with these details. Press Send there to send it to us. ' +
-        'If nothing opened, email ' + EMAIL + ' with the same details.';
+      status.textContent = say(
+        'Opening your email app with these details. Press Send there to send it to us. If nothing opened, email ' + EMAIL + ' with the same details.',
+        'आपका ईमेल ऐप इन जानकारियों के साथ खुल रहा है। वहाँ भेजें दबाएँ। अगर कुछ नहीं खुला, तो यही जानकारियाँ ' + EMAIL + ' पर भेजें।');
       window.location.href = buildMailto(form);
     });
   });
