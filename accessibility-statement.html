@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="en-IN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Accessibility Statement - Accessible Study Hub</title>
+<meta name="description" content="The standard this website is built to, what has been checked and how, the known limitations, and how to report an accessibility barrier.">
+<link rel="stylesheet" href="styles.css">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+</head>
+<body>
+<a class="skip-link" href="#main">Skip to main content</a>
+<header class="site-header">
+  <div class="wrap">
+    <p class="site-name"><a href="index.html">Accessible Study Hub</a></p>
+    <nav aria-label="Main">
+      <ul class="nav-list" role="list">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="about-us.html">About us</a></li>
+        <li><a href="courses.html">Courses</a></li>
+        <li><a href="registrations.html">Registrations</a></li>
+        <li><a href="download-the-app.html">Download the app</a></li>
+        <li><a href="blog.html">Blog</a></li>
+        <li><a href="contact-us.html">Contact us</a></li>
+        <li><a href="accessibility-statement.html" aria-current="page">Accessibility Statement</a></li>
+        <li><a href="privacy-policy.html">Privacy Policy</a></li>
+        <li><a href="terms-and-conditions.html">Terms and Conditions</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+<main id="main">
+  <div class="wrap">
+      <h1>Accessibility Statement</h1>
+      <p class="lead">Accessible Study Hub is built for people who read with their ears. This statement covers this website, accessible-studyhub.in.</p>
+
+      <h2>Conformance target</h2>
+      <p>This website is built to meet WCAG 2.2 Level AA, the Web Content Accessibility Guidelines from the World Wide Web Consortium. Where we can go further without making a page harder to use, we do.</p>
+      <p>Accessible Study Hub is built to be usable across every page and every course, including pages added after initial launch. We treat this as a floor, not a ceiling.</p>
+
+      <h2>What this site does</h2>
+      <ul>
+        <li>A skip link is the first thing on every page, and it goes straight to the main content.</li>
+        <li>Every page has one main heading, and headings follow in order with no level skipped.</li>
+        <li>Every page is named in the browser title, and the main menu marks the page you are on.</li>
+        <li>Everything works with the keyboard alone, in the order you would expect, with a focus indicator you can see.</li>
+        <li>Every touch target is at least 48 by 48 pixels.</li>
+        <li>Form labels are tied to their inputs, hints are read with the field, and every error is announced, written in words, and says how to fix it.</li>
+        <li>Statuses and prices are always written in words. Nothing is carried by colour alone.</li>
+        <li>Pages reflow at 200 percent zoom and at a screen 320 pixels wide, with no sideways scrolling.</li>
+        <li>There are no carousels, no autoplaying video, no decorative animation, and nothing that moves on its own.</li>
+      </ul>
+
+      <h2>How this site was checked</h2>
+      <ul>
+        <li>Automated checks with axe-core, the accessibility test engine, on every page.</li>
+        <li>A keyboard-only pass on every page: tabbing through the whole page, using the menu, the course filters and every form without a mouse.</li>
+        <li>The reading order and the accessibility tree checked in the browser, which is what a screen reader receives.</li>
+        <li>Every page rendered at 320 pixels wide and at 200 percent zoom, and checked for sideways scrolling and cut-off content.</li>
+        <li>Headings, lists, labels and form errors checked in the HTML itself, not only in the browser.</li>
+      </ul>
+      <p>This site has not yet been tested by hand with NVDA, JAWS or TalkBack by a person using them. That testing is the next step, and this page will say when it has been done. If you use one of those tools and something does not work, please tell us: your report is the check we cannot run ourselves.</p>
+
+      <h2>Known limitations</h2>
+      <p>We test regularly using keyboard navigation and assistive technologies, and we haven&#x27;t identified unresolved conformance gaps in the learner-facing pages listed above as of our most recent review. Accessibility testing is ongoing, not a one-time check — if you find a gap, please tell us.</p>
+      <ul>
+        <li>If you are not signed in, the registration forms open your own email app to send your answers. If your device has no email app set up, the page tells you the address to write to instead.</li>
+        <li>Signing in on the Registrations page needs JavaScript. The registration forms themselves work without it.</li>
+        <li>The course filters on the Courses page need JavaScript. Without it, all 43 courses are still listed in full.</li>
+        <li>The downloadable app is an Android app only. There is no iPhone version yet.</li>
+      </ul>
+
+      <h2>Reporting a problem</h2>
+      <p>If any page or course doesn&#x27;t work well with the tools you use, <a href="mailto:accessibleknowledgehub@gmail.com">accessibleknowledgehub@gmail.com</a> with the page and assistive technology involved — we prioritize accessibility fixes.</p>
+      <p>Please tell us the page by name, what you were trying to do, what happened instead, and the screen reader and browser you use. We acknowledge within 24 hours and aim to fix accessibility faults within 15 days.</p>
+
+      <h2>Date of this statement</h2>
+      <p>This statement was written on 25 December 2026 and describes the website as published on that date.</p>
+  </div>
+</main>
+<footer class="site-footer">
+  <div class="wrap">
+    <p>Accessible Study Hub, Hyderabad, India. Email <a href="mailto:accessibleknowledgehub@gmail.com">accessibleknowledgehub@gmail.com</a>.</p>
+    <nav aria-label="Footer">
+      <ul class="nav-list" role="list">
+        <li><a href="accessibility-statement.html">Accessibility Statement</a></li>
+        <li><a href="privacy-policy.html">Privacy Policy</a></li>
+        <li><a href="terms-and-conditions.html">Terms and Conditions</a></li>
+        <li><a href="contact-us.html">Contact us</a></li>
+      </ul>
+    </nav>
+  </div>
+</footer>
+<script src="site.js"></script>
+</body>
+</html>

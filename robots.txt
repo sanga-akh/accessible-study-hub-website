@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://accessible-studyhub.in/sitemap.xml

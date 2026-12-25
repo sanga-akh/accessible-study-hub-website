@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="en-IN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Blog - Accessible Study Hub</title>
+<meta name="description" content="Articles from Accessible Study Hub on screen readers, study habits, returning to work and choosing a phone for screen-reader work.">
+<link rel="stylesheet" href="styles.css">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+</head>
+<body>
+<a class="skip-link" href="#main">Skip to main content</a>
+<header class="site-header">
+  <div class="wrap">
+    <p class="site-name"><a href="index.html">Accessible Study Hub</a></p>
+    <nav aria-label="Main">
+      <ul class="nav-list" role="list">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="about-us.html">About us</a></li>
+        <li><a href="courses.html">Courses</a></li>
+        <li><a href="registrations.html">Registrations</a></li>
+        <li><a href="download-the-app.html">Download the app</a></li>
+        <li><a href="blog.html" aria-current="page">Blog</a></li>
+        <li><a href="contact-us.html">Contact us</a></li>
+        <li><a href="accessibility-statement.html">Accessibility Statement</a></li>
+        <li><a href="privacy-policy.html">Privacy Policy</a></li>
+        <li><a href="terms-and-conditions.html">Terms and Conditions</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+<main id="main">
+  <div class="wrap">
+      <h1>Blog</h1>
+      <p class="lead">Articles on screen readers, study habits, work and the everyday practicalities of learning with your ears.</p>
+      <p>Every article is real text with real headings, so you can read it with your screen reader by heading and by paragraph. No article is a picture of text.</p>
+
+      <h2>All articles</h2>
+      <ul role="list">
+          <li><a href="#screen-reader-testing-vs-automated-scanners">What screen-reader testing actually catches that automated scanners miss</a> <span class="article-meta">(1 July 2026)</span></li>
+          <li><a href="#five-excel-habits-for-everyone">Five Excel habits that make spreadsheets easier for everyone to navigate</a> <span class="article-meta">(1 July 2026)</span></li>
+          <li><a href="#returning-to-work-90-day-plan">Returning to work after a career break: a realistic 90-day plan</a> <span class="article-meta">(1 June 2026)</span></li>
+          <li><a href="#reading-a-government-form-with-talkback">Reading a government form with TalkBack: what works, and what to ask for</a> <span class="article-meta">(13 December 2026)</span></li>
+          <li><a href="#choosing-a-phone-for-screen-reader-work">Choosing a phone for screen-reader work: what to check before you buy</a> <span class="article-meta">(13 December 2026)</span></li>
+      </ul>
+
+<article class="article" id="screen-reader-testing-vs-automated-scanners">
+  <h2>What screen-reader testing actually catches that automated scanners miss</h2>
+  <p class="article-meta"><time datetime="2026-07-01">1 July 2026</time>, 6 minute read</p>
+  <p>Automated accessibility scanners are a good first pass — they catch missing alt text, low colour contrast, and unlabeled form fields in seconds. But they can only check what&#x27;s checkable by machine, and a page can pass every automated rule while still being unusable with a screen reader.</p>
+  <h3>What a scanner cannot check</h3>
+  <p>The gaps show up in things a scanner has no way to judge: does the reading order actually match the visual order, or does a screen reader jump from the footer to the middle of an article? Does a &quot;Submit&quot; button announce what it submits, or just say &quot;button&quot;? Does a live region actually get announced when new content loads, or does it silently update while the user hears nothing?</p>
+  <h3>How we test</h3>
+  <p>At Accessible Study Hub we test every course page and tool with NVDA and JAWS on desktop and TalkBack or VoiceOver on mobile, navigating the way a real learner would — by heading, by landmark, by tab order — not just clicking through visually first. That&#x27;s the only way we catch a menu that&#x27;s keyboard-reachable but never gets focus styling, or a modal that opens without moving focus into it.</p>
+  <h3>Scanners are still worth running</h3>
+  <p>None of this replaces automated scanning — it&#x27;s the first, fast filter. But if your accessibility testing stops there, you&#x27;re only checking the parts a machine can see, not the parts a real screen-reader user actually experiences.</p>
+</article>
+<article class="article" id="five-excel-habits-for-everyone">
+  <h2>Five Excel habits that make spreadsheets easier for everyone to navigate</h2>
+  <p class="article-meta"><time datetime="2026-07-01">1 July 2026</time>, 4 minute read</p>
+  <p>A spreadsheet can look perfectly organized and still be nearly unreadable with a screen reader. A few small habits, built early, make a huge difference for every screen-reader user who opens the file later — and they make the sheet easier for everyone else too.</p>
+  <h3>Five habits worth building early</h3>
+  <ol>
+    <li>Name your ranges and tables instead of relying on cell references alone — &quot;Q1_Sales&quot; reads far better out loud than &quot;B2:F14&quot;.</li>
+    <li>Use real header rows (mark the header row using Excel&#x27;s Table feature) so a screen reader announces the correct column header alongside every cell, instead of forcing the user to count columns from the edge.</li>
+    <li>Avoid merged cells wherever possible — they&#x27;re one of the most common sources of confusing, skipped, or misread data when navigating cell by cell.</li>
+    <li>Give charts a real title and a short alt-text description of the trend, not just &quot;Chart 1&quot; — a screen reader can&#x27;t see the shape of the line.</li>
+    <li>Use Excel&#x27;s built-in Accessibility Checker (Review tab) before sharing any file — it catches most of the above automatically and takes under a minute.</li>
+  </ol>
+  <h3>It costs nothing extra</h3>
+  <p>None of these habits slow down building the sheet — they just mean thinking about the data&#x27;s structure instead of only its appearance, and that habit pays off for every person who opens it after you, sighted or not.</p>
+</article>
+<article class="article" id="returning-to-work-90-day-plan">
+  <h2>Returning to work after a career break: a realistic 90-day plan</h2>
+  <p class="article-meta"><time datetime="2026-06-01">1 June 2026</time>, 7 minute read</p>
+  <p>Coming back to work after a break — for caregiving, health, or any other reason — can feel like starting over, especially when tools and expectations have moved on without you. A realistic plan, taken 30 days at a time, makes it far more manageable than trying to catch up on everything at once.</p>
+  <h3>Days 1 to 30: refresh, do not panic</h3>
+  <p>Days 1-30: refresh, don&#x27;t panic. Revisit the core tools of your field at a comfortable pace — for many of our learners this means brushing up on screen-reader-friendly workflows in Excel, Word, or email, and getting comfortable again with keyboard shortcuts you may not have used in a while. This is also the right time to update your resume honestly, without over-explaining the gap.</p>
+  <h3>Days 31 to 60: rebuild visibility</h3>
+  <p>Days 31-60: rebuild visibility. Start reaching out — former colleagues, alumni networks, disability-focused professional groups — and apply steadily rather than in one big batch. Treat interviews as a two-way conversation: it&#x27;s reasonable to ask about accessibility accommodations and remote or flexible options directly, early, rather than discovering the answer after accepting an offer.</p>
+  <h3>Days 61 to 90: focus and follow through</h3>
+  <p>Days 61-90: focus and follow through. Narrow toward roles that are a genuine fit rather than applying everywhere, and give yourself permission to negotiate — for accommodations, for a flexible start date, for a slightly different scope while you rebuild momentum. A career break is a gap in employment, not a gap in ability, and a good employer will treat it that way.</p>
+  <h3>There is no fixed timeline</h3>
+  <p>There&#x27;s no fixed timeline that works for everyone, and 90 days can stretch longer depending on your field and circumstances — the point of breaking it into phases isn&#x27;t the deadline, it&#x27;s having a plan that turns &quot;I don&#x27;t know where to start&quot; into a concrete next step each week.</p>
+</article>
+<article class="article" id="reading-a-government-form-with-talkback">
+  <h2>Reading a government form with TalkBack: what works, and what to ask for</h2>
+  <p class="article-meta"><time datetime="2026-12-13">13 December 2026</time>, 6 minute read</p>
+  <p>Most government forms in India are a PDF, a scanned page, or a web form built without labels. With a screen reader you can still get through them, but the order you do things in matters more than the phone you use.</p>
+  <h3>Find out whether the PDF has a text layer</h3>
+  <p>First find out whether the PDF has a real text layer. If TalkBack reads the fields as text and you can move line by line, the file is readable. If it announces &quot;image&quot; for the whole page, it is a scan, and the text has to be recognised before you can read it. The Document Reader in the Accessible Study Hub app does that on the phone itself, with nothing uploaded.</p>
+  <h3>Photographing a scanned form</h3>
+  <p>For a scanned form, photograph the page flat, in good light, with the whole page inside the frame. Then read the recognised text before you fill anything in. On a two-column form the order often comes out as label, label, label, value, value, value, and you need to know that before you start, or you will fill the wrong box.</p>
+  <h3>When the form is a web page</h3>
+  <p>When the form is a web page, the labels decide whether it works at all. A field announced as &quot;edit box&quot; with no name is a field you cannot fill with confidence. Ask the office for a plain list of what the form needs, write the answers in a notes app first, then type them in one pass. If a CAPTCHA blocks you, ask for the counter or phone route rather than fighting it: it is a reasonable request and it is the one that gets an answer.</p>
+</article>
+<article class="article" id="choosing-a-phone-for-screen-reader-work">
+  <h2>Choosing a phone for screen-reader work: what to check before you buy</h2>
+  <p class="article-meta"><time datetime="2026-12-13">13 December 2026</time>, 5 minute read</p>
+  <p>Almost any Android phone will run TalkBack. What separates a phone you can live with from one you cannot is rarely the processor. It is the keyboard, the speaker, the battery, and whether the buttons can be found by touch.</p>
+  <h3>Check the keyboard first</h3>
+  <p>Check the keyboard first. A physical keyboard, even a small Bluetooth one, turns a phone into something you can type a long form on. If you will be typing answers for hours, pair one in the shop before you pay, not after.</p>
+  <h3>Then the speaker</h3>
+  <p>Then the speaker. A screen reader is read aloud, in a bank queue, on a bus, in a government office. Take the phone somewhere noisy and listen at full volume. A phone that is loud but muddy is worse than one that is slightly quieter and clear.</p>
+  <h3>Battery matters more than it sounds</h3>
+  <p>Battery matters more than it sounds, because TalkBack, text recognition and a torch for photographing forms all draw power. A phone that lasts a working day with those three running is the real minimum, and a small power bank is worth more than a heavier phone.</p>
+  <h3>Ask before you buy</h3>
+  <p>Last, ask two questions the shop may not like: can this phone drive a braille display over Bluetooth, and will you let me use it with TalkBack on for ten minutes before I buy? If the second answer is no, buy somewhere that says yes.</p>
+</article>
+
+  </div>
+</main>
+<footer class="site-footer">
+  <div class="wrap">
+    <p>Accessible Study Hub, Hyderabad, India. Email <a href="mailto:accessibleknowledgehub@gmail.com">accessibleknowledgehub@gmail.com</a>.</p>
+    <nav aria-label="Footer">
+      <ul class="nav-list" role="list">
+        <li><a href="accessibility-statement.html">Accessibility Statement</a></li>
+        <li><a href="privacy-policy.html">Privacy Policy</a></li>
+        <li><a href="terms-and-conditions.html">Terms and Conditions</a></li>
+        <li><a href="contact-us.html">Contact us</a></li>
+      </ul>
+    </nav>
+  </div>
+</footer>
+<script src="site.js"></script>
+</body>
+</html>

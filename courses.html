@@ -1,0 +1,798 @@
+<!DOCTYPE html>
+<html lang="en-IN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Courses - Accessible Study Hub</title>
+<meta name="description" content="All 43 Accessible Study Hub courses with level, length, live price, recorded price and status, with filters by group and by level.">
+<link rel="stylesheet" href="styles.css">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+</head>
+<body>
+<a class="skip-link" href="#main">Skip to main content</a>
+<header class="site-header">
+  <div class="wrap">
+    <p class="site-name"><a href="index.html">Accessible Study Hub</a></p>
+    <nav aria-label="Main">
+      <ul class="nav-list" role="list">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="about-us.html">About us</a></li>
+        <li><a href="courses.html" aria-current="page">Courses</a></li>
+        <li><a href="registrations.html">Registrations</a></li>
+        <li><a href="download-the-app.html">Download the app</a></li>
+        <li><a href="blog.html">Blog</a></li>
+        <li><a href="contact-us.html">Contact us</a></li>
+        <li><a href="accessibility-statement.html">Accessibility Statement</a></li>
+        <li><a href="privacy-policy.html">Privacy Policy</a></li>
+        <li><a href="terms-and-conditions.html">Terms and Conditions</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+<main id="main">
+  <div class="wrap">
+      <h1>Courses</h1>
+      <p class="lead">43 courses in 9 groups. Every course shows its level, its length, its live price, its recorded price and its status.</p>
+
+      <h2>What the two statuses mean</h2>
+      <dl>
+        <dt>Available Now</dt>
+        <dd>The course is running and can be bought today.</dd>
+        <dt>Coming Soon</dt>
+        <dd>The course is still being built and cannot be bought yet.</dd>
+      </dl>
+      <p>Only JAWS Mastery is Available Now. Every other course is Coming Soon. A Coming Soon course can be looked at but not bought: there is no payment button, no cart and no checkout on this page.</p>
+
+      <h2>Prices and payment</h2>
+      <p>All prices are in Indian rupees. Online payment is not live yet, so no payment is taken on this site. When you enrol, the team contacts you by email to complete the payment and give you the joining details.</p>
+
+      <h2>Find a course</h2>
+      <form id="course-filters" class="filter-panel" hidden>
+        <div class="filter-row">
+          <div class="form-field">
+            <label for="filter-group">Filter by group</label>
+            <select id="filter-group" name="group">
+              <option value="all">All groups</option>
+              <option value="Microsoft Office">Microsoft Office</option>
+              <option value="Data and Programming">Data and Programming</option>
+              <option value="Computer Basics">Computer Basics</option>
+              <option value="Screen Readers and Accessibility">Screen Readers and Accessibility</option>
+              <option value="AI">AI</option>
+              <option value="Digital Marketing and Earning">Digital Marketing and Earning</option>
+              <option value="Finance and Stock Market">Finance and Stock Market</option>
+              <option value="Career">Career</option>
+              <option value="Business">Business</option>
+            </select>
+          </div>
+          <div class="form-field">
+            <label for="filter-level">Filter by level</label>
+            <select id="filter-level" name="level">
+              <option value="all">All levels</option>
+              <option value="Basic">Basic</option>
+              <option value="Foundation">Foundation</option>
+              <option value="Advanced">Advanced</option>
+              <option value="Complete">Complete</option>
+              <option value="Mastery">Mastery</option>
+              <option value="Career Pack">Career Pack</option>
+            </select>
+          </div>
+          <p class="form-field"><button type="button" id="filter-reset" class="secondary">Show all courses</button></p>
+        </div>
+        <p id="filter-status" role="status">Showing all 43 courses.</p>
+      </form>
+      <noscript>
+        <p>The filters need JavaScript. Every course is listed in full below, so nothing is hidden.</p>
+      </noscript>
+
+      <section class="course-group" aria-labelledby="group-1">
+        <h2 id="group-1">Microsoft Office</h2>
+        <ul class="course-list" role="list">
+        <li class="course" id="course-ms-office-complete" data-group="Microsoft Office" data-level="Complete" data-status="Coming Soon">
+          <h3>MS Office Complete</h3>
+          <dl class="course-facts">
+            <dt>Level</dt>
+            <dd>Complete</dd>
+            <dt>Length</dt>
+            <dd>3 months</dd>
+            <dt>Live price</dt>
+            <dd><span class="visually-hidden">Rupees </span><span aria-hidden="true">Rs&nbsp;</span>4,000</dd>
+            <dt>Recorded price</dt>
+            <dd><span class="visually-hidden">Rupees </span><span aria-hidden="true">Rs&nbsp;</span>3,500</dd>
+            <dt>Status</dt>
+            <dd><strong>Coming Soon</strong></dd>
+          </dl>
+        </li>
+        <li class="course" id="course-microsoft-word-basic" data-group="Microsoft Office" data-level="Basic" data-status="Coming Soon">
+          <h3>Microsoft Word Basic</h3>
+          <dl class="course-facts">
+            <dt>Level</dt>
+            <dd>Basic</dd>
+            <dt>Length</dt>
+            <dd>1 month</dd>
+            <dt>Live price</dt>
+            <dd><span class="visually-hidden">Rupees </span><span aria-hidden="true">Rs&nbsp;</span>1,500</dd>
+            <dt>Recorded price</dt>
+            <dd><span class="visually-hidden">Rupees </span><span aria-hidden="true">Rs&nbsp;</span>1,000</dd>
+            <dt>Status</dt>
+            <dd><strong>Coming Soon</strong></dd>
+          </dl>
+        </li>
+        <li class="course" id="course-microsoft-word-advanced" data-group="Microsoft Office" data-level="Advanced" data-status="Coming Soon">
+          <h3>Microsoft Word Advanced</h3>
+          <dl class="course-facts">
+            <dt>Level</dt>
+            <dd>Advanced</dd>
+            <dt>Length</dt>
+            <dd>2 months</dd>
+            <dt>Live price</dt>
+            <dd><span class="visually-hidden">Rupees </span><span aria-hidden="true">Rs&nbsp;</span>3,000</dd>
+            <dt>Recorded price</dt>
+            <dd><span class="visually-hidden">Rupees </span><span aria-hidden="true">Rs&nbsp;</span>2,500</dd>
+            <dt>Status</dt>
+            <dd><strong>Coming Soon</strong></dd>
+          </dl>
+        </li>
+        <li class="course" id="course-microsoft-excel-basic" data-group="Microsoft Office" data-level="Basic" data-status="Coming Soon">
+          <h3>Microsoft Excel Basic</h3>
+          <dl class="course-facts">
+            <dt>Level</dt>
+            <dd>Basic</dd>
+            <dt>Length</dt>
+            <dd>1 month</dd>
+            <dt>Live price</dt>
+            <dd><span class="visually-hidden">Rupees </span><span aria-hidden="true">Rs&nbsp;</span>1,500</dd>
+            <dt>Recorded price</dt>
+            <dd><span class="visually-hidden">Rupees </span><span aria-hidden="true">Rs&nbsp;</span>1,000</dd>
+            <dt>Status</dt>
+            <dd><strong>Coming Soon</strong></dd>
+          </dl>
+        </li>
+        <li class="course" id="course-microsoft-excel-advanced" data-group="Microsoft Office" data-level="Advanced" data-status="Coming Soon">
+          <h3>Microsoft Excel Advanced</h3>
+          <dl class="course-facts">
+            <dt>Level</dt>
+            <dd>Advanced</dd>
+            <dt>Length</dt>
+            <dd>2 months</dd>
+            <dt>Live price</dt>
+            <dd><span class="visually-hidden">Rupees </span><span aria-hidden="true">Rs&nbsp;</span>3,000</dd>
+            <dt>Recorded price</dt>
+            <dd><span class="visually-hidden">Rupees </span><span aria-hidden="true">Rs&nbsp;</span>2,500</dd>
+            <dt>Status</dt>
+            <dd><strong>Coming Soon</strong></dd>
+          </dl>
+        </li>
+        <li class="course" id="course-microsoft-powerpoint-basic" data-group="Microsoft Office" data-level="Basic" data-status="Coming Soon">
+          <h3>Microsoft PowerPoint Basic</h3>
+          <dl class="course-facts">
+            <dt>Level</dt>
+            <dd>Basic</dd>
+            <dt>Length</dt>
+            <dd>1 month</dd>
+            <dt>Live price</dt>
+            <dd><span class="visually-hidden">Rupees </span><span aria-hidden="true">Rs&nbsp;</span>1,500</dd>
+            <dt>Recorded price</dt>
+            <dd><span class="visually-hidden">Rupees </span><span aria-hidden="true">Rs&nbsp;</span>1,000</dd>
+            <dt>Status</dt>
+            <dd><strong>Coming Soon</strong></dd>
+          </dl>
+        </li>
+        <li class="course" id="course-microsoft-powerpoint-advanced" data-group="Microsoft Office" data-level="Advanced" data-status="Coming Soon">
+          <h3>Microsoft PowerPoint Advanced</h3>
+          <dl class="course-facts">
+            <dt>Level</dt>
+            <dd>Advanced</dd>
+            <dt>Length</dt>
+            <dd>2 months</dd>
+            <dt>Live price</dt>
+            <dd><span class="visually-hidden">Rupees </span><span aria-hidden="true">Rs&nbsp;</span>3,000</dd>
+            <dt>Recorded price</dt>
+            <dd><span class="visually-hidden">Rupees </span><span aria-hidden="true">Rs&nbsp;</span>2,500</dd>
+            <dt>Status</dt>
+            <dd><strong>Coming Soon</strong></dd>
+          </dl>
+        </li>
+        <li class="course" id="course-outlook-complete" data-group="Microsoft Office" data-level="Complete" data-status="Coming Soon">
+          <h3>Outlook Complete</h3>
+          <dl class="course-facts">
+            <dt>Level</dt>
+            <dd>Complete</dd>
+            <dt>Length</dt>
+            <dd>1 month</dd>
+            <dt>Live price</dt>
+            <dd><span class="visually-hidden">Rupees </span><span aria-hidden="true">Rs&nbsp;</span>1,000</dd>
+            <dt>Recorded price</dt>
+            <dd><span class="visually-hidden">Rupees </span><span aria-hidden="true">Rs&nbsp;</span>500</dd>
+            <dt>Status</dt>
+            <dd><strong>Coming Soon</strong></dd>
+          </dl>
+        </li>
+        </ul>
+      </section>
+      <section class="course-group" aria-labelledby="group-2">
+        <h2 id="group-2">Data and Programming</h2>
+        <ul class="course-list" role="list">
+        <li class="course" id="course-power-bi-basic" data-group="Data and Programming" data-level="Basic" data-status="Coming Soon">
+          <h3>Power BI Basic</h3>
+          <dl class="course-facts">
+            <dt>Level</dt>
+            <dd>Basic</dd>
+            <dt>Length</dt>
+            <dd>1.5 months</dd>
+            <dt>Live price</dt>
+            <dd><span class="visually-hidden">Rupees </span><span aria-hidden="true">Rs&nbsp;</span>3,000</dd>
+            <dt>Recorded price</dt>
+            <dd><span class="visually-hidden">Rupees </span><span aria-hidden="true">Rs&nbsp;</span>2,000</dd>
+            <dt>Status</dt>
+            <dd><strong>Coming Soon</strong></dd>
+          </dl>
+        </li>
+        <li class="course" id="course-power-bi-advanced" data-group="Data and Programming" data-level="Advanced" data-status="Coming Soon">
+          <h3>Power BI Advanced</h3>
+          <dl class="course-facts">
+            <dt>Level</dt>
+            <dd>Advanced</dd>
+            <dt>Length</dt>
+            <dd>1.5 months</dd>
+            <dt>Live price</dt>
+            <dd><span class="visually-hidden">Rupees </span><span aria-hidden="true">Rs&nbsp;</span>5,000</dd>
+            <dt>Recorded price</dt>
+            <dd><span class="visually-hidden">Rupees </span><span aria-hidden="true">Rs&nbsp;</span>4,000</dd>
+            <dt>Status</dt>
+            <dd><strong>Coming Soon</strong></dd>
+          </dl>
+        </li>
+        <li class="course" id="course-power-bi-complete" data-group="Data and Programming" data-level="Complete" data-status="Coming Soon">
+          <h3>Power BI Complete</h3>
+          <dl class="course-facts">
+            <dt>Level</dt>
+            <dd>Complete</dd>
+            <dt>Length</dt>
+            <dd>3 months</dd>
+            <dt>Live price</dt>
+            <dd><span class="visually-hidden">Rupees </span><span aria-hidden="true">Rs&nbsp;</span>5,000</dd>
+            <dt>Recorded price</dt>
+            <dd><span class="visually-hidden">Rupees </span><span aria-hidden="true">Rs&nbsp;</span>4,000</dd>
+            <dt>Status</dt>
+            <dd><strong>Coming Soon</strong></dd>
+          </dl>
+        </li>
+        <li class="course" id="course-tableau-complete" data-group="Data and Programming" data-level="Complete" data-status="Coming Soon">
+          <h3>Tableau Complete</h3>
+          <dl class="course-facts">
+            <dt>Level</dt>
+            <dd>Complete</dd>
+            <dt>Length</dt>
+            <dd>3 months</dd>
+            <dt>Live price</dt>
+            <dd><span class="visually-hidden">Rupees </span><span aria-hidden="true">Rs&nbsp;</span>5,000</dd>
+            <dt>Recorded price</dt>
+            <dd><span class="visually-hidden">Rupees </span><span aria-hidden="true">Rs&nbsp;</span>4,000</dd>
+            <dt>Status</dt>
+            <dd><strong>Coming Soon</strong></dd>
+          </dl>
+        </li>
+        <li class="course" id="course-sql-complete" data-group="Data and Programming" data-level="Complete" data-status="Coming Soon">
+          <h3>SQL Complete</h3>
+          <dl class="course-facts">
+            <dt>Level</dt>
+            <dd>Complete</dd>
+            <dt>Length</dt>
+            <dd>3 months</dd>
+            <dt>Live price</dt>
+            <dd><span class="visually-hidden">Rupees </span><span aria-hidden="true">Rs&nbsp;</span>4,000</dd>
+            <dt>Recorded price</dt>
+            <dd><span class="visually-hidden">Rupees </span><span aria-hidden="true">Rs&nbsp;</span>3,500</dd>
+            <dt>Status</dt>
+            <dd><strong>Coming Soon</strong></dd>
+          </dl>
+        </li>
+        <li class="course" id="course-python-basic" data-group="Data and Programming" data-level="Basic" data-status="Coming Soon">
+          <h3>Python Basic</h3>
+          <dl class="course-facts">
+            <dt>Level</dt>
+            <dd>Basic</dd>
+            <dt>Length</dt>
+            <dd>1.5 months</dd>
+            <dt>Live price</dt>
+            <dd><span class="visually-hidden">Rupees </span><span aria-hidden="true">Rs&nbsp;</span>1,500</dd>
+            <dt>Recorded price</dt>
+            <dd><span class="visually-hidden">Rupees </span><span aria-hidden="true">Rs&nbsp;</span>1,000</dd>
+            <dt>Status</dt>
+            <dd><strong>Coming Soon</strong></dd>
+          </dl>
+        </li>
+        <li class="course" id="course-python-advanced" data-group="Data and Programming" data-level="Advanced" data-status="Coming Soon">
+          <h3>Python Advanced</h3>
+          <dl class="course-facts">
+            <dt>Level</dt>
+            <dd>Advanced</dd>
+            <dt>Length</dt>
+            <dd>1.5 months</dd>
+            <dt>Live price</dt>
+            <dd><span class="visually-hidden">Rupees </span><span aria-hidden="true">Rs&nbsp;</span>3,000</dd>
+            <dt>Recorded price</dt>
+            <dd><span class="visually-hidden">Rupees </span><span aria-hidden="true">Rs&nbsp;</span>2,500</dd>
+            <dt>Status</dt>
+            <dd><strong>Coming Soon</strong></dd>
+          </dl>
+        </li>
+        <li class="course" id="course-python-complete" data-group="Data and Programming" data-level="Complete" data-status="Coming Soon">
+          <h3>Python Complete</h3>
+          <dl class="course-facts">
+            <dt>Level</dt>
+            <dd>Complete</dd>
+            <dt>Length</dt>
+            <dd>3 months</dd>
+            <dt>Live price</dt>
+            <dd><span class="visually-hidden">Rupees </span><span aria-hidden="true">Rs&nbsp;</span>4,000</dd>
+            <dt>Recorded price</dt>
+            <dd><span class="visually-hidden">Rupees </span><span aria-hidden="true">Rs&nbsp;</span>3,500</dd>
+            <dt>Status</dt>
+            <dd><strong>Coming Soon</strong></dd>
+          </dl>
+        </li>
+        </ul>
+      </section>
+      <section class="course-group" aria-labelledby="group-3">
+        <h2 id="group-3">Computer Basics</h2>
+        <ul class="course-list" role="list">
+        <li class="course" id="course-basic-computer" data-group="Computer Basics" data-level="Basic" data-status="Coming Soon">
+          <h3>Basic Computer</h3>
+          <dl class="course-facts">
+            <dt>Level</dt>
+            <dd>Basic</dd>
+            <dt>Length</dt>
+            <dd>1 month</dd>
+            <dt>Live price</dt>
+            <dd><span class="visually-hidden">Rupees </span><span aria-hidden="true">Rs&nbsp;</span>500</dd>
+            <dt>Recorded price</dt>
+            <dd><span class="visually-hidden">Rupees </span><span aria-hidden="true">Rs&nbsp;</span>299</dd>
+            <dt>Status</dt>
+            <dd><strong>Coming Soon</strong></dd>
+          </dl>
+        </li>
+        <li class="course" id="course-advanced-computer" data-group="Computer Basics" data-level="Advanced" data-status="Coming Soon">
+          <h3>Advanced Computer</h3>
+          <dl class="course-facts">
+            <dt>Level</dt>
+            <dd>Advanced</dd>
+            <dt>Length</dt>
+            <dd>1 month</dd>
+            <dt>Live price</dt>
+            <dd><span class="visually-hidden">Rupees </span><span aria-hidden="true">Rs&nbsp;</span>1,000</dd>
+            <dt>Recorded price</dt>
+            <dd><span class="visually-hidden">Rupees </span><span aria-hidden="true">Rs&nbsp;</span>500</dd>
+            <dt>Status</dt>
+            <dd><strong>Coming Soon</strong></dd>
+          </dl>
+        </li>
+        </ul>
+      </section>
+      <section class="course-group" aria-labelledby="group-4">
+        <h2 id="group-4">Screen Readers and Accessibility</h2>
+        <ul class="course-list" role="list">
+        <li class="course" id="course-jaws-mastery" data-group="Screen Readers and Accessibility" data-level="Mastery" data-status="Available Now">
+          <h3>JAWS Mastery</h3>
+          <dl class="course-facts">
+            <dt>Level</dt>
+            <dd>Mastery</dd>
+            <dt>Length</dt>
+            <dd>1 month</dd>
+            <dt>Live price</dt>
+            <dd><span class="visually-hidden">Rupees </span><span aria-hidden="true">Rs&nbsp;</span>1,000</dd>
+            <dt>Recorded price</dt>
+            <dd><span class="visually-hidden">Rupees </span><span aria-hidden="true">Rs&nbsp;</span>500</dd>
+            <dt>Status</dt>
+            <dd><strong>Available Now</strong></dd>
+          </dl>
+          <p class="course-action">This course is open now. <a href="registrations.html#enrolment">Enrol in JAWS Mastery</a>.</p>
+        </li>
+        <li class="course" id="course-nvda-mastery" data-group="Screen Readers and Accessibility" data-level="Mastery" data-status="Coming Soon">
+          <h3>NVDA Mastery</h3>
+          <dl class="course-facts">
+            <dt>Level</dt>
+            <dd>Mastery</dd>
+            <dt>Length</dt>
+            <dd>1 month</dd>
+            <dt>Live price</dt>
+            <dd><span class="visually-hidden">Rupees </span><span aria-hidden="true">Rs&nbsp;</span>1,000</dd>
+            <dt>Recorded price</dt>
+            <dd><span class="visually-hidden">Rupees </span><span aria-hidden="true">Rs&nbsp;</span>500</dd>
+            <dt>Status</dt>
+            <dd><strong>Coming Soon</strong></dd>
+          </dl>
+        </li>
+        <li class="course" id="course-android-basic-with-talkback" data-group="Screen Readers and Accessibility" data-level="Basic" data-status="Coming Soon">
+          <h3>Android Basic with TalkBack</h3>
+          <dl class="course-facts">
+            <dt>Level</dt>
+            <dd>Basic</dd>
+            <dt>Length</dt>
+            <dd>1 month</dd>
+            <dt>Live price</dt>
+            <dd><span class="visually-hidden">Rupees </span><span aria-hidden="true">Rs&nbsp;</span>500</dd>
+            <dt>Recorded price</dt>
+            <dd><span class="visually-hidden">Rupees </span><span aria-hidden="true">Rs&nbsp;</span>299</dd>
+            <dt>Status</dt>
+            <dd><strong>Coming Soon</strong></dd>
+          </dl>
+        </li>
+        <li class="course" id="course-android-advanced-with-talkback" data-group="Screen Readers and Accessibility" data-level="Advanced" data-status="Coming Soon">
+          <h3>Android Advanced with TalkBack</h3>
+          <dl class="course-facts">
+            <dt>Level</dt>
+            <dd>Advanced</dd>
+            <dt>Length</dt>
+            <dd>1 month</dd>
+            <dt>Live price</dt>
+            <dd><span class="visually-hidden">Rupees </span><span aria-hidden="true">Rs&nbsp;</span>1,000</dd>
+            <dt>Recorded price</dt>
+            <dd><span class="visually-hidden">Rupees </span><span aria-hidden="true">Rs&nbsp;</span>500</dd>
+            <dt>Status</dt>
+            <dd><strong>Coming Soon</strong></dd>
+          </dl>
+        </li>
+        </ul>
+      </section>
+      <section class="course-group" aria-labelledby="group-5">
+        <h2 id="group-5">AI</h2>
+        <ul class="course-list" role="list">
+        <li class="course" id="course-ai-basics" data-group="AI" data-level="Basic" data-status="Coming Soon">
+          <h3>AI Basics</h3>
+          <dl class="course-facts">
+            <dt>Level</dt>
+            <dd>Basic</dd>
+            <dt>Length</dt>
+            <dd>1 month</dd>
+            <dt>Live price</dt>
+            <dd><span class="visually-hidden">Rupees </span><span aria-hidden="true">Rs&nbsp;</span>1,500</dd>
+            <dt>Recorded price</dt>
+            <dd><span class="visually-hidden">Rupees </span><span aria-hidden="true">Rs&nbsp;</span>1,000</dd>
+            <dt>Status</dt>
+            <dd><strong>Coming Soon</strong></dd>
+          </dl>
+        </li>
+        <li class="course" id="course-ai-advanced" data-group="AI" data-level="Advanced" data-status="Coming Soon">
+          <h3>AI Advanced</h3>
+          <dl class="course-facts">
+            <dt>Level</dt>
+            <dd>Advanced</dd>
+            <dt>Length</dt>
+            <dd>2 months</dd>
+            <dt>Live price</dt>
+            <dd><span class="visually-hidden">Rupees </span><span aria-hidden="true">Rs&nbsp;</span>3,000</dd>
+            <dt>Recorded price</dt>
+            <dd><span class="visually-hidden">Rupees </span><span aria-hidden="true">Rs&nbsp;</span>2,500</dd>
+            <dt>Status</dt>
+            <dd><strong>Coming Soon</strong></dd>
+          </dl>
+        </li>
+        <li class="course" id="course-ai-for-students" data-group="AI" data-level="Foundation" data-status="Coming Soon">
+          <h3>AI for Students</h3>
+          <dl class="course-facts">
+            <dt>Level</dt>
+            <dd>Foundation</dd>
+            <dt>Length</dt>
+            <dd>1 month</dd>
+            <dt>Live price</dt>
+            <dd><span class="visually-hidden">Rupees </span><span aria-hidden="true">Rs&nbsp;</span>1,500</dd>
+            <dt>Recorded price</dt>
+            <dd><span class="visually-hidden">Rupees </span><span aria-hidden="true">Rs&nbsp;</span>1,000</dd>
+            <dt>Status</dt>
+            <dd><strong>Coming Soon</strong></dd>
+          </dl>
+        </li>
+        <li class="course" id="course-ai-for-working-professionals" data-group="AI" data-level="Foundation" data-status="Coming Soon">
+          <h3>AI for Working Professionals</h3>
+          <dl class="course-facts">
+            <dt>Level</dt>
+            <dd>Foundation</dd>
+            <dt>Length</dt>
+            <dd>1 month</dd>
+            <dt>Live price</dt>
+            <dd><span class="visually-hidden">Rupees </span><span aria-hidden="true">Rs&nbsp;</span>1,500</dd>
+            <dt>Recorded price</dt>
+            <dd><span class="visually-hidden">Rupees </span><span aria-hidden="true">Rs&nbsp;</span>1,000</dd>
+            <dt>Status</dt>
+            <dd><strong>Coming Soon</strong></dd>
+          </dl>
+        </li>
+        <li class="course" id="course-prompt-engineering" data-group="AI" data-level="Foundation" data-status="Coming Soon">
+          <h3>Prompt Engineering</h3>
+          <dl class="course-facts">
+            <dt>Level</dt>
+            <dd>Foundation</dd>
+            <dt>Length</dt>
+            <dd>1 month</dd>
+            <dt>Live price</dt>
+            <dd><span class="visually-hidden">Rupees </span><span aria-hidden="true">Rs&nbsp;</span>1,500</dd>
+            <dt>Recorded price</dt>
+            <dd><span class="visually-hidden">Rupees </span><span aria-hidden="true">Rs&nbsp;</span>1,000</dd>
+            <dt>Status</dt>
+            <dd><strong>Coming Soon</strong></dd>
+          </dl>
+        </li>
+        <li class="course" id="course-vibe-coding" data-group="AI" data-level="Foundation" data-status="Coming Soon">
+          <h3>Vibe Coding</h3>
+          <dl class="course-facts">
+            <dt>Level</dt>
+            <dd>Foundation</dd>
+            <dt>Length</dt>
+            <dd>1 month</dd>
+            <dt>Live price</dt>
+            <dd><span class="visually-hidden">Rupees </span><span aria-hidden="true">Rs&nbsp;</span>1,500</dd>
+            <dt>Recorded price</dt>
+            <dd><span class="visually-hidden">Rupees </span><span aria-hidden="true">Rs&nbsp;</span>1,000</dd>
+            <dt>Status</dt>
+            <dd><strong>Coming Soon</strong></dd>
+          </dl>
+        </li>
+        </ul>
+      </section>
+      <section class="course-group" aria-labelledby="group-6">
+        <h2 id="group-6">Digital Marketing and Earning</h2>
+        <ul class="course-list" role="list">
+        <li class="course" id="course-digital-marketing-basics" data-group="Digital Marketing and Earning" data-level="Basic" data-status="Coming Soon">
+          <h3>Digital Marketing Basics</h3>
+          <dl class="course-facts">
+            <dt>Level</dt>
+            <dd>Basic</dd>
+            <dt>Length</dt>
+            <dd>3 months</dd>
+            <dt>Live price</dt>
+            <dd><span class="visually-hidden">Rupees </span><span aria-hidden="true">Rs&nbsp;</span>4,000</dd>
+            <dt>Recorded price</dt>
+            <dd><span class="visually-hidden">Rupees </span><span aria-hidden="true">Rs&nbsp;</span>3,500</dd>
+            <dt>Status</dt>
+            <dd><strong>Coming Soon</strong></dd>
+          </dl>
+        </li>
+        <li class="course" id="course-digital-marketing-advanced" data-group="Digital Marketing and Earning" data-level="Advanced" data-status="Coming Soon">
+          <h3>Digital Marketing Advanced</h3>
+          <dl class="course-facts">
+            <dt>Level</dt>
+            <dd>Advanced</dd>
+            <dt>Length</dt>
+            <dd>6 months</dd>
+            <dt>Live price</dt>
+            <dd><span class="visually-hidden">Rupees </span><span aria-hidden="true">Rs&nbsp;</span>10,000</dd>
+            <dt>Recorded price</dt>
+            <dd><span class="visually-hidden">Rupees </span><span aria-hidden="true">Rs&nbsp;</span>9,500</dd>
+            <dt>Status</dt>
+            <dd><strong>Coming Soon</strong></dd>
+          </dl>
+        </li>
+        <li class="course" id="course-wordpress-complete" data-group="Digital Marketing and Earning" data-level="Complete" data-status="Coming Soon">
+          <h3>WordPress Complete</h3>
+          <dl class="course-facts">
+            <dt>Level</dt>
+            <dd>Complete</dd>
+            <dt>Length</dt>
+            <dd>3 months</dd>
+            <dt>Live price</dt>
+            <dd><span class="visually-hidden">Rupees </span><span aria-hidden="true">Rs&nbsp;</span>4,000</dd>
+            <dt>Recorded price</dt>
+            <dd><span class="visually-hidden">Rupees </span><span aria-hidden="true">Rs&nbsp;</span>3,500</dd>
+            <dt>Status</dt>
+            <dd><strong>Coming Soon</strong></dd>
+          </dl>
+        </li>
+        <li class="course" id="course-affiliate-marketing-complete" data-group="Digital Marketing and Earning" data-level="Complete" data-status="Coming Soon">
+          <h3>Affiliate Marketing Complete</h3>
+          <dl class="course-facts">
+            <dt>Level</dt>
+            <dd>Complete</dd>
+            <dt>Length</dt>
+            <dd>1 month</dd>
+            <dt>Live price</dt>
+            <dd><span class="visually-hidden">Rupees </span><span aria-hidden="true">Rs&nbsp;</span>1,500</dd>
+            <dt>Recorded price</dt>
+            <dd><span class="visually-hidden">Rupees </span><span aria-hidden="true">Rs&nbsp;</span>1,000</dd>
+            <dt>Status</dt>
+            <dd><strong>Coming Soon</strong></dd>
+          </dl>
+        </li>
+        <li class="course" id="course-freelancing-complete" data-group="Digital Marketing and Earning" data-level="Complete" data-status="Coming Soon">
+          <h3>Freelancing Complete</h3>
+          <dl class="course-facts">
+            <dt>Level</dt>
+            <dd>Complete</dd>
+            <dt>Length</dt>
+            <dd>3 months</dd>
+            <dt>Live price</dt>
+            <dd><span class="visually-hidden">Rupees </span><span aria-hidden="true">Rs&nbsp;</span>4,000</dd>
+            <dt>Recorded price</dt>
+            <dd><span class="visually-hidden">Rupees </span><span aria-hidden="true">Rs&nbsp;</span>3,500</dd>
+            <dt>Status</dt>
+            <dd><strong>Coming Soon</strong></dd>
+          </dl>
+        </li>
+        </ul>
+      </section>
+      <section class="course-group" aria-labelledby="group-7">
+        <h2 id="group-7">Finance and Stock Market</h2>
+        <ul class="course-list" role="list">
+        <li class="course" id="course-excel-for-finance" data-group="Finance and Stock Market" data-level="Foundation" data-status="Coming Soon">
+          <h3>Excel for Finance</h3>
+          <dl class="course-facts">
+            <dt>Level</dt>
+            <dd>Foundation</dd>
+            <dt>Length</dt>
+            <dd>1 month</dd>
+            <dt>Live price</dt>
+            <dd><span class="visually-hidden">Rupees </span><span aria-hidden="true">Rs&nbsp;</span>1,500</dd>
+            <dt>Recorded price</dt>
+            <dd><span class="visually-hidden">Rupees </span><span aria-hidden="true">Rs&nbsp;</span>1,000</dd>
+            <dt>Status</dt>
+            <dd><strong>Coming Soon</strong></dd>
+          </dl>
+        </li>
+        <li class="course" id="course-basics-of-stock-market" data-group="Finance and Stock Market" data-level="Basic" data-status="Coming Soon">
+          <h3>Basics of Stock Market</h3>
+          <dl class="course-facts">
+            <dt>Level</dt>
+            <dd>Basic</dd>
+            <dt>Length</dt>
+            <dd>1 month</dd>
+            <dt>Live price</dt>
+            <dd><span class="visually-hidden">Rupees </span><span aria-hidden="true">Rs&nbsp;</span>1,500</dd>
+            <dt>Recorded price</dt>
+            <dd><span class="visually-hidden">Rupees </span><span aria-hidden="true">Rs&nbsp;</span>1,000</dd>
+            <dt>Status</dt>
+            <dd><strong>Coming Soon</strong></dd>
+          </dl>
+        </li>
+        <li class="course" id="course-advanced-stock-market" data-group="Finance and Stock Market" data-level="Advanced" data-status="Coming Soon">
+          <h3>Advanced Stock Market</h3>
+          <dl class="course-facts">
+            <dt>Level</dt>
+            <dd>Advanced</dd>
+            <dt>Length</dt>
+            <dd>2 months</dd>
+            <dt>Live price</dt>
+            <dd><span class="visually-hidden">Rupees </span><span aria-hidden="true">Rs&nbsp;</span>3,000</dd>
+            <dt>Recorded price</dt>
+            <dd><span class="visually-hidden">Rupees </span><span aria-hidden="true">Rs&nbsp;</span>2,500</dd>
+            <dt>Status</dt>
+            <dd><strong>Coming Soon</strong></dd>
+          </dl>
+        </li>
+        <li class="course" id="course-fundamental-and-technical-analysis" data-group="Finance and Stock Market" data-level="Foundation" data-status="Coming Soon">
+          <h3>Fundamental and Technical Analysis</h3>
+          <dl class="course-facts">
+            <dt>Level</dt>
+            <dd>Foundation</dd>
+            <dt>Length</dt>
+            <dd>1 month</dd>
+            <dt>Live price</dt>
+            <dd><span class="visually-hidden">Rupees </span><span aria-hidden="true">Rs&nbsp;</span>1,500</dd>
+            <dt>Recorded price</dt>
+            <dd><span class="visually-hidden">Rupees </span><span aria-hidden="true">Rs&nbsp;</span>1,000</dd>
+            <dt>Status</dt>
+            <dd><strong>Coming Soon</strong></dd>
+          </dl>
+        </li>
+        <li class="course" id="course-mutual-funds-reits-invits-and-etfs" data-group="Finance and Stock Market" data-level="Foundation" data-status="Coming Soon">
+          <h3>Mutual Funds, REITs, InvITs and ETFs</h3>
+          <dl class="course-facts">
+            <dt>Level</dt>
+            <dd>Foundation</dd>
+            <dt>Length</dt>
+            <dd>1 month</dd>
+            <dt>Live price</dt>
+            <dd><span class="visually-hidden">Rupees </span><span aria-hidden="true">Rs&nbsp;</span>1,500</dd>
+            <dt>Recorded price</dt>
+            <dd><span class="visually-hidden">Rupees </span><span aria-hidden="true">Rs&nbsp;</span>1,000</dd>
+            <dt>Status</dt>
+            <dd><strong>Coming Soon</strong></dd>
+          </dl>
+        </li>
+        </ul>
+      </section>
+      <section class="course-group" aria-labelledby="group-8">
+        <h2 id="group-8">Career</h2>
+        <ul class="course-list" role="list">
+        <li class="course" id="course-resume-cv-and-linkedin-optimisation" data-group="Career" data-level="Career Pack" data-status="Coming Soon">
+          <h3>Resume, CV and LinkedIn Optimisation</h3>
+          <dl class="course-facts">
+            <dt>Level</dt>
+            <dd>Career Pack</dd>
+            <dt>Length</dt>
+            <dd>1 month</dd>
+            <dt>Live price</dt>
+            <dd><span class="visually-hidden">Rupees </span><span aria-hidden="true">Rs&nbsp;</span>2,000</dd>
+            <dt>Recorded price</dt>
+            <dd><span class="visually-hidden">Rupees </span><span aria-hidden="true">Rs&nbsp;</span>1,500</dd>
+            <dt>Status</dt>
+            <dd><strong>Coming Soon</strong></dd>
+          </dl>
+          <p class="course-note">The live and recorded prices shown are for the Career Pack, which covers this course and the other career course.</p>
+        </li>
+        <li class="course" id="course-interview-preparation-and-business-communication" data-group="Career" data-level="Career Pack" data-status="Coming Soon">
+          <h3>Interview Preparation and Business Communication</h3>
+          <dl class="course-facts">
+            <dt>Level</dt>
+            <dd>Career Pack</dd>
+            <dt>Length</dt>
+            <dd>1 month</dd>
+            <dt>Live price</dt>
+            <dd><span class="visually-hidden">Rupees </span><span aria-hidden="true">Rs&nbsp;</span>2,000</dd>
+            <dt>Recorded price</dt>
+            <dd><span class="visually-hidden">Rupees </span><span aria-hidden="true">Rs&nbsp;</span>1,500</dd>
+            <dt>Status</dt>
+            <dd><strong>Coming Soon</strong></dd>
+          </dl>
+          <p class="course-note">The live and recorded prices shown are for the Career Pack, which covers this course and the other career course.</p>
+        </li>
+        <li class="course" id="course-google-workspace-gmail-drive-docs-sheets" data-group="Career" data-level="Basic" data-status="Coming Soon">
+          <h3>Google Workspace (Gmail, Drive, Docs, Sheets)</h3>
+          <dl class="course-facts">
+            <dt>Level</dt>
+            <dd>Basic</dd>
+            <dt>Length</dt>
+            <dd>1 month</dd>
+            <dt>Live price</dt>
+            <dd><span class="visually-hidden">Rupees </span><span aria-hidden="true">Rs&nbsp;</span>500</dd>
+            <dt>Recorded price</dt>
+            <dd><span class="visually-hidden">Rupees </span><span aria-hidden="true">Rs&nbsp;</span>299</dd>
+            <dt>Status</dt>
+            <dd><strong>Coming Soon</strong></dd>
+          </dl>
+        </li>
+        <li class="course" id="course-management-skills" data-group="Career" data-level="Foundation" data-status="Coming Soon">
+          <h3>Management Skills</h3>
+          <dl class="course-facts">
+            <dt>Level</dt>
+            <dd>Foundation</dd>
+            <dt>Length</dt>
+            <dd>1 month</dd>
+            <dt>Live price</dt>
+            <dd><span class="visually-hidden">Rupees </span><span aria-hidden="true">Rs&nbsp;</span>1,500</dd>
+            <dt>Recorded price</dt>
+            <dd><span class="visually-hidden">Rupees </span><span aria-hidden="true">Rs&nbsp;</span>1,000</dd>
+            <dt>Status</dt>
+            <dd><strong>Coming Soon</strong></dd>
+          </dl>
+        </li>
+        </ul>
+      </section>
+      <section class="course-group" aria-labelledby="group-9">
+        <h2 id="group-9">Business</h2>
+        <ul class="course-list" role="list">
+        <li class="course" id="course-business-start-up-for-visually-impaired" data-group="Business" data-level="Foundation" data-status="Coming Soon">
+          <h3>Business Start-up for Visually Impaired</h3>
+          <dl class="course-facts">
+            <dt>Level</dt>
+            <dd>Foundation</dd>
+            <dt>Length</dt>
+            <dd>1 month</dd>
+            <dt>Live price</dt>
+            <dd><span class="visually-hidden">Rupees </span><span aria-hidden="true">Rs&nbsp;</span>1,500</dd>
+            <dt>Recorded price</dt>
+            <dd><span class="visually-hidden">Rupees </span><span aria-hidden="true">Rs&nbsp;</span>1,000</dd>
+            <dt>Status</dt>
+            <dd><strong>Coming Soon</strong></dd>
+          </dl>
+        </li>
+        </ul>
+      </section>
+
+  </div>
+</main>
+<footer class="site-footer">
+  <div class="wrap">
+    <p>Accessible Study Hub, Hyderabad, India. Email <a href="mailto:accessibleknowledgehub@gmail.com">accessibleknowledgehub@gmail.com</a>.</p>
+    <nav aria-label="Footer">
+      <ul class="nav-list" role="list">
+        <li><a href="accessibility-statement.html">Accessibility Statement</a></li>
+        <li><a href="privacy-policy.html">Privacy Policy</a></li>
+        <li><a href="terms-and-conditions.html">Terms and Conditions</a></li>
+        <li><a href="contact-us.html">Contact us</a></li>
+      </ul>
+    </nav>
+  </div>
+</footer>
+<script src="site.js"></script>
+</body>
+</html>

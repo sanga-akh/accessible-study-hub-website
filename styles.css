@@ -1,0 +1,179 @@
+/* Accessible Study Hub — one stylesheet for every page.
+   Priorities: readable type, strong contrast, no motion, reflow at 320px and 200% zoom. */
+
+:root {
+  --paper: #ffffff;
+  --ink: #14161a;
+  --muted: #444a52;
+  --rule: #5a6270;
+  --link: #0b4fa8;
+  --visited: #5a2d82;
+  --panel: #f1f4f8;
+}
+
+*, *::before, *::after { box-sizing: border-box; }
+
+html { -webkit-text-size-adjust: 100%; }
+
+body {
+  margin: 0;
+  background: var(--paper);
+  color: var(--ink);
+  font-family: system-ui, -apple-system, "Segoe UI", Roboto, "Noto Sans", Arial, sans-serif;
+  font-size: 1.25rem;
+  line-height: 1.6;
+  overflow-wrap: break-word;
+}
+
+.wrap { max-width: 60rem; margin: 0 auto; padding: 0 1rem; }
+
+main { padding: 1.5rem 0 3rem; }
+
+main p, main li, main dd, main dt { max-width: 40em; }
+
+h1, h2, h3 { line-height: 1.25; margin: 2rem 0 0.75rem; }
+h1 { font-size: 2rem; margin-top: 0.5rem; }
+h2 { font-size: 1.6rem; }
+h3 { font-size: 1.25rem; }
+
+p { margin: 0 0 1rem; }
+
+ul, ol { margin: 0 0 1rem; padding-left: 1.5rem; }
+li { margin-bottom: 0.4rem; }
+
+a { color: var(--link); text-decoration: underline; text-underline-offset: 0.15em; text-decoration-thickness: 2px; }
+a:visited { color: var(--visited); }
+a:hover { text-decoration-thickness: 3px; }
+
+a:focus, button:focus, input:focus, select:focus, textarea:focus, summary:focus, [tabindex]:focus {
+  outline: 3px solid #14161a;
+  outline-offset: 2px;
+}
+a:focus { background: #ffe98a; color: #14161a; }
+
+.skip-link {
+  position: absolute;
+  top: -100px;
+  left: 1rem;
+  z-index: 20;
+  padding: 0.75rem 1rem;
+  background: #14161a;
+  color: #ffffff;
+  font-weight: 700;
+  text-decoration: none;
+}
+.skip-link:focus { top: 0.5rem; color: #ffffff; background: #14161a; }
+
+.site-header { border-bottom: 3px solid var(--rule); padding: 0.75rem 0 1rem; }
+.site-name { margin: 0 0 0.75rem; font-size: 1.5rem; font-weight: 700; max-width: none; }
+.site-name a { color: var(--ink); text-decoration: none; }
+.site-name a:hover, .site-name a:focus { text-decoration: underline; }
+
+.nav-list { list-style: none; display: flex; flex-wrap: wrap; gap: 0.25rem 0.5rem; margin: 0; padding: 0; }
+.nav-list li { margin: 0; }
+.nav-list a {
+  display: flex;
+  align-items: center;
+  min-height: 48px;
+  padding: 0.5rem 0.75rem;
+  border: 2px solid transparent;
+  border-radius: 4px;
+  text-decoration: underline;
+}
+.nav-list a:hover { border-color: var(--rule); }
+.nav-list a[aria-current="page"] { font-weight: 700; border-color: var(--rule); background: var(--panel); }
+
+.site-footer { border-top: 3px solid var(--rule); padding: 1.5rem 0 2.5rem; margin-top: 2rem; }
+.site-footer p { max-width: 40em; }
+
+.visually-hidden {
+  position: absolute !important;
+  width: 1px; height: 1px;
+  margin: -1px; padding: 0;
+  overflow: hidden;
+  clip: rect(0 0 0 0);
+  clip-path: inset(50%);
+  white-space: nowrap;
+  border: 0;
+}
+
+.lead { font-size: 1.35rem; }
+
+.panel { background: var(--panel); border-left: 6px solid var(--rule); padding: 1rem 1.25rem; margin: 1.5rem 0; }
+.panel > :last-child { margin-bottom: 0; }
+
+.course-group { margin-top: 2.5rem; }
+.course-list { list-style: none; padding: 0; margin: 0; }
+.course { border-top: 2px solid var(--rule); padding: 1rem 0 1.25rem; margin: 0; max-width: none; }
+.course h3 { margin-top: 0; }
+.course-facts { display: grid; grid-template-columns: max-content 1fr; gap: 0.2rem 1rem; margin: 0.5rem 0 0; }
+.course-facts dt { font-weight: 700; }
+.course-facts dd { margin: 0; }
+.course-note { margin-top: 0.75rem; color: var(--muted); }
+.course-action { margin-top: 0.75rem; font-weight: 700; }
+
+.filter-panel { border: 2px solid var(--rule); border-radius: 4px; padding: 1rem 1.25rem; margin: 1.5rem 0; }
+.filter-row { display: flex; flex-wrap: wrap; gap: 1rem; align-items: flex-end; }
+.filter-row .form-field { margin: 0; }
+#filter-status { font-weight: 700; margin-top: 1rem; }
+
+.form-field { margin: 0 0 1.5rem; }
+label, legend { font-weight: 700; }
+label { display: block; margin-bottom: 0.35rem; }
+input, select, textarea {
+  font: inherit;
+  color: var(--ink);
+  background: #ffffff;
+  border: 2px solid var(--rule);
+  border-radius: 4px;
+  padding: 0.6rem;
+  min-height: 48px;
+  width: 100%;
+  max-width: 34rem;
+}
+textarea { min-height: 9rem; }
+select { max-width: 34rem; }
+input[type="radio"] { width: 1.5rem; height: 1.5rem; min-height: 0; margin-right: 0.6rem; vertical-align: middle; }
+.radio-row { display: flex; align-items: center; margin-bottom: 0.75rem; }
+.radio-row label { display: inline; margin: 0; font-weight: 400; }
+
+.hint { display: block; color: var(--muted); font-size: 1.05rem; margin: 0.35rem 0 0; max-width: 34rem; }
+.field-error { display: block; font-weight: 700; margin: 0.4rem 0 0; border-left: 5px solid #14161a; padding-left: 0.6rem; max-width: 34rem; }
+.field-error[hidden] { display: none; }
+
+fieldset { border: 2px solid var(--rule); border-radius: 4px; padding: 1rem 1.25rem; margin: 0 0 1.5rem; }
+legend { padding: 0 0.4rem; }
+
+button {
+  font: inherit;
+  min-height: 48px;
+  padding: 0.6rem 1.5rem;
+  background: var(--ink);
+  color: #ffffff;
+  border: 2px solid var(--ink);
+  border-radius: 4px;
+  cursor: pointer;
+}
+button:hover { background: #000000; }
+button:focus { outline: 3px solid #14161a; outline-offset: 3px; }
+button.secondary { background: #ffffff; color: var(--ink); }
+
+.error-summary { border: 4px solid #14161a; padding: 0.75rem 1.25rem; margin: 0 0 1.5rem; }
+.error-summary[hidden] { display: none; }
+.error-summary h3 { margin-top: 0.5rem; }
+.form-status { font-weight: 700; margin-top: 1rem; }
+
+.article { border-top: 2px solid var(--rule); margin-top: 2.5rem; padding-top: 0.5rem; }
+.article-meta { color: var(--muted); margin-bottom: 1rem; }
+
+.list-plain { list-style: none; padding-left: 0; }
+
+@media (max-width: 34em) {
+  .course-facts { grid-template-columns: 1fr; gap: 0; }
+  .course-facts dd { margin: 0 0 0.5rem; }
+  h1 { font-size: 1.75rem; }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after { animation: none !important; transition: none !important; }
+}
