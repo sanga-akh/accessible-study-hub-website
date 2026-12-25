@@ -16,7 +16,7 @@ import {
 } from 'https://www.gstatic.com/firebasejs/11.6.0/firebase-auth.js';
 import { getFirestore, collection, addDoc, serverTimestamp, doc, getDoc, query, where, getDocs }
   from 'https://www.gstatic.com/firebasejs/11.6.0/firebase-firestore.js';
-import { describeCourses, describeRegistrations } from './account-format.js';
+import { describeCourses, describeRegistrations, describeSubmissions } from './account-format.js';
 import { courseTitles } from './course-titles.js';
 
 var app = initializeApp(firebaseConfig);
@@ -231,6 +231,21 @@ function loadAccountData(user) {
       coursesLine.textContent = 'Your courses: ' + describeCourses(docs, courseTitles).join('; ') + '.';
     }).catch(function () {
       explainBlocked(coursesLine, 'The courses you are enrolled in');
+    });
+  }
+
+  var submissionsLine = document.getElementById('account-submissions');
+  if (submissionsLine) {
+    getDocs(query(collection(db, 'submissions'), where('userId', '==', user.uid))).then(function (snapshot) {
+      var docs = [];
+      snapshot.forEach(function (item) { docs.push({ id: item.id, data: item.data() }); });
+      if (docs.length === 0) {
+        submissionsLine.textContent = 'You have not sent any payment reference, feedback or internship application yet.';
+        return;
+      }
+      submissionsLine.textContent = 'Your submissions: ' + describeSubmissions(docs).join('; ') + '.';
+    }).catch(function () {
+      explainBlocked(submissionsLine, 'The submissions you have sent');
     });
   }
 

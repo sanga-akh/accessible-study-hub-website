@@ -43,6 +43,19 @@ var KIND_WORDS = {
   internship: 'Internship application'
 };
 
+export function describeSubmissions(docs) {
+  var lines = [];
+  docs.forEach(function (item) {
+    var data = item.data || {};
+    var kind = KIND_WORDS[data.kind] || (data.kind ? String(data.kind).replace(/_/g, ' ') : 'Submission');
+    var when = asDate(data.createdAt) || asDate(data.submittedAt) || asDate(data.updatedAt);
+    var line = kind;
+    if (when) { line = line + ' (' + when + ')'; }
+    lines.push(line);
+  });
+  return lines;
+}
+
 export function describeRegistrations(docs) {
   var lines = [];
   docs.forEach(function (item) {
