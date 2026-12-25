@@ -327,19 +327,14 @@ function loadAccountData(user) {
 
 function focusTarget() {
   if (window.location.hash === '#signout') {
+    openPanel(null);
     signOut(auth).then(function () {
       say(statusLine, say2('You are signed out.', 'आप साइन आउट हो गए हैं।'));
-      var heading = document.getElementById('account-heading');
-      if (heading) { heading.setAttribute('tabindex', '-1'); heading.focus(); }
     });
     return;
   }
   if (window.location.hash === '#account') {
-    var target = document.getElementById('signin-email') || document.getElementById('account-heading');
-    if (target) {
-      if (target.tagName === 'H2') { target.setAttribute('tabindex', '-1'); }
-      target.focus();
-    }
+    openPanel(window.ASH_ACCOUNT ? null : 'signin-email');
   }
 }
 

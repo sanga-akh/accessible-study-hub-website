@@ -89,11 +89,7 @@
     }
 
     Array.prototype.forEach.call(document.querySelectorAll('.lang-option'), function (option) {
-      if (option.getAttribute('data-lang') === (hindi ? 'hi' : 'en')) {
-        option.setAttribute('aria-current', 'true');
-      } else {
-        option.removeAttribute('aria-current');
-      }
+      option.setAttribute('aria-pressed', option.getAttribute('data-lang') === (hindi ? 'hi' : 'en') ? 'true' : 'false');
     });
 
     if (announce && languageStatus) {
@@ -172,6 +168,29 @@
     });
 
     applyFilters();
+  }
+
+  /* ---------- A form slot that never loaded still says something honest ---------- */
+
+  var formSlot = document.getElementById('form-slot');
+  var formSlotStatus = document.getElementById('form-slot-status');
+
+  if (formSlot && formSlotStatus) {
+    var startingText = formSlotStatus.textContent;
+    window.setTimeout(function () {
+      if (formSlot.querySelector('form')) { return; }
+      if (formSlotStatus.textContent !== startingText) { return; }
+      var fallbackId = formSlot.getAttribute('data-fallback');
+      var fallback = fallbackId ? document.getElementById(fallbackId) : null;
+      if (fallback) {
+        fallback.hidden = false;
+        formSlotStatus.textContent = '';
+        return;
+      }
+      formSlotStatus.textContent = say(
+        'The list of workshops could not be read just now. Please try again in a few minutes, or write to ' + EMAIL + '.',
+        'वर्कशॉप की सूची अभी पढ़ी नहीं जा सकी। कुछ मिनट बाद दोबारा कोशिश करें, या ' + EMAIL + ' पर लिखें।');
+    }, 10000);
   }
 
   /* ---------- Registrations: validate, then hand the details to email ---------- */
