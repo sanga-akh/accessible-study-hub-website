@@ -101,9 +101,15 @@
         section.hidden = !visible;
       });
 
-      statusLine.textContent = 'Showing ' + shown + ' of ' + total + ' courses. ' +
-        'Group: ' + groupSelect.options[groupSelect.selectedIndex].text + '. ' +
-        'Level: ' + levelSelect.options[levelSelect.selectedIndex].text + '.';
+      var groupText = groupSelect.options[groupSelect.selectedIndex].text;
+      var levelText = levelSelect.options[levelSelect.selectedIndex].text;
+      if (document.documentElement.getAttribute('data-lang') === 'hi') {
+        statusLine.textContent = total + ' में से ' + shown + ' कोर्स दिख रहे हैं। ' +
+          'समूह: ' + groupText + '। स्तर: ' + levelText + '।';
+      } else {
+        statusLine.textContent = 'Showing ' + shown + ' of ' + total + ' courses. ' +
+          'Group: ' + groupText + '. Level: ' + levelText + '.';
+      }
     };
 
     groupSelect.addEventListener('change', applyFilters);

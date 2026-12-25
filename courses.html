@@ -3,8 +3,8 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title data-hi="">Courses - Accessible Study Hub</title>
-<meta name="description" content="All 43 Accessible Study Hub courses with level, length, live price, recorded price and status, with filters by group and by level." data-hi="">
+<title data-hi="कोर्स - Accessible Study Hub">Courses - Accessible Study Hub</title>
+<meta name="description" content="All 43 Accessible Study Hub courses with level, length, live price, recorded price and status, with filters by group and by level." data-hi="Accessible Study Hub के सभी 43 कोर्स, स्तर, अवधि, लाइव कीमत, रिकॉर्डेड कीमत और स्थिति के साथ, समूह और स्तर से छाँटने की सुविधा।">
 <link rel="stylesheet" href="styles.css">
 <link rel="icon" href="favicon.svg" type="image/svg+xml">
 </head>
@@ -13,7 +13,13 @@
 <header class="site-header">
   <div class="wrap">
     <p class="site-name"><a href="index.html">Accessible Study Hub</a></p>
-
+    <div class="lang-switch" role="group" aria-label="Language" data-aria-hi="भाषा">
+      <span class="lang-label">Language</span>
+      <ul role="list">
+        <li><a href="#" class="lang-option" data-lang="en" lang="en" aria-current="true">English</a></li>
+        <li><a href="#" class="lang-option" data-lang="hi" lang="hi">हिंदी</a></li>
+      </ul>
+    </div>
     <nav aria-label="Main">
       <ul class="nav-list" role="list">
         <li><a href="index.html" data-hi="होम">Home</a></li>
@@ -30,46 +36,46 @@
     </nav>
   </div>
 </header>
-
+<p id="lang-status" class="visually-hidden" role="status"></p>
 <main id="main">
   <div class="wrap">
-      <h1>Courses</h1>
-      <p class="lead">43 courses in 9 groups. Every course shows its level, its length, its live price, its recorded price and its status.</p>
+      <h1 data-hi="कोर्स">Courses</h1>
+      <p class="lead" data-hi="9 समूहों में 43 कोर्स। हर कोर्स पर उसका स्तर, अवधि, लाइव कीमत, रिकॉर्डेड कीमत और स्थिति दिखाई गई है।">43 courses in 9 groups. Every course shows its level, its length, its live price, its recorded price and its status.</p>
 
-      <h2>What the two statuses mean</h2>
+      <h2 data-hi="दोनों स्थितियों का मतलब">What the two statuses mean</h2>
       <dl>
-        <dt>Available Now</dt>
-        <dd>The course is running and can be bought today.</dd>
-        <dt>Coming Soon</dt>
-        <dd>The course is still being built and cannot be bought yet.</dd>
+        <dt data-hi="अभी उपलब्ध">Available Now</dt>
+        <dd data-hi="यह कोर्स चल रहा है और आज खरीदा जा सकता है।">The course is running and can be bought today.</dd>
+        <dt data-hi="जल्द आ रहा है">Coming Soon</dt>
+        <dd data-hi="यह कोर्स अभी बन रहा है और अभी खरीदा नहीं जा सकता।">The course is still being built and cannot be bought yet.</dd>
       </dl>
-      <p>Only JAWS Mastery is Available Now. Every other course is Coming Soon. A Coming Soon course can be looked at but not bought: there is no payment button, no cart and no checkout on this page.</p>
+      <p data-hi="सिर्फ़ JAWS Mastery अभी उपलब्ध है। बाकी सभी कोर्स जल्द आ रहे हैं। जल्द आ रहे कोर्स को देखा जा सकता है, खरीदा नहीं जा सकता: इस पेज पर कोई भुगतान बटन, कार्ट या चेकआउट नहीं है।">Only JAWS Mastery is Available Now. Every other course is Coming Soon. A Coming Soon course can be looked at but not bought: there is no payment button, no cart and no checkout on this page.</p>
 
-      <h2>Prices and payment</h2>
-      <p>All prices are in Indian rupees. Online payment is not live yet, so no payment is taken on this site. When you enrol, the team contacts you by email to complete the payment and give you the joining details.</p>
+      <h2 data-hi="कीमतें और भुगतान">Prices and payment</h2>
+      <p data-hi="सभी कीमतें भारतीय रुपयों में हैं। ऑनलाइन भुगतान अभी शुरू नहीं हुआ है, इसलिए इस साइट पर कोई भुगतान नहीं लिया जाता। दाख़िला लेने पर टीम आपसे ईमेल पर संपर्क करके भुगतान और जुड़ने की जानकारी देती है।">All prices are in Indian rupees. Online payment is not live yet, so no payment is taken on this site. When you enrol, the team contacts you by email to complete the payment and give you the joining details.</p>
 
-      <h2>Find a course</h2>
+      <h2 data-hi="कोर्स खोजें">Find a course</h2>
       <form id="course-filters" class="filter-panel" hidden>
         <div class="filter-row">
           <div class="form-field">
-            <label for="filter-group">Filter by group</label>
+            <label for="filter-group" data-hi="समूह से छाँटें">Filter by group</label>
             <select id="filter-group" name="group">
-              <option value="all">All groups</option>
-              <option value="Microsoft Office">Microsoft Office</option>
-              <option value="Data and Programming">Data and Programming</option>
-              <option value="Computer Basics">Computer Basics</option>
-              <option value="Screen Readers and Accessibility">Screen Readers and Accessibility</option>
-              <option value="AI">AI</option>
-              <option value="Digital Marketing and Earning">Digital Marketing and Earning</option>
-              <option value="Finance and Stock Market">Finance and Stock Market</option>
-              <option value="Career">Career</option>
-              <option value="Business">Business</option>
+              <option value="all" data-hi="सभी समूह">All groups</option>
+              <option value="Microsoft Office" data-hi="Microsoft Office">Microsoft Office</option>
+              <option value="Data and Programming" data-hi="डेटा और प्रोग्रामिंग">Data and Programming</option>
+              <option value="Computer Basics" data-hi="कंप्यूटर बेसिक्स">Computer Basics</option>
+              <option value="Screen Readers and Accessibility" data-hi="स्क्रीन रीडर और सुगम्यता">Screen Readers and Accessibility</option>
+              <option value="AI" data-hi="AI">AI</option>
+              <option value="Digital Marketing and Earning" data-hi="डिजिटल मार्केटिंग और कमाई">Digital Marketing and Earning</option>
+              <option value="Finance and Stock Market" data-hi="फ़ाइनेंस और शेयर बाज़ार">Finance and Stock Market</option>
+              <option value="Career" data-hi="करियर">Career</option>
+              <option value="Business" data-hi="व्यवसाय">Business</option>
             </select>
           </div>
           <div class="form-field">
-            <label for="filter-level">Filter by level</label>
+            <label for="filter-level" data-hi="स्तर से छाँटें">Filter by level</label>
             <select id="filter-level" name="level">
-              <option value="all">All levels</option>
+              <option value="all" data-hi="सभी स्तर">All levels</option>
               <option value="Basic">Basic</option>
               <option value="Foundation">Foundation</option>
               <option value="Advanced">Advanced</option>
@@ -78,703 +84,703 @@
               <option value="Career Pack">Career Pack</option>
             </select>
           </div>
-          <p class="form-field"><button type="button" id="filter-reset" class="secondary">Show all courses</button></p>
+          <p class="form-field"><button type="button" id="filter-reset" class="secondary" data-hi="सभी कोर्स दिखाएँ">Show all courses</button></p>
         </div>
-        <p id="filter-status" role="status">Showing all 43 courses.</p>
+        <p id="filter-status" role="status" data-hi="सभी 43 कोर्स दिख रहे हैं।">Showing all 43 courses.</p>
       </form>
       <noscript>
-        <p>The filters need JavaScript. Every course is listed in full below, so nothing is hidden.</p>
+        <p data-hi="छाँटने के लिए JavaScript चाहिए। नीचे सभी कोर्स पूरे दिखाए गए हैं, कुछ भी छिपा नहीं है।">The filters need JavaScript. Every course is listed in full below, so nothing is hidden.</p>
       </noscript>
 
       <section class="course-group" aria-labelledby="group-1">
-        <h2 id="group-1">Microsoft Office</h2>
+        <h2 id="group-1" data-hi="Microsoft Office">Microsoft Office</h2>
         <ul class="course-list" role="list">
         <li class="course" id="course-ms-office-complete" data-group="Microsoft Office" data-level="Complete" data-status="Coming Soon">
           <h3>MS Office Complete</h3>
           <dl class="course-facts">
-            <dt>Level</dt>
+            <dt data-hi="स्तर">Level</dt>
             <dd>Complete</dd>
-            <dt>Length</dt>
-            <dd>3 months</dd>
-            <dt>Live price</dt>
-            <dd><span class="visually-hidden">Rupees </span><span aria-hidden="true">Rs&nbsp;</span>4,000</dd>
-            <dt>Recorded price</dt>
-            <dd><span class="visually-hidden">Rupees </span><span aria-hidden="true">Rs&nbsp;</span>3,500</dd>
-            <dt>Status</dt>
-            <dd><strong>Coming Soon</strong></dd>
+            <dt data-hi="अवधि">Length</dt>
+            <dd data-hi="3 महीने">3 months</dd>
+            <dt data-hi="लाइव कीमत">Live price</dt>
+            <dd><span class="visually-hidden" data-hi="रुपये ">Rupees </span><span aria-hidden="true" data-hi="रु ">Rs&nbsp;</span>4,000</dd>
+            <dt data-hi="रिकॉर्डेड कीमत">Recorded price</dt>
+            <dd><span class="visually-hidden" data-hi="रुपये ">Rupees </span><span aria-hidden="true" data-hi="रु ">Rs&nbsp;</span>3,500</dd>
+            <dt data-hi="स्थिति">Status</dt>
+            <dd><strong data-hi="जल्द आ रहा है">Coming Soon</strong></dd>
           </dl>
         </li>
         <li class="course" id="course-microsoft-word-basic" data-group="Microsoft Office" data-level="Basic" data-status="Coming Soon">
           <h3>Microsoft Word Basic</h3>
           <dl class="course-facts">
-            <dt>Level</dt>
+            <dt data-hi="स्तर">Level</dt>
             <dd>Basic</dd>
-            <dt>Length</dt>
-            <dd>1 month</dd>
-            <dt>Live price</dt>
-            <dd><span class="visually-hidden">Rupees </span><span aria-hidden="true">Rs&nbsp;</span>1,500</dd>
-            <dt>Recorded price</dt>
-            <dd><span class="visually-hidden">Rupees </span><span aria-hidden="true">Rs&nbsp;</span>1,000</dd>
-            <dt>Status</dt>
-            <dd><strong>Coming Soon</strong></dd>
+            <dt data-hi="अवधि">Length</dt>
+            <dd data-hi="1 महीना">1 month</dd>
+            <dt data-hi="लाइव कीमत">Live price</dt>
+            <dd><span class="visually-hidden" data-hi="रुपये ">Rupees </span><span aria-hidden="true" data-hi="रु ">Rs&nbsp;</span>1,500</dd>
+            <dt data-hi="रिकॉर्डेड कीमत">Recorded price</dt>
+            <dd><span class="visually-hidden" data-hi="रुपये ">Rupees </span><span aria-hidden="true" data-hi="रु ">Rs&nbsp;</span>1,000</dd>
+            <dt data-hi="स्थिति">Status</dt>
+            <dd><strong data-hi="जल्द आ रहा है">Coming Soon</strong></dd>
           </dl>
         </li>
         <li class="course" id="course-microsoft-word-advanced" data-group="Microsoft Office" data-level="Advanced" data-status="Coming Soon">
           <h3>Microsoft Word Advanced</h3>
           <dl class="course-facts">
-            <dt>Level</dt>
+            <dt data-hi="स्तर">Level</dt>
             <dd>Advanced</dd>
-            <dt>Length</dt>
-            <dd>2 months</dd>
-            <dt>Live price</dt>
-            <dd><span class="visually-hidden">Rupees </span><span aria-hidden="true">Rs&nbsp;</span>3,000</dd>
-            <dt>Recorded price</dt>
-            <dd><span class="visually-hidden">Rupees </span><span aria-hidden="true">Rs&nbsp;</span>2,500</dd>
-            <dt>Status</dt>
-            <dd><strong>Coming Soon</strong></dd>
+            <dt data-hi="अवधि">Length</dt>
+            <dd data-hi="2 महीने">2 months</dd>
+            <dt data-hi="लाइव कीमत">Live price</dt>
+            <dd><span class="visually-hidden" data-hi="रुपये ">Rupees </span><span aria-hidden="true" data-hi="रु ">Rs&nbsp;</span>3,000</dd>
+            <dt data-hi="रिकॉर्डेड कीमत">Recorded price</dt>
+            <dd><span class="visually-hidden" data-hi="रुपये ">Rupees </span><span aria-hidden="true" data-hi="रु ">Rs&nbsp;</span>2,500</dd>
+            <dt data-hi="स्थिति">Status</dt>
+            <dd><strong data-hi="जल्द आ रहा है">Coming Soon</strong></dd>
           </dl>
         </li>
         <li class="course" id="course-microsoft-excel-basic" data-group="Microsoft Office" data-level="Basic" data-status="Coming Soon">
           <h3>Microsoft Excel Basic</h3>
           <dl class="course-facts">
-            <dt>Level</dt>
+            <dt data-hi="स्तर">Level</dt>
             <dd>Basic</dd>
-            <dt>Length</dt>
-            <dd>1 month</dd>
-            <dt>Live price</dt>
-            <dd><span class="visually-hidden">Rupees </span><span aria-hidden="true">Rs&nbsp;</span>1,500</dd>
-            <dt>Recorded price</dt>
-            <dd><span class="visually-hidden">Rupees </span><span aria-hidden="true">Rs&nbsp;</span>1,000</dd>
-            <dt>Status</dt>
-            <dd><strong>Coming Soon</strong></dd>
+            <dt data-hi="अवधि">Length</dt>
+            <dd data-hi="1 महीना">1 month</dd>
+            <dt data-hi="लाइव कीमत">Live price</dt>
+            <dd><span class="visually-hidden" data-hi="रुपये ">Rupees </span><span aria-hidden="true" data-hi="रु ">Rs&nbsp;</span>1,500</dd>
+            <dt data-hi="रिकॉर्डेड कीमत">Recorded price</dt>
+            <dd><span class="visually-hidden" data-hi="रुपये ">Rupees </span><span aria-hidden="true" data-hi="रु ">Rs&nbsp;</span>1,000</dd>
+            <dt data-hi="स्थिति">Status</dt>
+            <dd><strong data-hi="जल्द आ रहा है">Coming Soon</strong></dd>
           </dl>
         </li>
         <li class="course" id="course-microsoft-excel-advanced" data-group="Microsoft Office" data-level="Advanced" data-status="Coming Soon">
           <h3>Microsoft Excel Advanced</h3>
           <dl class="course-facts">
-            <dt>Level</dt>
+            <dt data-hi="स्तर">Level</dt>
             <dd>Advanced</dd>
-            <dt>Length</dt>
-            <dd>2 months</dd>
-            <dt>Live price</dt>
-            <dd><span class="visually-hidden">Rupees </span><span aria-hidden="true">Rs&nbsp;</span>3,000</dd>
-            <dt>Recorded price</dt>
-            <dd><span class="visually-hidden">Rupees </span><span aria-hidden="true">Rs&nbsp;</span>2,500</dd>
-            <dt>Status</dt>
-            <dd><strong>Coming Soon</strong></dd>
+            <dt data-hi="अवधि">Length</dt>
+            <dd data-hi="2 महीने">2 months</dd>
+            <dt data-hi="लाइव कीमत">Live price</dt>
+            <dd><span class="visually-hidden" data-hi="रुपये ">Rupees </span><span aria-hidden="true" data-hi="रु ">Rs&nbsp;</span>3,000</dd>
+            <dt data-hi="रिकॉर्डेड कीमत">Recorded price</dt>
+            <dd><span class="visually-hidden" data-hi="रुपये ">Rupees </span><span aria-hidden="true" data-hi="रु ">Rs&nbsp;</span>2,500</dd>
+            <dt data-hi="स्थिति">Status</dt>
+            <dd><strong data-hi="जल्द आ रहा है">Coming Soon</strong></dd>
           </dl>
         </li>
         <li class="course" id="course-microsoft-powerpoint-basic" data-group="Microsoft Office" data-level="Basic" data-status="Coming Soon">
           <h3>Microsoft PowerPoint Basic</h3>
           <dl class="course-facts">
-            <dt>Level</dt>
+            <dt data-hi="स्तर">Level</dt>
             <dd>Basic</dd>
-            <dt>Length</dt>
-            <dd>1 month</dd>
-            <dt>Live price</dt>
-            <dd><span class="visually-hidden">Rupees </span><span aria-hidden="true">Rs&nbsp;</span>1,500</dd>
-            <dt>Recorded price</dt>
-            <dd><span class="visually-hidden">Rupees </span><span aria-hidden="true">Rs&nbsp;</span>1,000</dd>
-            <dt>Status</dt>
-            <dd><strong>Coming Soon</strong></dd>
+            <dt data-hi="अवधि">Length</dt>
+            <dd data-hi="1 महीना">1 month</dd>
+            <dt data-hi="लाइव कीमत">Live price</dt>
+            <dd><span class="visually-hidden" data-hi="रुपये ">Rupees </span><span aria-hidden="true" data-hi="रु ">Rs&nbsp;</span>1,500</dd>
+            <dt data-hi="रिकॉर्डेड कीमत">Recorded price</dt>
+            <dd><span class="visually-hidden" data-hi="रुपये ">Rupees </span><span aria-hidden="true" data-hi="रु ">Rs&nbsp;</span>1,000</dd>
+            <dt data-hi="स्थिति">Status</dt>
+            <dd><strong data-hi="जल्द आ रहा है">Coming Soon</strong></dd>
           </dl>
         </li>
         <li class="course" id="course-microsoft-powerpoint-advanced" data-group="Microsoft Office" data-level="Advanced" data-status="Coming Soon">
           <h3>Microsoft PowerPoint Advanced</h3>
           <dl class="course-facts">
-            <dt>Level</dt>
+            <dt data-hi="स्तर">Level</dt>
             <dd>Advanced</dd>
-            <dt>Length</dt>
-            <dd>2 months</dd>
-            <dt>Live price</dt>
-            <dd><span class="visually-hidden">Rupees </span><span aria-hidden="true">Rs&nbsp;</span>3,000</dd>
-            <dt>Recorded price</dt>
-            <dd><span class="visually-hidden">Rupees </span><span aria-hidden="true">Rs&nbsp;</span>2,500</dd>
-            <dt>Status</dt>
-            <dd><strong>Coming Soon</strong></dd>
+            <dt data-hi="अवधि">Length</dt>
+            <dd data-hi="2 महीने">2 months</dd>
+            <dt data-hi="लाइव कीमत">Live price</dt>
+            <dd><span class="visually-hidden" data-hi="रुपये ">Rupees </span><span aria-hidden="true" data-hi="रु ">Rs&nbsp;</span>3,000</dd>
+            <dt data-hi="रिकॉर्डेड कीमत">Recorded price</dt>
+            <dd><span class="visually-hidden" data-hi="रुपये ">Rupees </span><span aria-hidden="true" data-hi="रु ">Rs&nbsp;</span>2,500</dd>
+            <dt data-hi="स्थिति">Status</dt>
+            <dd><strong data-hi="जल्द आ रहा है">Coming Soon</strong></dd>
           </dl>
         </li>
         <li class="course" id="course-outlook-complete" data-group="Microsoft Office" data-level="Complete" data-status="Coming Soon">
           <h3>Outlook Complete</h3>
           <dl class="course-facts">
-            <dt>Level</dt>
+            <dt data-hi="स्तर">Level</dt>
             <dd>Complete</dd>
-            <dt>Length</dt>
-            <dd>1 month</dd>
-            <dt>Live price</dt>
-            <dd><span class="visually-hidden">Rupees </span><span aria-hidden="true">Rs&nbsp;</span>1,000</dd>
-            <dt>Recorded price</dt>
-            <dd><span class="visually-hidden">Rupees </span><span aria-hidden="true">Rs&nbsp;</span>500</dd>
-            <dt>Status</dt>
-            <dd><strong>Coming Soon</strong></dd>
+            <dt data-hi="अवधि">Length</dt>
+            <dd data-hi="1 महीना">1 month</dd>
+            <dt data-hi="लाइव कीमत">Live price</dt>
+            <dd><span class="visually-hidden" data-hi="रुपये ">Rupees </span><span aria-hidden="true" data-hi="रु ">Rs&nbsp;</span>1,000</dd>
+            <dt data-hi="रिकॉर्डेड कीमत">Recorded price</dt>
+            <dd><span class="visually-hidden" data-hi="रुपये ">Rupees </span><span aria-hidden="true" data-hi="रु ">Rs&nbsp;</span>500</dd>
+            <dt data-hi="स्थिति">Status</dt>
+            <dd><strong data-hi="जल्द आ रहा है">Coming Soon</strong></dd>
           </dl>
         </li>
         </ul>
       </section>
       <section class="course-group" aria-labelledby="group-2">
-        <h2 id="group-2">Data and Programming</h2>
+        <h2 id="group-2" data-hi="डेटा और प्रोग्रामिंग">Data and Programming</h2>
         <ul class="course-list" role="list">
         <li class="course" id="course-power-bi-basic" data-group="Data and Programming" data-level="Basic" data-status="Coming Soon">
           <h3>Power BI Basic</h3>
           <dl class="course-facts">
-            <dt>Level</dt>
+            <dt data-hi="स्तर">Level</dt>
             <dd>Basic</dd>
-            <dt>Length</dt>
-            <dd>1.5 months</dd>
-            <dt>Live price</dt>
-            <dd><span class="visually-hidden">Rupees </span><span aria-hidden="true">Rs&nbsp;</span>3,000</dd>
-            <dt>Recorded price</dt>
-            <dd><span class="visually-hidden">Rupees </span><span aria-hidden="true">Rs&nbsp;</span>2,000</dd>
-            <dt>Status</dt>
-            <dd><strong>Coming Soon</strong></dd>
+            <dt data-hi="अवधि">Length</dt>
+            <dd data-hi="1.5 महीने">1.5 months</dd>
+            <dt data-hi="लाइव कीमत">Live price</dt>
+            <dd><span class="visually-hidden" data-hi="रुपये ">Rupees </span><span aria-hidden="true" data-hi="रु ">Rs&nbsp;</span>3,000</dd>
+            <dt data-hi="रिकॉर्डेड कीमत">Recorded price</dt>
+            <dd><span class="visually-hidden" data-hi="रुपये ">Rupees </span><span aria-hidden="true" data-hi="रु ">Rs&nbsp;</span>2,000</dd>
+            <dt data-hi="स्थिति">Status</dt>
+            <dd><strong data-hi="जल्द आ रहा है">Coming Soon</strong></dd>
           </dl>
         </li>
         <li class="course" id="course-power-bi-advanced" data-group="Data and Programming" data-level="Advanced" data-status="Coming Soon">
           <h3>Power BI Advanced</h3>
           <dl class="course-facts">
-            <dt>Level</dt>
+            <dt data-hi="स्तर">Level</dt>
             <dd>Advanced</dd>
-            <dt>Length</dt>
-            <dd>1.5 months</dd>
-            <dt>Live price</dt>
-            <dd><span class="visually-hidden">Rupees </span><span aria-hidden="true">Rs&nbsp;</span>5,000</dd>
-            <dt>Recorded price</dt>
-            <dd><span class="visually-hidden">Rupees </span><span aria-hidden="true">Rs&nbsp;</span>4,000</dd>
-            <dt>Status</dt>
-            <dd><strong>Coming Soon</strong></dd>
+            <dt data-hi="अवधि">Length</dt>
+            <dd data-hi="1.5 महीने">1.5 months</dd>
+            <dt data-hi="लाइव कीमत">Live price</dt>
+            <dd><span class="visually-hidden" data-hi="रुपये ">Rupees </span><span aria-hidden="true" data-hi="रु ">Rs&nbsp;</span>5,000</dd>
+            <dt data-hi="रिकॉर्डेड कीमत">Recorded price</dt>
+            <dd><span class="visually-hidden" data-hi="रुपये ">Rupees </span><span aria-hidden="true" data-hi="रु ">Rs&nbsp;</span>4,000</dd>
+            <dt data-hi="स्थिति">Status</dt>
+            <dd><strong data-hi="जल्द आ रहा है">Coming Soon</strong></dd>
           </dl>
         </li>
         <li class="course" id="course-power-bi-complete" data-group="Data and Programming" data-level="Complete" data-status="Coming Soon">
           <h3>Power BI Complete</h3>
           <dl class="course-facts">
-            <dt>Level</dt>
+            <dt data-hi="स्तर">Level</dt>
             <dd>Complete</dd>
-            <dt>Length</dt>
-            <dd>3 months</dd>
-            <dt>Live price</dt>
-            <dd><span class="visually-hidden">Rupees </span><span aria-hidden="true">Rs&nbsp;</span>5,000</dd>
-            <dt>Recorded price</dt>
-            <dd><span class="visually-hidden">Rupees </span><span aria-hidden="true">Rs&nbsp;</span>4,000</dd>
-            <dt>Status</dt>
-            <dd><strong>Coming Soon</strong></dd>
+            <dt data-hi="अवधि">Length</dt>
+            <dd data-hi="3 महीने">3 months</dd>
+            <dt data-hi="लाइव कीमत">Live price</dt>
+            <dd><span class="visually-hidden" data-hi="रुपये ">Rupees </span><span aria-hidden="true" data-hi="रु ">Rs&nbsp;</span>5,000</dd>
+            <dt data-hi="रिकॉर्डेड कीमत">Recorded price</dt>
+            <dd><span class="visually-hidden" data-hi="रुपये ">Rupees </span><span aria-hidden="true" data-hi="रु ">Rs&nbsp;</span>4,000</dd>
+            <dt data-hi="स्थिति">Status</dt>
+            <dd><strong data-hi="जल्द आ रहा है">Coming Soon</strong></dd>
           </dl>
         </li>
         <li class="course" id="course-tableau-complete" data-group="Data and Programming" data-level="Complete" data-status="Coming Soon">
           <h3>Tableau Complete</h3>
           <dl class="course-facts">
-            <dt>Level</dt>
+            <dt data-hi="स्तर">Level</dt>
             <dd>Complete</dd>
-            <dt>Length</dt>
-            <dd>3 months</dd>
-            <dt>Live price</dt>
-            <dd><span class="visually-hidden">Rupees </span><span aria-hidden="true">Rs&nbsp;</span>5,000</dd>
-            <dt>Recorded price</dt>
-            <dd><span class="visually-hidden">Rupees </span><span aria-hidden="true">Rs&nbsp;</span>4,000</dd>
-            <dt>Status</dt>
-            <dd><strong>Coming Soon</strong></dd>
+            <dt data-hi="अवधि">Length</dt>
+            <dd data-hi="3 महीने">3 months</dd>
+            <dt data-hi="लाइव कीमत">Live price</dt>
+            <dd><span class="visually-hidden" data-hi="रुपये ">Rupees </span><span aria-hidden="true" data-hi="रु ">Rs&nbsp;</span>5,000</dd>
+            <dt data-hi="रिकॉर्डेड कीमत">Recorded price</dt>
+            <dd><span class="visually-hidden" data-hi="रुपये ">Rupees </span><span aria-hidden="true" data-hi="रु ">Rs&nbsp;</span>4,000</dd>
+            <dt data-hi="स्थिति">Status</dt>
+            <dd><strong data-hi="जल्द आ रहा है">Coming Soon</strong></dd>
           </dl>
         </li>
         <li class="course" id="course-sql-complete" data-group="Data and Programming" data-level="Complete" data-status="Coming Soon">
           <h3>SQL Complete</h3>
           <dl class="course-facts">
-            <dt>Level</dt>
+            <dt data-hi="स्तर">Level</dt>
             <dd>Complete</dd>
-            <dt>Length</dt>
-            <dd>3 months</dd>
-            <dt>Live price</dt>
-            <dd><span class="visually-hidden">Rupees </span><span aria-hidden="true">Rs&nbsp;</span>4,000</dd>
-            <dt>Recorded price</dt>
-            <dd><span class="visually-hidden">Rupees </span><span aria-hidden="true">Rs&nbsp;</span>3,500</dd>
-            <dt>Status</dt>
-            <dd><strong>Coming Soon</strong></dd>
+            <dt data-hi="अवधि">Length</dt>
+            <dd data-hi="3 महीने">3 months</dd>
+            <dt data-hi="लाइव कीमत">Live price</dt>
+            <dd><span class="visually-hidden" data-hi="रुपये ">Rupees </span><span aria-hidden="true" data-hi="रु ">Rs&nbsp;</span>4,000</dd>
+            <dt data-hi="रिकॉर्डेड कीमत">Recorded price</dt>
+            <dd><span class="visually-hidden" data-hi="रुपये ">Rupees </span><span aria-hidden="true" data-hi="रु ">Rs&nbsp;</span>3,500</dd>
+            <dt data-hi="स्थिति">Status</dt>
+            <dd><strong data-hi="जल्द आ रहा है">Coming Soon</strong></dd>
           </dl>
         </li>
         <li class="course" id="course-python-basic" data-group="Data and Programming" data-level="Basic" data-status="Coming Soon">
           <h3>Python Basic</h3>
           <dl class="course-facts">
-            <dt>Level</dt>
+            <dt data-hi="स्तर">Level</dt>
             <dd>Basic</dd>
-            <dt>Length</dt>
-            <dd>1.5 months</dd>
-            <dt>Live price</dt>
-            <dd><span class="visually-hidden">Rupees </span><span aria-hidden="true">Rs&nbsp;</span>1,500</dd>
-            <dt>Recorded price</dt>
-            <dd><span class="visually-hidden">Rupees </span><span aria-hidden="true">Rs&nbsp;</span>1,000</dd>
-            <dt>Status</dt>
-            <dd><strong>Coming Soon</strong></dd>
+            <dt data-hi="अवधि">Length</dt>
+            <dd data-hi="1.5 महीने">1.5 months</dd>
+            <dt data-hi="लाइव कीमत">Live price</dt>
+            <dd><span class="visually-hidden" data-hi="रुपये ">Rupees </span><span aria-hidden="true" data-hi="रु ">Rs&nbsp;</span>1,500</dd>
+            <dt data-hi="रिकॉर्डेड कीमत">Recorded price</dt>
+            <dd><span class="visually-hidden" data-hi="रुपये ">Rupees </span><span aria-hidden="true" data-hi="रु ">Rs&nbsp;</span>1,000</dd>
+            <dt data-hi="स्थिति">Status</dt>
+            <dd><strong data-hi="जल्द आ रहा है">Coming Soon</strong></dd>
           </dl>
         </li>
         <li class="course" id="course-python-advanced" data-group="Data and Programming" data-level="Advanced" data-status="Coming Soon">
           <h3>Python Advanced</h3>
           <dl class="course-facts">
-            <dt>Level</dt>
+            <dt data-hi="स्तर">Level</dt>
             <dd>Advanced</dd>
-            <dt>Length</dt>
-            <dd>1.5 months</dd>
-            <dt>Live price</dt>
-            <dd><span class="visually-hidden">Rupees </span><span aria-hidden="true">Rs&nbsp;</span>3,000</dd>
-            <dt>Recorded price</dt>
-            <dd><span class="visually-hidden">Rupees </span><span aria-hidden="true">Rs&nbsp;</span>2,500</dd>
-            <dt>Status</dt>
-            <dd><strong>Coming Soon</strong></dd>
+            <dt data-hi="अवधि">Length</dt>
+            <dd data-hi="1.5 महीने">1.5 months</dd>
+            <dt data-hi="लाइव कीमत">Live price</dt>
+            <dd><span class="visually-hidden" data-hi="रुपये ">Rupees </span><span aria-hidden="true" data-hi="रु ">Rs&nbsp;</span>3,000</dd>
+            <dt data-hi="रिकॉर्डेड कीमत">Recorded price</dt>
+            <dd><span class="visually-hidden" data-hi="रुपये ">Rupees </span><span aria-hidden="true" data-hi="रु ">Rs&nbsp;</span>2,500</dd>
+            <dt data-hi="स्थिति">Status</dt>
+            <dd><strong data-hi="जल्द आ रहा है">Coming Soon</strong></dd>
           </dl>
         </li>
         <li class="course" id="course-python-complete" data-group="Data and Programming" data-level="Complete" data-status="Coming Soon">
           <h3>Python Complete</h3>
           <dl class="course-facts">
-            <dt>Level</dt>
+            <dt data-hi="स्तर">Level</dt>
             <dd>Complete</dd>
-            <dt>Length</dt>
-            <dd>3 months</dd>
-            <dt>Live price</dt>
-            <dd><span class="visually-hidden">Rupees </span><span aria-hidden="true">Rs&nbsp;</span>4,000</dd>
-            <dt>Recorded price</dt>
-            <dd><span class="visually-hidden">Rupees </span><span aria-hidden="true">Rs&nbsp;</span>3,500</dd>
-            <dt>Status</dt>
-            <dd><strong>Coming Soon</strong></dd>
+            <dt data-hi="अवधि">Length</dt>
+            <dd data-hi="3 महीने">3 months</dd>
+            <dt data-hi="लाइव कीमत">Live price</dt>
+            <dd><span class="visually-hidden" data-hi="रुपये ">Rupees </span><span aria-hidden="true" data-hi="रु ">Rs&nbsp;</span>4,000</dd>
+            <dt data-hi="रिकॉर्डेड कीमत">Recorded price</dt>
+            <dd><span class="visually-hidden" data-hi="रुपये ">Rupees </span><span aria-hidden="true" data-hi="रु ">Rs&nbsp;</span>3,500</dd>
+            <dt data-hi="स्थिति">Status</dt>
+            <dd><strong data-hi="जल्द आ रहा है">Coming Soon</strong></dd>
           </dl>
         </li>
         </ul>
       </section>
       <section class="course-group" aria-labelledby="group-3">
-        <h2 id="group-3">Computer Basics</h2>
+        <h2 id="group-3" data-hi="कंप्यूटर बेसिक्स">Computer Basics</h2>
         <ul class="course-list" role="list">
         <li class="course" id="course-basic-computer" data-group="Computer Basics" data-level="Basic" data-status="Coming Soon">
           <h3>Basic Computer</h3>
           <dl class="course-facts">
-            <dt>Level</dt>
+            <dt data-hi="स्तर">Level</dt>
             <dd>Basic</dd>
-            <dt>Length</dt>
-            <dd>1 month</dd>
-            <dt>Live price</dt>
-            <dd><span class="visually-hidden">Rupees </span><span aria-hidden="true">Rs&nbsp;</span>500</dd>
-            <dt>Recorded price</dt>
-            <dd><span class="visually-hidden">Rupees </span><span aria-hidden="true">Rs&nbsp;</span>299</dd>
-            <dt>Status</dt>
-            <dd><strong>Coming Soon</strong></dd>
+            <dt data-hi="अवधि">Length</dt>
+            <dd data-hi="1 महीना">1 month</dd>
+            <dt data-hi="लाइव कीमत">Live price</dt>
+            <dd><span class="visually-hidden" data-hi="रुपये ">Rupees </span><span aria-hidden="true" data-hi="रु ">Rs&nbsp;</span>500</dd>
+            <dt data-hi="रिकॉर्डेड कीमत">Recorded price</dt>
+            <dd><span class="visually-hidden" data-hi="रुपये ">Rupees </span><span aria-hidden="true" data-hi="रु ">Rs&nbsp;</span>299</dd>
+            <dt data-hi="स्थिति">Status</dt>
+            <dd><strong data-hi="जल्द आ रहा है">Coming Soon</strong></dd>
           </dl>
         </li>
         <li class="course" id="course-advanced-computer" data-group="Computer Basics" data-level="Advanced" data-status="Coming Soon">
           <h3>Advanced Computer</h3>
           <dl class="course-facts">
-            <dt>Level</dt>
+            <dt data-hi="स्तर">Level</dt>
             <dd>Advanced</dd>
-            <dt>Length</dt>
-            <dd>1 month</dd>
-            <dt>Live price</dt>
-            <dd><span class="visually-hidden">Rupees </span><span aria-hidden="true">Rs&nbsp;</span>1,000</dd>
-            <dt>Recorded price</dt>
-            <dd><span class="visually-hidden">Rupees </span><span aria-hidden="true">Rs&nbsp;</span>500</dd>
-            <dt>Status</dt>
-            <dd><strong>Coming Soon</strong></dd>
+            <dt data-hi="अवधि">Length</dt>
+            <dd data-hi="1 महीना">1 month</dd>
+            <dt data-hi="लाइव कीमत">Live price</dt>
+            <dd><span class="visually-hidden" data-hi="रुपये ">Rupees </span><span aria-hidden="true" data-hi="रु ">Rs&nbsp;</span>1,000</dd>
+            <dt data-hi="रिकॉर्डेड कीमत">Recorded price</dt>
+            <dd><span class="visually-hidden" data-hi="रुपये ">Rupees </span><span aria-hidden="true" data-hi="रु ">Rs&nbsp;</span>500</dd>
+            <dt data-hi="स्थिति">Status</dt>
+            <dd><strong data-hi="जल्द आ रहा है">Coming Soon</strong></dd>
           </dl>
         </li>
         </ul>
       </section>
       <section class="course-group" aria-labelledby="group-4">
-        <h2 id="group-4">Screen Readers and Accessibility</h2>
+        <h2 id="group-4" data-hi="स्क्रीन रीडर और सुगम्यता">Screen Readers and Accessibility</h2>
         <ul class="course-list" role="list">
         <li class="course" id="course-jaws-mastery" data-group="Screen Readers and Accessibility" data-level="Mastery" data-status="Available Now">
           <h3>JAWS Mastery</h3>
           <dl class="course-facts">
-            <dt>Level</dt>
+            <dt data-hi="स्तर">Level</dt>
             <dd>Mastery</dd>
-            <dt>Length</dt>
-            <dd>1 month</dd>
-            <dt>Live price</dt>
-            <dd><span class="visually-hidden">Rupees </span><span aria-hidden="true">Rs&nbsp;</span>1,000</dd>
-            <dt>Recorded price</dt>
-            <dd><span class="visually-hidden">Rupees </span><span aria-hidden="true">Rs&nbsp;</span>500</dd>
-            <dt>Status</dt>
-            <dd><strong>Available Now</strong></dd>
+            <dt data-hi="अवधि">Length</dt>
+            <dd data-hi="1 महीना">1 month</dd>
+            <dt data-hi="लाइव कीमत">Live price</dt>
+            <dd><span class="visually-hidden" data-hi="रुपये ">Rupees </span><span aria-hidden="true" data-hi="रु ">Rs&nbsp;</span>1,000</dd>
+            <dt data-hi="रिकॉर्डेड कीमत">Recorded price</dt>
+            <dd><span class="visually-hidden" data-hi="रुपये ">Rupees </span><span aria-hidden="true" data-hi="रु ">Rs&nbsp;</span>500</dd>
+            <dt data-hi="स्थिति">Status</dt>
+            <dd><strong data-hi="अभी उपलब्ध">Available Now</strong></dd>
           </dl>
-          <p class="course-action">This course is open now. <a href="registrations.html#enrolment">Enrol in JAWS Mastery</a>.</p>
+          <p class="course-action"><span data-hi="यह कोर्स अभी खुला है।">This course is open now.</span> <a href="registrations.html#enrolment" data-hi="JAWS Mastery में दाख़िला लें">Enrol in JAWS Mastery</a>.</p>
         </li>
         <li class="course" id="course-nvda-mastery" data-group="Screen Readers and Accessibility" data-level="Mastery" data-status="Coming Soon">
           <h3>NVDA Mastery</h3>
           <dl class="course-facts">
-            <dt>Level</dt>
+            <dt data-hi="स्तर">Level</dt>
             <dd>Mastery</dd>
-            <dt>Length</dt>
-            <dd>1 month</dd>
-            <dt>Live price</dt>
-            <dd><span class="visually-hidden">Rupees </span><span aria-hidden="true">Rs&nbsp;</span>1,000</dd>
-            <dt>Recorded price</dt>
-            <dd><span class="visually-hidden">Rupees </span><span aria-hidden="true">Rs&nbsp;</span>500</dd>
-            <dt>Status</dt>
-            <dd><strong>Coming Soon</strong></dd>
+            <dt data-hi="अवधि">Length</dt>
+            <dd data-hi="1 महीना">1 month</dd>
+            <dt data-hi="लाइव कीमत">Live price</dt>
+            <dd><span class="visually-hidden" data-hi="रुपये ">Rupees </span><span aria-hidden="true" data-hi="रु ">Rs&nbsp;</span>1,000</dd>
+            <dt data-hi="रिकॉर्डेड कीमत">Recorded price</dt>
+            <dd><span class="visually-hidden" data-hi="रुपये ">Rupees </span><span aria-hidden="true" data-hi="रु ">Rs&nbsp;</span>500</dd>
+            <dt data-hi="स्थिति">Status</dt>
+            <dd><strong data-hi="जल्द आ रहा है">Coming Soon</strong></dd>
           </dl>
         </li>
         <li class="course" id="course-android-basic-with-talkback" data-group="Screen Readers and Accessibility" data-level="Basic" data-status="Coming Soon">
           <h3>Android Basic with TalkBack</h3>
           <dl class="course-facts">
-            <dt>Level</dt>
+            <dt data-hi="स्तर">Level</dt>
             <dd>Basic</dd>
-            <dt>Length</dt>
-            <dd>1 month</dd>
-            <dt>Live price</dt>
-            <dd><span class="visually-hidden">Rupees </span><span aria-hidden="true">Rs&nbsp;</span>500</dd>
-            <dt>Recorded price</dt>
-            <dd><span class="visually-hidden">Rupees </span><span aria-hidden="true">Rs&nbsp;</span>299</dd>
-            <dt>Status</dt>
-            <dd><strong>Coming Soon</strong></dd>
+            <dt data-hi="अवधि">Length</dt>
+            <dd data-hi="1 महीना">1 month</dd>
+            <dt data-hi="लाइव कीमत">Live price</dt>
+            <dd><span class="visually-hidden" data-hi="रुपये ">Rupees </span><span aria-hidden="true" data-hi="रु ">Rs&nbsp;</span>500</dd>
+            <dt data-hi="रिकॉर्डेड कीमत">Recorded price</dt>
+            <dd><span class="visually-hidden" data-hi="रुपये ">Rupees </span><span aria-hidden="true" data-hi="रु ">Rs&nbsp;</span>299</dd>
+            <dt data-hi="स्थिति">Status</dt>
+            <dd><strong data-hi="जल्द आ रहा है">Coming Soon</strong></dd>
           </dl>
         </li>
         <li class="course" id="course-android-advanced-with-talkback" data-group="Screen Readers and Accessibility" data-level="Advanced" data-status="Coming Soon">
           <h3>Android Advanced with TalkBack</h3>
           <dl class="course-facts">
-            <dt>Level</dt>
+            <dt data-hi="स्तर">Level</dt>
             <dd>Advanced</dd>
-            <dt>Length</dt>
-            <dd>1 month</dd>
-            <dt>Live price</dt>
-            <dd><span class="visually-hidden">Rupees </span><span aria-hidden="true">Rs&nbsp;</span>1,000</dd>
-            <dt>Recorded price</dt>
-            <dd><span class="visually-hidden">Rupees </span><span aria-hidden="true">Rs&nbsp;</span>500</dd>
-            <dt>Status</dt>
-            <dd><strong>Coming Soon</strong></dd>
+            <dt data-hi="अवधि">Length</dt>
+            <dd data-hi="1 महीना">1 month</dd>
+            <dt data-hi="लाइव कीमत">Live price</dt>
+            <dd><span class="visually-hidden" data-hi="रुपये ">Rupees </span><span aria-hidden="true" data-hi="रु ">Rs&nbsp;</span>1,000</dd>
+            <dt data-hi="रिकॉर्डेड कीमत">Recorded price</dt>
+            <dd><span class="visually-hidden" data-hi="रुपये ">Rupees </span><span aria-hidden="true" data-hi="रु ">Rs&nbsp;</span>500</dd>
+            <dt data-hi="स्थिति">Status</dt>
+            <dd><strong data-hi="जल्द आ रहा है">Coming Soon</strong></dd>
           </dl>
         </li>
         </ul>
       </section>
       <section class="course-group" aria-labelledby="group-5">
-        <h2 id="group-5">AI</h2>
+        <h2 id="group-5" data-hi="AI">AI</h2>
         <ul class="course-list" role="list">
         <li class="course" id="course-ai-basics" data-group="AI" data-level="Basic" data-status="Coming Soon">
           <h3>AI Basics</h3>
           <dl class="course-facts">
-            <dt>Level</dt>
+            <dt data-hi="स्तर">Level</dt>
             <dd>Basic</dd>
-            <dt>Length</dt>
-            <dd>1 month</dd>
-            <dt>Live price</dt>
-            <dd><span class="visually-hidden">Rupees </span><span aria-hidden="true">Rs&nbsp;</span>1,500</dd>
-            <dt>Recorded price</dt>
-            <dd><span class="visually-hidden">Rupees </span><span aria-hidden="true">Rs&nbsp;</span>1,000</dd>
-            <dt>Status</dt>
-            <dd><strong>Coming Soon</strong></dd>
+            <dt data-hi="अवधि">Length</dt>
+            <dd data-hi="1 महीना">1 month</dd>
+            <dt data-hi="लाइव कीमत">Live price</dt>
+            <dd><span class="visually-hidden" data-hi="रुपये ">Rupees </span><span aria-hidden="true" data-hi="रु ">Rs&nbsp;</span>1,500</dd>
+            <dt data-hi="रिकॉर्डेड कीमत">Recorded price</dt>
+            <dd><span class="visually-hidden" data-hi="रुपये ">Rupees </span><span aria-hidden="true" data-hi="रु ">Rs&nbsp;</span>1,000</dd>
+            <dt data-hi="स्थिति">Status</dt>
+            <dd><strong data-hi="जल्द आ रहा है">Coming Soon</strong></dd>
           </dl>
         </li>
         <li class="course" id="course-ai-advanced" data-group="AI" data-level="Advanced" data-status="Coming Soon">
           <h3>AI Advanced</h3>
           <dl class="course-facts">
-            <dt>Level</dt>
+            <dt data-hi="स्तर">Level</dt>
             <dd>Advanced</dd>
-            <dt>Length</dt>
-            <dd>2 months</dd>
-            <dt>Live price</dt>
-            <dd><span class="visually-hidden">Rupees </span><span aria-hidden="true">Rs&nbsp;</span>3,000</dd>
-            <dt>Recorded price</dt>
-            <dd><span class="visually-hidden">Rupees </span><span aria-hidden="true">Rs&nbsp;</span>2,500</dd>
-            <dt>Status</dt>
-            <dd><strong>Coming Soon</strong></dd>
+            <dt data-hi="अवधि">Length</dt>
+            <dd data-hi="2 महीने">2 months</dd>
+            <dt data-hi="लाइव कीमत">Live price</dt>
+            <dd><span class="visually-hidden" data-hi="रुपये ">Rupees </span><span aria-hidden="true" data-hi="रु ">Rs&nbsp;</span>3,000</dd>
+            <dt data-hi="रिकॉर्डेड कीमत">Recorded price</dt>
+            <dd><span class="visually-hidden" data-hi="रुपये ">Rupees </span><span aria-hidden="true" data-hi="रु ">Rs&nbsp;</span>2,500</dd>
+            <dt data-hi="स्थिति">Status</dt>
+            <dd><strong data-hi="जल्द आ रहा है">Coming Soon</strong></dd>
           </dl>
         </li>
         <li class="course" id="course-ai-for-students" data-group="AI" data-level="Foundation" data-status="Coming Soon">
           <h3>AI for Students</h3>
           <dl class="course-facts">
-            <dt>Level</dt>
+            <dt data-hi="स्तर">Level</dt>
             <dd>Foundation</dd>
-            <dt>Length</dt>
-            <dd>1 month</dd>
-            <dt>Live price</dt>
-            <dd><span class="visually-hidden">Rupees </span><span aria-hidden="true">Rs&nbsp;</span>1,500</dd>
-            <dt>Recorded price</dt>
-            <dd><span class="visually-hidden">Rupees </span><span aria-hidden="true">Rs&nbsp;</span>1,000</dd>
-            <dt>Status</dt>
-            <dd><strong>Coming Soon</strong></dd>
+            <dt data-hi="अवधि">Length</dt>
+            <dd data-hi="1 महीना">1 month</dd>
+            <dt data-hi="लाइव कीमत">Live price</dt>
+            <dd><span class="visually-hidden" data-hi="रुपये ">Rupees </span><span aria-hidden="true" data-hi="रु ">Rs&nbsp;</span>1,500</dd>
+            <dt data-hi="रिकॉर्डेड कीमत">Recorded price</dt>
+            <dd><span class="visually-hidden" data-hi="रुपये ">Rupees </span><span aria-hidden="true" data-hi="रु ">Rs&nbsp;</span>1,000</dd>
+            <dt data-hi="स्थिति">Status</dt>
+            <dd><strong data-hi="जल्द आ रहा है">Coming Soon</strong></dd>
           </dl>
         </li>
         <li class="course" id="course-ai-for-working-professionals" data-group="AI" data-level="Foundation" data-status="Coming Soon">
           <h3>AI for Working Professionals</h3>
           <dl class="course-facts">
-            <dt>Level</dt>
+            <dt data-hi="स्तर">Level</dt>
             <dd>Foundation</dd>
-            <dt>Length</dt>
-            <dd>1 month</dd>
-            <dt>Live price</dt>
-            <dd><span class="visually-hidden">Rupees </span><span aria-hidden="true">Rs&nbsp;</span>1,500</dd>
-            <dt>Recorded price</dt>
-            <dd><span class="visually-hidden">Rupees </span><span aria-hidden="true">Rs&nbsp;</span>1,000</dd>
-            <dt>Status</dt>
-            <dd><strong>Coming Soon</strong></dd>
+            <dt data-hi="अवधि">Length</dt>
+            <dd data-hi="1 महीना">1 month</dd>
+            <dt data-hi="लाइव कीमत">Live price</dt>
+            <dd><span class="visually-hidden" data-hi="रुपये ">Rupees </span><span aria-hidden="true" data-hi="रु ">Rs&nbsp;</span>1,500</dd>
+            <dt data-hi="रिकॉर्डेड कीमत">Recorded price</dt>
+            <dd><span class="visually-hidden" data-hi="रुपये ">Rupees </span><span aria-hidden="true" data-hi="रु ">Rs&nbsp;</span>1,000</dd>
+            <dt data-hi="स्थिति">Status</dt>
+            <dd><strong data-hi="जल्द आ रहा है">Coming Soon</strong></dd>
           </dl>
         </li>
         <li class="course" id="course-prompt-engineering" data-group="AI" data-level="Foundation" data-status="Coming Soon">
           <h3>Prompt Engineering</h3>
           <dl class="course-facts">
-            <dt>Level</dt>
+            <dt data-hi="स्तर">Level</dt>
             <dd>Foundation</dd>
-            <dt>Length</dt>
-            <dd>1 month</dd>
-            <dt>Live price</dt>
-            <dd><span class="visually-hidden">Rupees </span><span aria-hidden="true">Rs&nbsp;</span>1,500</dd>
-            <dt>Recorded price</dt>
-            <dd><span class="visually-hidden">Rupees </span><span aria-hidden="true">Rs&nbsp;</span>1,000</dd>
-            <dt>Status</dt>
-            <dd><strong>Coming Soon</strong></dd>
+            <dt data-hi="अवधि">Length</dt>
+            <dd data-hi="1 महीना">1 month</dd>
+            <dt data-hi="लाइव कीमत">Live price</dt>
+            <dd><span class="visually-hidden" data-hi="रुपये ">Rupees </span><span aria-hidden="true" data-hi="रु ">Rs&nbsp;</span>1,500</dd>
+            <dt data-hi="रिकॉर्डेड कीमत">Recorded price</dt>
+            <dd><span class="visually-hidden" data-hi="रुपये ">Rupees </span><span aria-hidden="true" data-hi="रु ">Rs&nbsp;</span>1,000</dd>
+            <dt data-hi="स्थिति">Status</dt>
+            <dd><strong data-hi="जल्द आ रहा है">Coming Soon</strong></dd>
           </dl>
         </li>
         <li class="course" id="course-vibe-coding" data-group="AI" data-level="Foundation" data-status="Coming Soon">
           <h3>Vibe Coding</h3>
           <dl class="course-facts">
-            <dt>Level</dt>
+            <dt data-hi="स्तर">Level</dt>
             <dd>Foundation</dd>
-            <dt>Length</dt>
-            <dd>1 month</dd>
-            <dt>Live price</dt>
-            <dd><span class="visually-hidden">Rupees </span><span aria-hidden="true">Rs&nbsp;</span>1,500</dd>
-            <dt>Recorded price</dt>
-            <dd><span class="visually-hidden">Rupees </span><span aria-hidden="true">Rs&nbsp;</span>1,000</dd>
-            <dt>Status</dt>
-            <dd><strong>Coming Soon</strong></dd>
+            <dt data-hi="अवधि">Length</dt>
+            <dd data-hi="1 महीना">1 month</dd>
+            <dt data-hi="लाइव कीमत">Live price</dt>
+            <dd><span class="visually-hidden" data-hi="रुपये ">Rupees </span><span aria-hidden="true" data-hi="रु ">Rs&nbsp;</span>1,500</dd>
+            <dt data-hi="रिकॉर्डेड कीमत">Recorded price</dt>
+            <dd><span class="visually-hidden" data-hi="रुपये ">Rupees </span><span aria-hidden="true" data-hi="रु ">Rs&nbsp;</span>1,000</dd>
+            <dt data-hi="स्थिति">Status</dt>
+            <dd><strong data-hi="जल्द आ रहा है">Coming Soon</strong></dd>
           </dl>
         </li>
         </ul>
       </section>
       <section class="course-group" aria-labelledby="group-6">
-        <h2 id="group-6">Digital Marketing and Earning</h2>
+        <h2 id="group-6" data-hi="डिजिटल मार्केटिंग और कमाई">Digital Marketing and Earning</h2>
         <ul class="course-list" role="list">
         <li class="course" id="course-digital-marketing-basics" data-group="Digital Marketing and Earning" data-level="Basic" data-status="Coming Soon">
           <h3>Digital Marketing Basics</h3>
           <dl class="course-facts">
-            <dt>Level</dt>
+            <dt data-hi="स्तर">Level</dt>
             <dd>Basic</dd>
-            <dt>Length</dt>
-            <dd>3 months</dd>
-            <dt>Live price</dt>
-            <dd><span class="visually-hidden">Rupees </span><span aria-hidden="true">Rs&nbsp;</span>4,000</dd>
-            <dt>Recorded price</dt>
-            <dd><span class="visually-hidden">Rupees </span><span aria-hidden="true">Rs&nbsp;</span>3,500</dd>
-            <dt>Status</dt>
-            <dd><strong>Coming Soon</strong></dd>
+            <dt data-hi="अवधि">Length</dt>
+            <dd data-hi="3 महीने">3 months</dd>
+            <dt data-hi="लाइव कीमत">Live price</dt>
+            <dd><span class="visually-hidden" data-hi="रुपये ">Rupees </span><span aria-hidden="true" data-hi="रु ">Rs&nbsp;</span>4,000</dd>
+            <dt data-hi="रिकॉर्डेड कीमत">Recorded price</dt>
+            <dd><span class="visually-hidden" data-hi="रुपये ">Rupees </span><span aria-hidden="true" data-hi="रु ">Rs&nbsp;</span>3,500</dd>
+            <dt data-hi="स्थिति">Status</dt>
+            <dd><strong data-hi="जल्द आ रहा है">Coming Soon</strong></dd>
           </dl>
         </li>
         <li class="course" id="course-digital-marketing-advanced" data-group="Digital Marketing and Earning" data-level="Advanced" data-status="Coming Soon">
           <h3>Digital Marketing Advanced</h3>
           <dl class="course-facts">
-            <dt>Level</dt>
+            <dt data-hi="स्तर">Level</dt>
             <dd>Advanced</dd>
-            <dt>Length</dt>
-            <dd>6 months</dd>
-            <dt>Live price</dt>
-            <dd><span class="visually-hidden">Rupees </span><span aria-hidden="true">Rs&nbsp;</span>10,000</dd>
-            <dt>Recorded price</dt>
-            <dd><span class="visually-hidden">Rupees </span><span aria-hidden="true">Rs&nbsp;</span>9,500</dd>
-            <dt>Status</dt>
-            <dd><strong>Coming Soon</strong></dd>
+            <dt data-hi="अवधि">Length</dt>
+            <dd data-hi="6 महीने">6 months</dd>
+            <dt data-hi="लाइव कीमत">Live price</dt>
+            <dd><span class="visually-hidden" data-hi="रुपये ">Rupees </span><span aria-hidden="true" data-hi="रु ">Rs&nbsp;</span>10,000</dd>
+            <dt data-hi="रिकॉर्डेड कीमत">Recorded price</dt>
+            <dd><span class="visually-hidden" data-hi="रुपये ">Rupees </span><span aria-hidden="true" data-hi="रु ">Rs&nbsp;</span>9,500</dd>
+            <dt data-hi="स्थिति">Status</dt>
+            <dd><strong data-hi="जल्द आ रहा है">Coming Soon</strong></dd>
           </dl>
         </li>
         <li class="course" id="course-wordpress-complete" data-group="Digital Marketing and Earning" data-level="Complete" data-status="Coming Soon">
           <h3>WordPress Complete</h3>
           <dl class="course-facts">
-            <dt>Level</dt>
+            <dt data-hi="स्तर">Level</dt>
             <dd>Complete</dd>
-            <dt>Length</dt>
-            <dd>3 months</dd>
-            <dt>Live price</dt>
-            <dd><span class="visually-hidden">Rupees </span><span aria-hidden="true">Rs&nbsp;</span>4,000</dd>
-            <dt>Recorded price</dt>
-            <dd><span class="visually-hidden">Rupees </span><span aria-hidden="true">Rs&nbsp;</span>3,500</dd>
-            <dt>Status</dt>
-            <dd><strong>Coming Soon</strong></dd>
+            <dt data-hi="अवधि">Length</dt>
+            <dd data-hi="3 महीने">3 months</dd>
+            <dt data-hi="लाइव कीमत">Live price</dt>
+            <dd><span class="visually-hidden" data-hi="रुपये ">Rupees </span><span aria-hidden="true" data-hi="रु ">Rs&nbsp;</span>4,000</dd>
+            <dt data-hi="रिकॉर्डेड कीमत">Recorded price</dt>
+            <dd><span class="visually-hidden" data-hi="रुपये ">Rupees </span><span aria-hidden="true" data-hi="रु ">Rs&nbsp;</span>3,500</dd>
+            <dt data-hi="स्थिति">Status</dt>
+            <dd><strong data-hi="जल्द आ रहा है">Coming Soon</strong></dd>
           </dl>
         </li>
         <li class="course" id="course-affiliate-marketing-complete" data-group="Digital Marketing and Earning" data-level="Complete" data-status="Coming Soon">
           <h3>Affiliate Marketing Complete</h3>
           <dl class="course-facts">
-            <dt>Level</dt>
+            <dt data-hi="स्तर">Level</dt>
             <dd>Complete</dd>
-            <dt>Length</dt>
-            <dd>1 month</dd>
-            <dt>Live price</dt>
-            <dd><span class="visually-hidden">Rupees </span><span aria-hidden="true">Rs&nbsp;</span>1,500</dd>
-            <dt>Recorded price</dt>
-            <dd><span class="visually-hidden">Rupees </span><span aria-hidden="true">Rs&nbsp;</span>1,000</dd>
-            <dt>Status</dt>
-            <dd><strong>Coming Soon</strong></dd>
+            <dt data-hi="अवधि">Length</dt>
+            <dd data-hi="1 महीना">1 month</dd>
+            <dt data-hi="लाइव कीमत">Live price</dt>
+            <dd><span class="visually-hidden" data-hi="रुपये ">Rupees </span><span aria-hidden="true" data-hi="रु ">Rs&nbsp;</span>1,500</dd>
+            <dt data-hi="रिकॉर्डेड कीमत">Recorded price</dt>
+            <dd><span class="visually-hidden" data-hi="रुपये ">Rupees </span><span aria-hidden="true" data-hi="रु ">Rs&nbsp;</span>1,000</dd>
+            <dt data-hi="स्थिति">Status</dt>
+            <dd><strong data-hi="जल्द आ रहा है">Coming Soon</strong></dd>
           </dl>
         </li>
         <li class="course" id="course-freelancing-complete" data-group="Digital Marketing and Earning" data-level="Complete" data-status="Coming Soon">
           <h3>Freelancing Complete</h3>
           <dl class="course-facts">
-            <dt>Level</dt>
+            <dt data-hi="स्तर">Level</dt>
             <dd>Complete</dd>
-            <dt>Length</dt>
-            <dd>3 months</dd>
-            <dt>Live price</dt>
-            <dd><span class="visually-hidden">Rupees </span><span aria-hidden="true">Rs&nbsp;</span>4,000</dd>
-            <dt>Recorded price</dt>
-            <dd><span class="visually-hidden">Rupees </span><span aria-hidden="true">Rs&nbsp;</span>3,500</dd>
-            <dt>Status</dt>
-            <dd><strong>Coming Soon</strong></dd>
+            <dt data-hi="अवधि">Length</dt>
+            <dd data-hi="3 महीने">3 months</dd>
+            <dt data-hi="लाइव कीमत">Live price</dt>
+            <dd><span class="visually-hidden" data-hi="रुपये ">Rupees </span><span aria-hidden="true" data-hi="रु ">Rs&nbsp;</span>4,000</dd>
+            <dt data-hi="रिकॉर्डेड कीमत">Recorded price</dt>
+            <dd><span class="visually-hidden" data-hi="रुपये ">Rupees </span><span aria-hidden="true" data-hi="रु ">Rs&nbsp;</span>3,500</dd>
+            <dt data-hi="स्थिति">Status</dt>
+            <dd><strong data-hi="जल्द आ रहा है">Coming Soon</strong></dd>
           </dl>
         </li>
         </ul>
       </section>
       <section class="course-group" aria-labelledby="group-7">
-        <h2 id="group-7">Finance and Stock Market</h2>
+        <h2 id="group-7" data-hi="फ़ाइनेंस और शेयर बाज़ार">Finance and Stock Market</h2>
         <ul class="course-list" role="list">
         <li class="course" id="course-excel-for-finance" data-group="Finance and Stock Market" data-level="Foundation" data-status="Coming Soon">
           <h3>Excel for Finance</h3>
           <dl class="course-facts">
-            <dt>Level</dt>
+            <dt data-hi="स्तर">Level</dt>
             <dd>Foundation</dd>
-            <dt>Length</dt>
-            <dd>1 month</dd>
-            <dt>Live price</dt>
-            <dd><span class="visually-hidden">Rupees </span><span aria-hidden="true">Rs&nbsp;</span>1,500</dd>
-            <dt>Recorded price</dt>
-            <dd><span class="visually-hidden">Rupees </span><span aria-hidden="true">Rs&nbsp;</span>1,000</dd>
-            <dt>Status</dt>
-            <dd><strong>Coming Soon</strong></dd>
+            <dt data-hi="अवधि">Length</dt>
+            <dd data-hi="1 महीना">1 month</dd>
+            <dt data-hi="लाइव कीमत">Live price</dt>
+            <dd><span class="visually-hidden" data-hi="रुपये ">Rupees </span><span aria-hidden="true" data-hi="रु ">Rs&nbsp;</span>1,500</dd>
+            <dt data-hi="रिकॉर्डेड कीमत">Recorded price</dt>
+            <dd><span class="visually-hidden" data-hi="रुपये ">Rupees </span><span aria-hidden="true" data-hi="रु ">Rs&nbsp;</span>1,000</dd>
+            <dt data-hi="स्थिति">Status</dt>
+            <dd><strong data-hi="जल्द आ रहा है">Coming Soon</strong></dd>
           </dl>
         </li>
         <li class="course" id="course-basics-of-stock-market" data-group="Finance and Stock Market" data-level="Basic" data-status="Coming Soon">
           <h3>Basics of Stock Market</h3>
           <dl class="course-facts">
-            <dt>Level</dt>
+            <dt data-hi="स्तर">Level</dt>
             <dd>Basic</dd>
-            <dt>Length</dt>
-            <dd>1 month</dd>
-            <dt>Live price</dt>
-            <dd><span class="visually-hidden">Rupees </span><span aria-hidden="true">Rs&nbsp;</span>1,500</dd>
-            <dt>Recorded price</dt>
-            <dd><span class="visually-hidden">Rupees </span><span aria-hidden="true">Rs&nbsp;</span>1,000</dd>
-            <dt>Status</dt>
-            <dd><strong>Coming Soon</strong></dd>
+            <dt data-hi="अवधि">Length</dt>
+            <dd data-hi="1 महीना">1 month</dd>
+            <dt data-hi="लाइव कीमत">Live price</dt>
+            <dd><span class="visually-hidden" data-hi="रुपये ">Rupees </span><span aria-hidden="true" data-hi="रु ">Rs&nbsp;</span>1,500</dd>
+            <dt data-hi="रिकॉर्डेड कीमत">Recorded price</dt>
+            <dd><span class="visually-hidden" data-hi="रुपये ">Rupees </span><span aria-hidden="true" data-hi="रु ">Rs&nbsp;</span>1,000</dd>
+            <dt data-hi="स्थिति">Status</dt>
+            <dd><strong data-hi="जल्द आ रहा है">Coming Soon</strong></dd>
           </dl>
         </li>
         <li class="course" id="course-advanced-stock-market" data-group="Finance and Stock Market" data-level="Advanced" data-status="Coming Soon">
           <h3>Advanced Stock Market</h3>
           <dl class="course-facts">
-            <dt>Level</dt>
+            <dt data-hi="स्तर">Level</dt>
             <dd>Advanced</dd>
-            <dt>Length</dt>
-            <dd>2 months</dd>
-            <dt>Live price</dt>
-            <dd><span class="visually-hidden">Rupees </span><span aria-hidden="true">Rs&nbsp;</span>3,000</dd>
-            <dt>Recorded price</dt>
-            <dd><span class="visually-hidden">Rupees </span><span aria-hidden="true">Rs&nbsp;</span>2,500</dd>
-            <dt>Status</dt>
-            <dd><strong>Coming Soon</strong></dd>
+            <dt data-hi="अवधि">Length</dt>
+            <dd data-hi="2 महीने">2 months</dd>
+            <dt data-hi="लाइव कीमत">Live price</dt>
+            <dd><span class="visually-hidden" data-hi="रुपये ">Rupees </span><span aria-hidden="true" data-hi="रु ">Rs&nbsp;</span>3,000</dd>
+            <dt data-hi="रिकॉर्डेड कीमत">Recorded price</dt>
+            <dd><span class="visually-hidden" data-hi="रुपये ">Rupees </span><span aria-hidden="true" data-hi="रु ">Rs&nbsp;</span>2,500</dd>
+            <dt data-hi="स्थिति">Status</dt>
+            <dd><strong data-hi="जल्द आ रहा है">Coming Soon</strong></dd>
           </dl>
         </li>
         <li class="course" id="course-fundamental-and-technical-analysis" data-group="Finance and Stock Market" data-level="Foundation" data-status="Coming Soon">
           <h3>Fundamental and Technical Analysis</h3>
           <dl class="course-facts">
-            <dt>Level</dt>
+            <dt data-hi="स्तर">Level</dt>
             <dd>Foundation</dd>
-            <dt>Length</dt>
-            <dd>1 month</dd>
-            <dt>Live price</dt>
-            <dd><span class="visually-hidden">Rupees </span><span aria-hidden="true">Rs&nbsp;</span>1,500</dd>
-            <dt>Recorded price</dt>
-            <dd><span class="visually-hidden">Rupees </span><span aria-hidden="true">Rs&nbsp;</span>1,000</dd>
-            <dt>Status</dt>
-            <dd><strong>Coming Soon</strong></dd>
+            <dt data-hi="अवधि">Length</dt>
+            <dd data-hi="1 महीना">1 month</dd>
+            <dt data-hi="लाइव कीमत">Live price</dt>
+            <dd><span class="visually-hidden" data-hi="रुपये ">Rupees </span><span aria-hidden="true" data-hi="रु ">Rs&nbsp;</span>1,500</dd>
+            <dt data-hi="रिकॉर्डेड कीमत">Recorded price</dt>
+            <dd><span class="visually-hidden" data-hi="रुपये ">Rupees </span><span aria-hidden="true" data-hi="रु ">Rs&nbsp;</span>1,000</dd>
+            <dt data-hi="स्थिति">Status</dt>
+            <dd><strong data-hi="जल्द आ रहा है">Coming Soon</strong></dd>
           </dl>
         </li>
         <li class="course" id="course-mutual-funds-reits-invits-and-etfs" data-group="Finance and Stock Market" data-level="Foundation" data-status="Coming Soon">
           <h3>Mutual Funds, REITs, InvITs and ETFs</h3>
           <dl class="course-facts">
-            <dt>Level</dt>
+            <dt data-hi="स्तर">Level</dt>
             <dd>Foundation</dd>
-            <dt>Length</dt>
-            <dd>1 month</dd>
-            <dt>Live price</dt>
-            <dd><span class="visually-hidden">Rupees </span><span aria-hidden="true">Rs&nbsp;</span>1,500</dd>
-            <dt>Recorded price</dt>
-            <dd><span class="visually-hidden">Rupees </span><span aria-hidden="true">Rs&nbsp;</span>1,000</dd>
-            <dt>Status</dt>
-            <dd><strong>Coming Soon</strong></dd>
+            <dt data-hi="अवधि">Length</dt>
+            <dd data-hi="1 महीना">1 month</dd>
+            <dt data-hi="लाइव कीमत">Live price</dt>
+            <dd><span class="visually-hidden" data-hi="रुपये ">Rupees </span><span aria-hidden="true" data-hi="रु ">Rs&nbsp;</span>1,500</dd>
+            <dt data-hi="रिकॉर्डेड कीमत">Recorded price</dt>
+            <dd><span class="visually-hidden" data-hi="रुपये ">Rupees </span><span aria-hidden="true" data-hi="रु ">Rs&nbsp;</span>1,000</dd>
+            <dt data-hi="स्थिति">Status</dt>
+            <dd><strong data-hi="जल्द आ रहा है">Coming Soon</strong></dd>
           </dl>
         </li>
         </ul>
       </section>
       <section class="course-group" aria-labelledby="group-8">
-        <h2 id="group-8">Career</h2>
+        <h2 id="group-8" data-hi="करियर">Career</h2>
         <ul class="course-list" role="list">
         <li class="course" id="course-resume-cv-and-linkedin-optimisation" data-group="Career" data-level="Career Pack" data-status="Coming Soon">
           <h3>Resume, CV and LinkedIn Optimisation</h3>
           <dl class="course-facts">
-            <dt>Level</dt>
+            <dt data-hi="स्तर">Level</dt>
             <dd>Career Pack</dd>
-            <dt>Length</dt>
-            <dd>1 month</dd>
-            <dt>Live price</dt>
-            <dd><span class="visually-hidden">Rupees </span><span aria-hidden="true">Rs&nbsp;</span>2,000</dd>
-            <dt>Recorded price</dt>
-            <dd><span class="visually-hidden">Rupees </span><span aria-hidden="true">Rs&nbsp;</span>1,500</dd>
-            <dt>Status</dt>
-            <dd><strong>Coming Soon</strong></dd>
+            <dt data-hi="अवधि">Length</dt>
+            <dd data-hi="1 महीना">1 month</dd>
+            <dt data-hi="लाइव कीमत">Live price</dt>
+            <dd><span class="visually-hidden" data-hi="रुपये ">Rupees </span><span aria-hidden="true" data-hi="रु ">Rs&nbsp;</span>2,000</dd>
+            <dt data-hi="रिकॉर्डेड कीमत">Recorded price</dt>
+            <dd><span class="visually-hidden" data-hi="रुपये ">Rupees </span><span aria-hidden="true" data-hi="रु ">Rs&nbsp;</span>1,500</dd>
+            <dt data-hi="स्थिति">Status</dt>
+            <dd><strong data-hi="जल्द आ रहा है">Coming Soon</strong></dd>
           </dl>
-          <p class="course-note">The live and recorded prices shown are for the Career Pack, which covers this course and the other career course.</p>
+          <p class="course-note" data-hi="दिखाई गई लाइव और रिकॉर्डेड कीमतें Career Pack की हैं, जिसमें यह कोर्स और दूसरा करियर कोर्स दोनों शामिल हैं।">The live and recorded prices shown are for the Career Pack, which covers this course and the other career course.</p>
         </li>
         <li class="course" id="course-interview-preparation-and-business-communication" data-group="Career" data-level="Career Pack" data-status="Coming Soon">
           <h3>Interview Preparation and Business Communication</h3>
           <dl class="course-facts">
-            <dt>Level</dt>
+            <dt data-hi="स्तर">Level</dt>
             <dd>Career Pack</dd>
-            <dt>Length</dt>
-            <dd>1 month</dd>
-            <dt>Live price</dt>
-            <dd><span class="visually-hidden">Rupees </span><span aria-hidden="true">Rs&nbsp;</span>2,000</dd>
-            <dt>Recorded price</dt>
-            <dd><span class="visually-hidden">Rupees </span><span aria-hidden="true">Rs&nbsp;</span>1,500</dd>
-            <dt>Status</dt>
-            <dd><strong>Coming Soon</strong></dd>
+            <dt data-hi="अवधि">Length</dt>
+            <dd data-hi="1 महीना">1 month</dd>
+            <dt data-hi="लाइव कीमत">Live price</dt>
+            <dd><span class="visually-hidden" data-hi="रुपये ">Rupees </span><span aria-hidden="true" data-hi="रु ">Rs&nbsp;</span>2,000</dd>
+            <dt data-hi="रिकॉर्डेड कीमत">Recorded price</dt>
+            <dd><span class="visually-hidden" data-hi="रुपये ">Rupees </span><span aria-hidden="true" data-hi="रु ">Rs&nbsp;</span>1,500</dd>
+            <dt data-hi="स्थिति">Status</dt>
+            <dd><strong data-hi="जल्द आ रहा है">Coming Soon</strong></dd>
           </dl>
-          <p class="course-note">The live and recorded prices shown are for the Career Pack, which covers this course and the other career course.</p>
+          <p class="course-note" data-hi="दिखाई गई लाइव और रिकॉर्डेड कीमतें Career Pack की हैं, जिसमें यह कोर्स और दूसरा करियर कोर्स दोनों शामिल हैं।">The live and recorded prices shown are for the Career Pack, which covers this course and the other career course.</p>
         </li>
         <li class="course" id="course-google-workspace-gmail-drive-docs-sheets" data-group="Career" data-level="Basic" data-status="Coming Soon">
           <h3>Google Workspace (Gmail, Drive, Docs, Sheets)</h3>
           <dl class="course-facts">
-            <dt>Level</dt>
+            <dt data-hi="स्तर">Level</dt>
             <dd>Basic</dd>
-            <dt>Length</dt>
-            <dd>1 month</dd>
-            <dt>Live price</dt>
-            <dd><span class="visually-hidden">Rupees </span><span aria-hidden="true">Rs&nbsp;</span>500</dd>
-            <dt>Recorded price</dt>
-            <dd><span class="visually-hidden">Rupees </span><span aria-hidden="true">Rs&nbsp;</span>299</dd>
-            <dt>Status</dt>
-            <dd><strong>Coming Soon</strong></dd>
+            <dt data-hi="अवधि">Length</dt>
+            <dd data-hi="1 महीना">1 month</dd>
+            <dt data-hi="लाइव कीमत">Live price</dt>
+            <dd><span class="visually-hidden" data-hi="रुपये ">Rupees </span><span aria-hidden="true" data-hi="रु ">Rs&nbsp;</span>500</dd>
+            <dt data-hi="रिकॉर्डेड कीमत">Recorded price</dt>
+            <dd><span class="visually-hidden" data-hi="रुपये ">Rupees </span><span aria-hidden="true" data-hi="रु ">Rs&nbsp;</span>299</dd>
+            <dt data-hi="स्थिति">Status</dt>
+            <dd><strong data-hi="जल्द आ रहा है">Coming Soon</strong></dd>
           </dl>
         </li>
         <li class="course" id="course-management-skills" data-group="Career" data-level="Foundation" data-status="Coming Soon">
           <h3>Management Skills</h3>
           <dl class="course-facts">
-            <dt>Level</dt>
+            <dt data-hi="स्तर">Level</dt>
             <dd>Foundation</dd>
-            <dt>Length</dt>
-            <dd>1 month</dd>
-            <dt>Live price</dt>
-            <dd><span class="visually-hidden">Rupees </span><span aria-hidden="true">Rs&nbsp;</span>1,500</dd>
-            <dt>Recorded price</dt>
-            <dd><span class="visually-hidden">Rupees </span><span aria-hidden="true">Rs&nbsp;</span>1,000</dd>
-            <dt>Status</dt>
-            <dd><strong>Coming Soon</strong></dd>
+            <dt data-hi="अवधि">Length</dt>
+            <dd data-hi="1 महीना">1 month</dd>
+            <dt data-hi="लाइव कीमत">Live price</dt>
+            <dd><span class="visually-hidden" data-hi="रुपये ">Rupees </span><span aria-hidden="true" data-hi="रु ">Rs&nbsp;</span>1,500</dd>
+            <dt data-hi="रिकॉर्डेड कीमत">Recorded price</dt>
+            <dd><span class="visually-hidden" data-hi="रुपये ">Rupees </span><span aria-hidden="true" data-hi="रु ">Rs&nbsp;</span>1,000</dd>
+            <dt data-hi="स्थिति">Status</dt>
+            <dd><strong data-hi="जल्द आ रहा है">Coming Soon</strong></dd>
           </dl>
         </li>
         </ul>
       </section>
       <section class="course-group" aria-labelledby="group-9">
-        <h2 id="group-9">Business</h2>
+        <h2 id="group-9" data-hi="व्यवसाय">Business</h2>
         <ul class="course-list" role="list">
         <li class="course" id="course-business-start-up-for-visually-impaired" data-group="Business" data-level="Foundation" data-status="Coming Soon">
           <h3>Business Start-up for Visually Impaired</h3>
           <dl class="course-facts">
-            <dt>Level</dt>
+            <dt data-hi="स्तर">Level</dt>
             <dd>Foundation</dd>
-            <dt>Length</dt>
-            <dd>1 month</dd>
-            <dt>Live price</dt>
-            <dd><span class="visually-hidden">Rupees </span><span aria-hidden="true">Rs&nbsp;</span>1,500</dd>
-            <dt>Recorded price</dt>
-            <dd><span class="visually-hidden">Rupees </span><span aria-hidden="true">Rs&nbsp;</span>1,000</dd>
-            <dt>Status</dt>
-            <dd><strong>Coming Soon</strong></dd>
+            <dt data-hi="अवधि">Length</dt>
+            <dd data-hi="1 महीना">1 month</dd>
+            <dt data-hi="लाइव कीमत">Live price</dt>
+            <dd><span class="visually-hidden" data-hi="रुपये ">Rupees </span><span aria-hidden="true" data-hi="रु ">Rs&nbsp;</span>1,500</dd>
+            <dt data-hi="रिकॉर्डेड कीमत">Recorded price</dt>
+            <dd><span class="visually-hidden" data-hi="रुपये ">Rupees </span><span aria-hidden="true" data-hi="रु ">Rs&nbsp;</span>1,000</dd>
+            <dt data-hi="स्थिति">Status</dt>
+            <dd><strong data-hi="जल्द आ रहा है">Coming Soon</strong></dd>
           </dl>
         </li>
         </ul>
