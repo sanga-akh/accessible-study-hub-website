@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title data-hi="">Registrations - Accessible Study Hub</title>
-<meta name="description" content="Register for a course, a workshop or an internship at Accessible Study Hub. One account works across the website and the Android app." data-hi="">
+<meta name="description" content="Register for a course, a workshop or an internship at Accessible Study Hub. Each registration has its own page and its own short form." data-hi="">
 <link rel="stylesheet" href="styles.css">
 <link rel="icon" href="favicon.svg" type="image/svg+xml">
 </head>
@@ -16,8 +16,8 @@
     <div class="account-bar">
       <p id="account-bar-status" class="account-status-text" data-hi="साइन इन नहीं हैं।">Not signed in.</p>
       <ul role="list" class="account-links">
-        <li><a href="registrations.html#account" id="account-bar-signin" data-hi="साइन इन करें">Sign in</a></li>
-        <li><a href="registrations.html#account" id="account-bar-create" data-hi="नया खाता बनाएँ">Create an account</a></li>
+        <li><button type="button" id="account-bar-signin" class="link-button" aria-expanded="false" aria-controls="account-app" data-hi="साइन इन करें">Sign in</button></li>
+        <li><button type="button" id="account-bar-create" class="link-button" data-hi="नया खाता बनाएँ">Create an account</button></li>
       </ul>
     </div>
 
@@ -35,277 +35,104 @@
         <li><a href="terms-and-conditions.html" data-hi="नियम और शर्तें">Terms and Conditions</a></li>
       </ul>
     </nav>
+    <section id="account-app" class="account-panel" aria-labelledby="account-panel-title" hidden>
+      <h2 id="account-panel-title">Your account</h2>
+      <p id="account-status" role="status"></p>
+
+      <div id="account-signed-in" hidden>
+        <p>You are signed in as <strong id="account-email"></strong>.</p>
+        <p>Forms on this website will carry your account with them, so you do not have to give the same details twice.</p>
+
+        <h3>Your profile</h3>
+        <dl id="account-profile" class="account-facts"></dl>
+        <p id="account-profile-empty" role="status" hidden>We could not find any profile details saved against this account yet.</p>
+
+        <h3>Your courses</h3>
+        <p id="account-courses" role="status">Checking the courses on your account.</p>
+
+        <h3>Your registrations</h3>
+        <p id="account-registrations" role="status">Checking the registrations on your account.</p>
+
+        <h3>Your submissions</h3>
+        <p id="account-submissions" role="status">Checking the submissions on your account.</p>
+
+        <p><button type="button" id="account-signout" class="secondary">Sign out</button></p>
+      </div>
+
+      <div id="account-signed-out">
+        <h3>Sign in with Google</h3>
+        <p>If you already use Google with the Accessible Study Hub app, sign in here with that same Google account. It is the same account, not a new one.</p>
+        <p><button type="button" id="google-signin" class="secondary" aria-describedby="google-note">Sign in with Google</button></p>
+        <p id="google-note" role="status"></p>
+
+        <h3>Sign in with your email address</h3>
+        <p>Use the account you already have in the Android app: the same email address and password work here.</p>
+        <form id="signin-form" class="account-form" novalidate>
+          <p class="error-summary" id="signin-error" role="alert" tabindex="-1" hidden></p>
+          <div class="form-field">
+            <label for="signin-email">Email address</label>
+            <input type="email" id="signin-email" name="email" autocomplete="email" spellcheck="false" required>
+          </div>
+          <div class="form-field">
+            <label for="signin-password">Password</label>
+            <input type="password" id="signin-password" name="password" autocomplete="current-password" required>
+          </div>
+          <p><button type="submit">Sign in</button></p>
+          <p><button type="button" class="secondary" id="reset-password">Forgot your password?</button></p>
+          <p id="signin-note" role="status"></p>
+        </form>
+
+        <h3>Create an account</h3>
+        <p>New here? Create one account and use it on the website and in the app.</p>
+        <form id="create-form" class="account-form" novalidate>
+          <p class="error-summary" id="create-error" role="alert" tabindex="-1" hidden></p>
+          <div class="form-field">
+            <label for="create-name">Your name</label>
+            <input type="text" id="create-name" name="name" autocomplete="name" required>
+          </div>
+          <div class="form-field">
+            <label for="create-email">Email address</label>
+            <input type="email" id="create-email" name="email" autocomplete="email" spellcheck="false" required>
+          </div>
+          <div class="form-field">
+            <label for="create-password">Choose a password</label>
+            <input type="password" id="create-password" name="password" autocomplete="new-password" aria-describedby="create-password-hint" required>
+            <span class="hint" id="create-password-hint">At least 6 characters. You will use the same password in the Android app.</span>
+          </div>
+          <p><button type="submit">Create my account</button></p>
+          <p id="create-note" role="status"></p>
+        </form>
+      </div>
+    </section>
   </div>
 </header>
 
 <main id="main">
   <div class="wrap">
       <h1>Registrations</h1>
-      <p class="lead">Three ways to register: a course, a workshop, or an internship. Each one has its own form with its own heading.</p>
-      <p>You do not need an account to register. If you sign in first, your name and email are filled in for you, and your registration reaches us attached to the same account you use in the Android app.</p>
+      <p class="lead">Choose what you want to register for. Each one has its own page, with only that form on it.</p>
 
-      <h2 id="account-heading">Your account</h2>
-      <p>Accessible Study Hub has one account for the website and the Android app. If you already signed up in the app, sign in here with the same email address and password. If you are new, create an account once and use it in both places.</p>
+      <ul class="hub-list" role="list">
+        <li>
+          <h2><a href="enrolment.html">Course enrolment</a></h2>
+          <p>Join one of the courses. You choose the course, give your name, phone number and email address, and say whether you want the live course or the recorded one.</p>
+        </li>
+        <li>
+          <h2><a href="workshop.html">Workshop registration</a></h2>
+          <p>Register for a workshop when one is open for registration. If no workshop is open, that page says so plainly.</p>
+        </li>
+        <li>
+          <h2><a href="internship.html">Internship application</a></h2>
+          <p>Apply for an internship. Your name, phone number, email address, what you are studying, and why you want it.</p>
+        </li>
+      </ul>
+
+      <h2>Your account</h2>
+      <p>Signing in is in the account line at the top of every page, under the menu. One account works on this website and in the Android app, so if you signed up in the app, use the same email address and password here.</p>
+      <p>You do not need an account to register. If you are signed in, your name and email are filled in for you, and the registration reaches us attached to your account.</p>
       <noscript>
-        <p>Signing in on this page needs JavaScript. The three forms below work without it, and you can register without an account.</p>
+        <p>Signing in needs JavaScript. The registration pages work without it, and you can register without an account.</p>
       </noscript>
-
-      <div id="account-app" hidden>
-        <p id="account-status" role="status"></p>
-
-        <div id="account-signed-in" hidden>
-          <p>You are signed in as <strong id="account-email"></strong>.</p>
-          <p>The forms below will carry your account with them, so you do not have to give the same details twice.</p>
-
-          <h3>Your profile</h3>
-          <dl id="account-profile" class="account-facts"></dl>
-          <p id="account-profile-empty" role="status" hidden>We could not find any profile details saved against this account yet.</p>
-
-          <h3>Your courses</h3>
-          <p id="account-courses" role="status">Checking the courses on your account.</p>
-
-          <h3>Your registrations</h3>
-          <p id="account-registrations" role="status">Checking the registrations on your account.</p>
-
-          <h3>Your submissions</h3>
-          <p id="account-submissions" role="status">Checking the submissions on your account.</p>
-
-          <p><button type="button" id="account-signout" class="secondary">Sign out</button></p>
-        </div>
-
-        <div id="account-signed-out">
-          <h3 id="google-heading">Sign in with Google</h3>
-          <p>If you already use Google with the Accessible Study Hub app, sign in here with that same Google account. It is the same account, not a new one.</p>
-          <p><button type="button" id="google-signin" class="secondary" aria-describedby="google-note">Sign in with Google</button></p>
-          <p id="google-note" role="status"></p>
-
-          <h3>Sign in</h3>
-          <p>Use the account you already have in the Android app: the same email address and password work here.</p>
-          <form id="signin-form" class="account-form" novalidate>
-            <p class="error-summary" id="signin-error" role="alert" tabindex="-1" hidden></p>
-            <div class="form-field">
-              <label for="signin-email">Email address</label>
-              <input type="email" id="signin-email" name="email" autocomplete="email" spellcheck="false" required>
-            </div>
-            <div class="form-field">
-              <label for="signin-password">Password</label>
-              <input type="password" id="signin-password" name="password" autocomplete="current-password" required>
-            </div>
-            <p><button type="submit">Sign in</button></p>
-            <p><button type="button" class="secondary" id="reset-password">Forgot your password?</button></p>
-            <p id="signin-note" role="status"></p>
-          </form>
-
-          <h3>Create an account</h3>
-          <p>New here? Create one account and use it on the website and in the app.</p>
-          <form id="create-form" class="account-form" novalidate>
-            <p class="error-summary" id="create-error" role="alert" tabindex="-1" hidden></p>
-            <div class="form-field">
-              <label for="create-name">Your name</label>
-              <input type="text" id="create-name" name="name" autocomplete="name" required>
-            </div>
-            <div class="form-field">
-              <label for="create-email">Email address</label>
-              <input type="email" id="create-email" name="email" autocomplete="email" spellcheck="false" required>
-            </div>
-            <div class="form-field">
-              <label for="create-password">Choose a password</label>
-              <input type="password" id="create-password" name="password" autocomplete="new-password" aria-describedby="create-password-hint" required>
-              <span class="hint" id="create-password-hint">At least 6 characters. You will use the same password in the Android app.</span>
-            </div>
-            <p><button type="submit">Create my account</button></p>
-            <p id="create-note" role="status"></p>
-          </form>
-        </div>
-      </div>
-
-      <h2 id="enrolment">Course enrolment</h2>
-      <p>Enrol in a course. You pick the course, give your name, phone number and email address, and say whether you want the live course or the recorded course.</p>
-      <form class="mailto-form" id="enrol-form" data-kind="Course enrolment" data-subject="Course enrolment" data-extra-course="yes" novalidate>
-        <p class="error-summary" role="alert" tabindex="-1" hidden></p>
-
-        <div class="form-field">
-          <label for="enrol-course">Course</label>
-          <select id="enrol-course" name="course" data-validate="choice" data-label="Course" data-error-id="enrol-course-error" data-message="Choose the course you want to join." required>
-            <option value="">Choose a course</option>
-              <optgroup label="Microsoft Office">
-                <option value="MS Office Complete" data-slug="ms-office-complete">MS Office Complete</option>
-                <option value="Microsoft Word Basic" data-slug="microsoft-word-basic">Microsoft Word Basic</option>
-                <option value="Microsoft Word Advanced" data-slug="microsoft-word-advanced">Microsoft Word Advanced</option>
-                <option value="Microsoft Excel Basic" data-slug="microsoft-excel-basic">Microsoft Excel Basic</option>
-                <option value="Microsoft Excel Advanced" data-slug="microsoft-excel-advanced">Microsoft Excel Advanced</option>
-                <option value="Microsoft PowerPoint Basic" data-slug="microsoft-powerpoint-basic">Microsoft PowerPoint Basic</option>
-                <option value="Microsoft PowerPoint Advanced" data-slug="microsoft-powerpoint-advanced">Microsoft PowerPoint Advanced</option>
-                <option value="Outlook Complete" data-slug="outlook-complete">Outlook Complete</option>
-              </optgroup>
-              <optgroup label="डेटा और प्रोग्रामिंग">
-                <option value="Power BI Basic" data-slug="power-bi-basic">Power BI Basic</option>
-                <option value="Power BI Advanced" data-slug="power-bi-advanced">Power BI Advanced</option>
-                <option value="Power BI Complete" data-slug="power-bi-complete">Power BI Complete</option>
-                <option value="Tableau Complete" data-slug="tableau-complete">Tableau Complete</option>
-                <option value="SQL Complete" data-slug="sql-complete">SQL Complete</option>
-                <option value="Python Basic" data-slug="python-basic">Python Basic</option>
-                <option value="Python Advanced" data-slug="python-advanced">Python Advanced</option>
-                <option value="Python Complete" data-slug="python-complete">Python Complete</option>
-              </optgroup>
-              <optgroup label="कंप्यूटर बेसिक्स">
-                <option value="Basic Computer" data-slug="basic-computer">Basic Computer</option>
-                <option value="Advanced Computer" data-slug="advanced-computer">Advanced Computer</option>
-              </optgroup>
-              <optgroup label="स्क्रीन रीडर और सुगम्यता">
-                <option value="JAWS Mastery" data-slug="jaws-mastery">JAWS Mastery</option>
-                <option value="NVDA Mastery" data-slug="nvda-mastery">NVDA Mastery</option>
-                <option value="Android Basic with TalkBack" data-slug="android-basic-with-talkback">Android Basic with TalkBack</option>
-                <option value="Android Advanced with TalkBack" data-slug="android-advanced-with-talkback">Android Advanced with TalkBack</option>
-              </optgroup>
-              <optgroup label="AI">
-                <option value="AI Basics" data-slug="ai-basics">AI Basics</option>
-                <option value="AI Advanced" data-slug="ai-advanced">AI Advanced</option>
-                <option value="AI for Students" data-slug="ai-for-students">AI for Students</option>
-                <option value="AI for Working Professionals" data-slug="ai-for-working-professionals">AI for Working Professionals</option>
-                <option value="Prompt Engineering" data-slug="prompt-engineering">Prompt Engineering</option>
-                <option value="Vibe Coding" data-slug="vibe-coding">Vibe Coding</option>
-              </optgroup>
-              <optgroup label="डिजिटल मार्केटिंग और कमाई">
-                <option value="Digital Marketing Basics" data-slug="digital-marketing-basics">Digital Marketing Basics</option>
-                <option value="Digital Marketing Advanced" data-slug="digital-marketing-advanced">Digital Marketing Advanced</option>
-                <option value="WordPress Complete" data-slug="wordpress-complete">WordPress Complete</option>
-                <option value="Affiliate Marketing Complete" data-slug="affiliate-marketing-complete">Affiliate Marketing Complete</option>
-                <option value="Freelancing Complete" data-slug="freelancing-complete">Freelancing Complete</option>
-              </optgroup>
-              <optgroup label="फ़ाइनेंस और शेयर बाज़ार">
-                <option value="Excel for Finance" data-slug="excel-for-finance">Excel for Finance</option>
-                <option value="Basics of Stock Market" data-slug="basics-of-stock-market">Basics of Stock Market</option>
-                <option value="Advanced Stock Market" data-slug="advanced-stock-market">Advanced Stock Market</option>
-                <option value="Fundamental and Technical Analysis" data-slug="fundamental-and-technical-analysis">Fundamental and Technical Analysis</option>
-                <option value="Mutual Funds, REITs, InvITs and ETFs" data-slug="mutual-funds-reits-invits-and-etfs">Mutual Funds, REITs, InvITs and ETFs</option>
-              </optgroup>
-              <optgroup label="करियर">
-                <option value="Resume, CV and LinkedIn Optimisation" data-slug="resume-cv-and-linkedin-optimisation">Resume, CV and LinkedIn Optimisation</option>
-                <option value="Interview Preparation and Business Communication" data-slug="interview-preparation-and-business-communication">Interview Preparation and Business Communication</option>
-                <option value="Google Workspace (Gmail, Drive, Docs, Sheets)" data-slug="google-workspace-gmail-drive-docs-sheets">Google Workspace (Gmail, Drive, Docs, Sheets)</option>
-                <option value="Management Skills" data-slug="management-skills">Management Skills</option>
-              </optgroup>
-              <optgroup label="व्यवसाय">
-                <option value="Business Start-up for Visually Impaired" data-slug="business-start-up-for-visually-impaired">Business Start-up for Visually Impaired</option>
-              </optgroup>
-          </select>
-          <span class="field-error" id="enrol-course-error" hidden></span>
-        </div>
-
-        <div class="form-field">
-          <label for="enrol-name">Your name</label>
-          <input type="text" id="enrol-name" name="name" autocomplete="name" data-validate="required" data-label="Name" data-error-id="enrol-name-error" data-message="Enter your name." required>
-          <span class="field-error" id="enrol-name-error" hidden></span>
-        </div>
-
-        <div class="form-field">
-          <label for="enrol-phone">Phone number</label>
-          <input type="tel" id="enrol-phone" name="phone" autocomplete="tel" data-validate="phone" data-label="Phone" data-error-id="enrol-phone-error" data-message="Enter a phone number we can reach you on, using digits only." required>
-          <span class="hint" id="enrol-phone-hint">Include the country code if you are outside India.</span>
-          <span class="field-error" id="enrol-phone-error" hidden></span>
-        </div>
-
-        <div class="form-field">
-          <label for="enrol-email">Email address</label>
-          <input type="email" id="enrol-email" name="email" autocomplete="email" spellcheck="false" data-validate="email" data-label="Email" data-error-id="enrol-email-error" data-message="Enter an email address, for example name@example.com." required>
-          <span class="field-error" id="enrol-email-error" hidden></span>
-        </div>
-
-        <fieldset tabindex="-1" data-validate="group" data-group-name="enrol-format" data-label="Course format" data-error-id="enrol-format-error" data-message="Choose whether you want the live course or the recorded course.">
-          <legend>Which do you want?</legend>
-          <div class="radio-row">
-            <label for="format-live"><input type="radio" id="format-live" name="enrol-format" value="live" data-label="Course format" data-value="The live course"> The live course</label>
-          </div>
-          <div class="radio-row">
-            <label for="format-recorded"><input type="radio" id="format-recorded" name="enrol-format" value="recorded" data-label="Course format" data-value="The recorded course"> The recorded course</label>
-          </div>
-          <span class="field-error" id="enrol-format-error" hidden></span>
-        </fieldset>
-
-        <p>What happens after you send this: if you are signed in, the enrolment is saved to your account and you see a reference number on this page. If you are not signed in, your email app opens with your answers already written, and you press Send there to send it to us. Either way we reply to the email address you give, with the payment and joining details. We do not take payment on this page and we do not ask you to upload anything.</p>
-        <p><button type="submit">Send my enrolment</button></p>
-        <p class="form-status" role="status"></p>
-      </form>
-
-      <h2 id="workshop">Workshop registration</h2>
-      <p>Register for a workshop. Give your name, phone number and email address, and say which workshop you want to join.</p>
-      <form class="mailto-form" id="workshop-form" data-kind="Workshop registration" data-subject="Workshop registration" novalidate>
-        <p class="error-summary" role="alert" tabindex="-1" hidden></p>
-
-        <div class="form-field">
-          <label for="workshop-name-input">Which workshop</label>
-          <input type="text" id="workshop-name-input" name="workshop" data-validate="required" data-label="Workshop" data-error-id="workshop-name-error" data-message="Tell us which workshop you want to join." aria-describedby="workshop-hint" required>
-          <span class="hint" id="workshop-hint">Type the name of the workshop. If you are not sure what is running, write "not sure" and tell us what you want to learn.</span>
-          <span class="field-error" id="workshop-name-error" hidden></span>
-        </div>
-
-        <div class="form-field">
-          <label for="workshop-name">Your name</label>
-          <input type="text" id="workshop-name" name="name" autocomplete="name" data-validate="required" data-label="Name" data-error-id="workshop-name-error-2" data-message="Enter your name." required>
-          <span class="field-error" id="workshop-name-error-2" hidden></span>
-        </div>
-
-        <div class="form-field">
-          <label for="workshop-phone">Phone number</label>
-          <input type="tel" id="workshop-phone" name="phone" autocomplete="tel" data-validate="phone" data-label="Phone" data-error-id="workshop-phone-error" data-message="Enter a phone number we can reach you on, using digits only." required>
-          <span class="field-error" id="workshop-phone-error" hidden></span>
-        </div>
-
-        <div class="form-field">
-          <label for="workshop-email">Email address</label>
-          <input type="email" id="workshop-email" name="email" autocomplete="email" spellcheck="false" data-validate="email" data-label="Email" data-error-id="workshop-email-error" data-message="Enter an email address, for example name@example.com." required>
-          <span class="field-error" id="workshop-email-error" hidden></span>
-        </div>
-
-        <p>What happens after you send this: if you are signed in, the registration is saved to your account and you see a reference number on this page. If you are not signed in, your email app opens with your answers already written, and you press Send there. Either way we reply to the email address you give with the date, the time and the joining details of the workshop.</p>
-        <p><button type="submit">Send my workshop registration</button></p>
-        <p class="form-status" role="status"></p>
-      </form>
-
-      <h2 id="internship">Internship application</h2>
-      <p>Apply for an internship. Give your name, phone number and email address, tell us what you are studying, and write a short note on why you want the internship.</p>
-      <form class="mailto-form" id="internship-form" data-kind="Internship application" data-subject="Internship application" novalidate>
-        <p class="error-summary" role="alert" tabindex="-1" hidden></p>
-
-        <div class="form-field">
-          <label for="intern-name">Your name</label>
-          <input type="text" id="intern-name" name="name" autocomplete="name" data-validate="required" data-label="Name" data-error-id="intern-name-error" data-message="Enter your name." required>
-          <span class="field-error" id="intern-name-error" hidden></span>
-        </div>
-
-        <div class="form-field">
-          <label for="intern-phone">Phone number</label>
-          <input type="tel" id="intern-phone" name="phone" autocomplete="tel" data-validate="phone" data-label="Phone" data-error-id="intern-phone-error" data-message="Enter a phone number we can reach you on, using digits only." required>
-          <span class="field-error" id="intern-phone-error" hidden></span>
-        </div>
-
-        <div class="form-field">
-          <label for="intern-email">Email address</label>
-          <input type="email" id="intern-email" name="email" autocomplete="email" spellcheck="false" data-validate="email" data-label="Email" data-error-id="intern-email-error" data-message="Enter an email address, for example name@example.com." required>
-          <span class="field-error" id="intern-email-error" hidden></span>
-        </div>
-
-        <div class="form-field">
-          <label for="intern-study">What are you studying?</label>
-          <input type="text" id="intern-study" name="studying" data-validate="required" data-label="Studying" data-error-id="intern-study-error" data-message="Tell us what you are studying, or write that you have finished studying." aria-describedby="intern-study-hint" required>
-          <span class="hint" id="intern-study-hint">For example: second year BCom, or finished BEd in 2025.</span>
-          <span class="field-error" id="intern-study-error" hidden></span>
-        </div>
-
-        <div class="form-field">
-          <label for="intern-why">Why do you want this internship?</label>
-          <textarea id="intern-why" name="why" data-validate="required" data-label="Why I want the internship" data-error-id="intern-why-error" data-message="Write a short note on why you want the internship." aria-describedby="intern-why-hint" required></textarea>
-          <span class="hint" id="intern-why-hint">A few sentences is enough.</span>
-          <span class="field-error" id="intern-why-error" hidden></span>
-        </div>
-
-        <p>What happens after you send this: if you are signed in, the application is saved to your account and you see a reference number on this page. If you are not signed in, your email app opens with your answers already written, and you press Send there. Either way we reply to the email address you give. We do not ask for documents or payment on this page.</p>
-        <p><button type="submit">Send my application</button></p>
-        <p class="form-status" role="status"></p>
-      </form>
-
-      <script type="module" src="site-auth.js"></script>
   </div>
 </main>
 <footer class="site-footer">
@@ -315,5 +142,7 @@
   </div>
 </footer>
 <script src="site.js"></script>
+<script type="module" src="site-auth.js"></script>
+<script type="module" src="forms.js"></script>
 </body>
 </html>

@@ -12,23 +12,6 @@
 
   /* ---------- Header: who is signed in, in plain words ---------- */
 
-  var barStatus = document.getElementById('account-bar-status');
-  var barSignIn = document.getElementById('account-bar-signin');
-  var barCreate = document.getElementById('account-bar-create');
-  var knownEmail = null;
-  try { knownEmail = window.localStorage.getItem(ACCOUNT_KEY); } catch (error) { knownEmail = null; }
-
-  if (barStatus && knownEmail) {
-    barStatus.textContent = 'Signed in as ' + knownEmail + '.';
-    barStatus.setAttribute('data-hi', knownEmail + ' से साइन इन हैं।');
-    if (barSignIn) {
-      barSignIn.textContent = 'Sign out';
-      barSignIn.setAttribute('data-hi', 'साइन आउट करें');
-      barSignIn.setAttribute('href', 'registrations.html#signout');
-    }
-    if (barCreate) { barCreate.parentNode.hidden = true; }
-  }
-
   /* ---------- Language: English by default, Hindi where the page has it ---------- */
 
   var languageStatus = document.getElementById('lang-status');

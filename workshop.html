@@ -1,0 +1,134 @@
+<!DOCTYPE html>
+<html lang="en-IN" data-lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title data-hi="">Workshop registration - Accessible Study Hub</title>
+<meta name="description" content="Register for an Accessible Study Hub workshop. Workshops appear here when one is open for registration." data-hi="">
+<link rel="stylesheet" href="styles.css">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+</head>
+<body>
+<a class="skip-link" href="#main">Skip to main content</a>
+<header class="site-header">
+  <div class="wrap">
+    <p class="site-name"><a href="index.html">Accessible Study Hub</a></p>
+    <div class="account-bar">
+      <p id="account-bar-status" class="account-status-text" data-hi="साइन इन नहीं हैं।">Not signed in.</p>
+      <ul role="list" class="account-links">
+        <li><button type="button" id="account-bar-signin" class="link-button" aria-expanded="false" aria-controls="account-app" data-hi="साइन इन करें">Sign in</button></li>
+        <li><button type="button" id="account-bar-create" class="link-button" data-hi="नया खाता बनाएँ">Create an account</button></li>
+      </ul>
+    </div>
+
+    <nav aria-label="Main">
+      <ul class="nav-list" role="list">
+        <li><a href="index.html" data-hi="होम">Home</a></li>
+        <li><a href="about-us.html" data-hi="हमारे बारे में">About us</a></li>
+        <li><a href="courses.html" data-hi="कोर्स">Courses</a></li>
+        <li><a href="registrations.html" data-hi="रजिस्ट्रेशन">Registrations</a></li>
+        <li><a href="download-the-app.html" data-hi="ऐप डाउनलोड करें">Download the app</a></li>
+        <li><a href="blog.html" data-hi="ब्लॉग">Blog</a></li>
+        <li><a href="contact-us.html" data-hi="संपर्क करें">Contact us</a></li>
+        <li><a href="accessibility-statement.html" data-hi="एक्सेसिबिलिटी विवरण">Accessibility Statement</a></li>
+        <li><a href="privacy-policy.html" data-hi="गोपनीयता नीति">Privacy Policy</a></li>
+        <li><a href="terms-and-conditions.html" data-hi="नियम और शर्तें">Terms and Conditions</a></li>
+      </ul>
+    </nav>
+    <section id="account-app" class="account-panel" aria-labelledby="account-panel-title" hidden>
+      <h2 id="account-panel-title">Your account</h2>
+      <p id="account-status" role="status"></p>
+
+      <div id="account-signed-in" hidden>
+        <p>You are signed in as <strong id="account-email"></strong>.</p>
+        <p>Forms on this website will carry your account with them, so you do not have to give the same details twice.</p>
+
+        <h3>Your profile</h3>
+        <dl id="account-profile" class="account-facts"></dl>
+        <p id="account-profile-empty" role="status" hidden>We could not find any profile details saved against this account yet.</p>
+
+        <h3>Your courses</h3>
+        <p id="account-courses" role="status">Checking the courses on your account.</p>
+
+        <h3>Your registrations</h3>
+        <p id="account-registrations" role="status">Checking the registrations on your account.</p>
+
+        <h3>Your submissions</h3>
+        <p id="account-submissions" role="status">Checking the submissions on your account.</p>
+
+        <p><button type="button" id="account-signout" class="secondary">Sign out</button></p>
+      </div>
+
+      <div id="account-signed-out">
+        <h3>Sign in with Google</h3>
+        <p>If you already use Google with the Accessible Study Hub app, sign in here with that same Google account. It is the same account, not a new one.</p>
+        <p><button type="button" id="google-signin" class="secondary" aria-describedby="google-note">Sign in with Google</button></p>
+        <p id="google-note" role="status"></p>
+
+        <h3>Sign in with your email address</h3>
+        <p>Use the account you already have in the Android app: the same email address and password work here.</p>
+        <form id="signin-form" class="account-form" novalidate>
+          <p class="error-summary" id="signin-error" role="alert" tabindex="-1" hidden></p>
+          <div class="form-field">
+            <label for="signin-email">Email address</label>
+            <input type="email" id="signin-email" name="email" autocomplete="email" spellcheck="false" required>
+          </div>
+          <div class="form-field">
+            <label for="signin-password">Password</label>
+            <input type="password" id="signin-password" name="password" autocomplete="current-password" required>
+          </div>
+          <p><button type="submit">Sign in</button></p>
+          <p><button type="button" class="secondary" id="reset-password">Forgot your password?</button></p>
+          <p id="signin-note" role="status"></p>
+        </form>
+
+        <h3>Create an account</h3>
+        <p>New here? Create one account and use it on the website and in the app.</p>
+        <form id="create-form" class="account-form" novalidate>
+          <p class="error-summary" id="create-error" role="alert" tabindex="-1" hidden></p>
+          <div class="form-field">
+            <label for="create-name">Your name</label>
+            <input type="text" id="create-name" name="name" autocomplete="name" required>
+          </div>
+          <div class="form-field">
+            <label for="create-email">Email address</label>
+            <input type="email" id="create-email" name="email" autocomplete="email" spellcheck="false" required>
+          </div>
+          <div class="form-field">
+            <label for="create-password">Choose a password</label>
+            <input type="password" id="create-password" name="password" autocomplete="new-password" aria-describedby="create-password-hint" required>
+            <span class="hint" id="create-password-hint">At least 6 characters. You will use the same password in the Android app.</span>
+          </div>
+          <p><button type="submit">Create my account</button></p>
+          <p id="create-note" role="status"></p>
+        </form>
+      </div>
+    </section>
+  </div>
+</header>
+
+<main id="main">
+  <div class="wrap">
+      <h1>Workshop registration</h1>
+      <p class="lead">Workshops are announced here when they are open for registration. <a href="registrations.html">Back to all registrations</a>.</p>
+
+      <div id="form-slot" data-form-kind="workshop">
+        <p id="form-slot-status" role="status">Checking whether a workshop is open for registration.</p>
+      </div>
+
+      <noscript>
+        <p>This page needs JavaScript to show a workshop registration form. You can also write to <a href="mailto:accessibleknowledgehub@gmail.com">accessibleknowledgehub@gmail.com</a> and tell us you want to join a workshop.</p>
+      </noscript>
+  </div>
+</main>
+<footer class="site-footer">
+  <div class="wrap">
+    <p>Accessible Study Hub, Hyderabad, India. Email <a href="mailto:accessibleknowledgehub@gmail.com">accessibleknowledgehub@gmail.com</a>.</p>
+    <p>The menu at the top of this page links to all ten pages of this site.</p>
+  </div>
+</footer>
+<script src="site.js"></script>
+<script type="module" src="site-auth.js"></script>
+<script type="module" src="forms.js"></script>
+</body>
+</html>

@@ -194,3 +194,18 @@ main p > a:only-child { display: inline-block; min-height: 48px; padding: 0.6rem
 @media (prefers-reduced-motion: reduce) {
   *, *::before, *::after { animation: none !important; transition: none !important; }
 }
+
+/* Registrations hub: three plain choices, each with one line of description */
+.hub-list { list-style: none; margin: 1.5rem 0; padding: 0; display: grid; gap: 1.25rem; }
+.hub-list li { border: 1px solid #c9c9c9; border-radius: 0.5rem; padding: 1rem 1.25rem; }
+.hub-list h2 { margin: 0 0 0.35rem; font-size: 1.15rem; }
+.hub-list p { margin: 0; }
+
+/* The account line is a line, not a block */
+.link-button { background: none; border: 0; padding: 0; font: inherit; color: #0b4f9c; text-decoration: underline; cursor: pointer; }
+.link-button:hover, .link-button:focus { text-decoration-thickness: 2px; }
+
+/* The account panel opens under the header line */
+.account-panel { border-top: 1px solid #c9c9c9; margin-top: 0.5rem; padding-top: 0.75rem; }
+.account-panel h2 { font-size: 1.2rem; margin: 0 0 0.5rem; }
+.account-panel h3 { font-size: 1.05rem; margin: 1rem 0 0.35rem; }

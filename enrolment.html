@@ -1,0 +1,234 @@
+<!DOCTYPE html>
+<html lang="en-IN" data-lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title data-hi="">Course enrolment - Accessible Study Hub</title>
+<meta name="description" content="Enrol in an Accessible Study Hub course. Choose the course, give your name, phone number and email address, and say whether you want the live or the recorded course." data-hi="">
+<link rel="stylesheet" href="styles.css">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+</head>
+<body>
+<a class="skip-link" href="#main">Skip to main content</a>
+<header class="site-header">
+  <div class="wrap">
+    <p class="site-name"><a href="index.html">Accessible Study Hub</a></p>
+    <div class="account-bar">
+      <p id="account-bar-status" class="account-status-text" data-hi="साइन इन नहीं हैं।">Not signed in.</p>
+      <ul role="list" class="account-links">
+        <li><button type="button" id="account-bar-signin" class="link-button" aria-expanded="false" aria-controls="account-app" data-hi="साइन इन करें">Sign in</button></li>
+        <li><button type="button" id="account-bar-create" class="link-button" data-hi="नया खाता बनाएँ">Create an account</button></li>
+      </ul>
+    </div>
+
+    <nav aria-label="Main">
+      <ul class="nav-list" role="list">
+        <li><a href="index.html" data-hi="होम">Home</a></li>
+        <li><a href="about-us.html" data-hi="हमारे बारे में">About us</a></li>
+        <li><a href="courses.html" data-hi="कोर्स">Courses</a></li>
+        <li><a href="registrations.html" data-hi="रजिस्ट्रेशन">Registrations</a></li>
+        <li><a href="download-the-app.html" data-hi="ऐप डाउनलोड करें">Download the app</a></li>
+        <li><a href="blog.html" data-hi="ब्लॉग">Blog</a></li>
+        <li><a href="contact-us.html" data-hi="संपर्क करें">Contact us</a></li>
+        <li><a href="accessibility-statement.html" data-hi="एक्सेसिबिलिटी विवरण">Accessibility Statement</a></li>
+        <li><a href="privacy-policy.html" data-hi="गोपनीयता नीति">Privacy Policy</a></li>
+        <li><a href="terms-and-conditions.html" data-hi="नियम और शर्तें">Terms and Conditions</a></li>
+      </ul>
+    </nav>
+    <section id="account-app" class="account-panel" aria-labelledby="account-panel-title" hidden>
+      <h2 id="account-panel-title">Your account</h2>
+      <p id="account-status" role="status"></p>
+
+      <div id="account-signed-in" hidden>
+        <p>You are signed in as <strong id="account-email"></strong>.</p>
+        <p>Forms on this website will carry your account with them, so you do not have to give the same details twice.</p>
+
+        <h3>Your profile</h3>
+        <dl id="account-profile" class="account-facts"></dl>
+        <p id="account-profile-empty" role="status" hidden>We could not find any profile details saved against this account yet.</p>
+
+        <h3>Your courses</h3>
+        <p id="account-courses" role="status">Checking the courses on your account.</p>
+
+        <h3>Your registrations</h3>
+        <p id="account-registrations" role="status">Checking the registrations on your account.</p>
+
+        <h3>Your submissions</h3>
+        <p id="account-submissions" role="status">Checking the submissions on your account.</p>
+
+        <p><button type="button" id="account-signout" class="secondary">Sign out</button></p>
+      </div>
+
+      <div id="account-signed-out">
+        <h3>Sign in with Google</h3>
+        <p>If you already use Google with the Accessible Study Hub app, sign in here with that same Google account. It is the same account, not a new one.</p>
+        <p><button type="button" id="google-signin" class="secondary" aria-describedby="google-note">Sign in with Google</button></p>
+        <p id="google-note" role="status"></p>
+
+        <h3>Sign in with your email address</h3>
+        <p>Use the account you already have in the Android app: the same email address and password work here.</p>
+        <form id="signin-form" class="account-form" novalidate>
+          <p class="error-summary" id="signin-error" role="alert" tabindex="-1" hidden></p>
+          <div class="form-field">
+            <label for="signin-email">Email address</label>
+            <input type="email" id="signin-email" name="email" autocomplete="email" spellcheck="false" required>
+          </div>
+          <div class="form-field">
+            <label for="signin-password">Password</label>
+            <input type="password" id="signin-password" name="password" autocomplete="current-password" required>
+          </div>
+          <p><button type="submit">Sign in</button></p>
+          <p><button type="button" class="secondary" id="reset-password">Forgot your password?</button></p>
+          <p id="signin-note" role="status"></p>
+        </form>
+
+        <h3>Create an account</h3>
+        <p>New here? Create one account and use it on the website and in the app.</p>
+        <form id="create-form" class="account-form" novalidate>
+          <p class="error-summary" id="create-error" role="alert" tabindex="-1" hidden></p>
+          <div class="form-field">
+            <label for="create-name">Your name</label>
+            <input type="text" id="create-name" name="name" autocomplete="name" required>
+          </div>
+          <div class="form-field">
+            <label for="create-email">Email address</label>
+            <input type="email" id="create-email" name="email" autocomplete="email" spellcheck="false" required>
+          </div>
+          <div class="form-field">
+            <label for="create-password">Choose a password</label>
+            <input type="password" id="create-password" name="password" autocomplete="new-password" aria-describedby="create-password-hint" required>
+            <span class="hint" id="create-password-hint">At least 6 characters. You will use the same password in the Android app.</span>
+          </div>
+          <p><button type="submit">Create my account</button></p>
+          <p id="create-note" role="status"></p>
+        </form>
+      </div>
+    </section>
+  </div>
+</header>
+
+<main id="main">
+  <div class="wrap">
+      <h1>Course enrolment</h1>
+      <p class="lead">Enrol in a course. You pick the course, give your name, phone number and email address, and say whether you want the live course or the recorded course.</p>
+      <p>You do not need an account. If you are signed in, your name and email are filled in for you and the enrolment is saved to your account. <a href="registrations.html">Back to all registrations</a>.</p>
+
+      <form class="mailto-form" id="enrol-form" data-kind="Course enrolment" data-subject="Course enrolment" data-extra-course="yes" novalidate>
+        <p class="error-summary" role="alert" tabindex="-1" hidden></p>
+
+        <div class="form-field">
+          <label for="enrol-course">Course</label>
+          <select id="enrol-course" name="course" data-validate="choice" data-label="Course" data-error-id="enrol-course-error" data-message="Choose the course you want to join." required>
+            <option value="">Choose a course</option>
+              <optgroup label="Microsoft Office">
+                <option value="MS Office Complete" data-slug="ms-office-complete">MS Office Complete</option>
+                <option value="Microsoft Word Basic" data-slug="microsoft-word-basic">Microsoft Word Basic</option>
+                <option value="Microsoft Word Advanced" data-slug="microsoft-word-advanced">Microsoft Word Advanced</option>
+                <option value="Microsoft Excel Basic" data-slug="microsoft-excel-basic">Microsoft Excel Basic</option>
+                <option value="Microsoft Excel Advanced" data-slug="microsoft-excel-advanced">Microsoft Excel Advanced</option>
+                <option value="Microsoft PowerPoint Basic" data-slug="microsoft-powerpoint-basic">Microsoft PowerPoint Basic</option>
+                <option value="Microsoft PowerPoint Advanced" data-slug="microsoft-powerpoint-advanced">Microsoft PowerPoint Advanced</option>
+                <option value="Outlook Complete" data-slug="outlook-complete">Outlook Complete</option>
+              </optgroup>
+              <optgroup label="डेटा और प्रोग्रामिंग">
+                <option value="Power BI Basic" data-slug="power-bi-basic">Power BI Basic</option>
+                <option value="Power BI Advanced" data-slug="power-bi-advanced">Power BI Advanced</option>
+                <option value="Power BI Complete" data-slug="power-bi-complete">Power BI Complete</option>
+                <option value="Tableau Complete" data-slug="tableau-complete">Tableau Complete</option>
+                <option value="SQL Complete" data-slug="sql-complete">SQL Complete</option>
+                <option value="Python Basic" data-slug="python-basic">Python Basic</option>
+                <option value="Python Advanced" data-slug="python-advanced">Python Advanced</option>
+                <option value="Python Complete" data-slug="python-complete">Python Complete</option>
+              </optgroup>
+              <optgroup label="कंप्यूटर बेसिक्स">
+                <option value="Basic Computer" data-slug="basic-computer">Basic Computer</option>
+                <option value="Advanced Computer" data-slug="advanced-computer">Advanced Computer</option>
+              </optgroup>
+              <optgroup label="स्क्रीन रीडर और सुगम्यता">
+                <option value="JAWS Mastery" data-slug="jaws-mastery">JAWS Mastery</option>
+                <option value="NVDA Mastery" data-slug="nvda-mastery">NVDA Mastery</option>
+                <option value="Android Basic with TalkBack" data-slug="android-basic-with-talkback">Android Basic with TalkBack</option>
+                <option value="Android Advanced with TalkBack" data-slug="android-advanced-with-talkback">Android Advanced with TalkBack</option>
+              </optgroup>
+              <optgroup label="AI">
+                <option value="AI Basics" data-slug="ai-basics">AI Basics</option>
+                <option value="AI Advanced" data-slug="ai-advanced">AI Advanced</option>
+                <option value="AI for Students" data-slug="ai-for-students">AI for Students</option>
+                <option value="AI for Working Professionals" data-slug="ai-for-working-professionals">AI for Working Professionals</option>
+                <option value="Prompt Engineering" data-slug="prompt-engineering">Prompt Engineering</option>
+                <option value="Vibe Coding" data-slug="vibe-coding">Vibe Coding</option>
+              </optgroup>
+              <optgroup label="डिजिटल मार्केटिंग और कमाई">
+                <option value="Digital Marketing Basics" data-slug="digital-marketing-basics">Digital Marketing Basics</option>
+                <option value="Digital Marketing Advanced" data-slug="digital-marketing-advanced">Digital Marketing Advanced</option>
+                <option value="WordPress Complete" data-slug="wordpress-complete">WordPress Complete</option>
+                <option value="Affiliate Marketing Complete" data-slug="affiliate-marketing-complete">Affiliate Marketing Complete</option>
+                <option value="Freelancing Complete" data-slug="freelancing-complete">Freelancing Complete</option>
+              </optgroup>
+              <optgroup label="फ़ाइनेंस और शेयर बाज़ार">
+                <option value="Excel for Finance" data-slug="excel-for-finance">Excel for Finance</option>
+                <option value="Basics of Stock Market" data-slug="basics-of-stock-market">Basics of Stock Market</option>
+                <option value="Advanced Stock Market" data-slug="advanced-stock-market">Advanced Stock Market</option>
+                <option value="Fundamental and Technical Analysis" data-slug="fundamental-and-technical-analysis">Fundamental and Technical Analysis</option>
+                <option value="Mutual Funds, REITs, InvITs and ETFs" data-slug="mutual-funds-reits-invits-and-etfs">Mutual Funds, REITs, InvITs and ETFs</option>
+              </optgroup>
+              <optgroup label="करियर">
+                <option value="Resume, CV and LinkedIn Optimisation" data-slug="resume-cv-and-linkedin-optimisation">Resume, CV and LinkedIn Optimisation</option>
+                <option value="Interview Preparation and Business Communication" data-slug="interview-preparation-and-business-communication">Interview Preparation and Business Communication</option>
+                <option value="Google Workspace (Gmail, Drive, Docs, Sheets)" data-slug="google-workspace-gmail-drive-docs-sheets">Google Workspace (Gmail, Drive, Docs, Sheets)</option>
+                <option value="Management Skills" data-slug="management-skills">Management Skills</option>
+              </optgroup>
+              <optgroup label="व्यवसाय">
+                <option value="Business Start-up for Visually Impaired" data-slug="business-start-up-for-visually-impaired">Business Start-up for Visually Impaired</option>
+              </optgroup>
+          </select>
+          <span class="field-error" id="enrol-course-error" hidden></span>
+        </div>
+
+        <div class="form-field">
+          <label for="enrol-name">Your name</label>
+          <input type="text" id="enrol-name" name="name" autocomplete="name" data-validate="required" data-label="Name" data-error-id="enrol-name-error" data-message="Enter your name." required>
+          <span class="field-error" id="enrol-name-error" hidden></span>
+        </div>
+
+        <div class="form-field">
+          <label for="enrol-phone">Phone number</label>
+          <input type="tel" id="enrol-phone" name="phone" autocomplete="tel" data-validate="phone" data-label="Phone" data-error-id="enrol-phone-error" data-message="Enter a phone number we can reach you on, using digits only." required>
+          <span class="hint" id="enrol-phone-hint">Include the country code if you are outside India.</span>
+          <span class="field-error" id="enrol-phone-error" hidden></span>
+        </div>
+
+        <div class="form-field">
+          <label for="enrol-email">Email address</label>
+          <input type="email" id="enrol-email" name="email" autocomplete="email" spellcheck="false" data-validate="email" data-label="Email" data-error-id="enrol-email-error" data-message="Enter an email address, for example name@example.com." required>
+          <span class="field-error" id="enrol-email-error" hidden></span>
+        </div>
+
+        <fieldset tabindex="-1" data-validate="group" data-group-name="enrol-format" data-label="Course format" data-error-id="enrol-format-error" data-message="Choose whether you want the live course or the recorded course.">
+          <legend>Which do you want?</legend>
+          <div class="radio-row">
+            <label for="format-live"><input type="radio" id="format-live" name="enrol-format" value="live" data-label="Course format" data-value="The live course"> The live course</label>
+          </div>
+          <div class="radio-row">
+            <label for="format-recorded"><input type="radio" id="format-recorded" name="enrol-format" value="recorded" data-label="Course format" data-value="The recorded course"> The recorded course</label>
+          </div>
+          <span class="field-error" id="enrol-format-error" hidden></span>
+        </fieldset>
+
+        <p>What happens after you send this: if you are signed in, the enrolment is saved to your account and you see a reference number on this page. If you are not signed in, your email app opens with your answers already written, and you press Send there to send it to us. Either way we reply to the email address you give, with the payment and joining details. We do not take payment on this page and we do not ask you to upload anything.</p>
+        <p><button type="submit">Send my enrolment</button></p>
+        <p class="form-status" role="status"></p>
+      </form>
+  </div>
+</main>
+<footer class="site-footer">
+  <div class="wrap">
+    <p>Accessible Study Hub, Hyderabad, India. Email <a href="mailto:accessibleknowledgehub@gmail.com">accessibleknowledgehub@gmail.com</a>.</p>
+    <p>The menu at the top of this page links to all ten pages of this site.</p>
+  </div>
+</footer>
+<script src="site.js"></script>
+<script type="module" src="site-auth.js"></script>
+<script type="module" src="forms.js"></script>
+</body>
+</html>

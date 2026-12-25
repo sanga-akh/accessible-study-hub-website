@@ -4,7 +4,7 @@
    forms do not depend on it. */
 
 import { firebaseConfig } from './firebase-config.js';
-import { initializeApp } from 'https://www.gstatic.com/firebasejs/11.6.0/firebase-app.js';
+import { initializeApp, getApps } from 'https://www.gstatic.com/firebasejs/11.6.0/firebase-app.js';
 import {
   getAuth,
   onAuthStateChanged,
@@ -21,7 +21,7 @@ import { getFirestore, collection, addDoc, serverTimestamp, doc, getDoc, setDoc,
 import { describeCourses, describeRegistrations, describeSubmissions } from './account-format.js';
 import { courseTitles } from './course-titles.js';
 
-var app = initializeApp(firebaseConfig);
+var app = getApps().length ? getApps()[0] : initializeApp(firebaseConfig);
 var auth = getAuth(app);
 var db = getFirestore(app);
 
@@ -133,7 +133,7 @@ function ensureUserDocument(user) {
     return setDoc(ref, {
       name: user.displayName || '',
       email: user.email || '',
-      accountType: 'student',
+      accountType: 'personal',
       accountStatus: 'active',
       createdAt: serverTimestamp(),
       source: 'web'
@@ -187,7 +187,6 @@ function showSignedIn(user) {
   window.ASH_ACCOUNT = account;
   try { window.localStorage.setItem(ACCOUNT_KEY, account.email); } catch (error) { /* ignore */ }
   updateBar(account);
-  panel.hidden = false;
   signedInBox.hidden = false;
   signedOutBox.hidden = true;
   emailLine.textContent = account.email;
@@ -201,7 +200,6 @@ function showSignedOut() {
   window.ASH_ACCOUNT = null;
   try { window.localStorage.removeItem(ACCOUNT_KEY); } catch (error) { /* ignore */ }
   updateBar(null);
-  panel.hidden = false;
   signedInBox.hidden = true;
   signedOutBox.hidden = false;
   say(statusLine, 'You are not signed in. You can still register without an account.');
@@ -348,6 +346,64 @@ onAuthStateChanged(auth, function (user) {
   }
   focusTarget();
 });
+
+
+/* ---- The account panel opens from the header line, on every page ---- */
+
+function openPanel(focusId) {
+  if (!panel) { return; }
+  panel.hidden = false;
+  var toggle = document.getElementById('account-bar-signin');
+  if (toggle) { toggle.setAttribute('aria-expanded', 'true'); }
+  var target = focusId ? document.getElementById(focusId) : null;
+  if (target) {
+    target.focus();
+  } else {
+    var heading = document.getElementById('account-panel-title');
+    if (heading) { heading.setAttribute('tabindex', '-1'); heading.focus(); }
+  }
+}
+
+function closePanel() {
+  if (!panel) { return; }
+  panel.hidden = true;
+  var toggle = document.getElementById('account-bar-signin');
+  if (toggle) {
+    toggle.setAttribute('aria-expanded', 'false');
+    toggle.focus();
+  }
+}
+
+var barSignIn = document.getElementById('account-bar-signin');
+var barCreate = document.getElementById('account-bar-create');
+
+if (barSignIn) {
+  barSignIn.addEventListener('click', function () {
+    if (window.ASH_ACCOUNT) {
+      signOut(auth).then(function () {
+        say(statusLine, 'You are signed out.');
+        closePanel();
+      });
+      return;
+    }
+    openPanel('signin-email');
+  });
+}
+
+if (barCreate) {
+  barCreate.addEventListener('click', function () {
+    if (window.ASH_ACCOUNT) { return; }
+    openPanel('create-name');
+  });
+}
+
+if (panel) {
+  panel.addEventListener('keydown', function (event) {
+    if (event.key === 'Escape') {
+      closePanel();
+    }
+  });
+}
 
 if (signInForm) {
   signInForm.addEventListener('submit', function (event) {

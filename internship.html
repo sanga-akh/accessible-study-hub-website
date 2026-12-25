@@ -1,0 +1,173 @@
+<!DOCTYPE html>
+<html lang="en-IN" data-lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title data-hi="">Internship application - Accessible Study Hub</title>
+<meta name="description" content="Apply for an internship at Accessible Study Hub. Give your name, phone number, email address, what you are studying, and why you want it." data-hi="">
+<link rel="stylesheet" href="styles.css">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+</head>
+<body>
+<a class="skip-link" href="#main">Skip to main content</a>
+<header class="site-header">
+  <div class="wrap">
+    <p class="site-name"><a href="index.html">Accessible Study Hub</a></p>
+    <div class="account-bar">
+      <p id="account-bar-status" class="account-status-text" data-hi="साइन इन नहीं हैं।">Not signed in.</p>
+      <ul role="list" class="account-links">
+        <li><button type="button" id="account-bar-signin" class="link-button" aria-expanded="false" aria-controls="account-app" data-hi="साइन इन करें">Sign in</button></li>
+        <li><button type="button" id="account-bar-create" class="link-button" data-hi="नया खाता बनाएँ">Create an account</button></li>
+      </ul>
+    </div>
+
+    <nav aria-label="Main">
+      <ul class="nav-list" role="list">
+        <li><a href="index.html" data-hi="होम">Home</a></li>
+        <li><a href="about-us.html" data-hi="हमारे बारे में">About us</a></li>
+        <li><a href="courses.html" data-hi="कोर्स">Courses</a></li>
+        <li><a href="registrations.html" data-hi="रजिस्ट्रेशन">Registrations</a></li>
+        <li><a href="download-the-app.html" data-hi="ऐप डाउनलोड करें">Download the app</a></li>
+        <li><a href="blog.html" data-hi="ब्लॉग">Blog</a></li>
+        <li><a href="contact-us.html" data-hi="संपर्क करें">Contact us</a></li>
+        <li><a href="accessibility-statement.html" data-hi="एक्सेसिबिलिटी विवरण">Accessibility Statement</a></li>
+        <li><a href="privacy-policy.html" data-hi="गोपनीयता नीति">Privacy Policy</a></li>
+        <li><a href="terms-and-conditions.html" data-hi="नियम और शर्तें">Terms and Conditions</a></li>
+      </ul>
+    </nav>
+    <section id="account-app" class="account-panel" aria-labelledby="account-panel-title" hidden>
+      <h2 id="account-panel-title">Your account</h2>
+      <p id="account-status" role="status"></p>
+
+      <div id="account-signed-in" hidden>
+        <p>You are signed in as <strong id="account-email"></strong>.</p>
+        <p>Forms on this website will carry your account with them, so you do not have to give the same details twice.</p>
+
+        <h3>Your profile</h3>
+        <dl id="account-profile" class="account-facts"></dl>
+        <p id="account-profile-empty" role="status" hidden>We could not find any profile details saved against this account yet.</p>
+
+        <h3>Your courses</h3>
+        <p id="account-courses" role="status">Checking the courses on your account.</p>
+
+        <h3>Your registrations</h3>
+        <p id="account-registrations" role="status">Checking the registrations on your account.</p>
+
+        <h3>Your submissions</h3>
+        <p id="account-submissions" role="status">Checking the submissions on your account.</p>
+
+        <p><button type="button" id="account-signout" class="secondary">Sign out</button></p>
+      </div>
+
+      <div id="account-signed-out">
+        <h3>Sign in with Google</h3>
+        <p>If you already use Google with the Accessible Study Hub app, sign in here with that same Google account. It is the same account, not a new one.</p>
+        <p><button type="button" id="google-signin" class="secondary" aria-describedby="google-note">Sign in with Google</button></p>
+        <p id="google-note" role="status"></p>
+
+        <h3>Sign in with your email address</h3>
+        <p>Use the account you already have in the Android app: the same email address and password work here.</p>
+        <form id="signin-form" class="account-form" novalidate>
+          <p class="error-summary" id="signin-error" role="alert" tabindex="-1" hidden></p>
+          <div class="form-field">
+            <label for="signin-email">Email address</label>
+            <input type="email" id="signin-email" name="email" autocomplete="email" spellcheck="false" required>
+          </div>
+          <div class="form-field">
+            <label for="signin-password">Password</label>
+            <input type="password" id="signin-password" name="password" autocomplete="current-password" required>
+          </div>
+          <p><button type="submit">Sign in</button></p>
+          <p><button type="button" class="secondary" id="reset-password">Forgot your password?</button></p>
+          <p id="signin-note" role="status"></p>
+        </form>
+
+        <h3>Create an account</h3>
+        <p>New here? Create one account and use it on the website and in the app.</p>
+        <form id="create-form" class="account-form" novalidate>
+          <p class="error-summary" id="create-error" role="alert" tabindex="-1" hidden></p>
+          <div class="form-field">
+            <label for="create-name">Your name</label>
+            <input type="text" id="create-name" name="name" autocomplete="name" required>
+          </div>
+          <div class="form-field">
+            <label for="create-email">Email address</label>
+            <input type="email" id="create-email" name="email" autocomplete="email" spellcheck="false" required>
+          </div>
+          <div class="form-field">
+            <label for="create-password">Choose a password</label>
+            <input type="password" id="create-password" name="password" autocomplete="new-password" aria-describedby="create-password-hint" required>
+            <span class="hint" id="create-password-hint">At least 6 characters. You will use the same password in the Android app.</span>
+          </div>
+          <p><button type="submit">Create my account</button></p>
+          <p id="create-note" role="status"></p>
+        </form>
+      </div>
+    </section>
+  </div>
+</header>
+
+<main id="main">
+  <div class="wrap">
+      <h1>Internship application</h1>
+      <p class="lead">Apply for an internship. Five things: your name, your phone number, your email address, what you are studying, and why you want the internship. <a href="registrations.html">Back to all registrations</a>.</p>
+      <p>You do not need an account. If you are signed in, your name and email are filled in for you and the application is saved to your account.</p>
+
+      <div id="form-slot" data-form-kind="internship" data-fallback="internship-builtin">
+        <p id="form-slot-status" role="status">Checking for an internship form.</p>
+      </div>
+
+      <div id="internship-builtin" hidden>
+      <form class="mailto-form" id="internship-form" data-kind="Internship application" data-subject="Internship application" novalidate>
+        <p class="error-summary" role="alert" tabindex="-1" hidden></p>
+
+        <div class="form-field">
+          <label for="intern-name">Your name</label>
+          <input type="text" id="intern-name" name="name" autocomplete="name" data-validate="required" data-label="Name" data-error-id="intern-name-error" data-message="Enter your name." required>
+          <span class="field-error" id="intern-name-error" hidden></span>
+        </div>
+
+        <div class="form-field">
+          <label for="intern-phone">Phone number</label>
+          <input type="tel" id="intern-phone" name="phone" autocomplete="tel" data-validate="phone" data-label="Phone" data-error-id="intern-phone-error" data-message="Enter a phone number we can reach you on, using digits only." required>
+          <span class="field-error" id="intern-phone-error" hidden></span>
+        </div>
+
+        <div class="form-field">
+          <label for="intern-email">Email address</label>
+          <input type="email" id="intern-email" name="email" autocomplete="email" spellcheck="false" data-validate="email" data-label="Email" data-error-id="intern-email-error" data-message="Enter an email address, for example name@example.com." required>
+          <span class="field-error" id="intern-email-error" hidden></span>
+        </div>
+
+        <div class="form-field">
+          <label for="intern-study">What are you studying?</label>
+          <input type="text" id="intern-study" name="studying" data-validate="required" data-label="Studying" data-error-id="intern-study-error" data-message="Tell us what you are studying, or write that you have finished studying." aria-describedby="intern-study-hint" required>
+          <span class="hint" id="intern-study-hint">For example: second year BCom, or finished BEd in 2025.</span>
+          <span class="field-error" id="intern-study-error" hidden></span>
+        </div>
+
+        <div class="form-field">
+          <label for="intern-why">Why do you want this internship?</label>
+          <textarea id="intern-why" name="why" data-validate="required" data-label="Why I want the internship" data-error-id="intern-why-error" data-message="Write a short note on why you want the internship." aria-describedby="intern-why-hint" required></textarea>
+          <span class="hint" id="intern-why-hint">A few sentences is enough.</span>
+          <span class="field-error" id="intern-why-error" hidden></span>
+        </div>
+
+        <p>What happens after you send this: if you are signed in, the application is saved to your account and you see a reference number on this page. If you are not signed in, your email app opens with your answers already written, and you press Send there. Either way we reply to the email address you give. We do not ask for documents or payment on this page.</p>
+        <p><button type="submit">Send my application</button></p>
+        <p class="form-status" role="status"></p>
+      </form>
+      </div>
+  </div>
+</main>
+<footer class="site-footer">
+  <div class="wrap">
+    <p>Accessible Study Hub, Hyderabad, India. Email <a href="mailto:accessibleknowledgehub@gmail.com">accessibleknowledgehub@gmail.com</a>.</p>
+    <p>The menu at the top of this page links to all ten pages of this site.</p>
+  </div>
+</footer>
+<script src="site.js"></script>
+<script type="module" src="site-auth.js"></script>
+<script type="module" src="forms.js"></script>
+</body>
+</html>
