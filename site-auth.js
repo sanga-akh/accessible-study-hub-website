@@ -14,7 +14,7 @@ import {
   signOut,
   updateProfile
 } from 'https://www.gstatic.com/firebasejs/11.6.0/firebase-auth.js';
-import { getFirestore, collection, addDoc, serverTimestamp }
+import { getFirestore, collection, addDoc, serverTimestamp, doc, getDoc, query, where, getDocs }
   from 'https://www.gstatic.com/firebasejs/11.6.0/firebase-firestore.js';
 
 var app = initializeApp(firebaseConfig);
@@ -137,6 +137,7 @@ function showSignedIn(user) {
   emailLine.textContent = account.email;
   say(statusLine, 'You are signed in.');
   prefill(account);
+  loadAccountData(user);
 }
 
 function showSignedOut() {
@@ -145,6 +146,114 @@ function showSignedOut() {
   signedInBox.hidden = true;
   signedOutBox.hidden = false;
   say(statusLine, 'You are not signed in. You can still register without an account.');
+}
+
+/* ---- the signed-in person's own data, read live from the app's collections ---- */
+
+var PROFILE_LABELS = {
+  name: 'Name', displayName: 'Name', fullName: 'Name',
+  email: 'Email', phone: 'Phone', mobile: 'Phone', mobileNumber: 'Phone',
+  state: 'State', country: 'Country', gender: 'Gender', dob: 'Date of birth',
+  dateOfBirth: 'Date of birth', accountType: 'Account type', role: 'Role',
+  language: 'Language', coins: 'Coins'
+};
+
+var PROFILE_SKIP = ['uid', 'id', 'token', 'fcmToken', 'password', 'createdAt', 'updatedAt'];
+
+function readField(value) {
+  if (value === null || value === undefined) { return ''; }
+  if (typeof value === 'string' || typeof value === 'number' || typeof value === 'boolean') {
+    return String(value);
+  }
+  if (value.toDate) { return value.toDate().toISOString().slice(0, 10); }
+  if (value.seconds) { return new Date(value.seconds * 1000).toISOString().slice(0, 10); }
+  if (Array.isArray(value)) { return value.join(', '); }
+  return '';
+}
+
+function renderProfile(records) {
+  var list = document.getElementById('account-profile');
+  var empty = document.getElementById('account-profile-empty');
+  if (!list) { return; }
+  list.textContent = '';
+  var shown = 0;
+  var seen = {};
+
+  records.forEach(function (record) {
+    if (!record) { return; }
+    Object.keys(record).forEach(function (key) {
+      if (seen[key] || PROFILE_SKIP.indexOf(key) !== -1) { return; }
+      var value = readField(record[key]);
+      if (!value) { return; }
+      seen[key] = true;
+      var dt = document.createElement('dt');
+      dt.textContent = PROFILE_LABELS[key] || key;
+      var dd = document.createElement('dd');
+      dd.textContent = value;
+      list.appendChild(dt);
+      list.appendChild(dd);
+      shown = shown + 1;
+    });
+  });
+
+  if (empty) { empty.hidden = shown > 0; }
+}
+
+function explainBlocked(element, what) {
+  element.textContent = what + ' cannot be shown on the website yet: the database does not let the website read ' +
+    'them for your account. Nothing is lost, and nothing has been copied: they are still on your account in the app.';
+}
+
+function loadAccountData(user) {
+  var profileRecords = [];
+
+  getDoc(doc(db, 'users', user.uid)).then(function (snapshot) {
+    if (snapshot.exists()) { profileRecords.push(snapshot.data()); }
+    return getDoc(doc(db, 'profiles', user.uid));
+  }).then(function (snapshot) {
+    if (snapshot && snapshot.exists()) { profileRecords.push(snapshot.data()); }
+    renderProfile(profileRecords);
+  }).catch(function () {
+    renderProfile(profileRecords);
+  });
+
+  var coursesLine = document.getElementById('account-courses');
+  if (coursesLine) {
+    getDocs(query(collection(db, 'enrollments'), where('uid', '==', user.uid))).then(function (snapshot) {
+      if (snapshot.empty) {
+        explainBlocked(coursesLine, 'The courses you are enrolled in');
+        return;
+      }
+      var names = [];
+      snapshot.forEach(function (item) {
+        var data = item.data();
+        names.push(data.courseTitle || data.course || data.title || item.id);
+      });
+      coursesLine.textContent = 'Your courses: ' + names.join('; ') + '.';
+    }).catch(function () {
+      explainBlocked(coursesLine, 'The courses you are enrolled in');
+    });
+  }
+
+  var registrationsLine = document.getElementById('account-registrations');
+  if (registrationsLine) {
+    getDocs(query(collection(db, 'website_registrations'), where('uid', '==', user.uid))).then(function (snapshot) {
+      if (snapshot.empty) {
+        explainBlocked(registrationsLine, 'The registrations you have sent');
+        return;
+      }
+      var lines = [];
+      snapshot.forEach(function (item) {
+        var data = item.data();
+        var when = readField(data.submittedAt) || readField(data.createdAt);
+        var what = data.course || data.courseTitle || data.kind || 'Registration';
+        lines.push(what + (when ? ' (' + when + ')' : ''));
+      });
+      registrationsLine.textContent = 'Your registrations: ' + lines.join('; ') + '.';
+    }).catch(function () {
+      explainBlocked(registrationsLine, 'The registrations you have sent');
+    });
+  }
 }
 
 onAuthStateChanged(auth, function (user) {
