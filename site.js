@@ -115,6 +115,40 @@
     });
   }
 
+
+  /* ---------- Blog: filter by category ---------- */
+
+  var blogFilter = document.getElementById('blog-category');
+
+  if (blogFilter) {
+    var blogStatus = document.getElementById('blog-status');
+    var blogArticles = document.querySelectorAll('article.article');
+    var blogLinks = document.querySelectorAll('#main ul li[data-category]');
+
+    var applyBlogFilter = function () {
+      var choice = blogFilter.value;
+      var shown = 0;
+      Array.prototype.forEach.call(blogArticles, function (article) {
+        var match = choice === 'all' || article.getAttribute('data-category') === choice;
+        article.hidden = !match;
+        if (match) { shown = shown + 1; }
+      });
+      Array.prototype.forEach.call(blogLinks, function (item) {
+        item.hidden = !(choice === 'all' || item.getAttribute('data-category') === choice);
+      });
+      if (blogStatus) {
+        var chosen = blogFilter.options[blogFilter.selectedIndex];
+        var label = chosen ? chosen.text : '';
+        blogStatus.textContent = say(
+          'Showing ' + shown + ' of ' + blogArticles.length + ' posts. Category: ' + label + '.',
+          blogArticles.length + ' में से ' + shown + ' लेख दिख रहे हैं। श्रेणी: ' + label + '।');
+      }
+    };
+
+    blogFilter.addEventListener('change', applyBlogFilter);
+    applyBlogFilter();
+  }
+
   /* ---------- Courses: group and level filters ---------- */
 
   var filterForm = document.getElementById('course-filters');
