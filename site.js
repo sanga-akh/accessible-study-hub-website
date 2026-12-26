@@ -6,7 +6,7 @@
 (function () {
   'use strict';
 
-  var EMAIL = 'accessibleknowledgehub@gmail.com';
+  var EMAIL = 'newupdatesforvi@gmail.com';
 
   var hindiNow = function () {
     return document.documentElement.getAttribute('data-lang') === 'hi';

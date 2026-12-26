@@ -143,7 +143,7 @@ function explain(code) {
     case 'auth/operation-not-allowed':
       return say2('Signing in with email and password is not switched on for this service. Please write to us.', 'इस सेवा के लिए ईमेल और पासवर्ड से साइन इन चालू नहीं है। कृपया हमें लिखें।');
     default:
-      return say2('That did not work. Please try again, and if it keeps failing write to accessibleknowledgehub@gmail.com.', 'यह नहीं हो सका। दोबारा कोशिश करें, और अगर बार-बार न हो तो accessibleknowledgehub@gmail.com पर लिखें।');
+      return say2('That did not work. Please try again, and if it keeps failing write to newupdatesforvi@gmail.com.', 'यह नहीं हो सका। दोबारा कोशिश करें, और अगर बार-बार न हो तो newupdatesforvi@gmail.com पर लिखें।');
   }
 }
 
@@ -535,9 +535,9 @@ function explainGoogle(code) {
     case 'auth/popup-blocked':
       return say2('Your browser blocked the Google window. Allow pop-ups for this site, or use your email address and password below.', 'आपके ब्राउज़र ने Google की विंडो रोक दी। इस साइट के लिए पॉप-अप की अनुमति दें, या नीचे अपना ईमेल पता और पासवर्ड इस्तेमाल करें।');
     case 'auth/operation-not-allowed':
-      return say2('Signing in with Google is not switched on for this website yet. Please write to accessibleknowledgehub@gmail.com and use your email address and password for now.', 'इस वेबसाइट के लिए Google से साइन इन अभी चालू नहीं है। कृपया accessibleknowledgehub@gmail.com पर लिखें और अभी अपना ईमेल पता और पासवर्ड इस्तेमाल करें।');
+      return say2('Signing in with Google is not switched on for this website yet. Please write to newupdatesforvi@gmail.com and use your email address and password for now.', 'इस वेबसाइट के लिए Google से साइन इन अभी चालू नहीं है। कृपया newupdatesforvi@gmail.com पर लिखें और अभी अपना ईमेल पता और पासवर्ड इस्तेमाल करें।');
     case 'auth/unauthorized-domain':
-      return say2('This website is not yet allowed to use Google sign-in. Please write to accessibleknowledgehub@gmail.com and use your email address and password for now.', 'इस वेबसाइट को Google से साइन इन की अनुमति अभी नहीं है। कृपया accessibleknowledgehub@gmail.com पर लिखें और अभी अपना ईमेल पता और पासवर्ड इस्तेमाल करें।');
+      return say2('This website is not yet allowed to use Google sign-in. Please write to newupdatesforvi@gmail.com and use your email address and password for now.', 'इस वेबसाइट को Google से साइन इन की अनुमति अभी नहीं है। कृपया newupdatesforvi@gmail.com पर लिखें और अभी अपना ईमेल पता और पासवर्ड इस्तेमाल करें।');
     case 'auth/network-request-failed':
       return say2('The Google sign-in could not reach the server. Check your internet connection and try again.', 'Google साइन इन सर्वर तक नहीं पहुँच सका। अपना इंटरनेट कनेक्शन जाँचें और दोबारा कोशिश करें।');
     case 'auth/account-exists-with-different-credential':
