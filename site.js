@@ -224,6 +224,7 @@
     var levelSelect = document.getElementById('filter-level');
     var resetButton = document.getElementById('filter-reset');
     var statusLine = document.getElementById('filter-status');
+    var emptyNote = document.getElementById('filter-empty');
     var courses = Array.prototype.slice.call(document.querySelectorAll('.course'));
     var groups = Array.prototype.slice.call(document.querySelectorAll('.course-group'));
     var total = courses.length;
@@ -246,6 +247,8 @@
         var visible = section.querySelectorAll('.course:not([hidden])').length > 0;
         section.hidden = !visible;
       });
+
+      if (emptyNote) { emptyNote.hidden = shown !== 0; }
 
       var groupText = groupSelect.options[groupSelect.selectedIndex].text;
       var levelText = levelSelect.options[levelSelect.selectedIndex].text;

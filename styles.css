@@ -294,6 +294,11 @@ input[type="radio"] { width: 1.5rem; height: 1.5rem; min-height: 0; margin-right
 .radio-row { margin-bottom: var(--space-1); }
 .radio-row label { display: flex; align-items: center; gap: var(--space-2); min-height: 48px; margin: 0; font-weight: 400; font-size: var(--body-large); }
 
+.notice {
+  border: 1px solid var(--card-border); border-left: 4px solid var(--primary);
+  border-radius: var(--radius); background: var(--card);
+  padding: var(--space-3) var(--space-4); margin: var(--space-4) 0; max-width: 46rem;
+}
 .hint { display: block; color: var(--muted); font-size: var(--body-medium); margin: var(--space-1) 0 0; max-width: 34rem; }
 .field-error { display: block; font-weight: 500; color: var(--error); margin: var(--space-2) 0 0; border-left: 4px solid var(--error); padding-left: var(--space-3); max-width: 34rem; }
 .field-error[hidden] { display: none; }
