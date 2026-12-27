@@ -161,6 +161,24 @@
   }
 
 
+  /* ---------- A jump within the page lands with focus, not just a scroll ---------- */
+
+  document.addEventListener('click', function (event) {
+    var link = event.target && event.target.closest ? event.target.closest('a[href^="#"]') : null;
+    if (!link) { return; }
+    var hash = link.getAttribute('href');
+    if (!hash || hash.length < 2) { return; }
+    var target = document.getElementById(hash.slice(1));
+    if (!target) { return; }
+    /* Land on the heading of the section, so a screen reader reads the heading
+       and not a whole article, and Tab continues from there. */
+    var landing = /^H[1-6]$/.test(target.tagName) ? target : (target.querySelector('h1,h2,h3,h4,h5,h6') || target);
+    if (!landing.hasAttribute('tabindex')) { landing.setAttribute('tabindex', '-1'); }
+    window.setTimeout(function () {
+      try { landing.focus({ preventScroll: true }); } catch (error) { landing.focus(); }
+    }, 0);
+  });
+
   /* ---------- Blog: filter by category ---------- */
 
   var blogFilter = document.getElementById('blog-category');
