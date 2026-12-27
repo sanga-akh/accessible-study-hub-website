@@ -187,6 +187,8 @@
   var blogFilter = document.getElementById('blog-category');
 
   if (blogFilter) {
+    var blogPanel = document.getElementById('blog-filters');
+    if (blogPanel) { blogPanel.hidden = false; }
     var blogStatus = document.getElementById('blog-status');
     var blogArticles = document.querySelectorAll('article.article');
     var blogLinks = document.querySelectorAll('#main ul li[data-category]');

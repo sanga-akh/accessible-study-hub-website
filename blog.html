@@ -130,7 +130,7 @@
             </div>
 <p data-hi="हर लेख असली टेक्स्ट है, असली शीर्षकों के साथ, इसलिए आप उसे अपने स्क्रीन रीडर से शीर्षक और पैराग्राफ के हिसाब से पढ़ सकते हैं। कोई भी लेख टेक्स्ट की तस्वीर नहीं है।">Every article is real text with real headings, so you can read it with your screen reader by heading and by paragraph. No article is a picture of text.</p>
 
-      <div class="filter-panel">
+      <div class="filter-panel" id="blog-filters" hidden>
         <div class="filter-row">
         <label for="blog-category" data-hi="श्रेणी से छाँटें">Filter by category</label>
         <select id="blog-category" data-validate="choice">
@@ -150,8 +150,11 @@
           <option value="Programming" data-hi="प्रोग्रामिंग (1)">Programming (1)</option>
         </select>
         </div>
-        <p id="blog-status" role="status" data-live="true">Showing all 12 posts.</p>
+        <p id="blog-status" role="status" data-live="true">Showing all 15 posts.</p>
       </div>
+      <noscript>
+        <p data-hi="श्रेणी से छाँटने के लिए JavaScript चाहिए। नीचे सभी लेख पूरे दिखाए गए हैं, कुछ भी छिपा नहीं है।">Filtering by category needs JavaScript. Every article is listed in full below, so nothing is hidden.</p>
+      </noscript>
 
       <h2 data-hi="सभी लेख">All articles</h2>
       <ul role="list">
