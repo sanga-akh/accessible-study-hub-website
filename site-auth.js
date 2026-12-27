@@ -309,6 +309,20 @@ function explainBlocked(element, what) {
 function loadAccountData(user) {
   var profileRecords = [];
 
+  /* If the database never answers, the three lines would say "Checking..." for
+     ever. After 20 seconds they say what happened instead. */
+  window.setTimeout(function () {
+    ['account-courses', 'account-registrations', 'account-submissions', 'account-profile-empty'].forEach(function (id) {
+      var line = document.getElementById(id);
+      if (!line || line.hidden) { return; }
+      if (line.textContent.indexOf('Checking') === 0 || line.textContent.indexOf('जाँच') === 0) {
+        line.textContent = say2(
+          'This is taking longer than usual, so it may not load. Check your internet connection, then reload the page. Nothing is lost.',
+          'इसमें सामान्य से ज़्यादा समय लग रहा है, इसलिए यह शायद लोड न हो। अपना इंटरनेट कनेक्शन जाँचें, फिर पेज दोबारा लोड करें। कुछ भी नहीं खोया।');
+      }
+    });
+  }, 20000);
+
   firestore().then(function (store) {
     var mod = store.mod;
     var db = store.db;

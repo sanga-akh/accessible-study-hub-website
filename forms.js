@@ -176,6 +176,14 @@ function collect(def, form) {
 }
 
 function submitForm(def, form, summary, formStatus) {
+  if (form.getAttribute('aria-busy') === 'true') { return; }
+  var submitButton = form.querySelector('button[type="submit"]');
+  var setBusy = function (value) {
+    if (value) { form.setAttribute('aria-busy', 'true'); } else { form.removeAttribute('aria-busy'); }
+    if (submitButton) {
+      if (value) { submitButton.setAttribute('aria-disabled', 'true'); } else { submitButton.removeAttribute('aria-disabled'); }
+    }
+  };
   var collected = collect(def, form);
   summary.textContent = '';
   summary.hidden = true;
@@ -203,6 +211,7 @@ function submitForm(def, form, summary, formStatus) {
   var email = answers.email || '';
 
   if (signedInUser) {
+    setBusy(true);
     formStatus.textContent = t('Sending.', 'भेजा जा रहा है।');
     var record = {
       formId: def.id,
@@ -220,9 +229,11 @@ function submitForm(def, form, summary, formStatus) {
       record.submittedAt = s.mod.serverTimestamp();
       return s.mod.addDoc(s.mod.collection(s.db, 'form_submissions'), record);
     }).then(function () {
+      setBusy(false);
       formStatus.textContent = t('Your form has been sent. The team will see it.', 'आपका फ़ॉर्म भेज दिया गया है। टीम उसे देखेगी।');
       form.reset();
     }).catch(function (error) {
+      setBusy(false);
       formStatus.textContent = t('The form could not be sent. Please try again, or write to ' + EMAIL + '.',
         'फ़ॉर्म नहीं भेजा जा सका। दोबारा कोशिश करें, या ' + EMAIL + ' पर लिखें।');
     });
@@ -236,7 +247,13 @@ function submitForm(def, form, summary, formStatus) {
   });
   var body = lines.join('\n');
   var subject = def.data.titleEn || 'Registration';
-  window.location.href = 'mailto:' + EMAIL + '?subject=' + encodeURIComponent(subject) + '&body=' + encodeURIComponent(body);
+  var href = 'mailto:' + EMAIL + '?subject=' + encodeURIComponent(subject) + '&body=' + encodeURIComponent(body);
+  if (href.length > 1800) {
+    formStatus.textContent = t('Your answers are too long to open in an email app. Please email ' + EMAIL + ' and paste them there. Nothing you typed is lost.',
+      'आपके जवाब इतने लंबे हैं कि ईमेल ऐप में नहीं खुल सकते। कृपया ' + EMAIL + ' पर ईमेल करें और उन्हें वहाँ चिपकाएँ। आपने जो लिखा है वह कहीं नहीं गया।');
+    return;
+  }
+  window.location.href = href;
   formStatus.textContent = t('Your email app is opening with your answers written. Press Send there.', 'आपका ईमेल ऐप आपके जवाबों के साथ खुल रहा है। वहाँ भेजें दबाएँ।');
 }
 
