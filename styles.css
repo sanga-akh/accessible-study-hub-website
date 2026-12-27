@@ -367,3 +367,27 @@ main a { overflow-wrap: break-word; }
 @media (prefers-reduced-motion: reduce) {
   *, *::before, *::after { animation: none !important; transition: none !important; }
 }
+
+/* The hidden attribute always wins, so a filter, a panel or a line of text that
+   is hidden for a reason is never shown by a display rule. */
+[hidden] { display: none !important; }
+
+/* The account buttons appear only when scripts are running: without JavaScript
+   they cannot work, and the header shows one plain sentence instead. */
+.account-status-text, .account-links { display: none; }
+.js .account-status-text { display: block; }
+.js .account-links { display: flex; }
+.account-note { flex-basis: 100%; margin: var(--space-1) 0 0; max-width: 60ch; }
+
+/* Printing: paper gets the words, not the menu, the sign-in line or the filters. */
+@media print {
+  .skip-link, .account-bar, .lang-switch, .menu-toggle, .account-panel,
+  .site-header nav, .site-footer .footer-links, .filter-panel,
+  main button, .form-status, .field-error { display: none !important; }
+  body { background: #fff; color: #000; }
+  .site-header, .site-footer { background: #fff; border: 0; padding: 0; }
+  a { color: #000; }
+  .course, .article, .card { break-inside: avoid; }
+  .wrap { padding: 0; max-width: none; }
+  main { padding: 0; }
+}

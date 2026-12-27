@@ -6,7 +6,12 @@
 (function () {
   'use strict';
 
-  var EMAIL = 'newupdatesforvi@gmail.com';
+  /* Tells the stylesheet that scripts are running, so the header only shows the
+     account buttons when they can actually work. Without JavaScript the header
+     shows one plain sentence instead of two dead buttons. */
+  document.documentElement.className += (document.documentElement.className ? ' ' : '') + 'js';
+
+  var EMAIL = 'accessiblestudyhub@gmail.com';
 
   var hindiNow = function () {
     return document.documentElement.getAttribute('data-lang') === 'hi';
@@ -24,6 +29,46 @@
 
   /* ---------- Header: who is signed in, in plain words ---------- */
 
+
+  /* ---------- The account bar stays honest when sign-in cannot load ---------- */
+
+  var accountNote = document.getElementById('account-bar-note');
+  var accountStatusText = document.getElementById('account-bar-status');
+
+  var signInUnavailable = function () {
+    if (!accountNote) { return; }
+    accountNote.textContent = say(
+      'Signing in is not available just now, because the sign-in service did not load. Please reload the page, and if it keeps happening write to ' + EMAIL + '. Everything else on this site still works.',
+      'साइन इन अभी उपलब्ध नहीं है, क्योंकि साइन इन सेवा लोड नहीं हुई। कृपया पेज दोबारा लोड करें, और अगर ऐसा बार-बार हो तो ' + EMAIL + ' पर लिखें। इस साइट पर बाकी सब कुछ अभी भी काम करता है।');
+    accountNote.hidden = false;
+    if (accountStatusText) { accountStatusText.hidden = true; }
+  };
+
+  var accountReadyAgain = function () {
+    if (!accountNote || accountNote.hidden) { return; }
+    accountNote.hidden = true;
+    accountNote.textContent = '';
+    if (accountStatusText) { accountStatusText.hidden = false; }
+  };
+
+  var guardAccountButton = function (button) {
+    if (!button) { return; }
+    button.addEventListener('click', function (event) {
+      if (window.ASH_AUTH_READY) { accountReadyAgain(); return; }
+      event.preventDefault();
+      event.stopImmediatePropagation();
+      signInUnavailable();
+    }, true);
+  };
+
+  guardAccountButton(document.getElementById('account-bar-signin'));
+  guardAccountButton(document.getElementById('account-bar-create'));
+
+  if (accountNote) {
+    window.setTimeout(function () {
+      if (!window.ASH_AUTH_READY) { signInUnavailable(); }
+    }, 15000);
+  }
 
   /* ---------- Menu: one button on a phone, the full menu from a tablet up ---------- */
 
@@ -295,10 +340,19 @@
     return payload;
   };
 
+  var TOO_LONG = 1800;
+
   var offerEmail = function (form, status, message) {
+    var href = buildMailto(form);
+    if (href.length > TOO_LONG) {
+      status.textContent = message + say(
+        ' Your answer is too long to open in an email app. Please email ' + EMAIL + ' and paste it there. Nothing you typed is lost.',
+        ' आपका जवाब इतना लंबा है कि ईमेल ऐप में नहीं खुल सकता। कृपया ' + EMAIL + ' पर ईमेल करें और उसे वहाँ चिपकाएँ। आपने जो लिखा है वह कहीं नहीं गया।');
+      return;
+    }
     status.textContent = message + say(' You can send the same details by email instead: ', ' आप यही जानकारियाँ ईमेल से भी भेज सकते हैं: ');
     var link = document.createElement('a');
-    link.href = buildMailto(form);
+    link.href = href;
     link.textContent = say('send this registration by email', 'यह रजिस्ट्रेशन ईमेल से भेजें');
     status.appendChild(link);
     status.appendChild(document.createTextNode('.'));
@@ -347,9 +401,22 @@
   Array.prototype.forEach.call(forms, function (form) {
     var summary = form.querySelector('.error-summary');
     var status = form.querySelector('.form-status');
+    var submitButton = form.querySelector('button[type="submit"]');
+    var busy = false;
+
+    var setBusy = function (value) {
+      busy = value;
+      if (!submitButton) { return; }
+      if (value) {
+        submitButton.setAttribute('aria-disabled', 'true');
+      } else {
+        submitButton.removeAttribute('aria-disabled');
+      }
+    };
 
     form.addEventListener('submit', function (event) {
       event.preventDefault();
+      if (busy) { return; }
 
       var problems = [];
 
@@ -403,13 +470,16 @@
 
       if (window.ASH_ACCOUNT && typeof window.ASH_SAVE === 'function') {
         var payload = collectRegistration(form);
+        setBusy(true);
         status.textContent = say('Saving your registration to your account.', 'आपका रजिस्ट्रेशन आपके खाते में सुरक्षित किया जा रहा है।');
         window.ASH_SAVE(payload).then(function (reference) {
           status.textContent = say(
             'Your registration is saved to your account. The reference is ' + reference + '. We reply to ' + payload.email + '.',
             'आपका रजिस्ट्रेशन आपके खाते में सुरक्षित हो गया है। संदर्भ संख्या ' + reference + ' है। हम ' + payload.email + ' पर जवाब देते हैं।');
           form.reset();
+          setBusy(false);
         }).catch(function (error) {
+          setBusy(false);
           if (error && error.code === 'permission-denied') {
             offerEmail(form, status, say('The registration could not be saved to your account just now.', 'रजिस्ट्रेशन अभी आपके खाते में सुरक्षित नहीं हो सका।'));
           } else {
@@ -419,10 +489,17 @@
         return;
       }
 
+      var href = buildMailto(form);
+      if (href.length > TOO_LONG) {
+        status.textContent = say(
+          'Your answer is too long to open in an email app. Please email ' + EMAIL + ' and paste it there. Nothing you typed is lost, and the form still has it.',
+          'आपका जवाब इतना लंबा है कि ईमेल ऐप में नहीं खुल सकता। कृपया ' + EMAIL + ' पर ईमेल करें और उसे वहाँ चिपकाएँ। आपने जो लिखा है वह कहीं नहीं गया, और फ़ॉर्म में अभी भी मौजूद है।');
+        return;
+      }
       status.textContent = say(
         'Opening your email app with these details. Press Send there to send it to us. If nothing opened, email ' + EMAIL + ' with the same details.',
         'आपका ईमेल ऐप इन जानकारियों के साथ खुल रहा है। वहाँ भेजें दबाएँ। अगर कुछ नहीं खुला, तो यही जानकारियाँ ' + EMAIL + ' पर भेजें।');
-      window.location.href = buildMailto(form);
+      window.location.href = href;
     });
   });
 }());

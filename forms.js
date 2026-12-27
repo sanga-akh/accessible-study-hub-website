@@ -7,7 +7,7 @@ import { firebaseConfig } from './firebase-config.js';
 import { initializeApp, getApps } from 'https://www.gstatic.com/firebasejs/11.6.0/firebase-app.js';
 import { getAuth, onAuthStateChanged } from 'https://www.gstatic.com/firebasejs/11.6.0/firebase-auth.js';
 
-var EMAIL = 'newupdatesforvi@gmail.com';
+var EMAIL = 'accessiblestudyhub@gmail.com';
 var app = getApps().length ? getApps()[0] : initializeApp(firebaseConfig);
 var auth = getAuth(app);
 var store = null;

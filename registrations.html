@@ -20,6 +20,8 @@
         <li><button type="button" id="account-bar-signin" class="link-button" aria-expanded="false" aria-controls="account-app" data-hi="साइन इन करें">Sign in</button></li>
         <li><button type="button" id="account-bar-create" class="link-button" data-hi="नया खाता बनाएँ">Create an account</button></li>
       </ul>
+      <p id="account-bar-note" class="account-note" role="status" hidden></p>
+      <noscript><p class="account-note">Signing in needs JavaScript, which is switched off in this browser. Everything else on this site works without it: the courses, the pages, and the forms, which open your email app.</p></noscript>
     </div>
     <div class="lang-switch" role="group" aria-label="Language" data-aria-hi="भाषा">
       <span class="lang-label" data-hi="भाषा">Language</span>
@@ -84,7 +86,7 @@
           <p class="error-summary" id="signin-error" role="alert" tabindex="-1" hidden></p>
           <div class="form-field">
             <label for="signin-email" data-hi="ईमेल पता">Email address</label>
-            <input type="email" id="signin-email" name="email" autocomplete="email" spellcheck="false" required>
+            <input type="email" id="signin-email" name="email" autocomplete="email" spellcheck="false" maxlength="254" required>
           </div>
           <div class="form-field">
             <label for="signin-password" data-hi="पासवर्ड">Password</label>
@@ -101,11 +103,11 @@
           <p class="error-summary" id="create-error" role="alert" tabindex="-1" hidden></p>
           <div class="form-field">
             <label for="create-name" data-hi="आपका नाम">Your name</label>
-            <input type="text" id="create-name" name="name" autocomplete="name" required>
+            <input type="text" id="create-name" name="name" autocomplete="name" maxlength="100" required>
           </div>
           <div class="form-field">
             <label for="create-email" data-hi="ईमेल पता">Email address</label>
-            <input type="email" id="create-email" name="email" autocomplete="email" spellcheck="false" required>
+            <input type="email" id="create-email" name="email" autocomplete="email" spellcheck="false" maxlength="254" required>
           </div>
           <div class="form-field">
             <label for="create-password" data-hi="पासवर्ड चुनें">Choose a password</label>
@@ -155,7 +157,7 @@
     <div class="footer-grid">
       <div>
         <p class="footer-title">Accessible Study Hub</p>
-        <p><span data-hi="हैदराबाद, भारत। ईमेल ">Hyderabad, India. Email </span><a href="mailto:newupdatesforvi@gmail.com">newupdatesforvi@<wbr>gmail.com</a></p>
+        <p><span data-hi="हैदराबाद, भारत। ईमेल ">Hyderabad, India. Email </span><a href="mailto:accessiblestudyhub@gmail.com">accessiblestudyhub@<wbr>gmail.com</a></p>
       </div>
       <div>
         <h2 class="footer-heading" data-hi="नीति और सुगम्यता">Policies and accessibility</h2>

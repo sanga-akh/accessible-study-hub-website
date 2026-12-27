@@ -27,6 +27,10 @@ function say2(english, hindi) {
 }
 var auth = getAuth(app);
 
+/* site.js watches this flag: until it is true the header's account buttons say
+   honestly that signing in is not available, instead of doing nothing. */
+window.ASH_AUTH_READY = true;
+
 /* Firestore is half a megabyte. It is only needed when someone opens the account
    panel or sends a form while signed in, so it is fetched at that moment and not
    on every page view. Auth itself stays eager, because the header has to tell the
@@ -143,7 +147,7 @@ function explain(code) {
     case 'auth/operation-not-allowed':
       return say2('Signing in with email and password is not switched on for this service. Please write to us.', 'इस सेवा के लिए ईमेल और पासवर्ड से साइन इन चालू नहीं है। कृपया हमें लिखें।');
     default:
-      return say2('That did not work. Please try again, and if it keeps failing write to newupdatesforvi@gmail.com.', 'यह नहीं हो सका। दोबारा कोशिश करें, और अगर बार-बार न हो तो newupdatesforvi@gmail.com पर लिखें।');
+      return say2('That did not work. Please try again, and if it keeps failing write to accessiblestudyhub@gmail.com.', 'यह नहीं हो सका। दोबारा कोशिश करें, और अगर बार-बार न हो तो accessiblestudyhub@gmail.com पर लिखें।');
   }
 }
 
@@ -230,8 +234,19 @@ function showSignedOut() {
   window.ASH_ACCOUNT = null;
   try { window.localStorage.removeItem(ACCOUNT_KEY); } catch (error) { /* ignore */ }
   updateBar(null);
+  var hadFocus = panel && !panel.hidden && panel.contains(document.activeElement) &&
+    (!document.activeElement || document.activeElement === document.body || document.activeElement.closest('[hidden]'));
   signedInBox.hidden = true;
   signedOutBox.hidden = false;
+  if (hadFocus) {
+    var firstField = document.getElementById('signin-email');
+    if (firstField) {
+      firstField.focus();
+    } else {
+      var heading = document.getElementById('account-panel-title');
+      if (heading) { heading.setAttribute('tabindex', '-1'); heading.focus(); }
+    }
+  }
   say(statusLine, say2('You are not signed in. You can still register without an account.', 'आप साइन इन नहीं हैं। आप बिना खाते के भी रजिस्टर कर सकते हैं।'));
 }
 
@@ -370,6 +385,10 @@ function focusTarget() {
     openPanel(null);
     signOut(auth).then(function () {
       say(statusLine, say2('You are signed out.', 'आप साइन आउट हो गए हैं।'));
+    }).catch(function () {
+      say(statusLine, say2(
+        'You could not be signed out just now. Check your internet connection and try again.',
+        'आप अभी साइन आउट नहीं हो सके। अपना इंटरनेट कनेक्शन जाँचें और दोबारा कोशिश करें।'));
     });
     return;
   }
@@ -417,11 +436,32 @@ function closePanel() {
 var barSignIn = document.getElementById('account-bar-signin');
 var barCreate = document.getElementById('account-bar-create');
 
+function sayInBar(message) {
+  var note = document.getElementById('account-bar-note');
+  var barStatus = document.getElementById('account-bar-status');
+  if (note) {
+    note.textContent = message;
+    note.hidden = false;
+    if (barStatus) { barStatus.hidden = true; }
+    return;
+  }
+  say(statusLine, message);
+}
+
+function signOutFailed() {
+  sayInBar(say2(
+    'You could not be signed out just now. Check your internet connection and try again.',
+    'आप अभी साइन आउट नहीं हो सके। अपना इंटरनेट कनेक्शन जाँचें और दोबारा कोशिश करें।'));
+}
+
 if (barSignIn) {
   barSignIn.addEventListener('click', function () {
     if (window.ASH_ACCOUNT) {
       signOut(auth).then(function () {
         say(statusLine, say2('You are signed out.', 'आप साइन आउट हो गए हैं।'));
+        closePanel();
+      }).catch(function () {
+        signOutFailed();
         closePanel();
       });
       return;
@@ -457,11 +497,15 @@ if (signInForm) {
     if (email === '') { showError(signInError, say2('Enter your email address.', 'अपना ईमेल पता लिखें।')); return; }
     if (password === '') { showError(signInError, say2('Enter your password.', 'अपना पासवर्ड लिखें।')); return; }
 
+    if (signInForm.getAttribute('aria-busy') === 'true') { return; }
+    signInForm.setAttribute('aria-busy', 'true');
     say(signInNote, say2('Signing in.', 'साइन इन किया जा रहा है।'));
     signInWithEmailAndPassword(auth, email, password).then(function () {
+      signInForm.removeAttribute('aria-busy');
       say(signInNote, say2('You are signed in.', 'आप साइन इन हैं।'));
       signInForm.reset();
     }).catch(function (error) {
+      signInForm.removeAttribute('aria-busy');
       say(signInNote, '');
       showError(signInError, explain(error.code));
     });
@@ -482,14 +526,18 @@ if (createForm) {
     if (email === '') { showError(createError, say2('Enter your email address.', 'अपना ईमेल पता लिखें।')); return; }
     if (password.length < 6) { showError(createError, say2('Choose a password of at least 6 characters.', 'कम से कम 6 अक्षरों का पासवर्ड चुनें।')); return; }
 
+    if (createForm.getAttribute('aria-busy') === 'true') { return; }
+    createForm.setAttribute('aria-busy', 'true');
     say(createNote, say2('Creating your account.', 'आपका खाता बनाया जा रहा है।'));
     createUserWithEmailAndPassword(auth, email, password).then(function (result) {
       return updateProfile(result.user, { displayName: name }).then(function () {
+        createForm.removeAttribute('aria-busy');
         prefill({ email: email, name: name });
         say(createNote, say2('Your account is created and you are signed in. The forms below will use your details.', 'आपका खाता बन गया और आप साइन इन हैं। नीचे के फ़ॉर्म आपकी जानकारी इस्तेमाल करेंगे।'));
         createForm.reset();
       });
     }).catch(function (error) {
+      createForm.removeAttribute('aria-busy');
       say(createNote, '');
       showError(createError, explain(error.code));
     });
@@ -516,8 +564,17 @@ if (resetButton) {
 
 if (signOutButton) {
   signOutButton.addEventListener('click', function () {
+    signOutButton.setAttribute('aria-disabled', 'true');
+    say(statusLine, say2('Signing you out.', 'आपको साइन आउट किया जा रहा है।'));
     signOut(auth).then(function () {
+      signOutButton.removeAttribute('aria-disabled');
       say(statusLine, say2('You are signed out.', 'आप साइन आउट हो गए हैं।'));
+    }).catch(function () {
+      signOutButton.removeAttribute('aria-disabled');
+      say(statusLine, say2(
+        'You could not be signed out just now. Check your internet connection and try again.',
+        'आप अभी साइन आउट नहीं हो सके। अपना इंटरनेट कनेक्शन जाँचें और दोबारा कोशिश करें।'));
+      signOutButton.focus();
     });
   });
 }
@@ -535,9 +592,9 @@ function explainGoogle(code) {
     case 'auth/popup-blocked':
       return say2('Your browser blocked the Google window. Allow pop-ups for this site, or use your email address and password below.', 'आपके ब्राउज़र ने Google की विंडो रोक दी। इस साइट के लिए पॉप-अप की अनुमति दें, या नीचे अपना ईमेल पता और पासवर्ड इस्तेमाल करें।');
     case 'auth/operation-not-allowed':
-      return say2('Signing in with Google is not switched on for this website yet. Please write to newupdatesforvi@gmail.com and use your email address and password for now.', 'इस वेबसाइट के लिए Google से साइन इन अभी चालू नहीं है। कृपया newupdatesforvi@gmail.com पर लिखें और अभी अपना ईमेल पता और पासवर्ड इस्तेमाल करें।');
+      return say2('Signing in with Google is not switched on for this website yet. Please write to accessiblestudyhub@gmail.com and use your email address and password for now.', 'इस वेबसाइट के लिए Google से साइन इन अभी चालू नहीं है। कृपया accessiblestudyhub@gmail.com पर लिखें और अभी अपना ईमेल पता और पासवर्ड इस्तेमाल करें।');
     case 'auth/unauthorized-domain':
-      return say2('This website is not yet allowed to use Google sign-in. Please write to newupdatesforvi@gmail.com and use your email address and password for now.', 'इस वेबसाइट को Google से साइन इन की अनुमति अभी नहीं है। कृपया newupdatesforvi@gmail.com पर लिखें और अभी अपना ईमेल पता और पासवर्ड इस्तेमाल करें।');
+      return say2('This website is not yet allowed to use Google sign-in. Please write to accessiblestudyhub@gmail.com and use your email address and password for now.', 'इस वेबसाइट को Google से साइन इन की अनुमति अभी नहीं है। कृपया accessiblestudyhub@gmail.com पर लिखें और अभी अपना ईमेल पता और पासवर्ड इस्तेमाल करें।');
     case 'auth/network-request-failed':
       return say2('The Google sign-in could not reach the server. Check your internet connection and try again.', 'Google साइन इन सर्वर तक नहीं पहुँच सका। अपना इंटरनेट कनेक्शन जाँचें और दोबारा कोशिश करें।');
     case 'auth/account-exists-with-different-credential':
