@@ -114,6 +114,7 @@
     document.documentElement.setAttribute('data-lang', hindi ? 'hi' : 'en');
 
     Array.prototype.forEach.call(document.querySelectorAll('[data-hi]'), function (element) {
+      if (element.hasAttribute('data-live')) { return; }
       if (!element.hasAttribute('data-en')) {
         element.setAttribute('data-en', element.textContent);
       }
@@ -154,6 +155,8 @@
         var language = option.getAttribute('data-lang');
         try { window.localStorage.setItem(LANG_KEY, language); } catch (error) { /* private mode */ }
         applyLanguage(language, true);
+        if (typeof applyFilters === 'function') { applyFilters(); }
+        if (typeof applyBlogFilter === 'function') { applyBlogFilter(); }
         var heading = document.querySelector('main h1');
         if (heading) { heading.setAttribute('tabindex', '-1'); heading.focus(); }
       });
