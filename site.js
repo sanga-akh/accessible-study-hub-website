@@ -121,6 +121,15 @@
       element.textContent = hindi ? element.getAttribute('data-hi') : element.getAttribute('data-en');
     });
 
+    /* A group inside a dropdown is a label attribute, not text, so it is swapped
+       by attribute and never by textContent (that would delete its options). */
+    Array.prototype.forEach.call(document.querySelectorAll('optgroup[data-label-hi]'), function (group) {
+      if (!group.hasAttribute('data-label-en')) {
+        group.setAttribute('data-label-en', group.getAttribute('label') || '');
+      }
+      group.setAttribute('label', hindi ? group.getAttribute('data-label-hi') : group.getAttribute('data-label-en'));
+    });
+
     Array.prototype.forEach.call(document.querySelectorAll('[data-aria-hi]'), function (element) {
       if (!element.hasAttribute('data-aria-en')) {
         element.setAttribute('data-aria-en', element.getAttribute('aria-label') || '');
