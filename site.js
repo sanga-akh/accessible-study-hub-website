@@ -64,10 +64,21 @@
   guardAccountButton(document.getElementById('account-bar-signin'));
   guardAccountButton(document.getElementById('account-bar-create'));
 
+  /* On a slow connection the sign-in code can take a while. The note appears
+     only after 20 seconds without it, and clears itself the moment it arrives,
+     so a slow page is never mistaken for a broken one. */
   if (accountNote) {
-    window.setTimeout(function () {
-      if (!window.ASH_AUTH_READY) { signInUnavailable(); }
-    }, 15000);
+    var waited = 0;
+    var watchSignIn = window.setInterval(function () {
+      waited += 2000;
+      if (window.ASH_AUTH_READY) {
+        window.clearInterval(watchSignIn);
+        accountReadyAgain();
+        return;
+      }
+      if (waited >= 20000) { signInUnavailable(); }
+      if (waited >= 120000) { window.clearInterval(watchSignIn); }
+    }, 2000);
   }
 
   /* ---------- Menu: one button on a phone, the full menu from a tablet up ---------- */
