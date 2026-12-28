@@ -298,6 +298,88 @@
     }, 10000);
   }
 
+  /* ---------- Download page: read the newest release, keep the written-in one if that fails ---------- */
+
+  var releaseVersion = document.getElementById('app-release-version');
+  var releaseSize = document.getElementById('app-release-size');
+  var releaseLink = document.getElementById('app-download');
+  var releaseNote = document.getElementById('app-release-note');
+
+  if (releaseVersion && releaseLink) {
+    var MONTHS_EN = ['January', 'February', 'March', 'April', 'May', 'June', 'July', 'August', 'September', 'October', 'November', 'December'];
+    var MONTHS_HI = ['जनवरी', 'फ़रवरी', 'मार्च', 'अप्रैल', 'मई', 'जून', 'जुलाई', 'अगस्त', 'सितंबर', 'अक्टूबर', 'नवंबर', 'दिसंबर'];
+    var DOWNLOAD_PREFIX = 'https://github.com/sanga-akh/accessible-study-hub-releases/releases/download/';
+
+    var setLine = function (element, english, hindi) {
+      if (!element) { return; }
+      element.setAttribute('data-en', english);
+      element.setAttribute('data-hi', hindi);
+      element.textContent = hindiNow() ? hindi : english;
+    };
+
+    var releaseFailed = function () {
+      if (releaseNote) { releaseNote.hidden = false; }
+    };
+
+    var controller = window.AbortController ? new window.AbortController() : null;
+    var stopWaiting = controller ? window.setTimeout(function () { controller.abort(); }, 8000) : null;
+
+    fetch('https://api.github.com/repos/sanga-akh/accessible-study-hub-releases/releases?per_page=10', {
+      headers: { Accept: 'application/vnd.github+json' },
+      signal: controller ? controller.signal : undefined
+    }).then(function (response) {
+      if (!response.ok) { throw new Error('read failed'); }
+      return response.json();
+    }).then(function (releases) {
+      if (stopWaiting) { window.clearTimeout(stopWaiting); }
+      if (!Array.isArray(releases)) { throw new Error('unexpected answer'); }
+
+      var release = null;
+      releases.forEach(function (item) {
+        if (release || !item || item.draft || item.prerelease) { return; }
+        if (!/^v?\d+\.\d+\.\d+$/.test(String(item.tag_name || ''))) { return; }
+        release = item;
+      });
+      if (!release) { throw new Error('no release'); }
+
+      var asset = null;
+      (release.assets || []).forEach(function (item) {
+        if (asset || !item || typeof item.browser_download_url !== 'string') { return; }
+        if (!/\.apk$/i.test(item.name || '') || /-play\.apk$/i.test(item.name || '')) { return; }
+        if (item.browser_download_url.indexOf(DOWNLOAD_PREFIX) !== 0) { return; }
+        asset = item;
+      });
+      if (!asset) { throw new Error('no install file'); }
+
+      var version = String(release.tag_name).replace(/^v/, '');
+      var when = new Date(release.published_at);
+      var megabytes = Math.round((asset.size || 0) / 1000000);
+      var dateEn = '';
+      var dateHi = '';
+      if (!isNaN(when.getTime())) {
+        dateEn = when.getUTCDate() + ' ' + MONTHS_EN[when.getUTCMonth()] + ' ' + when.getUTCFullYear();
+        dateHi = when.getUTCDate() + ' ' + MONTHS_HI[when.getUTCMonth()] + ' ' + when.getUTCFullYear();
+      }
+
+      setLine(releaseVersion,
+        'Version ' + version + (dateEn ? ', published on ' + dateEn + '.' : '.'),
+        'संस्करण ' + version + (dateHi ? ', ' + dateHi + ' को प्रकाशित।' : '।'));
+      if (megabytes > 0) {
+        setLine(releaseSize,
+          ' The file is about ' + megabytes + ' megabytes.',
+          ' फ़ाइल लगभग ' + megabytes + ' मेगाबाइट की है।');
+      }
+      releaseLink.setAttribute('href', asset.browser_download_url);
+      setLine(releaseLink,
+        'Download ' + asset.name + ' (this link is on GitHub, and it stays in this window)',
+        asset.name + ' डाउनलोड करें (यह लिंक GitHub पर है और इसी विंडो में खुलेगा)');
+      if (releaseNote) { releaseNote.hidden = true; }
+    }).catch(function () {
+      if (stopWaiting) { window.clearTimeout(stopWaiting); }
+      releaseFailed();
+    });
+  }
+
   /* ---------- Registrations: validate, then hand the details to email ---------- */
 
   var forms = document.querySelectorAll('form.mailto-form');
