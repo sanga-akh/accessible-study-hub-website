@@ -269,6 +269,14 @@ var PROFILE_LABELS = {
   language: 'Language'
 };
 
+var PROFILE_LABELS_HI = {
+  name: 'नाम', displayName: 'नाम', fullName: 'नाम',
+  email: 'ईमेल', phone: 'फ़ोन', mobile: 'फ़ोन', mobileNumber: 'फ़ोन',
+  state: 'राज्य', country: 'देश', gender: 'लिंग', dob: 'जन्म तिथि',
+  dateOfBirth: 'जन्म तिथि', accountType: 'खाते का प्रकार', role: 'भूमिका',
+  language: 'भाषा'
+};
+
 var PROFILE_SKIP = ['uid', 'id', 'token', 'fcmToken', 'password', 'createdAt', 'updatedAt'];
 
 function readField(value) {
@@ -298,7 +306,7 @@ function renderProfile(records) {
       if (!value) { return; }
       seen[key] = true;
       var dt = document.createElement('dt');
-      dt.textContent = PROFILE_LABELS[key] || key;
+      sayBoth(dt, PROFILE_LABELS[key] || key, PROFILE_LABELS_HI[key] || PROFILE_LABELS[key] || key);
       var dd = document.createElement('dd');
       dd.textContent = value;
       list.appendChild(dt);
@@ -310,9 +318,12 @@ function renderProfile(records) {
   if (empty) { empty.hidden = shown > 0; }
 }
 
-function explainBlocked(element, what) {
-  element.textContent = what + ' cannot be shown on the website yet: the database does not let the website read ' +
-    'them for your account. Nothing is lost, and nothing has been copied: they are still on your account in the app.';
+function explainBlocked(element, what, whatHi) {
+  sayBoth(element,
+    what + ' cannot be shown on the website yet: the database does not let the website read ' +
+      'them for your account. Nothing is lost, and nothing has been copied: they are still on your account in the app.',
+    (whatHi || what) + ' अभी वेबसाइट पर नहीं दिखाए जा सकते: डेटाबेस वेबसाइट को आपके खाते के लिए ' +
+      'उन्हें पढ़ने नहीं देता। कुछ भी खोया नहीं है, और कुछ भी कहीं कॉपी नहीं किया गया: वे अभी भी ऐप में आपके खाते पर हैं।');
 }
 
 function loadAccountData(user) {
@@ -350,7 +361,11 @@ function loadAccountData(user) {
     renderProfile(profileRecords);
     ['account-courses', 'account-registrations', 'account-submissions'].forEach(function (id) {
       var line = document.getElementById(id);
-      if (line) { explainBlocked(line, id === 'account-courses' ? 'The courses you are enrolled in' : (id === 'account-registrations' ? 'The registrations you have sent' : 'The submissions you have sent')); }
+      if (line) {
+        explainBlocked(line,
+          id === 'account-courses' ? 'The courses you are enrolled in' : (id === 'account-registrations' ? 'The registrations you have sent' : 'The submissions you have sent'),
+          id === 'account-courses' ? 'आपके कोर्स' : (id === 'account-registrations' ? 'आपके रजिस्ट्रेशन' : 'आपके सबमिशन'));
+      }
     });
   });
 }
@@ -363,12 +378,12 @@ function readCollections(mod, db, user) {
       var docs = [];
       snapshot.forEach(function (item) { docs.push({ id: item.id, data: item.data() }); });
       if (docs.length === 0) {
-        coursesLine.textContent = say2('You are not enrolled in any course yet. The courses are on the Courses page.', 'आपने अभी किसी कोर्स में दाख़िला नहीं लिया है। सभी कोर्स कोर्स पेज पर हैं।');
+        sayBoth(coursesLine, 'You are not enrolled in any course yet. The courses are on the Courses page.', 'आपने अभी किसी कोर्स में दाख़िला नहीं लिया है। सभी कोर्स कोर्स पेज पर हैं।');
         return;
       }
-      coursesLine.textContent = say2('Your courses: ' + describeCourses(docs, courseTitles).join('; ') + '.', 'आपके कोर्स: ' + describeCourses(docs, courseTitles).join('; ') + '।');
+      sayBoth(coursesLine, 'Your courses: ' + describeCourses(docs, courseTitles).join('; ') + '.', 'आपके कोर्स: ' + describeCourses(docs, courseTitles).join('; ') + '।');
     }).catch(function () {
-      explainBlocked(coursesLine, 'The courses you are enrolled in');
+      explainBlocked(coursesLine, 'The courses you are enrolled in', 'आपके कोर्स');
     });
   }
 
@@ -378,12 +393,12 @@ function readCollections(mod, db, user) {
       var docs = [];
       snapshot.forEach(function (item) { docs.push({ id: item.id, data: item.data() }); });
       if (docs.length === 0) {
-        submissionsLine.textContent = say2('You have not sent any payment reference, feedback or internship application yet.', 'आपने अभी कोई भुगतान संदर्भ, प्रतिक्रिया या इंटर्नशिप आवेदन नहीं भेजा है।');
+        sayBoth(submissionsLine, 'You have not sent any payment reference, feedback or internship application yet.', 'आपने अभी कोई भुगतान संदर्भ, प्रतिक्रिया या इंटर्नशिप आवेदन नहीं भेजा है।');
         return;
       }
-      submissionsLine.textContent = say2('Your submissions: ' + describeSubmissions(docs).join('; ') + '.', 'आपके सबमिशन: ' + describeSubmissions(docs).join('; ') + '।');
+      sayBoth(submissionsLine, 'Your submissions: ' + describeSubmissions(docs).join('; ') + '.', 'आपके सबमिशन: ' + describeSubmissions(docs).join('; ') + '।');
     }).catch(function () {
-      explainBlocked(submissionsLine, 'The submissions you have sent');
+      explainBlocked(submissionsLine, 'The submissions you have sent', 'आपके सबमिशन');
     });
   }
 
@@ -393,12 +408,12 @@ function readCollections(mod, db, user) {
       var docs = [];
       snapshot.forEach(function (item) { docs.push({ id: item.id, data: item.data() }); });
       if (docs.length === 0) {
-        registrationsLine.textContent = say2('You have not sent a registration from this website yet.', 'आपने इस वेबसाइट से अभी कोई रजिस्ट्रेशन नहीं भेजा है।');
+        sayBoth(registrationsLine, 'You have not sent a registration from this website yet.', 'आपने इस वेबसाइट से अभी कोई रजिस्ट्रेशन नहीं भेजा है।');
         return;
       }
-      registrationsLine.textContent = say2('Your registrations: ' + describeRegistrations(docs).join('; ') + '.', 'आपके रजिस्ट्रेशन: ' + describeRegistrations(docs).join('; ') + '।');
+      sayBoth(registrationsLine, 'Your registrations: ' + describeRegistrations(docs).join('; ') + '.', 'आपके रजिस्ट्रेशन: ' + describeRegistrations(docs).join('; ') + '।');
     }).catch(function () {
-      explainBlocked(registrationsLine, 'The registrations you have sent');
+      explainBlocked(registrationsLine, 'The registrations you have sent', 'आपके रजिस्ट्रेशन');
     });
   }
 }
