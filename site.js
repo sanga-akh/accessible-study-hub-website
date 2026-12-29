@@ -449,8 +449,10 @@
       payload.name = valueOf('enrol-name');
       payload.phone = valueOf('enrol-phone');
       payload.email = valueOf('enrol-email');
-      payload.course = chosen ? chosen.text : '';
-      payload.courseTitle = chosen ? chosen.text : '';
+      /* The stored and emailed course name stays the English catalogue name,
+         whatever language the page is being read in. */
+      payload.course = chosen ? chosen.value : '';
+      payload.courseTitle = chosen ? chosen.value : '';
       payload.courseSlug = chosen ? (chosen.getAttribute('data-slug') || '') : '';
       var format = form.querySelector('input[name="enrol-format"]:checked');
       payload.mode = format ? format.value : '';
@@ -498,7 +500,7 @@
         if (!field.checked) { return; }
         value = field.getAttribute('data-value') || field.value;
       } else if (field.tagName === 'SELECT') {
-        value = field.options[field.selectedIndex] ? field.options[field.selectedIndex].text : '';
+        value = field.value || (field.options[field.selectedIndex] ? field.options[field.selectedIndex].text : '');
       } else {
         value = field.value || '';
       }
