@@ -109,6 +109,15 @@ function say(element, message) {
   element.textContent = message;
 }
 
+/* A line that states a fact (signed in, signed out) is written in both
+   languages, so the language switch can change it like the rest of the page. */
+function sayBoth(element, english, hindi) {
+  if (!element) { return; }
+  element.setAttribute('data-en', english);
+  element.setAttribute('data-hi', hindi);
+  element.textContent = say2(english, hindi);
+}
+
 function showError(element, message) {
   element.textContent = '';
   var heading = document.createElement('h3');
@@ -224,7 +233,7 @@ function showSignedIn(user) {
   signedInBox.hidden = false;
   signedOutBox.hidden = true;
   emailLine.textContent = account.email;
-  say(statusLine, say2('You are signed in.', 'आप साइन इन हैं।'));
+  sayBoth(statusLine, 'You are signed in.', 'आप साइन इन हैं।');
   ensureUserDocument(user);
   prefill(account);
   loadAccountData(user);
@@ -247,7 +256,7 @@ function showSignedOut() {
       if (heading) { heading.setAttribute('tabindex', '-1'); heading.focus(); }
     }
   }
-  say(statusLine, say2('You are not signed in. You can still register without an account.', 'आप साइन इन नहीं हैं। आप बिना खाते के भी रजिस्टर कर सकते हैं।'));
+  sayBoth(statusLine, 'You are not signed in. You can still register without an account.', 'आप साइन इन नहीं हैं। आप बिना खाते के भी रजिस्टर कर सकते हैं।');
 }
 
 /* ---- the signed-in person's own data, read live from the app's collections ---- */
@@ -398,7 +407,7 @@ function focusTarget() {
   if (window.location.hash === '#signout') {
     openPanel(null);
     signOut(auth).then(function () {
-      say(statusLine, say2('You are signed out.', 'आप साइन आउट हो गए हैं।'));
+      sayBoth(statusLine, 'You are signed out.', 'आप साइन आउट हो गए हैं।');
     }).catch(function () {
       say(statusLine, say2(
         'You could not be signed out just now. Check your internet connection and try again.',
@@ -472,7 +481,7 @@ if (barSignIn) {
   barSignIn.addEventListener('click', function () {
     if (window.ASH_ACCOUNT) {
       signOut(auth).then(function () {
-        say(statusLine, say2('You are signed out.', 'आप साइन आउट हो गए हैं।'));
+        sayBoth(statusLine, 'You are signed out.', 'आप साइन आउट हो गए हैं।');
         closePanel();
       }).catch(function () {
         signOutFailed();
@@ -582,7 +591,7 @@ if (signOutButton) {
     say(statusLine, say2('Signing you out.', 'आपको साइन आउट किया जा रहा है।'));
     signOut(auth).then(function () {
       signOutButton.removeAttribute('aria-disabled');
-      say(statusLine, say2('You are signed out.', 'आप साइन आउट हो गए हैं।'));
+      sayBoth(statusLine, 'You are signed out.', 'आप साइन आउट हो गए हैं।');
     }).catch(function () {
       signOutButton.removeAttribute('aria-disabled');
       say(statusLine, say2(
