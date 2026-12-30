@@ -279,15 +279,49 @@ var PROFILE_LABELS_HI = {
 
 var PROFILE_SKIP = ['uid', 'id', 'token', 'fcmToken', 'password', 'createdAt', 'updatedAt'];
 
+/* Turns one stored profile value into words. Never throws: an odd value must
+   not empty the whole profile panel, and it must never be read aloud as
+   "[object Object]" or as the source of a function. */
 function readField(value) {
   if (value === null || value === undefined) { return ''; }
-  if (typeof value === 'string' || typeof value === 'number' || typeof value === 'boolean') {
-    return String(value);
+  if (typeof value === 'string') { return value.trim(); }
+  if (typeof value === 'number') { return isFinite(value) ? String(value) : ''; }
+  if (typeof value === 'boolean') { return String(value); }
+  if (Array.isArray(value)) {
+    return value.map(function (item) {
+      if (typeof item === 'string') { return item.trim(); }
+      if (typeof item === 'number' && isFinite(item)) { return String(item); }
+      return '';
+    }).filter(Boolean).join(', ');
   }
-  if (value.toDate) { return value.toDate().toISOString().slice(0, 10); }
-  if (value.seconds) { return new Date(value.seconds * 1000).toISOString().slice(0, 10); }
-  if (Array.isArray(value)) { return value.join(', '); }
+  if (typeof value !== 'object') { return ''; }
+  try {
+    if (typeof value.toDate === 'function') {
+      var date = value.toDate();
+      if (date && typeof date.getTime === 'function' && !isNaN(date.getTime())) {
+        return date.toISOString().slice(0, 10);
+      }
+      return '';
+    }
+    var raw = value.seconds;
+    if (typeof raw === 'number' || (typeof raw === 'string' && raw.trim() !== '')) {
+      var seconds = Number(raw);
+      if (isFinite(seconds)) {
+        var fromSeconds = new Date(seconds * 1000);
+        if (!isNaN(fromSeconds.getTime())) { return fromSeconds.toISOString().slice(0, 10); }
+      }
+    }
+  } catch (error) {
+    return '';
+  }
   return '';
+}
+
+/* A stored field name must never reach the page through Object.prototype. */
+function ownWord(table, key, fallback) {
+  if (typeof key !== 'string') { return fallback; }
+  if (Object.prototype.hasOwnProperty.call(table, key)) { return table[key]; }
+  return fallback;
 }
 
 function renderProfile(records) {
@@ -299,14 +333,15 @@ function renderProfile(records) {
   var seen = {};
 
   records.forEach(function (record) {
-    if (!record) { return; }
+    if (!record || typeof record !== 'object') { return; }
     Object.keys(record).forEach(function (key) {
-      if (seen[key] || PROFILE_SKIP.indexOf(key) !== -1) { return; }
+      if (Object.prototype.hasOwnProperty.call(seen, key) || PROFILE_SKIP.indexOf(key) !== -1) { return; }
       var value = readField(record[key]);
       if (!value) { return; }
       seen[key] = true;
+      var label = ownWord(PROFILE_LABELS, key, key);
       var dt = document.createElement('dt');
-      sayBoth(dt, PROFILE_LABELS[key] || key, PROFILE_LABELS_HI[key] || PROFILE_LABELS[key] || key);
+      sayBoth(dt, label, ownWord(PROFILE_LABELS_HI, key, label));
       var dd = document.createElement('dd');
       dd.textContent = value;
       list.appendChild(dt);
