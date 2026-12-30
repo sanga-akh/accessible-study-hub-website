@@ -109,6 +109,11 @@ function say(element, message) {
   element.textContent = message;
 }
 
+/* A message that must stay switchable carries both languages to the element. */
+function pair(english, hindi) {
+  return { en: english, hi: hindi };
+}
+
 /* A line that states a fact (signed in, signed out) is written in both
    languages, so the language switch can change it like the rest of the page. */
 function sayBoth(element, english, hindi) {
@@ -119,11 +124,13 @@ function sayBoth(element, english, hindi) {
 }
 
 function showError(element, message) {
+  var en = (message && typeof message === 'object') ? message.en : message;
+  var hi = (message && typeof message === 'object') ? (message.hi || message.en) : message;
   element.textContent = '';
   var heading = document.createElement('h3');
-  heading.textContent = say2('There is a problem', 'एक समस्या है');
+  sayBoth(heading, 'There is a problem', 'एक समस्या है');
   var paragraph = document.createElement('p');
-  paragraph.textContent = message;
+  sayBoth(paragraph, en, hi);
   element.appendChild(heading);
   element.appendChild(paragraph);
   element.hidden = false;
@@ -140,23 +147,23 @@ function explain(code) {
     case 'auth/invalid-credential':
     case 'auth/wrong-password':
     case 'auth/user-not-found':
-      return say2('That email address and password do not match an account. Check both and try again.', 'इस ईमेल पते और पासवर्ड से कोई खाता नहीं मिलता। दोनों जाँचें और दोबारा कोशिश करें।');
+      return pair('That email address and password do not match an account. Check both and try again.', 'इस ईमेल पते और पासवर्ड से कोई खाता नहीं मिलता। दोनों जाँचें और दोबारा कोशिश करें।');
     case 'auth/invalid-email':
-      return say2('Enter a valid email address, for example name@example.com.', 'मान्य ईमेल पता लिखें, जैसे name@example.com।');
+      return pair('Enter a valid email address, for example name@example.com.', 'मान्य ईमेल पता लिखें, जैसे name@example.com।');
     case 'auth/missing-password':
-      return say2('Enter your password.', 'अपना पासवर्ड लिखें।');
+      return pair('Enter your password.', 'अपना पासवर्ड लिखें।');
     case 'auth/too-many-requests':
-      return say2('There have been too many attempts. Wait a few minutes and try again.', 'बहुत बार कोशिश हो गई है। कुछ मिनट रुककर दोबारा कोशिश करें।');
+      return pair('There have been too many attempts. Wait a few minutes and try again.', 'बहुत बार कोशिश हो गई है। कुछ मिनट रुककर दोबारा कोशिश करें।');
     case 'auth/network-request-failed':
-      return say2('The sign-in could not reach the server. Check your internet connection and try again.', 'साइन इन सर्वर तक नहीं पहुँच सका। अपना इंटरनेट कनेक्शन जाँचें और दोबारा कोशिश करें।');
+      return pair('The sign-in could not reach the server. Check your internet connection and try again.', 'साइन इन सर्वर तक नहीं पहुँच सका। अपना इंटरनेट कनेक्शन जाँचें और दोबारा कोशिश करें।');
     case 'auth/email-already-in-use':
-      return say2('There is already an account with this email address. Sign in instead, or use the password reset button.', 'इस ईमेल पते से पहले से एक खाता है। उससे साइन इन करें, या पासवर्ड रीसेट का बटन इस्तेमाल करें।');
+      return pair('There is already an account with this email address. Sign in instead, or use the password reset button.', 'इस ईमेल पते से पहले से एक खाता है। उससे साइन इन करें, या पासवर्ड रीसेट का बटन इस्तेमाल करें।');
     case 'auth/weak-password':
-      return say2('Choose a password of at least 6 characters.', 'कम से कम 6 अक्षरों का पासवर्ड चुनें।');
+      return pair('Choose a password of at least 6 characters.', 'कम से कम 6 अक्षरों का पासवर्ड चुनें।');
     case 'auth/operation-not-allowed':
-      return say2('Signing in with email and password is not switched on for this service. Please write to us.', 'इस सेवा के लिए ईमेल और पासवर्ड से साइन इन चालू नहीं है। कृपया हमें लिखें।');
+      return pair('Signing in with email and password is not switched on for this service. Please write to us.', 'इस सेवा के लिए ईमेल और पासवर्ड से साइन इन चालू नहीं है। कृपया हमें लिखें।');
     default:
-      return say2('That did not work. Please try again, and if it keeps failing write to accessiblestudyhub@gmail.com.', 'यह नहीं हो सका। दोबारा कोशिश करें, और अगर बार-बार न हो तो accessiblestudyhub@gmail.com पर लिखें।');
+      return pair('That did not work. Please try again, and if it keeps failing write to accessiblestudyhub@gmail.com.', 'यह नहीं हो सका। दोबारा कोशिश करें, और अगर बार-बार न हो तो accessiblestudyhub@gmail.com पर लिखें।');
   }
 }
 
@@ -205,20 +212,16 @@ function updateBar(account) {
   var barCreate = document.getElementById('account-bar-create');
   if (!barStatus) { return; }
   if (account) {
-    barStatus.textContent = say2('Signed in as ' + account.email + '.', account.email + ' से साइन इन हैं।');
-    barStatus.setAttribute('data-hi', account.email + ' से साइन इन हैं।');
+    sayBoth(barStatus, 'Signed in as ' + account.email + '.', account.email + ' से साइन इन हैं।');
     if (barSignIn) {
-      barSignIn.textContent = 'Sign out';
-      barSignIn.setAttribute('data-hi', 'साइन आउट करें');
+      sayBoth(barSignIn, 'Sign out', 'साइन आउट करें');
       barSignIn.setAttribute('href', '#signout');
     }
     if (barCreate) { barCreate.parentNode.hidden = true; }
   } else {
-    barStatus.textContent = say2('Not signed in.', 'साइन इन नहीं हैं।');
-    barStatus.setAttribute('data-hi', 'साइन इन नहीं हैं।');
+    sayBoth(barStatus, 'Not signed in.', 'साइन इन नहीं हैं।');
     if (barSignIn) {
-      barSignIn.textContent = 'Sign in';
-      barSignIn.setAttribute('data-hi', 'साइन इन करें');
+      sayBoth(barSignIn, 'Sign in', 'साइन इन करें');
       barSignIn.setAttribute('href', '#account');
     }
     if (barCreate) { barCreate.parentNode.hidden = false; }
@@ -567,8 +570,8 @@ if (signInForm) {
     var email = document.getElementById('signin-email').value.trim();
     var password = document.getElementById('signin-password').value;
 
-    if (email === '') { showError(signInError, say2('Enter your email address.', 'अपना ईमेल पता लिखें।')); return; }
-    if (password === '') { showError(signInError, say2('Enter your password.', 'अपना पासवर्ड लिखें।')); return; }
+    if (email === '') { showError(signInError, pair('Enter your email address.', 'अपना ईमेल पता लिखें।')); return; }
+    if (password === '') { showError(signInError, pair('Enter your password.', 'अपना पासवर्ड लिखें।')); return; }
 
     if (signInForm.getAttribute('aria-busy') === 'true') { return; }
     signInForm.setAttribute('aria-busy', 'true');
@@ -595,9 +598,9 @@ if (createForm) {
     var email = document.getElementById('create-email').value.trim();
     var password = document.getElementById('create-password').value;
 
-    if (name === '') { showError(createError, say2('Enter your name.', 'अपना नाम लिखें।')); return; }
-    if (email === '') { showError(createError, say2('Enter your email address.', 'अपना ईमेल पता लिखें।')); return; }
-    if (password.length < 6) { showError(createError, say2('Choose a password of at least 6 characters.', 'कम से कम 6 अक्षरों का पासवर्ड चुनें।')); return; }
+    if (name === '') { showError(createError, pair('Enter your name.', 'अपना नाम लिखें।')); return; }
+    if (email === '') { showError(createError, pair('Enter your email address.', 'अपना ईमेल पता लिखें।')); return; }
+    if (password.length < 6) { showError(createError, pair('Choose a password of at least 6 characters.', 'कम से कम 6 अक्षरों का पासवर्ड चुनें।')); return; }
 
     if (createForm.getAttribute('aria-busy') === 'true') { return; }
     createForm.setAttribute('aria-busy', 'true');
@@ -622,7 +625,7 @@ if (resetButton) {
     clearError(signInError);
     var email = document.getElementById('signin-email').value.trim();
     if (email === '') {
-      showError(signInError, say2('Type your email address in the email field first, then ask for the reset link.', 'पहले ईमेल खाने में अपना ईमेल पता लिखें, फिर रीसेट लिंक माँगें।'));
+      showError(signInError, pair('Type your email address in the email field first, then ask for the reset link.', 'पहले ईमेल खाने में अपना ईमेल पता लिखें, फिर रीसेट लिंक माँगें।'));
       return;
     }
     say(signInNote, say2('Asking for a reset link.', 'रीसेट लिंक माँगा जा रहा है।'));
@@ -661,19 +664,19 @@ function explainGoogle(code) {
   switch (code) {
     case 'auth/popup-closed-by-user':
     case 'auth/cancelled-popup-request':
-      return say2('The Google window was closed before sign-in finished. Choose Sign in with Google again when you are ready.', 'साइन इन पूरा होने से पहले Google की विंडो बंद हो गई। तैयार होने पर फिर Google से साइन इन करें चुनें।');
+      return pair('The Google window was closed before sign-in finished. Choose Sign in with Google again when you are ready.', 'साइन इन पूरा होने से पहले Google की विंडो बंद हो गई। तैयार होने पर फिर Google से साइन इन करें चुनें।');
     case 'auth/popup-blocked':
-      return say2('Your browser blocked the Google window. Allow pop-ups for this site, or use your email address and password below.', 'आपके ब्राउज़र ने Google की विंडो रोक दी। इस साइट के लिए पॉप-अप की अनुमति दें, या नीचे अपना ईमेल पता और पासवर्ड इस्तेमाल करें।');
+      return pair('Your browser blocked the Google window. Allow pop-ups for this site, or use your email address and password below.', 'आपके ब्राउज़र ने Google की विंडो रोक दी। इस साइट के लिए पॉप-अप की अनुमति दें, या नीचे अपना ईमेल पता और पासवर्ड इस्तेमाल करें।');
     case 'auth/operation-not-allowed':
-      return say2('Signing in with Google is not switched on for this website yet. Please write to accessiblestudyhub@gmail.com and use your email address and password for now.', 'इस वेबसाइट के लिए Google से साइन इन अभी चालू नहीं है। कृपया accessiblestudyhub@gmail.com पर लिखें और अभी अपना ईमेल पता और पासवर्ड इस्तेमाल करें।');
+      return pair('Signing in with Google is not switched on for this website yet. Please write to accessiblestudyhub@gmail.com and use your email address and password for now.', 'इस वेबसाइट के लिए Google से साइन इन अभी चालू नहीं है। कृपया accessiblestudyhub@gmail.com पर लिखें और अभी अपना ईमेल पता और पासवर्ड इस्तेमाल करें।');
     case 'auth/unauthorized-domain':
-      return say2('This website is not yet allowed to use Google sign-in. Please write to accessiblestudyhub@gmail.com and use your email address and password for now.', 'इस वेबसाइट को Google से साइन इन की अनुमति अभी नहीं है। कृपया accessiblestudyhub@gmail.com पर लिखें और अभी अपना ईमेल पता और पासवर्ड इस्तेमाल करें।');
+      return pair('This website is not yet allowed to use Google sign-in. Please write to accessiblestudyhub@gmail.com and use your email address and password for now.', 'इस वेबसाइट को Google से साइन इन की अनुमति अभी नहीं है। कृपया accessiblestudyhub@gmail.com पर लिखें और अभी अपना ईमेल पता और पासवर्ड इस्तेमाल करें।');
     case 'auth/network-request-failed':
-      return say2('The Google sign-in could not reach the server. Check your internet connection and try again.', 'Google साइन इन सर्वर तक नहीं पहुँच सका। अपना इंटरनेट कनेक्शन जाँचें और दोबारा कोशिश करें।');
+      return pair('The Google sign-in could not reach the server. Check your internet connection and try again.', 'Google साइन इन सर्वर तक नहीं पहुँच सका। अपना इंटरनेट कनेक्शन जाँचें और दोबारा कोशिश करें।');
     case 'auth/account-exists-with-different-credential':
-      return say2('This email address already has an account with a password. Sign in with your email address and password below.', 'इस ईमेल पते से पहले से पासवर्ड वाला खाता है। नीचे अपने ईमेल पते और पासवर्ड से साइन इन करें।');
+      return pair('This email address already has an account with a password. Sign in with your email address and password below.', 'इस ईमेल पते से पहले से पासवर्ड वाला खाता है। नीचे अपने ईमेल पते और पासवर्ड से साइन इन करें।');
     default:
-      return say2('Google sign-in did not work. Please try again, or use your email address and password below.', 'Google से साइन इन नहीं हो सका। दोबारा कोशिश करें, या नीचे अपना ईमेल पता और पासवर्ड इस्तेमाल करें।');
+      return pair('Google sign-in did not work. Please try again, or use your email address and password below.', 'Google से साइन इन नहीं हो सका। दोबारा कोशिश करें, या नीचे अपना ईमेल पता और पासवर्ड इस्तेमाल करें।');
   }
 }
 

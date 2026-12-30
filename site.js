@@ -164,6 +164,15 @@
     }
   };
 
+  /* The skip link is the first thing a keyboard or screen-reader user meets, so
+     it is written in the page's language like everything else. The words are the
+     app's own. */
+  Array.prototype.forEach.call(document.querySelectorAll('a.skip-link'), function (link) {
+    if (!link.hasAttribute('data-hi')) {
+      link.setAttribute('data-hi', 'मुख्य सामग्री पर जाएं');
+    }
+  });
+
   var saved = null;
   try { saved = window.localStorage.getItem(LANG_KEY); } catch (error) { saved = null; }
 
