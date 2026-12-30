@@ -1,0 +1,878 @@
+<!DOCTYPE html>
+<html lang="en-IN" data-lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>AI for Working Professionals: course syllabus - Accessible Study Hub</title>
+<meta name="description" content="Course syllabus for AI for Working Professionals: modules, weeks, projects and fees.">
+<link rel="stylesheet" href="styles.css">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+</head>
+<body>
+<a class="skip-link" href="#main">Skip to main content</a>
+<header class="site-header">
+  <div class="wrap">
+    <div class="header-top">
+    <p class="site-name"><a href="index.html">Accessible Study Hub</a></p>
+    <div class="account-bar">
+      <p id="account-bar-status" class="account-status-text" data-hi="साइन इन नहीं हैं।">Not signed in.</p>
+      <ul role="list" class="account-links">
+        <li><button type="button" id="account-bar-signin" class="link-button" aria-expanded="false" aria-controls="account-app" data-hi="साइन इन करें">Sign in</button></li>
+        <li><button type="button" id="account-bar-create" class="link-button" data-hi="नया खाता बनाएँ">Create an account</button></li>
+      </ul>
+      <p id="account-bar-note" class="account-note" role="status" hidden></p>
+      <noscript><p class="account-note">Signing in needs JavaScript, which is switched off in this browser. Everything else on this site works without it: the courses, the pages, and the forms, which open your email app.</p></noscript>
+    </div>
+
+    </div>
+    <nav aria-label="Main" data-aria-hi="मुख्य मेन्यू">
+      <button type="button" id="menu-toggle" class="menu-toggle" aria-expanded="true" aria-controls="main-menu" data-hi="मेन्यू">Menu</button>
+      <div id="main-menu" class="menu-panel">
+          <ul class="nav-list" role="list">
+        <li><a href="index.html" data-hi="होम">Home</a></li>
+        <li><a href="aboutus.html" data-hi="हमारे बारे में">About us</a></li>
+        <li><a href="courses.html" aria-current="page" data-hi="कोर्स">Courses</a></li>
+        <li><a href="registrations.html" data-hi="रजिस्ट्रेशन">Registrations</a></li>
+        <li><a href="downloadtheapp.html" data-hi="ऐप डाउनलोड करें">Download the app</a></li>
+        <li><a href="blog.html" data-hi="ब्लॉग">Blog</a></li>
+        <li><a href="contactus.html" data-hi="संपर्क करें">Contact us</a></li>
+          </ul>
+          <ul class="nav-list nav-legal" role="list">
+        <li><a href="accessibilitystatement.html" data-hi="एक्सेसिबिलिटी विवरण">Accessibility Statement</a></li>
+        <li><a href="privacypolicy.html" data-hi="गोपनीयता नीति">Privacy Policy</a></li>
+        <li><a href="termsandconditions.html" data-hi="नियम और शर्तें">Terms and Conditions</a></li>
+          </ul>
+      </div>
+    </nav>
+    <section id="account-app" class="account-panel" aria-labelledby="account-panel-title" hidden>
+      <h2 id="account-panel-title" data-hi="आपका खाता">Your account</h2>
+      <p id="account-status" role="status"></p>
+
+      <div id="account-signed-in" hidden>
+        <p><span data-hi="आप साइन इन हैं: ">You are signed in as </span><strong id="account-email"></strong><span data-hi="।">.</span></p>
+        <p data-hi="इस वेबसाइट के फ़ॉर्म आपका खाता साथ ले जाते हैं, इसलिए आपको एक ही जानकारी दो बार नहीं देनी पड़ती।">Forms on this website will carry your account with them, so you do not have to give the same details twice.</p>
+
+        <h3 data-hi="आपकी प्रोफ़ाइल">Your profile</h3>
+        <dl id="account-profile" class="account-facts"></dl>
+        <p id="account-profile-empty" role="status" hidden data-hi="इस खाते के साथ अभी कोई प्रोफ़ाइल जानकारी नहीं मिली।">We could not find any profile details saved against this account yet.</p>
+
+        <h3 data-hi="आपके कोर्स">Your courses</h3>
+        <p id="account-courses" role="status" data-hi="आपके खाते के कोर्स देखे जा रहे हैं।">Checking the courses on your account.</p>
+
+        <h3 data-hi="आपके रजिस्ट्रेशन">Your registrations</h3>
+        <p id="account-registrations" role="status" data-hi="आपके खाते के रजिस्ट्रेशन देखे जा रहे हैं।">Checking the registrations on your account.</p>
+
+        <h3 data-hi="आपके सबमिशन">Your submissions</h3>
+        <p id="account-submissions" role="status" data-hi="आपके खाते के सबमिशन देखे जा रहे हैं।">Checking the submissions on your account.</p>
+
+        <p><button type="button" id="account-signout" class="secondary" data-hi="साइन आउट करें">Sign out</button></p>
+      </div>
+
+      <div id="account-signed-out">
+        <h3 data-hi="Google से साइन इन करें">Sign in with Google</h3>
+        <p data-hi="अगर आप Accessible Study Hub ऐप में Google इस्तेमाल करते हैं, तो यहाँ उसी Google खाते से साइन इन करें। यह वही खाता है, नया नहीं।">If you already use Google with the Accessible Study Hub app, sign in here with that same Google account. It is the same account, not a new one.</p>
+        <p><button type="button" id="google-signin" class="secondary" aria-describedby="google-note" data-hi="Google से साइन इन करें">Sign in with Google</button></p>
+        <p id="google-note" role="status"></p>
+
+        <h3 data-hi="अपने ईमेल पते से साइन इन करें">Sign in with your email address</h3>
+        <p data-hi="ऐप में जो खाता आपके पास पहले से है वही इस्तेमाल करें: वही ईमेल पता और पासवर्ड यहाँ भी चलता है।">Use the account you already have in the Android app: the same email address and password work here.</p>
+        <form id="signin-form" class="account-form" novalidate>
+          <p class="error-summary" id="signin-error" role="alert" tabindex="-1" hidden></p>
+          <div class="form-field">
+            <label for="signin-email" data-hi="ईमेल पता">Email address</label>
+            <input type="email" id="signin-email" name="email" autocomplete="email" spellcheck="false" maxlength="254" required>
+          </div>
+          <div class="form-field">
+            <label for="signin-password" data-hi="पासवर्ड">Password</label>
+            <input type="password" id="signin-password" name="password" autocomplete="current-password" required>
+          </div>
+          <p><button type="submit" data-hi="साइन इन करें">Sign in</button></p>
+          <p><button type="button" class="secondary" id="reset-password" data-hi="पासवर्ड भूल गए?">Forgot your password?</button></p>
+          <p id="signin-note" role="status"></p>
+        </form>
+
+        <h3 data-hi="नया खाता बनाएँ">Create an account</h3>
+        <p data-hi="नए हैं? एक खाता बनाएँ और उसे वेबसाइट और ऐप दोनों में इस्तेमाल करें।">New here? Create one account and use it on the website and in the app.</p>
+        <form id="create-form" class="account-form" novalidate>
+          <p class="error-summary" id="create-error" role="alert" tabindex="-1" hidden></p>
+          <div class="form-field">
+            <label for="create-name" data-hi="आपका नाम">Your name</label>
+            <input type="text" id="create-name" name="name" autocomplete="name" maxlength="100" required>
+          </div>
+          <div class="form-field">
+            <label for="create-email" data-hi="ईमेल पता">Email address</label>
+            <input type="email" id="create-email" name="email" autocomplete="email" spellcheck="false" maxlength="254" required>
+          </div>
+          <div class="form-field">
+            <label for="create-password" data-hi="पासवर्ड चुनें">Choose a password</label>
+            <input type="password" id="create-password" name="password" autocomplete="new-password" aria-describedby="create-password-hint" required>
+            <span class="hint" id="create-password-hint" data-hi="कम से कम 6 अक्षर। यही पासवर्ड Android ऐप में भी चलेगा।">At least 6 characters. You will use the same password in the Android app.</span>
+          </div>
+          <p><button type="submit" data-hi="मेरा खाता बनाएँ">Create my account</button></p>
+          <p id="create-note" role="status"></p>
+        </form>
+      </div>
+    </section>
+  </div>
+</header>
+
+<main id="main" tabindex="-1">
+  <div class="wrap">
+      <div class="page-header">
+        <h1>AI for Working Professionals</h1>
+        <p class="lead">AI for the work a professional actually does: communication, Office, HR, finance, marketing, sales, analysis, projects, automation and agents, with a capstone in your own department.</p>
+      </div>
+      <div class="syllabus">
+        <h2>About this course</h2>
+        <p>This course covers AI for Working Professionals, for corporate employees, managers and team leaders, business owners, entrepreneurs, HR and finance professionals, accountants, marketing and sales professionals, business analysts, consultants, freelancers, administrative professionals, teachers and trainers, and job seekers changing career. It runs in the 18 modules in this order, from AI fundamentals to prompting, the professional departments, workflow automation, AI agents and organisational implementation, with a practical attached to every module. The six specialisation tracks, the ten capstone projects of which the participant completes at least one, the six-part marks weighting, the completion requirements and the closing message are all kept. No programming experience is needed, and the whole course is keyboard-first with a screen reader.</p>
+        <h2>Course at a glance</h2>
+<ul class="syllabus-list">
+          <li>Course: AI for Working Professionals</li>
+          <li>Group: AI</li>
+          <li>Provider: Accessible Study Hub</li>
+          <li>Level: Foundation</li>
+          <li>Length: 1.5 months, 6 weeks</li>
+          <li>Total hours: about 105 hours of student work, of which 30 are live class hours</li>
+          <li>Classes: five one-hour classes a week, Monday to Friday, so 5 live hours a week</li>
+          <li>Weekend: Saturday and Sunday are for the week’s assignment. There are no classes at the weekend.</li>
+          <li>Class length: one hour</li>
+          <li>Modules: 18, plus the integration module, about three a week across six weeks</li>
+          <li>Format: taught screen-reader first and keyboard only, and taken live, recorded, or one to one</li>
+          <li>Screen readers: NVDA 2024 or later on Windows 11, with the JAWS 2024 route given wherever the keys differ</li>
+          <li>Class size: 12 to 15 students</li>
+          <li>Teacher ratio: one teacher to 12 students, plus a teaching assistant above 12</li>
+          <li>Coursework: one module assessment every week, taken from the practical attached to that week’s module</li>
+          <li>Fee: Rs 3,000 live</li>
+          <li>Recorded: Rs 2,500</li>
+          <li>Self coaching, one to one: Rs 3,500</li>
+          <li>Status: Coming Soon</li>
+        </ul>
+        <h2>Three ways to take this course</h2>
+<ul class="syllabus-list">
+          <li>Recorded. The classes are watched at any time, to suit the student’s own schedule.</li>
+          <li>Live stream with other members. The class runs live with a group, and the timing is decided by what suits the majority of that group.</li>
+          <li>Self coaching, one to one. The student works at a time they choose, to their own schedule, with the teacher to themselves.</li>
+        </ul>
+        <p>The three fees are in Course at a glance.</p>
+        <h2>Course introduction</h2>
+        <p>AI is changing how organisations operate, how employees communicate, how businesses make decisions and how professionals complete their responsibilities. Generative AI can assist with emails, reports, presentations, proposals, spreadsheets, research documents, meeting summaries, marketing content and strategic plans. This course gives a practical understanding across the professional departments. It progresses from AI fundamentals to advanced prompting, business applications, workflow automation, AI agents and organisational implementation, and every module ends with a practical done in the tools themselves.</p>
+        <h2>Course objectives</h2>
+<ul class="syllabus-list">
+          <li>understand AI and generative AI.</li>
+          <li>understand different AI models and tools.</li>
+          <li>select appropriate AI tools for professional tasks.</li>
+          <li>master prompt engineering.</li>
+          <li>improve workplace productivity.</li>
+          <li>draft professional emails and business documents.</li>
+          <li>create reports and presentations.</li>
+          <li>use AI with Microsoft Office.</li>
+          <li>analyse business data.</li>
+          <li>apply AI in HR, finance, marketing, sales and operations.</li>
+          <li>conduct business research.</li>
+          <li>improve project management.</li>
+          <li>automate repetitive workflows.</li>
+          <li>understand AI agents and advanced AI systems.</li>
+          <li>apply responsible AI practices.</li>
+          <li>develop an AI implementation strategy.</li>
+        </ul>
+        <h2>A note on the tools named in this course</h2>
+        <p>The tools are named by name only, with no addresses, because the name is enough to find them: ChatGPT, Google Gemini, Claude, Microsoft Copilot, Perplexity and NotebookLM. They are examples and not endorsements, their free limits, paid plans and terms change, and each must be checked before an organisation adopts it. Nothing in this course needs a paid subscription, and every practical can be done on a free account.</p>
+        <h2>The time this course takes</h2>
+        <p>The rule is three modules a week, twelve a month, and the duration comes from the module count and nothing else: eighteen modules is one and a half months, six weeks. The course is also described as sixteen weeks.</p>
+        <h2>What you will be able to do</h2>
+<ul class="syllabus-list">
+          <li>Use AI confidently in their professional responsibilities.</li>
+          <li>Improve communication and documentation.</li>
+          <li>Work more effectively with Microsoft Office.</li>
+          <li>Analyse business information.</li>
+          <li>Apply AI across business functions.</li>
+          <li>Identify automation opportunities.</li>
+          <li>Build practical AI-assisted workflows.</li>
+          <li>Understand AI agents and knowledge assistants.</li>
+          <li>Apply data privacy and responsible AI principles.</li>
+          <li>Develop an AI-enabled professional career.</li>
+        </ul>
+        <h2>Prerequisites</h2>
+<ul class="syllabus-list">
+          <li>You can use a computer, a browser and Microsoft Office, or you have passed Basic Computer.</li>
+          <li>You can type, and read a document, a spreadsheet and a web page with a screen reader.</li>
+          <li>You have a free account on one of the AI tools named in the course.</li>
+          <li>You can start NVDA or JAWS, or you use another screen reader and will say so at enrolment.</li>
+          <li>Basic computer knowledge is expected. No programming experience is required.</li>
+        </ul>
+        <h2>How the course is taught</h2>
+<ul class="syllabus-list">
+          <li>Every class is demonstrated live with the screen reader speaking, and the student follows along on their own machine.</li>
+          <li>Every task is taught from the keyboard, with the keys named aloud in order. Nothing depends on a mouse, on colour, or on seeing the screen.</li>
+          <li>NVDA is the default screen reader. Where JAWS needs a different key or a different setting, both routes are given.</li>
+          <li>Every module carries a practice task in the tool. The modules in a week give that week’s practice, and the week’s single piece of assessed work is set out separately below them.</li>
+          <li>Every week carries one piece of assessed work. It is marked within three days with spoken feedback that names one thing to keep and one thing to change.</li>
+          <li>A failed project may be resubmitted once, within a week, and the resubmission is marked rather than the first attempt.</li>
+          <li>The student receives every handout as a tagged PDF or a Word file with real headings, so it can be navigated by heading with a screen reader.</li>
+        </ul>
+        <h2>Course outline</h2>
+        <p>The course runs for 6 weeks and 30 one-hour classes, and the 19 modules run three modules a week, so the outline below shows the week each module starts. Classes run Monday to Friday, and Saturday and Sunday are for the week’s assignment. Module 1 is the introduction and starts from zero; the last module is integration, where no new technique is taught and the hardest task is done end to end.</p>
+        <h3>Week 1</h3>
+        <h4>Module 1: Introduction to artificial intelligence in business</h4>
+<ul class="syllabus-list">
+          <li>what AI is</li>
+          <li>history and development</li>
+          <li>AI versus traditional software</li>
+          <li>AI versus human intelligence</li>
+          <li>types of AI</li>
+          <li>machine learning fundamentals</li>
+          <li>deep learning fundamentals</li>
+          <li>neural networks</li>
+          <li>generative AI</li>
+          <li>large language models</li>
+          <li>how AI chatbots work</li>
+          <li>tokens and context windows</li>
+          <li>AI in modern organisations</li>
+          <li>AI in different industries</li>
+          <li>benefits of AI adoption</li>
+          <li>limitations and risks</li>
+        </ul>
+        <h4>Practice in the tool:</h4>
+        <p>identify twenty workplace tasks where AI could help</p>
+        <h4>Module 2: Understanding AI models and tools</h4>
+<ul class="syllabus-list">
+          <li>the assistants, by name: ChatGPT</li>
+          <li>Google Gemini</li>
+          <li>Claude</li>
+          <li>Microsoft Copilot</li>
+          <li>Perplexity</li>
+          <li>NotebookLM</li>
+          <li>text-generation models</li>
+          <li>reasoning models</li>
+          <li>multimodal models</li>
+          <li>image models</li>
+          <li>audio models</li>
+          <li>video models</li>
+          <li>coding models</li>
+          <li>comparing models</li>
+          <li>selecting a model for business requirements</li>
+          <li>free and paid subscriptions</li>
+          <li>enterprise AI</li>
+          <li>evaluating tools for adoption</li>
+        </ul>
+        <h4>Practice in the tool:</h4>
+        <p>compare three AI assistants on the same business task and say which</p>
+        <p>one an organisation should adopt, and why</p>
+        <h4>Module 3: Professional prompt engineering</h4>
+<ul class="syllabus-list">
+          <li>introduction</li>
+          <li>structured instructions</li>
+          <li>context-based prompting</li>
+          <li>role-based prompting</li>
+          <li>zero-shot</li>
+          <li>few-shot</li>
+          <li>multi-step prompting</li>
+          <li>structured prompting</li>
+          <li>chain-of-thought and reasoning-oriented prompting</li>
+          <li>iterative prompting</li>
+          <li>constraint-based prompting</li>
+          <li>output-format prompting</li>
+          <li>research prompting</li>
+          <li>analytical prompting</li>
+          <li>creative prompting</li>
+          <li>decision-support prompting</li>
+          <li>prompt chaining</li>
+          <li>templates</li>
+          <li>reusable workplace prompts</li>
+          <li>testing and optimisation</li>
+          <li>department-specific libraries</li>
+          <li>evaluating prompt quality</li>
+        </ul>
+        <h4>Practice in the tool:</h4>
+        <p>build a prompt library of fifty reusable prompts for your own department</p>
+        <h4>This week’s assessed work: Module assessments, modules 1 to 4.</h4>
+        <p>Identify twenty</p>
+        <p>workplace tasks where AI could help, compare three AI assistants on the same business task, and build a prompt library of fifty reusable prompts for your own department. Deliverable: The completed work and the note. Marked on: It is complete; it works with a screen reader; the note is honest.</p>
+        <h3>Week 2</h3>
+        <h4>Module 4: AI for professional communication</h4>
+<ul class="syllabus-list">
+          <li>writing professional emails</li>
+          <li>drafting business correspondence</li>
+          <li>preparing formal letters</li>
+          <li>writing internal announcements</li>
+          <li>preparing meeting invitations</li>
+          <li>creating follow-up messages</li>
+          <li>preparing client communication</li>
+          <li>writing customer responses</li>
+          <li>improving grammar and sentence structure</li>
+          <li>adjusting communication tone</li>
+          <li>preparing executive summaries</li>
+          <li>writing business proposals</li>
+          <li>preparing professional reports</li>
+          <li>creating standard operating procedures</li>
+          <li>preparing policy documents</li>
+          <li>creating communication templates</li>
+          <li>summarising long email threads</li>
+          <li>improving professional writing</li>
+        </ul>
+        <h4>Practice in the tool:</h4>
+        <p>produce a complete set of professional email templates for different</p>
+        <p>workplace situations</p>
+        <h4>Module 5: AI for Microsoft Office and Google Workspace</h4>
+        <h4>Word</h4>
+<ul class="syllabus-list">
+          <li>creating professional documents</li>
+          <li>drafting reports using AI</li>
+          <li>preparing business letters</li>
+          <li>creating policies and procedures</li>
+          <li>formatting and editing documents</li>
+          <li>summarising lengthy documents</li>
+          <li>reviewing grammar and language</li>
+          <li>creating structured documentation</li>
+        </ul>
+        <h4>Excel</h4>
+<ul class="syllabus-list">
+          <li>understanding AI-assisted Excel</li>
+          <li>generating formulas through prompts</li>
+          <li>explaining Excel functions</li>
+          <li>VLOOKUP and XLOOKUP</li>
+          <li>IF, SUMIF and COUNTIF</li>
+          <li>data cleaning</li>
+          <li>data validation</li>
+          <li>spreadsheet error detection</li>
+          <li>data analysis</li>
+          <li>PivotTable explanations</li>
+          <li>chart recommendations</li>
+          <li>dashboard planning</li>
+          <li>financial calculations</li>
+          <li>business forecasting fundamentals</li>
+        </ul>
+        <h4>PowerPoint</h4>
+<ul class="syllabus-list">
+          <li>creating business presentations</li>
+          <li>preparing presentation outlines</li>
+          <li>generating slide content</li>
+          <li>designing professional presentations</li>
+          <li>creating executive presentations</li>
+          <li>preparing speaker notes</li>
+          <li>summarising business reports into slides</li>
+        </ul>
+        <h4>Outlook</h4>
+<ul class="syllabus-list">
+          <li>drafting emails</li>
+          <li>summarising email conversations</li>
+          <li>preparing professional replies</li>
+          <li>managing email communication</li>
+          <li>creating meeting agendas</li>
+          <li>preparing follow-up communication</li>
+          <li>managing professional correspondence</li>
+        </ul>
+        <h4>Google Workspace</h4>
+<ul class="syllabus-list">
+          <li>AI-assisted Google Docs</li>
+          <li>AI-assisted Google Sheets</li>
+          <li>AI-assisted Google Slides</li>
+          <li>AI-assisted Gmail</li>
+          <li>AI-assisted Google Meet workflows</li>
+          <li>document collaboration</li>
+          <li>business productivity applications</li>
+        </ul>
+        <h4>Practice in the tool:</h4>
+        <p>prepare a business report in Word, analyse the data in Excel and present</p>
+        <p>the findings in PowerPoint</p>
+        <h4>Module 6: AI for human resource management</h4>
+<ul class="syllabus-list">
+          <li>introduction to AI in HR</li>
+          <li>AI in recruitment</li>
+          <li>preparing job descriptions</li>
+          <li>creating recruitment advertisements</li>
+          <li>resume summarisation</li>
+          <li>interview question generation</li>
+          <li>interview evaluation frameworks</li>
+          <li>candidate communication</li>
+          <li>employee onboarding</li>
+          <li>employee training programmes</li>
+          <li>learning and development</li>
+          <li>employee engagement surveys</li>
+          <li>HR policy documentation</li>
+          <li>performance management support</li>
+          <li>workforce planning</li>
+          <li>HR analytics</li>
+          <li>employee feedback analysis</li>
+          <li>diversity and inclusion considerations</li>
+          <li>bias in AI-based recruitment</li>
+          <li>responsible AI use in HR decisions</li>
+        </ul>
+        <h4>Practice in the tool:</h4>
+        <p>design an AI-assisted recruitment and onboarding workflow, with human</p>
+        <p>review remaining central to every hiring decision</p>
+        <h4>This week’s assessed work: Module assessments, modules 5 to 7.</h4>
+        <p>The Microsoft Office</p>
+        <p>practical (a Word report, an Excel analysis and a PowerPoint presentation), the AI-assisted recruitment and onboarding workflow, and the monthly financial report with its verification log. Deliverable: The completed work and the note. Marked on: It is complete; it works with a screen reader; the note is honest.</p>
+        <h3>Week 3</h3>
+        <h4>Module 7: AI for finance and accounting professionals</h4>
+<ul class="syllabus-list">
+          <li>introduction to AI in finance</li>
+          <li>AI in accounting workflows</li>
+          <li>financial report summarisation</li>
+          <li>understanding financial statements</li>
+          <li>profit and loss statement analysis</li>
+          <li>balance sheet analysis</li>
+          <li>cash flow analysis</li>
+          <li>budget preparation</li>
+          <li>expense categorisation</li>
+          <li>financial forecasting fundamentals</li>
+          <li>variance analysis</li>
+          <li>financial dashboard planning</li>
+          <li>invoice data extraction</li>
+          <li>financial documentation</li>
+          <li>financial research</li>
+          <li>risk identification</li>
+          <li>fraud detection concepts</li>
+          <li>financial data privacy</li>
+          <li>limitations of AI-generated financial analysis</li>
+          <li>human verification and professional accountability</li>
+        </ul>
+        <h4>Practice in the tool:</h4>
+        <p>produce a monthly expense analysis and business financial report from</p>
+        <p>sample data, with every figure verified</p>
+        <h4>Module 8: AI for marketing and brand management</h4>
+<ul class="syllabus-list">
+          <li>introduction to AI in marketing</li>
+          <li>market research</li>
+          <li>customer segmentation</li>
+          <li>customer persona development</li>
+          <li>competitor research</li>
+          <li>marketing strategy development</li>
+          <li>content marketing</li>
+          <li>social media content creation</li>
+          <li>blog writing</li>
+          <li>SEO content planning</li>
+          <li>keyword research assistance</li>
+          <li>advertisement copywriting</li>
+          <li>email marketing</li>
+          <li>campaign planning</li>
+          <li>brand positioning</li>
+          <li>product descriptions</li>
+          <li>customer feedback analysis</li>
+          <li>marketing performance reporting</li>
+          <li>AI-generated marketing graphics</li>
+          <li>responsible marketing practices</li>
+        </ul>
+        <h4>Practice in the tool:</h4>
+        <p>build a complete thirty-day marketing campaign for a sample business</p>
+        <h4>Module 9: AI for sales and customer relationship management</h4>
+<ul class="syllabus-list">
+          <li>introduction to AI in sales</li>
+          <li>lead research</li>
+          <li>customer profiling</li>
+          <li>sales pitch preparation</li>
+          <li>proposal writing</li>
+          <li>sales email generation</li>
+          <li>customer objection handling</li>
+          <li>sales conversation preparation</li>
+          <li>customer support assistance</li>
+          <li>FAQ generation</li>
+          <li>CRM documentation</li>
+          <li>customer feedback analysis</li>
+          <li>sales performance reporting</li>
+          <li>customer retention strategies</li>
+          <li>sales forecasting fundamentals</li>
+          <li>personalised customer communication</li>
+        </ul>
+        <h4>Practice in the tool:</h4>
+        <p>build an AI-assisted sales process from lead identification to follow-up</p>
+        <h4>This week’s assessed work: Module assessments, modules 8 to 10.</h4>
+        <p>The thirty-day</p>
+        <p>marketing campaign, the AI-assisted sales process from lead to follow-up, and the management dashboard with its recommendations. Deliverable: The completed work and the note. Marked on: It is complete; it works with a screen reader; the note is honest.</p>
+        <h3>Week 4</h3>
+        <h4>Module 10: AI for business analytics and decision-making</h4>
+<ul class="syllabus-list">
+          <li>introduction to business analytics</li>
+          <li>understanding business data</li>
+          <li>data collection and preparation</li>
+          <li>data cleaning</li>
+          <li>descriptive analytics</li>
+          <li>diagnostic analytics</li>
+          <li>predictive analytics</li>
+          <li>prescriptive analytics</li>
+          <li>AI-assisted data interpretation</li>
+          <li>identifying business trends</li>
+          <li>understanding key performance indicators</li>
+          <li>analysing business performance</li>
+          <li>data visualisation</li>
+          <li>dashboard development</li>
+          <li>introduction to Power BI</li>
+          <li>business intelligence</li>
+          <li>scenario analysis</li>
+          <li>decision-making with AI</li>
+          <li>validating analytical conclusions</li>
+          <li>communicating business insights</li>
+        </ul>
+        <h4>Practice in the tool:</h4>
+        <p>analyse sample sales data and prepare a management dashboard with</p>
+        <p>recommendations</p>
+        <h4>Module 11: AI for project management and operations</h4>
+<ul class="syllabus-list">
+          <li>introduction to AI in project management</li>
+          <li>project planning</li>
+          <li>defining project objectives</li>
+          <li>creating project timelines</li>
+          <li>task allocation</li>
+          <li>project documentation</li>
+          <li>risk identification</li>
+          <li>risk assessment</li>
+          <li>resource planning</li>
+          <li>project status reports</li>
+          <li>meeting preparation</li>
+          <li>meeting summarisation</li>
+          <li>action-item tracking</li>
+          <li>standard operating procedures</li>
+          <li>process documentation</li>
+          <li>workflow improvement</li>
+          <li>operations management</li>
+          <li>quality management</li>
+          <li>productivity measurement</li>
+          <li>project performance analysis</li>
+        </ul>
+        <h4>Practice in the tool:</h4>
+        <p>produce a complete AI-assisted project plan with timeline, risks,</p>
+        <p>responsibilities and progress reporting</p>
+        <h4>Module 12: AI for entrepreneurs and small business owners</h4>
+<ul class="syllabus-list">
+          <li>introduction to AI entrepreneurship</li>
+          <li>identifying business opportunities</li>
+          <li>business idea generation</li>
+          <li>market research</li>
+          <li>competitor analysis</li>
+          <li>business model development</li>
+          <li>preparing business plans</li>
+          <li>creating value propositions</li>
+          <li>customer research</li>
+          <li>pricing strategy research</li>
+          <li>business financial planning</li>
+          <li>marketing strategy</li>
+          <li>sales planning</li>
+          <li>customer support systems</li>
+          <li>business process documentation</li>
+          <li>productivity improvement</li>
+          <li>AI-assisted business operations</li>
+          <li>building a digital business</li>
+          <li>AI-related business opportunities</li>
+          <li>developing an AI-powered business strategy</li>
+        </ul>
+        <h4>Practice in the tool:</h4>
+        <p>write a business plan for a new startup using AI assistance</p>
+        <h4>Module 13: AI image, audio and video generation for professionals</h4>
+<ul class="syllabus-list">
+          <li>understanding multimodal AI</li>
+          <li>text-to-image generation</li>
+          <li>professional image prompting</li>
+          <li>creating business graphics</li>
+          <li>creating advertisements</li>
+          <li>creating social media creatives</li>
+          <li>generating presentation visuals</li>
+          <li>AI-assisted video production</li>
+          <li>creating video scripts</li>
+          <li>generating subtitles</li>
+          <li>speech-to-text tools</li>
+          <li>text-to-speech tools</li>
+          <li>audio transcription</li>
+          <li>meeting transcription</li>
+          <li>voice generation fundamentals</li>
+          <li>deepfake identification</li>
+          <li>copyright and consent considerations</li>
+        </ul>
+        <h4>Practice in the tool:</h4>
+        <p>produce a promotional package of poster, video script and presentation</p>
+        <h4>This week’s assessed work: Module assessments, modules 11 to 13.</h4>
+        <p>The AI-assisted</p>
+        <p>project plan with timeline, risks and responsibilities, the business plan for a new startup, and the promotional package of poster, video script and presentation. Deliverable: The completed work and the note. Marked on: It is complete; it works with a screen reader; the note is honest.</p>
+        <h3>Week 5</h3>
+        <h4>Module 14: AI automation and workflow optimisation</h4>
+<ul class="syllabus-list">
+          <li>introduction to workflow automation</li>
+          <li>manual versus automated workflows</li>
+          <li>identifying repetitive tasks</li>
+          <li>understanding automation triggers</li>
+          <li>understanding actions and conditions</li>
+          <li>introduction to no-code automation</li>
+          <li>introduction to workflow tools</li>
+          <li>automating document workflows</li>
+          <li>email workflow automation</li>
+          <li>spreadsheet workflow automation</li>
+          <li>form and data collection automation</li>
+          <li>customer communication automation</li>
+          <li>connecting applications</li>
+          <li>workflow testing</li>
+          <li>error handling</li>
+          <li>human approval systems</li>
+          <li>automation security</li>
+          <li>measuring productivity gains</li>
+        </ul>
+        <h4>Practice in the tool:</h4>
+        <p>design a workflow that collects form responses, organises the information</p>
+        <p>and prepares a draft report for human review</p>
+        <h4>Module 15: Advanced AI agents and business assistants</h4>
+<ul class="syllabus-list">
+          <li>what are AI agents</li>
+          <li>AI assistants versus AI agents</li>
+          <li>agent architecture fundamentals</li>
+          <li>understanding goals and instructions</li>
+          <li>tool-using AI systems</li>
+          <li>multi-step task execution</li>
+          <li>agent memory concepts</li>
+          <li>knowledge bases</li>
+          <li>introduction to Retrieval-Augmented Generation</li>
+          <li>connecting AI to business information</li>
+          <li>creating a company knowledge assistant</li>
+          <li>creating an HR assistant</li>
+          <li>creating a customer support assistant</li>
+          <li>creating a research assistant</li>
+          <li>multi-agent systems</li>
+          <li>human approval and supervision</li>
+          <li>agent testing</li>
+          <li>security and access control</li>
+          <li>limitations of autonomous systems</li>
+          <li>responsible deployment</li>
+        </ul>
+        <h4>Practice in the tool:</h4>
+        <p>design a supervised AI assistant for one business department, with its</p>
+        <p>approval step and its limits written down</p>
+        <h4>Module 16: AI for leadership and management</h4>
+<ul class="syllabus-list">
+          <li>AI and organisational transformation</li>
+          <li>AI adoption in organisations</li>
+          <li>AI strategy development</li>
+          <li>AI readiness assessment</li>
+          <li>identifying organisational use cases</li>
+          <li>productivity and performance measurement</li>
+          <li>change management</li>
+          <li>employee AI training</li>
+          <li>human-AI collaboration</li>
+          <li>AI governance</li>
+          <li>responsible AI policies</li>
+          <li>data governance</li>
+          <li>risk management</li>
+          <li>AI implementation planning</li>
+          <li>managing resistance to AI adoption</li>
+          <li>building an AI-enabled workplace</li>
+          <li>measuring return on investment</li>
+          <li>future of work and professional skills</li>
+        </ul>
+        <h4>Practice in the tool:</h4>
+        <p>write an AI adoption strategy for a sample organisation</p>
+        <h4>This week’s assessed work: Module assessments, modules 14 to 18.</h4>
+        <p>The automated</p>
+        <p>workflow with its human review point, the supervised department assistant, the AI adoption strategy for a sample organisation, the risk-management checklist, and the AI skills portfolio with the ninety-day plan. Deliverable: The completed work and the note. Marked on: It is complete; it works with a screen reader; the note is honest.</p>
+        <h3>Week 6</h3>
+        <h4>Module 17: AI ethics, data privacy and cybersecurity</h4>
+<ul class="syllabus-list">
+          <li>responsible AI</li>
+          <li>understanding AI hallucinations</li>
+          <li>fact-checking AI-generated content</li>
+          <li>data privacy</li>
+          <li>confidential business information</li>
+          <li>personally identifiable information</li>
+          <li>cybersecurity risks</li>
+          <li>prompt injection awareness</li>
+          <li>bias and fairness</li>
+          <li>copyright and intellectual property</li>
+          <li>AI-generated misinformation</li>
+          <li>deepfake risks</li>
+          <li>transparency and disclosure</li>
+          <li>human oversight</li>
+          <li>company AI usage policies</li>
+          <li>safe AI adoption practices</li>
+        </ul>
+        <h4>Practice in the tool:</h4>
+        <p>evaluate a workplace AI scenario and prepare a risk-management</p>
+        <p>checklist</p>
+        <h4>Module 18: AI for career development and professional growth</h4>
+<ul class="syllabus-list">
+          <li>AI and changing job roles</li>
+          <li>identifying future workplace skills</li>
+          <li>AI-assisted resume preparation</li>
+          <li>LinkedIn profile improvement</li>
+          <li>cover letter creation</li>
+          <li>interview preparation</li>
+          <li>professional communication</li>
+          <li>career research</li>
+          <li>skill gap analysis</li>
+          <li>personal learning plans</li>
+          <li>AI-assisted networking</li>
+          <li>freelancing opportunities</li>
+          <li>consulting opportunities</li>
+          <li>AI-related career pathways</li>
+          <li>building a professional AI portfolio</li>
+          <li>continuous learning</li>
+        </ul>
+        <h4>Practice in the tool:</h4>
+        <p>build a professional AI skills portfolio and a personalised ninety-day career</p>
+        <p>development plan</p>
+        <h4>Module 19: Integration: the capstone defended</h4>
+<ul class="syllabus-list">
+          <li>no new technique</li>
+          <li>the capstone is presented and defended</li>
+          <li>the workflow, the prompts and the checking are explained</li>
+          <li>the work is shown in the tools with a screen reader running</li>
+          <li>what the model got wrong and who approved the output are stated</li>
+        </ul>
+        <h4>Practice in the tool:</h4>
+        <p>present the capstone, defend three decisions, and show it working with a</p>
+        <p>screen reader</p>
+        <h4>This week’s assessed work: P10, the final capstone, presented and defended.</h4>
+        <p>The brief,</p>
+        <p>the deliverable and the marking criteria are set out in full under The ten projects.</p>
+        <h2>The ten projects</h2>
+        <p>The ten capstone projects are the qualification. Each one is a complete piece of workplace work, produced in the tools named in the course, and the participant completes at least one, choosing the one that matches their department or specialisation track. All ten are offered, the one completed is presented and defended, and it is what an employer is shown.</p>
+        <h3>P1: AI-powered HR recruitment assistant</h3>
+        <p>Set in week 1. Due by the end of the course. An HR recruitment assistant: the job description, the recruitment advertisement, the screening and resume summary, the interview questions, the evaluation framework and the candidate communication, with the point at every stage where a person decides and signs.</p>
+<ul class="syllabus-list">
+          <li>Deliverable: The assistant as a prompt set, the templates, and a one-page note on where human review sits and why.</li>
+          <li>Marked on: Bias is addressed; every consequential hiring decision stays with a person; the templates work with a screen reader.</li>
+          <li>Time: 25 hours.</li>
+        </ul>
+        <h3>P2: AI-assisted financial reporting system</h3>
+        <p>Set in week 2. Due by the end of the course. A financial reporting system from sample data: the profit and loss, the balance sheet and cash flow summaries, the budget and variance view, the dashboard plan, and the verification log for every figure.</p>
+<ul class="syllabus-list">
+          <li>Deliverable: The reporting pack, the dashboard plan, and the verification log.</li>
+          <li>Marked on: Every figure is traced to the source data; the limits of the AI analysis are stated; accountability is named.</li>
+          <li>Time: 25 hours.</li>
+        </ul>
+        <h3>P3: AI-powered marketing campaign</h3>
+        <p>Set in week 2. Due by the end of the course. A complete marketing campaign for a sample business: the market and competitor research, the customer segments, the strategy, the content calendar, the advertisement copy and how the result would be measured.</p>
+<ul class="syllabus-list">
+          <li>Deliverable: The campaign plan, the content, and the measurement.</li>
+          <li>Marked on: The campaign is complete and joined up; claims are checked; the measurement is defined.</li>
+          <li>Time: 25 hours.</li>
+        </ul>
+        <h3>P4: Business intelligence dashboard</h3>
+        <p>Set in week 3. Due by the end of the course. A business intelligence dashboard built from sample business data: the cleaned data, the key performance indicators, the visualisation, the Power BI plan, and the recommendations with their evidence.</p>
+<ul class="syllabus-list">
+          <li>Deliverable: The analysis, the dashboard, and the recommendations.</li>
+          <li>Marked on: The indicators are defined; conclusions follow from the data; the dashboard is described so a screen reader user can read it.</li>
+          <li>Time: 25 hours.</li>
+        </ul>
+        <h3>P5: AI-based customer support assistant</h3>
+        <p>Set in week 3. Due by the end of the course. A customer support assistant: the FAQ set, the reply templates, the escalation rules, the tone guidance and the record of what it refused or could not answer.</p>
+<ul class="syllabus-list">
+          <li>Deliverable: The assistant, the templates, and the test log.</li>
+          <li>Marked on: Escalation works; the limits are written down; the test log includes failures.</li>
+          <li>Time: 25 hours.</li>
+        </ul>
+        <h3>P6: Automated business reporting workflow</h3>
+        <p>Set in week 4. Due by the end of the course. A workflow that collects form responses, organises the information and prepares a draft report for human review, with the triggers, the actions, the error handling and the approval point named.</p>
+<ul class="syllabus-list">
+          <li>Deliverable: The workflow design, the prompts or automation used, and one run end to end.</li>
+          <li>Marked on: It runs end to end; the approval point is explicit; the output is checked.</li>
+          <li>Time: 20 hours.</li>
+        </ul>
+        <h3>P7: AI-powered project management assistant</h3>
+        <p>Set in week 4. Due by the end of the course. A project management assistant: the plan, the timeline, the task allocation, the risk register, the status report and the meeting summary, produced for a real project you can describe.</p>
+<ul class="syllabus-list">
+          <li>Deliverable: The assistant, the project pack, and one status report produced with it.</li>
+          <li>Marked on: The plan is complete; the risks are real; the status report could go to a manager.</li>
+          <li>Time: 20 hours.</li>
+        </ul>
+        <h3>P8: AI-powered small business plan</h3>
+        <p>Set in week 5. Due by the end of the course. A business plan for a small business, produced with AI assistance: the opportunity, the customer, the pricing, the costs, the marketing and sales plan, the first ninety days, and what was checked against reality.</p>
+<ul class="syllabus-list">
+          <li>Deliverable: The plan and the launch pack.</li>
+          <li>Marked on: The numbers are checked; the assumptions are stated; the plan is one a person could act on.</li>
+          <li>Time: 25 hours.</li>
+        </ul>
+        <h3>P9: Company knowledge assistant</h3>
+        <p>Set in week 5. Due by the end of the course. A company knowledge assistant: its knowledge base, its instructions, its approval step, its access control, its limits, and the record of what it refused to answer.</p>
+<ul class="syllabus-list">
+          <li>Deliverable: The design, the instructions, the knowledge base and a test log.</li>
+          <li>Marked on: Access control and approval work; the limits are written down; the test log includes failures.</li>
+          <li>Time: 25 hours.</li>
+        </ul>
+        <h3>P10: Organisational AI adoption strategy</h3>
+        <p>Set in week 5. Due by the end of the course. An adoption strategy for a sample organisation: the case, the use cases, the tools, the policy and governance, the training, the risks, the change plan and the return measured honestly, presented and defended.</p>
+<ul class="syllabus-list">
+          <li>Deliverable: The strategy document, the one-page summary for a leadership team, and the presentation.</li>
+          <li>Marked on: Governance and change management are covered; the return is measured, not asserted; the defence is convincing.</li>
+          <li>Time: 30 hours.</li>
+        </ul>
+        <h2>Assessment and certificate</h2>
+        <p>Weights:</p>
+<ul class="syllabus-list">
+          <li>Module assessments: 15 percent.</li>
+          <li>Prompt engineering practical: 15 percent.</li>
+          <li>Microsoft Office practical: 15 percent.</li>
+          <li>Department-specific assignment: 20 percent.</li>
+          <li>Workflow automation project: 15 percent.</li>
+          <li>Final capstone project: 20 percent.</li>
+          <li>Total: 100 percent.</li>
+        </ul>
+        <p>The pass rule:</p>
+<ul class="syllabus-list">
+          <li>40 percent or more overall, and</li>
+          <li>at least 40 percent on the final capstone project, and</li>
+          <li>one specialisation project and the final capstone submitted and presented.</li>
+        </ul>
+        <p>Grades: Pass 40 to 54. Merit 55 to 69. Distinction 70 and above. The score is printed on the certificate, not only the grade. Feedback is spoken and comes within three days of each piece of work. The final practical is one capstone project, presented and defended with the examiner hearing the screen reader output, with the work it produced shown live. The certificate states the course name and level, the length and total hours, the date of completion, the overall score and grade, the assessment method in one line, the capstone completed and the six assessment parts, a certificate ID, and the address accessibleknowledgehub@gmail.com for an employer to verify it.</p>
+        <h2>Accessibility</h2>
+<ul class="syllabus-list">
+          <li>The screen reader is on from the first minute of the first class. No lesson begins with “look at the screen”.</li>
+          <li>NVDA is the default; the JAWS route is given wherever the keys or the announcements differ.</li>
+          <li>Every task is keyboard only, taught as keys named aloud in order.</li>
+          <li>The student is taught to hear the context: the document or spreadsheet you are in, the box you type in, the answer as it arrives, and the control that has focus</li>
+          <li>Every handout is a tagged PDF or a Word file with real headings. Every chart, image or diagram that carries meaning has alt text, and the course teaches the student to write it.</li>
+          <li>Versions are pinned: Windows 11, a browser for the AI tools named in the course, Microsoft Word, Excel, PowerPoint and Outlook, and a Google account for Google Workspace, NVDA 2024 or later, and JAWS 2024 or later.</li>
+          <li>Extra time of 25 percent is given in every assessment by default, and more on request.</li>
+          <li>The final practical is done in the tool itself, with the examiner hearing the screen reader output. No task needs a mouse, colour, drag and drop, or an image-only question.</li>
+          <li>Class recordings and a written summary of each class are provided.</li>
+        </ul>
+        <p>Accessible Study Hub exists to teach this subject to visually impaired people, low vision people and people with disabilities. Every class in this course is built so that a visually impaired or low vision student can follow it from the first minute without asking for an exception: the screen reader is on, the keyboard does the work, and the material is written to be heard.</p>
+        <h2>What comes next</h2>
+        <p>AI Advanced takes the technical side further into agents, APIs and application building, and Prompt Engineering goes deeper on the craft alone. The Microsoft Office courses cover each application in full.</p>
+        <h2>Disclaimer</h2>
+        <p>This course is for education. It is not advice, and nothing in it is a recommendation to act in any particular way. Every decision a student takes with what they learn here is their own. AI systems produce answers that sound confident and can be wrong. Every fact, figure, quotation, citation and calculation a model returns in this course must be checked before it is used, sent to a colleague or client, or acted on, and no output is treated as verified because a model produced it. No personal, client or confidential company information is to be put into a public AI tool. The privacy terms of each tool change and must be read, and any use at work must follow that organisation’s AI usage policy. AI must not independently make consequential employment, financial, legal or medical decisions.</p>
+        <h2>The six specialisation tracks</h2>
+        <p>The course carries six specialisation tracks. A participant takes the core modules and then works the track that matches their department, using that track’s subject list and its capstone.</p>
+<ul class="syllabus-list">
+          <li>Track A, AI for HR Professionals: modules 6, 10 and 17, with the HR capstone.</li>
+          <li>Track B, AI for Finance Professionals: modules 7, 10 and 17, with the finance capstone.</li>
+          <li>Track C, AI for Marketing Professionals: modules 8, 9 and 13, with the marketing capstone.</li>
+          <li>Track D, AI for Business Analysts: modules 10, 11 and 14, with the analytics capstone.</li>
+          <li>Track E, AI for Entrepreneurs: modules 12, 8 and 9, with the business-plan capstone.</li>
+          <li>Track F, AI for Managers and Team Leaders: modules 16, 11 and 15, with the adoption capstone.</li>
+        </ul>
+        <h2>Course completion requirements</h2>
+<ul class="syllabus-list">
+          <li>Complete the core modules.</li>
+          <li>Participate in the practical sessions.</li>
+          <li>Submit the assignments.</li>
+          <li>Complete one specialisation project.</li>
+          <li>Submit the final capstone.</li>
+          <li>Achieve the institute’s prescribed passing score.</li>
+        </ul>
+        <h2>A final message for every working professional</h2>
+        <p>AI is not limited to software developers or technology companies. Every department, every function and every level of an organisation now meets it, and the professional who can use it deliberately is worth more than the one who avoids it. The purpose of this course is to help professionals understand AI, practise with real workplace scenarios and apply it responsibly, with a person still accountable for every decision that matters. Learn the tool. Keep the judgement. Take the work further.</p>
+        <h2>Contact and credits</h2>
+        <p>Accessible Study Hub, Hyderabad, India Email: accessibleknowledgehub@gmail.com Prepared by Vishal Jain.</p>
+      </div>
+      <p><a href="courses.html">Back to all courses</a></p>  </div>
+</main>
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div>
+        <p class="footer-title">Accessible Study Hub</p>
+        <p><span data-hi="बाड़मेर, राजस्थान, भारत। ईमेल ">Barmer, Rajasthan, India. Email </span><a href="mailto:accessiblestudyhub@gmail.com">accessiblestudyhub@<wbr>gmail.com</a></p>
+      </div>
+      <div>
+        <h2 class="footer-heading" data-hi="नीति और सुगम्यता">Policies and accessibility</h2>
+        <ul role="list" class="footer-links">
+          <li><a href="accessibilitystatement.html" data-hi="एक्सेसिबिलिटी विवरण">Accessibility Statement</a></li>
+          <li><a href="privacypolicy.html" data-hi="गोपनीयता नीति">Privacy Policy</a></li>
+          <li><a href="termsandconditions.html" data-hi="नियम और शर्तें">Terms and Conditions</a></li>
+        </ul>
+        <p data-hi="यह साइट WCAG 2.2 स्तर AA को पूरा करने का लक्ष्य रखती है।">This site aims to meet WCAG 2.2 Level AA.</p>
+      </div>
+    </div>
+  </div>
+</footer>
+<script src="site.js"></script>
+<script type="module" src="site-auth.js"></script>
+
+</body>
+</html>

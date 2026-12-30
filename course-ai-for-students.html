@@ -1,0 +1,723 @@
+<!DOCTYPE html>
+<html lang="en-IN" data-lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>AI for Students: course syllabus - Accessible Study Hub</title>
+<meta name="description" content="Course syllabus for AI for Students: modules, weeks, projects and fees.">
+<link rel="stylesheet" href="styles.css">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+</head>
+<body>
+<a class="skip-link" href="#main">Skip to main content</a>
+<header class="site-header">
+  <div class="wrap">
+    <div class="header-top">
+    <p class="site-name"><a href="index.html">Accessible Study Hub</a></p>
+    <div class="account-bar">
+      <p id="account-bar-status" class="account-status-text" data-hi="साइन इन नहीं हैं।">Not signed in.</p>
+      <ul role="list" class="account-links">
+        <li><button type="button" id="account-bar-signin" class="link-button" aria-expanded="false" aria-controls="account-app" data-hi="साइन इन करें">Sign in</button></li>
+        <li><button type="button" id="account-bar-create" class="link-button" data-hi="नया खाता बनाएँ">Create an account</button></li>
+      </ul>
+      <p id="account-bar-note" class="account-note" role="status" hidden></p>
+      <noscript><p class="account-note">Signing in needs JavaScript, which is switched off in this browser. Everything else on this site works without it: the courses, the pages, and the forms, which open your email app.</p></noscript>
+    </div>
+
+    </div>
+    <nav aria-label="Main" data-aria-hi="मुख्य मेन्यू">
+      <button type="button" id="menu-toggle" class="menu-toggle" aria-expanded="true" aria-controls="main-menu" data-hi="मेन्यू">Menu</button>
+      <div id="main-menu" class="menu-panel">
+          <ul class="nav-list" role="list">
+        <li><a href="index.html" data-hi="होम">Home</a></li>
+        <li><a href="aboutus.html" data-hi="हमारे बारे में">About us</a></li>
+        <li><a href="courses.html" aria-current="page" data-hi="कोर्स">Courses</a></li>
+        <li><a href="registrations.html" data-hi="रजिस्ट्रेशन">Registrations</a></li>
+        <li><a href="downloadtheapp.html" data-hi="ऐप डाउनलोड करें">Download the app</a></li>
+        <li><a href="blog.html" data-hi="ब्लॉग">Blog</a></li>
+        <li><a href="contactus.html" data-hi="संपर्क करें">Contact us</a></li>
+          </ul>
+          <ul class="nav-list nav-legal" role="list">
+        <li><a href="accessibilitystatement.html" data-hi="एक्सेसिबिलिटी विवरण">Accessibility Statement</a></li>
+        <li><a href="privacypolicy.html" data-hi="गोपनीयता नीति">Privacy Policy</a></li>
+        <li><a href="termsandconditions.html" data-hi="नियम और शर्तें">Terms and Conditions</a></li>
+          </ul>
+      </div>
+    </nav>
+    <section id="account-app" class="account-panel" aria-labelledby="account-panel-title" hidden>
+      <h2 id="account-panel-title" data-hi="आपका खाता">Your account</h2>
+      <p id="account-status" role="status"></p>
+
+      <div id="account-signed-in" hidden>
+        <p><span data-hi="आप साइन इन हैं: ">You are signed in as </span><strong id="account-email"></strong><span data-hi="।">.</span></p>
+        <p data-hi="इस वेबसाइट के फ़ॉर्म आपका खाता साथ ले जाते हैं, इसलिए आपको एक ही जानकारी दो बार नहीं देनी पड़ती।">Forms on this website will carry your account with them, so you do not have to give the same details twice.</p>
+
+        <h3 data-hi="आपकी प्रोफ़ाइल">Your profile</h3>
+        <dl id="account-profile" class="account-facts"></dl>
+        <p id="account-profile-empty" role="status" hidden data-hi="इस खाते के साथ अभी कोई प्रोफ़ाइल जानकारी नहीं मिली।">We could not find any profile details saved against this account yet.</p>
+
+        <h3 data-hi="आपके कोर्स">Your courses</h3>
+        <p id="account-courses" role="status" data-hi="आपके खाते के कोर्स देखे जा रहे हैं।">Checking the courses on your account.</p>
+
+        <h3 data-hi="आपके रजिस्ट्रेशन">Your registrations</h3>
+        <p id="account-registrations" role="status" data-hi="आपके खाते के रजिस्ट्रेशन देखे जा रहे हैं।">Checking the registrations on your account.</p>
+
+        <h3 data-hi="आपके सबमिशन">Your submissions</h3>
+        <p id="account-submissions" role="status" data-hi="आपके खाते के सबमिशन देखे जा रहे हैं।">Checking the submissions on your account.</p>
+
+        <p><button type="button" id="account-signout" class="secondary" data-hi="साइन आउट करें">Sign out</button></p>
+      </div>
+
+      <div id="account-signed-out">
+        <h3 data-hi="Google से साइन इन करें">Sign in with Google</h3>
+        <p data-hi="अगर आप Accessible Study Hub ऐप में Google इस्तेमाल करते हैं, तो यहाँ उसी Google खाते से साइन इन करें। यह वही खाता है, नया नहीं।">If you already use Google with the Accessible Study Hub app, sign in here with that same Google account. It is the same account, not a new one.</p>
+        <p><button type="button" id="google-signin" class="secondary" aria-describedby="google-note" data-hi="Google से साइन इन करें">Sign in with Google</button></p>
+        <p id="google-note" role="status"></p>
+
+        <h3 data-hi="अपने ईमेल पते से साइन इन करें">Sign in with your email address</h3>
+        <p data-hi="ऐप में जो खाता आपके पास पहले से है वही इस्तेमाल करें: वही ईमेल पता और पासवर्ड यहाँ भी चलता है।">Use the account you already have in the Android app: the same email address and password work here.</p>
+        <form id="signin-form" class="account-form" novalidate>
+          <p class="error-summary" id="signin-error" role="alert" tabindex="-1" hidden></p>
+          <div class="form-field">
+            <label for="signin-email" data-hi="ईमेल पता">Email address</label>
+            <input type="email" id="signin-email" name="email" autocomplete="email" spellcheck="false" maxlength="254" required>
+          </div>
+          <div class="form-field">
+            <label for="signin-password" data-hi="पासवर्ड">Password</label>
+            <input type="password" id="signin-password" name="password" autocomplete="current-password" required>
+          </div>
+          <p><button type="submit" data-hi="साइन इन करें">Sign in</button></p>
+          <p><button type="button" class="secondary" id="reset-password" data-hi="पासवर्ड भूल गए?">Forgot your password?</button></p>
+          <p id="signin-note" role="status"></p>
+        </form>
+
+        <h3 data-hi="नया खाता बनाएँ">Create an account</h3>
+        <p data-hi="नए हैं? एक खाता बनाएँ और उसे वेबसाइट और ऐप दोनों में इस्तेमाल करें।">New here? Create one account and use it on the website and in the app.</p>
+        <form id="create-form" class="account-form" novalidate>
+          <p class="error-summary" id="create-error" role="alert" tabindex="-1" hidden></p>
+          <div class="form-field">
+            <label for="create-name" data-hi="आपका नाम">Your name</label>
+            <input type="text" id="create-name" name="name" autocomplete="name" maxlength="100" required>
+          </div>
+          <div class="form-field">
+            <label for="create-email" data-hi="ईमेल पता">Email address</label>
+            <input type="email" id="create-email" name="email" autocomplete="email" spellcheck="false" maxlength="254" required>
+          </div>
+          <div class="form-field">
+            <label for="create-password" data-hi="पासवर्ड चुनें">Choose a password</label>
+            <input type="password" id="create-password" name="password" autocomplete="new-password" aria-describedby="create-password-hint" required>
+            <span class="hint" id="create-password-hint" data-hi="कम से कम 6 अक्षर। यही पासवर्ड Android ऐप में भी चलेगा।">At least 6 characters. You will use the same password in the Android app.</span>
+          </div>
+          <p><button type="submit" data-hi="मेरा खाता बनाएँ">Create my account</button></p>
+          <p id="create-note" role="status"></p>
+        </form>
+      </div>
+    </section>
+  </div>
+</header>
+
+<main id="main" tabindex="-1">
+  <div class="wrap">
+      <div class="page-header">
+        <h1>AI for Students</h1>
+        <p class="lead">AI as a learning partner: study, research, writing, subjects, exams and career, done from the keyboard, with the checking that keeps the learning your own.</p>
+      </div>
+      <div class="syllabus">
+        <h2>About this course</h2>
+        <p>This course covers AI for Students, for school, college and university students, competitive examination aspirants and fresh graduates. It runs in the 15 modules in this order, from what AI is and the tools themselves, through prompting, study, subjects, English, research, assignments, mathematics and data, coding, image and video, examinations and careers, accessibility for visually impaired students and students with disabilities, ethics, and advanced AI in education, with a practical activity attached to every module. The five-part marks weighting, the five completion requirements, the ten capstone projects of which each student completes any two, and the important note on independent learning are all kept. No programming experience is needed, and the whole course is keyboard-first with a screen reader.</p>
+        <h2>Course at a glance</h2>
+<ul class="syllabus-list">
+          <li>Course: AI for Students</li>
+          <li>Group: AI</li>
+          <li>Provider: Accessible Study Hub</li>
+          <li>Level: Foundation</li>
+          <li>Length: 1.5 months, 6 weeks</li>
+          <li>Total hours: about 105 hours of student work, of which 30 are live class hours</li>
+          <li>Classes: five one-hour classes a week, Monday to Friday, so 5 live hours a week</li>
+          <li>Weekend: Saturday and Sunday are for the week’s assignment. There are no classes at the weekend.</li>
+          <li>Class length: one hour</li>
+          <li>Modules: 15, plus the integration module, about three a week across six weeks</li>
+          <li>Format: taught screen-reader first and keyboard only, and taken live, recorded, or one to one</li>
+          <li>Screen readers: NVDA 2024 or later on Windows 11, with the JAWS 2024 route given wherever the keys differ</li>
+          <li>Class size: 12 to 15 students</li>
+          <li>Teacher ratio: one teacher to 12 students, plus a teaching assistant above 12</li>
+          <li>Coursework: one module assessment every week, taken from the practical activity attached to that week’s module</li>
+          <li>Fee: Rs 1,500 live</li>
+          <li>Recorded: Rs 1,000</li>
+          <li>Self coaching, one to one: Rs 2,000</li>
+          <li>Status: Coming Soon</li>
+        </ul>
+        <h2>Three ways to take this course</h2>
+<ul class="syllabus-list">
+          <li>Recorded. The classes are watched at any time, to suit the student’s own schedule.</li>
+          <li>Live stream with other members. The class runs live with a group, and the timing is decided by what suits the majority of that group.</li>
+          <li>Self coaching, one to one. The student works at a time they choose, to their own schedule, with the teacher to themselves.</li>
+        </ul>
+        <p>The three fees are in Course at a glance.</p>
+        <h2>Course introduction</h2>
+        <p>AI is transforming education, research, communication, creativity and career development. Students can use it to understand difficult subjects, prepare notes, improve writing, solve problems, research, learn languages, prepare for examinations, develop presentations and explore careers. The course introduces AI from the fundamentals and gradually develops advanced practical skills. The objective is not to make students dependent on AI but to teach them to use it as a learning partner, research assistant, productivity tool and creative companion.</p>
+        <h2>Course objectives</h2>
+<ul class="syllabus-list">
+          <li>understand artificial intelligence and generative AI.</li>
+          <li>understand how AI chatbots and language models work.</li>
+          <li>use popular AI tools for educational activities.</li>
+          <li>write effective prompts.</li>
+          <li>generate notes, summaries and study materials.</li>
+          <li>use AI for mathematics, science, commerce and humanities.</li>
+          <li>improve English grammar, vocabulary and communication.</li>
+          <li>conduct academic research using AI.</li>
+          <li>create presentations and educational documents.</li>
+          <li>use AI for coding and basic programming.</li>
+          <li>generate images, audio and videos.</li>
+          <li>prepare for competitive examinations and interviews.</li>
+          <li>verify AI-generated information.</li>
+          <li>understand AI ethics, privacy and academic integrity.</li>
+          <li>build practical AI projects.</li>
+        </ul>
+        <h2>A note on the tools named in this course</h2>
+        <p>The tools are named by name only, with no addresses, because the name is enough to find them: ChatGPT, Google Gemini, Microsoft Copilot, Claude, Perplexity and NotebookLM. They are examples and not endorsements, their free limits and terms change, and each must be checked before a student relies on it. Every practical in this course can be done on a free account, and nothing here needs a paid plan.</p>
+        <h2>The time this course takes</h2>
+        <p>The rule is three modules a week, twelve a month, and the duration comes from the module count and nothing else: fifteen modules is one and a half months, six weeks. The course is also described as twelve weeks.</p>
+        <h2>What you will be able to do</h2>
+<ul class="syllabus-list">
+          <li>Explain what artificial intelligence is, how it works, and where it is still weak.</li>
+          <li>Use ChatGPT, Google Gemini, Microsoft Copilot, Claude, Perplexity and NotebookLM for study.</li>
+          <li>Write prompts that produce notes, explanations, questions, summaries and practice papers.</li>
+          <li>Turn a chapter into notes, flashcards, a quiz and a revision plan.</li>
+          <li>Use AI across commerce, science, mathematics, humanities and languages without losing the subject.</li>
+          <li>Research and write with verified sources, without fabricating references or misrepresenting authorship.</li>
+          <li>Build a presentation, a marksheet analysis and a simple webpage with AI assistance.</li>
+          <li>Prepare for a competitive examination or a career with a plan you set yourself.</li>
+          <li>Use AI with a screen reader to read a diagram, a chart, a scanned page and a textbook.</li>
+          <li>Judge an AI answer, correct it, and say what a student must still do alone.</li>
+        </ul>
+        <h2>Prerequisites</h2>
+<ul class="syllabus-list">
+          <li>You can use a computer and a smartphone, or you have passed Basic Computer.</li>
+          <li>You can type, and read a document and a web page with a screen reader.</li>
+          <li>You have a free account on one of the AI tools named in the course.</li>
+          <li>You can start NVDA or JAWS, or you use another screen reader and will say so at enrolment.</li>
+          <li>Basic computer and smartphone knowledge is expected. No programming experience is required.</li>
+        </ul>
+        <h2>How the course is taught</h2>
+<ul class="syllabus-list">
+          <li>Every class is demonstrated live with the screen reader speaking, and the student follows along on their own machine.</li>
+          <li>Every task is taught from the keyboard, with the keys named aloud in order. Nothing depends on a mouse, on colour, or on seeing the screen.</li>
+          <li>NVDA is the default screen reader. Where JAWS needs a different key or a different setting, both routes are given.</li>
+          <li>Every module carries a practice task in the tool. The modules in a week give that week’s practice, and the week’s single piece of assessed work is set out separately below them.</li>
+          <li>Every week carries one piece of assessed work. It is marked within three days with spoken feedback that names one thing to keep and one thing to change.</li>
+          <li>A failed project may be resubmitted once, within a week, and the resubmission is marked rather than the first attempt.</li>
+          <li>The student receives every handout as a tagged PDF or a Word file with real headings, so it can be navigated by heading with a screen reader.</li>
+        </ul>
+        <h2>Course outline</h2>
+        <p>The course runs for 6 weeks and 30 one-hour classes, and the 16 modules run two modules a week, so the outline below shows the week each module starts. Classes run Monday to Friday, and Saturday and Sunday are for the week’s assignment. Module 1 is the introduction and starts from zero; the last module is integration, where no new technique is taught and the hardest task is done end to end.</p>
+        <h3>Week 1</h3>
+        <h4>Module 1: Introduction to artificial intelligence</h4>
+<ul class="syllabus-list">
+          <li>what is Artificial Intelligence</li>
+          <li>definition and meaning of AI</li>
+          <li>history and evolution of AI</li>
+          <li>traditional computing versus AI</li>
+          <li>Artificial Intelligence versus Human Intelligence</li>
+          <li>how AI is changing the education industry</li>
+          <li>applications of AI in everyday life</li>
+          <li>types of Artificial Intelligence: narrow AI</li>
+          <li>general AI</li>
+          <li>super AI, which is a theoretical concept</li>
+          <li>introduction to Machine Learning</li>
+          <li>introduction to Deep Learning</li>
+          <li>introduction to Neural Networks</li>
+          <li>what is Generative AI</li>
+          <li>what are Large Language Models</li>
+          <li>what are AI chatbots</li>
+          <li>understanding tokens, training data and context windows</li>
+          <li>benefits and limitations of AI</li>
+        </ul>
+        <h4>Practice in the tool:</h4>
+        <p>identify twenty examples of AI in everyday student life</p>
+        <h4>Module 2: Introduction to popular AI tools</h4>
+<ul class="syllabus-list">
+          <li>the tools, by name: ChatGPT</li>
+          <li>Google Gemini</li>
+          <li>Microsoft Copilot</li>
+          <li>Claude</li>
+          <li>Perplexity</li>
+          <li>NotebookLM</li>
+          <li>AI search engines</li>
+          <li>image tools</li>
+          <li>video tools</li>
+          <li>voice and transcription tools</li>
+          <li>free and paid plans</li>
+          <li>comparing tools</li>
+          <li>selecting the right one for a task</li>
+        </ul>
+        <h4>Practice in the tool:</h4>
+        <p>ask the same educational question in three tools and compare the three</p>
+        <p>answers</p>
+        <h4>Module 3: Prompt engineering for students</h4>
+<ul class="syllabus-list">
+          <li>what is prompt engineering</li>
+          <li>why are prompts important</li>
+          <li>understanding instructions and context</li>
+          <li>writing clear and specific prompts</li>
+          <li>role-based prompting</li>
+          <li>zero-shot prompting</li>
+          <li>few-shot prompting</li>
+          <li>step-by-step prompting</li>
+          <li>context-based prompting</li>
+          <li>structured prompting</li>
+          <li>iterative prompting</li>
+          <li>output-format prompting</li>
+          <li>summarisation prompts</li>
+          <li>explanation prompts</li>
+          <li>comparison prompts</li>
+          <li>research prompts</li>
+          <li>revision prompts</li>
+          <li>quiz-generation prompts</li>
+          <li>creating reusable prompt templates</li>
+          <li>common prompting mistakes</li>
+        </ul>
+        <h4>Practice in the tool:</h4>
+        <p>create twenty-five reusable prompts for academic activities</p>
+        <h4>This week’s assessed work: Module assessments, modules 1 to 3.</h4>
+        <p>Identify twenty</p>
+        <p>examples of AI in everyday student life, ask the same educational question in three tools and compare them, and create twenty-five reusable prompts for academic activities. Deliverable: The completed work and the note. Marked on: It is complete; it works with a screen reader; the note is honest.</p>
+        <h3>Week 2</h3>
+        <h4>Module 4: AI for school and college studies</h4>
+<ul class="syllabus-list">
+          <li>using AI to understand textbooks</li>
+          <li>explaining difficult topics in simple language</li>
+          <li>preparing chapter summaries</li>
+          <li>creating examination notes</li>
+          <li>generating important questions</li>
+          <li>preparing short-answer questions</li>
+          <li>preparing long-answer questions</li>
+          <li>creating multiple-choice questions</li>
+          <li>creating flashcards</li>
+          <li>generating revision schedules</li>
+          <li>preparing study timetables</li>
+          <li>creating mind maps and concept explanations</li>
+          <li>learning through examples</li>
+          <li>understanding case studies</li>
+          <li>preparing for internal assessments</li>
+          <li>developing subject-wise study plans</li>
+        </ul>
+        <h4>Practice in the tool:</h4>
+        <p>convert one textbook chapter into notes, flashcards, a quiz and a revision</p>
+        <p>plan</p>
+        <h4>Module 5: AI for different academic subjects</h4>
+        <h4>Commerce and Management</h4>
+<ul class="syllabus-list">
+          <li>AI for Accountancy</li>
+          <li>AI for Business Studies</li>
+          <li>AI for Economics</li>
+          <li>AI for Marketing</li>
+          <li>AI for Human Resource Management</li>
+          <li>AI for Business Analytics</li>
+          <li>AI for Entrepreneurship</li>
+          <li>AI for Financial Management</li>
+          <li>AI for understanding stock-market concepts</li>
+          <li>AI for business case studies</li>
+        </ul>
+        <h4>Science and Mathematics</h4>
+<ul class="syllabus-list">
+          <li>AI for understanding scientific concepts</li>
+          <li>AI for mathematical explanations</li>
+          <li>AI for solving numerical problems step by step</li>
+          <li>AI for physics concepts</li>
+          <li>AI for chemistry concepts</li>
+          <li>AI for biology concepts</li>
+          <li>AI for scientific terminology</li>
+          <li>AI for laboratory report preparation</li>
+        </ul>
+        <h4>Humanities and Languages</h4>
+<ul class="syllabus-list">
+          <li>AI for history</li>
+          <li>AI for geography</li>
+          <li>AI for political science</li>
+          <li>AI for sociology</li>
+          <li>AI for psychology</li>
+          <li>AI for English literature</li>
+          <li>AI for language learning</li>
+          <li>AI for translation and grammar</li>
+        </ul>
+        <h4>Practice in the tool:</h4>
+        <p>create a subject-specific AI learning assistant for one subject you actually</p>
+        <p>study</p>
+        <h4>This week’s assessed work: Module assessments, modules 4 and 5.</h4>
+        <p>Convert one textbook</p>
+        <p>chapter into notes, flashcards, a quiz and a revision plan, and build a subject-specific AI learning assistant for one subject you study. Deliverable: The completed work and the note. Marked on: It is complete; it works with a screen reader; the note is honest.</p>
+        <h3>Week 3</h3>
+        <h4>Module 6: AI for English and communication skills</h4>
+<ul class="syllabus-list">
+          <li>improving English grammar</li>
+          <li>learning new vocabulary</li>
+          <li>understanding difficult English words</li>
+          <li>sentence formation</li>
+          <li>paragraph writing</li>
+          <li>essay writing</li>
+          <li>letter writing</li>
+          <li>email writing</li>
+          <li>spoken English practice</li>
+          <li>conversation practice</li>
+          <li>pronunciation guidance</li>
+          <li>interview communication</li>
+          <li>public speaking preparation</li>
+          <li>presentation preparation</li>
+          <li>translating between Indian languages and English</li>
+        </ul>
+        <h4>Practice in the tool:</h4>
+        <p>complete a seven-day AI-assisted English improvement programme and</p>
+        <p>record each day</p>
+        <h4>Module 7: AI for research and academic writing</h4>
+<ul class="syllabus-list">
+          <li>introduction to academic research</li>
+          <li>identifying research topics</li>
+          <li>developing research questions</li>
+          <li>finding relevant sources</li>
+          <li>using AI for literature exploration</li>
+          <li>understanding research papers</li>
+          <li>summarising research papers</li>
+          <li>preparing research outlines</li>
+          <li>understanding citations and references</li>
+          <li>fact-checking research information</li>
+          <li>avoiding fabricated references</li>
+          <li>understanding plagiarism</li>
+          <li>academic integrity</li>
+          <li>using AI to improve writing without misrepresenting authorship</li>
+          <li>preparing research presentations</li>
+        </ul>
+        <h4>Practice in the tool:</h4>
+        <p>write a short research report using verified sources, and show how each</p>
+        <p>source was opened and checked</p>
+        <h4>Module 8: AI for assignments, projects and presentations</h4>
+<ul class="syllabus-list">
+          <li>understanding project requirements</li>
+          <li>selecting project topics</li>
+          <li>preparing project outlines</li>
+          <li>creating project reports</li>
+          <li>preparing PowerPoint presentations</li>
+          <li>generating presentation content</li>
+          <li>creating presentation structures</li>
+          <li>preparing speaker notes</li>
+          <li>creating project documentation</li>
+          <li>preparing viva questions</li>
+          <li>creating project timelines</li>
+          <li>using AI for group projects</li>
+          <li>reviewing and improving assignments</li>
+        </ul>
+        <h4>Practice in the tool:</h4>
+        <p>build a complete academic project presentation, with its slides, its notes</p>
+        <p>and its spoken walkthrough</p>
+        <h4>This week’s assessed work: Module assessments, modules 6 to 8.</h4>
+        <p>Complete the seven-</p>
+        <p>day English programme, write a short research report with verified sources and the fabrication check, and build the academic project presentation. Deliverable: The completed work and the note. Marked on: It is complete; it works with a screen reader; the note is honest.</p>
+        <h3>Week 4</h3>
+        <h4>Module 9: AI for mathematics, Excel and data analysis</h4>
+<ul class="syllabus-list">
+          <li>introduction to AI-assisted calculations</li>
+          <li>understanding mathematical formulas</li>
+          <li>learning Microsoft Excel with AI</li>
+          <li>understanding Excel functions</li>
+          <li>using AI to explain VLOOKUP and XLOOKUP</li>
+          <li>learning IF, SUMIF and COUNTIF</li>
+          <li>creating Excel formulas through prompts</li>
+          <li>identifying errors in spreadsheets</li>
+          <li>understanding data tables</li>
+          <li>introduction to data cleaning</li>
+          <li>introduction to data analysis</li>
+          <li>creating charts and graphs</li>
+          <li>understanding Power BI basics</li>
+          <li>learning basic statistical concepts</li>
+        </ul>
+        <h4>Practice in the tool:</h4>
+        <p>build a student marksheet and a performance analysis dashboard</p>
+        <h4>Module 10: AI for coding and technology</h4>
+<ul class="syllabus-list">
+          <li>introduction to programming</li>
+          <li>understanding programming languages</li>
+          <li>introduction to Python</li>
+          <li>understanding variables and data types</li>
+          <li>learning conditions and loops</li>
+          <li>understanding functions</li>
+          <li>writing simple Python programmes</li>
+          <li>using AI to explain code</li>
+          <li>identifying programming errors</li>
+          <li>debugging code</li>
+          <li>introduction to HTML</li>
+          <li>creating a simple webpage</li>
+          <li>introduction to website development</li>
+          <li>introduction to no-code development</li>
+          <li>creating small technology projects using AI</li>
+        </ul>
+        <h4>Practice in the tool:</h4>
+        <p>build a simple calculator or a student information webpage, and explain</p>
+        <p>how it works</p>
+        <h4>Module 11: AI image, audio and video generation</h4>
+<ul class="syllabus-list">
+          <li>understanding multimodal AI</li>
+          <li>introduction to text-to-image generation</li>
+          <li>writing image-generation prompts</li>
+          <li>creating educational illustrations</li>
+          <li>generating diagrams</li>
+          <li>creating posters</li>
+          <li>creating social media graphics</li>
+          <li>introduction to text-to-speech</li>
+          <li>introduction to speech-to-text</li>
+          <li>AI-assisted audio generation</li>
+          <li>AI video generation fundamentals</li>
+          <li>creating educational video scripts</li>
+          <li>creating subtitles and captions</li>
+          <li>understanding deepfakes</li>
+          <li>identifying manipulated media</li>
+        </ul>
+        <h4>Practice in the tool:</h4>
+        <p>produce an educational poster and a short educational video</p>
+        <h4>This week’s assessed work: Module assessments, modules 9 to 11.</h4>
+        <p>Build the marksheet</p>
+        <p>and performance dashboard, the webpage or calculator, and the educational poster and video. Deliverable: The completed work and the note. Marked on: It is complete; it works with a screen reader; the note is honest.</p>
+        <h3>Week 5</h3>
+        <h4>Module 12: AI for competitive examinations and career preparation</h4>
+<ul class="syllabus-list">
+          <li>AI for competitive examination preparation</li>
+          <li>AI for government examination preparation</li>
+          <li>AI for aptitude practice</li>
+          <li>AI for logical reasoning</li>
+          <li>AI for general knowledge revision</li>
+          <li>AI for mock tests</li>
+          <li>AI for interview preparation</li>
+          <li>AI for resume preparation</li>
+          <li>AI for cover letters</li>
+          <li>AI for group discussion preparation</li>
+          <li>AI for communication skills</li>
+          <li>AI for career exploration</li>
+          <li>AI for identifying skill gaps</li>
+          <li>AI for career planning</li>
+          <li>AI for professional networking</li>
+        </ul>
+        <h4>Practice in the tool:</h4>
+        <p>build a personalised thirty-day examination or career preparation plan</p>
+        <h4>Module 13: AI for visually impaired students and students with disabilities</h4>
+<ul class="syllabus-list">
+          <li>understanding accessible AI</li>
+          <li>AI as a learning support tool</li>
+          <li>using AI with screen readers</li>
+          <li>understanding image descriptions</li>
+          <li>reading printed educational material with supported AI tools</li>
+          <li>explaining diagrams and charts</li>
+          <li>converting complex content into accessible text</li>
+          <li>creating structured examination notes</li>
+          <li>using speech-to-text</li>
+          <li>using text-to-speech</li>
+          <li>understanding OCR technology</li>
+          <li>improving digital accessibility</li>
+          <li>using keyboard-friendly AI interfaces</li>
+          <li>preparing accessible presentations</li>
+          <li>using AI for independent learning</li>
+          <li>understanding the limitations of AI accessibility tools</li>
+        </ul>
+        <h4>Practice in the tool:</h4>
+        <p>convert a scanned educational document into structured screen-reader-</p>
+        <p>friendly notes and verify the result</p>
+        <h4>This week’s assessed work: Module assessments, modules 12 to 15.</h4>
+        <p>Build the thirty-day</p>
+        <p>examination or career plan, convert a scanned document into screen-reader notes and verify it, correct the errors in an AI-generated answer, and design a personalised study assistant. Deliverable: The completed work and the note. Marked on: It is complete; it works with a screen reader; the note is honest.</p>
+        <h3>Week 6</h3>
+        <h4>Module 14: AI ethics, safety and responsible use</h4>
+<ul class="syllabus-list">
+          <li>responsible AI usage</li>
+          <li>AI-generated misinformation</li>
+          <li>understanding hallucinations</li>
+          <li>verifying AI-generated answers</li>
+          <li>data privacy</li>
+          <li>personal information protection</li>
+          <li>cybersecurity basics</li>
+          <li>copyright and intellectual property</li>
+          <li>academic honesty</li>
+          <li>bias in AI systems</li>
+          <li>deepfake awareness</li>
+          <li>digital citizenship</li>
+          <li>human judgement and AI</li>
+          <li>appropriate disclosure of AI assistance</li>
+          <li>developing responsible AI habits</li>
+        </ul>
+        <h4>Practice in the tool:</h4>
+        <p>identify and correct the errors in an AI-generated academic answer</p>
+        <h4>Module 15: Advanced AI and the future of education</h4>
+<ul class="syllabus-list">
+          <li>introduction to advanced AI models</li>
+          <li>understanding reasoning models</li>
+          <li>multimodal AI systems</li>
+          <li>AI agents and their applications</li>
+          <li>introduction to AI automation</li>
+          <li>introduction to Retrieval-Augmented Generation</li>
+          <li>understanding AI knowledge assistants</li>
+          <li>introduction to custom GPTs and AI assistants</li>
+          <li>building personalised learning assistants</li>
+          <li>AI-powered education platforms</li>
+          <li>future skills in an AI-driven economy</li>
+          <li>emerging AI career opportunities</li>
+          <li>human-AI collaboration</li>
+          <li>future of education and employment</li>
+        </ul>
+        <h4>Practice in the tool:</h4>
+        <p>design a personalised AI study assistant for your own course</p>
+        <h4>Module 16: Integration: the capstones presented</h4>
+<ul class="syllabus-list">
+          <li>no new technique</li>
+          <li>the two capstones are presented together</li>
+          <li>the prompts, the checking and the parts done alone are explained</li>
+          <li>the work is shown in the tools with a screen reader running</li>
+          <li>what the model got wrong is stated</li>
+        </ul>
+        <h4>Practice in the tool:</h4>
+        <p>present the two capstones, defend three decisions, and show the work</p>
+        <p>working with a screen reader</p>
+        <h4>This week’s assessed work: The two capstones, presented together.</h4>
+        <p>The brief, the</p>
+        <p>deliverable and the marking criteria are set out in full under The ten projects.</p>
+        <h2>The ten projects</h2>
+        <p>The ten capstone projects are offered, and each student completes any two of them. The two chosen are the student’s own work, presented together at the end, with the checking shown and the parts done alone named.</p>
+        <h3>P1: AI-powered study assistant</h3>
+        <p>Set in week 1. Due by the end of the course. A study assistant for one course you actually take: the prompts, the way you feed it your syllabus, the questions you ask it, and the record of where it was wrong about your subject.</p>
+<ul class="syllabus-list">
+          <li>Deliverable: The assistant as a prompt set, three worked examples, and the record of its errors.</li>
+          <li>Marked on: It is specific to a real course; the errors are recorded; the student can explain what it cannot do.</li>
+          <li>Time: 15 hours.</li>
+        </ul>
+        <h3>P2: AI-generated academic notes system</h3>
+        <p>Set in week 1. Due by the end of the course. A system that turns a chapter into notes: the prompts, the note structure, the headings a screen reader can navigate, and the check that every fact came from the book.</p>
+<ul class="syllabus-list">
+          <li>Deliverable: The system, one chapter of notes, and the fact check.</li>
+          <li>Marked on: The notes navigate by heading; every fact is traced to the book; the system can be reused.</li>
+          <li>Time: 15 hours.</li>
+        </ul>
+        <h3>P3: AI-based examination preparation planner</h3>
+        <p>Set in week 2. Due by the end of the course. A preparation planner for a named examination: the syllabus broken down, the daily plan, the practice tests, the weak areas and how they will be reviewed.</p>
+<ul class="syllabus-list">
+          <li>Deliverable: The plan, the syllabus breakdown, and the review method.</li>
+          <li>Marked on: The plan is realistic and dated by day; the review method is stated; the student owns it.</li>
+          <li>Time: 12 hours.</li>
+        </ul>
+        <h3>P4: AI-powered English learning assistant</h3>
+        <p>Set in week 2. Due by the end of the course. An English assistant for one weak area of your own: the daily prompts, the exercises, the feedback and the record of what improved over the programme. Each day names the prompt used, what the model returned, what you wrote yourself, and what was corrected.</p>
+<ul class="syllabus-list">
+          <li>Deliverable: The assistant, the work done with it, and the record of improvement.</li>
+          <li>Marked on: The programme is complete; the feedback is used; the record is honest about what did not improve.</li>
+          <li>Time: 12 hours.</li>
+        </ul>
+        <h3>P5: Student performance analysis dashboard</h3>
+        <p>Set in week 3. Due by the end of the course. A marksheet analysed into a dashboard: the data, the formulas, the charts, and the conclusions a student could act on, with the charts described aloud.</p>
+<ul class="syllabus-list">
+          <li>Deliverable: The spreadsheet, the dashboard, and the written analysis.</li>
+          <li>Marked on: The formulas are correct; the charts are described; the conclusions follow from the marks.</li>
+          <li>Time: 15 hours.</li>
+        </ul>
+        <h3>P6: Educational presentation and video project</h3>
+        <p>Set in week 3. Due by the end of the course. A presentation and a short educational video on one topic: the slides, the speaker notes, the script, the captions, and a note on what was generated and what was checked.</p>
+<ul class="syllabus-list">
+          <li>Deliverable: The slide file, the video, the script and the note.</li>
+          <li>Marked on: The slides are readable with a screen reader; the video carries its content in speech; the note is honest.</li>
+          <li>Time: 15 hours.</li>
+        </ul>
+        <h3>P7: AI-assisted research report</h3>
+        <p>Set in week 4. Due by the end of the course. A short research report on a question in your field, with every source opened and checked, and a note on which references the AI produced that did not exist.</p>
+<ul class="syllabus-list">
+          <li>Deliverable: The report, the source list, and the note on fabricated references.</li>
+          <li>Marked on: Every source exists and is opened; the fabrication check is shown; the writing is the student’s own.</li>
+          <li>Time: 15 hours.</li>
+        </ul>
+        <h3>P8: Accessible learning resource for students with disabilities</h3>
+        <p>Set in week 4. Due by the end of the course. A learning resource built for students with disabilities: a scanned document turned into structured notes, a chart described aloud, a keyboard route through the task, and the verification of the result.</p>
+<ul class="syllabus-list">
+          <li>Deliverable: The resource as a tagged document, the OCR output, and the list of corrections.</li>
+          <li>Marked on: The resource navigates by heading; the OCR errors are corrected and listed; it was verified with a screen reader.</li>
+          <li>Time: 15 hours.</li>
+        </ul>
+        <h3>P9: AI-powered career guidance project</h3>
+        <p>Set in week 5. Due by the end of the course. A career guidance project for a path you are considering: the research, the skill gap, the courses and roles, the ninety-day plan and the questions you would ask a person who does the job.</p>
+<ul class="syllabus-list">
+          <li>Deliverable: The project document and the plan.</li>
+          <li>Marked on: The research is sourced; the gap is specific; the plan is one the student can start.</li>
+          <li>Time: 12 hours.</li>
+        </ul>
+        <h3>P10: AI-assisted college information website</h3>
+        <p>Set in week 5. Due by the end of the course. A simple website or page for a college or course: the content, the code or no-code build, the explanation of how it works, and the changes made to what the model first produced.</p>
+<ul class="syllabus-list">
+          <li>Deliverable: The working page, the code or build, and the explanation.</li>
+          <li>Marked on: It works; the student can explain each part; the changes from the first output are shown.</li>
+          <li>Time: 15 hours.</li>
+        </ul>
+        <h2>Assessment and certificate</h2>
+        <p>Weights:</p>
+<ul class="syllabus-list">
+          <li>Module quizzes: 20 percent.</li>
+          <li>Practical assignments: 20 percent.</li>
+          <li>Prompt engineering assessment: 15 percent.</li>
+          <li>Individual project: 20 percent.</li>
+          <li>Final capstone project: 25 percent.</li>
+          <li>Total: 100 percent.</li>
+        </ul>
+        <p>The pass rule:</p>
+<ul class="syllabus-list">
+          <li>40 percent or more overall, and</li>
+          <li>at least 40 percent on the final capstone project, and</li>
+          <li>two capstone projects submitted and presented.</li>
+        </ul>
+        <p>Grades: Pass 40 to 54. Merit 55 to 69. Distinction 70 and above. The score is printed on the certificate, not only the grade. Feedback is spoken and comes within three days of each piece of work. The final practical is two capstone projects, presented and defended with the examiner hearing the screen reader output, with the work they produced shown live. The certificate states the course name and level, the length and total hours, the date of completion, the overall score and grade, the assessment method in one line, the two capstones completed and the five assessment parts, a certificate ID, and the address accessibleknowledgehub@gmail.com for an employer to verify it.</p>
+        <h2>Accessibility</h2>
+<ul class="syllabus-list">
+          <li>The screen reader is on from the first minute of the first class. No lesson begins with “look at the screen”.</li>
+          <li>NVDA is the default; the JAWS route is given wherever the keys or the announcements differ.</li>
+          <li>Every task is keyboard only, taught as keys named aloud in order.</li>
+          <li>The student is taught to hear the context: the document or page you are in, the box you type in, the answer as it arrives, and the control that has focus</li>
+          <li>Every handout is a tagged PDF or a Word file with real headings. Every chart, image or diagram that carries meaning has alt text, and the course teaches the student to write it.</li>
+          <li>Versions are pinned: Windows 11, a browser for the AI tools named in the course, Microsoft Word or Google Docs, Microsoft Excel or Google Sheets, NVDA 2024 or later, and JAWS 2024 or later.</li>
+          <li>Extra time of 25 percent is given in every assessment by default, and more on request.</li>
+          <li>The final practical is done in the tool itself, with the examiner hearing the screen reader output. No task needs a mouse, colour, drag and drop, or an image-only question.</li>
+          <li>Class recordings and a written summary of each class are provided.</li>
+        </ul>
+        <p>Accessible Study Hub exists to teach this subject to visually impaired people, low vision people and people with disabilities. Every class in this course is built so that a visually impaired or low vision student can follow it from the first minute without asking for an exception: the screen reader is on, the keyboard does the work, and the material is written to be heard.</p>
+        <h2>What comes next</h2>
+        <p>AI Basics covers the tools from the beginning, and Prompt Engineering goes deeper on the craft alone. AI for Working Professionals takes the same skills into the workplace.</p>
+        <h2>Disclaimer</h2>
+        <p>This course is for education. It is not advice, and nothing in it is a recommendation to act in any particular way. Every decision a student takes with what they learn here is their own. AI systems produce answers that sound confident and can be wrong. Every fact, figure, reference and citation a model returns must be checked before it goes into an assignment, and a reference that cannot be opened does not exist. Submitting AI output as your own work breaks academic integrity, and every institution’s rules on it must be read before the work is handed in. No personal information is to be put into a public AI tool. The privacy terms of each tool change and must be read.</p>
+        <h2>Course completion requirements</h2>
+<ul class="syllabus-list">
+          <li>Complete all learning modules.</li>
+          <li>Participate in the practical activities.</li>
+          <li>Submit the required assignments.</li>
+          <li>Complete the final project.</li>
+          <li>Achieve the institute’s prescribed passing score.</li>
+        </ul>
+        <h2>An important note</h2>
+        <p>AI should support independent learning, not replace subject knowledge, critical thinking or personal effort. Every answer in this course is checked, every source is opened, and the work handed in is the student’s own.</p>
+        <h2>Contact and credits</h2>
+        <p>Accessible Study Hub, Hyderabad, India Email: accessibleknowledgehub@gmail.com Prepared by Vishal Jain.</p>
+      </div>
+      <p><a href="courses.html">Back to all courses</a></p>  </div>
+</main>
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div>
+        <p class="footer-title">Accessible Study Hub</p>
+        <p><span data-hi="बाड़मेर, राजस्थान, भारत। ईमेल ">Barmer, Rajasthan, India. Email </span><a href="mailto:accessiblestudyhub@gmail.com">accessiblestudyhub@<wbr>gmail.com</a></p>
+      </div>
+      <div>
+        <h2 class="footer-heading" data-hi="नीति और सुगम्यता">Policies and accessibility</h2>
+        <ul role="list" class="footer-links">
+          <li><a href="accessibilitystatement.html" data-hi="एक्सेसिबिलिटी विवरण">Accessibility Statement</a></li>
+          <li><a href="privacypolicy.html" data-hi="गोपनीयता नीति">Privacy Policy</a></li>
+          <li><a href="termsandconditions.html" data-hi="नियम और शर्तें">Terms and Conditions</a></li>
+        </ul>
+        <p data-hi="यह साइट WCAG 2.2 स्तर AA को पूरा करने का लक्ष्य रखती है।">This site aims to meet WCAG 2.2 Level AA.</p>
+      </div>
+    </div>
+  </div>
+</footer>
+<script src="site.js"></script>
+<script type="module" src="site-auth.js"></script>
+
+</body>
+</html>

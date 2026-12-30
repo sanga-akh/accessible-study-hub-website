@@ -1,0 +1,505 @@
+<!DOCTYPE html>
+<html lang="en-IN" data-lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Advanced Stock Market: course syllabus - Accessible Study Hub</title>
+<meta name="description" content="Course syllabus for Advanced Stock Market: modules, weeks, projects and fees.">
+<link rel="stylesheet" href="styles.css">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+</head>
+<body>
+<a class="skip-link" href="#main">Skip to main content</a>
+<header class="site-header">
+  <div class="wrap">
+    <div class="header-top">
+    <p class="site-name"><a href="index.html">Accessible Study Hub</a></p>
+    <div class="account-bar">
+      <p id="account-bar-status" class="account-status-text" data-hi="साइन इन नहीं हैं।">Not signed in.</p>
+      <ul role="list" class="account-links">
+        <li><button type="button" id="account-bar-signin" class="link-button" aria-expanded="false" aria-controls="account-app" data-hi="साइन इन करें">Sign in</button></li>
+        <li><button type="button" id="account-bar-create" class="link-button" data-hi="नया खाता बनाएँ">Create an account</button></li>
+      </ul>
+      <p id="account-bar-note" class="account-note" role="status" hidden></p>
+      <noscript><p class="account-note">Signing in needs JavaScript, which is switched off in this browser. Everything else on this site works without it: the courses, the pages, and the forms, which open your email app.</p></noscript>
+    </div>
+
+    </div>
+    <nav aria-label="Main" data-aria-hi="मुख्य मेन्यू">
+      <button type="button" id="menu-toggle" class="menu-toggle" aria-expanded="true" aria-controls="main-menu" data-hi="मेन्यू">Menu</button>
+      <div id="main-menu" class="menu-panel">
+          <ul class="nav-list" role="list">
+        <li><a href="index.html" data-hi="होम">Home</a></li>
+        <li><a href="aboutus.html" data-hi="हमारे बारे में">About us</a></li>
+        <li><a href="courses.html" aria-current="page" data-hi="कोर्स">Courses</a></li>
+        <li><a href="registrations.html" data-hi="रजिस्ट्रेशन">Registrations</a></li>
+        <li><a href="downloadtheapp.html" data-hi="ऐप डाउनलोड करें">Download the app</a></li>
+        <li><a href="blog.html" data-hi="ब्लॉग">Blog</a></li>
+        <li><a href="contactus.html" data-hi="संपर्क करें">Contact us</a></li>
+          </ul>
+          <ul class="nav-list nav-legal" role="list">
+        <li><a href="accessibilitystatement.html" data-hi="एक्सेसिबिलिटी विवरण">Accessibility Statement</a></li>
+        <li><a href="privacypolicy.html" data-hi="गोपनीयता नीति">Privacy Policy</a></li>
+        <li><a href="termsandconditions.html" data-hi="नियम और शर्तें">Terms and Conditions</a></li>
+          </ul>
+      </div>
+    </nav>
+    <section id="account-app" class="account-panel" aria-labelledby="account-panel-title" hidden>
+      <h2 id="account-panel-title" data-hi="आपका खाता">Your account</h2>
+      <p id="account-status" role="status"></p>
+
+      <div id="account-signed-in" hidden>
+        <p><span data-hi="आप साइन इन हैं: ">You are signed in as </span><strong id="account-email"></strong><span data-hi="।">.</span></p>
+        <p data-hi="इस वेबसाइट के फ़ॉर्म आपका खाता साथ ले जाते हैं, इसलिए आपको एक ही जानकारी दो बार नहीं देनी पड़ती।">Forms on this website will carry your account with them, so you do not have to give the same details twice.</p>
+
+        <h3 data-hi="आपकी प्रोफ़ाइल">Your profile</h3>
+        <dl id="account-profile" class="account-facts"></dl>
+        <p id="account-profile-empty" role="status" hidden data-hi="इस खाते के साथ अभी कोई प्रोफ़ाइल जानकारी नहीं मिली।">We could not find any profile details saved against this account yet.</p>
+
+        <h3 data-hi="आपके कोर्स">Your courses</h3>
+        <p id="account-courses" role="status" data-hi="आपके खाते के कोर्स देखे जा रहे हैं।">Checking the courses on your account.</p>
+
+        <h3 data-hi="आपके रजिस्ट्रेशन">Your registrations</h3>
+        <p id="account-registrations" role="status" data-hi="आपके खाते के रजिस्ट्रेशन देखे जा रहे हैं।">Checking the registrations on your account.</p>
+
+        <h3 data-hi="आपके सबमिशन">Your submissions</h3>
+        <p id="account-submissions" role="status" data-hi="आपके खाते के सबमिशन देखे जा रहे हैं।">Checking the submissions on your account.</p>
+
+        <p><button type="button" id="account-signout" class="secondary" data-hi="साइन आउट करें">Sign out</button></p>
+      </div>
+
+      <div id="account-signed-out">
+        <h3 data-hi="Google से साइन इन करें">Sign in with Google</h3>
+        <p data-hi="अगर आप Accessible Study Hub ऐप में Google इस्तेमाल करते हैं, तो यहाँ उसी Google खाते से साइन इन करें। यह वही खाता है, नया नहीं।">If you already use Google with the Accessible Study Hub app, sign in here with that same Google account. It is the same account, not a new one.</p>
+        <p><button type="button" id="google-signin" class="secondary" aria-describedby="google-note" data-hi="Google से साइन इन करें">Sign in with Google</button></p>
+        <p id="google-note" role="status"></p>
+
+        <h3 data-hi="अपने ईमेल पते से साइन इन करें">Sign in with your email address</h3>
+        <p data-hi="ऐप में जो खाता आपके पास पहले से है वही इस्तेमाल करें: वही ईमेल पता और पासवर्ड यहाँ भी चलता है।">Use the account you already have in the Android app: the same email address and password work here.</p>
+        <form id="signin-form" class="account-form" novalidate>
+          <p class="error-summary" id="signin-error" role="alert" tabindex="-1" hidden></p>
+          <div class="form-field">
+            <label for="signin-email" data-hi="ईमेल पता">Email address</label>
+            <input type="email" id="signin-email" name="email" autocomplete="email" spellcheck="false" maxlength="254" required>
+          </div>
+          <div class="form-field">
+            <label for="signin-password" data-hi="पासवर्ड">Password</label>
+            <input type="password" id="signin-password" name="password" autocomplete="current-password" required>
+          </div>
+          <p><button type="submit" data-hi="साइन इन करें">Sign in</button></p>
+          <p><button type="button" class="secondary" id="reset-password" data-hi="पासवर्ड भूल गए?">Forgot your password?</button></p>
+          <p id="signin-note" role="status"></p>
+        </form>
+
+        <h3 data-hi="नया खाता बनाएँ">Create an account</h3>
+        <p data-hi="नए हैं? एक खाता बनाएँ और उसे वेबसाइट और ऐप दोनों में इस्तेमाल करें।">New here? Create one account and use it on the website and in the app.</p>
+        <form id="create-form" class="account-form" novalidate>
+          <p class="error-summary" id="create-error" role="alert" tabindex="-1" hidden></p>
+          <div class="form-field">
+            <label for="create-name" data-hi="आपका नाम">Your name</label>
+            <input type="text" id="create-name" name="name" autocomplete="name" maxlength="100" required>
+          </div>
+          <div class="form-field">
+            <label for="create-email" data-hi="ईमेल पता">Email address</label>
+            <input type="email" id="create-email" name="email" autocomplete="email" spellcheck="false" maxlength="254" required>
+          </div>
+          <div class="form-field">
+            <label for="create-password" data-hi="पासवर्ड चुनें">Choose a password</label>
+            <input type="password" id="create-password" name="password" autocomplete="new-password" aria-describedby="create-password-hint" required>
+            <span class="hint" id="create-password-hint" data-hi="कम से कम 6 अक्षर। यही पासवर्ड Android ऐप में भी चलेगा।">At least 6 characters. You will use the same password in the Android app.</span>
+          </div>
+          <p><button type="submit" data-hi="मेरा खाता बनाएँ">Create my account</button></p>
+          <p id="create-note" role="status"></p>
+        </form>
+      </div>
+    </section>
+  </div>
+</header>
+
+<main id="main" tabindex="-1">
+  <div class="wrap">
+      <div class="page-header">
+        <h1>Advanced Stock Market</h1>
+        <p class="lead">Orders, risk and records: how to trade a plan instead of a feeling.</p>
+      </div>
+      <div class="syllabus">
+        <h2>About this course</h2>
+        <p>This course is for someone who has bought and sold a share and now wants the part that decides the outcome: order types and how they actually fill, market depth and liquidity, position sizing, stop placement, slippage and costs, drawdown, hedging in outline, a written plan, a decision journal, and a monthly review that changes behaviour. It is education, not investment advice, and it recommends no security. It uses a demo account throughout; no real money is traded as part of the course. The six projects build one written trading plan and one honest journal of sixty paper trades.</p>
+        <h2>Course at a glance</h2>
+<ul class="syllabus-list">
+          <li>Course: Advanced Stock Market</li>
+          <li>Group: Finance</li>
+          <li>Level: Advanced</li>
+          <li>Length: 2 months, 8 weeks</li>
+          <li>Total hours: about 135 hours of student work, of which 40 are live class hours</li>
+          <li>Classes: five one-hour classes a week, Monday to Friday, so 5 live hours a week</li>
+          <li>Weekend: Saturday and Sunday are for the week’s assignment. There are no classes at the weekend.</li>
+          <li>Class length: one hour</li>
+          <li>Modules: 16, two modules a week</li>
+          <li>Format: taught screen-reader first and keyboard only, and taken live, recorded, or one to one</li>
+          <li>Screen readers: NVDA 2024 or later on Windows 11, with the JAWS 2024 route given wherever the keys differ</li>
+          <li>Class size: 12 to 15 students</li>
+          <li>Teacher ratio: one teacher to 12 students, plus a teaching assistant above 12</li>
+          <li>Coursework: one piece of assessed work every week and six projects</li>
+          <li>Fee: Rs 3,000 live</li>
+          <li>Recorded: Rs 2,500</li>
+          <li>Self coaching, one to one: Rs 4,000</li>
+          <li>Status: Coming Soon</li>
+        </ul>
+        <h2>Three ways to take this course</h2>
+<ul class="syllabus-list">
+          <li>Recorded. The classes are watched at any time, to suit the student’s own schedule.</li>
+          <li>Live stream with other members. The class runs live with a group, and the timing is decided by what suits the majority of that group.</li>
+          <li>Self coaching, one to one. The student works at a time they choose, to their own schedule, with the teacher to themselves.</li>
+        </ul>
+        <p>The three fees are in Course at a glance.</p>
+        <h2>What you will be able to do</h2>
+<ul class="syllabus-list">
+          <li>Explain how each order type fills and when it does not.</li>
+          <li>Read market depth and say whether a size can be exited.</li>
+          <li>Size a position from a risk amount rather than a feeling.</li>
+          <li>Place a stop where it means something and know what it cannot guarantee.</li>
+          <li>Account for slippage, charges and taxes before the trade.</li>
+          <li>Measure drawdown and recovery honestly.</li>
+          <li>Keep a journal that changes the next decision.</li>
+          <li>Write a plan with rules you can break and know when you did.</li>
+        </ul>
+        <h2>Prerequisites</h2>
+<ul class="syllabus-list">
+          <li>You have placed a real or demo order and read an order ticket.</li>
+          <li>You can use a spreadsheet for sums and percentages.</li>
+          <li>You know what a share, an index and a demat account are, or you have passed Basics of Stock Market.</li>
+          <li>You have a demo account with no money deposited.</li>
+          <li>You are willing to write down your decisions before the outcome is known.</li>
+        </ul>
+        <h2>How the course is taught</h2>
+<ul class="syllabus-list">
+          <li>Every class is demonstrated live with the screen reader speaking, and the student follows along on their own machine.</li>
+          <li>Every task is taught from the keyboard, with the keys named aloud in order. Nothing depends on a mouse, on colour, or on seeing the screen.</li>
+          <li>NVDA is the default screen reader. Where JAWS needs a different key or a different setting, both routes are given.</li>
+          <li>Every module carries a practice task in the tool. The modules in a week give that week’s practice, and the week’s single piece of assessed work is set out separately below them.</li>
+          <li>Every week carries one piece of assessed work. It is marked within three days with spoken feedback that names one thing to keep and one thing to change.</li>
+          <li>A failed project may be resubmitted once, within a week, and the resubmission is marked rather than the first attempt.</li>
+          <li>The student receives every handout as a tagged PDF or a Word file with real headings, so it can be navigated by heading with a screen reader.</li>
+        </ul>
+        <h2>Course outline</h2>
+        <p>The course runs for 8 weeks, two modules a week, and 40 one-hour classes. Classes run Monday to Friday, and Saturday and Sunday are for the week’s assignment. Module 1 is the introduction and starts from zero; the last module is integration, where no new technique is taught and the hardest task is done end to end.</p>
+        <h3>Week 1</h3>
+        <h4>Module 1: Introduction: what trading is, what it is not, and what this course will make you</h4>
+        <h4>able to do</h4>
+<ul class="syllabus-list">
+          <li>what trading is: a series of decisions made under uncertainty, where the process decides the outcome over many trades and any single trade decides almost nothing</li>
+          <li>why it matters: without a process you get a position sized by emotion, a stop moved to avoid a loss and a journal that records only the wins, and the account is gone before the lesson arrives</li>
+          <li>how this course goes about it: everything is done on a demo terminal with no real money, at the keyboard with a screen reader, and the outcome is a written plan and an honest journal of sixty paper trades</li>
+          <li>how it differs from the thing it is usually confused with: trading is not prediction, not a skill you can judge from one week, and not a way to recover a loss quickly. Nor is this a course in technical analysis, which is a separate course in this catalogue: it is the order, the size, the cost, the record and the review</li>
+          <li>the tools used, named: a demo trading terminal with a depth window and an order book, a spreadsheet for the journal, a plain text plan document, and NVDA 2024 or TalkBack 14</li>
+          <li>two pieces of work this course makes possible: a written plan with rules and a size for every trade, and a journal of sixty paper trades that shows what you actually do</li>
+          <li>what you must already be able to do, and what this course assumes from Basics of Stock Market</li>
+          <li>the vocabulary of the course defined once: order type, liquidity, spread, slippage, position size, stop, drawdown, expectancy, journal</li>
+          <li>the statement that this course is education and recommends no security</li>
+          <li>what this course will and will not make you able to do</li>
+          <li>the first task: place one demo order and read back its fill price, its charges and its status</li>
+        </ul>
+        <h4>Practice in the tool:</h4>
+        <p>place one demo order and read back its fill price, its charges and its status</p>
+        <h4>Module 2: Order types in practice</h4>
+<ul class="syllabus-list">
+          <li>Market, limit, stop and stop-limit</li>
+          <li>what each does when the price moves fast</li>
+          <li>a limit order that never fills</li>
+          <li>a market order in a thin stock</li>
+          <li>validity and the end of the day</li>
+          <li>the difference between the price you asked for and the price you got</li>
+        </ul>
+        <h4>Practice in the tool:</h4>
+        <p>place a market, a limit and a stop order on the demo terminal, and record</p>
+        <p>how each one filled</p>
+        <h4>Module 3: Liquidity and market depth</h4>
+<ul class="syllabus-list">
+          <li>The order book and the spread</li>
+          <li>volume against depth</li>
+          <li>what happens to a large order in a thin stock</li>
+          <li>the time of day when liquidity disappears</li>
+          <li>why the same size is easy in one share and impossible in another</li>
+        </ul>
+        <h4>Practice in the tool:</h4>
+        <p>read the depth window on a liquid and an illiquid stock, and write what</p>
+        <p>your order would do to each</p>
+        <h4>This week’s assessed work: P1, The order study.</h4>
+        <p>The brief, the deliverable and the marking</p>
+        <p>criteria are set out in full under The six projects.</p>
+        <h3>Week 2</h3>
+        <h4>Module 4: Slippage, charges and the real cost of a trade</h4>
+<ul class="syllabus-list">
+          <li>The difference between the expected and the filled price</li>
+          <li>brokerage, STT, exchange fee, GST, stamp duty and the SEBI fee on both legs</li>
+          <li>the round-trip cost as a percentage</li>
+          <li>how many trades a month a small account can afford</li>
+          <li>the tax on short and long term gains in outline</li>
+        </ul>
+        <h4>Practice in the tool:</h4>
+        <p>work out the true cost of one trade including slippage and every charge</p>
+        <h4>Module 5: Position sizing</h4>
+<ul class="syllabus-list">
+          <li>The risk amount per trade and why it is a percentage of the account</li>
+          <li>the distance to the stop deciding the quantity</li>
+          <li>the arithmetic on one sheet</li>
+          <li>what happens to size when the stop is wide</li>
+          <li>why a smaller size is not a smaller ambition</li>
+        </ul>
+        <h4>Practice in the tool:</h4>
+        <p>size three trades by a written rule, and show what each one risks</p>
+        <h4>Module 6: Stops that mean something</h4>
+<ul class="syllabus-list">
+          <li>A stop where the reason for the trade is wrong, not where the loss feels tolerable</li>
+          <li>a stop inside the noise</li>
+          <li>a stop too far to be affordable</li>
+          <li>a stop that does not guarantee a price</li>
+          <li>a gap through the stop</li>
+          <li>the rule you write before you enter</li>
+        </ul>
+        <h4>Practice in the tool:</h4>
+        <p>place a stop from the chart rather than from the money, and record what</p>
+        <p>would invalidate the idea</p>
+        <h4>This week’s assessed work: P2, The sizing sheet.</h4>
+        <p>The brief, the deliverable and the marking</p>
+        <p>criteria are set out in full under The six projects.</p>
+        <h3>Week 3</h3>
+        <h4>Module 7: Drawdown and recovery</h4>
+<ul class="syllabus-list">
+          <li>A drawdown as a percentage and in rupees</li>
+          <li>why a 50 per cent loss needs a 100 per cent gain</li>
+          <li>the losing streak that is normal</li>
+          <li>what a plan does during one</li>
+          <li>the point at which a plan says stop for the week</li>
+        </ul>
+        <h4>Practice in the tool:</h4>
+        <p>calculate the recovery needed after a 10, 30 and 50 percent drawdown,</p>
+        <p>and write what that means for your size</p>
+        <h4>Module 8: Hedging and the instruments in outline</h4>
+<ul class="syllabus-list">
+          <li>What a hedge is meant to do</li>
+          <li>futures and options described only as instruments with expiry and leverage</li>
+          <li>why leverage changes the arithmetic of a loss</li>
+          <li>what this course does not teach and where those instruments belong</li>
+          <li>the risk of using them to recover a loss</li>
+        </ul>
+        <h4>Practice in the tool:</h4>
+        <p>describe one hedge in plain words, and say what it costs and what it does</p>
+        <p>not remove</p>
+        <h4>Module 9: A written plan</h4>
+<ul class="syllabus-list">
+          <li>What you trade and what you never trade</li>
+          <li>the setup and the evidence it exists</li>
+          <li>the entry, the stop, the target and the size</li>
+          <li>the maximum number of open positions</li>
+          <li>the daily and weekly loss limits</li>
+          <li>when you do not trade at all</li>
+          <li>the one page you keep in front of you</li>
+        </ul>
+        <h4>Practice in the tool:</h4>
+        <p>write the plan with the entry, the exit, the size and the reason, and the rule</p>
+        <p>for not trading</p>
+        <h4>This week’s assessed work: P3, The written plan.</h4>
+        <p>The brief, the deliverable and the marking</p>
+        <p>criteria are set out in full under The six projects.</p>
+        <h3>Week 4</h3>
+        <h4>Module 10: The decision journal</h4>
+<ul class="syllabus-list">
+          <li>What to record before the trade: the setup, the reason, the size, the stop, the target and the state you are in</li>
+          <li>what to record after: the fill, the exit, the reason for the exit and what you felt</li>
+          <li>why the reason matters more than the result</li>
+          <li>a weekly read of your own journal</li>
+        </ul>
+        <h4>Practice in the tool:</h4>
+        <p>start the journal and record ten paper trades with the reason written before</p>
+        <p>the outcome was known</p>
+        <h4>Module 11: Reviewing sixty trades</h4>
+<ul class="syllabus-list">
+          <li>Grouping by setup and by mistake</li>
+          <li>the expectancy arithmetic</li>
+          <li>the three mistakes that cost the most</li>
+          <li>the trades you should not have taken</li>
+          <li>what to change and what to leave alone</li>
+          <li>the review that produces one change, not ten</li>
+        </ul>
+        <h4>Practice in the tool:</h4>
+        <p>review the journal and write what you actually did rather than what you</p>
+        <p>intended</p>
+        <h4>Module 12: Execution under pressure</h4>
+<ul class="syllabus-list">
+          <li>The trade that moves against you immediately</li>
+          <li>the urge to add to a loser</li>
+          <li>the winner closed too early</li>
+          <li>trading after a loss</li>
+          <li>the physical signs of a bad decision</li>
+          <li>a rule for stepping away</li>
+          <li>the person who trades to feel something</li>
+        </ul>
+        <h4>Practice in the tool:</h4>
+        <p>take three supplied fast-moving cases and write the decision you would</p>
+        <p>make and the rule it comes from</p>
+        <h4>This week’s assessed work: P4, The journal.</h4>
+        <p>The brief, the deliverable and the marking</p>
+        <p>criteria are set out in full under The six projects.</p>
+        <h3>Week 5</h3>
+        <h4>Module 13: Brokers, platforms and what to check</h4>
+<ul class="syllabus-list">
+          <li>The tariff page and the charges that are not in the headline</li>
+          <li>the platform’s behaviour at the open</li>
+          <li>what a broker may and may not do with your shares</li>
+          <li>the margin facility and its cost</li>
+          <li>a second broker as a check</li>
+          <li>where to complain</li>
+        </ul>
+        <h4>Practice in the tool:</h4>
+        <p>write the checklist you would use before opening a real account</p>
+        <h4>Module 14: What the market does to a plan</h4>
+<ul class="syllabus-list">
+          <li>A trending market and a ranging one</li>
+          <li>a gap at the open</li>
+          <li>a circuit limit</li>
+          <li>a stock that stops trading</li>
+          <li>a corporate action that changes the price</li>
+          <li>what a plan says about each</li>
+          <li>why a plan that only works in one condition is not a plan</li>
+        </ul>
+        <h4>Practice in the tool:</h4>
+        <p>take three supplied market days and write what your plan says to do on</p>
+        <p>each</p>
+        <h4>Module 15: Records, tax and the honest summary</h4>
+<ul class="syllabus-list">
+          <li>A year of trades in one sheet: turnover, charges, gains, losses and the tax position</li>
+          <li>what a tax professional needs</li>
+          <li>what the broker’s statement already contains</li>
+          <li>the one-page summary you keep for yourself</li>
+        </ul>
+        <h4>Practice in the tool:</h4>
+        <p>build the record sheet and write the honest summary of sixty paper trades</p>
+        <h4>This week’s assessed work: P5, The sixty-trade review.</h4>
+        <p>The brief, the deliverable and the</p>
+        <p>marking criteria are set out in full under The six projects.</p>
+        <h3>Week 6</h3>
+        <h4>Module 16: Integration: the plan and the journal handed over</h4>
+<ul class="syllabus-list">
+          <li>No new technique. The student finishes the written plan and the sixty-trade journal, computes the expectancy, names the three costliest mistakes and presents both to someone who has not seen the course. Then the portfolio is assembled with the marked rubrics and a five-minute walkthrough is recorded</li>
+        </ul>
+        <h4>Practice in the tool:</h4>
+        <p>finish the plan and the journal, and hand them over with the review of what</p>
+        <p>you actually did</p>
+        <h4>This week’s assessed work: P6, The handover.</h4>
+        <p>The brief, the deliverable and the marking</p>
+        <p>criteria are set out in full under The six projects.</p>
+        <h3>Week 7</h3>
+        <h4>This week’s assessed work: Exercise, the second pass at the worst mistake.</h4>
+        <p>Take the</p>
+        <p>mistake that cost you most in the sixty trades and rebuild the rule that would have prevented it. Test the rule against the same sixty trades and record how many it would have stopped and what it would have cost in missed winners. Deliverable: One rule, tested against the sixty trades. Marked on: The rule is testable; both effects are counted; the trade-off is stated.</p>
+        <h3>Week 8</h3>
+        <h4>This week’s assessed work: Exercise, the reading pass.</h4>
+        <p>Read the two chapters in the</p>
+        <p>course reading list on risk of ruin and position sizing and write one page on the one number in your own plan that the reading says is too large. Deliverable: A one-page reading response. Marked on: The reading is used; the number is identified from the student’s own plan; the correction is written.</p>
+        <h2>The six projects</h2>
+        <p>The six projects are a ladder. Each one removes a support and adds a demand, and the six together become the portfolio an employer sees.</p>
+        <h3>P1: The order study</h3>
+        <p>Set in week 1. Due at the end of week 1. Place five demo orders on the same share: a market order, a limit order inside the spread, one far outside, a stop and a stop-limit. Record the requested price, the fill, the charges and the status for each. Hand in the record. In three sentences, say which order you would use for a size you actually needed to exit.</p>
+<ul class="syllabus-list">
+          <li>Deliverable: A five-order record with fills and charges.</li>
+          <li>Marked on: All five orders are correct; fills are compared to requests; the conclusion follows the evidence.</li>
+          <li>Time: 2.5 hours.</li>
+        </ul>
+        <h3>P2: The sizing sheet</h3>
+        <p>Set in week 2. Due at the end of week 2. Build a sizing sheet: account size, risk per trade, distance to the stop, and the quantity that follows. Run it for five shares with different stop distances and one wide stop that makes the size tiny. Hand in the sheet and a paragraph on what the wide stop told you.</p>
+<ul class="syllabus-list">
+          <li>Deliverable: A sizing sheet and a paragraph on the wide-stop case.</li>
+          <li>Marked on: The arithmetic is right; the wide stop is handled honestly; the sheet is reusable.</li>
+          <li>Time: 2.5 hours.</li>
+        </ul>
+        <h3>P3: The written plan</h3>
+        <p>Set in week 3. Due at the end of week 3. Write the one-page plan: what you trade, the setup, the entry, stop, target and size rules, the maximum open positions, the daily and weekly loss limits and when you do not trade. Give it to someone who will try to find the hole in it. Hand in the plan and the hole they found.</p>
+<ul class="syllabus-list">
+          <li>Deliverable: A one-page trading plan and one reader’s objection.</li>
+          <li>Marked on: Every rule is testable; the limits are explicit; the objection is answered.</li>
+          <li>Time: 3 hours.</li>
+        </ul>
+        <h3>P4: The journal</h3>
+        <p>Set in week 4. Due at the end of week 4. Keep the journal for twenty demo trades: the setup, the reason, the size, the stop, the target and your state before entering; then the fill, the exit and the reason for it. Hand in the twenty entries. In three sentences, say which entry shows a decision you would not repeat.</p>
+<ul class="syllabus-list">
+          <li>Deliverable: Twenty journal entries.</li>
+          <li>Marked on: Every entry is written before the outcome; the reasons are specific; the reflection is honest.</li>
+          <li>Time: 3.5 hours.</li>
+        </ul>
+        <h3>P5: The sixty-trade review</h3>
+        <p>Set in week 5. Due at the end of week 5. Complete sixty demo trades across at least four weeks and review them: expectancy by setup, the three costliest mistakes, the trades you should not have taken, and one change you will make. Hand in the review and the journal. In three sentences, say what the review would have missed if you had only looked at the profit.</p>
+<ul class="syllabus-list">
+          <li>Deliverable: A sixty-trade review with expectancy arithmetic.</li>
+          <li>Marked on: The arithmetic is right; the mistakes are named; one change is committed to.</li>
+          <li>Time: 3.5 hours.</li>
+        </ul>
+        <h3>P6: The handover</h3>
+        <p>Set in week 6. Set in the last module, due within ten days of the course ending. Hand the whole thing to a mentor: the plan, the sizing sheet, the journal, the sixty-trade review, the year’s cost and tax summary, and a page on what you would do differently in the next sixty trades. Record a five-minute walkthrough of one trade from decision to exit. Hand in the pack and the recording.</p>
+<ul class="syllabus-list">
+          <li>Deliverable: A trading pack and a five-minute recording.</li>
+          <li>Marked on: Every number traces to the journal; the review is honest; the recording explains the decision.</li>
+          <li>Time: 4 to 6 hours.</li>
+        </ul>
+        <h2>Assessment and certificate</h2>
+        <p>Weights:</p>
+<ul class="syllabus-list">
+          <li>Coursework, meaning the six projects and the weekly work: 40 percent.</li>
+          <li>Final practical, a task done live or recorded with a time limit: 30 percent.</li>
+          <li>Spoken walkthrough and questions on one project: 20 percent.</li>
+          <li>Attendance and participation: 10 percent.</li>
+        </ul>
+        <p>The pass rule:</p>
+<ul class="syllabus-list">
+          <li>40 percent or more overall, and</li>
+          <li>at least 40 percent on the final practical, and</li>
+          <li>all six projects submitted.</li>
+        </ul>
+        <p>Grades: Pass 40 to 54. Merit 55 to 69. Distinction 70 and above. The score is printed on the certificate, not only the grade. Feedback is spoken and comes within three days of each piece of work. The final practical is a 60-minute unseen task: given an account size, a risk limit and a stop distance, size the position, work out the round-trip cost, and write the plan entry you would make before placing it. The certificate states the course name and level, the length and total hours, the date of completion, the overall score and grade, the assessment method in one line, the six project titles, a certificate ID, and the address accessibleknowledgehub@gmail.com for an employer to verify it.</p>
+        <h2>Accessibility</h2>
+<ul class="syllabus-list">
+          <li>The screen reader is on from the first minute of the first class. No lesson begins with “look at the screen”.</li>
+          <li>NVDA is the default; the JAWS route is given wherever the keys or the announcements differ.</li>
+          <li>Every task is keyboard only, taught as keys named aloud in order.</li>
+          <li>The student is taught to hear the context: the order type, the quantity, the fill price, the position size and the running loss.</li>
+          <li>Every handout is a tagged PDF or a Word file with real headings. Every chart, image or diagram that carries meaning has alt text, and the course teaches the student to write it.</li>
+          <li>Versions are pinned: Windows 11, NVDA 2024 or later, a browser, a spreadsheet, a free broker demo account (no money deposited).</li>
+          <li>Extra time of 25 percent is given in every assessment by default, and more on request.</li>
+          <li>The final practical is done in the tool itself, with the examiner hearing the screen reader output. No task needs a mouse, colour, drag and drop, or an image-only question.</li>
+          <li>Class recordings and a written summary of each class are provided.</li>
+        </ul>
+        <p>Accessible Study Hub exists to teach this subject to visually impaired people, low vision people and people with disabilities. Every class in this course is built so that a visually impaired or low vision student can follow it from the first minute without asking for an exception: the screen reader is on, the keyboard does the work, and the material is written to be heard.</p>
+        <h2>What comes next</h2>
+        <p>Fundamental and Technical Analysis teaches how to form a view. Basics of Stock Market covers the mechanics from the beginning. Mutual Funds, REITs, InvITs and ETFs is the route for a basket rather than single shares. This course does not repeat any of them.</p>
+        <h2>Disclaimer</h2>
+        <p>This course is for education. It is not advice, and nothing in it is a recommendation to act in any particular way. Every decision a student takes with what they learn here is their own. This course is not investment advice and nothing in it is a recommendation to buy, hold or sell any security. No company is named as a suggestion. Markets carry risk, including the loss of the money invested.</p>
+        <h2>Contact and credits</h2>
+        <p>Accessible Study Hub, Hyderabad, India Email: accessibleknowledgehub@gmail.com Prepared by Vishal Jain.</p>
+      </div>
+      <p><a href="courses.html">Back to all courses</a></p>  </div>
+</main>
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div>
+        <p class="footer-title">Accessible Study Hub</p>
+        <p><span data-hi="बाड़मेर, राजस्थान, भारत। ईमेल ">Barmer, Rajasthan, India. Email </span><a href="mailto:accessiblestudyhub@gmail.com">accessiblestudyhub@<wbr>gmail.com</a></p>
+      </div>
+      <div>
+        <h2 class="footer-heading" data-hi="नीति और सुगम्यता">Policies and accessibility</h2>
+        <ul role="list" class="footer-links">
+          <li><a href="accessibilitystatement.html" data-hi="एक्सेसिबिलिटी विवरण">Accessibility Statement</a></li>
+          <li><a href="privacypolicy.html" data-hi="गोपनीयता नीति">Privacy Policy</a></li>
+          <li><a href="termsandconditions.html" data-hi="नियम और शर्तें">Terms and Conditions</a></li>
+        </ul>
+        <p data-hi="यह साइट WCAG 2.2 स्तर AA को पूरा करने का लक्ष्य रखती है।">This site aims to meet WCAG 2.2 Level AA.</p>
+      </div>
+    </div>
+  </div>
+</footer>
+<script src="site.js"></script>
+<script type="module" src="site-auth.js"></script>
+
+</body>
+</html>

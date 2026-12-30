@@ -1,0 +1,642 @@
+<!DOCTYPE html>
+<html lang="en-IN" data-lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Basics of Stock Market: course syllabus - Accessible Study Hub</title>
+<meta name="description" content="Course syllabus for Basics of Stock Market: modules, weeks, projects and fees.">
+<link rel="stylesheet" href="styles.css">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+</head>
+<body>
+<a class="skip-link" href="#main">Skip to main content</a>
+<header class="site-header">
+  <div class="wrap">
+    <div class="header-top">
+    <p class="site-name"><a href="index.html">Accessible Study Hub</a></p>
+    <div class="account-bar">
+      <p id="account-bar-status" class="account-status-text" data-hi="साइन इन नहीं हैं।">Not signed in.</p>
+      <ul role="list" class="account-links">
+        <li><button type="button" id="account-bar-signin" class="link-button" aria-expanded="false" aria-controls="account-app" data-hi="साइन इन करें">Sign in</button></li>
+        <li><button type="button" id="account-bar-create" class="link-button" data-hi="नया खाता बनाएँ">Create an account</button></li>
+      </ul>
+      <p id="account-bar-note" class="account-note" role="status" hidden></p>
+      <noscript><p class="account-note">Signing in needs JavaScript, which is switched off in this browser. Everything else on this site works without it: the courses, the pages, and the forms, which open your email app.</p></noscript>
+    </div>
+
+    </div>
+    <nav aria-label="Main" data-aria-hi="मुख्य मेन्यू">
+      <button type="button" id="menu-toggle" class="menu-toggle" aria-expanded="true" aria-controls="main-menu" data-hi="मेन्यू">Menu</button>
+      <div id="main-menu" class="menu-panel">
+          <ul class="nav-list" role="list">
+        <li><a href="index.html" data-hi="होम">Home</a></li>
+        <li><a href="aboutus.html" data-hi="हमारे बारे में">About us</a></li>
+        <li><a href="courses.html" aria-current="page" data-hi="कोर्स">Courses</a></li>
+        <li><a href="registrations.html" data-hi="रजिस्ट्रेशन">Registrations</a></li>
+        <li><a href="downloadtheapp.html" data-hi="ऐप डाउनलोड करें">Download the app</a></li>
+        <li><a href="blog.html" data-hi="ब्लॉग">Blog</a></li>
+        <li><a href="contactus.html" data-hi="संपर्क करें">Contact us</a></li>
+          </ul>
+          <ul class="nav-list nav-legal" role="list">
+        <li><a href="accessibilitystatement.html" data-hi="एक्सेसिबिलिटी विवरण">Accessibility Statement</a></li>
+        <li><a href="privacypolicy.html" data-hi="गोपनीयता नीति">Privacy Policy</a></li>
+        <li><a href="termsandconditions.html" data-hi="नियम और शर्तें">Terms and Conditions</a></li>
+          </ul>
+      </div>
+    </nav>
+    <section id="account-app" class="account-panel" aria-labelledby="account-panel-title" hidden>
+      <h2 id="account-panel-title" data-hi="आपका खाता">Your account</h2>
+      <p id="account-status" role="status"></p>
+
+      <div id="account-signed-in" hidden>
+        <p><span data-hi="आप साइन इन हैं: ">You are signed in as </span><strong id="account-email"></strong><span data-hi="।">.</span></p>
+        <p data-hi="इस वेबसाइट के फ़ॉर्म आपका खाता साथ ले जाते हैं, इसलिए आपको एक ही जानकारी दो बार नहीं देनी पड़ती।">Forms on this website will carry your account with them, so you do not have to give the same details twice.</p>
+
+        <h3 data-hi="आपकी प्रोफ़ाइल">Your profile</h3>
+        <dl id="account-profile" class="account-facts"></dl>
+        <p id="account-profile-empty" role="status" hidden data-hi="इस खाते के साथ अभी कोई प्रोफ़ाइल जानकारी नहीं मिली।">We could not find any profile details saved against this account yet.</p>
+
+        <h3 data-hi="आपके कोर्स">Your courses</h3>
+        <p id="account-courses" role="status" data-hi="आपके खाते के कोर्स देखे जा रहे हैं।">Checking the courses on your account.</p>
+
+        <h3 data-hi="आपके रजिस्ट्रेशन">Your registrations</h3>
+        <p id="account-registrations" role="status" data-hi="आपके खाते के रजिस्ट्रेशन देखे जा रहे हैं।">Checking the registrations on your account.</p>
+
+        <h3 data-hi="आपके सबमिशन">Your submissions</h3>
+        <p id="account-submissions" role="status" data-hi="आपके खाते के सबमिशन देखे जा रहे हैं।">Checking the submissions on your account.</p>
+
+        <p><button type="button" id="account-signout" class="secondary" data-hi="साइन आउट करें">Sign out</button></p>
+      </div>
+
+      <div id="account-signed-out">
+        <h3 data-hi="Google से साइन इन करें">Sign in with Google</h3>
+        <p data-hi="अगर आप Accessible Study Hub ऐप में Google इस्तेमाल करते हैं, तो यहाँ उसी Google खाते से साइन इन करें। यह वही खाता है, नया नहीं।">If you already use Google with the Accessible Study Hub app, sign in here with that same Google account. It is the same account, not a new one.</p>
+        <p><button type="button" id="google-signin" class="secondary" aria-describedby="google-note" data-hi="Google से साइन इन करें">Sign in with Google</button></p>
+        <p id="google-note" role="status"></p>
+
+        <h3 data-hi="अपने ईमेल पते से साइन इन करें">Sign in with your email address</h3>
+        <p data-hi="ऐप में जो खाता आपके पास पहले से है वही इस्तेमाल करें: वही ईमेल पता और पासवर्ड यहाँ भी चलता है।">Use the account you already have in the Android app: the same email address and password work here.</p>
+        <form id="signin-form" class="account-form" novalidate>
+          <p class="error-summary" id="signin-error" role="alert" tabindex="-1" hidden></p>
+          <div class="form-field">
+            <label for="signin-email" data-hi="ईमेल पता">Email address</label>
+            <input type="email" id="signin-email" name="email" autocomplete="email" spellcheck="false" maxlength="254" required>
+          </div>
+          <div class="form-field">
+            <label for="signin-password" data-hi="पासवर्ड">Password</label>
+            <input type="password" id="signin-password" name="password" autocomplete="current-password" required>
+          </div>
+          <p><button type="submit" data-hi="साइन इन करें">Sign in</button></p>
+          <p><button type="button" class="secondary" id="reset-password" data-hi="पासवर्ड भूल गए?">Forgot your password?</button></p>
+          <p id="signin-note" role="status"></p>
+        </form>
+
+        <h3 data-hi="नया खाता बनाएँ">Create an account</h3>
+        <p data-hi="नए हैं? एक खाता बनाएँ और उसे वेबसाइट और ऐप दोनों में इस्तेमाल करें।">New here? Create one account and use it on the website and in the app.</p>
+        <form id="create-form" class="account-form" novalidate>
+          <p class="error-summary" id="create-error" role="alert" tabindex="-1" hidden></p>
+          <div class="form-field">
+            <label for="create-name" data-hi="आपका नाम">Your name</label>
+            <input type="text" id="create-name" name="name" autocomplete="name" maxlength="100" required>
+          </div>
+          <div class="form-field">
+            <label for="create-email" data-hi="ईमेल पता">Email address</label>
+            <input type="email" id="create-email" name="email" autocomplete="email" spellcheck="false" maxlength="254" required>
+          </div>
+          <div class="form-field">
+            <label for="create-password" data-hi="पासवर्ड चुनें">Choose a password</label>
+            <input type="password" id="create-password" name="password" autocomplete="new-password" aria-describedby="create-password-hint" required>
+            <span class="hint" id="create-password-hint" data-hi="कम से कम 6 अक्षर। यही पासवर्ड Android ऐप में भी चलेगा।">At least 6 characters. You will use the same password in the Android app.</span>
+          </div>
+          <p><button type="submit" data-hi="मेरा खाता बनाएँ">Create my account</button></p>
+          <p id="create-note" role="status"></p>
+        </form>
+      </div>
+    </section>
+  </div>
+</header>
+
+<main id="main" tabindex="-1">
+  <div class="wrap">
+      <div class="page-header">
+        <h1>Basics of Stock Market</h1>
+        <p class="lead">How the Indian stock market actually works: shares, exchanges, indices, accounts, orders, corporate actions and risk, from the keyboard.</p>
+      </div>
+      <div class="syllabus">
+        <h2>About this course</h2>
+        <p>This course covers Basics of Stock Market, for students, beginners, working professionals and people with disabilities who want to understand how the stock market works. It runs in the 18 modules in this order: what the stock market is, the Indian financial market structure, the exchanges, shares, indices, demat and trading accounts, orders, buying and selling, the terminology, corporate actions, an introduction to fundamental analysis, the market participants, investing against trading, derivatives, risk and investor protection, the platforms, the practical training module, and the final projects. The four projects and the five-part marks assessment close the course, the accessibility and assistive technology section stands on its own, and the whole thing is keyboard-first with a screen reader.</p>
+        <h2>Course at a glance</h2>
+<ul class="syllabus-list">
+          <li>Course: Basics of Stock Market</li>
+          <li>Group: Finance</li>
+          <li>Provider: Accessible Study Hub</li>
+          <li>Level: Basic</li>
+          <li>Length: 1.5 months, 6 weeks</li>
+          <li>Total hours: about 105 hours of student work, of which 30 are live class hours</li>
+          <li>Classes: five one-hour classes a week, Monday to Friday, so 5 live hours a week</li>
+          <li>Weekend: Saturday and Sunday are for the week’s assignment. There are no classes at the weekend.</li>
+          <li>Class length: one hour</li>
+          <li>Modules: 18, three a week</li>
+          <li>Format: taught screen-reader first and keyboard only, and taken live, recorded, or one to one</li>
+          <li>Screen readers: NVDA 2024 or later on Windows 11, with the JAWS 2024 route given wherever the keys differ</li>
+          <li>Class size: 12 to 15 students</li>
+          <li>Teacher ratio: one teacher to 12 students, plus a teaching assistant above 12</li>
+          <li>Coursework: one piece of assessed work every week and the four projects</li>
+          <li>Fee: Rs 1,500 live</li>
+          <li>Recorded: Rs 1,000</li>
+          <li>Self coaching, one to one: Rs 2,000</li>
+          <li>Status: Coming Soon</li>
+        </ul>
+        <h2>Three ways to take this course</h2>
+<ul class="syllabus-list">
+          <li>Recorded. The classes are watched at any time, to suit the student’s own schedule.</li>
+          <li>Live stream with other members. The class runs live with a group, and the timing is decided by what suits the majority of that group.</li>
+          <li>Self coaching, one to one. The student works at a time they choose, to their own schedule, with the teacher to themselves.</li>
+        </ul>
+        <p>The three fees are in Course at a glance.</p>
+        <h2>Course introduction</h2>
+        <p>This course introduces the Indian stock market, investment terminology, stock exchanges, trading accounts, company shares, market indices, and the process of buying and selling shares. It is designed for students, beginners, working professionals and people with disabilities who want to understand how the stock market works.</p>
+        <h2>Expected learning outcomes</h2>
+        <p>understand how the Indian stock market works; how companies issue shares; how investors buy and sell stocks; how to interpret basic market information; and how to manage common investment risks.</p>
+        <h2>Accessibility and assistive technology</h2>
+<ul class="syllabus-list">
+          <li>Accessible stock market websites and applications.</li>
+          <li>Keyboard navigation.</li>
+          <li>JAWS and NVDA screen readers.</li>
+          <li>TalkBack.</li>
+          <li>Understanding stock data through tables.</li>
+          <li>Accessible market news and financial reports.</li>
+          <li>Magnification and contrast.</li>
+          <li>Accessible Excel portfolio tracking.</li>
+          <li>Captions and transcripts for lessons.</li>
+          <li>Alternative formats for learning materials.</li>
+        </ul>
+        <h2>The time this course takes</h2>
+        <p>The course is also described as forty-five to sixty hours.</p>
+        <h2>What you will be able to do</h2>
+<ul class="syllabus-list">
+          <li>Understand the Indian stock market.</li>
+          <li>Learn how shares and companies work.</li>
+          <li>Understand NSE and BSE.</li>
+          <li>Understand demat and trading accounts.</li>
+          <li>Learn how to buy and sell shares.</li>
+          <li>Understand market indices.</li>
+          <li>Learn basic company financial terminology.</li>
+          <li>Understand investment risks.</li>
+          <li>Build a basic investment plan.</li>
+        </ul>
+        <h2>Prerequisites</h2>
+<ul class="syllabus-list">
+          <li>You can start Windows, sign in and use a browser, or you have passed Basic Computer.</li>
+          <li>You can type on a keyboard, or you are willing to practise.</li>
+          <li>You can start NVDA or JAWS and read a window, a table and a web page with it.</li>
+          <li>You have Excel, or the free web version, for the tracker in the practical module.</li>
+          <li>No previous knowledge of the markets is needed, and no money is invested anywhere in this course.</li>
+        </ul>
+        <h2>How the course is taught</h2>
+<ul class="syllabus-list">
+          <li>Every class is demonstrated live with the screen reader speaking, and the student follows along on their own machine.</li>
+          <li>Every task is taught from the keyboard, with the keys named aloud in order. Nothing depends on a mouse, on colour, or on seeing the screen.</li>
+          <li>NVDA is the default screen reader. Where JAWS needs a different key or a different setting, both routes are given.</li>
+          <li>Every module carries a practice task in the tool. The modules in a week give that week’s practice, and the week’s single piece of assessed work is set out separately below them.</li>
+          <li>Every week carries one piece of assessed work. It is marked within three days with spoken feedback that names one thing to keep and one thing to change.</li>
+          <li>A failed project may be resubmitted once, within a week, and the resubmission is marked rather than the first attempt.</li>
+          <li>The student receives every handout as a tagged PDF or a Word file with real headings, so it can be navigated by heading with a screen reader.</li>
+        </ul>
+        <h2>Course outline</h2>
+        <p>The course runs for 6 weeks, three modules a week, and 30 one-hour classes. Classes run Monday to Friday, and Saturday and Sunday are for the week’s assignment. Module 1 is the introduction and starts from zero; the last module is integration, where no new technique is taught and the hardest task is done end to end.</p>
+        <h3>Week 1</h3>
+        <h4>Module 1: Introduction to the stock market</h4>
+<ul class="syllabus-list">
+          <li>meaning of the stock market</li>
+          <li>why companies raise money</li>
+          <li>why investors purchase shares</li>
+          <li>meaning of ownership</li>
+          <li>primary market</li>
+          <li>secondary market</li>
+          <li>capital formation</li>
+          <li>stock market participants</li>
+          <li>role of investors and traders</li>
+          <li>benefits and risks of investing</li>
+        </ul>
+        <h4>Practice in the tool:</h4>
+        <p>write down, in two sentences each, why a company sells shares and why</p>
+        <p>a person buys them</p>
+        <h4>Module 2: Indian financial market structure</h4>
+<ul class="syllabus-list">
+          <li>financial markets in India</li>
+          <li>money market</li>
+          <li>capital market</li>
+          <li>equity market</li>
+          <li>debt market</li>
+          <li>derivatives market</li>
+          <li>commodity market</li>
+          <li>currency market</li>
+          <li>role of SEBI</li>
+          <li>role of stock exchanges</li>
+          <li>role of brokers</li>
+          <li>depositories</li>
+        </ul>
+        <h4>Practice in the tool:</h4>
+        <p>draw the structure from memory and place SEBI, the exchanges, the</p>
+        <p>brokers and the depositories on it</p>
+        <h4>Module 3: Stock exchanges</h4>
+<ul class="syllabus-list">
+          <li>NSE</li>
+          <li>BSE</li>
+          <li>history of Indian stock exchanges</li>
+          <li>stock exchange functions</li>
+          <li>listing of companies</li>
+          <li>trading sessions</li>
+          <li>market holidays</li>
+          <li>trading mechanisms</li>
+          <li>electronic trading</li>
+          <li>settlement process</li>
+        </ul>
+        <h4>Practice in the tool:</h4>
+        <p>find the trading session times and one market holiday on both exchange</p>
+        <p>websites</p>
+        <h4>This week’s assessed work: Exercise, the market, the exchanges and the accounts.</h4>
+        <p>Do</p>
+        <p>the practical work of modules 1 to 6 in one sitting: the two-sentence note on why shares exist, the market structure drawn from memory, the session times, one company shareholding pattern, NIFTY 50 against SENSEX for a day, and the two accounts. Deliverable: The completed work and the note. Marked on: It is complete; it works with a screen reader; the note is honest.</p>
+        <h3>Week 2</h3>
+        <h4>Module 4: Understanding shares</h4>
+<ul class="syllabus-list">
+          <li>meaning of a share</li>
+          <li>equity shares</li>
+          <li>preference shares</li>
+          <li>face value</li>
+          <li>market price</li>
+          <li>book value</li>
+          <li>issue price</li>
+          <li>share capital</li>
+          <li>authorised capital</li>
+          <li>paid-up capital</li>
+          <li>outstanding shares</li>
+          <li>shareholding pattern</li>
+        </ul>
+        <h4>Practice in the tool:</h4>
+        <p>take one listed company and find its face value, market price and</p>
+        <p>shareholding pattern</p>
+        <h4>Module 5: Stock market indices</h4>
+<ul class="syllabus-list">
+          <li>meaning of an index</li>
+          <li>NIFTY 50</li>
+          <li>SENSEX</li>
+          <li>NIFTY Bank</li>
+          <li>NIFTY IT</li>
+          <li>sectoral indices</li>
+          <li>index constituents</li>
+          <li>market capitalisation weighting</li>
+          <li>free-float market capitalisation</li>
+          <li>index movements</li>
+          <li>understanding points and percentage changes</li>
+        </ul>
+        <h4>Practice in the tool:</h4>
+        <p>compare NIFTY 50 and SENSEX for one day and explain the difference</p>
+        <p>between the points and the percentage</p>
+        <h4>Module 6: Demat and trading accounts</h4>
+<ul class="syllabus-list">
+          <li>meaning of a demat account</li>
+          <li>meaning of a trading account</li>
+          <li>difference between them</li>
+          <li>Depository Participants</li>
+          <li>NSDL</li>
+          <li>CDSL</li>
+          <li>KYC</li>
+          <li>PAN and bank linkage</li>
+          <li>nomination</li>
+          <li>account maintenance</li>
+          <li>demat statements</li>
+          <li>account security</li>
+        </ul>
+        <h4>Practice in the tool:</h4>
+        <p>list what each of the two accounts holds, and what a KYC needs before</p>
+        <p>either can open</p>
+        <h4>This week’s assessed work: Exercise, orders, buying and selling.</h4>
+        <p>On a simulator, place a</p>
+        <p>market order and a limit order, read the order book, buy and sell one holding, and read the contract note. Then write your own glossary of the twenty terms in module 9. Deliverable: The completed work and the note. Marked on: It is complete; it works with a screen reader; the note is honest.</p>
+        <h3>Week 3</h3>
+        <h4>Module 7: Stock market orders</h4>
+<ul class="syllabus-list">
+          <li>market order</li>
+          <li>limit order</li>
+          <li>stop-loss order</li>
+          <li>stop-loss market order</li>
+          <li>stop-loss limit order</li>
+          <li>order validity</li>
+          <li>day orders</li>
+          <li>GTT and other broker-specific order features</li>
+          <li>order book</li>
+          <li>trade book</li>
+          <li>holdings</li>
+          <li>positions</li>
+        </ul>
+        <h4>Practice in the tool:</h4>
+        <p>on a broker demo, place a market order and a limit order and read the</p>
+        <p>order book back</p>
+        <h4>Module 8: How to buy and sell shares</h4>
+<ul class="syllabus-list">
+          <li>selecting a company</li>
+          <li>searching for a stock</li>
+          <li>understanding stock symbols</li>
+          <li>checking stock prices</li>
+          <li>placing a buy order</li>
+          <li>understanding order execution</li>
+          <li>selling shares</li>
+          <li>delivery-based investing</li>
+          <li>intraday trading</li>
+          <li>settlement and demat credit</li>
+          <li>contract notes</li>
+          <li>trade confirmation</li>
+        </ul>
+        <h4>Practice in the tool:</h4>
+        <p>walk through a buy and a sell on a simulator and read the contract note it</p>
+        <p>produces</p>
+        <h4>Module 9: Important stock market terminology</h4>
+<ul class="syllabus-list">
+          <li>bull market</li>
+          <li>bear market</li>
+          <li>correction</li>
+          <li>crash</li>
+          <li>rally</li>
+          <li>volatility</li>
+          <li>liquidity</li>
+          <li>volume</li>
+          <li>turnover</li>
+          <li>market capitalisation</li>
+          <li>free float</li>
+          <li>circuit limits</li>
+          <li>upper circuit</li>
+          <li>lower circuit</li>
+          <li>dividend</li>
+          <li>bonus shares</li>
+          <li>stock split</li>
+          <li>rights issue</li>
+          <li>buyback</li>
+          <li>pledging</li>
+        </ul>
+        <h4>Practice in the tool:</h4>
+        <p>write your own glossary of all twenty terms in one sentence each, in your</p>
+        <p>own words</p>
+        <h4>This week’s assessed work: P1, A report on the Indian stock market.</h4>
+        <p>The brief, the</p>
+        <p>deliverable and the marking criteria are set out in full under The four projects.</p>
+        <h3>Week 4</h3>
+        <h4>Module 10: Corporate actions</h4>
+<ul class="syllabus-list">
+          <li>dividend</li>
+          <li>interim dividend</li>
+          <li>final dividend</li>
+          <li>special dividend</li>
+          <li>bonus issue</li>
+          <li>stock split</li>
+          <li>reverse stock split</li>
+          <li>rights issue</li>
+          <li>buyback</li>
+          <li>merger</li>
+          <li>demerger</li>
+          <li>record date</li>
+          <li>ex-date</li>
+          <li>payment date</li>
+        </ul>
+        <h4>Practice in the tool:</h4>
+        <p>find one recent corporate action on an exchange page and explain what it</p>
+        <p>did to the share count or the price</p>
+        <h4>Module 11: Introduction to fundamental analysis</h4>
+<ul class="syllabus-list">
+          <li>meaning of fundamental analysis</li>
+          <li>company business model</li>
+          <li>revenue</li>
+          <li>expenses</li>
+          <li>profit</li>
+          <li>assets</li>
+          <li>liabilities</li>
+          <li>equity</li>
+          <li>cash flow</li>
+          <li>earnings per share</li>
+          <li>price-to-earnings ratio</li>
+          <li>price-to-book ratio</li>
+          <li>dividend yield</li>
+          <li>debt-to-equity ratio</li>
+          <li>return on equity</li>
+        </ul>
+        <h4>Practice in the tool:</h4>
+        <p>take one company annual report and find revenue, profit, EPS and return</p>
+        <p>on equity</p>
+        <h4>Module 12: Types of market participants</h4>
+<ul class="syllabus-list">
+          <li>retail investors</li>
+          <li>institutional investors</li>
+          <li>Foreign Portfolio Investors</li>
+          <li>Domestic Institutional Investors</li>
+          <li>mutual funds</li>
+          <li>insurance companies</li>
+          <li>proprietary traders</li>
+          <li>market makers</li>
+          <li>long-term investors</li>
+          <li>short-term traders</li>
+        </ul>
+        <h4>Practice in the tool:</h4>
+        <p>say which participant is on the other side of a typical retail trade, and why</p>
+        <p>that matters</p>
+        <h4>This week’s assessed work: P2, Five companies and their basic financial information.</h4>
+        <p>The brief, the deliverable and the marking criteria are set out in full under The four projects.</p>
+        <h3>Week 5</h3>
+        <h4>Module 13: Investment and trading</h4>
+<ul class="syllabus-list">
+          <li>meaning of investing</li>
+          <li>meaning of trading</li>
+          <li>difference between investing and trading</li>
+          <li>long-term investing</li>
+          <li>short-term investing</li>
+          <li>intraday trading</li>
+          <li>swing trading</li>
+          <li>positional trading</li>
+          <li>delivery trading</li>
+          <li>risk and reward</li>
+        </ul>
+        <h4>Practice in the tool:</h4>
+        <p>write the difference between investing and trading in your own words, with</p>
+        <p>one example of each</p>
+        <h4>Module 14: Introduction to derivatives</h4>
+<ul class="syllabus-list">
+          <li>meaning of derivatives</li>
+          <li>futures</li>
+          <li>options</li>
+          <li>call options</li>
+          <li>put options</li>
+          <li>lot size</li>
+          <li>expiry</li>
+          <li>strike price</li>
+          <li>option premium</li>
+          <li>introduction to open interest</li>
+          <li>risks of derivatives</li>
+        </ul>
+        <h4>Practice in the tool:</h4>
+        <p>read one index option chain and identify the lot size, the expiry and the</p>
+        <p>premium</p>
+        <h4>Module 15: Risk management and investor protection</h4>
+<ul class="syllabus-list">
+          <li>market risk</li>
+          <li>company-specific risk</li>
+          <li>liquidity risk</li>
+          <li>concentration risk</li>
+          <li>volatility risk</li>
+          <li>diversification</li>
+          <li>asset allocation</li>
+          <li>fraud prevention</li>
+          <li>avoiding tips and rumours</li>
+          <li>understanding broker charges</li>
+          <li>understanding taxes and transaction costs</li>
+          <li>investor grievance mechanisms</li>
+          <li>recognising investment scams</li>
+        </ul>
+        <h4>Practice in the tool:</h4>
+        <p>write the five questions you would ask before acting on any tip, and the</p>
+        <p>charges on one sample trade</p>
+        <h4>This week’s assessed work: P3, A sample stock portfolio with investment allocation.</h4>
+        <p>The</p>
+        <p>brief, the deliverable and the marking criteria are set out in full under The four projects.</p>
+        <h3>Week 6</h3>
+        <h4>Module 16: Introduction to stock market platforms</h4>
+<ul class="syllabus-list">
+          <li>broker applications</li>
+          <li>stock watchlists</li>
+          <li>stock information pages</li>
+          <li>price charts</li>
+          <li>company announcements</li>
+          <li>financial results</li>
+          <li>portfolio tracking</li>
+          <li>trading statements</li>
+          <li>research reports</li>
+          <li>reliable information sources</li>
+        </ul>
+        <h4>Practice in the tool:</h4>
+        <p>build a watchlist of five companies and find one announcement and one</p>
+        <p>result for each</p>
+        <h4>Module 17: Practical stock market training</h4>
+<ul class="syllabus-list">
+          <li>create a sample watchlist</li>
+          <li>track five NSE-listed companies</li>
+          <li>compare NIFTY and SENSEX</li>
+          <li>read a company shareholding pattern</li>
+          <li>identify face value and market price</li>
+          <li>understand a contract note</li>
+          <li>calculate profit and loss</li>
+          <li>calculate percentage returns</li>
+          <li>create a basic investment tracker in Excel</li>
+          <li>practise buying and selling through a simulated portfolio</li>
+        </ul>
+        <h4>Practice in the tool:</h4>
+        <p>do all ten practical tasks on a simulator and keep the record in one</p>
+        <p>workbook</p>
+        <h4>Module 18: Final projects</h4>
+<ul class="syllabus-list">
+          <li>a report on the Indian stock market</li>
+          <li>an analysis of five companies and their basic financial information</li>
+          <li>a sample stock portfolio with investment allocation</li>
+          <li>an Excel stock portfolio tracker</li>
+        </ul>
+        <h4>Practice in the tool:</h4>
+        <p>complete the four projects and hand them in as one pack with a one-page</p>
+        <p>index</p>
+        <h4>This week’s assessed work: P4, An Excel stock portfolio tracker.</h4>
+        <p>The brief, the deliverable</p>
+        <p>and the marking criteria are set out in full under The four projects.</p>
+        <h2>The four projects</h2>
+        <p>The four projects are a ladder. Each one removes a support and adds a demand, and the four together become the portfolio an employer sees.</p>
+        <h3>P1: A report on the Indian stock market</h3>
+        <p>Set in week 1. Due at the end of week 3. Write a report on how the Indian stock market works, for somebody who has never invested: the exchanges, the participants, the accounts, how an order becomes a settled trade, and the risks. It must be readable by a screen reader, with real headings, and every fact must be sourced from SEBI, NSE or BSE rather than from memory.</p>
+<ul class="syllabus-list">
+          <li>Deliverable: The report, tagged as a PDF, with a source list.</li>
+          <li>Marked on: Every claim is sourced; the structure is navigable by heading; the risks are stated honestly.</li>
+          <li>Time: 10 hours.</li>
+        </ul>
+        <h3>P2: Five companies and their basic financial information</h3>
+        <p>Set in week 4. Due at the end of week 4. Take five NSE-listed companies from five different sectors and set out, for each: what the company sells, revenue, profit, earnings per share, price-to-earnings, debt-to-equity and dividend yield, with the date of each figure. Then write three sentences on which one you understand least and why.</p>
+<ul class="syllabus-list">
+          <li>Deliverable: The five-company table and the note.</li>
+          <li>Marked on: The figures are current and dated; the ratios are computed correctly; the note is honest.</li>
+          <li>Time: 10 hours.</li>
+        </ul>
+        <h3>P3: A sample stock portfolio with investment allocation</h3>
+        <p>Set in week 5. Due at the end of week 5. Build a sample portfolio on paper with no real money: a stated amount, five to eight holdings, the allocation and the reason for each, the sector spread, and the risk you are accepting. Then write the one event that would make you change the allocation.</p>
+<ul class="syllabus-list">
+          <li>Deliverable: The allocation table and the note.</li>
+          <li>Marked on: The allocation adds up; each holding has a reason; the risk is stated, not implied.</li>
+          <li>Time: 10 hours.</li>
+        </ul>
+        <h3>P4: An Excel stock portfolio tracker</h3>
+        <p>Set in week 6. Due at the end of week 6. Build the tracker in Excel: a holdings sheet, buy and sell entries, quantity, average cost, current value, profit and loss, and percentage return, with the totals on one summary sheet. It must work with the keyboard alone and be readable by a screen reader, with real column headings and no merged cells in the data.</p>
+<ul class="syllabus-list">
+          <li>Deliverable: The workbook and a one-page guide to using it.</li>
+          <li>Marked on: The totals are right; the workbook is navigable by screen reader; the guide is followable.</li>
+          <li>Time: 12 hours.</li>
+        </ul>
+        <h2>Assessment and certificate</h2>
+        <p>Weights:</p>
+<ul class="syllabus-list">
+          <li>Basic stock market terminology: 20 marks.</li>
+          <li>Market structure and accounts: 20 marks.</li>
+          <li>Trading and corporate actions: 20 marks.</li>
+          <li>Practical Excel project: 20 marks.</li>
+          <li>Final examination: 20 marks.</li>
+        </ul>
+        <p>The pass rule:</p>
+<ul class="syllabus-list">
+          <li>40 percent or more overall, and</li>
+          <li>at least 40 percent on the practical Excel project, and</li>
+          <li>all four projects submitted.</li>
+        </ul>
+        <p>Grades: Pass 40 to 54. Merit 55 to 69. Distinction 70 and above. The score is printed on the certificate, not only the grade. Feedback is spoken and comes within three days of each piece of work. The final practical is a final examination and a practical Excel project, with the examiner hearing the screen reader output. The certificate states the course name and level, the length and total hours, the date of completion, the overall score and grade, the assessment method in one line, the five assessment marks, a certificate ID, and the address accessibleknowledgehub@gmail.com for an employer to verify it.</p>
+        <h2>Accessibility</h2>
+<ul class="syllabus-list">
+          <li>The screen reader is on from the first minute of the first class. No lesson begins with “look at the screen”.</li>
+          <li>NVDA is the default; the JAWS route is given wherever the keys or the announcements differ.</li>
+          <li>Every task is keyboard only, taught as keys named aloud in order.</li>
+          <li>The student is taught to hear the context: the exchange, the company or index, the column, the price and the value that has focus</li>
+          <li>Every handout is a tagged PDF or a Word file with real headings. Every chart, image or diagram that carries meaning has alt text, and the course teaches the student to write it.</li>
+          <li>Versions are pinned: Windows 11, a browser for NSE, BSE and a broker platform, Microsoft Excel, NVDA 2024 or later, and JAWS 2024 or later.</li>
+          <li>Extra time of 25 percent is given in every assessment by default, and more on request.</li>
+          <li>The final practical is done in the tool itself, with the examiner hearing the screen reader output. No task needs a mouse, colour, drag and drop, or an image-only question.</li>
+          <li>Class recordings and a written summary of each class are provided.</li>
+        </ul>
+        <p>Accessible Study Hub exists to teach this subject to visually impaired people, low vision people and people with disabilities. Every class in this course is built so that a visually impaired or low vision student can follow it from the first minute without asking for an exception: the screen reader is on, the keyboard does the work, and the material is written to be heard.</p>
+        <h2>What comes next</h2>
+        <p>Technical Analysis is the natural next course, and Fundamental Analysis the other half. The Fundamental and Technical Analysis bundle carries both. Nothing in this course repeats them.</p>
+        <h2>Disclaimer</h2>
+        <p>This course is for education. It is not advice, and nothing in it is a recommendation to act in any particular way. Every decision a student takes with what they learn here is their own. This course is not investment advice and nothing in it is a recommendation to buy, hold or sell any security. No company is named as a suggestion. Markets carry risk, including the loss of the money invested. This course does not guarantee returns. Nothing in it promises a profit, an income or a particular result, and no example, table or worked figure is a prediction of what the market will do. Nobody is being pushed into the market. Completing this course does not oblige a student to open a trading account, to invest, or to act on anything in it. Every decision is the student own, and deciding not to invest at all is a valid result of the course.</p>
+        <h2>Final assessment</h2>
+        <p>The course ends with five assessments of 20 marks each, marked out of a hundred: basic stock market terminology, market structure and accounts, trading and corporate actions, the practical Excel project, and a final examination.</p>
+        <h2>Important note</h2>
+        <p>This course explains how the market works. It does not tell anyone what to buy, and taking it commits a student to nothing: reading the course and deciding not to invest is a perfectly good outcome. No money is invested at any point in this course.</p>
+        <h2>Contact and credits</h2>
+        <p>Accessible Study Hub, Hyderabad, India Email: accessibleknowledgehub@gmail.com Prepared by Vishal Jain.</p>
+      </div>
+      <p><a href="courses.html">Back to all courses</a></p>  </div>
+</main>
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div>
+        <p class="footer-title">Accessible Study Hub</p>
+        <p><span data-hi="बाड़मेर, राजस्थान, भारत। ईमेल ">Barmer, Rajasthan, India. Email </span><a href="mailto:accessiblestudyhub@gmail.com">accessiblestudyhub@<wbr>gmail.com</a></p>
+      </div>
+      <div>
+        <h2 class="footer-heading" data-hi="नीति और सुगम्यता">Policies and accessibility</h2>
+        <ul role="list" class="footer-links">
+          <li><a href="accessibilitystatement.html" data-hi="एक्सेसिबिलिटी विवरण">Accessibility Statement</a></li>
+          <li><a href="privacypolicy.html" data-hi="गोपनीयता नीति">Privacy Policy</a></li>
+          <li><a href="termsandconditions.html" data-hi="नियम और शर्तें">Terms and Conditions</a></li>
+        </ul>
+        <p data-hi="यह साइट WCAG 2.2 स्तर AA को पूरा करने का लक्ष्य रखती है।">This site aims to meet WCAG 2.2 Level AA.</p>
+      </div>
+    </div>
+  </div>
+</footer>
+<script src="site.js"></script>
+<script type="module" src="site-auth.js"></script>
+
+</body>
+</html>

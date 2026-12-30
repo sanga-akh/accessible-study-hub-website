@@ -1,0 +1,715 @@
+<!DOCTYPE html>
+<html lang="en-IN" data-lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Basic Computer: course syllabus - Accessible Study Hub</title>
+<meta name="description" content="Course syllabus for Basic Computer: modules, weeks, projects and fees.">
+<link rel="stylesheet" href="styles.css">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+</head>
+<body>
+<a class="skip-link" href="#main">Skip to main content</a>
+<header class="site-header">
+  <div class="wrap">
+    <div class="header-top">
+    <p class="site-name"><a href="index.html">Accessible Study Hub</a></p>
+    <div class="account-bar">
+      <p id="account-bar-status" class="account-status-text" data-hi="साइन इन नहीं हैं।">Not signed in.</p>
+      <ul role="list" class="account-links">
+        <li><button type="button" id="account-bar-signin" class="link-button" aria-expanded="false" aria-controls="account-app" data-hi="साइन इन करें">Sign in</button></li>
+        <li><button type="button" id="account-bar-create" class="link-button" data-hi="नया खाता बनाएँ">Create an account</button></li>
+      </ul>
+      <p id="account-bar-note" class="account-note" role="status" hidden></p>
+      <noscript><p class="account-note">Signing in needs JavaScript, which is switched off in this browser. Everything else on this site works without it: the courses, the pages, and the forms, which open your email app.</p></noscript>
+    </div>
+
+    </div>
+    <nav aria-label="Main" data-aria-hi="मुख्य मेन्यू">
+      <button type="button" id="menu-toggle" class="menu-toggle" aria-expanded="true" aria-controls="main-menu" data-hi="मेन्यू">Menu</button>
+      <div id="main-menu" class="menu-panel">
+          <ul class="nav-list" role="list">
+        <li><a href="index.html" data-hi="होम">Home</a></li>
+        <li><a href="aboutus.html" data-hi="हमारे बारे में">About us</a></li>
+        <li><a href="courses.html" aria-current="page" data-hi="कोर्स">Courses</a></li>
+        <li><a href="registrations.html" data-hi="रजिस्ट्रेशन">Registrations</a></li>
+        <li><a href="downloadtheapp.html" data-hi="ऐप डाउनलोड करें">Download the app</a></li>
+        <li><a href="blog.html" data-hi="ब्लॉग">Blog</a></li>
+        <li><a href="contactus.html" data-hi="संपर्क करें">Contact us</a></li>
+          </ul>
+          <ul class="nav-list nav-legal" role="list">
+        <li><a href="accessibilitystatement.html" data-hi="एक्सेसिबिलिटी विवरण">Accessibility Statement</a></li>
+        <li><a href="privacypolicy.html" data-hi="गोपनीयता नीति">Privacy Policy</a></li>
+        <li><a href="termsandconditions.html" data-hi="नियम और शर्तें">Terms and Conditions</a></li>
+          </ul>
+      </div>
+    </nav>
+    <section id="account-app" class="account-panel" aria-labelledby="account-panel-title" hidden>
+      <h2 id="account-panel-title" data-hi="आपका खाता">Your account</h2>
+      <p id="account-status" role="status"></p>
+
+      <div id="account-signed-in" hidden>
+        <p><span data-hi="आप साइन इन हैं: ">You are signed in as </span><strong id="account-email"></strong><span data-hi="।">.</span></p>
+        <p data-hi="इस वेबसाइट के फ़ॉर्म आपका खाता साथ ले जाते हैं, इसलिए आपको एक ही जानकारी दो बार नहीं देनी पड़ती।">Forms on this website will carry your account with them, so you do not have to give the same details twice.</p>
+
+        <h3 data-hi="आपकी प्रोफ़ाइल">Your profile</h3>
+        <dl id="account-profile" class="account-facts"></dl>
+        <p id="account-profile-empty" role="status" hidden data-hi="इस खाते के साथ अभी कोई प्रोफ़ाइल जानकारी नहीं मिली।">We could not find any profile details saved against this account yet.</p>
+
+        <h3 data-hi="आपके कोर्स">Your courses</h3>
+        <p id="account-courses" role="status" data-hi="आपके खाते के कोर्स देखे जा रहे हैं।">Checking the courses on your account.</p>
+
+        <h3 data-hi="आपके रजिस्ट्रेशन">Your registrations</h3>
+        <p id="account-registrations" role="status" data-hi="आपके खाते के रजिस्ट्रेशन देखे जा रहे हैं।">Checking the registrations on your account.</p>
+
+        <h3 data-hi="आपके सबमिशन">Your submissions</h3>
+        <p id="account-submissions" role="status" data-hi="आपके खाते के सबमिशन देखे जा रहे हैं।">Checking the submissions on your account.</p>
+
+        <p><button type="button" id="account-signout" class="secondary" data-hi="साइन आउट करें">Sign out</button></p>
+      </div>
+
+      <div id="account-signed-out">
+        <h3 data-hi="Google से साइन इन करें">Sign in with Google</h3>
+        <p data-hi="अगर आप Accessible Study Hub ऐप में Google इस्तेमाल करते हैं, तो यहाँ उसी Google खाते से साइन इन करें। यह वही खाता है, नया नहीं।">If you already use Google with the Accessible Study Hub app, sign in here with that same Google account. It is the same account, not a new one.</p>
+        <p><button type="button" id="google-signin" class="secondary" aria-describedby="google-note" data-hi="Google से साइन इन करें">Sign in with Google</button></p>
+        <p id="google-note" role="status"></p>
+
+        <h3 data-hi="अपने ईमेल पते से साइन इन करें">Sign in with your email address</h3>
+        <p data-hi="ऐप में जो खाता आपके पास पहले से है वही इस्तेमाल करें: वही ईमेल पता और पासवर्ड यहाँ भी चलता है।">Use the account you already have in the Android app: the same email address and password work here.</p>
+        <form id="signin-form" class="account-form" novalidate>
+          <p class="error-summary" id="signin-error" role="alert" tabindex="-1" hidden></p>
+          <div class="form-field">
+            <label for="signin-email" data-hi="ईमेल पता">Email address</label>
+            <input type="email" id="signin-email" name="email" autocomplete="email" spellcheck="false" maxlength="254" required>
+          </div>
+          <div class="form-field">
+            <label for="signin-password" data-hi="पासवर्ड">Password</label>
+            <input type="password" id="signin-password" name="password" autocomplete="current-password" required>
+          </div>
+          <p><button type="submit" data-hi="साइन इन करें">Sign in</button></p>
+          <p><button type="button" class="secondary" id="reset-password" data-hi="पासवर्ड भूल गए?">Forgot your password?</button></p>
+          <p id="signin-note" role="status"></p>
+        </form>
+
+        <h3 data-hi="नया खाता बनाएँ">Create an account</h3>
+        <p data-hi="नए हैं? एक खाता बनाएँ और उसे वेबसाइट और ऐप दोनों में इस्तेमाल करें।">New here? Create one account and use it on the website and in the app.</p>
+        <form id="create-form" class="account-form" novalidate>
+          <p class="error-summary" id="create-error" role="alert" tabindex="-1" hidden></p>
+          <div class="form-field">
+            <label for="create-name" data-hi="आपका नाम">Your name</label>
+            <input type="text" id="create-name" name="name" autocomplete="name" maxlength="100" required>
+          </div>
+          <div class="form-field">
+            <label for="create-email" data-hi="ईमेल पता">Email address</label>
+            <input type="email" id="create-email" name="email" autocomplete="email" spellcheck="false" maxlength="254" required>
+          </div>
+          <div class="form-field">
+            <label for="create-password" data-hi="पासवर्ड चुनें">Choose a password</label>
+            <input type="password" id="create-password" name="password" autocomplete="new-password" aria-describedby="create-password-hint" required>
+            <span class="hint" id="create-password-hint" data-hi="कम से कम 6 अक्षर। यही पासवर्ड Android ऐप में भी चलेगा।">At least 6 characters. You will use the same password in the Android app.</span>
+          </div>
+          <p><button type="submit" data-hi="मेरा खाता बनाएँ">Create my account</button></p>
+          <p id="create-note" role="status"></p>
+        </form>
+      </div>
+    </section>
+  </div>
+</header>
+
+<main id="main" tabindex="-1">
+  <div class="wrap">
+      <div class="page-header">
+        <h1>Basic Computer</h1>
+        <p class="lead">Basic Computer Skills and Digital Literacy: from a first computer to independent work with a screen reader, Office, the internet, email, online safety and AI.</p>
+      </div>
+      <div class="syllabus">
+        <h2>About this course</h2>
+        <p>This course covers Basic Computer Skills and Digital Literacy, for visually impaired, low vision and disabled learners who are absolute beginners. It runs in the seventeen modules, in this order, from what a computer is and what its parts do, through the keyboard, the screen reader and Windows, to files, Word, Excel, PowerPoint, the internet, email, digital payments, cybersecurity, the accessible smartphone, AI tools, maintenance and the workplace. Every module carries its practical activity, and the course ends with the final practical assessment: the student operates the computer and everything on it with no help. It assumes no previous computer knowledge at all.</p>
+        <h2>Course at a glance</h2>
+<ul class="syllabus-list">
+          <li>Course: Basic Computer</li>
+          <li>Group: Computer Basics</li>
+          <li>Level: Basic</li>
+          <li>Length: 1.5 months, 6 weeks</li>
+          <li>Total hours: about 105 hours of student work, of which 30 are live class hours</li>
+          <li>Classes: five one-hour classes a week, Monday to Friday, so 5 live hours a week</li>
+          <li>Weekend: Saturday and Sunday are for the week’s assignment. There are no classes at the weekend.</li>
+          <li>Class length: one hour</li>
+          <li>Modules: 18, three modules a week</li>
+          <li>Format: taught screen-reader first and keyboard only, and taken live, recorded, or one to one</li>
+          <li>Screen readers: NVDA 2024 or later on Windows 11, with the JAWS 2024 route given wherever the keys differ</li>
+          <li>Class size: 12 to 15 students</li>
+          <li>Teacher ratio: one teacher to 12 students, plus a teaching assistant above 12</li>
+          <li>Coursework: one piece of assessed work every week and six projects</li>
+          <li>Fee: Rs 1,500 live</li>
+          <li>Recorded: Rs 1,000</li>
+          <li>Self coaching, one to one: Rs 2,000</li>
+          <li>Status: Coming Soon</li>
+        </ul>
+        <h2>Three ways to take this course</h2>
+<ul class="syllabus-list">
+          <li>Recorded. The classes are watched at any time, to suit the student’s own schedule.</li>
+          <li>Live stream with other members. The class runs live with a group, and the timing is decided by what suits the majority of that group.</li>
+          <li>Self coaching, one to one. The student works at a time they choose, to their own schedule, with the teacher to themselves.</li>
+        </ul>
+        <p>The three fees are in Course at a glance.</p>
+        <h2>Course objectives</h2>
+<ul class="syllabus-list">
+          <li>Introduce computers and digital technology.</li>
+          <li>Develop independent computer operating skills.</li>
+          <li>Teach screen reader software and keyboard navigation.</li>
+          <li>Develop typing and file management skills.</li>
+          <li>Teach Microsoft Office applications.</li>
+          <li>Develop internet browsing and email skills.</li>
+          <li>Introduce online safety and cybersecurity.</li>
+          <li>Develop independent digital literacy and workplace skills.</li>
+        </ul>
+        <h2>What you will be able to do</h2>
+<ul class="syllabus-list">
+          <li>Operate a computer independently, from switching it on to shutting it down.</li>
+          <li>Use a screen reader and keyboard shortcuts for everyday work.</li>
+          <li>Manage files and folders, including a pen drive and a ZIP archive.</li>
+          <li>Work in Microsoft Word, Excel and PowerPoint at a working standard.</li>
+          <li>Browse the internet independently, including search and downloads.</li>
+          <li>Communicate by email, with attachments, in a professional register.</li>
+          <li>Use digital payments and online government services safely.</li>
+          <li>Understand the fundamentals of cybersecurity and recognise the common frauds.</li>
+          <li>Use the accessibility features of a smartphone, including TalkBack and OCR.</li>
+          <li>Use AI tools for education and productivity, and know where they fail.</li>
+          <li>Prepare for a digital workplace, including an online interview.</li>
+          <li>Work with confidence and independence, which is the point of the course.</li>
+        </ul>
+        <h2>Prerequisites</h2>
+<ul class="syllabus-list">
+          <li>No previous computer experience is needed, and none is assumed.</li>
+          <li>You can sit at a desk for 90 minutes with a break, and reach a keyboard and a headphone socket.</li>
+          <li>You can hear speech through headphones at a comfortable volume.</li>
+          <li>You have, or can install, NVDA 2024 or later on a Windows 11 computer.</li>
+          <li>A Gmail or Outlook.com account is needed from week 3; the course helps you create one.</li>
+        </ul>
+        <h2>How the course is taught</h2>
+<ul class="syllabus-list">
+          <li>Every class is demonstrated live with the screen reader speaking, and the student follows along on their own machine.</li>
+          <li>Every task is taught from the keyboard, with the keys named aloud in order. Nothing depends on a mouse, on colour, or on seeing the screen.</li>
+          <li>NVDA is the default screen reader. Where JAWS needs a different key or a different setting, both routes are given.</li>
+          <li>Every module carries a practice task in the tool. The modules in a week give that week’s practice, and the week’s single piece of assessed work is set out separately below them.</li>
+          <li>Every week carries one piece of assessed work. It is marked within three days with spoken feedback that names one thing to keep and one thing to change.</li>
+          <li>A failed project may be resubmitted once, within a week, and the resubmission is marked rather than the first attempt.</li>
+          <li>The student receives every handout as a tagged PDF or a Word file with real headings, so it can be navigated by heading with a screen reader.</li>
+        </ul>
+        <h2>Course outline</h2>
+        <p>The course runs for 6 weeks, three modules a week, and 30 one-hour classes. Classes run Monday to Friday, and Saturday and Sunday are for the week’s assignment. Module 1 is the introduction and starts from zero; the last module is integration, where no new technique is taught and the hardest task is done end to end.</p>
+        <h3>Week 1</h3>
+        <h4>Module 1: Introduction to computers</h4>
+<ul class="syllabus-list">
+          <li>what a computer is</li>
+          <li>the history and evolution of the computer</li>
+          <li>the characteristics of a computer</li>
+          <li>the advantages and disadvantages of using one</li>
+          <li>where computers are used in daily life</li>
+          <li>the types of computer</li>
+          <li>desktops and laptops</li>
+          <li>hardware and software</li>
+          <li>input devices</li>
+          <li>output devices</li>
+          <li>storage devices</li>
+          <li>an introduction to operating systems</li>
+          <li>understanding Windows</li>
+          <li>the basic vocabulary of computing, defined once</li>
+        </ul>
+        <h4>Practice in the tool:</h4>
+        <p>identify the parts of the computer in front of you, say what each device is</p>
+        <p>for, and switch the machine on and shut it down without help</p>
+        <h4>Module 2: Computer hardware and physical access</h4>
+<ul class="syllabus-list">
+          <li>an introduction to hardware</li>
+          <li>the CPU and the system unit</li>
+          <li>the keyboard and what its groups of keys do</li>
+          <li>the mouse and what it does</li>
+          <li>the monitor and the display</li>
+          <li>speakers and headphones</li>
+          <li>the microphone</li>
+          <li>USB ports</li>
+          <li>pen drives</li>
+          <li>external hard drives</li>
+          <li>printers and scanners</li>
+          <li>the laptop touchpad</li>
+          <li>connecting and disconnecting devices</li>
+          <li>basic hardware troubleshooting</li>
+        </ul>
+        <h4>Practice in the tool:</h4>
+        <p>find the keys by touch, connect headphones and a pen drive, and name</p>
+        <p>the power button and every port on your own machine</p>
+        <h4>Module 3: Introduction to keyboard and typing</h4>
+<ul class="syllabus-list">
+          <li>the layout of the keyboard</li>
+          <li>the alphabet keys</li>
+          <li>the number keys</li>
+          <li>the function keys</li>
+          <li>the control keys</li>
+          <li>the navigation keys</li>
+          <li>the special character keys</li>
+          <li>Enter, Spacebar and Backspace</li>
+          <li>Shift, Ctrl, Alt and the Windows key</li>
+          <li>Caps Lock and Num Lock</li>
+          <li>Home, End, Page Up and Page Down</li>
+          <li>the arrow keys</li>
+          <li>keyboard shortcuts</li>
+          <li>the fundamentals of touch typing</li>
+          <li>typing practice</li>
+          <li>typing without looking</li>
+        </ul>
+        <h4>Practice in the tool:</h4>
+        <p>type the alphabet, the numbers, a sentence and then a paragraph, run</p>
+        <p>one shortcut drill, and do all of it without looking at the keyboard</p>
+        <h4>This week’s assessed work: P1, Your own machine, set up.</h4>
+        <p>The brief, the deliverable and</p>
+        <p>the marking criteria are set out in full under The six projects.</p>
+        <h3>Week 2</h3>
+        <h4>Module 4: Introduction to screen readers</h4>
+<ul class="syllabus-list">
+          <li>what a screen reader is</li>
+          <li>how a screen reader works</li>
+          <li>why it matters to a visually impaired user</li>
+          <li>JAWS</li>
+          <li>NVDA</li>
+          <li>Windows Narrator</li>
+          <li>TalkBack</li>
+          <li>installing and setting up a screen reader</li>
+          <li>starting and closing it</li>
+          <li>speech output</li>
+          <li>rate and volume</li>
+          <li>voice and language</li>
+          <li>the screen-reading commands</li>
+          <li>reading by character, word, line and paragraph</li>
+          <li>navigating by heading and by link</li>
+          <li>focus and the cursor</li>
+          <li>troubleshooting when it goes quiet</li>
+        </ul>
+        <h4>Practice in the tool:</h4>
+        <p>start and stop your screen reader, read a page of text by keyboard, move</p>
+        <p>through a menu and a dialogue box, and change the speech rate and the voice</p>
+        <h4>Module 5: Windows operating system</h4>
+<ul class="syllabus-list">
+          <li>an introduction to Windows</li>
+          <li>the desktop</li>
+          <li>the Start menu</li>
+          <li>the taskbar</li>
+          <li>the desktop icons</li>
+          <li>File Explorer</li>
+          <li>the Windows Settings app</li>
+          <li>opening and closing an application</li>
+          <li>switching between applications</li>
+          <li>managing open windows</li>
+          <li>dialogue boxes</li>
+          <li>search in Windows</li>
+          <li>the keyboard shortcuts worth knowing first</li>
+          <li>restarting and shutting down</li>
+          <li>basic troubleshooting</li>
+        </ul>
+        <h4>Practice in the tool:</h4>
+        <p>navigate Windows with the screen reader, open two applications and</p>
+        <p>switch between them, search for one app and one setting, and shut the machine down properly</p>
+        <h4>Module 6: File and folder management</h4>
+<ul class="syllabus-list">
+          <li>files and folders</li>
+          <li>file extensions</li>
+          <li>creating a folder</li>
+          <li>creating and saving a file</li>
+          <li>opening a file</li>
+          <li>renaming</li>
+          <li>copying and pasting</li>
+          <li>moving between folders</li>
+          <li>deleting</li>
+          <li>restoring from the Recycle Bin</li>
+          <li>searching for a file</li>
+          <li>sorting a folder</li>
+          <li>file paths</li>
+          <li>managing a pen drive</li>
+          <li>compressing and extracting a ZIP file</li>
+          <li>organising your documents</li>
+        </ul>
+        <h4>Practice in the tool:</h4>
+        <p>create a personal folder, save three files into it, copy one to a pen drive,</p>
+        <p>and restore one file from the Recycle Bin</p>
+        <h4>This week’s assessed work: P2, The four documents.</h4>
+        <p>The brief, the deliverable and the</p>
+        <p>marking criteria are set out in full under The six projects.</p>
+        <h3>Week 3</h3>
+        <h4>Module 7: Microsoft Word</h4>
+<ul class="syllabus-list">
+          <li>an introduction to Word</li>
+          <li>opening Word</li>
+          <li>the interface</li>
+          <li>creating a document</li>
+          <li>typing and editing</li>
+          <li>selecting text</li>
+          <li>copy, cut and paste</li>
+          <li>undo and redo</li>
+          <li>font formatting</li>
+          <li>paragraph formatting</li>
+          <li>bold, italic and underline</li>
+          <li>headings and styles</li>
+          <li>bullets and numbering</li>
+          <li>page layout</li>
+          <li>tables</li>
+          <li>spelling and grammar</li>
+          <li>find and replace</li>
+          <li>saving</li>
+          <li>opening an existing document</li>
+          <li>printing</li>
+          <li>exporting to PDF</li>
+          <li>the essential Word shortcuts</li>
+        </ul>
+        <h4>Practice in the tool:</h4>
+        <p>produce a resume, a formal letter, a student assignment and a short</p>
+        <p>report, each with headings, a list and a PDF export, and reopen and print one of them</p>
+        <h4>Module 8: Microsoft Excel, basic level</h4>
+<ul class="syllabus-list">
+          <li>an introduction to Excel</li>
+          <li>what a spreadsheet is used for</li>
+          <li>workbooks and worksheets</li>
+          <li>rows, columns and cells</li>
+          <li>cell addresses</li>
+          <li>entering data</li>
+          <li>editing and deleting</li>
+          <li>saving</li>
+          <li>basic formatting</li>
+          <li>formulas</li>
+          <li>addition, subtraction, multiplication and division</li>
+          <li>SUM</li>
+          <li>AVERAGE</li>
+          <li>MIN and MAX</li>
+          <li>COUNT</li>
+          <li>sorting and filtering</li>
+          <li>a simple table</li>
+          <li>a basic chart</li>
+          <li>keyboard navigation</li>
+          <li>the essential Excel shortcuts</li>
+        </ul>
+        <h4>Practice in the tool:</h4>
+        <p>build a student marks sheet with SUM, AVERAGE, MIN and MAX, then a</p>
+        <p>monthly expense sheet and a personal budget, and add one chart</p>
+        <h4>Module 9: Internet and web browsing</h4>
+<ul class="syllabus-list">
+          <li>what the internet is</li>
+          <li>how the internet works</li>
+          <li>browsers</li>
+          <li>Google Chrome</li>
+          <li>Microsoft Edge</li>
+          <li>websites</li>
+          <li>search engines</li>
+          <li>using Google Search</li>
+          <li>tabs</li>
+          <li>navigating a website with a screen reader</li>
+          <li>links and buttons</li>
+          <li>downloading</li>
+          <li>uploading</li>
+          <li>bookmarking</li>
+          <li>history</li>
+          <li>managing your downloads</li>
+          <li>website accessibility</li>
+          <li>identifying an inaccessible website</li>
+        </ul>
+        <h4>Practice in the tool:</h4>
+        <p>search for educational information, download one study document, search</p>
+        <p>for a job, and mark one website as accessible or not with the reason</p>
+        <h4>This week’s assessed work: P3, The marks sheet and the budget.</h4>
+        <p>The brief, the deliverable</p>
+        <p>and the marking criteria are set out in full under The six projects.</p>
+        <h3>Week 4</h3>
+        <h4>Module 10: Email and digital communication</h4>
+<ul class="syllabus-list">
+          <li>what email is</li>
+          <li>Gmail</li>
+          <li>creating an account</li>
+          <li>the Gmail interface</li>
+          <li>writing and sending a message</li>
+          <li>receiving</li>
+          <li>reply and reply all</li>
+          <li>forwarding</li>
+          <li>recipients</li>
+          <li>CC and BCC</li>
+          <li>attaching a document</li>
+          <li>downloading an attachment</li>
+          <li>managing the inbox</li>
+          <li>spam and junk</li>
+          <li>email etiquette</li>
+          <li>a professional email</li>
+          <li>email security</li>
+        </ul>
+        <h4>Practice in the tool:</h4>
+        <p>create an account and send a message, attach a resume, reply and reply</p>
+        <p>all, and send one real job application</p>
+        <h4>Module 11: Microsoft PowerPoint</h4>
+<ul class="syllabus-list">
+          <li>an introduction to PowerPoint</li>
+          <li>what a presentation is used for</li>
+          <li>creating a presentation</li>
+          <li>slides</li>
+          <li>adding and editing text</li>
+          <li>layouts</li>
+          <li>images</li>
+          <li>tables</li>
+          <li>charts</li>
+          <li>themes</li>
+          <li>transitions</li>
+          <li>moving between slides</li>
+          <li>the slide show</li>
+          <li>saving and exporting</li>
+          <li>designing an accessible presentation</li>
+        </ul>
+        <h4>Practice in the tool:</h4>
+        <p>build a five-slide presentation about yourself and a second one on digital</p>
+        <p>literacy, and check both with the accessibility checker</p>
+        <h4>Module 12: Digital payments and online services</h4>
+<ul class="syllabus-list">
+          <li>digital payments</li>
+          <li>UPI</li>
+          <li>BHIM</li>
+          <li>mobile banking</li>
+          <li>internet banking</li>
+          <li>paying a bill</li>
+          <li>shopping online</li>
+          <li>booking a ticket</li>
+          <li>government digital services</li>
+          <li>DigiLocker</li>
+          <li>UMANG</li>
+          <li>accessible banking</li>
+          <li>OTPs and PINs</li>
+          <li>recognising payment fraud</li>
+          <li>making a safe transaction</li>
+        </ul>
+        <h4>Practice in the tool:</h4>
+        <p>write the steps of one digital payment in order, find one accessible</p>
+        <p>government service, and mark three supplied payment requests as safe or suspicious</p>
+        <h4>This week’s assessed work: P4, The job application, sent.</h4>
+        <p>The brief, the deliverable and the</p>
+        <p>marking criteria are set out in full under The six projects.</p>
+        <h3>Week 5</h3>
+        <h4>Module 13: Cybersecurity and digital safety</h4>
+<ul class="syllabus-list">
+          <li>what cybersecurity is</li>
+          <li>why online safety matters</li>
+          <li>strong passwords</li>
+          <li>password managers</li>
+          <li>two-factor authentication</li>
+          <li>OTP security</li>
+          <li>phishing emails</li>
+          <li>fake websites</li>
+          <li>online scams</li>
+          <li>social engineering</li>
+          <li>malware and viruses</li>
+          <li>safe browsing</li>
+          <li>protecting your personal information</li>
+          <li>social media privacy</li>
+          <li>public Wi-Fi</li>
+          <li>reporting cybercrime in India</li>
+        </ul>
+        <h4>Practice in the tool:</h4>
+        <p>set a strong passphrase and turn on two-factor authentication, then take</p>
+        <p>five supplied messages and mark each as genuine or phishing with the tell that gives it away</p>
+        <h4>Module 14: Accessible smartphone and digital technology</h4>
+<ul class="syllabus-list">
+          <li>smartphones</li>
+          <li>Android accessibility</li>
+          <li>TalkBack</li>
+          <li>voice typing</li>
+          <li>speech to text</li>
+          <li>text to speech</li>
+          <li>WhatsApp</li>
+          <li>voice and video calls</li>
+          <li>accessible mobile apps</li>
+          <li>Google Assistant</li>
+          <li>AI assistants on the phone</li>
+          <li>scanning a document</li>
+          <li>OCR for printed text</li>
+          <li>sharing a file between phone and computer</li>
+        </ul>
+        <h4>Practice in the tool:</h4>
+        <p>scan one printed page with the phone, read it back with OCR, and send</p>
+        <p>one file from the phone to the computer</p>
+        <h4>Module 15: AI tools and modern digital literacy</h4>
+<ul class="syllabus-list">
+          <li>artificial intelligence</li>
+          <li>generative AI</li>
+          <li>ChatGPT</li>
+          <li>Google Gemini</li>
+          <li>Microsoft Copilot</li>
+          <li>writing a prompt that works</li>
+          <li>AI for learning</li>
+          <li>AI for writing and communication</li>
+          <li>AI for understanding a document</li>
+          <li>AI for Excel and data analysis</li>
+          <li>AI for career preparation</li>
+          <li>AI for accessibility</li>
+          <li>voice-based AI</li>
+          <li>the limitations and the risks</li>
+          <li>responsible use</li>
+        </ul>
+        <h4>Practice in the tool:</h4>
+        <p>use one assistant for three tasks, being an explanation, a draft and a</p>
+        <p>document summary, and record one thing it got wrong in each</p>
+        <h4>This week’s assessed work: P5, The accessible presentation.</h4>
+        <p>The brief, the deliverable and</p>
+        <p>the marking criteria are set out in full under The six projects.</p>
+        <h3>Week 6</h3>
+        <h4>Module 16: Computer maintenance and troubleshooting</h4>
+<ul class="syllabus-list">
+          <li>maintenance</li>
+          <li>software updates</li>
+          <li>installing an application</li>
+          <li>uninstalling</li>
+          <li>managing storage</li>
+          <li>antivirus and security</li>
+          <li>internet connectivity</li>
+          <li>troubleshooting Wi-Fi</li>
+          <li>common keyboard problems</li>
+          <li>screen reader troubleshooting</li>
+          <li>startup applications</li>
+          <li>backing up your files</li>
+          <li>system recovery</li>
+        </ul>
+        <h4>Practice in the tool:</h4>
+        <p>run the monthly maintenance checklist on your own machine, back up one</p>
+        <p>folder, and diagnose one supplied fault from its symptom</p>
+        <h4>Module 17: Employability and workplace computer skills</h4>
+<ul class="syllabus-list">
+          <li>a professional resume</li>
+          <li>a job application</li>
+          <li>searching for jobs online</li>
+          <li>applying through a website</li>
+          <li>using LinkedIn</li>
+          <li>professional email</li>
+          <li>an online interview</li>
+          <li>Microsoft Teams</li>
+          <li>Google Meet</li>
+          <li>Zoom</li>
+          <li>the accessibility of an online meeting</li>
+          <li>digital workplace etiquette</li>
+          <li>managing your documents</li>
+          <li>workplace productivity</li>
+          <li>building digital independence</li>
+        </ul>
+        <h4>Practice in the tool:</h4>
+        <p>apply for one real job online end to end: find it, tailor the resume, write the</p>
+        <p>covering email, attach it, send it, and then attend one mock online interview</p>
+        <h4>Module 18: Integration: the independent digital literacy project</h4>
+<ul class="syllabus-list">
+          <li>No new technique. The student runs the final practical assessment end to end: operate the computer with a screen reader, create, save and organise files, type a document in Word, prepare an Excel sheet, build a PowerPoint presentation, search the internet, send an email with an attachment, demonstrate safe internet practice, and use an AI assistant for one practical task. Then the portfolio is assembled against the marked rubrics and a ten- minute recording is made</li>
+        </ul>
+        <h4>Practice in the tool:</h4>
+        <p>run the final practical assessment end to end with no help, record the ten-</p>
+        <p>minute demonstration, and hand in the independent digital literacy project with its files</p>
+        <h4>This week’s assessed work: P6, The independent digital literacy project.</h4>
+        <p>The brief, the</p>
+        <p>deliverable and the marking criteria are set out in full under The six projects.</p>
+        <h2>The six projects</h2>
+        <p>The six projects are a ladder. Each one removes a support and adds a demand, and the six together become the portfolio an employer sees.</p>
+        <h3>P1: Your own machine, set up</h3>
+        <p>Set in week 1. Due at the end of week 1. Take the machine you use and make it yours: a personal folder with three subfolders, your screen reader set to the rate and voice you actually work at, and one file saved, renamed, copied to a pen drive and restored from the Recycle Bin. Write five lines saying what you changed and why.</p>
+<ul class="syllabus-list">
+          <li>Deliverable: A set-up machine, the folder, and the five-line note.</li>
+          <li>Marked on: Every step is done unaided; the note explains each change; the restore is proven.</li>
+          <li>Time: 2 hours.</li>
+        </ul>
+        <h3>P2: The four documents</h3>
+        <p>Set in week 2. Due at the end of week 2. Produce four documents in Word: a one-page resume, a formal letter, a short assignment and a one-page report. Each needs real headings, a bulleted list and a PDF export. In three sentences, say which one was hardest and what made it hard.</p>
+<ul class="syllabus-list">
+          <li>Deliverable: Four documents and their PDF exports.</li>
+          <li>Marked on: Headings are real styles; the PDFs read in order; the note is specific.</li>
+          <li>Time: 4 hours.</li>
+        </ul>
+        <h3>P3: The marks sheet and the budget</h3>
+        <p>Set in week 3. Due at the end of week 3. Build two workbooks in Excel: a student marks sheet with SUM, AVERAGE, MIN, MAX and COUNT, sorted and filtered, with one chart; and a personal budget with a monthly total and a difference from plan. Prove two of the totals by hand in the notes.</p>
+<ul class="syllabus-list">
+          <li>Deliverable: Two workbooks and the two hand calculations.</li>
+          <li>Marked on: The formulas are right; the sort and filter work; the hand check agrees.</li>
+          <li>Time: 4 hours.</li>
+        </ul>
+        <h3>P4: The job application, sent</h3>
+        <p>Set in week 4. Due at the end of week 4. Find a real job advertisement, tailor your resume to it, write the covering email, attach the resume and send it. Then write down what you searched for, what you changed in the resume and what reply you expect. Keep the sent message as evidence.</p>
+<ul class="syllabus-list">
+          <li>Deliverable: The sent application, the advertisement and the note.</li>
+          <li>Marked on: The application is real and sent; the resume is tailored; the note is honest.</li>
+          <li>Time: 3 hours.</li>
+        </ul>
+        <h3>P5: The accessible presentation</h3>
+        <p>Set in week 5. Due at the end of week 5. Build two five-slide presentations, one about yourself and one about digital literacy, with a theme, images that carry alt text and a reading order you have checked. Present one of them to somebody and record it. In three sentences, say what the audience asked you.</p>
+<ul class="syllabus-list">
+          <li>Deliverable: Two decks, the recording, and the note.</li>
+          <li>Marked on: Alt text on every image; the order is right; the recording is audible.</li>
+          <li>Time: 3 hours.</li>
+        </ul>
+        <h3>P6: The independent digital literacy project</h3>
+        <p>Set in week 6. Due two weeks after the course ends. Choose something you will actually use: a household budget that updates monthly, a folder of study material organised so you can find anything, a small business pack, or a set of documents for a real application. Build it, write the one page that tells another person how to use it, and demonstrate it to somebody who has not seen the course.</p>
+<ul class="syllabus-list">
+          <li>Deliverable: The finished project, the one-page guide and the demonstration.</li>
+          <li>Marked on: It is used for something real; the guide is followable; the demonstration is unaided.</li>
+          <li>Time: 10 hours.</li>
+        </ul>
+        <h2>Assessment and certificate</h2>
+        <p>Weights:</p>
+<ul class="syllabus-list">
+          <li>Coursework, meaning the six projects and the weekly work: 40 percent.</li>
+          <li>Final practical, a task done live or recorded with a time limit: 30 percent.</li>
+          <li>Spoken walkthrough and questions on one project: 20 percent.</li>
+          <li>Attendance and participation: 10 percent.</li>
+        </ul>
+        <p>The pass rule:</p>
+<ul class="syllabus-list">
+          <li>40 percent or more overall, and</li>
+          <li>at least 40 percent on the final practical, and</li>
+          <li>all six projects submitted.</li>
+        </ul>
+        <p>Grades: Pass 40 to 54. Merit 55 to 69. Distinction 70 and above. The score is printed on the certificate, not only the grade. Feedback is spoken and comes within three days of each piece of work. The final practical is a 40-minute task on an unseen computer: start it, start the screen reader, find a supplied file, save a copy under a new name in a new folder, type a five-line note about it, and email it to a supplied address. The certificate states the course name and level, the length and total hours, the date of completion, the overall score and grade, the assessment method in one line, the six project titles, a certificate ID, and the address accessibleknowledgehub@gmail.com for an employer to verify it. This course covers the ground of the NIELIT CCC examination, chapter by chapter. A student who passes this course can sit the CCC examination for a government-recognised certificate, and Accessible Study Hub will tell you how to register.</p>
+        <h2>Accessibility</h2>
+<ul class="syllabus-list">
+          <li>The screen reader is on from the first minute of the first class. No lesson begins with “look at the screen”.</li>
+          <li>NVDA is the default; the JAWS route is given wherever the keys or the announcements differ.</li>
+          <li>Every task is keyboard only, taught as keys named aloud in order.</li>
+          <li>The student is taught to hear the context: the name of the window, the control that has focus, whether it is a button, a field or a list, and the state of that control.</li>
+          <li>Every handout is a tagged PDF or a Word file with real headings. Every chart, image or diagram that carries meaning has alt text, and the course teaches the student to write it.</li>
+          <li>Versions are pinned: Windows 11, NVDA 2024 or later, JAWS 2024 or later, Microsoft Edge, a Gmail or Outlook.com account.</li>
+          <li>Extra time of 25 percent is given in every assessment by default, and more on request.</li>
+          <li>The final practical is done in the tool itself, with the examiner hearing the screen reader output. No task needs a mouse, colour, drag and drop, or an image-only question.</li>
+          <li>Class recordings and a written summary of each class are provided.</li>
+        </ul>
+        <p>Accessible Study Hub exists to teach this subject to visually impaired people, low vision people and people with disabilities. Every class in this course is built so that a visually impaired or low vision student can follow it from the first minute without asking for an exception: the screen reader is on, the keyboard does the work, and the material is written to be heard.</p>
+        <h2>What comes next</h2>
+        <p>Advanced Computer is the next course. It starts where this one stops: settings and accessibility, shortcuts, file formats and compression, cloud storage and backup, browsers in depth, forms and payments, printing and scanning, and troubleshooting. It does not repeat switching on, windows, files and folders, typing, the internet or email.</p>
+        <h2>Disclaimer</h2>
+        <p>This course is for education. It is not advice, and nothing in it is a recommendation to act in any particular way. Every decision a student takes with what they learn here is their own. This is an educational training curriculum. The availability and accessibility of individual software features may vary by operating system and software version.</p>
+        <h2>Final practical assessment</h2>
+        <p>At the end of the course the student must, with no help: operate a computer independently with a screen reader; create, save and organise files; type a document in Word; prepare a basic Excel spreadsheet; create a PowerPoint presentation; search the internet; send an email with an attachment; demonstrate safe internet practices; use an AI assistant for a practical task; and complete an independent digital literacy project.</p>
+        <h2>Special teaching methodology</h2>
+        <p>Every practical lesson gives keyboard-based instructions. The notes are screen-reader friendly and every step is explained verbally. Exercises are demonstrated using JAWS, NVDA or TalkBack depending on the device the student has. Students are given individual practice assignments, high-contrast materials and adjustable text sizes where they are low vision, and materials compatible with assistive technology. Every student is encouraged to complete each task independently.</p>
+        <h2>Contact and credits</h2>
+        <p>Accessible Study Hub, Hyderabad, India Email: accessibleknowledgehub@gmail.com Prepared by Vishal Jain.</p>
+      </div>
+      <p><a href="courses.html">Back to all courses</a></p>  </div>
+</main>
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div>
+        <p class="footer-title">Accessible Study Hub</p>
+        <p><span data-hi="बाड़मेर, राजस्थान, भारत। ईमेल ">Barmer, Rajasthan, India. Email </span><a href="mailto:accessiblestudyhub@gmail.com">accessiblestudyhub@<wbr>gmail.com</a></p>
+      </div>
+      <div>
+        <h2 class="footer-heading" data-hi="नीति और सुगम्यता">Policies and accessibility</h2>
+        <ul role="list" class="footer-links">
+          <li><a href="accessibilitystatement.html" data-hi="एक्सेसिबिलिटी विवरण">Accessibility Statement</a></li>
+          <li><a href="privacypolicy.html" data-hi="गोपनीयता नीति">Privacy Policy</a></li>
+          <li><a href="termsandconditions.html" data-hi="नियम और शर्तें">Terms and Conditions</a></li>
+        </ul>
+        <p data-hi="यह साइट WCAG 2.2 स्तर AA को पूरा करने का लक्ष्य रखती है।">This site aims to meet WCAG 2.2 Level AA.</p>
+      </div>
+    </div>
+  </div>
+</footer>
+<script src="site.js"></script>
+<script type="module" src="site-auth.js"></script>
+
+</body>
+</html>

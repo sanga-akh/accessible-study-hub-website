@@ -1,0 +1,1433 @@
+<!DOCTYPE html>
+<html lang="en-IN" data-lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>MS Office Complete: course syllabus - Accessible Study Hub</title>
+<meta name="description" content="Course syllabus for MS Office Complete: modules, weeks, projects and fees.">
+<link rel="stylesheet" href="styles.css">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+</head>
+<body>
+<a class="skip-link" href="#main">Skip to main content</a>
+<header class="site-header">
+  <div class="wrap">
+    <div class="header-top">
+    <p class="site-name"><a href="index.html">Accessible Study Hub</a></p>
+    <div class="account-bar">
+      <p id="account-bar-status" class="account-status-text" data-hi="साइन इन नहीं हैं।">Not signed in.</p>
+      <ul role="list" class="account-links">
+        <li><button type="button" id="account-bar-signin" class="link-button" aria-expanded="false" aria-controls="account-app" data-hi="साइन इन करें">Sign in</button></li>
+        <li><button type="button" id="account-bar-create" class="link-button" data-hi="नया खाता बनाएँ">Create an account</button></li>
+      </ul>
+      <p id="account-bar-note" class="account-note" role="status" hidden></p>
+      <noscript><p class="account-note">Signing in needs JavaScript, which is switched off in this browser. Everything else on this site works without it: the courses, the pages, and the forms, which open your email app.</p></noscript>
+    </div>
+
+    </div>
+    <nav aria-label="Main" data-aria-hi="मुख्य मेन्यू">
+      <button type="button" id="menu-toggle" class="menu-toggle" aria-expanded="true" aria-controls="main-menu" data-hi="मेन्यू">Menu</button>
+      <div id="main-menu" class="menu-panel">
+          <ul class="nav-list" role="list">
+        <li><a href="index.html" data-hi="होम">Home</a></li>
+        <li><a href="aboutus.html" data-hi="हमारे बारे में">About us</a></li>
+        <li><a href="courses.html" aria-current="page" data-hi="कोर्स">Courses</a></li>
+        <li><a href="registrations.html" data-hi="रजिस्ट्रेशन">Registrations</a></li>
+        <li><a href="downloadtheapp.html" data-hi="ऐप डाउनलोड करें">Download the app</a></li>
+        <li><a href="blog.html" data-hi="ब्लॉग">Blog</a></li>
+        <li><a href="contactus.html" data-hi="संपर्क करें">Contact us</a></li>
+          </ul>
+          <ul class="nav-list nav-legal" role="list">
+        <li><a href="accessibilitystatement.html" data-hi="एक्सेसिबिलिटी विवरण">Accessibility Statement</a></li>
+        <li><a href="privacypolicy.html" data-hi="गोपनीयता नीति">Privacy Policy</a></li>
+        <li><a href="termsandconditions.html" data-hi="नियम और शर्तें">Terms and Conditions</a></li>
+          </ul>
+      </div>
+    </nav>
+    <section id="account-app" class="account-panel" aria-labelledby="account-panel-title" hidden>
+      <h2 id="account-panel-title" data-hi="आपका खाता">Your account</h2>
+      <p id="account-status" role="status"></p>
+
+      <div id="account-signed-in" hidden>
+        <p><span data-hi="आप साइन इन हैं: ">You are signed in as </span><strong id="account-email"></strong><span data-hi="।">.</span></p>
+        <p data-hi="इस वेबसाइट के फ़ॉर्म आपका खाता साथ ले जाते हैं, इसलिए आपको एक ही जानकारी दो बार नहीं देनी पड़ती।">Forms on this website will carry your account with them, so you do not have to give the same details twice.</p>
+
+        <h3 data-hi="आपकी प्रोफ़ाइल">Your profile</h3>
+        <dl id="account-profile" class="account-facts"></dl>
+        <p id="account-profile-empty" role="status" hidden data-hi="इस खाते के साथ अभी कोई प्रोफ़ाइल जानकारी नहीं मिली।">We could not find any profile details saved against this account yet.</p>
+
+        <h3 data-hi="आपके कोर्स">Your courses</h3>
+        <p id="account-courses" role="status" data-hi="आपके खाते के कोर्स देखे जा रहे हैं।">Checking the courses on your account.</p>
+
+        <h3 data-hi="आपके रजिस्ट्रेशन">Your registrations</h3>
+        <p id="account-registrations" role="status" data-hi="आपके खाते के रजिस्ट्रेशन देखे जा रहे हैं।">Checking the registrations on your account.</p>
+
+        <h3 data-hi="आपके सबमिशन">Your submissions</h3>
+        <p id="account-submissions" role="status" data-hi="आपके खाते के सबमिशन देखे जा रहे हैं।">Checking the submissions on your account.</p>
+
+        <p><button type="button" id="account-signout" class="secondary" data-hi="साइन आउट करें">Sign out</button></p>
+      </div>
+
+      <div id="account-signed-out">
+        <h3 data-hi="Google से साइन इन करें">Sign in with Google</h3>
+        <p data-hi="अगर आप Accessible Study Hub ऐप में Google इस्तेमाल करते हैं, तो यहाँ उसी Google खाते से साइन इन करें। यह वही खाता है, नया नहीं।">If you already use Google with the Accessible Study Hub app, sign in here with that same Google account. It is the same account, not a new one.</p>
+        <p><button type="button" id="google-signin" class="secondary" aria-describedby="google-note" data-hi="Google से साइन इन करें">Sign in with Google</button></p>
+        <p id="google-note" role="status"></p>
+
+        <h3 data-hi="अपने ईमेल पते से साइन इन करें">Sign in with your email address</h3>
+        <p data-hi="ऐप में जो खाता आपके पास पहले से है वही इस्तेमाल करें: वही ईमेल पता और पासवर्ड यहाँ भी चलता है।">Use the account you already have in the Android app: the same email address and password work here.</p>
+        <form id="signin-form" class="account-form" novalidate>
+          <p class="error-summary" id="signin-error" role="alert" tabindex="-1" hidden></p>
+          <div class="form-field">
+            <label for="signin-email" data-hi="ईमेल पता">Email address</label>
+            <input type="email" id="signin-email" name="email" autocomplete="email" spellcheck="false" maxlength="254" required>
+          </div>
+          <div class="form-field">
+            <label for="signin-password" data-hi="पासवर्ड">Password</label>
+            <input type="password" id="signin-password" name="password" autocomplete="current-password" required>
+          </div>
+          <p><button type="submit" data-hi="साइन इन करें">Sign in</button></p>
+          <p><button type="button" class="secondary" id="reset-password" data-hi="पासवर्ड भूल गए?">Forgot your password?</button></p>
+          <p id="signin-note" role="status"></p>
+        </form>
+
+        <h3 data-hi="नया खाता बनाएँ">Create an account</h3>
+        <p data-hi="नए हैं? एक खाता बनाएँ और उसे वेबसाइट और ऐप दोनों में इस्तेमाल करें।">New here? Create one account and use it on the website and in the app.</p>
+        <form id="create-form" class="account-form" novalidate>
+          <p class="error-summary" id="create-error" role="alert" tabindex="-1" hidden></p>
+          <div class="form-field">
+            <label for="create-name" data-hi="आपका नाम">Your name</label>
+            <input type="text" id="create-name" name="name" autocomplete="name" maxlength="100" required>
+          </div>
+          <div class="form-field">
+            <label for="create-email" data-hi="ईमेल पता">Email address</label>
+            <input type="email" id="create-email" name="email" autocomplete="email" spellcheck="false" maxlength="254" required>
+          </div>
+          <div class="form-field">
+            <label for="create-password" data-hi="पासवर्ड चुनें">Choose a password</label>
+            <input type="password" id="create-password" name="password" autocomplete="new-password" aria-describedby="create-password-hint" required>
+            <span class="hint" id="create-password-hint" data-hi="कम से कम 6 अक्षर। यही पासवर्ड Android ऐप में भी चलेगा।">At least 6 characters. You will use the same password in the Android app.</span>
+          </div>
+          <p><button type="submit" data-hi="मेरा खाता बनाएँ">Create my account</button></p>
+          <p id="create-note" role="status"></p>
+        </form>
+      </div>
+    </section>
+  </div>
+</header>
+
+<main id="main" tabindex="-1">
+  <div class="wrap">
+      <div class="page-header">
+        <h1>MS Office Complete</h1>
+        <p class="lead">The whole Microsoft Office in one programme: Word, Excel, PowerPoint, Outlook, OneNote, Access, Teams, OneDrive and the rest, taught as the job an office actually does.</p>
+      </div>
+      <div class="syllabus">
+        <h2>About this course</h2>
+        <p>This course covers the complete Office programme, for students, job seekers, working professionals, entrepreneurs, teachers, trainers and people with disabilities, at beginner to advanced level. It runs in the ten parts and fifty-eight modules, in this order: the Office fundamentals and the keyboard, Word from the first document to long documents and accessible documents, Excel from the first formula to Power Query, DAX, statistics and VBA, PowerPoint from the first slide to templates, recording and delivery, Outlook, then OneNote, Access, Teams, OneDrive, Forms, Planner and SharePoint, then AI, accessibility and the professional workplace, then the four blocks of eight assignments, the four capstone projects and the final examination. Every module carries a practice line, each module runs about two weeks with three running at a time, and the whole course is keyboard-first with a screen reader.</p>
+        <h2>Course at a glance</h2>
+<ul class="syllabus-list">
+          <li>Course: MS Office Complete</li>
+          <li>Group: Microsoft Office</li>
+          <li>Level: Complete</li>
+          <li>Length: 9 months, 36 weeks</li>
+          <li>Total hours: about 540 hours of student work, of which 180 are live class hours</li>
+          <li>Classes: five one-hour classes a week, Monday to Friday, so 5 live hours a week</li>
+          <li>Weekend: Saturday and Sunday are for the week’s assignment. There are no classes at the weekend.</li>
+          <li>Class length: one hour</li>
+          <li>Modules: 33 modules over 59 slots, a module a week or a little more, across thirty-six weeks</li>
+          <li>Format: taught screen-reader first and keyboard only, and taken live, recorded, or one to one</li>
+          <li>Screen readers: NVDA 2024 or later on Windows 11, with the JAWS 2024 route given wherever the keys differ</li>
+          <li>Class size: 12 to 15 students</li>
+          <li>Teacher ratio: one teacher to 12 students, plus a teaching assistant above 12</li>
+          <li>Coursework: one piece of assessed work every week and four projects</li>
+          <li>Fee: Rs 10,000 live</li>
+          <li>Recorded: Rs 9,000</li>
+          <li>Self coaching, one to one: Rs 9,500</li>
+          <li>Status: Coming Soon</li>
+        </ul>
+        <h2>Three ways to take this course</h2>
+<ul class="syllabus-list">
+          <li>Recorded. The classes are watched at any time, to suit the student’s own schedule.</li>
+          <li>Live stream with other members. The class runs live with a group, and the timing is decided by what suits the majority of that group.</li>
+          <li>Self coaching, one to one. The student works at a time they choose, to their own schedule, with the teacher to themselves.</li>
+        </ul>
+        <p>The three fees are in Course at a glance.</p>
+        <h2>Course objectives</h2>
+<ul class="syllabus-list">
+          <li>Complete knowledge of the Office applications.</li>
+          <li>Professional documents.</li>
+          <li>Spreadsheet and data analysis skills.</li>
+          <li>Professional presentations.</li>
+          <li>Professional email and calendar management.</li>
+          <li>Cloud-based collaboration.</li>
+          <li>Workplace productivity.</li>
+          <li>Keyboard-first and assistive technology workflows.</li>
+          <li>Practical skills for office and remote employment.</li>
+        </ul>
+        <h2>How this course is taught</h2>
+        <p>The course is keyboard-first throughout. Every command is taught as keys named aloud in order, demonstrated with the screen reader speaking, and then repeated by the student. Each application is used with NVDA by default, and the JAWS route is given wherever the keys or the announcements differ. The accessibility work is not a bolt-on: the accessibility module carries it for every application, and the keyboard and accessibility habits are carried through every module that follows, so the later Excel, PowerPoint and Outlook modules are taught the same way the early ones are. Every assignment is checked with a screen reader before it is handed in.</p>
+        <h2>The ten parts</h2>
+        <p>Part 1, Microsoft Office fundamentals: modules 1 to 3. Part 2, Microsoft Word: modules 4 to 12. Part 3, Microsoft Excel: modules 13 to 30. Part 4, Microsoft PowerPoint: modules 31 to 40. Part 5, Microsoft Outlook: modules 41 to 44. Part 6, the other Microsoft applications: modules 45 to 51. Part 7, AI, accessibility and professional skills: modules 52 to 54. Part 8, the practical assignments in four blocks of eight: modules 55 to 58. Part 9, the four capstone projects: P1 to P4. Part 10, the final examination: module 59.</p>
+        <h2>The time this course takes</h2>
+        <p>The course is also described as one hundred and eighty to two hundred and twenty hours, which is the class time of a nine-month course at five one-hour classes a week.</p>
+        <h2>What you will be able to do</h2>
+<ul class="syllabus-list">
+          <li>Use the Office applications confidently, and know which one a task belongs in.</li>
+          <li>Create professional business documents in Word, short and long.</li>
+          <li>Carry out spreadsheet calculations, data analysis and financial modelling in Excel.</li>
+          <li>Build and deliver professional presentations in PowerPoint.</li>
+          <li>Run email and calendar communication in Outlook.</li>
+          <li>Use cloud storage and collaboration tools, including Teams and SharePoint.</li>
+          <li>Understand databases and basic business information systems.</li>
+          <li>Use AI-powered productivity features and check what they return.</li>
+          <li>Use the accessibility features and assistive technology of each application.</li>
+          <li>Complete the common office administration and workplace tasks independently.</li>
+        </ul>
+        <h2>Prerequisites</h2>
+<ul class="syllabus-list">
+          <li>You can start Windows, sign in and manage files and folders, or you have passed Basic Computer.</li>
+          <li>You can type on a keyboard, or you are willing to practise.</li>
+          <li>You can start NVDA or JAWS and read a window, a dialogue box and a table with it.</li>
+          <li>You have Microsoft 365, or the free web versions of Word, Excel and PowerPoint.</li>
+          <li>No previous experience of any Office application is needed.</li>
+        </ul>
+        <h2>How the course is taught</h2>
+<ul class="syllabus-list">
+          <li>Every class is demonstrated live with the screen reader speaking, and the student follows along on their own machine.</li>
+          <li>Every task is taught from the keyboard, with the keys named aloud in order. Nothing depends on a mouse, on colour, or on seeing the screen.</li>
+          <li>NVDA is the default screen reader. Where JAWS needs a different key or a different setting, both routes are given.</li>
+          <li>Every module carries a practice task in the tool. Each module runs about two weeks with three running at a time, so there is always practice in hand while the next module starts. The week’s single piece of assessed work is set out separately below the modules.</li>
+          <li>Every week carries one piece of assessed work. It is marked within three days with spoken feedback that names one thing to keep and one thing to change.</li>
+          <li>A failed project may be resubmitted once, within a week, and the resubmission is marked rather than the first attempt.</li>
+          <li>The student receives every handout as a tagged PDF or a Word file with real headings, so it can be navigated by heading with a screen reader.</li>
+        </ul>
+        <h2>Course outline</h2>
+        <p>The course runs for 36 weeks and 180 one-hour classes. Each module runs about two weeks, with three running at a time, so the outline below shows the week each module starts. Classes run Monday to Friday, and Saturday and Sunday are for the week’s assignment. Module 1 is the introduction and starts from zero; the last module is integration, where no new technique is taught and the hardest task is done end to end.</p>
+        <h3>Week 1</h3>
+        <h4>Module 1: Introduction to Microsoft Office</h4>
+<ul class="syllabus-list">
+          <li>what Microsoft Office is</li>
+          <li>its history and development</li>
+          <li>Microsoft 365</li>
+          <li>the desktop applications</li>
+          <li>the web applications</li>
+          <li>Word, Excel and PowerPoint introduced</li>
+          <li>Outlook</li>
+          <li>OneNote</li>
+          <li>Access</li>
+          <li>Publisher and its availability</li>
+          <li>the Office versions</li>
+          <li>licensing and subscriptions</li>
+          <li>installing and activating</li>
+          <li>updates</li>
+          <li>exploring the applications</li>
+        </ul>
+        <h4>Practice in the tool:</h4>
+        <p>open each of the applications you have, find the ribbon and the File menu</p>
+        <p>in each, and write down which application a given office task belongs in</p>
+        <h4>Module 2: Microsoft Office interface and navigation</h4>
+<ul class="syllabus-list">
+          <li>the Office interface</li>
+          <li>the ribbon and tabs</li>
+          <li>the Quick Access Toolbar</li>
+          <li>the File menu and Backstage View</li>
+          <li>groups and commands</li>
+          <li>the status bar</li>
+          <li>the navigation panes</li>
+          <li>dialog boxes</li>
+          <li>context menus</li>
+          <li>search and Tell Me where available</li>
+          <li>customising the Quick Access Toolbar</li>
+          <li>application settings</li>
+          <li>working with multiple applications</li>
+        </ul>
+        <h4>Practice in the tool:</h4>
+        <p>customise the Quick Access Toolbar in Word and in Excel, then work in</p>
+        <p>three applications at once and switch between them by keyboard alone</p>
+        <h4>This week’s assessed work: Exercise, Word: the professional resume.</h4>
+        <p>Build the resume on</p>
+        <p>real heading styles, one page, with the file name a stranger can read. Deliverable: The finished piece and a one-line note on what it taught you. Marked on: It is complete; it works with a screen reader; the note is honest.</p>
+        <h3>Week 2</h3>
+        <h4>Module 3: Keyboard skills and productivity shortcuts</h4>
+<ul class="syllabus-list">
+          <li>keyboard navigation</li>
+          <li>Ctrl, Alt, Shift and the function keys</li>
+          <li>navigating ribbon commands</li>
+          <li>switching between applications</li>
+          <li>opening and saving files</li>
+          <li>copying, cutting and pasting</li>
+          <li>undo and redo</li>
+          <li>find and replace</li>
+          <li>selecting text and objects</li>
+          <li>the essential Word shortcuts</li>
+          <li>the essential Excel shortcuts</li>
+          <li>the essential PowerPoint shortcuts</li>
+          <li>the essential Outlook shortcuts</li>
+          <li>keyboard-first workflows</li>
+        </ul>
+        <h4>Practice in the tool:</h4>
+        <p>complete one task in each of the four main applications with no mouse at</p>
+        <p>all, and write your own shortcut sheet of the twenty you actually use</p>
+        <h4>This week’s assessed work: Exercise, Word: the official business letter.</h4>
+        <p>Write a formal</p>
+        <p>letter to a named recipient with the block layout, and set the spacing by style rather than by hand. Deliverable: The finished piece and a one-line note on what it taught you. Marked on: It is complete; it works with a screen reader; the note is honest.</p>
+        <h3>Week 3</h3>
+        <h4>Module 4: Word fundamentals</h4>
+<ul class="syllabus-list">
+          <li>word processing</li>
+          <li>the Word interface</li>
+          <li>creating and saving documents</li>
+          <li>opening existing documents</li>
+          <li>typing and editing</li>
+          <li>selecting and formatting text</li>
+          <li>cut, copy and paste</li>
+          <li>Find and Replace</li>
+          <li>spelling and grammar</li>
+          <li>word count</li>
+          <li>AutoCorrect</li>
+        </ul>
+        <h4>Practice in the tool:</h4>
+        <p>create a document, edit it, run the spelling check and replace one word</p>
+        <p>throughout with Find and Replace</p>
+        <h4>Module 5: Word formatting and document design</h4>
+<ul class="syllabus-list">
+          <li>font formatting</li>
+          <li>paragraph formatting</li>
+          <li>alignment and indentation</li>
+          <li>line and paragraph spacing</li>
+          <li>bullets and numbering</li>
+          <li>page margins</li>
+          <li>orientation</li>
+          <li>page size</li>
+          <li>page borders</li>
+          <li>page and section breaks</li>
+          <li>headers and footers</li>
+          <li>page numbering</li>
+          <li>themes and styles</li>
+        </ul>
+        <h4>Practice in the tool:</h4>
+        <p>format a supplied document to a written specification with styles, a</p>
+        <p>landscape section, headers and page numbers</p>
+        <h4>This week’s assessed work: Exercise, Word: the formatted report.</h4>
+        <p>Take a supplied draft to</p>
+        <p>a two-page report with headings, a table and page numbers. Deliverable: The finished piece and a one-line note on what it taught you. Marked on: It is complete; it works with a screen reader; the note is honest.</p>
+        <h3>Week 4</h3>
+        <h4>Module 6: Word tables, images and references</h4>
+<ul class="syllabus-list">
+          <li>creating and formatting tables</li>
+          <li>merging and splitting cells</li>
+          <li>pictures and shapes</li>
+          <li>text wrapping</li>
+          <li>alternative text</li>
+          <li>SmartArt</li>
+          <li>text boxes</li>
+          <li>table of contents</li>
+          <li>footnotes and endnotes</li>
+          <li>citations and references</li>
+          <li>captions and indexes</li>
+          <li>cross-references</li>
+        </ul>
+        <h4>Practice in the tool:</h4>
+        <p>build a report with a table, two figures with alt text and captions, a table of</p>
+        <p>contents and three cited sources</p>
+        <h4>Module 7: Advanced Word and professional documentation</h4>
+<ul class="syllabus-list">
+          <li>Mail Merge</li>
+          <li>letters and labels</li>
+          <li>Track Changes</li>
+          <li>comments and collaboration</li>
+          <li>comparing documents</li>
+          <li>document protection</li>
+          <li>templates</li>
+          <li>fillable forms</li>
+          <li>content controls</li>
+          <li>an introduction to macros</li>
+          <li>PDF export</li>
+          <li>printing and document management</li>
+          <li>accessible documents</li>
+        </ul>
+        <h4>Practice in the tool:</h4>
+        <p>run a mail merge of twenty personalised letters, take a document through</p>
+        <p>tracked changes, and build a fillable form with content controls</p>
+        <h4>This week’s assessed work: Exercise, Word: the table-based document.</h4>
+        <p>Build a document</p>
+        <p>whose main content is a table, with a repeating header row and a readable column order. Deliverable: The finished piece and a one-line note on what it taught you. Marked on: It is complete; it works with a screen reader; the note is honest.</p>
+        <h3>Week 5</h3>
+        <h4>Module 8: Styles and long documents</h4>
+<ul class="syllabus-list">
+          <li>the styles pane</li>
+          <li>heading styles</li>
+          <li>custom styles</li>
+          <li>modifying styles</li>
+          <li>formatting consistency across a long document</li>
+          <li>the navigation pane</li>
+          <li>moving sections by heading</li>
+          <li>document properties</li>
+          <li>managing a document of forty pages and more</li>
+        </ul>
+        <h4>Practice in the tool:</h4>
+        <p>take a forty-page document, put every heading on a real style, and</p>
+        <p>navigate it by heading alone</p>
+        <h4>This week’s assessed work: Exercise, Word: the meeting agenda.</h4>
+        <p>Produce a one-page</p>
+        <p>agenda with times, items, owners and a decisions line. Deliverable: The finished piece and a one-line note on what it taught you. Marked on: It is complete; it works with a screen reader; the note is honest.</p>
+        <h3>Week 6</h3>
+        <h4>Module 9: Word tables in depth</h4>
+<ul class="syllabus-list">
+          <li>sorting table data</li>
+          <li>converting text to a table</li>
+          <li>converting a table to text</li>
+          <li>repeating a header row across pages</li>
+          <li>header rows a screen reader can follow</li>
+          <li>tables inside a long report</li>
+        </ul>
+        <h4>Practice in the tool:</h4>
+        <p>turn a list into a table, sort it two ways, convert it back to text, and set a</p>
+        <p>repeating header row</p>
+        <h4>Module 10: Page design and sections</h4>
+<ul class="syllabus-list">
+          <li>columns</li>
+          <li>vertical alignment</li>
+          <li>different first page</li>
+          <li>different odd and even headers</li>
+          <li>section-specific headers and footers</li>
+          <li>page colour</li>
+          <li>section breaks inside one document</li>
+        </ul>
+        <h4>Practice in the tool:</h4>
+        <p>build one document with a title page, a two-column section and different</p>
+        <p>headers on the odd and even pages</p>
+        <h4>This week’s assessed work: Exercise, Word: the document with headings and a table of</h4>
+        <h4>contents.</h4>
+        <p>Write six pages on real heading styles and insert a table of contents that updates.</p>
+        <p>Deliverable: The finished piece and a one-line note on what it taught you. Marked on: It is complete; it works with a screen reader; the note is honest.</p>
+        <h3>Week 7</h3>
+        <h4>Module 11: Document protection, versions and recovery</h4>
+<ul class="syllabus-list">
+          <li>password protection</li>
+          <li>restricting editing</li>
+          <li>restricting form editing</li>
+          <li>document versions</li>
+          <li>document recovery</li>
+          <li>macro security and trusted locations</li>
+        </ul>
+        <h4>Practice in the tool:</h4>
+        <p>protect a document so it opens read-only, restore an earlier version, and</p>
+        <p>explain what each protection stops</p>
+        <h4>This week’s assessed work: Exercise, Word: the mail merge exercise.</h4>
+        <p>Merge twenty</p>
+        <p>personalised letters from an Excel list, then the same list as labels. Deliverable: The finished piece and a one-line note on what it taught you. Marked on: It is complete; it works with a screen reader; the note is honest.</p>
+        <h3>Week 8</h3>
+        <h4>Module 12: Reference and language tools</h4>
+<ul class="syllabus-list">
+          <li>thesaurus</li>
+          <li>language settings</li>
+          <li>readability statistics</li>
+          <li>the spell-check options that matter</li>
+          <li>opening and editing PDFs where supported</li>
+          <li>comparing what a PDF keeps and loses</li>
+        </ul>
+        <h4>Practice in the tool:</h4>
+        <p>edit a PDF, save it back, and check the readability score of your own</p>
+        <p>report</p>
+        <h4>Module 13: Excel fundamentals</h4>
+<ul class="syllabus-list">
+          <li>spreadsheets</li>
+          <li>workbooks and worksheets</li>
+          <li>rows, columns and cells</li>
+          <li>cell addresses and ranges</li>
+          <li>entering and editing data</li>
+          <li>managing worksheets</li>
+          <li>saving and opening workbooks</li>
+          <li>formatting cells</li>
+          <li>number, date and currency formats</li>
+          <li>managing rows and columns</li>
+          <li>sorting and filtering</li>
+          <li>Excel tables</li>
+        </ul>
+        <h4>Practice in the tool:</h4>
+        <p>build a four-sheet workbook from a supplied export, format it with the right</p>
+        <p>number formats, and sort and filter a table</p>
+        <h4>This week’s assessed work: Exercise, Word: the accessible Word document.</h4>
+        <p>Rebuild one</p>
+        <p>of your own documents so the Accessibility Checker passes with zero errors. Deliverable: The finished piece and a one-line note on what it taught you. Marked on: It is complete; it works with a screen reader; the note is honest.</p>
+        <h3>Week 9</h3>
+        <h4>Module 14: Excel formulas and functions</h4>
+<ul class="syllabus-list">
+          <li>formulas</li>
+          <li>mathematical operators</li>
+          <li>relative references</li>
+          <li>absolute references</li>
+          <li>mixed references</li>
+          <li>SUM</li>
+          <li>AVERAGE</li>
+          <li>COUNT and COUNTA</li>
+          <li>MAX and MIN</li>
+          <li>IF</li>
+          <li>AND and OR</li>
+          <li>SUMIF and SUMIFS</li>
+          <li>COUNTIF and COUNTIFS</li>
+          <li>IFERROR</li>
+          <li>ROUND and rounding</li>
+          <li>date and time functions</li>
+          <li>text functions</li>
+        </ul>
+        <h4>Practice in the tool:</h4>
+        <p>write twelve formulas covering references, conditional logic, a conditional</p>
+        <p>sum and a text function, and prove two of them by hand</p>
+        <h4>Module 15: Advanced Excel and data analysis</h4>
+<ul class="syllabus-list">
+          <li>VLOOKUP and HLOOKUP</li>
+          <li>XLOOKUP</li>
+          <li>INDEX and MATCH</li>
+          <li>dynamic array functions</li>
+          <li>data validation</li>
+          <li>conditional formatting</li>
+          <li>removing duplicates</li>
+          <li>Text to Columns</li>
+          <li>Flash Fill</li>
+          <li>PivotTables</li>
+          <li>PivotCharts</li>
+          <li>advanced charts</li>
+          <li>What-If Analysis</li>
+          <li>Goal Seek</li>
+          <li>Scenario Manager</li>
+          <li>financial calculations</li>
+          <li>data analysis and reporting</li>
+        </ul>
+        <h4>Practice in the tool:</h4>
+        <p>build a PivotTable and a PivotChart, run a Goal Seek and a two-scenario</p>
+        <p>comparison, and write the sentence each result supports</p>
+        <h4>This week’s assessed work: P1, The complete office administration system.</h4>
+        <p>The brief, the</p>
+        <p>deliverable and the marking criteria are set out in full under The four projects.</p>
+        <h3>Week 10</h3>
+        <h4>Module 16: Excel automation and business intelligence</h4>
+<ul class="syllabus-list">
+          <li>macros</li>
+          <li>recording macros</li>
+          <li>an introduction to VBA</li>
+          <li>automating repetitive tasks</li>
+          <li>Power Query</li>
+          <li>importing and cleaning data</li>
+          <li>combining datasets</li>
+          <li>Power Pivot</li>
+          <li>data models</li>
+          <li>an introduction to DAX</li>
+          <li>dashboards</li>
+          <li>KPI reporting</li>
+          <li>connecting Excel with Power BI</li>
+          <li>AI-assisted spreadsheet analysis</li>
+        </ul>
+        <h4>Practice in the tool:</h4>
+        <p>record a macro, import and combine two files with Power Query, build a</p>
+        <p>three-KPI dashboard and export one page of it</p>
+        <h4>This week’s assessed work: Exercise, Excel: the student marksheet.</h4>
+        <p>Build a marksheet</p>
+        <p>with totals, averages, a grade formula and conditional formatting. Deliverable: The finished piece and a one-line note on what it taught you. Marked on: It is complete; it works with a screen reader; the note is honest.</p>
+        <h3>Week 11</h3>
+        <h4>Module 17: Named ranges, protection and three-dimensional references</h4>
+<ul class="syllabus-list">
+          <li>named ranges</li>
+          <li>grouping worksheets</li>
+          <li>three-dimensional references</li>
+          <li>cross-sheet formulas</li>
+          <li>cross-workbook formulas</li>
+          <li>protecting worksheets</li>
+          <li>protecting workbooks</li>
+          <li>workbook properties</li>
+          <li>managing a workbook of twenty sheets and more</li>
+        </ul>
+        <h4>Practice in the tool:</h4>
+        <p>build a three-sheet workbook that totals across all three, name the ranges,</p>
+        <p>and lock every sheet but one</p>
+        <h4>Module 18: Formula auditing and error handling</h4>
+<ul class="syllabus-list">
+          <li>formula auditing</li>
+          <li>tracing precedents and dependents</li>
+          <li>evaluating a formula step by step</li>
+          <li>circular references</li>
+          <li>the common error values</li>
+          <li>IFNA</li>
+          <li>IFERROR in depth</li>
+          <li>finding the error in somebody else workbook</li>
+        </ul>
+        <h4>Practice in the tool:</h4>
+        <p>break a workbook on purpose four ways, find each fault with the auditing</p>
+        <p>tools, and write the cause of each</p>
+        <h4>This week’s assessed work: Exercise, Excel: the employee database.</h4>
+        <p>Build an employee</p>
+        <p>table with validation, a lookup sheet and a protected header. Deliverable: The finished piece and a one-line note on what it taught you. Marked on: It is complete; it works with a screen reader; the note is honest.</p>
+        <h3>Week 12</h3>
+        <h4>Module 19: Conditional and statistical functions</h4>
+<ul class="syllabus-list">
+          <li>nested IF</li>
+          <li>IFS</li>
+          <li>SWITCH</li>
+          <li>NOT</li>
+          <li>SUBTOTAL</li>
+          <li>AGGREGATE</li>
+          <li>AVERAGEIF</li>
+          <li>AVERAGEIFS</li>
+          <li>ROUNDUP</li>
+          <li>ROUNDDOWN</li>
+          <li>MOD</li>
+          <li>INT</li>
+          <li>ABS</li>
+          <li>RAND and RANDBETWEEN</li>
+          <li>when a volatile function belongs</li>
+        </ul>
+        <h4>Practice in the tool:</h4>
+        <p>rebuild a marksheet that used five nested IFs as one IFS, and a filtered</p>
+        <p>report that uses SUBTOTAL rather than SUM</p>
+        <h4>Module 20: Text functions in depth</h4>
+<ul class="syllabus-list">
+          <li>LEFT</li>
+          <li>RIGHT</li>
+          <li>MID</li>
+          <li>LEN</li>
+          <li>FIND</li>
+          <li>SEARCH</li>
+          <li>TRIM</li>
+          <li>CLEAN</li>
+          <li>UPPER</li>
+          <li>LOWER</li>
+          <li>PROPER</li>
+          <li>CONCAT</li>
+          <li>TEXTJOIN</li>
+          <li>SUBSTITUTE</li>
+          <li>REPLACE</li>
+          <li>TEXT</li>
+          <li>VALUE</li>
+          <li>a repeatable cleaning routine</li>
+        </ul>
+        <h4>Practice in the tool:</h4>
+        <p>clean a hundred imported names and phone numbers into three tidy</p>
+        <p>columns with one repeatable formula set</p>
+        <h4>This week’s assessed work: Exercise, Excel: the expense tracker.</h4>
+        <p>Build a month of</p>
+        <p>expenses with a category summary and a chart. Deliverable: The finished piece and a one-line note on what it taught you. Marked on: It is complete; it works with a screen reader; the note is honest.</p>
+        <h3>Week 13</h3>
+        <h4>Module 21: Date and time functions in depth</h4>
+<ul class="syllabus-list">
+          <li>DATE</li>
+          <li>DAY</li>
+          <li>MONTH</li>
+          <li>YEAR</li>
+          <li>DATEDIF</li>
+          <li>EDATE</li>
+          <li>EOMONTH</li>
+          <li>WORKDAY</li>
+          <li>NETWORKDAYS</li>
+          <li>WEEKDAY</li>
+          <li>calculating age</li>
+          <li>calculating service periods</li>
+          <li>deadline and working-day calculations</li>
+        </ul>
+        <h4>Practice in the tool:</h4>
+        <p>calculate age, length of service and a deadline that skips weekends, and</p>
+        <p>check each by hand</p>
+        <h4>This week’s assessed work: Exercise, Excel: the sales report.</h4>
+        <p>Build a sales report that</p>
+        <p>answers three questions with formulas, not by hand. Deliverable: The finished piece and a one-line note on what it taught you. Marked on: It is complete; it works with a screen reader; the note is honest.</p>
+        <h3>Week 14</h3>
+        <h4>Module 22: Dynamic arrays in depth</h4>
+<ul class="syllabus-list">
+          <li>FILTER</li>
+          <li>SORT</li>
+          <li>SORTBY</li>
+          <li>UNIQUE</li>
+          <li>SEQUENCE</li>
+          <li>TRANSPOSE</li>
+          <li>TAKE</li>
+          <li>DROP</li>
+          <li>CHOOSECOLS</li>
+          <li>CHOOSEROWS</li>
+          <li>VSTACK</li>
+          <li>HSTACK</li>
+          <li>combining them</li>
+          <li>compatibility across Excel versions</li>
+        </ul>
+        <h4>Practice in the tool:</h4>
+        <p>build one formula that returns a sorted, de-duplicated list that grows by</p>
+        <p>itself when a row is added</p>
+        <h4>Module 23: Data cleaning, sorting and consolidation</h4>
+<ul class="syllabus-list">
+          <li>advanced sorting</li>
+          <li>custom sorting</li>
+          <li>advanced filters</li>
+          <li>data consolidation</li>
+          <li>dependent drop-down lists</li>
+          <li>managing inconsistent datasets</li>
+          <li>keeping the source honest</li>
+        </ul>
+        <h4>Practice in the tool:</h4>
+        <p>consolidate three messy exports into one clean table and make the drop-</p>
+        <p>downs depend on each other</p>
+        <h4>This week’s assessed work: Exercise, Excel: the lookup formulas.</h4>
+        <p>Build the same lookup</p>
+        <p>with XLOOKUP, INDEX and MATCH, and a two-criteria version. Deliverable: The finished piece and a one-line note on what it taught you. Marked on: It is complete; it works with a screen reader; the note is honest.</p>
+        <h3>Week 15</h3>
+        <h4>Module 24: PivotTables in depth and the wider chart set</h4>
+<ul class="syllabus-list">
+          <li>slicers</li>
+          <li>timelines</li>
+          <li>calculated fields</li>
+          <li>grouping dates and numbers</li>
+          <li>refreshing</li>
+          <li>what breaks a pivot table</li>
+          <li>combo charts</li>
+          <li>secondary axis</li>
+          <li>waterfall</li>
+          <li>histogram</li>
+          <li>Pareto</li>
+          <li>scatter</li>
+          <li>bubble</li>
+          <li>box and whisker</li>
+          <li>sparklines</li>
+          <li>avoiding misleading charts</li>
+        </ul>
+        <h4>Practice in the tool:</h4>
+        <p>build one interactive report with a slicer and a timeline, then choose the</p>
+        <p>right chart for four different questions</p>
+        <h4>Module 25: Data tables and financial modelling</h4>
+<ul class="syllabus-list">
+          <li>one-variable and two-variable data tables</li>
+          <li>Solver</li>
+          <li>break-even analysis</li>
+          <li>profit and loss modelling</li>
+          <li>revenue forecasting</li>
+          <li>loan EMI</li>
+          <li>interest</li>
+          <li>investment growth</li>
+          <li>sensitivity analysis</li>
+        </ul>
+        <h4>Practice in the tool:</h4>
+        <p>build a break-even model and a loan calculator, then show what changes</p>
+        <p>when one input moves ten percent</p>
+        <h4>This week’s assessed work: Exercise, Excel: the PivotTable.</h4>
+        <p>Build a PivotTable with a slicer</p>
+        <p>and a timeline, and one calculated field. Deliverable: The finished piece and a one-line note on what it taught you. Marked on: It is complete; it works with a screen reader; the note is honest.</p>
+        <h3>Week 16</h3>
+        <h4>Module 26: Power Query in depth</h4>
+<ul class="syllabus-list">
+          <li>importing from folders and databases</li>
+          <li>changing data types</li>
+          <li>removing unwanted columns</li>
+          <li>filtering rows</li>
+          <li>splitting and merging columns</li>
+          <li>appending queries</li>
+          <li>merging queries</li>
+          <li>grouping</li>
+          <li>unpivoting</li>
+          <li>refreshing</li>
+          <li>an introduction to the M language</li>
+        </ul>
+        <h4>Practice in the tool:</h4>
+        <p>build a query that combines twelve monthly files from one folder and</p>
+        <p>refreshes in one click</p>
+        <h4>This week’s assessed work: Exercise, Excel: the financial calculator.</h4>
+        <p>Build a loan</p>
+        <p>calculator and a break-even sheet, and check both by hand. Deliverable: The finished piece and a one-line note on what it taught you. Marked on: It is complete; it works with a screen reader; the note is honest.</p>
+        <h3>Week 17</h3>
+        <h4>Module 27: Power Pivot and DAX in depth</h4>
+<ul class="syllabus-list">
+          <li>relationships</li>
+          <li>primary and foreign keys</li>
+          <li>star schemas</li>
+          <li>measures and calculated columns</li>
+          <li>CALCULATE</li>
+          <li>DISTINCTCOUNT</li>
+          <li>RELATED</li>
+          <li>an introduction to time intelligence</li>
+          <li>reports from a data model</li>
+        </ul>
+        <h4>Practice in the tool:</h4>
+        <p>build a two-table data model, write three measures, and prove each total</p>
+        <p>against the flat file</p>
+        <h4>Module 28: Statistics and forecasting</h4>
+<ul class="syllabus-list">
+          <li>mean, median and mode</li>
+          <li>variance and standard deviation</li>
+          <li>correlation</li>
+          <li>a regression introduction</li>
+          <li>trend analysis</li>
+          <li>moving averages</li>
+          <li>the forecast sheet</li>
+          <li>identifying outliers</li>
+          <li>interpreting and communicating the result</li>
+        </ul>
+        <h4>Practice in the tool:</h4>
+        <p>run the same data set through the five statistics, then write the four</p>
+        <p>sentences a manager would act on</p>
+        <h4>This week’s assessed work: Exercise, Excel: the interactive dashboard.</h4>
+        <p>Build a three-KPI</p>
+        <p>dashboard that refreshes from the source table. Deliverable: The finished piece and a one-line note on what it taught you. Marked on: It is complete; it works with a screen reader; the note is honest.</p>
+        <h3>Week 18</h3>
+        <h4>Module 29: VBA in depth</h4>
+<ul class="syllabus-list">
+          <li>the VBA editor</li>
+          <li>variables and data types</li>
+          <li>conditions</li>
+          <li>loops</li>
+          <li>working with ranges</li>
+          <li>automating formatting</li>
+          <li>simple automated reports</li>
+          <li>macro security and trusted files</li>
+        </ul>
+        <h4>Practice in the tool:</h4>
+        <p>write one macro with a loop that formats every sheet in a workbook, and</p>
+        <p>read it back line by line</p>
+        <h4>This week’s assessed work: P2, The small business management system.</h4>
+        <p>The brief, the</p>
+        <p>deliverable and the marking criteria are set out in full under The four projects.</p>
+        <h3>Week 19</h3>
+        <h4>Module 30: Excel with the other applications</h4>
+<ul class="syllabus-list">
+          <li>Excel and Word</li>
+          <li>Excel and PowerPoint</li>
+          <li>Excel and Outlook</li>
+          <li>importing and exporting</li>
+          <li>external data connections</li>
+          <li>sharing reports</li>
+          <li>cloud-based collaboration</li>
+        </ul>
+        <h4>Practice in the tool:</h4>
+        <p>put one workbook into a Word report, a PowerPoint chart and an Outlook</p>
+        <p>summary without retyping a number</p>
+        <h4>Module 31: PowerPoint fundamentals</h4>
+<ul class="syllabus-list">
+          <li>presentations</li>
+          <li>the PowerPoint interface</li>
+          <li>creating presentations</li>
+          <li>creating and managing slides</li>
+          <li>slide layouts</li>
+          <li>themes and designs</li>
+          <li>adding and formatting text</li>
+          <li>bullets and numbering</li>
+          <li>background formatting</li>
+          <li>arranging slides</li>
+        </ul>
+        <h4>Practice in the tool:</h4>
+        <p>build an eight-slide presentation from four different layouts, apply a theme</p>
+        <p>and rearrange the slide order by keyboard</p>
+        <h4>This week’s assessed work: Exercise, PowerPoint: the personal introduction</h4>
+        <h4>presentation.</h4>
+        <p>Build five slides about yourself with a title slide, alt text and a clean reading order.</p>
+        <p>Deliverable: The finished piece and a one-line note on what it taught you. Marked on: It is complete; it works with a screen reader; the note is honest.</p>
+        <h3>Week 20</h3>
+        <h4>Module 32: PowerPoint visual elements</h4>
+<ul class="syllabus-list">
+          <li>pictures</li>
+          <li>shapes</li>
+          <li>icons and SmartArt</li>
+          <li>text boxes</li>
+          <li>tables</li>
+          <li>charts</li>
+          <li>screenshots</li>
+          <li>alternative text</li>
+          <li>grouping and arranging objects</li>
+          <li>slide formatting</li>
+        </ul>
+        <h4>Practice in the tool:</h4>
+        <p>add three pictures with alt text, one SmartArt diagram, one table and one</p>
+        <p>chart, and set the reading order on every slide</p>
+        <h4>Module 33: PowerPoint advanced features</h4>
+<ul class="syllabus-list">
+          <li>transitions</li>
+          <li>animations</li>
+          <li>the Animation Pane</li>
+          <li>motion paths</li>
+          <li>the Slide Master</li>
+          <li>custom layouts</li>
+          <li>hyperlinks</li>
+          <li>action buttons</li>
+          <li>interactive presentations</li>
+          <li>audio and video</li>
+          <li>recording narration</li>
+          <li>Presenter View</li>
+          <li>speaker notes</li>
+          <li>rehearsing timings</li>
+          <li>exporting as PDF and video</li>
+        </ul>
+        <h4>Practice in the tool:</h4>
+        <p>build a custom master and two layouts, add one animation that helps,</p>
+        <p>record the narration, and export to PDF and video</p>
+        <h4>This week’s assessed work: Exercise, PowerPoint: the educational presentation.</h4>
+        <p>Teach</p>
+        <p>one idea in ten slides, with one chart that carries the point. Deliverable: The finished piece and a one-line note on what it taught you. Marked on: It is complete; it works with a screen reader; the note is honest.</p>
+        <h3>Week 21</h3>
+        <h4>Module 34: Presentation skills and professional design</h4>
+<ul class="syllabus-list">
+          <li>planning a presentation</li>
+          <li>understanding the audience</li>
+          <li>structuring</li>
+          <li>effective introductions</li>
+          <li>explaining data through charts</li>
+          <li>storytelling</li>
+          <li>visual hierarchy</li>
+          <li>consistent design</li>
+          <li>public speaking</li>
+          <li>online delivery</li>
+          <li>handling questions</li>
+          <li>business and educational presentations</li>
+        </ul>
+        <h4>Practice in the tool:</h4>
+        <p>plan and deliver a seven-minute talk to a named audience, then write what</p>
+        <p>the questions told you about the plan</p>
+        <h4>This week’s assessed work: Exercise, PowerPoint: the company profile.</h4>
+        <p>Build a company</p>
+        <p>profile on a custom master with two layouts, and show both layouts in use. Deliverable: The finished piece and a one-line note on what it taught you. Marked on: It is complete; it works with a screen reader; the note is honest.</p>
+        <h3>Week 22</h3>
+        <h4>Module 35: Text effects, slide size and design discipline</h4>
+<ul class="syllabus-list">
+          <li>WordArt and text effects</li>
+          <li>slide size and orientation</li>
+          <li>white space</li>
+          <li>avoiding overcrowded slides</li>
+          <li>one idea a slide</li>
+          <li>readable type sizes</li>
+        </ul>
+        <h4>Practice in the tool:</h4>
+        <p>rebuild one crowded slide as three calm ones and say what each now</p>
+        <p>carries</p>
+        <h4>Module 36: Tables, charts and embedded Excel data</h4>
+<ul class="syllabus-list">
+          <li>a table that reads aloud</li>
+          <li>header rows and what a screen reader does with them</li>
+          <li>charts built from Excel data</li>
+          <li>embedded worksheets</li>
+          <li>linked objects</li>
+          <li>when a table beats a chart</li>
+        </ul>
+        <h4>Practice in the tool:</h4>
+        <p>put a live Excel chart on a slide, keep the link, and make the table beside</p>
+        <p>it readable aloud</p>
+        <h4>This week’s assessed work: Exercise, PowerPoint: the chart-based presentation.</h4>
+        <p>Take</p>
+        <p>one data set and present it three ways, saying which is honest and why. Deliverable: The finished piece and a one-line note on what it taught you. Marked on: It is complete; it works with a screen reader; the note is honest.</p>
+        <h3>Week 23</h3>
+        <h4>Module 37: Trigger animations, sections and custom shows</h4>
+<ul class="syllabus-list">
+          <li>trigger-based animations</li>
+          <li>sections</li>
+          <li>custom slide shows</li>
+          <li>zoom and summary zoom</li>
+          <li>reusing slides from another deck</li>
+          <li>managing a large presentation file</li>
+        </ul>
+        <h4>Practice in the tool:</h4>
+        <p>split a twenty-slide deck into sections and build a five-slide version for a</p>
+        <p>shorter slot</p>
+        <h4>Module 38: Handouts, notes pages and distribution</h4>
+<ul class="syllabus-list">
+          <li>notes pages</li>
+          <li>handout layouts</li>
+          <li>printing handouts</li>
+          <li>preparing a deck for distribution</li>
+          <li>transcripts</li>
+          <li>what to send when the deck travels without you</li>
+        </ul>
+        <h4>Practice in the tool:</h4>
+        <p>produce the handout, the notes page and the PDF for one deck, and</p>
+        <p>check each on a phone screen</p>
+        <h4>This week’s assessed work: Exercise, PowerPoint: transitions and animations.</h4>
+        <p>Add the</p>
+        <p>one transition and the two animations that help, and remove the rest. Deliverable: The finished piece and a one-line note on what it taught you. Marked on: It is complete; it works with a screen reader; the note is honest.</p>
+        <h3>Week 24</h3>
+        <h4>Module 39: Templates for a team</h4>
+<ul class="syllabus-list">
+          <li>a corporate template</li>
+          <li>reusable layouts</li>
+          <li>theme colours and fonts in one place</li>
+          <li>handing a template to a colleague</li>
+          <li>what a template change breaks</li>
+          <li>a slide library</li>
+        </ul>
+        <h4>Practice in the tool:</h4>
+        <p>build a template a colleague can use without asking you, and break it once</p>
+        <p>to see what happens</p>
+        <h4>This week’s assessed work: Exercise, PowerPoint: the interactive presentation.</h4>
+        <p>Build a</p>
+        <p>deck with hyperlinks and action buttons that a user can drive. Deliverable: The finished piece and a one-line note on what it taught you. Marked on: It is complete; it works with a screen reader; the note is honest.</p>
+        <h3>Week 25</h3>
+        <h4>Module 40: Presenting tools and transcripts</h4>
+<ul class="syllabus-list">
+          <li>the laser pointer</li>
+          <li>drawing and highlighting during a show</li>
+          <li>editing a narration</li>
+          <li>transcripts and subtitles</li>
+          <li>presenting with a screen reader running</li>
+          <li>recovering when the technology fails</li>
+        </ul>
+        <h4>Practice in the tool:</h4>
+        <p>present five minutes with the screen reader running, with subtitles on, and</p>
+        <p>recover once from a deliberate fault</p>
+        <h4>Module 41: Outlook fundamentals</h4>
+<ul class="syllabus-list">
+          <li>Outlook</li>
+          <li>the versions</li>
+          <li>desktop and web</li>
+          <li>setting up email accounts</li>
+          <li>the interface</li>
+          <li>the inbox and folders</li>
+          <li>reading and composing</li>
+          <li>Reply and Reply All</li>
+          <li>forwarding</li>
+          <li>attachments</li>
+          <li>sending and receiving</li>
+        </ul>
+        <h4>Practice in the tool:</h4>
+        <p>set up the account, send a message with an attachment, reply to all on a</p>
+        <p>thread and forward one with a comment</p>
+        <h4>This week’s assessed work: Exercise, PowerPoint: the recorded presentation.</h4>
+        <p>Record the</p>
+        <p>narration with speaker notes, then export the video with subtitles. Deliverable: The finished piece and a one-line note on what it taught you. Marked on: It is complete; it works with a screen reader; the note is honest.</p>
+        <h3>Week 26</h3>
+        <h4>Module 42: Outlook email management</h4>
+<ul class="syllabus-list">
+          <li>folders</li>
+          <li>moving messages</li>
+          <li>categorising</li>
+          <li>flagging</li>
+          <li>searching</li>
+          <li>filters</li>
+          <li>junk email</li>
+          <li>deleted messages</li>
+          <li>signatures</li>
+          <li>automatic replies</li>
+          <li>email rules</li>
+          <li>large mailboxes</li>
+          <li>email etiquette</li>
+        </ul>
+        <h4>Practice in the tool:</h4>
+        <p>organise a forty-message mailbox with folders, categories and two rules,</p>
+        <p>write a signature, and find five messages by search</p>
+        <h4>Module 43: Outlook calendar and meetings</h4>
+<ul class="syllabus-list">
+          <li>the calendar</li>
+          <li>appointments</li>
+          <li>meetings</li>
+          <li>events</li>
+          <li>invitations</li>
+          <li>recurring meetings</li>
+          <li>responding to invitations</li>
+          <li>sharing calendars</li>
+          <li>calendar permissions</li>
+          <li>reminders</li>
+          <li>the Scheduling Assistant</li>
+          <li>Teams meeting integration</li>
+        </ul>
+        <h4>Practice in the tool:</h4>
+        <p>book a recurring meeting with two attendees using the Scheduling</p>
+        <p>Assistant, accept one invitation, and share your calendar with a colleague</p>
+        <h4>This week’s assessed work: Exercise, PowerPoint: the accessible presentation.</h4>
+        <p>Make</p>
+        <p>your own deck pass the Accessibility Checker and read in the right order. Deliverable: The finished piece and a one-line note on what it taught you. Marked on: It is complete; it works with a screen reader; the note is honest.</p>
+        <h3>Week 27</h3>
+        <h4>Module 44: Outlook contacts, tasks and productivity</h4>
+<ul class="syllabus-list">
+          <li>contacts</li>
+          <li>contact lists</li>
+          <li>contact groups</li>
+          <li>tasks</li>
+          <li>task lists</li>
+          <li>reminders</li>
+          <li>categories</li>
+          <li>notes and follow-ups</li>
+          <li>Microsoft To Do</li>
+          <li>daily schedules</li>
+          <li>productivity techniques</li>
+        </ul>
+        <h4>Practice in the tool:</h4>
+        <p>build a contact group, a task list with due dates and reminders, and a daily</p>
+        <p>schedule you would actually keep</p>
+        <h4>This week’s assessed work: P3, The job readiness portfolio.</h4>
+        <p>The brief, the deliverable and</p>
+        <p>the marking criteria are set out in full under The four projects.</p>
+        <h3>Week 28</h3>
+        <h4>Module 45: Microsoft OneNote</h4>
+<ul class="syllabus-list">
+          <li>OneNote</li>
+          <li>notebooks</li>
+          <li>sections and pages</li>
+          <li>taking notes</li>
+          <li>organising information</li>
+          <li>images and attachments</li>
+          <li>searching notes</li>
+          <li>sharing notebooks</li>
+          <li>collaboration</li>
+          <li>OneNote for education and work</li>
+        </ul>
+        <h4>Practice in the tool:</h4>
+        <p>build a notebook with three sections and a page per meeting, add an</p>
+        <p>attachment, and find one note by search</p>
+        <h4>Module 46: Microsoft Access fundamentals</h4>
+<ul class="syllabus-list">
+          <li>databases</li>
+          <li>tables</li>
+          <li>records and fields</li>
+          <li>primary keys</li>
+          <li>creating databases</li>
+          <li>creating tables</li>
+          <li>data types</li>
+          <li>forms</li>
+          <li>entering and editing records</li>
+          <li>queries</li>
+          <li>reports</li>
+          <li>relationships</li>
+          <li>practical database applications</li>
+        </ul>
+        <h4>Practice in the tool:</h4>
+        <p>build a two-table database with a primary key and a relationship, enter ten</p>
+        <p>records through a form, and write one query and one report</p>
+        <h4>This week’s assessed work: Exercise, Outlook: composing and sending professional</h4>
+        <h4>email.</h4>
+        <p>Send three messages: an enquiry, a follow-up and a thank-you, each under a hundred</p>
+        <p>words. Deliverable: The finished piece and a one-line note on what it taught you. Marked on: It is complete; it works with a screen reader; the note is honest.</p>
+        <h3>Week 29</h3>
+        <h4>Module 47: Microsoft Teams</h4>
+<ul class="syllabus-list">
+          <li>Teams</li>
+          <li>creating and joining teams</li>
+          <li>chats and messages</li>
+          <li>channels</li>
+          <li>file sharing</li>
+          <li>audio and video meetings</li>
+          <li>screen sharing</li>
+          <li>meeting scheduling</li>
+          <li>collaboration</li>
+          <li>Teams with Outlook</li>
+          <li>Teams with Microsoft 365 applications</li>
+        </ul>
+        <h4>Practice in the tool:</h4>
+        <p>create a team with two channels, post a file, run a meeting with captions</p>
+        <p>and a recording, and schedule one meeting from Outlook</p>
+        <h4>Module 48: Microsoft OneDrive and cloud storage</h4>
+<ul class="syllabus-list">
+          <li>cloud storage</li>
+          <li>OneDrive</li>
+          <li>uploading</li>
+          <li>downloading</li>
+          <li>folders</li>
+          <li>synchronising</li>
+          <li>sharing documents</li>
+          <li>permissions</li>
+          <li>version history</li>
+          <li>recovering deleted files</li>
+          <li>working across devices</li>
+          <li>cloud collaboration and security</li>
+        </ul>
+        <h4>Practice in the tool:</h4>
+        <p>upload a folder, share one file as view-only, restore a previous version,</p>
+        <p>and recover a deleted file</p>
+        <h4>This week’s assessed work: Exercise, Outlook: email folders.</h4>
+        <p>Build a folder tree for your</p>
+        <p>own mailbox and file forty messages into it. Deliverable: The finished piece and a one-line note on what it taught you. Marked on: It is complete; it works with a screen reader; the note is honest.</p>
+        <h3>Week 30</h3>
+        <h4>Module 49: Microsoft Forms</h4>
+<ul class="syllabus-list">
+          <li>Forms</li>
+          <li>surveys</li>
+          <li>quizzes</li>
+          <li>adding questions</li>
+          <li>multiple-choice</li>
+          <li>text</li>
+          <li>rating</li>
+          <li>ranking</li>
+          <li>form settings</li>
+          <li>sharing forms</li>
+          <li>collecting responses</li>
+          <li>analysing responses in Excel</li>
+        </ul>
+        <h4>Practice in the tool:</h4>
+        <p>build a ten-question form, share it with three people, collect the responses</p>
+        <p>and analyse them in Excel</p>
+        <h4>This week’s assessed work: Exercise, Outlook: an email signature.</h4>
+        <p>Build two signatures,</p>
+        <p>one for new mail and one for replies, and set the default for each. Deliverable: The finished piece and a one-line note on what it taught you. Marked on: It is complete; it works with a screen reader; the note is honest.</p>
+        <h3>Week 31</h3>
+        <h4>Module 50: Microsoft Planner and To Do</h4>
+<ul class="syllabus-list">
+          <li>task management</li>
+          <li>creating tasks</li>
+          <li>assigning tasks</li>
+          <li>deadlines</li>
+          <li>creating plans</li>
+          <li>task boards</li>
+          <li>tracking progress</li>
+          <li>Microsoft To Do</li>
+          <li>personal and team tasks</li>
+          <li>productivity and time management</li>
+        </ul>
+        <h4>Practice in the tool:</h4>
+        <p>build a plan with three buckets and ten assigned tasks, and run your own</p>
+        <p>week from To Do</p>
+        <h4>Module 51: Microsoft SharePoint fundamentals</h4>
+<ul class="syllabus-list">
+          <li>SharePoint</li>
+          <li>sites</li>
+          <li>document libraries</li>
+          <li>uploading and managing files</li>
+          <li>sharing documents</li>
+          <li>permissions</li>
+          <li>version history</li>
+          <li>team collaboration</li>
+          <li>SharePoint and OneDrive</li>
+          <li>basic workplace applications</li>
+        </ul>
+        <h4>Practice in the tool:</h4>
+        <p>build a team site with one document library, set two permission levels, and</p>
+        <p>show what each level can do</p>
+        <h4>This week’s assessed work: Exercise, Outlook: rules for incoming messages.</h4>
+        <p>Build three</p>
+        <p>rules that file, flag and categorise automatically. Deliverable: The finished piece and a one-line note on what it taught you. Marked on: It is complete; it works with a screen reader; the note is honest.</p>
+        <h3>Week 32</h3>
+        <h4>Module 52: AI in Microsoft Office</h4>
+<ul class="syllabus-list">
+          <li>AI in productivity applications</li>
+          <li>Microsoft Copilot</li>
+          <li>Copilot availability and licensing</li>
+          <li>AI in Word</li>
+          <li>AI in Excel</li>
+          <li>AI in PowerPoint</li>
+          <li>AI in Outlook</li>
+          <li>summarising information</li>
+          <li>drafting professional emails</li>
+          <li>generating reports</li>
+          <li>analysing data</li>
+          <li>creating presentations</li>
+          <li>verifying AI-generated content</li>
+          <li>responsible AI use and data privacy</li>
+        </ul>
+        <h4>Practice in the tool:</h4>
+        <p>use an assistant in three applications, check every fact and number it</p>
+        <p>returns, and record what it got wrong</p>
+        <h4>This week’s assessed work: Exercise, Outlook: scheduling a meeting.</h4>
+        <p>Book a meeting with</p>
+        <p>two attendees using the Scheduling Assistant, with an agenda. Deliverable: The finished piece and a one-line note on what it taught you. Marked on: It is complete; it works with a screen reader; the note is honest.</p>
+        <h3>Week 33</h3>
+        <h4>Module 53: Accessibility across Microsoft Office</h4>
+<ul class="syllabus-list">
+          <li>digital accessibility</li>
+          <li>keyboard-only operation</li>
+          <li>screen reader fundamentals</li>
+          <li>JAWS with Microsoft Office</li>
+          <li>NVDA with Microsoft Office</li>
+          <li>focus and navigation</li>
+          <li>accessible Word documents</li>
+          <li>accessible Excel workbooks</li>
+          <li>accessible PowerPoint presentations</li>
+          <li>Outlook with screen readers</li>
+          <li>accessible tables and charts</li>
+          <li>alternative text</li>
+          <li>heading structures</li>
+          <li>colour contrast</li>
+          <li>captions and subtitles</li>
+          <li>the Accessibility Checker</li>
+          <li>low-vision magnification and display adjustments</li>
+          <li>dictation and voice input</li>
+          <li>accessible collaboration for people with disabilities</li>
+        </ul>
+        <h4>Practice in the tool:</h4>
+        <p>take one document, one workbook and one deck of your own and make all</p>
+        <p>three pass the Accessibility Checker with zero errors</p>
+        <h4>Module 54: Professional workplace applications</h4>
+<ul class="syllabus-list">
+          <li>business documents</li>
+          <li>financial reports</li>
+          <li>spreadsheets</li>
+          <li>presentations</li>
+          <li>professional email communication</li>
+          <li>scheduling meetings</li>
+          <li>managing contacts</li>
+          <li>meeting minutes</li>
+          <li>organising files</li>
+          <li>managing deadlines</li>
+          <li>collaborating with teams</li>
+          <li>remote work productivity</li>
+          <li>office administration</li>
+          <li>data management and reporting</li>
+        </ul>
+        <h4>Practice in the tool:</h4>
+        <p>run one complete office week: a document, a report, a deck, the email, the</p>
+        <p>minutes and the meetings, all from the keyboard</p>
+        <h4>This week’s assessed work: Exercise, Outlook: sharing a calendar.</h4>
+        <p>Share your calendar at</p>
+        <p>two permission levels and explain each. Deliverable: The finished piece and a one-line note on what it taught you. Marked on: It is complete; it works with a screen reader; the note is honest.</p>
+        <h3>Week 34</h3>
+        <h4>Module 55: Word assignments</h4>
+<ul class="syllabus-list">
+          <li>a professional resume</li>
+          <li>an official business letter</li>
+          <li>a formatted report</li>
+          <li>a table-based document</li>
+          <li>a meeting agenda</li>
+          <li>a document with headings and a table of contents</li>
+          <li>a mail merge exercise</li>
+          <li>an accessible Word document</li>
+        </ul>
+        <h4>Practice in the tool:</h4>
+        <p>complete the eight Word assignments and hand them in as one folder with</p>
+        <p>a note on each</p>
+        <h4>Module 56: Excel assignments</h4>
+<ul class="syllabus-list">
+          <li>a student marksheet</li>
+          <li>an employee database</li>
+          <li>an expense tracker</li>
+          <li>a sales report</li>
+          <li>lookup formulas</li>
+          <li>a PivotTable</li>
+          <li>a financial calculator</li>
+          <li>an interactive dashboard</li>
+        </ul>
+        <h4>Practice in the tool:</h4>
+        <p>complete the eight Excel assignments and hand them in as one workbook</p>
+        <p>set</p>
+        <h4>This week’s assessed work: Exercise, Outlook: creating and managing tasks.</h4>
+        <p>Run one</p>
+        <p>week from tasks and To Do, and turn a flagged email into a task. Deliverable: The finished piece and a one-line note on what it taught you. Marked on: It is complete; it works with a screen reader; the note is honest.</p>
+        <h3>Week 35</h3>
+        <h4>Module 57: PowerPoint assignments</h4>
+<ul class="syllabus-list">
+          <li>a personal introduction presentation</li>
+          <li>an educational presentation</li>
+          <li>a company profile</li>
+          <li>a chart-based presentation</li>
+          <li>transitions and animations</li>
+          <li>an interactive presentation</li>
+          <li>a recorded presentation</li>
+          <li>an accessible presentation</li>
+        </ul>
+        <h4>Practice in the tool:</h4>
+        <p>complete the eight PowerPoint assignments and hand them in as one</p>
+        <p>folder</p>
+        <h4>This week’s assessed work: Exercise, Outlook: organising professional contacts.</h4>
+        <p>Build</p>
+        <p>three contact groups and one contact list you could hand to a colleague. Deliverable: The finished piece and a one-line note on what it taught you. Marked on: It is complete; it works with a screen reader; the note is honest.</p>
+        <h3>Week 36</h3>
+        <h4>Module 58: Outlook and collaboration assignments</h4>
+<ul class="syllabus-list">
+          <li>composing and sending professional emails</li>
+          <li>email folders</li>
+          <li>an email signature</li>
+          <li>rules for incoming messages</li>
+          <li>scheduling a meeting</li>
+          <li>sharing a calendar</li>
+          <li>creating and managing tasks</li>
+          <li>organising professional contacts</li>
+        </ul>
+        <h4>Practice in the tool:</h4>
+        <p>complete the eight Outlook and collaboration assignments and hand in the</p>
+        <p>mailbox, the calendar and the task list as evidence</p>
+        <h4>Module 59: Integration: the final examination and the capstone</h4>
+<ul class="syllabus-list">
+          <li>no new technique</li>
+          <li>the theory paper</li>
+          <li>the practical examination across all the applications</li>
+          <li>the final capstone evaluation</li>
+          <li>presenting the four capstone projects</li>
+          <li>assembling the portfolio against the marked rubrics</li>
+        </ul>
+        <h4>Practice in the tool:</h4>
+        <p>sit the theory and practical examinations, present the four capstone</p>
+        <p>projects, and hand over the portfolio with its one-page guide</p>
+        <h4>This week’s assessed work: P4, The accessible office productivity portfolio.</h4>
+        <p>The brief, the</p>
+        <p>deliverable and the marking criteria are set out in full under The four projects.</p>
+        <h2>The four projects</h2>
+        <p>The four projects are a ladder. Each one removes a support and adds a demand, and the four together become the portfolio an employer sees.</p>
+        <h3>P1: The complete office administration system</h3>
+        <p>Set in week 1. Due in week 9. Build the administration pack for a real small office: an employee information document in Word, an employee database in Excel, a monthly attendance workbook, a company introduction presentation, a set of professional emails in Outlook, and the meeting schedule and calendar. Every part must be readable by a screen reader and every number must reconcile.</p>
+<ul class="syllabus-list">
+          <li>Deliverable: The six parts and a one-page index.</li>
+          <li>Marked on: All six parts exist; the numbers reconcile; the accessibility check passes.</li>
+          <li>Time: 30 hours.</li>
+        </ul>
+        <h3>P2: The small business management system</h3>
+        <p>Set in week 9. Due in week 18. Build the management pack for a real small business: a business proposal in Word, a product and customer database in Excel with a data model, a sales and expense report, a financial dashboard, a business presentation, and the customer communication workflow in Outlook. In three sentences, say which part the owner would use first and why.</p>
+<ul class="syllabus-list">
+          <li>Deliverable: The six parts and the note.</li>
+          <li>Marked on: The model and the dashboard work; the workflow is real; the note is argued.</li>
+          <li>Time: 30 hours.</li>
+        </ul>
+        <h3>P3: The job readiness portfolio</h3>
+        <p>Set in week 18. Due in week 27. Build your own job pack: a professional resume on styles, a cover letter, a skills and project portfolio, an Excel skills assessment workbook, a PowerPoint self-introduction, a professional email signature, and the interview meeting invitation and calendar entry. Everything must be sendable as it stands.</p>
+<ul class="syllabus-list">
+          <li>Deliverable: The seven parts and the tagged PDFs.</li>
+          <li>Marked on: Each is sendable; the workbook shows real skill; the deck presents you honestly.</li>
+          <li>Time: 30 hours.</li>
+        </ul>
+        <h3>P4: The accessible office productivity portfolio</h3>
+        <p>Set in week 27. Due in week 36. Prove the whole thing works without sight: a Word long document built by keyboard alone, a screen-reader-friendly Excel workbook with a PivotTable and a measure, an accessible PowerPoint presentation with subtitles, independent Outlook email management, an accessible Teams meeting you run, cloud file sharing, and the assistive technology workflow you use. Present it to somebody who has not seen the course.</p>
+<ul class="syllabus-list">
+          <li>Deliverable: The seven parts, the recording and the workflow page.</li>
+          <li>Marked on: Every part is usable with a screen reader; the meeting is run unaided; the workflow is written down.</li>
+          <li>Time: 40 hours.</li>
+        </ul>
+        <h2>Assessment and certificate</h2>
+        <p>Weights:</p>
+<ul class="syllabus-list">
+          <li>Coursework, meaning the four projects and the weekly work: 40 percent.</li>
+          <li>Final practical, a task done live or recorded with a time limit: 30 percent.</li>
+          <li>Spoken walkthrough and questions on one project: 20 percent.</li>
+          <li>Attendance and participation: 10 percent.</li>
+        </ul>
+        <p>The pass rule:</p>
+<ul class="syllabus-list">
+          <li>40 percent or more overall, and</li>
+          <li>at least 40 percent on the final practical, and</li>
+          <li>all four projects submitted.</li>
+        </ul>
+        <p>Grades: Pass 40 to 54. Merit 55 to 69. Distinction 70 and above. The score is printed on the certificate, not only the grade. Feedback is spoken and comes within three days of each piece of work. The final practical is a timed set of workplace tasks done across the applications, with the examiner hearing the screen reader output. The certificate states the course name and level, the length and total hours, the date of completion, the overall score and grade, the assessment method in one line, the four project titles, a certificate ID, and the address accessibleknowledgehub@gmail.com for an employer to verify it.</p>
+        <h2>Accessibility</h2>
+<ul class="syllabus-list">
+          <li>The screen reader is on from the first minute of the first class. No lesson begins with “look at the screen”.</li>
+          <li>NVDA is the default; the JAWS route is given wherever the keys or the announcements differ.</li>
+          <li>Every task is keyboard only, taught as keys named aloud in order.</li>
+          <li>The student is taught to hear the context: the application, the tab and group, the pane, the style or cell reference, and the focus</li>
+          <li>Every handout is a tagged PDF or a Word file with real headings. Every chart, image or diagram that carries meaning has alt text, and the course teaches the student to write it.</li>
+          <li>Versions are pinned: Windows 11, Microsoft 365 with Word, Excel, PowerPoint, Outlook, OneNote, Access, Teams, OneDrive, Forms, Planner, To Do and SharePoint, NVDA 2024 or later, and JAWS 2024 or later.</li>
+          <li>Extra time of 25 percent is given in every assessment by default, and more on request.</li>
+          <li>The final practical is done in the tool itself, with the examiner hearing the screen reader output. No task needs a mouse, colour, drag and drop, or an image-only question.</li>
+          <li>Class recordings and a written summary of each class are provided.</li>
+        </ul>
+        <p>Accessible Study Hub exists to teach this subject to visually impaired people, low vision people and people with disabilities. Every class in this course is built so that a visually impaired or low vision student can follow it from the first minute without asking for an exception: the screen reader is on, the keyboard does the work, and the material is written to be heard.</p>
+        <h2>What comes next</h2>
+        <p>This is the whole Office in one programme. What comes next is the specialist route in whichever application the work demands: Microsoft Excel Advanced for analysis, Microsoft Word Mastery for long documents, Microsoft PowerPoint Mastery for delivery, or Power BI Complete for reporting.</p>
+        <h2>Disclaimer</h2>
+        <p>This course is for education. It is not advice, and nothing in it is a recommendation to act in any particular way. Every decision a student takes with what they learn here is their own.</p>
+        <h2>Final examination</h2>
+        <p>The theory paper covers Microsoft Office fundamentals, Word concepts, Excel concepts, PowerPoint concepts, Outlook concepts, cloud collaboration, and accessibility and cybersecurity. The practical examination asks for a professional Word document, an Excel workbook using formulas, a PowerPoint presentation, sending and organising Outlook email, scheduling a calendar meeting, sharing a file through OneDrive, and one accessible workplace task. The final capstone evaluation marks practical skills, accuracy, keyboard efficiency, document quality, data analysis, presentation skills, communication skills, accessibility and independent task completion.</p>
+        <h2>The thirty-two assignments</h2>
+        <p>Word: a professional resume; an official business letter; a formatted report; a table-based document; a meeting agenda; a document with headings and a table of contents; a mail merge exercise; an accessible Word document. Excel: a student marksheet; an employee database; an expense tracker; a sales report; lookup formulas; a PivotTable; a financial calculator; an interactive dashboard. PowerPoint: a personal introduction presentation; an educational presentation; a company profile; a chart-based presentation; transitions and animations; an interactive presentation; a recorded presentation; an accessible presentation. Outlook and collaboration: composing and sending professional email; email folders; an email signature; rules for incoming messages; scheduling a meeting; sharing a calendar; creating and managing tasks; organising professional contacts.</p>
+        <h2>Contact and credits</h2>
+        <p>Accessible Study Hub, Hyderabad, India Email: accessibleknowledgehub@gmail.com Prepared by Vishal Jain.</p>
+      </div>
+      <p><a href="courses.html">Back to all courses</a></p>  </div>
+</main>
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div>
+        <p class="footer-title">Accessible Study Hub</p>
+        <p><span data-hi="बाड़मेर, राजस्थान, भारत। ईमेल ">Barmer, Rajasthan, India. Email </span><a href="mailto:accessiblestudyhub@gmail.com">accessiblestudyhub@<wbr>gmail.com</a></p>
+      </div>
+      <div>
+        <h2 class="footer-heading" data-hi="नीति और सुगम्यता">Policies and accessibility</h2>
+        <ul role="list" class="footer-links">
+          <li><a href="accessibilitystatement.html" data-hi="एक्सेसिबिलिटी विवरण">Accessibility Statement</a></li>
+          <li><a href="privacypolicy.html" data-hi="गोपनीयता नीति">Privacy Policy</a></li>
+          <li><a href="termsandconditions.html" data-hi="नियम और शर्तें">Terms and Conditions</a></li>
+        </ul>
+        <p data-hi="यह साइट WCAG 2.2 स्तर AA को पूरा करने का लक्ष्य रखती है।">This site aims to meet WCAG 2.2 Level AA.</p>
+      </div>
+    </div>
+  </div>
+</footer>
+<script src="site.js"></script>
+<script type="module" src="site-auth.js"></script>
+
+</body>
+</html>

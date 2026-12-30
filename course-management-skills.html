@@ -1,0 +1,413 @@
+<!DOCTYPE html>
+<html lang="en-IN" data-lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Management Skills: course syllabus - Accessible Study Hub</title>
+<meta name="description" content="Course syllabus for Management Skills: modules, weeks, projects and fees.">
+<link rel="stylesheet" href="styles.css">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+</head>
+<body>
+<a class="skip-link" href="#main">Skip to main content</a>
+<header class="site-header">
+  <div class="wrap">
+    <div class="header-top">
+    <p class="site-name"><a href="index.html">Accessible Study Hub</a></p>
+    <div class="account-bar">
+      <p id="account-bar-status" class="account-status-text" data-hi="साइन इन नहीं हैं।">Not signed in.</p>
+      <ul role="list" class="account-links">
+        <li><button type="button" id="account-bar-signin" class="link-button" aria-expanded="false" aria-controls="account-app" data-hi="साइन इन करें">Sign in</button></li>
+        <li><button type="button" id="account-bar-create" class="link-button" data-hi="नया खाता बनाएँ">Create an account</button></li>
+      </ul>
+      <p id="account-bar-note" class="account-note" role="status" hidden></p>
+      <noscript><p class="account-note">Signing in needs JavaScript, which is switched off in this browser. Everything else on this site works without it: the courses, the pages, and the forms, which open your email app.</p></noscript>
+    </div>
+
+    </div>
+    <nav aria-label="Main" data-aria-hi="मुख्य मेन्यू">
+      <button type="button" id="menu-toggle" class="menu-toggle" aria-expanded="true" aria-controls="main-menu" data-hi="मेन्यू">Menu</button>
+      <div id="main-menu" class="menu-panel">
+          <ul class="nav-list" role="list">
+        <li><a href="index.html" data-hi="होम">Home</a></li>
+        <li><a href="aboutus.html" data-hi="हमारे बारे में">About us</a></li>
+        <li><a href="courses.html" aria-current="page" data-hi="कोर्स">Courses</a></li>
+        <li><a href="registrations.html" data-hi="रजिस्ट्रेशन">Registrations</a></li>
+        <li><a href="downloadtheapp.html" data-hi="ऐप डाउनलोड करें">Download the app</a></li>
+        <li><a href="blog.html" data-hi="ब्लॉग">Blog</a></li>
+        <li><a href="contactus.html" data-hi="संपर्क करें">Contact us</a></li>
+          </ul>
+          <ul class="nav-list nav-legal" role="list">
+        <li><a href="accessibilitystatement.html" data-hi="एक्सेसिबिलिटी विवरण">Accessibility Statement</a></li>
+        <li><a href="privacypolicy.html" data-hi="गोपनीयता नीति">Privacy Policy</a></li>
+        <li><a href="termsandconditions.html" data-hi="नियम और शर्तें">Terms and Conditions</a></li>
+          </ul>
+      </div>
+    </nav>
+    <section id="account-app" class="account-panel" aria-labelledby="account-panel-title" hidden>
+      <h2 id="account-panel-title" data-hi="आपका खाता">Your account</h2>
+      <p id="account-status" role="status"></p>
+
+      <div id="account-signed-in" hidden>
+        <p><span data-hi="आप साइन इन हैं: ">You are signed in as </span><strong id="account-email"></strong><span data-hi="।">.</span></p>
+        <p data-hi="इस वेबसाइट के फ़ॉर्म आपका खाता साथ ले जाते हैं, इसलिए आपको एक ही जानकारी दो बार नहीं देनी पड़ती।">Forms on this website will carry your account with them, so you do not have to give the same details twice.</p>
+
+        <h3 data-hi="आपकी प्रोफ़ाइल">Your profile</h3>
+        <dl id="account-profile" class="account-facts"></dl>
+        <p id="account-profile-empty" role="status" hidden data-hi="इस खाते के साथ अभी कोई प्रोफ़ाइल जानकारी नहीं मिली।">We could not find any profile details saved against this account yet.</p>
+
+        <h3 data-hi="आपके कोर्स">Your courses</h3>
+        <p id="account-courses" role="status" data-hi="आपके खाते के कोर्स देखे जा रहे हैं।">Checking the courses on your account.</p>
+
+        <h3 data-hi="आपके रजिस्ट्रेशन">Your registrations</h3>
+        <p id="account-registrations" role="status" data-hi="आपके खाते के रजिस्ट्रेशन देखे जा रहे हैं।">Checking the registrations on your account.</p>
+
+        <h3 data-hi="आपके सबमिशन">Your submissions</h3>
+        <p id="account-submissions" role="status" data-hi="आपके खाते के सबमिशन देखे जा रहे हैं।">Checking the submissions on your account.</p>
+
+        <p><button type="button" id="account-signout" class="secondary" data-hi="साइन आउट करें">Sign out</button></p>
+      </div>
+
+      <div id="account-signed-out">
+        <h3 data-hi="Google से साइन इन करें">Sign in with Google</h3>
+        <p data-hi="अगर आप Accessible Study Hub ऐप में Google इस्तेमाल करते हैं, तो यहाँ उसी Google खाते से साइन इन करें। यह वही खाता है, नया नहीं।">If you already use Google with the Accessible Study Hub app, sign in here with that same Google account. It is the same account, not a new one.</p>
+        <p><button type="button" id="google-signin" class="secondary" aria-describedby="google-note" data-hi="Google से साइन इन करें">Sign in with Google</button></p>
+        <p id="google-note" role="status"></p>
+
+        <h3 data-hi="अपने ईमेल पते से साइन इन करें">Sign in with your email address</h3>
+        <p data-hi="ऐप में जो खाता आपके पास पहले से है वही इस्तेमाल करें: वही ईमेल पता और पासवर्ड यहाँ भी चलता है।">Use the account you already have in the Android app: the same email address and password work here.</p>
+        <form id="signin-form" class="account-form" novalidate>
+          <p class="error-summary" id="signin-error" role="alert" tabindex="-1" hidden></p>
+          <div class="form-field">
+            <label for="signin-email" data-hi="ईमेल पता">Email address</label>
+            <input type="email" id="signin-email" name="email" autocomplete="email" spellcheck="false" maxlength="254" required>
+          </div>
+          <div class="form-field">
+            <label for="signin-password" data-hi="पासवर्ड">Password</label>
+            <input type="password" id="signin-password" name="password" autocomplete="current-password" required>
+          </div>
+          <p><button type="submit" data-hi="साइन इन करें">Sign in</button></p>
+          <p><button type="button" class="secondary" id="reset-password" data-hi="पासवर्ड भूल गए?">Forgot your password?</button></p>
+          <p id="signin-note" role="status"></p>
+        </form>
+
+        <h3 data-hi="नया खाता बनाएँ">Create an account</h3>
+        <p data-hi="नए हैं? एक खाता बनाएँ और उसे वेबसाइट और ऐप दोनों में इस्तेमाल करें।">New here? Create one account and use it on the website and in the app.</p>
+        <form id="create-form" class="account-form" novalidate>
+          <p class="error-summary" id="create-error" role="alert" tabindex="-1" hidden></p>
+          <div class="form-field">
+            <label for="create-name" data-hi="आपका नाम">Your name</label>
+            <input type="text" id="create-name" name="name" autocomplete="name" maxlength="100" required>
+          </div>
+          <div class="form-field">
+            <label for="create-email" data-hi="ईमेल पता">Email address</label>
+            <input type="email" id="create-email" name="email" autocomplete="email" spellcheck="false" maxlength="254" required>
+          </div>
+          <div class="form-field">
+            <label for="create-password" data-hi="पासवर्ड चुनें">Choose a password</label>
+            <input type="password" id="create-password" name="password" autocomplete="new-password" aria-describedby="create-password-hint" required>
+            <span class="hint" id="create-password-hint" data-hi="कम से कम 6 अक्षर। यही पासवर्ड Android ऐप में भी चलेगा।">At least 6 characters. You will use the same password in the Android app.</span>
+          </div>
+          <p><button type="submit" data-hi="मेरा खाता बनाएँ">Create my account</button></p>
+          <p id="create-note" role="status"></p>
+        </form>
+      </div>
+    </section>
+  </div>
+</header>
+
+<main id="main" tabindex="-1">
+  <div class="wrap">
+      <div class="page-header">
+        <h1>Management Skills</h1>
+        <p class="lead">The first year of managing people: clear tasks, honest feedback, and meetings that earn their time.</p>
+      </div>
+      <div class="syllabus">
+        <h2>About this course</h2>
+        <p>This course is for someone who has just become responsible for other people’s work, or expects to be. It covers what a manager actually does, the first week, giving a task so it comes back right, feedback that changes something, one-to-ones, handling a problem before it becomes a case, planning a week, and managing someone who cannot see what you can. It assumes no management training. It is practical throughout: every module ends with something you would do on Monday. The six projects build one manager’s pack you could use in a real job.</p>
+        <h2>Course at a glance</h2>
+<ul class="syllabus-list">
+          <li>Course: Management Skills</li>
+          <li>Group: Career</li>
+          <li>Level: Foundation</li>
+          <li>Length: 1 month, 4 weeks</li>
+          <li>Total hours: about 75 hours of student work, of which 20 are live class hours</li>
+          <li>Classes: five one-hour classes a week, Monday to Friday, so 5 live hours a week</li>
+          <li>Weekend: Saturday and Sunday are for the week’s assignment. There are no classes at the weekend.</li>
+          <li>Class length: one hour</li>
+          <li>Modules: 8, two modules a week</li>
+          <li>Format: taught screen-reader first and keyboard only, and taken live, recorded, or one to one</li>
+          <li>Screen readers: NVDA 2024 or later on Windows 11, with the JAWS 2024 route given wherever the keys differ</li>
+          <li>Class size: 12 to 15 students</li>
+          <li>Teacher ratio: one teacher to 12 students, plus a teaching assistant above 12</li>
+          <li>Coursework: one piece of assessed work every week and six projects</li>
+          <li>Fee: Rs 1,500 live</li>
+          <li>Recorded: Rs 1,000</li>
+          <li>Self coaching, one to one: Rs 2,500</li>
+          <li>Status: Coming Soon</li>
+        </ul>
+        <h2>Three ways to take this course</h2>
+<ul class="syllabus-list">
+          <li>Recorded. The classes are watched at any time, to suit the student’s own schedule.</li>
+          <li>Live stream with other members. The class runs live with a group, and the timing is decided by what suits the majority of that group.</li>
+          <li>Self coaching, one to one. The student works at a time they choose, to their own schedule, with the teacher to themselves.</li>
+        </ul>
+        <p>The three fees are in Course at a glance.</p>
+        <h2>What you will be able to do</h2>
+<ul class="syllabus-list">
+          <li>Explain what a manager is accountable for and what is not theirs.</li>
+          <li>Give a task with an outcome, a standard, a deadline and a check-in.</li>
+          <li>Give feedback that changes behaviour without damaging the relationship.</li>
+          <li>Run a one-to-one that the other person finds useful.</li>
+          <li>Handle a performance problem early and fairly.</li>
+          <li>Plan a week around what matters rather than what is loudest.</li>
+          <li>Manage someone with a disability without making it awkward.</li>
+          <li>Write the short records that protect everyone later.</li>
+        </ul>
+        <h2>Prerequisites</h2>
+<ul class="syllabus-list">
+          <li>You can use Windows with a screen reader, a calendar and a document editor by keyboard.</li>
+          <li>You have worked in a team, or are about to lead one.</li>
+          <li>You can write a clear short message and read a simple report.</li>
+          <li>You are willing to practise a difficult conversation out loud.</li>
+          <li>No management experience is needed.</li>
+        </ul>
+        <h2>How the course is taught</h2>
+<ul class="syllabus-list">
+          <li>Every class is demonstrated live with the screen reader speaking, and the student follows along on their own machine.</li>
+          <li>Every task is taught from the keyboard, with the keys named aloud in order. Nothing depends on a mouse, on colour, or on seeing the screen.</li>
+          <li>NVDA is the default screen reader. Where JAWS needs a different key or a different setting, both routes are given.</li>
+          <li>Every module carries a practice task in the tool. The modules in a week give that week’s practice, and the week’s single piece of assessed work is set out separately below them.</li>
+          <li>Every week carries one piece of assessed work. It is marked within three days with spoken feedback that names one thing to keep and one thing to change.</li>
+          <li>A failed project may be resubmitted once, within a week, and the resubmission is marked rather than the first attempt.</li>
+          <li>The student receives every handout as a tagged PDF or a Word file with real headings, so it can be navigated by heading with a screen reader.</li>
+        </ul>
+        <h2>Course outline</h2>
+        <p>The course runs for 4 weeks, two modules a week, and 20 one-hour classes. Classes run Monday to Friday, and Saturday and Sunday are for the week’s assignment. Module 1 is the introduction and starts from zero; the last module is integration, where no new technique is taught and the hardest task is done end to end.</p>
+        <h3>Week 1</h3>
+        <h4>Module 1: Introduction: what a manager does, the first week, and what this course will</h4>
+        <h4>make you able to do</h4>
+<ul class="syllabus-list">
+          <li>what a manager does: is accountable for other people’s work, being the outcome, the standard, the deadline and the conditions people work in</li>
+          <li>why it matters: without the basics a task comes back wrong, feedback is saved up until a review, and a problem is discovered at a resignation, and all three are avoidable in the first month</li>
+          <li>how this course goes about it: every module ends with something you would do on Monday, done at the keyboard with a screen reader, and the pack you build is one you could use in a real job</li>
+          <li>how it differs from the thing it is usually confused with: a manager is not the person who does everything, not the person who knows everything, and not a friend with a title. Nor is this a course in strategy or in finance for managers: it is the first year of managing people, which is tasks, feedback, one-to-ones and the conversations nobody wants</li>
+          <li>the tools used, named: a calendar, a shared document editor, a decision log kept as a plain text or spreadsheet file, a video call tool, and NVDA 2024 or TalkBack 14</li>
+          <li>two pieces of work this course makes possible: a task brief that comes back right the first time, and a one-to-one a team member looks forward to</li>
+          <li>what you must already be able to do, and what this course assumes</li>
+          <li>the vocabulary of the course defined once: outcome, standard, deadline, one-to-one, feedback, escalation, delegation, accountability</li>
+          <li>what this course will and will not make you able to do</li>
+        </ul>
+        <h4>The first week</h4>
+<ul class="syllabus-list">
+          <li>meeting each person and asking three questions</li>
+          <li>reading what already exists before changing anything</li>
+          <li>finding out who decides what</li>
+          <li>what to change in the first week and what to leave alone</li>
+          <li>the promise you should make and the one you should not</li>
+          <li>a list of what you inherited</li>
+          <li>the first task: write down the three outcomes your team is actually paid for, and the list of what you inherited</li>
+        </ul>
+        <h4>Practice in the tool:</h4>
+        <p>write down the three outcomes your team is actually paid for, and the list</p>
+        <p>of what you inherited before you change anything</p>
+        <h4>Module 2: Giving a task</h4>
+<ul class="syllabus-list">
+          <li>The outcome, the standard, the deadline, the resources and the check-in</li>
+          <li>written down</li>
+          <li>the difference between telling and agreeing</li>
+          <li>what to ask the person to repeat back</li>
+          <li>a task brief in five lines</li>
+          <li>what to do when you do not know the answer</li>
+        </ul>
+        <h4>Practice in the tool:</h4>
+        <p>write a five-line task brief for a real piece of work, and have somebody</p>
+        <p>repeat back what they understood</p>
+        <h4>Module 3: Feedback</h4>
+<ul class="syllabus-list">
+          <li>Feedback close to the event</li>
+          <li>the behaviour, the effect, the request</li>
+          <li>praise that names the thing</li>
+          <li>criticism that is not a character judgement</li>
+          <li>what to do when the person disagrees</li>
+          <li>feedback in writing and when not to</li>
+        </ul>
+        <h4>Practice in the tool:</h4>
+        <p>write and deliver one piece of praise and one piece of criticism using the</p>
+        <p>behaviour, effect, request pattern</p>
+        <h4>This week’s assessed work: P1, The team outcomes.</h4>
+        <p>The brief, the deliverable and the</p>
+        <p>marking criteria are set out in full under The six projects.</p>
+        <h3>Week 2</h3>
+        <h4>Module 4: The one-to-one</h4>
+<ul class="syllabus-list">
+          <li>Whose meeting it is</li>
+          <li>a standing agenda the other person owns half of</li>
+          <li>three questions that work</li>
+          <li>what to record</li>
+          <li>what not to record</li>
+          <li>the one-to-one as the place a problem is found early</li>
+          <li>frequency and length</li>
+        </ul>
+        <h4>Practice in the tool:</h4>
+        <p>write the standing agenda with the half the other person owns, and hold</p>
+        <p>one real one-to-one from it</p>
+        <h4>Module 5: When someone is not performing</h4>
+<ul class="syllabus-list">
+          <li>Separating a skill gap from a will gap from a system problem</li>
+          <li>the first conversation</li>
+          <li>a written plan with dates</li>
+          <li>what a fair process looks like</li>
+          <li>when to involve HR</li>
+          <li>what a manager must not do alone</li>
+        </ul>
+        <h4>Practice in the tool:</h4>
+        <p>write the first conversation and the written plan for one supplied case, and</p>
+        <p>say exactly where HR comes in</p>
+        <h4>Module 6: Planning a week that holds</h4>
+<ul class="syllabus-list">
+          <li>What matters against what is loudest</li>
+          <li>a weekly plan with three outcomes</li>
+          <li>protecting time for the work only you can do</li>
+          <li>a decision log</li>
+          <li>saying no with a reason</li>
+          <li>what to drop</li>
+        </ul>
+        <h4>Practice in the tool:</h4>
+        <p>plan one real week with three outcomes, protect the time only you can do,</p>
+        <p>and log the decisions you took</p>
+        <h4>This week’s assessed work: P2, The task brief.</h4>
+        <p>The brief, the deliverable and the marking</p>
+        <p>criteria are set out in full under The six projects.</p>
+        <h3>Week 3</h3>
+        <h4>Module 7: Managing someone who cannot see what you can</h4>
+<ul class="syllabus-list">
+          <li>Asking rather than assuming</li>
+          <li>the tools that make the work possible</li>
+          <li>describing a room, a screen or a chart aloud</li>
+          <li>what a colleague may need and how to arrange it</li>
+          <li>the accommodation conversation</li>
+          <li>what not to say</li>
+        </ul>
+        <h4>Practice in the tool:</h4>
+        <p>write the accommodation conversation, and practise describing one</p>
+        <p>screen or chart aloud to somebody who cannot see it</p>
+        <h4>Module 8: Integration: the manager’s pack handed over</h4>
+<ul class="syllabus-list">
+          <li>No new technique. The student finishes the task brief, the feedback scripts, the one-to-one agenda, the plan template and the team page, practises the difficult conversation once out loud, and presents the pack. Then the portfolio is assembled with the marked rubrics and a five-minute walkthrough is recorded</li>
+        </ul>
+        <h4>Practice in the tool:</h4>
+        <p>finish the task brief, the feedback scripts, the agenda, the plan template</p>
+        <p>and the team page, practise the difficult conversation once out loud, and present the pack</p>
+        <h4>This week’s assessed work: P3, The feedback and the one-to-one.</h4>
+        <p>The brief, the</p>
+        <p>deliverable and the marking criteria are set out in full under The six projects.</p>
+        <h3>Week 4</h3>
+        <h4>This week’s assessed work: P4, The manager’s pack.</h4>
+        <p>The brief, the deliverable and the</p>
+        <p>marking criteria are set out in full under The six projects.</p>
+        <h2>The six projects</h2>
+        <p>The six projects are a ladder. Each one removes a support and adds a demand, and the six together become the portfolio an employer sees.</p>
+        <h3>P1: The team outcomes</h3>
+        <p>Set in week 1. Due at the end of week 1. Write the three outcomes your team is actually paid for, and for each one say how you would know it was delivered and who depends on it. Hand in the page. In three sentences, say which of the three your team would name first, and why the difference matters.</p>
+<ul class="syllabus-list">
+          <li>Deliverable: A one-page statement of three team outcomes.</li>
+          <li>Marked on: Each outcome is measurable; the dependency is named; the reflection is honest.</li>
+          <li>Time: 2 hours.</li>
+        </ul>
+        <h3>P2: The task brief</h3>
+        <p>Set in week 2. Due at the end of week 2. Write a five-line task brief for a real piece of work someone else will do: outcome, standard, deadline, resources and check-in. Give it to that person, ask them to repeat it back, and record where the brief was misunderstood. Hand in both.</p>
+<ul class="syllabus-list">
+          <li>Deliverable: A task brief and a note of what was misunderstood.</li>
+          <li>Marked on: All five lines are present; the misunderstanding is recorded; the fix is made.</li>
+          <li>Time: 2.5 hours.</li>
+        </ul>
+        <h3>P3: The feedback and the one-to-one</h3>
+        <p>Set in week 3. Due at the end of week 3. Write and deliver one piece of praise and one piece of criticism using the pattern from the course, then hold a thirty-minute one-to-one with a standing agenda. Record what you said and what happened. Hand in the scripts and the note.</p>
+<ul class="syllabus-list">
+          <li>Deliverable: Two feedback scripts, a one-to-one agenda and a note on what happened.</li>
+          <li>Marked on: The feedback is behavioural; the agenda gives the other person half; the note is specific.</li>
+          <li>Time: 3 hours.</li>
+        </ul>
+        <h3>P4: The manager’s pack</h3>
+        <p>Set in week 4. Due at the end of week 4. Put the pack together: the team outcomes, the task brief template, the feedback pattern, the one-to-one agenda, the weekly plan, the decision log and the escalation route. Practise the difficult conversation out loud once with someone playing the other part. Hand in the pack and a note on what changed when you said it aloud.</p>
+<ul class="syllabus-list">
+          <li>Deliverable: A manager’s pack and a note from the rehearsal.</li>
+          <li>Marked on: Every template is usable; the rehearsal happened; the note is specific.</li>
+          <li>Time: 3 hours.</li>
+        </ul>
+        <h3>P5: The problem, handled early</h3>
+        <p>Set in week 4. Set in the last class, due within seven days of the course ending. Take a real or realistic performance problem and write the whole sequence: the first conversation, the written plan with dates, the check-ins, and the point at which you would escalate. Say what you would do if the person disagreed at each step.</p>
+<ul class="syllabus-list">
+          <li>Deliverable: A written sequence for one performance problem.</li>
+          <li>Marked on: The steps are fair and documented; the escalation point is right; the disagreement is handled.</li>
+          <li>Time: 3 hours.</li>
+        </ul>
+        <h3>P6: The first month as a manager</h3>
+        <p>Set in week 4. Set in the last class, due within ten days of the course ending. Write the plan for your first month in charge of a real team: what you would ask, what you would change, what you would leave, the three outcomes you would set, and the one conversation you would have in week one. Record a five-minute walkthrough for a mentor. Hand in the plan and the recording.</p>
+<ul class="syllabus-list">
+          <li>Deliverable: A first-month plan and a five-minute recording.</li>
+          <li>Marked on: The plan is specific to a real team; the conversation is written out; the outcomes are measurable.</li>
+          <li>Time: 4 to 5 hours.</li>
+        </ul>
+        <h2>Assessment and certificate</h2>
+        <p>Weights:</p>
+<ul class="syllabus-list">
+          <li>Coursework, meaning the six projects and the weekly work: 40 percent.</li>
+          <li>Final practical, a task done live or recorded with a time limit: 30 percent.</li>
+          <li>Spoken walkthrough and questions on one project: 20 percent.</li>
+          <li>Attendance and participation: 10 percent.</li>
+        </ul>
+        <p>The pass rule:</p>
+<ul class="syllabus-list">
+          <li>40 percent or more overall, and</li>
+          <li>at least 40 percent on the final practical, and</li>
+          <li>all six projects submitted.</li>
+        </ul>
+        <p>Grades: Pass 40 to 54. Merit 55 to 69. Distinction 70 and above. The score is printed on the certificate, not only the grade. Feedback is spoken and comes within three days of each piece of work. The final practical is a 60-minute unseen task: given a task that came back wrong, write the brief you would have given, the feedback you would now give, and the one thing you would change in your own process. The certificate states the course name and level, the length and total hours, the date of completion, the overall score and grade, the assessment method in one line, the six project titles, a certificate ID, and the address accessibleknowledgehub@gmail.com for an employer to verify it.</p>
+        <h2>Accessibility</h2>
+<ul class="syllabus-list">
+          <li>The screen reader is on from the first minute of the first class. No lesson begins with “look at the screen”.</li>
+          <li>NVDA is the default; the JAWS route is given wherever the keys or the announcements differ.</li>
+          <li>Every task is keyboard only, taught as keys named aloud in order.</li>
+          <li>The student is taught to hear the context: the meeting time, the task owner, the date and the decision recorded.</li>
+          <li>Every handout is a tagged PDF or a Word file with real headings. Every chart, image or diagram that carries meaning has alt text, and the course teaches the student to write it.</li>
+          <li>Versions are pinned: Windows 11, NVDA 2024 or later, a calendar, a document editor, a video call account.</li>
+          <li>Extra time of 25 percent is given in every assessment by default, and more on request.</li>
+          <li>The final practical is done in the tool itself, with the examiner hearing the screen reader output. No task needs a mouse, colour, drag and drop, or an image-only question.</li>
+          <li>Class recordings and a written summary of each class are provided.</li>
+        </ul>
+        <p>Accessible Study Hub exists to teach this subject to visually impaired people, low vision people and people with disabilities. Every class in this course is built so that a visually impaired or low vision student can follow it from the first minute without asking for an exception: the screen reader is on, the keyboard does the work, and the material is written to be heard.</p>
+        <h2>What comes next</h2>
+        <p>Interview Preparation and Business Communication covers the conversations either side of a job. Business Start-up for Visually Impaired is the route if you would rather run your own organisation. This course does not repeat either.</p>
+        <h2>Disclaimer</h2>
+        <p>This course is for education. It is not advice, and nothing in it is a recommendation to act in any particular way. Every decision a student takes with what they learn here is their own.</p>
+        <h2>Contact and credits</h2>
+        <p>Accessible Study Hub, Hyderabad, India Email: accessibleknowledgehub@gmail.com Prepared by Vishal Jain.</p>
+      </div>
+      <p><a href="courses.html">Back to all courses</a></p>  </div>
+</main>
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div>
+        <p class="footer-title">Accessible Study Hub</p>
+        <p><span data-hi="बाड़मेर, राजस्थान, भारत। ईमेल ">Barmer, Rajasthan, India. Email </span><a href="mailto:accessiblestudyhub@gmail.com">accessiblestudyhub@<wbr>gmail.com</a></p>
+      </div>
+      <div>
+        <h2 class="footer-heading" data-hi="नीति और सुगम्यता">Policies and accessibility</h2>
+        <ul role="list" class="footer-links">
+          <li><a href="accessibilitystatement.html" data-hi="एक्सेसिबिलिटी विवरण">Accessibility Statement</a></li>
+          <li><a href="privacypolicy.html" data-hi="गोपनीयता नीति">Privacy Policy</a></li>
+          <li><a href="termsandconditions.html" data-hi="नियम और शर्तें">Terms and Conditions</a></li>
+        </ul>
+        <p data-hi="यह साइट WCAG 2.2 स्तर AA को पूरा करने का लक्ष्य रखती है।">This site aims to meet WCAG 2.2 Level AA.</p>
+      </div>
+    </div>
+  </div>
+</footer>
+<script src="site.js"></script>
+<script type="module" src="site-auth.js"></script>
+
+</body>
+</html>

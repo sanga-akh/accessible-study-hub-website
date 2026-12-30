@@ -1,0 +1,1494 @@
+<!DOCTYPE html>
+<html lang="en-IN" data-lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Python Advanced: course syllabus - Accessible Study Hub</title>
+<meta name="description" content="Course syllabus for Python Advanced: modules, weeks, projects and fees.">
+<link rel="stylesheet" href="styles.css">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+</head>
+<body>
+<a class="skip-link" href="#main">Skip to main content</a>
+<header class="site-header">
+  <div class="wrap">
+    <div class="header-top">
+    <p class="site-name"><a href="index.html">Accessible Study Hub</a></p>
+    <div class="account-bar">
+      <p id="account-bar-status" class="account-status-text" data-hi="साइन इन नहीं हैं।">Not signed in.</p>
+      <ul role="list" class="account-links">
+        <li><button type="button" id="account-bar-signin" class="link-button" aria-expanded="false" aria-controls="account-app" data-hi="साइन इन करें">Sign in</button></li>
+        <li><button type="button" id="account-bar-create" class="link-button" data-hi="नया खाता बनाएँ">Create an account</button></li>
+      </ul>
+      <p id="account-bar-note" class="account-note" role="status" hidden></p>
+      <noscript><p class="account-note">Signing in needs JavaScript, which is switched off in this browser. Everything else on this site works without it: the courses, the pages, and the forms, which open your email app.</p></noscript>
+    </div>
+
+    </div>
+    <nav aria-label="Main" data-aria-hi="मुख्य मेन्यू">
+      <button type="button" id="menu-toggle" class="menu-toggle" aria-expanded="true" aria-controls="main-menu" data-hi="मेन्यू">Menu</button>
+      <div id="main-menu" class="menu-panel">
+          <ul class="nav-list" role="list">
+        <li><a href="index.html" data-hi="होम">Home</a></li>
+        <li><a href="aboutus.html" data-hi="हमारे बारे में">About us</a></li>
+        <li><a href="courses.html" aria-current="page" data-hi="कोर्स">Courses</a></li>
+        <li><a href="registrations.html" data-hi="रजिस्ट्रेशन">Registrations</a></li>
+        <li><a href="downloadtheapp.html" data-hi="ऐप डाउनलोड करें">Download the app</a></li>
+        <li><a href="blog.html" data-hi="ब्लॉग">Blog</a></li>
+        <li><a href="contactus.html" data-hi="संपर्क करें">Contact us</a></li>
+          </ul>
+          <ul class="nav-list nav-legal" role="list">
+        <li><a href="accessibilitystatement.html" data-hi="एक्सेसिबिलिटी विवरण">Accessibility Statement</a></li>
+        <li><a href="privacypolicy.html" data-hi="गोपनीयता नीति">Privacy Policy</a></li>
+        <li><a href="termsandconditions.html" data-hi="नियम और शर्तें">Terms and Conditions</a></li>
+          </ul>
+      </div>
+    </nav>
+    <section id="account-app" class="account-panel" aria-labelledby="account-panel-title" hidden>
+      <h2 id="account-panel-title" data-hi="आपका खाता">Your account</h2>
+      <p id="account-status" role="status"></p>
+
+      <div id="account-signed-in" hidden>
+        <p><span data-hi="आप साइन इन हैं: ">You are signed in as </span><strong id="account-email"></strong><span data-hi="।">.</span></p>
+        <p data-hi="इस वेबसाइट के फ़ॉर्म आपका खाता साथ ले जाते हैं, इसलिए आपको एक ही जानकारी दो बार नहीं देनी पड़ती।">Forms on this website will carry your account with them, so you do not have to give the same details twice.</p>
+
+        <h3 data-hi="आपकी प्रोफ़ाइल">Your profile</h3>
+        <dl id="account-profile" class="account-facts"></dl>
+        <p id="account-profile-empty" role="status" hidden data-hi="इस खाते के साथ अभी कोई प्रोफ़ाइल जानकारी नहीं मिली।">We could not find any profile details saved against this account yet.</p>
+
+        <h3 data-hi="आपके कोर्स">Your courses</h3>
+        <p id="account-courses" role="status" data-hi="आपके खाते के कोर्स देखे जा रहे हैं।">Checking the courses on your account.</p>
+
+        <h3 data-hi="आपके रजिस्ट्रेशन">Your registrations</h3>
+        <p id="account-registrations" role="status" data-hi="आपके खाते के रजिस्ट्रेशन देखे जा रहे हैं।">Checking the registrations on your account.</p>
+
+        <h3 data-hi="आपके सबमिशन">Your submissions</h3>
+        <p id="account-submissions" role="status" data-hi="आपके खाते के सबमिशन देखे जा रहे हैं।">Checking the submissions on your account.</p>
+
+        <p><button type="button" id="account-signout" class="secondary" data-hi="साइन आउट करें">Sign out</button></p>
+      </div>
+
+      <div id="account-signed-out">
+        <h3 data-hi="Google से साइन इन करें">Sign in with Google</h3>
+        <p data-hi="अगर आप Accessible Study Hub ऐप में Google इस्तेमाल करते हैं, तो यहाँ उसी Google खाते से साइन इन करें। यह वही खाता है, नया नहीं।">If you already use Google with the Accessible Study Hub app, sign in here with that same Google account. It is the same account, not a new one.</p>
+        <p><button type="button" id="google-signin" class="secondary" aria-describedby="google-note" data-hi="Google से साइन इन करें">Sign in with Google</button></p>
+        <p id="google-note" role="status"></p>
+
+        <h3 data-hi="अपने ईमेल पते से साइन इन करें">Sign in with your email address</h3>
+        <p data-hi="ऐप में जो खाता आपके पास पहले से है वही इस्तेमाल करें: वही ईमेल पता और पासवर्ड यहाँ भी चलता है।">Use the account you already have in the Android app: the same email address and password work here.</p>
+        <form id="signin-form" class="account-form" novalidate>
+          <p class="error-summary" id="signin-error" role="alert" tabindex="-1" hidden></p>
+          <div class="form-field">
+            <label for="signin-email" data-hi="ईमेल पता">Email address</label>
+            <input type="email" id="signin-email" name="email" autocomplete="email" spellcheck="false" maxlength="254" required>
+          </div>
+          <div class="form-field">
+            <label for="signin-password" data-hi="पासवर्ड">Password</label>
+            <input type="password" id="signin-password" name="password" autocomplete="current-password" required>
+          </div>
+          <p><button type="submit" data-hi="साइन इन करें">Sign in</button></p>
+          <p><button type="button" class="secondary" id="reset-password" data-hi="पासवर्ड भूल गए?">Forgot your password?</button></p>
+          <p id="signin-note" role="status"></p>
+        </form>
+
+        <h3 data-hi="नया खाता बनाएँ">Create an account</h3>
+        <p data-hi="नए हैं? एक खाता बनाएँ और उसे वेबसाइट और ऐप दोनों में इस्तेमाल करें।">New here? Create one account and use it on the website and in the app.</p>
+        <form id="create-form" class="account-form" novalidate>
+          <p class="error-summary" id="create-error" role="alert" tabindex="-1" hidden></p>
+          <div class="form-field">
+            <label for="create-name" data-hi="आपका नाम">Your name</label>
+            <input type="text" id="create-name" name="name" autocomplete="name" maxlength="100" required>
+          </div>
+          <div class="form-field">
+            <label for="create-email" data-hi="ईमेल पता">Email address</label>
+            <input type="email" id="create-email" name="email" autocomplete="email" spellcheck="false" maxlength="254" required>
+          </div>
+          <div class="form-field">
+            <label for="create-password" data-hi="पासवर्ड चुनें">Choose a password</label>
+            <input type="password" id="create-password" name="password" autocomplete="new-password" aria-describedby="create-password-hint" required>
+            <span class="hint" id="create-password-hint" data-hi="कम से कम 6 अक्षर। यही पासवर्ड Android ऐप में भी चलेगा।">At least 6 characters. You will use the same password in the Android app.</span>
+          </div>
+          <p><button type="submit" data-hi="मेरा खाता बनाएँ">Create my account</button></p>
+          <p id="create-note" role="status"></p>
+        </form>
+      </div>
+    </section>
+  </div>
+</header>
+
+<main id="main" tabindex="-1">
+  <div class="wrap">
+      <div class="page-header">
+        <h1>Python Advanced</h1>
+        <p class="lead">Advanced Python Programming for Visually Impaired People and Persons with Disabilities Advanced Python from the first principle to a tested, deployed application: sixty-two modules in fifteen sections, keyboard and screen reader first.</p>
+      </div>
+      <div class="syllabus">
+        <h2>About this course</h2>
+        <p>This is the advanced course in Python 3, for a learner who can already write small programs and now needs code that holds up in real use. It runs in sixty-two modules across fifteen sections: advanced functions and object-oriented programming, the data structures that go with them, iterators, generators, decorators and context managers, modules, packages, virtual environments and type hints, memory management, databases from SQL to SQLite and MySQL and database design, web development with Flask, Django, REST APIs and FastAPI, automation, Excel automation and web scraping, NumPy, Pandas, data visualisation and analytics, artificial intelligence and machine learning through Scikit-learn, deep learning, natural language processing and generative AI, testing, debugging, design principles and Git, concurrency and performance, security, cloud and deployment, desktop and accessible application development, financial technology, five sets of project modules, interview and portfolio preparation, a capstone, and a closing section on advanced accessibility practice. Every module carries a practical exercise, every week carries one piece of assessed work, and the six projects end in the capstone.</p>
+        <h2>Course at a glance</h2>
+<ul class="syllabus-list">
+          <li>Course: Python Advanced</li>
+          <li>Group: Data and Programming</li>
+          <li>Provider: Accessible Study Hub</li>
+          <li>Level: Advanced</li>
+          <li>Length: 5 months, 20 weeks</li>
+          <li>Total hours: about 300 hours of student work, of which 100 are live class hours</li>
+          <li>Classes: five one-hour classes a week, Monday to Friday, so 5 live hours a week</li>
+          <li>Weekend: Saturday and Sunday are for the week’s assignment. There are no classes at the weekend.</li>
+          <li>Class length: one hour</li>
+          <li>Modules: 62, plus the integration slot, three a week across twenty weeks with four in the last three weeks</li>
+          <li>Format: taught screen-reader first and keyboard only, and taken live, recorded, or one to one</li>
+          <li>Screen readers: NVDA 2024 or later on Windows 11, with the JAWS 2024 route given wherever the keys differ</li>
+          <li>Class size: 12 to 15 students</li>
+          <li>Teacher ratio: one teacher to 12 students, plus a teaching assistant above 12</li>
+          <li>Coursework: one piece of assessed work every week, taken from the practical exercise attached to that week’s modules, and six projects of which the capstone is completed</li>
+          <li>Fee: Rs 6,000 live</li>
+          <li>Recorded: Rs 5,500</li>
+          <li>Self coaching, one to one: Rs 6,500</li>
+          <li>Status: Coming Soon</li>
+        </ul>
+        <h2>Three ways to take this course</h2>
+<ul class="syllabus-list">
+          <li>Recorded. The classes are watched at any time, to suit the student’s own schedule.</li>
+          <li>Live stream with other members. The class runs live with a group, and the timing is decided by what suits the majority of that group.</li>
+          <li>Self coaching, one to one. The student works at a time they choose, to their own schedule, with the teacher to themselves.</li>
+        </ul>
+        <p>The three fees are in Course at a glance.</p>
+        <h2>Course introduction</h2>
+        <p>Python is a programming language you can read aloud. That is why it suits a screen-reader user at the advanced level too: the code is plain text, the indentation is regular, the traceback names the line, and the test output is text you can hear. This course starts from what you already know and takes you to an application someone else can run, test and maintain. It teaches in the order the work is done: functions and objects, then data structures, then the language machinery that makes libraries possible, then packages and environments, then databases, then the web, then automation and data, then machine learning, then the engineering practice that keeps all of it standing up. It is accessibility first throughout. Every lesson is taught from the keyboard, with the screen reader reading the code line by line, with punctuation announced and indentation explained, and with three closing modules devoted to the practice that makes advanced code easier to hear.</p>
+        <h2>What you will be able to do</h2>
+<ul class="syllabus-list">
+          <li>Develop advanced Python applications.</li>
+          <li>Use advanced object-oriented programming.</li>
+          <li>Build APIs and web applications.</li>
+          <li>Connect Python applications to databases.</li>
+          <li>Automate business processes.</li>
+          <li>Analyse data using Pandas and NumPy.</li>
+          <li>Develop introductory machine learning applications.</li>
+          <li>Work with generative AI APIs.</li>
+          <li>Develop and test software.</li>
+          <li>Understand asynchronous programming.</li>
+          <li>Optimise application performance.</li>
+          <li>Understand secure coding.</li>
+          <li>Deploy Python applications.</li>
+          <li>Develop accessible software.</li>
+          <li>Build professional programming portfolios.</li>
+          <li>Prepare for advanced Python-related careers.</li>
+        </ul>
+        <h2>Prerequisites</h2>
+<ul class="syllabus-list">
+          <li>You can write a Python program with variables, conditions, loops, functions, lists and a dictionary, or you have passed Python Basic.</li>
+          <li>You can run a script from a terminal and read an error message.</li>
+          <li>You can read and write a text file in Python.</li>
+          <li>You have a Windows laptop or desktop computer, Python 3, and a screen reader you can read a window with.</li>
+        </ul>
+        <h2>How the course is taught</h2>
+<ul class="syllabus-list">
+          <li>Every class is demonstrated live with the screen reader speaking, and the student follows along on their own machine.</li>
+          <li>Every task is taught from the keyboard, with the keys named aloud in order. Nothing depends on a mouse, on colour, or on seeing the screen.</li>
+          <li>NVDA is the default screen reader. Where JAWS needs a different key or a different setting, both routes are given.</li>
+          <li>Every module carries a practice task in the tool. The modules in a week give that week’s practice, and the week’s single piece of assessed work is set out separately below them.</li>
+          <li>Every week carries one piece of assessed work. It is marked within three days with spoken feedback that names one thing to keep and one thing to change.</li>
+          <li>A failed project may be resubmitted once, within a week, and the resubmission is marked rather than the first attempt.</li>
+          <li>The student receives every handout as a tagged PDF or a Word file with real headings, so it can be navigated by heading with a screen reader.</li>
+        </ul>
+        <h2>Course outline</h2>
+        <p>The course runs for 20 weeks and 100 one-hour classes, and the 63 modules run three a week across twenty weeks, with four a week in the last three weeks, so the outline below shows the week each module starts. Classes run Monday to Friday, and Saturday and Sunday are for the week’s assignment. Module 1 is the introduction and starts from zero; the last module is integration, where no new technique is taught and the hardest task is done end to end.</p>
+        <h3>Week 1</h3>
+        <h4>SECTION 1: ADVANCED PYTHON PROGRAMMING</h4>
+        <h4>Module 1: Advanced Python Fundamentals</h4>
+<ul class="syllabus-list">
+          <li>Revision of Python fundamentals.</li>
+          <li>Advanced variables and data types.</li>
+          <li>Mutable and immutable objects.</li>
+          <li>Object references.</li>
+          <li>Memory management.</li>
+          <li>Dynamic typing.</li>
+          <li>Strong typing.</li>
+          <li>Type conversion.</li>
+          <li>Advanced operators.</li>
+          <li>Python execution model.</li>
+        </ul>
+        <h4>Practice in the tool:</h4>
+        <p>run one program that changes a mutable list and tries to change an</p>
+        <p>immutable tuple, and print the type, the identity and the reference count of each variable</p>
+        <h4>Module 2: Advanced Functions</h4>
+<ul class="syllabus-list">
+          <li>Function arguments.</li>
+          <li>Positional arguments.</li>
+          <li>Keyword arguments.</li>
+          <li>Default arguments.</li>
+          <li>*args and **kwargs.</li>
+          <li>First-class functions.</li>
+          <li>Higher-order functions.</li>
+          <li>Nested functions.</li>
+          <li>Closures.</li>
+          <li>Decorators.</li>
+          <li>Recursive functions.</li>
+          <li>Function annotations.</li>
+        </ul>
+        <h4>Practice in the tool:</h4>
+        <p>write one function that takes *args and **kwargs, one that returns a</p>
+        <p>function, one that closes over a variable, and one decorator that prints the arguments it receives</p>
+        <h4>Module 3: Advanced Object-Oriented Programming</h4>
+<ul class="syllabus-list">
+          <li>Advanced classes and objects.</li>
+          <li>Constructors and destructors.</li>
+          <li>Instance variables.</li>
+          <li>Class variables.</li>
+          <li>Instance methods.</li>
+          <li>Class methods.</li>
+          <li>Static methods.</li>
+          <li>Inheritance.</li>
+          <li>Multiple inheritance.</li>
+          <li>Method resolution order.</li>
+          <li>Polymorphism.</li>
+          <li>Encapsulation.</li>
+          <li>Abstraction.</li>
+          <li>Operator overloading.</li>
+          <li>Magic methods.</li>
+        </ul>
+        <h4>Practice in the tool:</h4>
+        <p>write a parent class and two child classes with a class method, a static</p>
+        <p>method and one magic method, and print the method resolution order</p>
+        <h4>This week’s assessed work: The week’s practical work.</h4>
+        <p>Run one program that changes a</p>
+        <p>mutable list and tries to change an immutable tuple, and print the type, the identity and the reference count of each variable. Write one function that takes *args and **kwargs, one that returns a function, one that closes over a variable, and one decorator that prints the arguments it receives. Write a parent class and two child classes with a class method, a static method and one magic method, and print the method resolution order. Deliverable: The finished work and a one-line note on what it taught you. Marked on: It is complete; it works with a screen reader; the note is honest.</p>
+        <h3>Week 2</h3>
+        <h4>Module 4: Advanced Data Structures</h4>
+<ul class="syllabus-list">
+          <li>Advanced lists.</li>
+          <li>Nested dictionaries.</li>
+          <li>Sets and frozen sets.</li>
+          <li>Tuples and named tuples.</li>
+          <li>Stacks.</li>
+          <li>Queues.</li>
+          <li>Deques.</li>
+          <li>Linked lists.</li>
+          <li>Trees.</li>
+          <li>Binary search trees.</li>
+          <li>Heaps.</li>
+          <li>Graphs.</li>
+          <li>Hash tables.</li>
+          <li>Choosing suitable data structures.</li>
+        </ul>
+        <h4>Practice in the tool:</h4>
+        <p>build a stack, a queue and a linked list, then a binary search tree with</p>
+        <p>insert and search, and print the result of each</p>
+        <h4>Module 5: Advanced String Processing</h4>
+<ul class="syllabus-list">
+          <li>Advanced string manipulation.</li>
+          <li>String formatting.</li>
+          <li>Regular expressions.</li>
+          <li>Pattern matching.</li>
+          <li>Searching and replacing.</li>
+          <li>Text extraction.</li>
+          <li>Text validation.</li>
+          <li>Unicode handling.</li>
+          <li>Encoding and decoding.</li>
+          <li>Text processing projects.</li>
+        </ul>
+        <h4>Practice in the tool:</h4>
+        <p>validate an email pattern with a regular expression, extract the domain,</p>
+        <p>search and replace a word, and convert text between two encodings</p>
+        <h4>SECTION 2: ADVANCED PYTHON CONCEPTS</h4>
+        <h4>Module 6: Iterators and Generators</h4>
+<ul class="syllabus-list">
+          <li>Iterable objects.</li>
+          <li>Iterator objects.</li>
+          <li>The iter() function.</li>
+          <li>The next() function.</li>
+          <li>Creating custom iterators.</li>
+          <li>Generator functions.</li>
+          <li>The yield keyword.</li>
+          <li>Generator expressions.</li>
+          <li>Lazy evaluation.</li>
+          <li>Memory-efficient processing.</li>
+        </ul>
+        <h4>Practice in the tool:</h4>
+        <p>write a custom iterator and a generator that yield the same five values,</p>
+        <p>and print them one at a time with next()</p>
+        <h4>This week’s assessed work: The week’s practical work.</h4>
+        <p>Build a stack, a queue and a linked</p>
+        <p>list, then a binary search tree with insert and search, and print the result of each. Validate an email pattern with a regular expression, extract the domain, search and replace a word, and convert text between two encodings. Write a custom iterator and a generator that yield the same five values, and print them one at a time with next(). Deliverable: The finished work and a one-line note on what it taught you. Marked on: It is complete; it works with a screen reader; the note is honest.</p>
+        <h3>Week 3</h3>
+        <h4>Module 7: Advanced Decorators</h4>
+<ul class="syllabus-list">
+          <li>Understanding decorators.</li>
+          <li>Function decorators.</li>
+          <li>Decorators with arguments.</li>
+          <li>Nested decorators.</li>
+          <li>Class decorators.</li>
+          <li>Multiple decorators.</li>
+          <li>functools.wraps.</li>
+          <li>Practical decorator applications.</li>
+        </ul>
+        <h4>Practice in the tool:</h4>
+        <p>write a decorator that takes an argument and repeats a call three times,</p>
+        <p>and one that logs the name and the time of every call</p>
+        <h4>Module 8: Context Managers</h4>
+<ul class="syllabus-list">
+          <li>Understanding context managers.</li>
+          <li>The with statement.</li>
+          <li>Resource management.</li>
+          <li>File context managers.</li>
+          <li>Creating custom context managers.</li>
+        </ul>
+        <h4>enter</h4>
+        <p>and</p>
+        <h4>exit</h4>
+        <p>.</p>
+<ul class="syllabus-list">
+          <li>contextlib.</li>
+          <li>Practical applications.</li>
+        </ul>
+        <h4>Practice in the tool:</h4>
+        <p>write a custom context manager with</p>
+        <h4>enter</h4>
+        <p>and</p>
+        <h4>exit</h4>
+        <p>that opens and closes</p>
+        <p>a resource, and use it in a with statement</p>
+        <h4>Module 9: Advanced Exception Handling</h4>
+<ul class="syllabus-list">
+          <li>Exception hierarchy.</li>
+          <li>Custom exceptions.</li>
+          <li>Exception chaining.</li>
+          <li>Raising exceptions.</li>
+          <li>Handling multiple exceptions.</li>
+          <li>Assertions.</li>
+          <li>Debugging exceptions.</li>
+          <li>Logging errors.</li>
+          <li>Error-handling strategies.</li>
+          <li>Building reliable applications.</li>
+        </ul>
+        <h4>Practice in the tool:</h4>
+        <p>write a custom exception, chain it to the original error, log it, and read the</p>
+        <p>traceback aloud</p>
+        <h4>This week’s assessed work: The week’s practical work.</h4>
+        <p>Write a decorator that takes an</p>
+        <p>argument and repeats a call three times, and one that logs the name and the time of every call. Write a custom context manager with</p>
+        <h4>enter</h4>
+        <p>and</p>
+        <h4>exit</h4>
+        <p>that opens and closes a resource, and use</p>
+        <p>it in a with statement. Write a custom exception, chain it to the original error, log it, and read the traceback aloud. Deliverable: The finished work and a one-line note on what it taught you. Marked on: It is complete; it works with a screen reader; the note is honest.</p>
+        <h3>Week 4</h3>
+        <h4>Module 10: Advanced File Handling</h4>
+<ul class="syllabus-list">
+          <li>Working with large files.</li>
+          <li>Binary files.</li>
+          <li>Text encoding.</li>
+          <li>CSV processing.</li>
+          <li>JSON processing.</li>
+          <li>XML processing.</li>
+          <li>File compression.</li>
+          <li>Directory management.</li>
+          <li>Pathlib.</li>
+          <li>File automation.</li>
+          <li>File permissions.</li>
+          <li>Efficient file processing.</li>
+        </ul>
+        <h4>Practice in the tool:</h4>
+        <p>read a large CSV file line by line without loading it whole, count its rows,</p>
+        <p>and compress and decompress it</p>
+        <h4>SECTION 3: ADVANCED PYTHON DEVELOPMENT</h4>
+        <h4>Module 11: Python Modules and Packages</h4>
+<ul class="syllabus-list">
+          <li>Creating custom modules.</li>
+          <li>Package architecture.</li>
+          <li>Import mechanisms.</li>
+          <li>Absolute imports.</li>
+          <li>Relative imports.</li>
+          <li>Python module search paths.</li>
+        </ul>
+        <h4>init</h4>
+        <p>.py.</p>
+<ul class="syllabus-list">
+          <li>Reusable code libraries.</li>
+          <li>Package organisation.</li>
+          <li>Creating distributable packages.</li>
+        </ul>
+        <h4>Practice in the tool:</h4>
+        <p>build a package with two modules and an</p>
+        <h4>init</h4>
+        <p>.py, import it three ways, and</p>
+        <p>print the module search path</p>
+        <h4>Module 12: Virtual Environments and Package Management</h4>
+<ul class="syllabus-list">
+          <li>Understanding virtual environments.</li>
+          <li>Creating virtual environments.</li>
+          <li>Activating environments.</li>
+          <li>Deactivating environments.</li>
+          <li>Installing packages.</li>
+          <li>Managing dependencies.</li>
+          <li>Requirements.txt.</li>
+          <li>Pip tools.</li>
+          <li>Package version management.</li>
+          <li>Troubleshooting installations.</li>
+        </ul>
+        <h4>Practice in the tool:</h4>
+        <p>create a virtual environment, activate it, install two packages, freeze them</p>
+        <p>into requirements.txt, and rebuild the environment from that file</p>
+        <h4>This week’s assessed work: The week’s practical work.</h4>
+        <p>Read a large CSV file line by line</p>
+        <p>without loading it whole, count its rows, and compress and decompress it. Build a package with two modules and an</p>
+        <h4>init</h4>
+        <p>.py, import it three ways, and print the module search path. Create a</p>
+        <p>virtual environment, activate it, install two packages, freeze them into requirements.txt, and rebuild the environment from that file. Deliverable: The finished work and a one-line note on what it taught you. Marked on: It is complete; it works with a screen reader; the note is honest.</p>
+        <h3>Week 5</h3>
+        <h4>Module 13: Type Hints and Static Typing</h4>
+<ul class="syllabus-list">
+          <li>Introduction to type hints.</li>
+          <li>Function type annotations.</li>
+          <li>Variable annotations.</li>
+          <li>Optional types.</li>
+          <li>Union types.</li>
+          <li>Generic types.</li>
+          <li>Typed dictionaries.</li>
+          <li>Protocols.</li>
+          <li>Introduction to mypy.</li>
+          <li>Writing maintainable typed code.</li>
+        </ul>
+        <h4>Practice in the tool:</h4>
+        <p>add type hints to a function that takes a list of dictionaries and returns an</p>
+        <p>optional string, run mypy, and fix what it reports</p>
+        <h4>Module 14: Advanced Python Memory Management</h4>
+<ul class="syllabus-list">
+          <li>Understanding memory allocation.</li>
+          <li>Reference counting.</li>
+          <li>Garbage collection.</li>
+          <li>Object lifecycle.</li>
+          <li>Shallow copying.</li>
+          <li>Deep copying.</li>
+          <li>Memory profiling.</li>
+          <li>Memory leaks.</li>
+          <li>Weak references.</li>
+          <li>Optimising memory usage.</li>
+        </ul>
+        <h4>Practice in the tool:</h4>
+        <p>use the reference count to show a reference being added and removed,</p>
+        <p>copy a nested list shallowly and deeply, and print the difference</p>
+        <h4>SECTION 4: DATABASE MANAGEMENT</h4>
+        <h4>Module 15: Python with SQL</h4>
+<ul class="syllabus-list">
+          <li>Introduction to databases.</li>
+          <li>Relational databases.</li>
+          <li>Introduction to SQL.</li>
+          <li>Database connections.</li>
+          <li>Creating databases.</li>
+          <li>Creating tables.</li>
+          <li>Inserting records.</li>
+          <li>Updating records.</li>
+          <li>Deleting records.</li>
+          <li>Retrieving records.</li>
+          <li>SQL queries from Python.</li>
+          <li>Database transactions.</li>
+        </ul>
+        <h4>Practice in the tool:</h4>
+        <p>create a SQLite table, insert five rows, update one, delete one and select</p>
+        <p>the rest, then wrap the inserts in a transaction</p>
+        <h4>This week’s assessed work: The week’s practical work.</h4>
+        <p>Add type hints to a function that</p>
+        <p>takes a list of dictionaries and returns an optional string, run mypy, and fix what it reports. Use the reference count to show a reference being added and removed, copy a nested list shallowly and deeply, and print the difference. Create a SQLite table, insert five rows, update one, delete one and select the rest, then wrap the inserts in a transaction. Deliverable: The finished work and a one-line note on what it taught you. Marked on: It is complete; it works with a screen reader; the note is honest.</p>
+        <h3>Week 6</h3>
+        <h4>Module 16: SQLite Advanced</h4>
+<ul class="syllabus-list">
+          <li>Introduction to SQLite.</li>
+          <li>SQLite installation and setup.</li>
+          <li>Creating database files.</li>
+          <li>Creating tables.</li>
+          <li>Primary keys.</li>
+          <li>Foreign keys.</li>
+          <li>Database relationships.</li>
+          <li>Joins.</li>
+          <li>Aggregation.</li>
+          <li>Indexing.</li>
+          <li>Data validation.</li>
+          <li>Building a database application.</li>
+        </ul>
+        <h4>Practice in the tool:</h4>
+        <p>create two related tables with a primary and a foreign key, join them,</p>
+        <p>aggregate the result, and add an index</p>
+        <h4>Module 17: Python with MySQL</h4>
+<ul class="syllabus-list">
+          <li>Introduction to MySQL.</li>
+          <li>Installing MySQL.</li>
+          <li>Connecting Python with MySQL.</li>
+          <li>Creating databases.</li>
+          <li>Creating tables.</li>
+          <li>Performing CRUD operations.</li>
+          <li>Prepared statements.</li>
+          <li>SQL joins.</li>
+          <li>Transactions.</li>
+          <li>Database security.</li>
+          <li>Building a management system.</li>
+        </ul>
+        <h4>Practice in the tool:</h4>
+        <p>connect to MySQL, create a table, run the four CRUD operations with a</p>
+        <p>prepared statement, and read the result back</p>
+        <h4>Module 18: Database Design</h4>
+<ul class="syllabus-list">
+          <li>Database architecture.</li>
+          <li>Entity relationship models.</li>
+          <li>Normalisation.</li>
+          <li>Primary and foreign keys.</li>
+          <li>One-to-one relationships.</li>
+          <li>One-to-many relationships.</li>
+          <li>Many-to-many relationships.</li>
+          <li>Indexing.</li>
+          <li>Query optimisation.</li>
+          <li>Database backup and recovery.</li>
+        </ul>
+        <h4>Practice in the tool:</h4>
+        <p>design a three-table schema for a small business, write its entity</p>
+        <p>relationship model in text, and normalise it to third normal form</p>
+        <h4>This week’s assessed work: P1, The package and the environment.</h4>
+        <p>The brief, the</p>
+        <p>deliverable and the marking criteria are set out in full under The six projects.</p>
+        <h3>Week 7</h3>
+        <h4>SECTION 5: WEB DEVELOPMENT WITH PYTHON</h4>
+        <h4>Module 19: Advanced Flask</h4>
+<ul class="syllabus-list">
+          <li>Flask introduction.</li>
+          <li>Flask application structure.</li>
+          <li>Routing.</li>
+          <li>Request handling.</li>
+          <li>Response handling.</li>
+          <li>Templates.</li>
+          <li>Forms.</li>
+          <li>Form validation.</li>
+          <li>Sessions.</li>
+          <li>Cookies.</li>
+          <li>Database integration.</li>
+          <li>User authentication.</li>
+          <li>Error handling.</li>
+          <li>Deploying Flask applications.</li>
+        </ul>
+        <h4>Practice in the tool:</h4>
+        <p>build a Flask application with three routes, a form that validates, a session,</p>
+        <p>and one error handler</p>
+        <h4>Module 20: Django Framework</h4>
+<ul class="syllabus-list">
+          <li>Introduction to Django.</li>
+          <li>Installing Django.</li>
+          <li>Creating Django projects.</li>
+          <li>Django applications.</li>
+          <li>Models.</li>
+          <li>Views.</li>
+          <li>Templates.</li>
+          <li>URL routing.</li>
+          <li>Django ORM.</li>
+          <li>Forms.</li>
+          <li>Authentication.</li>
+          <li>Admin panel.</li>
+          <li>Database integration.</li>
+          <li>Django security.</li>
+          <li>Deploying Django applications.</li>
+        </ul>
+        <h4>Practice in the tool:</h4>
+        <p>create a Django project with one application, a model, a view, a template</p>
+        <p>and a route, and open the admin panel</p>
+        <h4>Module 21: REST API Development</h4>
+<ul class="syllabus-list">
+          <li>Understanding APIs.</li>
+          <li>What is REST?</li>
+          <li>HTTP methods.</li>
+          <li>GET requests.</li>
+          <li>POST requests.</li>
+          <li>PUT requests.</li>
+          <li>PATCH requests.</li>
+          <li>DELETE requests.</li>
+          <li>HTTP status codes.</li>
+          <li>JSON data.</li>
+          <li>API authentication.</li>
+          <li>Building REST APIs.</li>
+          <li>API testing.</li>
+          <li>API documentation.</li>
+        </ul>
+        <h4>Practice in the tool:</h4>
+        <p>build four endpoints for one resource that answer GET, POST, PUT and</p>
+        <p>DELETE with the right status codes and JSON</p>
+        <h4>This week’s assessed work: The week’s practical work.</h4>
+        <p>Build a Flask application with three</p>
+        <p>routes, a form that validates, a session, and one error handler. Create a Django project with one application, a model, a view, a template and a route, and open the admin panel. Build four endpoints for one resource that answer GET, POST, PUT and DELETE with the right status codes and JSON. Deliverable: The finished work and a one-line note on what it taught you. Marked on: It is complete; it works with a screen reader; the note is honest.</p>
+        <h3>Week 8</h3>
+        <h4>Module 22: FastAPI</h4>
+<ul class="syllabus-list">
+          <li>Introduction to FastAPI.</li>
+          <li>Installing FastAPI.</li>
+          <li>Creating applications.</li>
+          <li>Defining endpoints.</li>
+          <li>Path parameters.</li>
+          <li>Query parameters.</li>
+          <li>Request bodies.</li>
+          <li>Pydantic models.</li>
+          <li>Data validation.</li>
+          <li>Authentication.</li>
+          <li>Database integration.</li>
+          <li>Asynchronous endpoints.</li>
+          <li>API documentation.</li>
+          <li>Deployment.</li>
+        </ul>
+        <h4>Practice in the tool:</h4>
+        <p>build a FastAPI application with a path parameter, a query parameter and</p>
+        <p>a Pydantic model, then read its generated documentation</p>
+        <h4>SECTION 6: PYTHON AUTOMATION</h4>
+        <h4>Module 23: Advanced Automation</h4>
+<ul class="syllabus-list">
+          <li>Introduction to automation.</li>
+          <li>Automating repetitive tasks.</li>
+          <li>File automation.</li>
+          <li>Folder automation.</li>
+          <li>Batch processing.</li>
+          <li>Report generation.</li>
+          <li>Email automation.</li>
+          <li>Scheduling scripts.</li>
+          <li>Data extraction.</li>
+          <li>Automation workflows.</li>
+        </ul>
+        <h4>Practice in the tool:</h4>
+        <p>write a script that renames a folder of files by date, generates a report</p>
+        <p>from them, and logs what it did</p>
+        <h4>Module 24: Excel Automation with Python</h4>
+<ul class="syllabus-list">
+          <li>Introduction to Excel automation.</li>
+          <li>Installing openpyxl.</li>
+          <li>Reading Excel files.</li>
+          <li>Writing Excel files.</li>
+          <li>Creating worksheets.</li>
+          <li>Formatting cells.</li>
+          <li>Working with formulas.</li>
+          <li>Reading multiple worksheets.</li>
+          <li>Automating reports.</li>
+          <li>Creating financial reports.</li>
+          <li>Working with Pandas and Excel.</li>
+          <li>Building an automated Excel reporting system.</li>
+        </ul>
+        <h4>Practice in the tool:</h4>
+        <p>read a workbook, write a second sheet with a formula and formatting, and</p>
+        <p>produce a report from it</p>
+        <h4>This week’s assessed work: The week’s practical work.</h4>
+        <p>Build a FastAPI application with a</p>
+        <p>path parameter, a query parameter and a Pydantic model, then read its generated documentation. Write a script that renames a folder of files by date, generates a report from them, and logs what it did. Read a workbook, write a second sheet with a formula and formatting, and produce a report from it. Deliverable: The finished work and a one-line note on what it taught you. Marked on: It is complete; it works with a screen reader; the note is honest.</p>
+        <h3>Week 9</h3>
+        <h4>Module 25: Web Scraping</h4>
+<ul class="syllabus-list">
+          <li>Introduction to web scraping.</li>
+          <li>HTML fundamentals.</li>
+          <li>Understanding web pages.</li>
+          <li>Requests library.</li>
+          <li>BeautifulSoup.</li>
+          <li>Extracting webpage content.</li>
+          <li>Extracting tables.</li>
+          <li>Working with pagination.</li>
+          <li>Handling errors.</li>
+          <li>Ethical web scraping.</li>
+          <li>Website terms and robots.txt.</li>
+          <li>Creating data extraction projects.</li>
+        </ul>
+        <h4>Practice in the tool:</h4>
+        <p>extract a table from a public page with requests and BeautifulSoup, print it</p>
+        <p>as text, and record what the site’s robots file allows</p>
+        <h4>Module 26: Email and Communication Automation</h4>
+<ul class="syllabus-list">
+          <li>Introduction to email automation.</li>
+          <li>Sending emails using Python.</li>
+          <li>SMTP.</li>
+          <li>Email formatting.</li>
+          <li>Attachments.</li>
+          <li>Reading email using supported protocols.</li>
+          <li>Email scheduling.</li>
+          <li>Error handling.</li>
+          <li>Secure credential management.</li>
+          <li>Building an email automation application.</li>
+        </ul>
+        <h4>Practice in the tool:</h4>
+        <p>write a script that sends one formatted email with an attachment, reading</p>
+        <p>the password from an environment variable and not from the code</p>
+        <h4>SECTION 7: DATA SCIENCE AND ANALYTICS</h4>
+        <h4>Module 27: Advanced NumPy</h4>
+<ul class="syllabus-list">
+          <li>Advanced arrays.</li>
+          <li>Array reshaping.</li>
+          <li>Broadcasting.</li>
+          <li>Array indexing.</li>
+          <li>Boolean indexing.</li>
+          <li>Mathematical functions.</li>
+          <li>Statistical functions.</li>
+          <li>Linear algebra.</li>
+          <li>Random number generation.</li>
+          <li>Performance optimisation.</li>
+        </ul>
+        <h4>Practice in the tool:</h4>
+        <p>reshape a two-dimensional array, broadcast a column across it, index it</p>
+        <p>with a boolean condition, and time two versions of the same calculation</p>
+        <h4>This week’s assessed work: P2, The database application.</h4>
+        <p>The brief, the deliverable and the</p>
+        <p>marking criteria are set out in full under The six projects.</p>
+        <h3>Week 10</h3>
+        <h4>Module 28: Advanced Pandas</h4>
+<ul class="syllabus-list">
+          <li>Series and DataFrames.</li>
+          <li>Data selection.</li>
+          <li>Data filtering.</li>
+          <li>Data cleaning.</li>
+          <li>Missing value treatment.</li>
+          <li>Data transformation.</li>
+          <li>GroupBy.</li>
+          <li>Merging datasets.</li>
+          <li>Joining datasets.</li>
+          <li>Pivot tables.</li>
+          <li>Time-series analysis.</li>
+          <li>MultiIndex.</li>
+          <li>Large dataset processing.</li>
+          <li>Advanced reporting.</li>
+        </ul>
+        <h4>Practice in the tool:</h4>
+        <p>clean a messy DataFrame, fill its missing values, group it, merge it with a</p>
+        <p>second table and pivot the result</p>
+        <h4>Module 29: Data Visualisation</h4>
+<ul class="syllabus-list">
+          <li>Matplotlib advanced.</li>
+          <li>Seaborn introduction.</li>
+          <li>Line charts.</li>
+          <li>Bar charts.</li>
+          <li>Pie charts.</li>
+          <li>Histograms.</li>
+          <li>Scatter plots.</li>
+          <li>Heatmaps.</li>
+          <li>Interactive visualisation introduction.</li>
+          <li>Plotly introduction.</li>
+          <li>Accessible chart descriptions.</li>
+          <li>Creating text-based chart summaries.</li>
+        </ul>
+        <h4>Practice in the tool:</h4>
+        <p>draw four chart types from one dataset, then write a text summary of each</p>
+        <p>chart that stands on its own when read aloud</p>
+        <h4>Module 30: Advanced Data Analytics</h4>
+<ul class="syllabus-list">
+          <li>Data analytics workflow.</li>
+          <li>Data collection.</li>
+          <li>Data cleaning.</li>
+          <li>Exploratory data analysis.</li>
+          <li>Statistical analysis.</li>
+          <li>Descriptive statistics.</li>
+          <li>Correlation analysis.</li>
+          <li>Trend analysis.</li>
+          <li>Data interpretation.</li>
+          <li>Business intelligence applications.</li>
+          <li>Reporting.</li>
+          <li>Analytics capstone project.</li>
+        </ul>
+        <h4>Practice in the tool:</h4>
+        <p>take one dataset through collection, cleaning, exploration, correlation and</p>
+        <p>trend analysis, and write the findings in five sentences</p>
+        <h4>This week’s assessed work: The week’s practical work.</h4>
+        <p>Clean a messy DataFrame, fill its</p>
+        <p>missing values, group it, merge it with a second table and pivot the result. Draw four chart types from one dataset, then write a text summary of each chart that stands on its own when read aloud. Take one dataset through collection, cleaning, exploration, correlation and trend analysis, and write the findings in five sentences. Deliverable: The finished work and a one-line note on what it taught you. Marked on: It is complete; it works with a screen reader; the note is honest.</p>
+        <h3>Week 11</h3>
+        <h4>SECTION 8: ARTIFICIAL INTELLIGENCE AND MACHINE LEARNING</h4>
+        <h4>Module 31: Python for Artificial Intelligence</h4>
+<ul class="syllabus-list">
+          <li>Introduction to AI.</li>
+          <li>AI applications.</li>
+          <li>Python AI ecosystem.</li>
+          <li>AI libraries.</li>
+          <li>Understanding datasets.</li>
+          <li>Data preprocessing.</li>
+          <li>Feature engineering.</li>
+          <li>AI model introduction.</li>
+          <li>Model evaluation.</li>
+          <li>Responsible AI.</li>
+        </ul>
+        <h4>Practice in the tool:</h4>
+        <p>prepare a small dataset for a model: load it, clean it, engineer two features</p>
+        <p>and split it into training and test sets</p>
+        <h4>Module 32: Machine Learning Fundamentals</h4>
+<ul class="syllabus-list">
+          <li>What is machine learning?</li>
+          <li>Supervised learning.</li>
+          <li>Unsupervised learning.</li>
+          <li>Reinforcement learning.</li>
+          <li>Training datasets.</li>
+          <li>Testing datasets.</li>
+          <li>Features and labels.</li>
+          <li>Model training.</li>
+          <li>Model testing.</li>
+          <li>Model evaluation.</li>
+        </ul>
+        <h4>Practice in the tool:</h4>
+        <p>train one supervised model and one unsupervised model on the same</p>
+        <p>data and print the evaluation score of each</p>
+        <h4>Module 33: Scikit-learn</h4>
+<ul class="syllabus-list">
+          <li>Introduction to Scikit-learn.</li>
+          <li>Installing Scikit-learn.</li>
+          <li>Data preparation.</li>
+          <li>Linear regression.</li>
+          <li>Logistic regression.</li>
+          <li>Decision trees.</li>
+          <li>Random forests.</li>
+          <li>K-nearest neighbours.</li>
+          <li>Clustering.</li>
+          <li>Model evaluation.</li>
+          <li>Cross-validation.</li>
+          <li>Model deployment introduction.</li>
+        </ul>
+        <h4>Practice in the tool:</h4>
+        <p>train a decision tree and a random forest, compare their scores, and run</p>
+        <p>five-fold cross-validation on the better one</p>
+        <h4>This week’s assessed work: The week’s practical work.</h4>
+        <p>Prepare a small dataset for a</p>
+        <p>model: load it, clean it, engineer two features and split it into training and test sets. Train one supervised model and one unsupervised model on the same data and print the evaluation score of each. Train a decision tree and a random forest, compare their scores, and run five-fold cross-validation on the better one. Deliverable: The finished work and a one-line note on what it taught you. Marked on: It is complete; it works with a screen reader; the note is honest.</p>
+        <h3>Week 12</h3>
+        <h4>Module 34: Deep Learning Introduction</h4>
+<ul class="syllabus-list">
+          <li>Introduction to deep learning.</li>
+          <li>Neural networks.</li>
+          <li>Artificial neurons.</li>
+          <li>Activation functions.</li>
+          <li>Layers.</li>
+          <li>Forward propagation.</li>
+          <li>Backpropagation.</li>
+          <li>Loss functions.</li>
+          <li>TensorFlow introduction.</li>
+          <li>PyTorch introduction.</li>
+          <li>Model training.</li>
+          <li>Deep learning applications.</li>
+        </ul>
+        <h4>Practice in the tool:</h4>
+        <p>build a small neural network with two layers, train it for ten epochs, and</p>
+        <p>print the loss after each one</p>
+        <h4>Module 35: Natural Language Processing</h4>
+<ul class="syllabus-list">
+          <li>Introduction to NLP.</li>
+          <li>Text preprocessing.</li>
+          <li>Tokenisation.</li>
+          <li>Stop words.</li>
+          <li>Stemming.</li>
+          <li>Lemmatization.</li>
+          <li>Text classification.</li>
+          <li>Sentiment analysis.</li>
+          <li>Named entity recognition.</li>
+          <li>Text summarisation.</li>
+          <li>Chatbot development.</li>
+          <li>NLP projects.</li>
+        </ul>
+        <h4>Practice in the tool:</h4>
+        <p>tokenise a paragraph, remove its stop words, stem and lemmatise it, and</p>
+        <p>classify three sentences by sentiment</p>
+        <h4>Module 36: Generative AI with Python</h4>
+<ul class="syllabus-list">
+          <li>Introduction to generative AI.</li>
+          <li>Large language models.</li>
+          <li>Working with AI APIs.</li>
+          <li>API keys and security.</li>
+          <li>Sending prompts programmatically.</li>
+          <li>Receiving model responses.</li>
+          <li>Structured outputs.</li>
+          <li>Prompt engineering.</li>
+          <li>AI-powered applications.</li>
+          <li>Chatbot development.</li>
+          <li>Retrieval-augmented generation introduction.</li>
+          <li>Responsible AI application development.</li>
+        </ul>
+        <h4>Practice in the tool:</h4>
+        <p>send one prompt to a model through its API, read the structured response,</p>
+        <p>and handle a failed request without crashing</p>
+        <h4>This week’s assessed work: P3, The API.</h4>
+        <p>The brief, the deliverable and the marking criteria</p>
+        <p>are set out in full under The six projects.</p>
+        <h3>Week 13</h3>
+        <h4>SECTION 9: ADVANCED SOFTWARE ENGINEERING</h4>
+        <h4>Module 37: Testing and Quality Assurance</h4>
+<ul class="syllabus-list">
+          <li>Introduction to software testing.</li>
+          <li>Unit testing.</li>
+          <li>Integration testing.</li>
+          <li>Functional testing.</li>
+          <li>Regression testing.</li>
+          <li>Testing frameworks.</li>
+          <li>unittest.</li>
+          <li>pytest.</li>
+          <li>Test cases.</li>
+          <li>Test automation.</li>
+          <li>Code coverage.</li>
+          <li>Debugging test failures.</li>
+        </ul>
+        <h4>Practice in the tool:</h4>
+        <p>write three unit tests and one integration test with pytest, run them, and</p>
+        <p>read the coverage report</p>
+        <h4>Module 38: Advanced Debugging</h4>
+<ul class="syllabus-list">
+          <li>Debugging strategies.</li>
+          <li>Python debugger.</li>
+          <li>Breakpoints.</li>
+          <li>Stack traces.</li>
+          <li>Logging.</li>
+          <li>Performance debugging.</li>
+          <li>Memory debugging.</li>
+          <li>Exception tracing.</li>
+          <li>Identifying bottlenecks.</li>
+          <li>Troubleshooting production applications.</li>
+        </ul>
+        <h4>Practice in the tool:</h4>
+        <p>set a breakpoint, step through a failing function, read the stack trace, and</p>
+        <p>log the values that explain the fault</p>
+        <h4>Module 39: Software Design Principles</h4>
+<ul class="syllabus-list">
+          <li>Software architecture introduction.</li>
+          <li>Modular programming.</li>
+          <li>DRY principle.</li>
+          <li>KISS principle.</li>
+          <li>SOLID principles.</li>
+          <li>Separation of concerns.</li>
+          <li>Dependency injection introduction.</li>
+          <li>Design patterns.</li>
+          <li>Maintainable software.</li>
+          <li>Reusable architecture.</li>
+        </ul>
+        <h4>Practice in the tool:</h4>
+        <p>refactor one long function into three that each do one thing, and name the</p>
+        <p>principle each change follows</p>
+        <h4>This week’s assessed work: The week’s practical work.</h4>
+        <p>Write three unit tests and one</p>
+        <p>integration test with pytest, run them, and read the coverage report. Set a breakpoint, step through a failing function, read the stack trace, and log the values that explain the fault. Refactor one long function into three that each do one thing, and name the principle each change follows. Deliverable: The finished work and a one-line note on what it taught you. Marked on: It is complete; it works with a screen reader; the note is honest.</p>
+        <h3>Week 14</h3>
+        <h4>Module 40: Git and GitHub Advanced</h4>
+<ul class="syllabus-list">
+          <li>Version control concepts.</li>
+          <li>Git installation.</li>
+          <li>Repository management.</li>
+          <li>Branching.</li>
+          <li>Merging.</li>
+          <li>Conflict resolution.</li>
+          <li>Pull requests.</li>
+          <li>Collaboration.</li>
+          <li>GitHub project management.</li>
+          <li>Releases and versioning.</li>
+          <li>Documentation.</li>
+          <li>Accessible GitHub workflows.</li>
+        </ul>
+        <h4>Practice in the tool:</h4>
+        <p>create a branch, make two commits, resolve a deliberate conflict, open a</p>
+        <p>pull request and tag a release</p>
+        <h4>SECTION 10: PERFORMANCE AND CONCURRENCY</h4>
+        <h4>Module 41: Multithreading</h4>
+<ul class="syllabus-list">
+          <li>Introduction to threads.</li>
+          <li>Thread creation.</li>
+          <li>Starting threads.</li>
+          <li>Joining threads.</li>
+          <li>Thread synchronisation.</li>
+          <li>Locks.</li>
+          <li>Race conditions.</li>
+          <li>Thread pools.</li>
+          <li>Practical applications.</li>
+        </ul>
+        <h4>Practice in the tool:</h4>
+        <p>run the same task on one thread and on four, and show the difference in</p>
+        <p>time and in the shared counter</p>
+        <h4>Module 42: Multiprocessing</h4>
+<ul class="syllabus-list">
+          <li>Introduction to processes.</li>
+          <li>Process creation.</li>
+          <li>Process communication.</li>
+          <li>Process pools.</li>
+          <li>Shared memory.</li>
+          <li>CPU-bound tasks.</li>
+          <li>Multiprocessing applications.</li>
+          <li>Performance comparisons.</li>
+        </ul>
+        <h4>Practice in the tool:</h4>
+        <p>run a CPU-bound task in a process pool and compare its time with the</p>
+        <p>single-process run</p>
+        <h4>This week’s assessed work: The week’s practical work.</h4>
+        <p>Create a branch, make two</p>
+        <p>commits, resolve a deliberate conflict, open a pull request and tag a release. Run the same task on one thread and on four, and show the difference in time and in the shared counter. Run a CPU-bound task in a process pool and compare its time with the single-process run. Deliverable: The finished work and a one-line note on what it taught you. Marked on: It is complete; it works with a screen reader; the note is honest.</p>
+        <h3>Week 15</h3>
+        <h4>Module 43: Asynchronous Programming</h4>
+<ul class="syllabus-list">
+          <li>Introduction to asynchronous programming.</li>
+          <li>Synchronous versus asynchronous.</li>
+          <li>Event loops.</li>
+          <li>async and await.</li>
+          <li>Coroutines.</li>
+          <li>Tasks.</li>
+          <li>asyncio.</li>
+          <li>Asynchronous APIs.</li>
+          <li>Concurrent operations.</li>
+          <li>Building asynchronous applications.</li>
+        </ul>
+        <h4>Practice in the tool:</h4>
+        <p>write two coroutines that wait on each other with await, run them with</p>
+        <p>asyncio, and time them against the sequential version</p>
+        <h4>Module 44: Python Performance Optimisation</h4>
+<ul class="syllabus-list">
+          <li>Understanding performance.</li>
+          <li>Time complexity.</li>
+          <li>Space complexity.</li>
+          <li>Big O notation.</li>
+          <li>Profiling.</li>
+          <li>Efficient algorithms.</li>
+          <li>Memory optimisation.</li>
+          <li>Caching.</li>
+          <li>functools.lru_cache.</li>
+          <li>Performance benchmarking.</li>
+        </ul>
+        <h4>Practice in the tool:</h4>
+        <p>profile one slow function, find its bottleneck, cache the expensive call, and</p>
+        <p>show the time before and after</p>
+        <h4>SECTION 11: CYBERSECURITY AND DEPLOYMENT</h4>
+        <h4>Module 45: Python Security Fundamentals</h4>
+<ul class="syllabus-list">
+          <li>Introduction to application security.</li>
+          <li>Secure coding practices.</li>
+          <li>Input validation.</li>
+          <li>Authentication.</li>
+          <li>Authorisation.</li>
+          <li>Password hashing.</li>
+          <li>Secure database access.</li>
+          <li>Secrets management.</li>
+          <li>Dependency security.</li>
+          <li>Common vulnerabilities.</li>
+          <li>Safe error handling.</li>
+          <li>Security testing.</li>
+        </ul>
+        <h4>Practice in the tool:</h4>
+        <p>validate input, hash a password with a salt, move a secret out of the code</p>
+        <p>into an environment variable, and check one dependency for a known flaw</p>
+        <h4>This week’s assessed work: P4, The automation and analytics report.</h4>
+        <p>The brief, the</p>
+        <p>deliverable and the marking criteria are set out in full under The six projects.</p>
+        <h3>Week 16</h3>
+        <h4>Module 46: Cloud and Deployment</h4>
+<ul class="syllabus-list">
+          <li>Introduction to cloud computing.</li>
+          <li>Application deployment.</li>
+          <li>Environment variables.</li>
+          <li>Configuration management.</li>
+          <li>Hosting Python applications.</li>
+          <li>Introduction to Docker.</li>
+          <li>Container basics.</li>
+          <li>Cloud databases.</li>
+          <li>Application monitoring.</li>
+          <li>Deployment troubleshooting.</li>
+        </ul>
+        <h4>Practice in the tool:</h4>
+        <p>run one application in a container, set its configuration through</p>
+        <p>environment variables, and read its log</p>
+        <h4>Module 47: Python with Cloud Services</h4>
+<ul class="syllabus-list">
+          <li>Introduction to cloud APIs.</li>
+          <li>Cloud storage.</li>
+          <li>File uploads.</li>
+          <li>Cloud databases.</li>
+          <li>Authentication.</li>
+          <li>Working with cloud SDKs.</li>
+          <li>Automated cloud workflows.</li>
+          <li>Cloud application security.</li>
+          <li>Cloud project development.</li>
+        </ul>
+        <h4>Practice in the tool:</h4>
+        <p>upload a file to cloud storage through its SDK, list what is there, and</p>
+        <p>delete it, with the credentials kept outside the code</p>
+        <h4>SECTION 12: ADVANCED APPLICATION DEVELOPMENT</h4>
+        <h4>Module 48: Desktop Application Development</h4>
+<ul class="syllabus-list">
+          <li>Introduction to desktop applications.</li>
+          <li>Tkinter.</li>
+          <li>Creating windows.</li>
+          <li>Labels and buttons.</li>
+          <li>Text input fields.</li>
+          <li>Menus.</li>
+          <li>Event handling.</li>
+          <li>Database integration.</li>
+          <li>Building desktop applications.</li>
+          <li>Accessibility testing.</li>
+        </ul>
+        <h4>Practice in the tool:</h4>
+        <p>build a window with three buttons, a text field and a menu, and drive it</p>
+        <p>entirely from the keyboard</p>
+        <h4>This week’s assessed work: The week’s practical work.</h4>
+        <p>Run one application in a container,</p>
+        <p>set its configuration through environment variables, and read its log. Upload a file to cloud storage through its SDK, list what is there, and delete it, with the credentials kept outside the code. Build a window with three buttons, a text field and a menu, and drive it entirely from the keyboard. Deliverable: The finished work and a one-line note on what it taught you. Marked on: It is complete; it works with a screen reader; the note is honest.</p>
+        <h3>Week 17</h3>
+        <h4>Module 49: Accessible Application Development</h4>
+<ul class="syllabus-list">
+          <li>Accessibility principles.</li>
+          <li>Keyboard navigation.</li>
+          <li>Screen-reader compatibility.</li>
+          <li>Semantic labels.</li>
+          <li>Accessible forms.</li>
+          <li>Accessible notifications.</li>
+          <li>Focus management.</li>
+          <li>High-contrast support.</li>
+          <li>Clear error announcements.</li>
+          <li>Accessibility testing.</li>
+          <li>WCAG introduction.</li>
+          <li>Building inclusive applications.</li>
+        </ul>
+        <h4>Practice in the tool:</h4>
+        <p>test one of your programs against five of the accessibility principles, and</p>
+        <p>fix what fails</p>
+        <h4>Module 50: Python for Financial Technology</h4>
+<ul class="syllabus-list">
+          <li>Introduction to financial technology.</li>
+          <li>Financial data processing.</li>
+          <li>Stock market data analysis.</li>
+          <li>Financial calculations.</li>
+          <li>Portfolio analysis.</li>
+          <li>Risk and return calculations.</li>
+          <li>Mutual fund data analysis.</li>
+          <li>Investment reporting.</li>
+          <li>Financial automation.</li>
+          <li>Financial application development.</li>
+        </ul>
+        <h4>Practice in the tool:</h4>
+        <p>load a price series, compute its returns, and print a portfolio summary with</p>
+        <p>its risk and return figures</p>
+        <h4>SECTION 13: ADVANCED PROJECTS</h4>
+        <h4>Module 51: Advanced Data Analytics Projects</h4>
+<ul class="syllabus-list">
+          <li>Sales analysis dashboard backend.</li>
+          <li>Employee analytics system.</li>
+          <li>Customer segmentation.</li>
+          <li>Business performance analysis.</li>
+          <li>Financial data analysis.</li>
+          <li>Automated reporting system.</li>
+        </ul>
+        <h4>Practice in the tool:</h4>
+        <p>build the sales analysis dashboard backend, with its data loading, its</p>
+        <p>calculations and its report output</p>
+        <h4>This week’s assessed work: The week’s practical work.</h4>
+        <p>Test one of your programs against</p>
+        <p>five of the accessibility principles, and fix what fails. Load a price series, compute its returns, and print a portfolio summary with its risk and return figures. Build the sales analysis dashboard backend, with its data loading, its calculations and its report output. Deliverable: The finished work and a one-line note on what it taught you. Marked on: It is complete; it works with a screen reader; the note is honest.</p>
+        <h3>Week 18</h3>
+        <h4>Module 52: Advanced Automation Projects</h4>
+<ul class="syllabus-list">
+          <li>Automated Excel reporting.</li>
+          <li>Email management application.</li>
+          <li>File management automation.</li>
+          <li>Web data collection system.</li>
+          <li>Scheduled reporting application.</li>
+          <li>Business process automation.</li>
+        </ul>
+        <h4>Practice in the tool:</h4>
+        <p>build the automated Excel report: read the data, produce the workbook,</p>
+        <p>and log the run</p>
+        <h4>Module 53: AI Projects</h4>
+<ul class="syllabus-list">
+          <li>AI-powered chatbot.</li>
+          <li>Text summarisation application.</li>
+          <li>Sentiment analysis system.</li>
+          <li>Document question-answering application.</li>
+          <li>AI-assisted learning application.</li>
+          <li>Accessible information assistant.</li>
+        </ul>
+        <h4>Practice in the tool:</h4>
+        <p>build the document question-answering application, or the text</p>
+        <p>summarisation application, end to end</p>
+        <h4>Module 54: Software Development Projects</h4>
+<ul class="syllabus-list">
+          <li>Student management application.</li>
+          <li>Employee management application.</li>
+          <li>Inventory management system.</li>
+          <li>Customer relationship management application.</li>
+          <li>REST API application.</li>
+          <li>Full-stack Django project.</li>
+        </ul>
+        <h4>Practice in the tool:</h4>
+        <p>build the inventory management system with its database, its REST API</p>
+        <p>and its interface</p>
+        <h4>Module 55: Accessibility Projects</h4>
+<ul class="syllabus-list">
+          <li>Screen-reader-friendly Python learning tool.</li>
+          <li>Accessible financial calculator.</li>
+          <li>Accessible investment tracker.</li>
+          <li>Accessible document reader.</li>
+          <li>Keyboard-accessible quiz application.</li>
+          <li>Accessible data analysis application.</li>
+          <li>Voice-assisted information system.</li>
+          <li>Accessible personal productivity assistant.</li>
+        </ul>
+        <h4>Practice in the tool:</h4>
+        <p>build the screen-reader-friendly Python learning tool, and test it with NVDA</p>
+        <p>or JAWS on every screen</p>
+        <h4>This week’s assessed work: P5, The learning application.</h4>
+        <p>The brief, the deliverable and the</p>
+        <p>marking criteria are set out in full under The six projects.</p>
+        <h3>Week 19</h3>
+        <h4>SECTION 14: PROFESSIONAL DEVELOPMENT</h4>
+        <h4>Module 56: Advanced Python Interview Preparation</h4>
+<ul class="syllabus-list">
+          <li>Advanced Python interview questions.</li>
+          <li>Data structures questions.</li>
+          <li>Functions and decorators.</li>
+          <li>OOP questions.</li>
+          <li>Memory management.</li>
+          <li>Iterators and generators.</li>
+          <li>Exception handling.</li>
+          <li>Database questions.</li>
+          <li>API development questions.</li>
+          <li>Machine learning questions.</li>
+          <li>Coding challenges.</li>
+          <li>Practical interview simulations.</li>
+        </ul>
+        <h4>Practice in the tool:</h4>
+        <p>answer ten advanced interview questions aloud and code the four that ask</p>
+        <p>for code</p>
+        <h4>Module 57: Professional Portfolio Development</h4>
+<ul class="syllabus-list">
+          <li>Building a GitHub portfolio.</li>
+          <li>Selecting advanced projects.</li>
+          <li>Project documentation.</li>
+          <li>Writing technical READMEs.</li>
+          <li>Publishing projects.</li>
+          <li>Demonstrating applications.</li>
+          <li>Preparing a technical CV.</li>
+          <li>Creating a project portfolio.</li>
+          <li>Freelancing preparation.</li>
+          <li>Remote job preparation.</li>
+        </ul>
+        <h4>Practice in the tool:</h4>
+        <p>publish two projects with a README each, and write the technical CV that</p>
+        <p>names them</p>
+        <h4>Module 58: Capstone Project</h4>
+        <h4>Choose one major project:</h4>
+<ul class="syllabus-list">
+          <li>Accessible AI-powered learning platform.</li>
+          <li>Financial portfolio analysis application.</li>
+          <li>Business intelligence reporting system.</li>
+          <li>Advanced employee analytics application.</li>
+          <li>Accessible Python desktop application.</li>
+          <li>AI-powered document assistant.</li>
+          <li>Full-stack business management system.</li>
+          <li>Accessible investment research application.</li>
+        </ul>
+        <h4>Students must:</h4>
+<ul class="syllabus-list">
+          <li>Identify a real-world problem.</li>
+          <li>Design the software architecture.</li>
+          <li>Choose appropriate Python libraries.</li>
+          <li>Develop the application.</li>
+          <li>Connect a database or API.</li>
+          <li>Implement error handling.</li>
+          <li>Test the application.</li>
+          <li>Conduct accessibility testing.</li>
+          <li>Write documentation.</li>
+          <li>Present the final application.</li>
+        </ul>
+        <h4>Practice in the tool:</h4>
+        <p>choose one of the eight capstone projects and complete it to the ten steps</p>
+        <h4>SECTION 15: ACCESSIBILITY TRAINING FOR ADVANCED PYTHON</h4>
+        <h4>Module 59: Advanced Python with NVDA and JAWS</h4>
+<ul class="syllabus-list">
+          <li>Advanced code navigation.</li>
+          <li>Reading complex code.</li>
+          <li>Understanding nested indentation.</li>
+          <li>Navigating debugging tools.</li>
+          <li>Reading terminal output.</li>
+          <li>Working with VS Code.</li>
+          <li>Accessible Git workflows.</li>
+          <li>Managing Python packages.</li>
+          <li>Testing applications with screen readers.</li>
+          <li>Independent software development.</li>
+        </ul>
+        <h4>Practice in the tool:</h4>
+        <p>navigate a two-hundred-line program with the screen reader, jump</p>
+        <p>between functions, and read one traceback aloud</p>
+        <h4>This week’s assessed work: The week’s practical work.</h4>
+        <p>Answer ten advanced interview</p>
+        <p>questions aloud and code the four that ask for code. Publish two projects with a README each, and write the technical CV that names them. Choose one of the eight capstone projects and complete it to the ten steps. Navigate a two-hundred-line program with the screen reader, jump between functions, and read one traceback aloud. Deliverable: The finished work and a one-line note on what it taught you. Marked on: It is complete; it works with a screen reader; the note is honest.</p>
+        <h3>Week 20</h3>
+        <h4>Module 60: Python for Low Vision Programmers</h4>
+<ul class="syllabus-list">
+          <li>Advanced magnification settings.</li>
+          <li>High-contrast editor configuration.</li>
+          <li>Customised syntax highlighting.</li>
+          <li>Large font programming.</li>
+          <li>Cursor tracking.</li>
+          <li>Accessible debugging.</li>
+          <li>Reducing visual complexity.</li>
+          <li>Managing multiple windows.</li>
+          <li>Accessible charts and reports.</li>
+          <li>Productivity techniques.</li>
+        </ul>
+        <h4>Practice in the tool:</h4>
+        <p>set magnification, contrast and syntax highlighting for your own sight, and</p>
+        <p>complete one debugging session that way</p>
+        <h4>Module 61: Python for People with Other Disabilities</h4>
+<ul class="syllabus-list">
+          <li>Keyboard-only development.</li>
+          <li>Alternative input devices.</li>
+          <li>Speech recognition.</li>
+          <li>Voice-controlled workflows.</li>
+          <li>Reducing repetitive tasks.</li>
+          <li>Flexible programming workflows.</li>
+          <li>Accessible documentation.</li>
+          <li>Assistive technology integration.</li>
+          <li>Inclusive software testing.</li>
+          <li>Independent project development.</li>
+        </ul>
+        <h4>Practice in the tool:</h4>
+        <p>complete one program using keyboard-only input and the alternative input</p>
+        <p>method you will actually use</p>
+        <h4>Module 62: Final Assessment and Certification Preparation</h4>
+<ul class="syllabus-list">
+          <li>Advanced Python theory.</li>
+          <li>Advanced programming exercises.</li>
+          <li>Object-oriented programming assessment.</li>
+          <li>Data structures assessment.</li>
+          <li>Database practical.</li>
+          <li>API development practical.</li>
+          <li>Automation practical.</li>
+          <li>Data analytics practical.</li>
+          <li>Accessibility testing.</li>
+          <li>Final capstone presentation.</li>
+        </ul>
+        <h4>Practice in the tool:</h4>
+        <p>revise one module from each of the five earlier parts of the course and sit</p>
+        <p>the final assessment</p>
+        <h4>Module 63: Integration: the final application presented</h4>
+        <h4>Practice in the tool:</h4>
+        <p>present the capstone end to end, with the examiner hearing the screen</p>
+        <p>reader output and reading the code alongside you</p>
+        <h4>This week’s assessed work: P6, The capstone project.</h4>
+        <p>The brief, the deliverable and the</p>
+        <p>marking criteria are set out in full under The six projects.</p>
+        <h2>The six projects</h2>
+        <p>The six projects are a ladder. Each one removes a support and adds a demand, and the six together become the portfolio an employer sees.</p>
+        <h3>P1: The package and the environment</h3>
+        <p>Set in week 2. Due at the end of week 6. A small reusable package for one job of your own choosing: two modules, an</p>
+        <h4>init</h4>
+        <p>.py, a virtual</p>
+        <p>environment built for it, a requirements.txt that rebuilds that environment from nothing, type hints on every public function, and a README that says what each module does and how to install the package.</p>
+<ul class="syllabus-list">
+          <li>Deliverable: The package folder, the requirements.txt and the README.</li>
+          <li>Marked on: The environment rebuilds from the file; every public function is typed; the package imports three ways; the README reads correctly aloud.</li>
+          <li>Time: 10 hours.</li>
+        </ul>
+        <h3>P2: The database application</h3>
+        <p>Set in week 6. Due at the end of week 9. A SQLite application for one small dataset: three related tables with primary and foreign keys, the four CRUD operations, a join and an aggregate query, an index on the column you search most, input validation before anything is written, and a transaction that rolls back when a step fails.</p>
+<ul class="syllabus-list">
+          <li>Deliverable: The program, the database file, and a run showing each query and its result.</li>
+          <li>Marked on: The keys are right; the join returns the right rows; a bad input is rejected before it is written; the rollback is shown.</li>
+          <li>Time: 12 hours.</li>
+        </ul>
+        <h3>P3: The API</h3>
+        <p>Set in week 8. Due at the end of week 12. A REST API for one resource, built in Flask or FastAPI: four endpoints answering GET, POST, PUT and DELETE with the right status codes, JSON in and JSON out, validation with a clear error message, one form of authentication, and documentation of each endpoint.</p>
+<ul class="syllabus-list">
+          <li>Deliverable: The application, the endpoint list with one example request and response each, and a note on how authentication works.</li>
+          <li>Marked on: Every endpoint answers correctly; the status codes are right; a bad request gets a clear error; the documentation matches the code.</li>
+          <li>Time: 14 hours.</li>
+        </ul>
+        <h3>P4: The automation and analytics report</h3>
+        <p>Set in week 11. Due at the end of week 15. One script that does the whole job: read a data file, clean it with Pandas, calculate the figures that matter, draw two charts, and produce a report in which every chart carries a text description that stands on its own when read aloud. It must run unattended and log what it did.</p>
+<ul class="syllabus-list">
+          <li>Deliverable: The script, the report it produces, and the log of one full run.</li>
+          <li>Marked on: It runs end to end without help; the figures are right; every chart has a text description; the log records the run.</li>
+          <li>Time: 14 hours.</li>
+        </ul>
+        <h3>P5: The learning application</h3>
+        <p>Set in week 14. Due at the end of week 18. A working application that uses a model: a document question-answering tool, a text summariser or a sentiment classifier, built on one of the libraries in the course. It takes input, calls the model, returns a structured answer, handles a failed call without crashing, and is driven entirely from the keyboard.</p>
+<ul class="syllabus-list">
+          <li>Deliverable: The application, the sample inputs and outputs, and a note on what the model does and what it does not.</li>
+          <li>Marked on: It works end to end; a failed call is handled; the output reads correctly aloud; the note is honest about the limits.</li>
+          <li>Time: 16 hours.</li>
+        </ul>
+        <h3>P6: The capstone project</h3>
+        <p>Set in week 17. Due at the end of week 20. The capstone, chosen from the eight options: an accessible AI-powered learning platform, a financial portfolio analysis application, a business intelligence reporting system, an advanced employee analytics application, an accessible Python desktop application, an AI-powered document assistant, a full-stack business management system, or an accessible investment research application. All ten steps must be shown: identify a real-world problem, design the software architecture, choose the appropriate libraries, develop the application, connect a database or an API, implement error handling, test the application, conduct accessibility testing, write the documentation and present the finished application.</p>
+<ul class="syllabus-list">
+          <li>Deliverable: The code, the architecture note, the test and accessibility records, the documentation and the presentation.</li>
+          <li>Marked on: It works end to end; all ten steps are evidenced; it is usable keyboard-only with a screen reader; the documentation is accurate.</li>
+          <li>Time: 20 hours.</li>
+        </ul>
+        <h2>Assessment and certificate</h2>
+        <p>Weights:</p>
+<ul class="syllabus-list">
+          <li>Coursework, meaning the weekly practical work and the projects: 40 percent.</li>
+          <li>Final practical, a task done live or recorded with a time limit: 30 percent.</li>
+          <li>Spoken walkthrough and questions on one project: 20 percent.</li>
+          <li>Attendance and participation: 10 percent.</li>
+          <li>Total: 100 percent.</li>
+        </ul>
+        <p>The pass rule:</p>
+<ul class="syllabus-list">
+          <li>40 percent or more overall, and</li>
+          <li>at least 40 percent on the final practical, and</li>
+          <li>all six projects submitted and the capstone presented.</li>
+        </ul>
+        <p>Grades: Pass 40 to 54. Merit 55 to 69. Distinction 70 and above. The score is printed on the certificate, not only the grade. Feedback is spoken and comes within three days of each piece of work. The final practical is a timed task on an unseen problem: build, test and debug a small application in two hours, with the examiner hearing the screen reader read the code, the test output and the traceback. The certificate states the course name and level, the length and total hours, the date of completion, the overall score and grade, the assessment method in one line, the six project titles, a certificate ID, and the address accessibleknowledgehub@gmail.com for an employer to verify it.</p>
+        <h2>Accessibility</h2>
+<ul class="syllabus-list">
+          <li>The screen reader is on from the first minute of the first class. No lesson begins with “look at the screen”.</li>
+          <li>NVDA is the default; the JAWS route is given wherever the keys or the announcements differ.</li>
+          <li>Every task is keyboard only, taught as keys named aloud in order.</li>
+          <li>The student is taught to hear the context: the line and the column, the indentation level, the traceback line the error names, the terminal output, and the test name that failed</li>
+          <li>Every handout is a tagged PDF or a Word file with real headings. Every chart, image or diagram that carries meaning has alt text, and the course teaches the student to write it.</li>
+          <li>Versions are pinned: Windows 11, Python 3.12 or later, Visual Studio Code with the Python extension, Git 2.40 or later, SQLite, MySQL 8, NVDA 2024 or later, JAWS 2024 or later, and Windows Magnifier.</li>
+          <li>Extra time of 25 percent is given in every assessment by default, and more on request.</li>
+          <li>The final practical is done in the tool itself, with the examiner hearing the screen reader output. No task needs a mouse, colour, drag and drop, or an image-only question.</li>
+          <li>Class recordings and a written summary of each class are provided.</li>
+        </ul>
+        <p>Accessible Study Hub exists to teach this subject to visually impaired people, low vision people and people with disabilities. Every class in this course is built so that a visually impaired or low vision student can follow it from the first minute without asking for an exception: the screen reader is on, the keyboard does the work, and the material is written to be heard.</p>
+        <h2>What comes next</h2>
+        <p>Python Complete covers the whole language in one programme, from the first program to the advanced ground in this course. A student who wants data analysis next should take Power BI Complete or SQL Complete, and a student who wants the foundations firmed up first should take Python Basic.</p>
+        <h2>Disclaimer</h2>
+        <p>This course is for education. It is not advice, and nothing in it is a recommendation to act in any particular way. Every decision a student takes with what they learn here is their own.</p>
+        <h2>Recommended teaching approach</h2>
+        <p>Learning format:</p>
+<ul class="syllabus-list">
+          <li>Theory classes.</li>
+          <li>Live programming demonstrations.</li>
+          <li>Keyboard-based coding.</li>
+          <li>Screen-reader demonstrations.</li>
+          <li>Practical assignments.</li>
+          <li>Real-world business projects.</li>
+          <li>Weekly assessments.</li>
+          <li>Individual project mentoring.</li>
+          <li>Final capstone presentation.</li>
+        </ul>
+        <p>Accessibility requirements:</p>
+<ul class="syllabus-list">
+          <li>Every code example is provided in selectable text.</li>
+          <li>No coding instruction is given as an image only.</li>
+          <li>Punctuation and special characters are explained.</li>
+          <li>Keyboard shortcuts are provided for each practical activity.</li>
+          <li>NVDA and JAWS compatibility is demonstrated.</li>
+          <li>High-contrast and magnified interfaces are supported.</li>
+          <li>Alternative assessments are available.</li>
+          <li>Project documentation is screen-reader accessible.</li>
+          <li>Every application is tested with assistive technology.</li>
+        </ul>
+        <p>Final objective: To enable visually impaired people, blind learners, people with low vision, and persons with disabilities to develop professional-level Python programming knowledge and progress towards software development, data analytics, AI, automation, financial technology and other technology careers.</p>
+        <h2>Contact and credits</h2>
+        <p>Accessible Study Hub, Hyderabad, India Email: accessibleknowledgehub@gmail.com Prepared by Vishal Jain.</p>
+      </div>
+      <p><a href="courses.html">Back to all courses</a></p>  </div>
+</main>
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div>
+        <p class="footer-title">Accessible Study Hub</p>
+        <p><span data-hi="बाड़मेर, राजस्थान, भारत। ईमेल ">Barmer, Rajasthan, India. Email </span><a href="mailto:accessiblestudyhub@gmail.com">accessiblestudyhub@<wbr>gmail.com</a></p>
+      </div>
+      <div>
+        <h2 class="footer-heading" data-hi="नीति और सुगम्यता">Policies and accessibility</h2>
+        <ul role="list" class="footer-links">
+          <li><a href="accessibilitystatement.html" data-hi="एक्सेसिबिलिटी विवरण">Accessibility Statement</a></li>
+          <li><a href="privacypolicy.html" data-hi="गोपनीयता नीति">Privacy Policy</a></li>
+          <li><a href="termsandconditions.html" data-hi="नियम और शर्तें">Terms and Conditions</a></li>
+        </ul>
+        <p data-hi="यह साइट WCAG 2.2 स्तर AA को पूरा करने का लक्ष्य रखती है।">This site aims to meet WCAG 2.2 Level AA.</p>
+      </div>
+    </div>
+  </div>
+</footer>
+<script src="site.js"></script>
+<script type="module" src="site-auth.js"></script>
+
+</body>
+</html>

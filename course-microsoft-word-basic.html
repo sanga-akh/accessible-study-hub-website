@@ -1,0 +1,634 @@
+<!DOCTYPE html>
+<html lang="en-IN" data-lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Microsoft Word Basic: course syllabus - Accessible Study Hub</title>
+<meta name="description" content="Course syllabus for Microsoft Word Basic: modules, weeks, projects and fees.">
+<link rel="stylesheet" href="styles.css">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+</head>
+<body>
+<a class="skip-link" href="#main">Skip to main content</a>
+<header class="site-header">
+  <div class="wrap">
+    <div class="header-top">
+    <p class="site-name"><a href="index.html">Accessible Study Hub</a></p>
+    <div class="account-bar">
+      <p id="account-bar-status" class="account-status-text" data-hi="साइन इन नहीं हैं।">Not signed in.</p>
+      <ul role="list" class="account-links">
+        <li><button type="button" id="account-bar-signin" class="link-button" aria-expanded="false" aria-controls="account-app" data-hi="साइन इन करें">Sign in</button></li>
+        <li><button type="button" id="account-bar-create" class="link-button" data-hi="नया खाता बनाएँ">Create an account</button></li>
+      </ul>
+      <p id="account-bar-note" class="account-note" role="status" hidden></p>
+      <noscript><p class="account-note">Signing in needs JavaScript, which is switched off in this browser. Everything else on this site works without it: the courses, the pages, and the forms, which open your email app.</p></noscript>
+    </div>
+
+    </div>
+    <nav aria-label="Main" data-aria-hi="मुख्य मेन्यू">
+      <button type="button" id="menu-toggle" class="menu-toggle" aria-expanded="true" aria-controls="main-menu" data-hi="मेन्यू">Menu</button>
+      <div id="main-menu" class="menu-panel">
+          <ul class="nav-list" role="list">
+        <li><a href="index.html" data-hi="होम">Home</a></li>
+        <li><a href="aboutus.html" data-hi="हमारे बारे में">About us</a></li>
+        <li><a href="courses.html" aria-current="page" data-hi="कोर्स">Courses</a></li>
+        <li><a href="registrations.html" data-hi="रजिस्ट्रेशन">Registrations</a></li>
+        <li><a href="downloadtheapp.html" data-hi="ऐप डाउनलोड करें">Download the app</a></li>
+        <li><a href="blog.html" data-hi="ब्लॉग">Blog</a></li>
+        <li><a href="contactus.html" data-hi="संपर्क करें">Contact us</a></li>
+          </ul>
+          <ul class="nav-list nav-legal" role="list">
+        <li><a href="accessibilitystatement.html" data-hi="एक्सेसिबिलिटी विवरण">Accessibility Statement</a></li>
+        <li><a href="privacypolicy.html" data-hi="गोपनीयता नीति">Privacy Policy</a></li>
+        <li><a href="termsandconditions.html" data-hi="नियम और शर्तें">Terms and Conditions</a></li>
+          </ul>
+      </div>
+    </nav>
+    <section id="account-app" class="account-panel" aria-labelledby="account-panel-title" hidden>
+      <h2 id="account-panel-title" data-hi="आपका खाता">Your account</h2>
+      <p id="account-status" role="status"></p>
+
+      <div id="account-signed-in" hidden>
+        <p><span data-hi="आप साइन इन हैं: ">You are signed in as </span><strong id="account-email"></strong><span data-hi="।">.</span></p>
+        <p data-hi="इस वेबसाइट के फ़ॉर्म आपका खाता साथ ले जाते हैं, इसलिए आपको एक ही जानकारी दो बार नहीं देनी पड़ती।">Forms on this website will carry your account with them, so you do not have to give the same details twice.</p>
+
+        <h3 data-hi="आपकी प्रोफ़ाइल">Your profile</h3>
+        <dl id="account-profile" class="account-facts"></dl>
+        <p id="account-profile-empty" role="status" hidden data-hi="इस खाते के साथ अभी कोई प्रोफ़ाइल जानकारी नहीं मिली।">We could not find any profile details saved against this account yet.</p>
+
+        <h3 data-hi="आपके कोर्स">Your courses</h3>
+        <p id="account-courses" role="status" data-hi="आपके खाते के कोर्स देखे जा रहे हैं।">Checking the courses on your account.</p>
+
+        <h3 data-hi="आपके रजिस्ट्रेशन">Your registrations</h3>
+        <p id="account-registrations" role="status" data-hi="आपके खाते के रजिस्ट्रेशन देखे जा रहे हैं।">Checking the registrations on your account.</p>
+
+        <h3 data-hi="आपके सबमिशन">Your submissions</h3>
+        <p id="account-submissions" role="status" data-hi="आपके खाते के सबमिशन देखे जा रहे हैं।">Checking the submissions on your account.</p>
+
+        <p><button type="button" id="account-signout" class="secondary" data-hi="साइन आउट करें">Sign out</button></p>
+      </div>
+
+      <div id="account-signed-out">
+        <h3 data-hi="Google से साइन इन करें">Sign in with Google</h3>
+        <p data-hi="अगर आप Accessible Study Hub ऐप में Google इस्तेमाल करते हैं, तो यहाँ उसी Google खाते से साइन इन करें। यह वही खाता है, नया नहीं।">If you already use Google with the Accessible Study Hub app, sign in here with that same Google account. It is the same account, not a new one.</p>
+        <p><button type="button" id="google-signin" class="secondary" aria-describedby="google-note" data-hi="Google से साइन इन करें">Sign in with Google</button></p>
+        <p id="google-note" role="status"></p>
+
+        <h3 data-hi="अपने ईमेल पते से साइन इन करें">Sign in with your email address</h3>
+        <p data-hi="ऐप में जो खाता आपके पास पहले से है वही इस्तेमाल करें: वही ईमेल पता और पासवर्ड यहाँ भी चलता है।">Use the account you already have in the Android app: the same email address and password work here.</p>
+        <form id="signin-form" class="account-form" novalidate>
+          <p class="error-summary" id="signin-error" role="alert" tabindex="-1" hidden></p>
+          <div class="form-field">
+            <label for="signin-email" data-hi="ईमेल पता">Email address</label>
+            <input type="email" id="signin-email" name="email" autocomplete="email" spellcheck="false" maxlength="254" required>
+          </div>
+          <div class="form-field">
+            <label for="signin-password" data-hi="पासवर्ड">Password</label>
+            <input type="password" id="signin-password" name="password" autocomplete="current-password" required>
+          </div>
+          <p><button type="submit" data-hi="साइन इन करें">Sign in</button></p>
+          <p><button type="button" class="secondary" id="reset-password" data-hi="पासवर्ड भूल गए?">Forgot your password?</button></p>
+          <p id="signin-note" role="status"></p>
+        </form>
+
+        <h3 data-hi="नया खाता बनाएँ">Create an account</h3>
+        <p data-hi="नए हैं? एक खाता बनाएँ और उसे वेबसाइट और ऐप दोनों में इस्तेमाल करें।">New here? Create one account and use it on the website and in the app.</p>
+        <form id="create-form" class="account-form" novalidate>
+          <p class="error-summary" id="create-error" role="alert" tabindex="-1" hidden></p>
+          <div class="form-field">
+            <label for="create-name" data-hi="आपका नाम">Your name</label>
+            <input type="text" id="create-name" name="name" autocomplete="name" maxlength="100" required>
+          </div>
+          <div class="form-field">
+            <label for="create-email" data-hi="ईमेल पता">Email address</label>
+            <input type="email" id="create-email" name="email" autocomplete="email" spellcheck="false" maxlength="254" required>
+          </div>
+          <div class="form-field">
+            <label for="create-password" data-hi="पासवर्ड चुनें">Choose a password</label>
+            <input type="password" id="create-password" name="password" autocomplete="new-password" aria-describedby="create-password-hint" required>
+            <span class="hint" id="create-password-hint" data-hi="कम से कम 6 अक्षर। यही पासवर्ड Android ऐप में भी चलेगा।">At least 6 characters. You will use the same password in the Android app.</span>
+          </div>
+          <p><button type="submit" data-hi="मेरा खाता बनाएँ">Create my account</button></p>
+          <p id="create-note" role="status"></p>
+        </form>
+      </div>
+    </section>
+  </div>
+</header>
+
+<main id="main" tabindex="-1">
+  <div class="wrap">
+      <div class="page-header">
+        <h1>Microsoft Word Basic</h1>
+        <p class="lead">Microsoft Word from the first keystroke to a letter, a resume, a report and an accessible document, all from the keyboard.</p>
+      </div>
+      <div class="syllabus">
+        <h2>About this course</h2>
+        <p>This course covers Microsoft Word Basic, for students, beginners, job seekers, teachers, professionals and people with disabilities. It runs in the seventeen modules in this order: what Word is, the interface, the keyboard and the shortcut list, typing and editing, font and paragraph formatting, page layout, tables, pictures, headers and page numbers, proofing, simple documents, saving and printing, accessibility and assistive technology. The twelve practical assignments, the five major projects and the final examination close the course. Every module carries a practice line taken from the practical exercise, and the whole thing is taught from the keyboard with a screen reader.</p>
+        <h2>Course at a glance</h2>
+<ul class="syllabus-list">
+          <li>Course: Microsoft Word Basic</li>
+          <li>Group: Microsoft Office</li>
+          <li>Level: Basic</li>
+          <li>Length: 1.5 months, 6 weeks</li>
+          <li>Total hours: about 105 hours of student work, of which 30 are live class hours</li>
+          <li>Classes: five one-hour classes a week, Monday to Friday, so 5 live hours a week</li>
+          <li>Weekend: Saturday and Sunday are for the week’s assignment. There are no classes at the weekend.</li>
+          <li>Class length: one hour</li>
+          <li>Modules: 18, three modules a week</li>
+          <li>Format: taught screen-reader first and keyboard only, and taken live, recorded, or one to one</li>
+          <li>Screen readers: NVDA 2024 or later on Windows 11, with the JAWS 2024 route given wherever the keys differ</li>
+          <li>Class size: 12 to 15 students</li>
+          <li>Teacher ratio: one teacher to 12 students, plus a teaching assistant above 12</li>
+          <li>Coursework: one piece of assessed work every week and five projects</li>
+          <li>Fee: Rs 1,500 live</li>
+          <li>Recorded: Rs 1,000</li>
+          <li>Self coaching, one to one: Rs 2,000</li>
+          <li>Status: Coming Soon</li>
+        </ul>
+        <h2>Three ways to take this course</h2>
+<ul class="syllabus-list">
+          <li>Recorded. The classes are watched at any time, to suit the student’s own schedule.</li>
+          <li>Live stream with other members. The class runs live with a group, and the timing is decided by what suits the majority of that group.</li>
+          <li>Self coaching, one to one. The student works at a time they choose, to their own schedule, with the teacher to themselves.</li>
+        </ul>
+        <p>The three fees are in Course at a glance.</p>
+        <h2>How this course is taught</h2>
+        <p>The course is keyboard-first and practical throughout. Every command is taught as keys named aloud in order, demonstrated with the screen reader speaking, and then repeated by the student. Word is used with NVDA by default, and the JAWS route is given wherever the keys or the announcements differ.</p>
+        <h2>The time this course takes</h2>
+        <p>The course is also described as thirty to forty hours.</p>
+        <h2>What you will be able to do</h2>
+<ul class="syllabus-list">
+          <li>Understand the Word interface and find any command on it.</li>
+          <li>Create, edit and format documents.</li>
+          <li>Use keyboard shortcuts rather than a mouse.</li>
+          <li>Prepare letters, resumes and reports.</li>
+          <li>Insert and format tables and pictures.</li>
+          <li>Manage page layouts and document settings.</li>
+          <li>Save, print and share documents in the right format.</li>
+          <li>Create documents a screen reader can navigate.</li>
+          <li>Use Word for education and workplace tasks.</li>
+        </ul>
+        <h2>Prerequisites</h2>
+<ul class="syllabus-list">
+          <li>You can start Windows, sign in and manage files and folders, or you have passed Basic Computer.</li>
+          <li>You can type on a keyboard, or you are willing to practise.</li>
+          <li>You can start NVDA or JAWS and read a window and a dialogue box with it.</li>
+          <li>You have Microsoft Word on a Windows machine, or you are willing to use the free web version.</li>
+          <li>No previous experience of Word is needed.</li>
+        </ul>
+        <h2>How the course is taught</h2>
+<ul class="syllabus-list">
+          <li>Every class is demonstrated live with the screen reader speaking, and the student follows along on their own machine.</li>
+          <li>Every task is taught from the keyboard, with the keys named aloud in order. Nothing depends on a mouse, on colour, or on seeing the screen.</li>
+          <li>NVDA is the default screen reader. Where JAWS needs a different key or a different setting, both routes are given.</li>
+          <li>Every module carries a practice task in the tool. The modules in a week give that week’s practice, and the week’s single piece of assessed work is set out separately below them.</li>
+          <li>Every week carries one piece of assessed work. It is marked within three days with spoken feedback that names one thing to keep and one thing to change.</li>
+          <li>A failed project may be resubmitted once, within a week, and the resubmission is marked rather than the first attempt.</li>
+          <li>The student receives every handout as a tagged PDF or a Word file with real headings, so it can be navigated by heading with a screen reader.</li>
+        </ul>
+        <h2>Course outline</h2>
+        <p>The course runs for 6 weeks, three modules a week, and 30 one-hour classes. Classes run Monday to Friday, and Saturday and Sunday are for the week’s assignment. Module 1 is the introduction and starts from zero; the last module is integration, where no new technique is taught and the hardest task is done end to end.</p>
+        <h3>Week 1</h3>
+        <h4>Module 1: Introduction to Microsoft Word</h4>
+<ul class="syllabus-list">
+          <li>what Word is</li>
+          <li>an introduction to word processing</li>
+          <li>the history and uses</li>
+          <li>applications in education, business and offices</li>
+          <li>the Word versions</li>
+          <li>how to open Word</li>
+          <li>how to close Word</li>
+          <li>the home screen</li>
+          <li>the interface</li>
+          <li>creating a blank document</li>
+          <li>opening an existing document</li>
+          <li>saving and closing</li>
+        </ul>
+        <h4>Practice in the tool:</h4>
+        <p>open Word, create a new document, type your name and save it</p>
+        <h4>Module 2: Understanding the Microsoft Word interface</h4>
+<ul class="syllabus-list">
+          <li>the title bar</li>
+          <li>the Quick Access Toolbar</li>
+          <li>the ribbon</li>
+          <li>the File tab</li>
+          <li>Home</li>
+          <li>Insert</li>
+          <li>Design</li>
+          <li>Layout</li>
+          <li>References</li>
+          <li>Review</li>
+          <li>View</li>
+          <li>the document workspace</li>
+          <li>the ruler</li>
+          <li>the status bar</li>
+          <li>the zoom controls</li>
+          <li>the groups and commands</li>
+        </ul>
+        <h4>Practice in the tool:</h4>
+        <p>explore every tab and identify the commands you will use most in each,</p>
+        <p>then write them down as your own map of the ribbon</p>
+        <h4>Module 3: Keyboard fundamentals and shortcuts</h4>
+<ul class="syllabus-list">
+          <li>the keyboard</li>
+          <li>the alphabet and number keys</li>
+          <li>the function keys</li>
+          <li>Control, Alt, Shift and the Windows key</li>
+          <li>Enter, Spacebar, Backspace and Delete</li>
+          <li>the arrow keys</li>
+          <li>Home and End</li>
+          <li>Page Up and Page Down</li>
+          <li>selecting text by keyboard</li>
+          <li>navigating Word without a mouse</li>
+          <li>Ctrl N for a new document</li>
+          <li>Ctrl O to open</li>
+          <li>Ctrl S to save</li>
+          <li>Ctrl P to print</li>
+          <li>Ctrl A to select all</li>
+          <li>Ctrl C to copy</li>
+          <li>Ctrl X to cut</li>
+          <li>Ctrl V to paste</li>
+          <li>Ctrl Z to undo</li>
+          <li>Ctrl Y to redo</li>
+          <li>Ctrl B for bold</li>
+          <li>Ctrl I for italic</li>
+          <li>Ctrl U for underline</li>
+          <li>Ctrl F to find</li>
+          <li>Ctrl H to replace</li>
+          <li>Ctrl Home to the beginning</li>
+          <li>Ctrl End to the end</li>
+        </ul>
+        <h4>Practice in the tool:</h4>
+        <p>create and edit a document using only the seventeen shortcuts on this list,</p>
+        <p>and time yourself against the same task done with the ribbon</p>
+        <h4>This week’s assessed work: P1, The personal profile document.</h4>
+        <p>The brief, the deliverable</p>
+        <p>and the marking criteria are set out in full under The five projects.</p>
+        <h3>Week 2</h3>
+        <h4>Module 4: Typing and basic text editing</h4>
+<ul class="syllabus-list">
+          <li>entering text</li>
+          <li>the insertion point</li>
+          <li>moving the cursor</li>
+          <li>selecting words</li>
+          <li>selecting sentences and paragraphs</li>
+          <li>inserting new text</li>
+          <li>deleting text</li>
+          <li>editing content</li>
+          <li>copying and moving text</li>
+          <li>undo and redo</li>
+          <li>find and replace</li>
+          <li>spelling mistakes</li>
+          <li>AutoCorrect</li>
+        </ul>
+        <h4>Practice in the tool:</h4>
+        <p>type a paragraph about yourself, edit it, correct the spelling and replace</p>
+        <p>one word throughout with find and replace</p>
+        <h4>Module 5: Font formatting</h4>
+<ul class="syllabus-list">
+          <li>understanding fonts</li>
+          <li>font types</li>
+          <li>font sizes</li>
+          <li>bold</li>
+          <li>italic</li>
+          <li>underline</li>
+          <li>font colour</li>
+          <li>highlighting</li>
+          <li>uppercase and lowercase</li>
+          <li>superscript</li>
+          <li>subscript</li>
+          <li>clearing formatting</li>
+          <li>font effects</li>
+        </ul>
+        <h4>Practice in the tool:</h4>
+        <p>produce a document that uses three fonts, three sizes, bold, italic, a</p>
+        <p>superscript and a highlight, then clear all the formatting and rebuild it</p>
+        <h4>Module 6: Paragraph formatting</h4>
+<ul class="syllabus-list">
+          <li>understanding paragraphs</li>
+          <li>left, right, centre and justified alignment</li>
+          <li>line spacing</li>
+          <li>paragraph spacing</li>
+          <li>increasing and decreasing indentation</li>
+          <li>first-line indentation</li>
+          <li>hanging indentation</li>
+          <li>bullets</li>
+          <li>numbering</li>
+          <li>multilevel lists</li>
+          <li>borders and shading</li>
+        </ul>
+        <h4>Practice in the tool:</h4>
+        <p>produce a formatted document with a heading, three paragraphs, a</p>
+        <p>bulleted list and a numbered list, using all four alignments</p>
+        <h4>This week’s assessed work: P2, The professional resume.</h4>
+        <p>The brief, the deliverable and the</p>
+        <p>marking criteria are set out in full under The five projects.</p>
+        <h3>Week 3</h3>
+        <h4>Module 7: Page layout and page setup</h4>
+<ul class="syllabus-list">
+          <li>page layout</li>
+          <li>page size</li>
+          <li>portrait</li>
+          <li>landscape</li>
+          <li>margins</li>
+          <li>page borders</li>
+          <li>page colour</li>
+          <li>page breaks</li>
+          <li>section breaks</li>
+          <li>columns</li>
+          <li>layout for printing</li>
+        </ul>
+        <h4>Practice in the tool:</h4>
+        <p>produce a two-page document with one portrait page, one landscape</p>
+        <p>page, different margins and a column section</p>
+        <h4>Module 8: Working with tables</h4>
+<ul class="syllabus-list">
+          <li>what a table is</li>
+          <li>the uses of tables in Word</li>
+          <li>inserting a table</li>
+          <li>selecting rows and columns</li>
+          <li>entering information</li>
+          <li>adding rows and columns</li>
+          <li>deleting rows and columns</li>
+          <li>merging cells</li>
+          <li>splitting cells</li>
+          <li>row height</li>
+          <li>column width</li>
+          <li>table styles</li>
+          <li>borders and shading</li>
+          <li>simple data tables</li>
+        </ul>
+        <h4>Practice in the tool:</h4>
+        <p>build a student information table with name, roll number, course and</p>
+        <p>marks, then add a row, merge two cells and apply a table style</p>
+        <h4>Module 9: Inserting pictures and objects</h4>
+<ul class="syllabus-list">
+          <li>inserting pictures</li>
+          <li>online pictures where available</li>
+          <li>resizing</li>
+          <li>cropping</li>
+          <li>moving pictures</li>
+          <li>text wrapping</li>
+          <li>shapes</li>
+          <li>icons</li>
+          <li>text boxes</li>
+          <li>screenshots</li>
+          <li>alternative text</li>
+        </ul>
+        <h4>Practice in the tool:</h4>
+        <p>produce a one-page introduction with a picture, alt text on the picture, a</p>
+        <p>heading and two formatted paragraphs</p>
+        <h4>This week’s assessed work: P3, The college assignment.</h4>
+        <p>The brief, the deliverable and the</p>
+        <p>marking criteria are set out in full under The five projects.</p>
+        <h3>Week 4</h3>
+        <h4>Module 10: Headers, footers and page numbers</h4>
+<ul class="syllabus-list">
+          <li>understanding headers</li>
+          <li>creating and editing a header</li>
+          <li>footers</li>
+          <li>page numbers</li>
+          <li>page number formats</li>
+          <li>date and time</li>
+          <li>different first page</li>
+          <li>professional layouts</li>
+        </ul>
+        <h4>Practice in the tool:</h4>
+        <p>produce a three-page report with a header, a footer and page numbers,</p>
+        <p>with no header on the first page</p>
+        <h4>Module 11: Proofing and review tools</h4>
+<ul class="syllabus-list">
+          <li>spelling and grammar</li>
+          <li>AutoCorrect</li>
+          <li>word count</li>
+          <li>thesaurus</li>
+          <li>language settings</li>
+          <li>find and replace</li>
+          <li>readability</li>
+          <li>comments</li>
+          <li>an introduction to track changes</li>
+          <li>reviewing content</li>
+        </ul>
+        <h4>Practice in the tool:</h4>
+        <p>review and correct a supplied document containing spelling and grammar</p>
+        <p>mistakes, leave two comments and turn on track changes for one edit</p>
+        <h4>Module 12: Working with lists and simple documents</h4>
+<ul class="syllabus-list">
+          <li>numbered lists</li>
+          <li>bullet lists</li>
+          <li>checklists</li>
+          <li>daily schedules</li>
+          <li>meeting agendas</li>
+          <li>simple notices</li>
+          <li>application letters</li>
+          <li>official letters</li>
+          <li>simple reports</li>
+          <li>professional formatting</li>
+        </ul>
+        <h4>Practice in the tool:</h4>
+        <p>produce an official leave application and a meeting agenda, both to the</p>
+        <p>standard you would send</p>
+        <h4>This week’s assessed work: P4, The business documentation set.</h4>
+        <p>The brief, the deliverable</p>
+        <p>and the marking criteria are set out in full under The five projects.</p>
+        <h3>Week 5</h3>
+        <h4>Module 13: Saving, printing and sharing documents</h4>
+<ul class="syllabus-list">
+          <li>saving</li>
+          <li>Save As</li>
+          <li>DOCX</li>
+          <li>saving as PDF</li>
+          <li>opening existing documents</li>
+          <li>file locations</li>
+          <li>printing</li>
+          <li>print preview</li>
+          <li>selecting pages</li>
+          <li>number of copies</li>
+          <li>sharing</li>
+          <li>file compatibility</li>
+        </ul>
+        <h4>Practice in the tool:</h4>
+        <p>create one document, save it as DOCX and as PDF, preview the print and</p>
+        <p>print only page two</p>
+        <h4>Module 14: Accessibility and assistive technology</h4>
+<ul class="syllabus-list">
+          <li>accessible documents</li>
+          <li>keyboard-only navigation</li>
+          <li>Word with JAWS</li>
+          <li>Word with NVDA</li>
+          <li>reading content with a screen reader</li>
+          <li>selecting and editing without a mouse</li>
+          <li>meaningful headings</li>
+          <li>accessible lists</li>
+          <li>accessible tables</li>
+          <li>alternative text</li>
+          <li>colour contrast</li>
+          <li>zoom and magnification</li>
+          <li>display settings</li>
+          <li>the Accessibility Checker</li>
+        </ul>
+        <h4>Practice in the tool:</h4>
+        <p>produce a screen-reader-friendly document with real headings, a list and a</p>
+        <p>properly structured table, then pass the Accessibility Checker and read it back from the top</p>
+        <h4>Module 15: Practical assignments</h4>
+<ul class="syllabus-list">
+          <li>the personal introduction</li>
+          <li>the student profile</li>
+          <li>the professional resume</li>
+          <li>the leave application</li>
+          <li>the official business letter</li>
+          <li>the formatted marksheet table</li>
+          <li>the two-page report</li>
+          <li>the document with bullets and numbering</li>
+          <li>the image with alternative text</li>
+          <li>the document with headers, footers and page numbers</li>
+          <li>the document saved as DOCX and PDF</li>
+          <li>the accessible document built by keyboard</li>
+        </ul>
+        <h4>Practice in the tool:</h4>
+        <p>complete the twelve practical assignments and hand them in as one folder</p>
+        <p>with a one-line note on each</p>
+        <h4>This week’s assessed work: P5, The accessible document.</h4>
+        <p>The brief, the deliverable and</p>
+        <p>the marking criteria are set out in full under The five projects.</p>
+        <h3>Week 6</h3>
+        <h4>Module 16: Major practical projects</h4>
+<ul class="syllabus-list">
+          <li>the personal profile document</li>
+          <li>the professional resume</li>
+          <li>the college assignment</li>
+          <li>the business documentation</li>
+          <li>the accessible document</li>
+        </ul>
+        <h4>Practice in the tool:</h4>
+        <p>start the five major projects and agree the reader and the deadline for</p>
+        <p>each with your teacher</p>
+        <h4>Module 17: Final examination and evaluation</h4>
+<ul class="syllabus-list">
+          <li>the theory examination</li>
+          <li>identifying interface components</li>
+          <li>the keyboard shortcut examination</li>
+          <li>the text formatting practical</li>
+          <li>the paragraph formatting practical</li>
+          <li>the table creation practical</li>
+          <li>the page layout practical</li>
+          <li>saving and printing</li>
+          <li>the accessibility practical</li>
+          <li>the final project submission</li>
+        </ul>
+        <h4>Practice in the tool:</h4>
+        <p>sit the theory examination and the shortcut examination, then prepare the</p>
+        <p>final project submission</p>
+        <h4>Module 18: Integration: the documents handed over</h4>
+<ul class="syllabus-list">
+          <li>No new technique. The student finishes the five major projects, runs the accessibility practical on their own work, sits the final examination and submits the portfolio. Then the portfolio is assembled against the marked rubrics and a ten-minute walkthrough is recorded</li>
+        </ul>
+        <h4>Practice in the tool:</h4>
+        <p>finish the five major projects, run the accessibility practical on your own</p>
+        <p>work, and hand over the portfolio with its one-page guide</p>
+        <h4>This week’s assessed work: Exercise, the twelve practical assignments.</h4>
+        <p>Complete the</p>
+        <p>twelve practical assignments: the personal introduction, the student profile, the resume, the leave application, the business letter, the marksheet table, the two-page report, the bulleted document, the image with alt text, the headers and footers, the DOCX and PDF pair, and the accessible document. Hand them in as one folder with a one-line note on each. Deliverable: Twelve documents and twelve notes. Marked on: Each is to the standard described; the accessible one passes the checker.</p>
+        <h2>The five projects</h2>
+        <p>The five projects are a ladder. Each one removes a support and adds a demand, and the five together become the portfolio an employer sees.</p>
+        <h3>P1: The personal profile document</h3>
+        <p>Set in week 1. Due at the end of week 2. Produce a two-page document about yourself for a real purpose: a college file, a society membership or a first meeting with an employer. Use three heading levels, a table, a picture with alt text and a footer with a page number. In three sentences, say who will read it and what you want them to know first.</p>
+<ul class="syllabus-list">
+          <li>Deliverable: The document and the three-sentence note.</li>
+          <li>Marked on: Headings are real; the picture has alt text; the footer is right.</li>
+          <li>Time: 2 hours.</li>
+        </ul>
+        <h3>P2: The professional resume</h3>
+        <p>Set in week 2. Due at the end of week 3. Build a one-page resume for one real job you could apply for: a heading, a summary of three lines, your experience as a table or a list, your education, and your skills. Save it as DOCX and as PDF. In three sentences, say what a stranger would understand in six seconds.</p>
+<ul class="syllabus-list">
+          <li>Deliverable: The resume in both formats and the note.</li>
+          <li>Marked on: It fits one page; the structure is real; the six-second answer is honest.</li>
+          <li>Time: 3 hours.</li>
+        </ul>
+        <h3>P3: The college assignment</h3>
+        <p>Set in week 3. Due at the end of week 4. Produce a four-page assignment on a supplied topic: a cover block, a table of contents you built with tabs, three heading levels, a table of marks or data, and a bibliography of three sources. Use a consistent font and spacing throughout.</p>
+<ul class="syllabus-list">
+          <li>Deliverable: The assignment and its source list.</li>
+          <li>Marked on: The structure holds; the sources are real; the formatting is consistent.</li>
+          <li>Time: 3 hours.</li>
+        </ul>
+        <h3>P4: The business documentation set</h3>
+        <p>Set in week 4. Due at the end of week 5. Produce the documents a small office sends every week: an official letter, a meeting agenda, a notice and a simple report, all from one template so they look like one organisation. In three sentences, say what the template enforces and what a colleague could still break.</p>
+<ul class="syllabus-list">
+          <li>Deliverable: Four documents from one template and the note.</li>
+          <li>Marked on: They share one design; the fields are right; the risk is named.</li>
+          <li>Time: 3 hours.</li>
+        </ul>
+        <h3>P5: The accessible document</h3>
+        <p>Set in week 5. Due two weeks after the course ends. Build a ten-page document for a real audience of learners, entirely from the keyboard: real headings, accessible lists and tables, alt text on every picture, meaningful link text and a reading order you have checked. Run the Accessibility Checker to zero and have somebody read it with a screen reader. In three sentences, say what they could not follow.</p>
+<ul class="syllabus-list">
+          <li>Deliverable: The document, the checker report and the note.</li>
+          <li>Marked on: Zero checker errors; it reads in order; the gap is named.</li>
+          <li>Time: 4 hours.</li>
+        </ul>
+        <h2>Assessment and certificate</h2>
+        <p>Weights:</p>
+<ul class="syllabus-list">
+          <li>Coursework, meaning the five projects and the weekly work: 40 percent.</li>
+          <li>Final practical, a task done live or recorded with a time limit: 30 percent.</li>
+          <li>Spoken walkthrough and questions on one project: 20 percent.</li>
+          <li>Attendance and participation: 10 percent.</li>
+        </ul>
+        <p>The pass rule:</p>
+<ul class="syllabus-list">
+          <li>40 percent or more overall, and</li>
+          <li>at least 40 percent on the final practical, and</li>
+          <li>all five projects submitted.</li>
+        </ul>
+        <p>Grades: Pass 40 to 54. Merit 55 to 69. Distinction 70 and above. The score is printed on the certificate, not only the grade. Feedback is spoken and comes within three days of each piece of work. The final practical is a 40-minute task on an unseen one-page brief: type and format it with two headings, a numbered list and a table, check the spelling, and export a tagged PDF. The certificate states the course name and level, the length and total hours, the date of completion, the overall score and grade, the assessment method in one line, the five project titles, a certificate ID, and the address accessibleknowledgehub@gmail.com for an employer to verify it.</p>
+        <h2>Accessibility</h2>
+<ul class="syllabus-list">
+          <li>The screen reader is on from the first minute of the first class. No lesson begins with “look at the screen”.</li>
+          <li>NVDA is the default; the JAWS route is given wherever the keys or the announcements differ.</li>
+          <li>Every task is keyboard only, taught as keys named aloud in order.</li>
+          <li>The student is taught to hear the context: the paragraph style and heading level, the font and size, the alignment, and the page or section you are on.</li>
+          <li>Every handout is a tagged PDF or a Word file with real headings. Every chart, image or diagram that carries meaning has alt text, and the course teaches the student to write it.</li>
+          <li>Versions are pinned: Windows 11, Microsoft 365 Word (desktop), NVDA 2024 or later, JAWS 2024 or later.</li>
+          <li>Extra time of 25 percent is given in every assessment by default, and more on request.</li>
+          <li>The final practical is done in the tool itself, with the examiner hearing the screen reader output. No task needs a mouse, colour, drag and drop, or an image-only question.</li>
+          <li>Class recordings and a written summary of each class are provided.</li>
+        </ul>
+        <p>Accessible Study Hub exists to teach this subject to visually impaired people, low vision people and people with disabilities. Every class in this course is built so that a visually impaired or low vision student can follow it from the first minute without asking for an exception: the screen reader is on, the keyboard does the work, and the material is written to be heard.</p>
+        <h2>What comes next</h2>
+        <p>This course is the beginner route through Word. What comes next is Microsoft Word Mastery, which takes the same subject through styles, references, mail merge, forms, review and long- document production, or Microsoft Excel Basic for the next application in the office.</p>
+        <h2>Disclaimer</h2>
+        <p>This course is for education. It is not advice, and nothing in it is a recommendation to act in any particular way. Every decision a student takes with what they learn here is their own.</p>
+        <h2>Final examination and evaluation</h2>
+        <p>The course ends with ten assessments: a theory examination; identifying the interface components; a keyboard shortcut examination; a text formatting practical; a paragraph formatting practical; a table creation practical; a page layout practical; saving and printing; an accessibility practical; and the final project submission.</p>
+        <h2>The practical assignments</h2>
+        <p>Twelve assignments run through the course and each one is marked: a personal introduction; a student profile; a professional resume; a leave application; an official business letter; a formatted marksheet table; a two-page report; a document with bullets and numbering; an image with alternative text; a document with headers, footers and page numbers; a document saved as DOCX and as PDF; and an accessible document built by keyboard alone.</p>
+        <h2>Contact and credits</h2>
+        <p>Accessible Study Hub, Hyderabad, India Email: accessibleknowledgehub@gmail.com Prepared by Vishal Jain.</p>
+      </div>
+      <p><a href="courses.html">Back to all courses</a></p>  </div>
+</main>
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div>
+        <p class="footer-title">Accessible Study Hub</p>
+        <p><span data-hi="बाड़मेर, राजस्थान, भारत। ईमेल ">Barmer, Rajasthan, India. Email </span><a href="mailto:accessiblestudyhub@gmail.com">accessiblestudyhub@<wbr>gmail.com</a></p>
+      </div>
+      <div>
+        <h2 class="footer-heading" data-hi="नीति और सुगम्यता">Policies and accessibility</h2>
+        <ul role="list" class="footer-links">
+          <li><a href="accessibilitystatement.html" data-hi="एक्सेसिबिलिटी विवरण">Accessibility Statement</a></li>
+          <li><a href="privacypolicy.html" data-hi="गोपनीयता नीति">Privacy Policy</a></li>
+          <li><a href="termsandconditions.html" data-hi="नियम और शर्तें">Terms and Conditions</a></li>
+        </ul>
+        <p data-hi="यह साइट WCAG 2.2 स्तर AA को पूरा करने का लक्ष्य रखती है।">This site aims to meet WCAG 2.2 Level AA.</p>
+      </div>
+    </div>
+  </div>
+</footer>
+<script src="site.js"></script>
+<script type="module" src="site-auth.js"></script>
+
+</body>
+</html>

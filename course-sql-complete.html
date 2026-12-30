@@ -1,0 +1,922 @@
+<!DOCTYPE html>
+<html lang="en-IN" data-lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>SQL Complete: course syllabus - Accessible Study Hub</title>
+<meta name="description" content="Course syllabus for SQL Complete: modules, weeks, projects and fees.">
+<link rel="stylesheet" href="styles.css">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+</head>
+<body>
+<a class="skip-link" href="#main">Skip to main content</a>
+<header class="site-header">
+  <div class="wrap">
+    <div class="header-top">
+    <p class="site-name"><a href="index.html">Accessible Study Hub</a></p>
+    <div class="account-bar">
+      <p id="account-bar-status" class="account-status-text" data-hi="साइन इन नहीं हैं।">Not signed in.</p>
+      <ul role="list" class="account-links">
+        <li><button type="button" id="account-bar-signin" class="link-button" aria-expanded="false" aria-controls="account-app" data-hi="साइन इन करें">Sign in</button></li>
+        <li><button type="button" id="account-bar-create" class="link-button" data-hi="नया खाता बनाएँ">Create an account</button></li>
+      </ul>
+      <p id="account-bar-note" class="account-note" role="status" hidden></p>
+      <noscript><p class="account-note">Signing in needs JavaScript, which is switched off in this browser. Everything else on this site works without it: the courses, the pages, and the forms, which open your email app.</p></noscript>
+    </div>
+
+    </div>
+    <nav aria-label="Main" data-aria-hi="मुख्य मेन्यू">
+      <button type="button" id="menu-toggle" class="menu-toggle" aria-expanded="true" aria-controls="main-menu" data-hi="मेन्यू">Menu</button>
+      <div id="main-menu" class="menu-panel">
+          <ul class="nav-list" role="list">
+        <li><a href="index.html" data-hi="होम">Home</a></li>
+        <li><a href="aboutus.html" data-hi="हमारे बारे में">About us</a></li>
+        <li><a href="courses.html" aria-current="page" data-hi="कोर्स">Courses</a></li>
+        <li><a href="registrations.html" data-hi="रजिस्ट्रेशन">Registrations</a></li>
+        <li><a href="downloadtheapp.html" data-hi="ऐप डाउनलोड करें">Download the app</a></li>
+        <li><a href="blog.html" data-hi="ब्लॉग">Blog</a></li>
+        <li><a href="contactus.html" data-hi="संपर्क करें">Contact us</a></li>
+          </ul>
+          <ul class="nav-list nav-legal" role="list">
+        <li><a href="accessibilitystatement.html" data-hi="एक्सेसिबिलिटी विवरण">Accessibility Statement</a></li>
+        <li><a href="privacypolicy.html" data-hi="गोपनीयता नीति">Privacy Policy</a></li>
+        <li><a href="termsandconditions.html" data-hi="नियम और शर्तें">Terms and Conditions</a></li>
+          </ul>
+      </div>
+    </nav>
+    <section id="account-app" class="account-panel" aria-labelledby="account-panel-title" hidden>
+      <h2 id="account-panel-title" data-hi="आपका खाता">Your account</h2>
+      <p id="account-status" role="status"></p>
+
+      <div id="account-signed-in" hidden>
+        <p><span data-hi="आप साइन इन हैं: ">You are signed in as </span><strong id="account-email"></strong><span data-hi="।">.</span></p>
+        <p data-hi="इस वेबसाइट के फ़ॉर्म आपका खाता साथ ले जाते हैं, इसलिए आपको एक ही जानकारी दो बार नहीं देनी पड़ती।">Forms on this website will carry your account with them, so you do not have to give the same details twice.</p>
+
+        <h3 data-hi="आपकी प्रोफ़ाइल">Your profile</h3>
+        <dl id="account-profile" class="account-facts"></dl>
+        <p id="account-profile-empty" role="status" hidden data-hi="इस खाते के साथ अभी कोई प्रोफ़ाइल जानकारी नहीं मिली।">We could not find any profile details saved against this account yet.</p>
+
+        <h3 data-hi="आपके कोर्स">Your courses</h3>
+        <p id="account-courses" role="status" data-hi="आपके खाते के कोर्स देखे जा रहे हैं।">Checking the courses on your account.</p>
+
+        <h3 data-hi="आपके रजिस्ट्रेशन">Your registrations</h3>
+        <p id="account-registrations" role="status" data-hi="आपके खाते के रजिस्ट्रेशन देखे जा रहे हैं।">Checking the registrations on your account.</p>
+
+        <h3 data-hi="आपके सबमिशन">Your submissions</h3>
+        <p id="account-submissions" role="status" data-hi="आपके खाते के सबमिशन देखे जा रहे हैं।">Checking the submissions on your account.</p>
+
+        <p><button type="button" id="account-signout" class="secondary" data-hi="साइन आउट करें">Sign out</button></p>
+      </div>
+
+      <div id="account-signed-out">
+        <h3 data-hi="Google से साइन इन करें">Sign in with Google</h3>
+        <p data-hi="अगर आप Accessible Study Hub ऐप में Google इस्तेमाल करते हैं, तो यहाँ उसी Google खाते से साइन इन करें। यह वही खाता है, नया नहीं।">If you already use Google with the Accessible Study Hub app, sign in here with that same Google account. It is the same account, not a new one.</p>
+        <p><button type="button" id="google-signin" class="secondary" aria-describedby="google-note" data-hi="Google से साइन इन करें">Sign in with Google</button></p>
+        <p id="google-note" role="status"></p>
+
+        <h3 data-hi="अपने ईमेल पते से साइन इन करें">Sign in with your email address</h3>
+        <p data-hi="ऐप में जो खाता आपके पास पहले से है वही इस्तेमाल करें: वही ईमेल पता और पासवर्ड यहाँ भी चलता है।">Use the account you already have in the Android app: the same email address and password work here.</p>
+        <form id="signin-form" class="account-form" novalidate>
+          <p class="error-summary" id="signin-error" role="alert" tabindex="-1" hidden></p>
+          <div class="form-field">
+            <label for="signin-email" data-hi="ईमेल पता">Email address</label>
+            <input type="email" id="signin-email" name="email" autocomplete="email" spellcheck="false" maxlength="254" required>
+          </div>
+          <div class="form-field">
+            <label for="signin-password" data-hi="पासवर्ड">Password</label>
+            <input type="password" id="signin-password" name="password" autocomplete="current-password" required>
+          </div>
+          <p><button type="submit" data-hi="साइन इन करें">Sign in</button></p>
+          <p><button type="button" class="secondary" id="reset-password" data-hi="पासवर्ड भूल गए?">Forgot your password?</button></p>
+          <p id="signin-note" role="status"></p>
+        </form>
+
+        <h3 data-hi="नया खाता बनाएँ">Create an account</h3>
+        <p data-hi="नए हैं? एक खाता बनाएँ और उसे वेबसाइट और ऐप दोनों में इस्तेमाल करें।">New here? Create one account and use it on the website and in the app.</p>
+        <form id="create-form" class="account-form" novalidate>
+          <p class="error-summary" id="create-error" role="alert" tabindex="-1" hidden></p>
+          <div class="form-field">
+            <label for="create-name" data-hi="आपका नाम">Your name</label>
+            <input type="text" id="create-name" name="name" autocomplete="name" maxlength="100" required>
+          </div>
+          <div class="form-field">
+            <label for="create-email" data-hi="ईमेल पता">Email address</label>
+            <input type="email" id="create-email" name="email" autocomplete="email" spellcheck="false" maxlength="254" required>
+          </div>
+          <div class="form-field">
+            <label for="create-password" data-hi="पासवर्ड चुनें">Choose a password</label>
+            <input type="password" id="create-password" name="password" autocomplete="new-password" aria-describedby="create-password-hint" required>
+            <span class="hint" id="create-password-hint" data-hi="कम से कम 6 अक्षर। यही पासवर्ड Android ऐप में भी चलेगा।">At least 6 characters. You will use the same password in the Android app.</span>
+          </div>
+          <p><button type="submit" data-hi="मेरा खाता बनाएँ">Create my account</button></p>
+          <p id="create-note" role="status"></p>
+        </form>
+      </div>
+    </section>
+  </div>
+</header>
+
+<main id="main" tabindex="-1">
+  <div class="wrap">
+      <div class="page-header">
+        <h1>SQL Complete</h1>
+        <p class="lead">Complete SQL Master Course - Basic to Advanced SQL from the first SELECT to a managed, secured database: thirty-nine modules across ten parts, keyboard and screen reader first.</p>
+      </div>
+      <div class="syllabus">
+        <h2>About this course</h2>
+        <p>This is the complete SQL programme, from what a database is to a managed, secured database and the projects that go with it. It runs in thirty-nine modules across ten parts: the basics of databases, keys and tables, installing MySQL, SQL Server and PostgreSQL, the accessible SQL environment, the SQL commands, data types and data modification, retrieval and filtering, sorting and functions, grouping and joins, subqueries and set operators, constraints, normalisation, views, indexes, stored procedures and advanced programming, window functions and common table expressions, dates, query optimisation, security and administration, SQL for analytics and warehousing, SQL with Excel, Power BI and Python, database design, interview preparation, six practical projects, three modules on accessibility, the weekly assessment pattern, the capstone projects, and the software the course is taught on. Every module carries a practical exercise, every week carries one assessment, and the course ends with two capstone projects.</p>
+        <h2>Course at a glance</h2>
+<ul class="syllabus-list">
+          <li>Course: SQL Complete</li>
+          <li>Group: Data and Programming</li>
+          <li>Provider: Accessible Study Hub</li>
+          <li>Level: Complete</li>
+          <li>Length: 6 months, 24 weeks</li>
+          <li>Total hours: about 360 hours of student work, of which 120 are live class hours</li>
+          <li>Classes: five one-hour classes a week, Monday to Friday, so 5 live hours a week</li>
+          <li>Weekend: Saturday and Sunday are for the week’s assignment. There are no classes at the weekend.</li>
+          <li>Class length: one hour</li>
+          <li>Modules: 39, two a week for the first fifteen weeks and one a week after that</li>
+          <li>Format: taught screen-reader first and keyboard only, and taken live, recorded, or one to one</li>
+          <li>Screen readers: NVDA 2024 or later on Windows 11, with the JAWS 2024 route given wherever the keys differ, and Windows Narrator covered where the platform allows</li>
+          <li>Class size: 12 to 15 students</li>
+          <li>Teacher ratio: one teacher to 12 students, plus a teaching assistant above 12</li>
+          <li>Coursework: one piece of assessed work every week, taken from the weekly assessment requirements, and six practical projects during the course</li>
+          <li>Fee: Rs 4,000 live</li>
+          <li>Recorded: Rs 3,500</li>
+          <li>Self coaching, one to one: Rs 5,000</li>
+          <li>Status: Coming Soon</li>
+        </ul>
+        <h2>Three ways to take this course</h2>
+<ul class="syllabus-list">
+          <li>Recorded. The classes are watched at any time, to suit the student’s own schedule.</li>
+          <li>Live stream with other members. The class runs live with a group, and the timing is decided by what suits the majority of that group.</li>
+          <li>Self coaching, one to one. The student works at a time they choose, to their own schedule, with the teacher to themselves.</li>
+        </ul>
+        <p>The three fees are in Course at a glance.</p>
+        <h2>Course introduction</h2>
+        <p>SQL is the language databases answer to, and it is a good language to learn with a screen reader: a query is plain text, the result is a table you can read row by row, and the error message names the line. This course starts at what a database is and ends with a database you have designed, secured and reported from. It teaches in the order the work is done: the tables and the keys, the tools, the commands that read and change data, the joins and the grouping, and then the parts that make a database usable by other people, which are the views, the indexes, the procedures, the security and the backups. It is accessibility first throughout. Three modules are given to the screen reader, the low-vision setup and other disabilities, and every other module is taught with the keyboard doing the work and the result grid read aloud.</p>
+        <h2>What you will be able to do</h2>
+<ul class="syllabus-list">
+          <li>Understand databases, tables, keys and relationships.</li>
+          <li>Install and work in MySQL, SQL Server and PostgreSQL.</li>
+          <li>Write SQL to create, read, update and delete data.</li>
+          <li>Filter, sort, group and join data with confidence.</li>
+          <li>Write subqueries, window functions and common table expressions.</li>
+          <li>Design and normalise a database, with views, indexes and constraints.</li>
+          <li>Secure, back up and administer a database.</li>
+          <li>Use SQL for analytics, warehousing and reporting.</li>
+          <li>Connect SQL to Excel, Power BI and Python.</li>
+          <li>Work in a SQL tool entirely from the keyboard with a screen reader.</li>
+          <li>Prepare for SQL developer and data analyst interviews.</li>
+          <li>Build a portfolio of database projects.</li>
+        </ul>
+        <h2>Prerequisites</h2>
+<ul class="syllabus-list">
+          <li>You can use a computer and a keyboard, or you have passed Basic Computer.</li>
+          <li>You can read a table of data and say what a row and a column are.</li>
+          <li>You have Windows 10 or later on which you can install MySQL, SQL Server or PostgreSQL, and a screen reader you can read a window with.</li>
+          <li>No previous SQL experience is needed.</li>
+        </ul>
+        <h2>How the course is taught</h2>
+<ul class="syllabus-list">
+          <li>Every class is demonstrated live with the screen reader speaking, and the student follows along on their own machine.</li>
+          <li>Every task is taught from the keyboard, with the keys named aloud in order. Nothing depends on a mouse, on colour, or on seeing the screen.</li>
+          <li>NVDA is the default screen reader. Where JAWS needs a different key or a different setting, both routes are given.</li>
+          <li>Every module carries a practice task in the tool. The modules in a week give that week’s practice, and the week’s single piece of assessed work is set out separately below them.</li>
+          <li>Every week carries one piece of assessed work. It is marked within three days with spoken feedback that names one thing to keep and one thing to change.</li>
+          <li>A failed project may be resubmitted once, within a week, and the resubmission is marked rather than the first attempt.</li>
+          <li>The student receives every handout as a tagged PDF or a Word file with real headings, so it can be navigated by heading with a screen reader.</li>
+        </ul>
+        <h2>Course outline</h2>
+        <p>The course runs for 24 weeks and 120 one-hour classes, and the 39 modules run two a week for the first fifteen weeks and one a week after that, so the outline below shows the week each module starts. Classes run Monday to Friday, and Saturday and Sunday are for the week’s assignment. Module 1 is the introduction and starts from zero; the last module is the third of the three accessibility modules, where the whole course is put to work with the assistive technology the student actually uses.</p>
+        <h3>Week 1</h3>
+        <h4>Part 1: SQL Basic Course</h4>
+        <h4>Module 1: Introduction to Databases</h4>
+<ul class="syllabus-list">
+          <li>Day 1: Introduction to data and databases</li>
+          <li>Day 2: What is SQL?</li>
+          <li>Day 3: Why SQL is used in companies</li>
+          <li>Day 4: Types of databases</li>
+          <li>Day 5: Relational and non-relational databases</li>
+        </ul>
+        <h4>Practice in the tool:</h4>
+        <p>write down what a database, a table and a record are, and name three</p>
+        <p>places a database is used</p>
+        <h4>Module 2: Database Fundamentals</h4>
+<ul class="syllabus-list">
+          <li>Day 1: Database tables, rows and columns</li>
+          <li>Day 2: Fields and records</li>
+          <li>Day 3: Primary keys</li>
+          <li>Day 4: Foreign keys</li>
+          <li>Day 5: Relationships between tables</li>
+        </ul>
+        <h4>Practice in the tool:</h4>
+        <p>create a table on paper, name its primary key, and say what a foreign key</p>
+        <p>points to</p>
+        <h4>This week’s assessed work: The weekly assessment.</h4>
+        <p>Five theoretical questions, ten SQL</p>
+        <p>coding exercises, one practical database task, one screen-reader accessibility exercise and one weekly revision test, on what that week taught. Deliverable: All five parts, handed in at the end of the week. Marked on: Every part is answered; the SQL runs and returns what was asked; the accessibility exercise is done with the screen reader running.</p>
+        <h3>Week 2</h3>
+        <h4>Module 3: Installing SQL Tools</h4>
+<ul class="syllabus-list">
+          <li>Day 1: Introduction to MySQL</li>
+          <li>Day 2: Installing MySQL</li>
+          <li>Day 3: Introduction to MySQL Workbench</li>
+          <li>Day 4: Introduction to SQL Server and SSMS</li>
+          <li>Day 5: Introduction to PostgreSQL and pgAdmin</li>
+        </ul>
+        <h4>Practice in the tool:</h4>
+        <p>install MySQL and MySQL Workbench, connect to the local server, and</p>
+        <p>run a version check</p>
+        <h4>Module 4: Accessibility and SQL Environment</h4>
+<ul class="syllabus-list">
+          <li>Day 1: Setting up SQL tools for screen-reader users</li>
+          <li>Day 2: Navigating SQL editors using keyboard shortcuts</li>
+          <li>Day 3: Executing SQL commands without a mouse</li>
+          <li>Day 4: Reading query results using JAWS and NVDA</li>
+          <li>Day 5: Understanding error messages and accessible debugging</li>
+        </ul>
+        <h4>Practice in the tool:</h4>
+        <p>set up your editor for the screen reader, open a query window, and run</p>
+        <p>one statement using only the keyboard</p>
+        <h4>This week’s assessed work: The weekly assessment.</h4>
+        <p>Five theoretical questions, ten SQL</p>
+        <p>coding exercises, one practical database task, one screen-reader accessibility exercise and one weekly revision test, on what that week taught. Deliverable: All five parts, handed in at the end of the week. Marked on: Every part is answered; the SQL runs and returns what was asked; the accessibility exercise is done with the screen reader running.</p>
+        <h3>Week 3</h3>
+        <h4>Module 5: SQL Commands</h4>
+<ul class="syllabus-list">
+          <li>Day 1: Introduction to SQL syntax</li>
+          <li>Day 2: DDL – Data Definition Language</li>
+          <li>Day 3: DML – Data Manipulation Language</li>
+          <li>Day 4: DQL – Data Query Language</li>
+          <li>Day 5: DCL and TCL commands</li>
+        </ul>
+        <h4>Practice in the tool:</h4>
+        <p>run one statement from each command group and read the result grid</p>
+        <p>aloud</p>
+        <h4>Module 6: Creating Databases and Tables</h4>
+<ul class="syllabus-list">
+          <li>Day 1: CREATE DATABASE</li>
+          <li>Day 2: USE DATABASE</li>
+          <li>Day 3: CREATE TABLE</li>
+          <li>Day 4: Defining columns and data types</li>
+          <li>Day 5: DROP DATABASE and DROP TABLE</li>
+        </ul>
+        <h4>Practice in the tool:</h4>
+        <p>create a database, create two tables in it, and list them</p>
+        <h4>This week’s assessed work: The weekly assessment.</h4>
+        <p>Five theoretical questions, ten SQL</p>
+        <p>coding exercises, one practical database task, one screen-reader accessibility exercise and one weekly revision test, on what that week taught. Deliverable: All five parts, handed in at the end of the week. Marked on: Every part is answered; the SQL runs and returns what was asked; the accessibility exercise is done with the screen reader running.</p>
+        <h3>Week 4</h3>
+        <h4>Module 7: Data Types</h4>
+<ul class="syllabus-list">
+          <li>Day 1: Integer data types</li>
+          <li>Day 2: Decimal and numeric data types</li>
+          <li>Day 3: Character and string data types</li>
+          <li>Day 4: DATE, TIME and DATETIME</li>
+          <li>Day 5: Boolean and other specialized data types</li>
+        </ul>
+        <h4>Practice in the tool:</h4>
+        <p>create a table with one column of each data type and insert a value into</p>
+        <p>each</p>
+        <h4>Module 8: Inserting and Modifying Data</h4>
+<ul class="syllabus-list">
+          <li>Day 1: INSERT INTO</li>
+          <li>Day 2: Inserting multiple records</li>
+          <li>Day 3: UPDATE statement</li>
+          <li>Day 4: DELETE statement</li>
+          <li>Day 5: TRUNCATE TABLE and differences between DELETE and TRUNCATE</li>
+        </ul>
+        <h4>Practice in the tool:</h4>
+        <p>insert five rows, update two, delete one, and check the table after each</p>
+        <h4>This week’s assessed work: The weekly assessment.</h4>
+        <p>Five theoretical questions, ten SQL</p>
+        <p>coding exercises, one practical database task, one screen-reader accessibility exercise and one weekly revision test, on what that week taught. Deliverable: All five parts, handed in at the end of the week. Marked on: Every part is answered; the SQL runs and returns what was asked; the accessibility exercise is done with the screen reader running.</p>
+        <h3>Week 5</h3>
+        <h4>Part 2: SQL Intermediate Course</h4>
+        <h4>Module 9: Retrieving Data</h4>
+<ul class="syllabus-list">
+          <li>Day 1: SELECT statement</li>
+          <li>Day 2: SELECT specific columns</li>
+          <li>Day 3: SELECT DISTINCT</li>
+          <li>Day 4: Column aliases using AS</li>
+          <li>Day 5: SELECT with expressions</li>
+        </ul>
+        <h4>Practice in the tool:</h4>
+        <p>select every column, then three chosen columns, then one calculated</p>
+        <p>column</p>
+        <h4>Module 10: Filtering Data</h4>
+<ul class="syllabus-list">
+          <li>Day 1: WHERE clause</li>
+          <li>Day 2: AND and OR operators</li>
+          <li>Day 3: NOT operator</li>
+          <li>Day 4: BETWEEN operator</li>
+          <li>Day 5: IN and NOT IN operators</li>
+        </ul>
+        <h4>Practice in the tool:</h4>
+        <p>filter with WHERE on a number, a text value and a date, and combine two</p>
+        <p>conditions</p>
+        <h4>This week’s assessed work: The weekly assessment.</h4>
+        <p>Five theoretical questions, ten SQL</p>
+        <p>coding exercises, one practical database task, one screen-reader accessibility exercise and one weekly revision test, on what that week taught. Deliverable: All five parts, handed in at the end of the week. Marked on: Every part is answered; the SQL runs and returns what was asked; the accessibility exercise is done with the screen reader running.</p>
+        <h3>Week 6</h3>
+        <h4>Module 11: Advanced Filtering</h4>
+<ul class="syllabus-list">
+          <li>Day 1: LIKE operator</li>
+          <li>Day 2: Wildcards – percentage and underscore</li>
+          <li>Day 3: IS NULL and IS NOT NULL</li>
+          <li>Day 4: Combining multiple conditions</li>
+          <li>Day 5: Practical filtering exercises</li>
+        </ul>
+        <h4>Practice in the tool:</h4>
+        <p>filter with IN, BETWEEN, LIKE and IS NULL, and explain each in one line</p>
+        <h4>Module 12: Sorting and Limiting Data</h4>
+<ul class="syllabus-list">
+          <li>Day 1: ORDER BY</li>
+          <li>Day 2: ASC and DESC</li>
+          <li>Day 3: Sorting multiple columns</li>
+          <li>Day 4: LIMIT and OFFSET</li>
+          <li>Day 5: TOP and FETCH clauses across SQL databases</li>
+        </ul>
+        <h4>Practice in the tool:</h4>
+        <p>sort by two columns in different directions and return only the top five rows</p>
+        <h4>This week’s assessed work: The weekly assessment.</h4>
+        <p>Five theoretical questions, ten SQL</p>
+        <p>coding exercises, one practical database task, one screen-reader accessibility exercise and one weekly revision test, on what that week taught. Deliverable: All five parts, handed in at the end of the week. Marked on: Every part is answered; the SQL runs and returns what was asked; the accessibility exercise is done with the screen reader running.</p>
+        <h3>Week 7</h3>
+        <h4>Module 13: SQL Functions</h4>
+<ul class="syllabus-list">
+          <li>Day 1: Introduction to SQL functions</li>
+          <li>Day 2: String functions</li>
+          <li>Day 3: Numeric functions</li>
+          <li>Day 4: Date and time functions</li>
+          <li>Day 5: NULL-handling functions</li>
+        </ul>
+        <h4>Practice in the tool:</h4>
+        <p>use five string functions and three numeric functions on your own data</p>
+        <h4>Module 14: Aggregate Functions</h4>
+<ul class="syllabus-list">
+          <li>Day 1: COUNT()</li>
+          <li>Day 2: SUM()</li>
+          <li>Day 3: AVG()</li>
+          <li>Day 4: MIN() and MAX()</li>
+          <li>Day 5: Practical business calculations</li>
+        </ul>
+        <h4>Practice in the tool:</h4>
+        <p>count, sum, average, minimum and maximum one column, and read each</p>
+        <p>result aloud</p>
+        <h4>This week’s assessed work: The weekly assessment.</h4>
+        <p>Five theoretical questions, ten SQL</p>
+        <p>coding exercises, one practical database task, one screen-reader accessibility exercise and one weekly revision test, on what that week taught. Deliverable: All five parts, handed in at the end of the week. Marked on: Every part is answered; the SQL runs and returns what was asked; the accessibility exercise is done with the screen reader running.</p>
+        <h3>Week 8</h3>
+        <h4>Module 15: Grouping Data</h4>
+<ul class="syllabus-list">
+          <li>Day 1: GROUP BY</li>
+          <li>Day 2: Grouping by multiple columns</li>
+          <li>Day 3: HAVING clause</li>
+          <li>Day 4: WHERE versus HAVING</li>
+          <li>Day 5: Sales and employee reporting exercises</li>
+        </ul>
+        <h4>Practice in the tool:</h4>
+        <p>group by one column, then by two, and filter the groups with HAVING</p>
+        <h4>Module 16: SQL Joins</h4>
+<ul class="syllabus-list">
+          <li>Day 1: Introduction to SQL joins</li>
+          <li>Day 2: INNER JOIN</li>
+          <li>Day 3: LEFT JOIN</li>
+          <li>Day 4: RIGHT JOIN</li>
+          <li>Day 5: FULL OUTER JOIN and database compatibility</li>
+        </ul>
+        <h4>Practice in the tool:</h4>
+        <p>join two tables on their key and check the row count before and after</p>
+        <h4>This week’s assessed work: The weekly assessment.</h4>
+        <p>Five theoretical questions, ten SQL</p>
+        <p>coding exercises, one practical database task, one screen-reader accessibility exercise and one weekly revision test, on what that week taught. Deliverable: All five parts, handed in at the end of the week. Marked on: Every part is answered; the SQL runs and returns what was asked; the accessibility exercise is done with the screen reader running.</p>
+        <h3>Week 9</h3>
+        <h4>Module 17: Advanced Joins</h4>
+<ul class="syllabus-list">
+          <li>Day 1: CROSS JOIN</li>
+          <li>Day 2: SELF JOIN</li>
+          <li>Day 3: Joining three or more tables</li>
+          <li>Day 4: Joining tables using multiple conditions</li>
+          <li>Day 5: Real-world join problems</li>
+        </ul>
+        <h4>Practice in the tool:</h4>
+        <p>write a left join, a self join and a three-table join, and say what each</p>
+        <p>returns</p>
+        <h4>Module 18: Subqueries</h4>
+<ul class="syllabus-list">
+          <li>Day 1: Introduction to subqueries</li>
+          <li>Day 2: Single-row subqueries</li>
+          <li>Day 3: Multiple-row subqueries</li>
+          <li>Day 4: Correlated subqueries</li>
+          <li>Day 5: EXISTS and NOT EXISTS</li>
+        </ul>
+        <h4>Practice in the tool:</h4>
+        <p>write one subquery in WHERE and one in FROM, and explain what each</p>
+        <p>does</p>
+        <h4>This week’s assessed work: The weekly assessment.</h4>
+        <p>Five theoretical questions, ten SQL</p>
+        <p>coding exercises, one practical database task, one screen-reader accessibility exercise and one weekly revision test, on what that week taught. Deliverable: All five parts, handed in at the end of the week. Marked on: Every part is answered; the SQL runs and returns what was asked; the accessibility exercise is done with the screen reader running.</p>
+        <h3>Week 10</h3>
+        <h4>Part 3: SQL Advanced Course</h4>
+        <h4>Module 19: Set Operators</h4>
+<ul class="syllabus-list">
+          <li>Day 1: UNION</li>
+          <li>Day 2: UNION ALL</li>
+          <li>Day 3: INTERSECT</li>
+          <li>Day 4: EXCEPT and MINUS</li>
+          <li>Day 5: Set operator practical exercises</li>
+        </ul>
+        <h4>Practice in the tool:</h4>
+        <p>combine two queries with UNION, UNION ALL, INTERSECT and</p>
+        <p>EXCEPT</p>
+        <h4>Module 20: Constraints</h4>
+<ul class="syllabus-list">
+          <li>Day 1: NOT NULL</li>
+          <li>Day 2: UNIQUE</li>
+          <li>Day 3: PRIMARY KEY</li>
+          <li>Day 4: FOREIGN KEY</li>
+          <li>Day 5: CHECK and DEFAULT constraints</li>
+        </ul>
+        <h4>Practice in the tool:</h4>
+        <p>add a primary key, a foreign key, a unique constraint and a check</p>
+        <p>constraint to one table</p>
+        <h4>This week’s assessed work: The weekly assessment.</h4>
+        <p>Five theoretical questions, ten SQL</p>
+        <p>coding exercises, one practical database task, one screen-reader accessibility exercise and one weekly revision test, on what that week taught. Deliverable: All five parts, handed in at the end of the week. Marked on: Every part is answered; the SQL runs and returns what was asked; the accessibility exercise is done with the screen reader running.</p>
+        <h3>Week 11</h3>
+        <h4>Module 21: Database Normalization</h4>
+<ul class="syllabus-list">
+          <li>Day 1: Introduction to normalization</li>
+          <li>Day 2: First Normal Form (1NF)</li>
+          <li>Day 3: Second Normal Form (2NF)</li>
+          <li>Day 4: Third Normal Form (3NF)</li>
+          <li>Day 5: BCNF and database design exercises</li>
+        </ul>
+        <h4>Practice in the tool:</h4>
+        <p>take one flat table to third normal form and write out the tables it becomes</p>
+        <h4>Module 22: Views and Indexes</h4>
+<ul class="syllabus-list">
+          <li>Day 1: Introduction to views</li>
+          <li>Day 2: CREATE VIEW and DROP VIEW</li>
+          <li>Day 3: Introduction to indexes</li>
+          <li>Day 4: Clustered and non-clustered indexes</li>
+          <li>Day 5: Index performance and query optimization</li>
+        </ul>
+        <h4>Practice in the tool:</h4>
+        <p>create a view, query it, add an index, and compare the query time</p>
+        <h4>This week’s assessed work: The weekly assessment.</h4>
+        <p>Five theoretical questions, ten SQL</p>
+        <p>coding exercises, one practical database task, one screen-reader accessibility exercise and one weekly revision test, on what that week taught. Deliverable: All five parts, handed in at the end of the week. Marked on: Every part is answered; the SQL runs and returns what was asked; the accessibility exercise is done with the screen reader running.</p>
+        <h3>Week 12</h3>
+        <h4>Module 23: Stored Procedures and Functions</h4>
+<ul class="syllabus-list">
+          <li>Day 1: Introduction to stored procedures</li>
+          <li>Day 2: Creating stored procedures</li>
+          <li>Day 3: Parameters and variables</li>
+          <li>Day 4: User-defined functions</li>
+          <li>Day 5: Practical stored procedure exercises</li>
+        </ul>
+        <h4>Practice in the tool:</h4>
+        <p>write one stored procedure and one function, and call both</p>
+        <h4>Module 24: Advanced SQL Programming</h4>
+<ul class="syllabus-list">
+          <li>Day 1: Introduction to triggers</li>
+          <li>Day 2: SQL transactions</li>
+          <li>Day 3: COMMIT and ROLLBACK</li>
+          <li>Day 4: CASE statements</li>
+          <li>Day 5: SQL error handling and programming exercises</li>
+        </ul>
+        <h4>Practice in the tool:</h4>
+        <p>write a trigger and a transaction that rolls back, and show both working</p>
+        <h4>This week’s assessed work: The weekly assessment.</h4>
+        <p>Five theoretical questions, ten SQL</p>
+        <p>coding exercises, one practical database task, one screen-reader accessibility exercise and one weekly revision test, on what that week taught. Deliverable: All five parts, handed in at the end of the week. Marked on: Every part is answered; the SQL runs and returns what was asked; the accessibility exercise is done with the screen reader running.</p>
+        <h3>Week 13</h3>
+        <h4>Part 4: Additional Advanced SQL Topics</h4>
+        <h4>Module 25: Window Functions</h4>
+<ul class="syllabus-list">
+          <li>ROW_NUMBER()</li>
+          <li>RANK()</li>
+          <li>DENSE_RANK()</li>
+          <li>NTILE()</li>
+          <li>LAG()</li>
+          <li>LEAD()</li>
+          <li>FIRST_VALUE()</li>
+          <li>LAST_VALUE()</li>
+          <li>OVER() clause</li>
+          <li>PARTITION BY</li>
+          <li>Window frame clauses</li>
+          <li>Running totals</li>
+          <li>Moving averages</li>
+          <li>Ranking sales employees</li>
+        </ul>
+        <h4>Practice in the tool:</h4>
+        <p>write a running total, a ranking and a moving average with window</p>
+        <p>functions</p>
+        <h4>Module 26: Common Table Expressions (CTEs)</h4>
+<ul class="syllabus-list">
+          <li>Introduction to CTEs</li>
+          <li>WITH clause</li>
+          <li>Creating CTEs</li>
+          <li>Multiple CTEs</li>
+          <li>Recursive CTEs</li>
+          <li>CTE versus subquery</li>
+          <li>Complex query simplification</li>
+          <li>Hierarchical data queries</li>
+        </ul>
+        <h4>Practice in the tool:</h4>
+        <p>rewrite one subquery as a CTE, then write a recursive CTE</p>
+        <h4>This week’s assessed work: The weekly assessment.</h4>
+        <p>Five theoretical questions, ten SQL</p>
+        <p>coding exercises, one practical database task, one screen-reader accessibility exercise and one weekly revision test, on what that week taught. Deliverable: All five parts, handed in at the end of the week. Marked on: Every part is answered; the SQL runs and returns what was asked; the accessibility exercise is done with the screen reader running.</p>
+        <h3>Week 14</h3>
+        <h4>Module 27: Advanced Date and Time SQL</h4>
+<ul class="syllabus-list">
+          <li>Extracting years and months</li>
+          <li>Date differences</li>
+          <li>Date addition and subtraction</li>
+          <li>Formatting dates</li>
+          <li>Working with timestamps</li>
+          <li>Monthly sales reports</li>
+          <li>Quarterly reporting</li>
+          <li>Year-over-year comparisons</li>
+        </ul>
+        <h4>Practice in the tool:</h4>
+        <p>extract the year, month and day from a date column, and calculate the gap</p>
+        <p>between two dates</p>
+        <h4>Module 28: Advanced SQL Query Optimization</h4>
+<ul class="syllabus-list">
+          <li>Understanding query execution</li>
+          <li>EXPLAIN command</li>
+          <li>Execution plans</li>
+          <li>Index selection</li>
+          <li>Avoiding unnecessary SELECT *</li>
+          <li>Optimizing JOIN operations</li>
+          <li>Query performance measurement</li>
+          <li>Identifying slow queries</li>
+        </ul>
+        <h4>Practice in the tool:</h4>
+        <p>read the execution plan of one slow query, add an index, and show the</p>
+        <p>difference</p>
+        <h4>This week’s assessed work: The weekly assessment.</h4>
+        <p>Five theoretical questions, ten SQL</p>
+        <p>coding exercises, one practical database task, one screen-reader accessibility exercise and one weekly revision test, on what that week taught. Deliverable: All five parts, handed in at the end of the week. Marked on: Every part is answered; the SQL runs and returns what was asked; the accessibility exercise is done with the screen reader running.</p>
+        <h3>Week 15</h3>
+        <h4>Module 29: Database Security</h4>
+<ul class="syllabus-list">
+          <li>Database users</li>
+          <li>CREATE USER</li>
+          <li>GRANT</li>
+          <li>REVOKE</li>
+          <li>Role-based access control</li>
+          <li>SQL injection</li>
+          <li>Parameterized queries</li>
+          <li>Database backup security</li>
+          <li>Data privacy and protection</li>
+        </ul>
+        <h4>Practice in the tool:</h4>
+        <p>create a user, grant one privilege, revoke another, and show what the user</p>
+        <p>can reach</p>
+        <h4>Module 30: Database Administration</h4>
+<ul class="syllabus-list">
+          <li>Database backup</li>
+          <li>Database restoration</li>
+          <li>Importing data</li>
+          <li>Exporting data</li>
+          <li>Managing database users</li>
+          <li>Database monitoring</li>
+          <li>Database maintenance</li>
+          <li>Transaction logs</li>
+          <li>Database recovery</li>
+        </ul>
+        <h4>Practice in the tool:</h4>
+        <p>back up a database, restore it, and check that the row counts match</p>
+        <h4>This week’s assessed work: The weekly assessment.</h4>
+        <p>Five theoretical questions, ten SQL</p>
+        <p>coding exercises, one practical database task, one screen-reader accessibility exercise and one weekly revision test, on what that week taught. Deliverable: All five parts, handed in at the end of the week. Marked on: Every part is answered; the SQL runs and returns what was asked; the accessibility exercise is done with the screen reader running.</p>
+        <h3>Week 16</h3>
+        <h4>Module 31: SQL for Data Analytics</h4>
+<ul class="syllabus-list">
+          <li>SQL for business analytics</li>
+          <li>Customer segmentation</li>
+          <li>Sales analysis</li>
+          <li>Revenue analysis</li>
+          <li>Profitability analysis</li>
+          <li>Customer retention</li>
+          <li>Employee analytics</li>
+          <li>HR analytics</li>
+          <li>Financial data analysis</li>
+          <li>Business reporting</li>
+        </ul>
+        <h4>Practice in the tool:</h4>
+        <p>answer five business questions from one dataset with SQL alone</p>
+        <h4>This week’s assessed work: The weekly assessment.</h4>
+        <p>Five theoretical questions, ten SQL</p>
+        <p>coding exercises, one practical database task, one screen-reader accessibility exercise and one weekly revision test, on what that week taught. Deliverable: All five parts, handed in at the end of the week. Marked on: Every part is answered; the SQL runs and returns what was asked; the accessibility exercise is done with the screen reader running.</p>
+        <h3>Week 17</h3>
+        <h4>Module 32: SQL for Data Warehousing</h4>
+<ul class="syllabus-list">
+          <li>Introduction to data warehouses</li>
+          <li>OLTP versus OLAP</li>
+          <li>Fact tables</li>
+          <li>Dimension tables</li>
+          <li>Star schema</li>
+          <li>Snowflake schema</li>
+          <li>ETL fundamentals</li>
+          <li>Data transformation</li>
+          <li>Data quality</li>
+          <li>Data warehouse queries</li>
+        </ul>
+        <h4>Practice in the tool:</h4>
+        <p>design a small star schema and write the query that fills the fact table</p>
+        <h4>This week’s assessed work: The weekly assessment.</h4>
+        <p>Five theoretical questions, ten SQL</p>
+        <p>coding exercises, one practical database task, one screen-reader accessibility exercise and one weekly revision test, on what that week taught. Deliverable: All five parts, handed in at the end of the week. Marked on: Every part is answered; the SQL runs and returns what was asked; the accessibility exercise is done with the screen reader running.</p>
+        <h3>Week 18</h3>
+        <h4>Module 33: SQL with Excel and Power BI</h4>
+<ul class="syllabus-list">
+          <li>Connecting SQL databases to Excel</li>
+          <li>Importing SQL data into Excel</li>
+          <li>SQL queries in Power Query</li>
+          <li>Connecting SQL Server to Power BI</li>
+          <li>Import mode</li>
+          <li>DirectQuery</li>
+          <li>Creating SQL-based reports</li>
+          <li>Combining SQL with DAX</li>
+          <li>Building interactive dashboards</li>
+        </ul>
+        <h4>Practice in the tool:</h4>
+        <p>pull one SQL query into Excel and the same query into Power BI, and</p>
+        <p>refresh both</p>
+        <h4>This week’s assessed work: The weekly assessment.</h4>
+        <p>Five theoretical questions, ten SQL</p>
+        <p>coding exercises, one practical database task, one screen-reader accessibility exercise and one weekly revision test, on what that week taught. Deliverable: All five parts, handed in at the end of the week. Marked on: Every part is answered; the SQL runs and returns what was asked; the accessibility exercise is done with the screen reader running.</p>
+        <h3>Week 19</h3>
+        <h4>Module 34: SQL with Python</h4>
+<ul class="syllabus-list">
+          <li>Introduction to Python database connectivity</li>
+          <li>SQLite with Python</li>
+          <li>MySQL with Python</li>
+          <li>PostgreSQL with Python</li>
+          <li>Connecting Python to databases</li>
+          <li>Reading SQL data into Pandas</li>
+          <li>Writing Pandas data to SQL</li>
+          <li>Automating SQL queries</li>
+          <li>Building data analysis workflows</li>
+        </ul>
+        <h4>Practice in the tool:</h4>
+        <p>connect to the database from Python, run a query, and read the result into</p>
+        <p>a table</p>
+        <h4>This week’s assessed work: The weekly assessment.</h4>
+        <p>Five theoretical questions, ten SQL</p>
+        <p>coding exercises, one practical database task, one screen-reader accessibility exercise and one weekly revision test, on what that week taught. Deliverable: All five parts, handed in at the end of the week. Marked on: Every part is answered; the SQL runs and returns what was asked; the accessibility exercise is done with the screen reader running.</p>
+        <h3>Week 20</h3>
+        <h4>Module 35: Database Design and Architecture</h4>
+<ul class="syllabus-list">
+          <li>Database design principles</li>
+          <li>Entity Relationship Diagrams</li>
+          <li>Entities and attributes</li>
+          <li>One-to-one relationships</li>
+          <li>One-to-many relationships</li>
+          <li>Many-to-many relationships</li>
+          <li>Referential integrity</li>
+          <li>Database schema design</li>
+          <li>Designing scalable databases</li>
+        </ul>
+        <h4>Practice in the tool:</h4>
+        <p>design the tables, keys and relationships for one small system, and write</p>
+        <p>the schema out</p>
+        <h4>This week’s assessed work: The weekly assessment.</h4>
+        <p>Five theoretical questions, ten SQL</p>
+        <p>coding exercises, one practical database task, one screen-reader accessibility exercise and one weekly revision test, on what that week taught. Deliverable: All five parts, handed in at the end of the week. Marked on: Every part is answered; the SQL runs and returns what was asked; the accessibility exercise is done with the screen reader running.</p>
+        <h3>Week 21</h3>
+        <h4>Module 36: SQL Interview Preparation</h4>
+<ul class="syllabus-list">
+          <li>SQL beginner interview questions</li>
+          <li>SQL intermediate interview questions</li>
+          <li>SQL advanced interview questions</li>
+          <li>SQL joins interview problems</li>
+          <li>Subquery interview problems</li>
+          <li>Window function interview problems</li>
+          <li>Query optimization questions</li>
+          <li>Real-world case studies</li>
+          <li>SQL coding assessments</li>
+          <li>SQL technical interview mock tests</li>
+        </ul>
+        <h4>Practice in the tool:</h4>
+        <p>answer ten SQL interview questions aloud and write the query for five of</p>
+        <p>them</p>
+        <h4>This week’s assessed work: The weekly assessment.</h4>
+        <p>Five theoretical questions, ten SQL</p>
+        <p>coding exercises, one practical database task, one screen-reader accessibility exercise and one weekly revision test, on what that week taught. Deliverable: All five parts, handed in at the end of the week. Marked on: Every part is answered; the SQL runs and returns what was asked; the accessibility exercise is done with the screen reader running.</p>
+        <h3>Week 22</h3>
+        <h4>Part 6: Accessibility Training – Dedicated Curriculum</h4>
+        <h4>Module 37: SQL for Screen Reader Users</h4>
+<ul class="syllabus-list">
+          <li>JAWS navigation in SQL editors</li>
+          <li>NVDA navigation in SQL editors</li>
+          <li>Keyboard-only database operations</li>
+          <li>Screen-reader-friendly SQL result tables</li>
+          <li>Reading column headings and row data</li>
+          <li>Navigating database object explorers</li>
+          <li>Executing queries using keyboard shortcuts</li>
+          <li>Understanding SQL error messages</li>
+          <li>Accessible database installation</li>
+          <li>Accessible documentation and learning resources</li>
+        </ul>
+        <h4>Practice in the tool:</h4>
+        <p>run a full query session with NVDA or JAWS, reading the result grid aloud</p>
+        <p>and recording what is not announced</p>
+        <h4>This week’s assessed work: The weekly assessment.</h4>
+        <p>Five theoretical questions, ten SQL</p>
+        <p>coding exercises, one practical database task, one screen-reader accessibility exercise and one weekly revision test, on what that week taught. Deliverable: All five parts, handed in at the end of the week. Marked on: Every part is answered; the SQL runs and returns what was asked; the accessibility exercise is done with the screen reader running.</p>
+        <h3>Week 23</h3>
+        <h4>Module 38: SQL for Low Vision Users</h4>
+<ul class="syllabus-list">
+          <li>Increasing editor font sizes</li>
+          <li>High-contrast editor themes</li>
+          <li>Adjusting SQL result grid display</li>
+          <li>Browser zoom and magnification</li>
+          <li>Windows Magnifier</li>
+          <li>Customizing keyboard shortcuts</li>
+          <li>Reducing visual clutter</li>
+          <li>Working with large datasets</li>
+          <li>Accessible charts and reports</li>
+        </ul>
+        <h4>Practice in the tool:</h4>
+        <p>set the editor for magnification and high contrast, and complete one query</p>
+        <p>session that way</p>
+        <h4>This week’s assessed work: The weekly assessment.</h4>
+        <p>Five theoretical questions, ten SQL</p>
+        <p>coding exercises, one practical database task, one screen-reader accessibility exercise and one weekly revision test, on what that week taught. Deliverable: All five parts, handed in at the end of the week. Marked on: Every part is answered; the SQL runs and returns what was asked; the accessibility exercise is done with the screen reader running.</p>
+        <h3>Week 24</h3>
+        <h4>Module 39: SQL for People with Other Disabilities</h4>
+<ul class="syllabus-list">
+          <li>Keyboard alternatives to mouse operations</li>
+          <li>Voice typing and speech recognition</li>
+          <li>Reducing repetitive keyboard actions</li>
+          <li>Accessible documentation</li>
+          <li>Flexible practice schedules</li>
+          <li>Accessible assessments</li>
+          <li>Alternative project submission formats</li>
+          <li>Working with assistive technologies</li>
+        </ul>
+        <h4>Practice in the tool:</h4>
+        <p>complete one query session keyboard-only with the assistive method you</p>
+        <p>will actually use</p>
+        <h4>This week’s assessed work: The weekly assessment.</h4>
+        <p>Five theoretical questions, ten SQL</p>
+        <p>coding exercises, one practical database task, one screen-reader accessibility exercise and one weekly revision test, on what that week taught. Deliverable: All five parts, handed in at the end of the week. Marked on: Every part is answered; the SQL runs and returns what was asked; the accessibility exercise is done with the screen reader running.</p>
+        <h2>Assessment and certificate</h2>
+        <p>Weights:</p>
+<ul class="syllabus-list">
+          <li>Coursework, meaning the six practical projects and the weekly assessments: 40 percent.</li>
+          <li>Final practical, a task done live or recorded with a time limit: 30 percent.</li>
+          <li>Spoken walkthrough and questions on one project: 20 percent.</li>
+          <li>Attendance and participation: 10 percent.</li>
+          <li>Total: 100 percent.</li>
+        </ul>
+        <p>The pass rule:</p>
+<ul class="syllabus-list">
+          <li>40 percent or more overall, and</li>
+          <li>at least 40 percent on the final practical, and</li>
+          <li>all six practical projects submitted and the two capstone projects completed.</li>
+        </ul>
+        <p>Grades: Pass 40 to 54. Merit 55 to 69. Distinction 70 and above. The score is printed on the certificate, not only the grade. Feedback is spoken and comes within three days of each piece of work. The final practical is a timed task on an unseen database: write ten queries and one report in ninety minutes, with the examiner hearing the screen reader read the query, the error message and the result grid. The certificate states the course name and level, the length and total hours, the date of completion, the overall score and grade, the assessment method in one line, the six practical projects and the two capstone projects, a certificate ID, and the address accessibleknowledgehub@gmail.com for an employer to verify it.</p>
+        <h2>Accessibility</h2>
+<ul class="syllabus-list">
+          <li>The screen reader is on from the first minute of the first class. No lesson begins with “look at the screen”.</li>
+          <li>NVDA is the default; the JAWS route is given wherever the keys or the announcements differ.</li>
+          <li>Every task is keyboard only, taught as keys named aloud in order.</li>
+          <li>The student is taught to hear the context: the statement that ran, the line the error names, the column headings of the result grid, and the number of rows returned</li>
+          <li>Every handout is a tagged PDF or a Word file with real headings. Every chart, image or diagram that carries meaning has alt text, and the course teaches the student to write it.</li>
+          <li>Versions are pinned: Windows 11, MySQL 8 with MySQL Workbench, Microsoft SQL Server with SQL Server Management Studio, PostgreSQL with pgAdmin, SQLite, NVDA 2024 or later, JAWS 2024 or later, and Windows Magnifier.</li>
+          <li>Extra time of 25 percent is given in every assessment by default, and more on request.</li>
+          <li>The final practical is done in the tool itself, with the examiner hearing the screen reader output. No task needs a mouse, colour, drag and drop, or an image-only question.</li>
+          <li>Class recordings and a written summary of each class are provided.</li>
+        </ul>
+        <p>Accessible Study Hub exists to teach this subject to visually impaired people, low vision people and people with disabilities. Every class in this course is built so that a visually impaired or low vision student can follow it from the first minute without asking for an exception: the screen reader is on, the keyboard does the work, and the material is written to be heard.</p>
+        <h2>What comes next</h2>
+        <p>Power BI Complete takes the same data into dashboards, and Excel for Finance covers the spreadsheet side. A student who wants the analytics route should take SQL Complete and Power BI Complete together.</p>
+        <h2>Disclaimer</h2>
+        <p>This course is for education. It is not advice, and nothing in it is a recommendation to act in any particular way. Every decision a student takes with what they learn here is their own.</p>
+        <h2>Daily class timetable</h2>
+        <p>Every class follows this timetable:</p>
+<ul class="syllabus-list">
+          <li>Revision: 5 minutes.</li>
+          <li>Concept explanation: 15 minutes.</li>
+          <li>Live SQL demonstration: 15 minutes.</li>
+          <li>Practical exercises: 20 minutes.</li>
+          <li>Assignment and recap: 5 minutes.</li>
+        </ul>
+        <h2>Practical projects</h2>
+        <p>Complete these projects during the course. Project 1: Employee Management Database</p>
+<ul class="syllabus-list">
+          <li>Create employee database.</li>
+          <li>Store employee details.</li>
+          <li>Calculate department-wise salaries.</li>
+          <li>Generate employee reports.</li>
+        </ul>
+        <p>Project 2: Sales Management System</p>
+<ul class="syllabus-list">
+          <li>Create sales tables.</li>
+          <li>Store customer orders.</li>
+          <li>Calculate total revenue.</li>
+          <li>Identify top-selling products.</li>
+        </ul>
+        <p>Project 3: Banking Database</p>
+<ul class="syllabus-list">
+          <li>Customer records.</li>
+          <li>Account information.</li>
+          <li>Transaction history.</li>
+          <li>Balance and transaction reports.</li>
+        </ul>
+        <p>Project 4: E-commerce Database</p>
+<ul class="syllabus-list">
+          <li>Products and customers.</li>
+          <li>Orders and payments.</li>
+          <li>Product performance.</li>
+          <li>Customer purchase analysis.</li>
+        </ul>
+        <p>Project 5: HR Analytics Database</p>
+<ul class="syllabus-list">
+          <li>Employee attendance.</li>
+          <li>Salary analysis.</li>
+          <li>Employee turnover.</li>
+          <li>Department performance.</li>
+        </ul>
+        <p>Project 6: Stock Market Analysis Database</p>
+<ul class="syllabus-list">
+          <li>Stock price records.</li>
+          <li>Daily returns.</li>
+          <li>Sector-wise analysis.</li>
+          <li>Highest and lowest performing stocks.</li>
+        </ul>
+        <h2>Weekly schedule and assessment</h2>
+        <p>Every week follows this schedule:</p>
+<ul class="syllabus-list">
+          <li>Monday: Learn new concepts.</li>
+          <li>Tuesday: Practice SQL commands.</li>
+          <li>Wednesday: Solve practical problems.</li>
+          <li>Thursday: Complete real-world exercises.</li>
+          <li>Friday: Weekly test and assignment.</li>
+        </ul>
+        <p>The weekly assessment requirements:</p>
+<ul class="syllabus-list">
+          <li>Five theoretical questions.</li>
+          <li>Ten SQL coding exercises.</li>
+          <li>One practical database task.</li>
+          <li>One screen-reader accessibility exercise.</li>
+          <li>One weekly revision test.</li>
+        </ul>
+        <h2>Final capstone projects</h2>
+        <p>At the end of the course, students should complete at least two major projects.</p>
+<ul class="syllabus-list">
+          <li>Complete relational database management system.</li>
+          <li>Business sales analytics database.</li>
+          <li>Banking transaction management system.</li>
+          <li>HR analytics reporting database.</li>
+          <li>E-commerce database with optimized queries.</li>
+          <li>SQL-powered Power BI business intelligence dashboard.</li>
+        </ul>
+        <h2>Software and learning resources</h2>
+<ul class="syllabus-list">
+          <li>MySQL: beginner-friendly database platform.</li>
+          <li>Microsoft SQL Server: enterprise database learning.</li>
+          <li>PostgreSQL: advanced SQL and database development.</li>
+          <li>SQLite: lightweight database for practical exercises.</li>
+        </ul>
+        <h2>A note on accessibility and the tools</h2>
+        <p>SQL itself is text-based, but individual database tools and result grids have different accessibility levels. Test each software version with actual screen-reader users. Teach keyboard-first alternatives and CSV exports when result grids are inaccessible.</p>
+        <h2>Contact and credits</h2>
+        <p>Accessible Study Hub, Hyderabad, India Email: accessibleknowledgehub@gmail.com Prepared by Vishal Jain.</p>
+      </div>
+      <p><a href="courses.html">Back to all courses</a></p>  </div>
+</main>
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div>
+        <p class="footer-title">Accessible Study Hub</p>
+        <p><span data-hi="बाड़मेर, राजस्थान, भारत। ईमेल ">Barmer, Rajasthan, India. Email </span><a href="mailto:accessiblestudyhub@gmail.com">accessiblestudyhub@<wbr>gmail.com</a></p>
+      </div>
+      <div>
+        <h2 class="footer-heading" data-hi="नीति और सुगम्यता">Policies and accessibility</h2>
+        <ul role="list" class="footer-links">
+          <li><a href="accessibilitystatement.html" data-hi="एक्सेसिबिलिटी विवरण">Accessibility Statement</a></li>
+          <li><a href="privacypolicy.html" data-hi="गोपनीयता नीति">Privacy Policy</a></li>
+          <li><a href="termsandconditions.html" data-hi="नियम और शर्तें">Terms and Conditions</a></li>
+        </ul>
+        <p data-hi="यह साइट WCAG 2.2 स्तर AA को पूरा करने का लक्ष्य रखती है।">This site aims to meet WCAG 2.2 Level AA.</p>
+      </div>
+    </div>
+  </div>
+</footer>
+<script src="site.js"></script>
+<script type="module" src="site-auth.js"></script>
+
+</body>
+</html>

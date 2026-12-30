@@ -2,11 +2,11 @@
 export const courseTitles = {
   "ms-office-complete": "MS Office Complete",
   "microsoft-word-basic": "Microsoft Word Basic",
-  "microsoft-word-advanced": "Microsoft Word Advanced",
+  "microsoft-word-advanced": "Microsoft Word Mastery",
   "microsoft-excel-basic": "Microsoft Excel Basic",
   "microsoft-excel-advanced": "Microsoft Excel Advanced",
   "microsoft-powerpoint-basic": "Microsoft PowerPoint Basic",
-  "microsoft-powerpoint-advanced": "Microsoft PowerPoint Advanced",
+  "microsoft-powerpoint-advanced": "Microsoft PowerPoint Mastery",
   "outlook-complete": "Outlook Complete",
   "power-bi-basic": "Power BI Basic",
   "power-bi-advanced": "Power BI Advanced",

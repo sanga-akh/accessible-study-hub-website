@@ -1,0 +1,887 @@
+<!DOCTYPE html>
+<html lang="en-IN" data-lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Microsoft Excel Advanced: course syllabus - Accessible Study Hub</title>
+<meta name="description" content="Course syllabus for Microsoft Excel Advanced: modules, weeks, projects and fees.">
+<link rel="stylesheet" href="styles.css">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+</head>
+<body>
+<a class="skip-link" href="#main">Skip to main content</a>
+<header class="site-header">
+  <div class="wrap">
+    <div class="header-top">
+    <p class="site-name"><a href="index.html">Accessible Study Hub</a></p>
+    <div class="account-bar">
+      <p id="account-bar-status" class="account-status-text" data-hi="साइन इन नहीं हैं।">Not signed in.</p>
+      <ul role="list" class="account-links">
+        <li><button type="button" id="account-bar-signin" class="link-button" aria-expanded="false" aria-controls="account-app" data-hi="साइन इन करें">Sign in</button></li>
+        <li><button type="button" id="account-bar-create" class="link-button" data-hi="नया खाता बनाएँ">Create an account</button></li>
+      </ul>
+      <p id="account-bar-note" class="account-note" role="status" hidden></p>
+      <noscript><p class="account-note">Signing in needs JavaScript, which is switched off in this browser. Everything else on this site works without it: the courses, the pages, and the forms, which open your email app.</p></noscript>
+    </div>
+
+    </div>
+    <nav aria-label="Main" data-aria-hi="मुख्य मेन्यू">
+      <button type="button" id="menu-toggle" class="menu-toggle" aria-expanded="true" aria-controls="main-menu" data-hi="मेन्यू">Menu</button>
+      <div id="main-menu" class="menu-panel">
+          <ul class="nav-list" role="list">
+        <li><a href="index.html" data-hi="होम">Home</a></li>
+        <li><a href="aboutus.html" data-hi="हमारे बारे में">About us</a></li>
+        <li><a href="courses.html" aria-current="page" data-hi="कोर्स">Courses</a></li>
+        <li><a href="registrations.html" data-hi="रजिस्ट्रेशन">Registrations</a></li>
+        <li><a href="downloadtheapp.html" data-hi="ऐप डाउनलोड करें">Download the app</a></li>
+        <li><a href="blog.html" data-hi="ब्लॉग">Blog</a></li>
+        <li><a href="contactus.html" data-hi="संपर्क करें">Contact us</a></li>
+          </ul>
+          <ul class="nav-list nav-legal" role="list">
+        <li><a href="accessibilitystatement.html" data-hi="एक्सेसिबिलिटी विवरण">Accessibility Statement</a></li>
+        <li><a href="privacypolicy.html" data-hi="गोपनीयता नीति">Privacy Policy</a></li>
+        <li><a href="termsandconditions.html" data-hi="नियम और शर्तें">Terms and Conditions</a></li>
+          </ul>
+      </div>
+    </nav>
+    <section id="account-app" class="account-panel" aria-labelledby="account-panel-title" hidden>
+      <h2 id="account-panel-title" data-hi="आपका खाता">Your account</h2>
+      <p id="account-status" role="status"></p>
+
+      <div id="account-signed-in" hidden>
+        <p><span data-hi="आप साइन इन हैं: ">You are signed in as </span><strong id="account-email"></strong><span data-hi="।">.</span></p>
+        <p data-hi="इस वेबसाइट के फ़ॉर्म आपका खाता साथ ले जाते हैं, इसलिए आपको एक ही जानकारी दो बार नहीं देनी पड़ती।">Forms on this website will carry your account with them, so you do not have to give the same details twice.</p>
+
+        <h3 data-hi="आपकी प्रोफ़ाइल">Your profile</h3>
+        <dl id="account-profile" class="account-facts"></dl>
+        <p id="account-profile-empty" role="status" hidden data-hi="इस खाते के साथ अभी कोई प्रोफ़ाइल जानकारी नहीं मिली।">We could not find any profile details saved against this account yet.</p>
+
+        <h3 data-hi="आपके कोर्स">Your courses</h3>
+        <p id="account-courses" role="status" data-hi="आपके खाते के कोर्स देखे जा रहे हैं।">Checking the courses on your account.</p>
+
+        <h3 data-hi="आपके रजिस्ट्रेशन">Your registrations</h3>
+        <p id="account-registrations" role="status" data-hi="आपके खाते के रजिस्ट्रेशन देखे जा रहे हैं।">Checking the registrations on your account.</p>
+
+        <h3 data-hi="आपके सबमिशन">Your submissions</h3>
+        <p id="account-submissions" role="status" data-hi="आपके खाते के सबमिशन देखे जा रहे हैं।">Checking the submissions on your account.</p>
+
+        <p><button type="button" id="account-signout" class="secondary" data-hi="साइन आउट करें">Sign out</button></p>
+      </div>
+
+      <div id="account-signed-out">
+        <h3 data-hi="Google से साइन इन करें">Sign in with Google</h3>
+        <p data-hi="अगर आप Accessible Study Hub ऐप में Google इस्तेमाल करते हैं, तो यहाँ उसी Google खाते से साइन इन करें। यह वही खाता है, नया नहीं।">If you already use Google with the Accessible Study Hub app, sign in here with that same Google account. It is the same account, not a new one.</p>
+        <p><button type="button" id="google-signin" class="secondary" aria-describedby="google-note" data-hi="Google से साइन इन करें">Sign in with Google</button></p>
+        <p id="google-note" role="status"></p>
+
+        <h3 data-hi="अपने ईमेल पते से साइन इन करें">Sign in with your email address</h3>
+        <p data-hi="ऐप में जो खाता आपके पास पहले से है वही इस्तेमाल करें: वही ईमेल पता और पासवर्ड यहाँ भी चलता है।">Use the account you already have in the Android app: the same email address and password work here.</p>
+        <form id="signin-form" class="account-form" novalidate>
+          <p class="error-summary" id="signin-error" role="alert" tabindex="-1" hidden></p>
+          <div class="form-field">
+            <label for="signin-email" data-hi="ईमेल पता">Email address</label>
+            <input type="email" id="signin-email" name="email" autocomplete="email" spellcheck="false" maxlength="254" required>
+          </div>
+          <div class="form-field">
+            <label for="signin-password" data-hi="पासवर्ड">Password</label>
+            <input type="password" id="signin-password" name="password" autocomplete="current-password" required>
+          </div>
+          <p><button type="submit" data-hi="साइन इन करें">Sign in</button></p>
+          <p><button type="button" class="secondary" id="reset-password" data-hi="पासवर्ड भूल गए?">Forgot your password?</button></p>
+          <p id="signin-note" role="status"></p>
+        </form>
+
+        <h3 data-hi="नया खाता बनाएँ">Create an account</h3>
+        <p data-hi="नए हैं? एक खाता बनाएँ और उसे वेबसाइट और ऐप दोनों में इस्तेमाल करें।">New here? Create one account and use it on the website and in the app.</p>
+        <form id="create-form" class="account-form" novalidate>
+          <p class="error-summary" id="create-error" role="alert" tabindex="-1" hidden></p>
+          <div class="form-field">
+            <label for="create-name" data-hi="आपका नाम">Your name</label>
+            <input type="text" id="create-name" name="name" autocomplete="name" maxlength="100" required>
+          </div>
+          <div class="form-field">
+            <label for="create-email" data-hi="ईमेल पता">Email address</label>
+            <input type="email" id="create-email" name="email" autocomplete="email" spellcheck="false" maxlength="254" required>
+          </div>
+          <div class="form-field">
+            <label for="create-password" data-hi="पासवर्ड चुनें">Choose a password</label>
+            <input type="password" id="create-password" name="password" autocomplete="new-password" aria-describedby="create-password-hint" required>
+            <span class="hint" id="create-password-hint" data-hi="कम से कम 6 अक्षर। यही पासवर्ड Android ऐप में भी चलेगा।">At least 6 characters. You will use the same password in the Android app.</span>
+          </div>
+          <p><button type="submit" data-hi="मेरा खाता बनाएँ">Create my account</button></p>
+          <p id="create-note" role="status"></p>
+        </form>
+      </div>
+    </section>
+  </div>
+</header>
+
+<main id="main" tabindex="-1">
+  <div class="wrap">
+      <div class="page-header">
+        <h1>Microsoft Excel Advanced</h1>
+        <p class="lead">Microsoft Excel at analyst standard: advanced formulas, lookups, dynamic arrays, pivot tables, Power Query, Power Pivot, financial modelling, VBA and a dashboard a business runs on.</p>
+      </div>
+      <div class="syllabus">
+        <h2>About this course</h2>
+        <p>This course covers Microsoft Excel Advanced, for business professionals, analysts, accountants, finance learners, managers, entrepreneurs and people with disabilities. It runs in the twenty-seven modules in this order: the advanced environment and references, the mathematical, logical, lookup, text and date function families, dynamic arrays, data management, conditional formatting, tables, pivot tables and pivot charts, advanced charts, what-if analysis and financial modelling, Power Query, Power Pivot and DAX, macros and VBA, financial and business applications, advanced data analysis, integration with the other applications, AI, accessibility, and dashboard development. The twelve assignments, the five major projects and the final assessment close the course. Every module carries a practice line, and every number is proved against a second method before it is trusted.</p>
+        <h2>Course at a glance</h2>
+<ul class="syllabus-list">
+          <li>Course: Microsoft Excel Advanced</li>
+          <li>Group: Microsoft Office</li>
+          <li>Level: Advanced</li>
+          <li>Length: 3 months, 12 weeks</li>
+          <li>Total hours: about 195 hours of student work, of which 60 are live class hours</li>
+          <li>Classes: five one-hour classes a week, Monday to Friday, so 5 live hours a week</li>
+          <li>Weekend: Saturday and Sunday are for the week’s assignment. There are no classes at the weekend.</li>
+          <li>Class length: one hour</li>
+          <li>Modules: 36, three modules a week</li>
+          <li>Format: taught screen-reader first and keyboard only, and taken live, recorded, or one to one</li>
+          <li>Screen readers: NVDA 2024 or later on Windows 11, with the JAWS 2024 route given wherever the keys differ</li>
+          <li>Class size: 12 to 15 students</li>
+          <li>Teacher ratio: one teacher to 12 students, plus a teaching assistant above 12</li>
+          <li>Coursework: one piece of assessed work every week and six projects</li>
+          <li>Fee: Rs 3,000 live</li>
+          <li>Recorded: Rs 2,500</li>
+          <li>Self coaching, one to one: Rs 3,500</li>
+          <li>Status: Coming Soon</li>
+        </ul>
+        <h2>Three ways to take this course</h2>
+<ul class="syllabus-list">
+          <li>Recorded. The classes are watched at any time, to suit the student’s own schedule.</li>
+          <li>Live stream with other members. The class runs live with a group, and the timing is decided by what suits the majority of that group.</li>
+          <li>Self coaching, one to one. The student works at a time they choose, to their own schedule, with the teacher to themselves.</li>
+        </ul>
+        <p>The three fees are in Course at a glance.</p>
+        <h2>How this course is taught</h2>
+        <p>The course is keyboard-first and analytical throughout. Every formula is typed at the keyboard with the screen reader speaking, every result is read back, and every total is proved by a second method before it is trusted. Excel is used with NVDA by default, and the JAWS route is given wherever the keys or the announcements differ.</p>
+        <h2>The time this course takes</h2>
+        <p>The course is also described as seventy to ninety hours of student work in total, which includes the classes, the twelve practical assignments and the five major projects. The course is also described as seventy to ninety hours.</p>
+        <h2>What you will be able to do</h2>
+<ul class="syllabus-list">
+          <li>Analyse large datasets without rebuilding the workbook each time.</li>
+          <li>Write advanced formulas across the logical, lookup, text and date families.</li>
+          <li>Build pivot tables, pivot charts and an interactive dashboard.</li>
+          <li>Automate repetitive work with Power Query and with a recorded or written macro.</li>
+          <li>Perform financial modelling: break-even, EMI, forecasting and sensitivity.</li>
+          <li>Use Power Pivot and an introduction to DAX to model more than one table.</li>
+          <li>Prepare professional business reports that another person can check.</li>
+          <li>Make a workbook accessible and prove it with the Accessibility Checker.</li>
+        </ul>
+        <h2>Prerequisites</h2>
+<ul class="syllabus-list">
+          <li>You know Excel formulas, worksheets and data entry, or you have passed Microsoft Excel Basic.</li>
+          <li>You can type a formula at the keyboard and read a cell’s address and value with a screen reader.</li>
+          <li>You can start NVDA or JAWS and read a window, a dialogue box and a table with it.</li>
+          <li>You have Microsoft Excel on a Windows machine, and Excel 365 if you want the dynamic array functions.</li>
+          <li>No programming experience is needed; the macro module starts from nothing.</li>
+        </ul>
+        <h2>How the course is taught</h2>
+<ul class="syllabus-list">
+          <li>Every class is demonstrated live with the screen reader speaking, and the student follows along on their own machine.</li>
+          <li>Every task is taught from the keyboard, with the keys named aloud in order. Nothing depends on a mouse, on colour, or on seeing the screen.</li>
+          <li>NVDA is the default screen reader. Where JAWS needs a different key or a different setting, both routes are given.</li>
+          <li>Every module carries a practice task in the tool. The modules in a week give that week’s practice, and the week’s single piece of assessed work is set out separately below them.</li>
+          <li>Every week carries one piece of assessed work. It is marked within three days with spoken feedback that names one thing to keep and one thing to change.</li>
+          <li>A failed project may be resubmitted once, within a week, and the resubmission is marked rather than the first attempt.</li>
+          <li>The student receives every handout as a tagged PDF or a Word file with real headings, so it can be navigated by heading with a screen reader.</li>
+        </ul>
+        <h2>Course outline</h2>
+        <p>The course runs for 12 weeks, three modules a week, and 60 one-hour classes. Classes run Monday to Friday, and Saturday and Sunday are for the week’s assignment. Module 1 is the introduction and starts from zero; the last module is integration, where no new technique is taught and the hardest task is done end to end.</p>
+        <h3>Week 1</h3>
+        <h4>Module 1: Advanced Excel environment</h4>
+<ul class="syllabus-list">
+          <li>advanced workbook management</li>
+          <li>managing large worksheets</li>
+          <li>advanced navigation</li>
+          <li>named ranges</li>
+          <li>managing multiple worksheets</li>
+          <li>grouping worksheets</li>
+          <li>protecting worksheets</li>
+          <li>protecting workbooks</li>
+          <li>workbook properties</li>
+          <li>advanced shortcuts</li>
+        </ul>
+        <h4>Practice in the tool:</h4>
+        <p>build a workbook with five named ranges, group three worksheets, protect</p>
+        <p>one sheet and the workbook, and navigate to a named range from the Name Box</p>
+        <h4>Module 2: Advanced cell references and formulas</h4>
+<ul class="syllabus-list">
+          <li>advanced relative references</li>
+          <li>absolute</li>
+          <li>mixed</li>
+          <li>three-dimensional references</li>
+          <li>cross-sheet formulas</li>
+          <li>cross-workbook formulas</li>
+          <li>formula auditing</li>
+          <li>understanding formula errors</li>
+          <li>circular references</li>
+          <li>formula evaluation</li>
+        </ul>
+        <h4>Practice in the tool:</h4>
+        <p>write a cross-sheet formula and a three-dimensional total, trace one</p>
+        <p>formula with the auditing tools, and deliberately create a circular reference and read the error</p>
+        <h4>Module 3: Advanced mathematical and statistical functions: conditional totals</h4>
+<ul class="syllabus-list">
+          <li>SUMIF</li>
+          <li>SUMIFS</li>
+          <li>COUNTIF</li>
+          <li>COUNTIFS</li>
+          <li>AVERAGEIF</li>
+          <li>AVERAGEIFS</li>
+          <li>SUBTOTAL</li>
+          <li>AGGREGATE</li>
+        </ul>
+        <h4>Practice in the tool:</h4>
+        <p>build a summary sheet with SUMIFS, COUNTIFS and AVERAGEIFS</p>
+        <p>across three criteria, and prove one total by filtering the source and reading the status bar</p>
+        <h4>This week’s assessed work: P1, The advanced sales analysis system.</h4>
+        <p>The brief, the</p>
+        <p>deliverable and the marking criteria are set out in full under The six projects.</p>
+        <h3>Week 2</h3>
+        <h4>Module 4: Advanced mathematical and statistical functions: numbers</h4>
+<ul class="syllabus-list">
+          <li>ROUNDUP</li>
+          <li>ROUNDDOWN</li>
+          <li>MOD</li>
+          <li>INT</li>
+          <li>ABS</li>
+          <li>RAND and RANDBETWEEN</li>
+          <li>practical statistical applications</li>
+          <li>where a volatile function belongs</li>
+        </ul>
+        <h4>Practice in the tool:</h4>
+        <p>write a rounding rule for a price list, a MOD test for an alternating row, and</p>
+        <p>a RANDBETWEEN sample that you then freeze to values</p>
+        <h4>Module 5: Advanced logical functions</h4>
+<ul class="syllabus-list">
+          <li>nested IF</li>
+          <li>IFS</li>
+          <li>AND</li>
+          <li>OR</li>
+          <li>NOT</li>
+          <li>IFERROR</li>
+          <li>IFNA</li>
+          <li>SWITCH</li>
+          <li>combining logical functions</li>
+          <li>building decision-making models</li>
+        </ul>
+        <h4>Practice in the tool:</h4>
+        <p>build a decision model with a nested IF, an IFS version of the same rule,</p>
+        <p>and an IFERROR wrapper, and show all three give the same answer</p>
+        <h4>Module 6: Advanced lookup functions: the classics</h4>
+<ul class="syllabus-list">
+          <li>VLOOKUP in depth</li>
+          <li>HLOOKUP in depth</li>
+          <li>INDEX</li>
+          <li>MATCH</li>
+          <li>INDEX and MATCH combined</li>
+          <li>approximate and exact matching</li>
+        </ul>
+        <h4>Practice in the tool:</h4>
+        <p>build an employee lookup with VLOOKUP, then the same lookup with</p>
+        <p>INDEX and MATCH, and show what breaks when a column is inserted</p>
+        <h4>This week’s assessed work: Exercise, the lookup and cleaning pair.</h4>
+        <p>Complete two practical</p>
+        <p>assignments: the multiple-criteria lookup system, and the customer database cleaned with text functions. Hand in both workbooks with a note on the formula that took longest. Deliverable: The two completed assignments and the note. Marked on: Both work; the note is specific; the hand check agrees.</p>
+        <h3>Week 3</h3>
+        <h4>Module 7: Advanced lookup functions: the modern set</h4>
+<ul class="syllabus-list">
+          <li>XLOOKUP</li>
+          <li>XMATCH</li>
+          <li>two-way lookup</li>
+          <li>multiple-criteria lookup</li>
+          <li>error handling</li>
+          <li>the practical employee and product lookup systems</li>
+        </ul>
+        <h4>Practice in the tool:</h4>
+        <p>build a two-way lookup and a multiple-criteria lookup, and make each fail</p>
+        <p>cleanly when the record does not exist</p>
+        <h4>Module 8: Text functions and data cleaning: extraction</h4>
+<ul class="syllabus-list">
+          <li>LEFT</li>
+          <li>RIGHT</li>
+          <li>MID</li>
+          <li>LEN</li>
+          <li>FIND</li>
+          <li>SEARCH</li>
+          <li>extracting and cleaning business data</li>
+        </ul>
+        <h4>Practice in the tool:</h4>
+        <p>split a supplied full name and address column into four clean columns</p>
+        <p>using LEFT, RIGHT, MID, LEN and FIND</p>
+        <h4>Module 9: Text functions and data cleaning: transformation</h4>
+<ul class="syllabus-list">
+          <li>TRIM</li>
+          <li>CLEAN</li>
+          <li>UPPER</li>
+          <li>LOWER</li>
+          <li>PROPER</li>
+          <li>CONCAT</li>
+          <li>TEXTJOIN</li>
+          <li>SUBSTITUTE</li>
+          <li>REPLACE</li>
+          <li>TEXT</li>
+          <li>VALUE</li>
+          <li>a repeatable cleaning routine</li>
+        </ul>
+        <h4>Practice in the tool:</h4>
+        <p>clean a supplied export with stray spaces, wrong case, a currency symbol</p>
+        <p>and a text date, and write the routine down so it can be repeated</p>
+        <h4>This week’s assessed work: P2, The employee analytics system.</h4>
+        <p>The brief, the deliverable</p>
+        <p>and the marking criteria are set out in full under The six projects.</p>
+        <h3>Week 4</h3>
+        <h4>Module 10: Date and time functions</h4>
+<ul class="syllabus-list">
+          <li>DATE</li>
+          <li>DAY</li>
+          <li>MONTH</li>
+          <li>YEAR</li>
+          <li>TODAY</li>
+          <li>NOW</li>
+          <li>DATEDIF</li>
+          <li>EDATE</li>
+          <li>EOMONTH</li>
+          <li>WORKDAY</li>
+          <li>NETWORKDAYS</li>
+          <li>WEEKDAY</li>
+          <li>calculating age</li>
+          <li>calculating employee service periods</li>
+          <li>working-day and deadline calculations</li>
+        </ul>
+        <h4>Practice in the tool:</h4>
+        <p>calculate an age, an employee service period in years and months, and a</p>
+        <p>deadline twenty working days out, skipping a supplied holiday list</p>
+        <h4>Module 11: Dynamic array functions</h4>
+<ul class="syllabus-list">
+          <li>dynamic arrays</li>
+          <li>FILTER</li>
+          <li>SORT</li>
+          <li>SORTBY</li>
+          <li>UNIQUE</li>
+          <li>SEQUENCE</li>
+          <li>TRANSPOSE</li>
+          <li>TAKE</li>
+          <li>DROP</li>
+          <li>CHOOSECOLS</li>
+          <li>CHOOSEROWS</li>
+          <li>VSTACK</li>
+          <li>HSTACK</li>
+          <li>combining them</li>
+          <li>compatibility across Excel versions</li>
+        </ul>
+        <h4>Practice in the tool:</h4>
+        <p>build a report that spills: FILTER the source, SORT it, take the top ten,</p>
+        <p>and show the formula that fails in an older version of Excel</p>
+        <h4>Module 12: Advanced data management: sorting, filters and duplicates</h4>
+<ul class="syllabus-list">
+          <li>advanced sorting</li>
+          <li>multi-level sorting</li>
+          <li>custom sorting</li>
+          <li>advanced filters</li>
+          <li>removing duplicates</li>
+          <li>text to columns</li>
+          <li>flash fill</li>
+          <li>managing inconsistent datasets</li>
+        </ul>
+        <h4>Practice in the tool:</h4>
+        <p>sort a supplied dataset on three levels, run an advanced filter to a second</p>
+        <p>location, and remove the duplicates without losing a real record</p>
+        <h4>This week’s assessed work: Exercise, the calculation pair.</h4>
+        <p>Complete two practical</p>
+        <p>assignments: the employee service-period calculator, and the dynamic report with FILTER and UNIQUE. Hand in both with a note on what breaks in an older Excel. Deliverable: The two completed assignments and the note. Marked on: Both work; the note is specific; the hand check agrees.</p>
+        <h3>Week 5</h3>
+        <h4>Module 13: Advanced data management: consolidation and validation</h4>
+<ul class="syllabus-list">
+          <li>data consolidation</li>
+          <li>data validation</li>
+          <li>dependent drop-down lists</li>
+          <li>consolidating three sources into one table</li>
+          <li>keeping the source honest</li>
+        </ul>
+        <h4>Practice in the tool:</h4>
+        <p>consolidate three supplied monthly files into one clean table and build a</p>
+        <p>dependent drop-down that cannot produce an invalid pair</p>
+        <h4>Module 14: Advanced conditional formatting</h4>
+<ul class="syllabus-list">
+          <li>formula-based formatting</li>
+          <li>multiple conditions</li>
+          <li>duplicate identification</li>
+          <li>highlighting exceptions</li>
+          <li>dynamic formatting</li>
+          <li>data bars</li>
+          <li>colour scales</li>
+          <li>icon sets</li>
+          <li>business rule-based formatting</li>
+          <li>advanced dashboard indicators</li>
+        </ul>
+        <h4>Practice in the tool:</h4>
+        <p>build five formula-based rules on a dashboard sheet, and prove each one</p>
+        <p>by reading the underlying value rather than the colour</p>
+        <h4>Module 15: Excel tables and structured references</h4>
+<ul class="syllabus-list">
+          <li>advanced tables</li>
+          <li>structured references</li>
+          <li>calculated columns</li>
+          <li>total rows</li>
+          <li>dynamic table expansion</li>
+          <li>table-based formulas</li>
+          <li>managing large datasets</li>
+          <li>connecting tables to pivot tables</li>
+        </ul>
+        <h4>Practice in the tool:</h4>
+        <p>convert a dataset to a table, add a calculated column with a structured</p>
+        <p>reference, add three records and show the totals and the pivot source both followed</p>
+        <h4>This week’s assessed work: Exercise, the pivot pair.</h4>
+        <p>Complete two practical assignments:</p>
+        <p>the pivot table sales analysis, and the interactive pivot chart. Hand in both and say which slicer you would give a manager. Deliverable: The two completed assignments and the note. Marked on: Both work; the note is specific; the hand check agrees.</p>
+        <h3>Week 6</h3>
+        <h4>Module 16: PivotTables: building</h4>
+<ul class="syllabus-list">
+          <li>an introduction to pivot tables</li>
+          <li>creating one</li>
+          <li>rows, columns, values and filters</li>
+          <li>summarising</li>
+          <li>grouping dates and numbers</li>
+          <li>sorting results</li>
+          <li>filtering</li>
+        </ul>
+        <h4>Practice in the tool:</h4>
+        <p>build a pivot table from the supplied sales data, group the dates by month,</p>
+        <p>sort the regions by value and filter to one product line</p>
+        <h4>Module 17: PivotTables: extending</h4>
+<ul class="syllabus-list">
+          <li>calculated fields</li>
+          <li>slicers</li>
+          <li>timelines</li>
+          <li>refreshing</li>
+          <li>pivot table reports</li>
+          <li>what breaks a pivot table and how to fix it</li>
+        </ul>
+        <h4>Practice in the tool:</h4>
+        <p>add a calculated field, connect a slicer and a timeline to two pivot tables,</p>
+        <p>refresh after changing the source and record what broke</p>
+        <h4>Module 18: PivotCharts and interactive reporting</h4>
+<ul class="syllabus-list">
+          <li>creating pivot charts</li>
+          <li>chart types</li>
+          <li>combining charts</li>
+          <li>formatting</li>
+          <li>slicers and chart interaction</li>
+          <li>dynamic chart titles</li>
+          <li>interactive reports</li>
+          <li>presenting business insights</li>
+        </ul>
+        <h4>Practice in the tool:</h4>
+        <p>build an interactive report page with one pivot chart, two slicers and a title</p>
+        <p>that changes with the selection</p>
+        <h4>This week’s assessed work: P3, The personal finance and investment analysis.</h4>
+        <p>The brief,</p>
+        <p>the deliverable and the marking criteria are set out in full under The six projects.</p>
+        <h3>Week 7</h3>
+        <h4>Module 19: Advanced charts and data visualisation</h4>
+<ul class="syllabus-list">
+          <li>combo charts</li>
+          <li>secondary axis</li>
+          <li>waterfall</li>
+          <li>histogram</li>
+          <li>Pareto</li>
+          <li>scatter</li>
+          <li>bubble</li>
+          <li>box and whisker</li>
+          <li>sparklines</li>
+          <li>dynamic charts</li>
+          <li>dashboard visualisation principles</li>
+          <li>avoiding misleading visualisations</li>
+        </ul>
+        <h4>Practice in the tool:</h4>
+        <p>build six chart types from supplied data, and write one line on each saying</p>
+        <p>what it shows that a table would not</p>
+        <h4>Module 20: What-if analysis and financial modelling</h4>
+<ul class="syllabus-list">
+          <li>goal seek</li>
+          <li>scenario manager</li>
+          <li>data tables</li>
+          <li>one-variable and two-variable data tables</li>
+          <li>a Solver introduction</li>
+          <li>break-even analysis</li>
+          <li>profit and loss modelling</li>
+          <li>revenue forecasting</li>
+          <li>loan EMI calculations</li>
+          <li>interest calculations</li>
+          <li>investment growth calculations</li>
+          <li>sensitivity analysis</li>
+        </ul>
+        <h4>Practice in the tool:</h4>
+        <p>build a break-even model, a loan EMI calculator and a two-variable</p>
+        <p>sensitivity table, and write the sentence each model supports</p>
+        <h4>Module 21: Power Query: getting data in</h4>
+<ul class="syllabus-list">
+          <li>an introduction to Power Query</li>
+          <li>importing Excel data</li>
+          <li>CSV</li>
+          <li>text files</li>
+          <li>data from folders</li>
+          <li>connecting to supported databases and sources</li>
+          <li>removing unwanted columns</li>
+          <li>filtering rows</li>
+          <li>changing data types</li>
+        </ul>
+        <h4>Practice in the tool:</h4>
+        <p>import a folder of twelve monthly CSVs in one query, remove the columns</p>
+        <p>you do not need and set the data types</p>
+        <h4>This week’s assessed work: Exercise, the modelling pair.</h4>
+        <p>Complete two practical</p>
+        <p>assignments: the break-even analysis, and the loan EMI calculator. Hand in both and prove one figure by hand. Deliverable: The two completed assignments and the note. Marked on: Both work; the note is specific; the hand check agrees.</p>
+        <h3>Week 8</h3>
+        <h4>Module 22: Power Query: shaping and combining</h4>
+<ul class="syllabus-list">
+          <li>splitting and merging columns</li>
+          <li>appending queries</li>
+          <li>merging queries</li>
+          <li>grouping data</li>
+          <li>unpivoting columns</li>
+          <li>refreshing queries</li>
+          <li>an introduction to the M language</li>
+        </ul>
+        <h4>Practice in the tool:</h4>
+        <p>append two years of files, merge a lookup table, unpivot a wide sheet to</p>
+        <p>rows, and refresh the whole thing in one action</p>
+        <h4>Module 23: Power Pivot and data modelling</h4>
+<ul class="syllabus-list">
+          <li>an introduction to Power Pivot</li>
+          <li>data models</li>
+          <li>relationships between tables</li>
+          <li>primary and foreign keys</li>
+          <li>creating relationships</li>
+          <li>star schemas</li>
+          <li>measures and calculated columns</li>
+          <li>an introduction to DAX</li>
+          <li>SUM and COUNT</li>
+          <li>CALCULATE</li>
+          <li>DISTINCTCOUNT</li>
+          <li>RELATED</li>
+          <li>a time intelligence introduction</li>
+          <li>reports from data models</li>
+        </ul>
+        <h4>Practice in the tool:</h4>
+        <p>build a star schema in the data model, create three measures including</p>
+        <p>one with CALCULATE, and build a pivot table that uses them</p>
+        <h4>Module 24: Macros and VBA: recording and running</h4>
+<ul class="syllabus-list">
+          <li>an introduction to automation</li>
+          <li>macros</li>
+          <li>recording macros</li>
+          <li>running macros</li>
+          <li>editing recorded macros</li>
+          <li>macro security and trusted files</li>
+        </ul>
+        <h4>Practice in the tool:</h4>
+        <p>record a macro that formats a report, run it three times, open the code it</p>
+        <p>wrote and edit one line</p>
+        <h4>This week’s assessed work: Exercise, the Power Query and Power Pivot pair.</h4>
+        <p>Complete</p>
+        <p>two practical assignments: data imported and cleaned with Power Query, and a data model with Power Pivot. Hand in both and say what each one saves you next month. Deliverable: The two completed assignments and the note. Marked on: Both work; the note is specific; the hand check agrees.</p>
+        <h3>Week 9</h3>
+        <h4>Module 25: Macros and VBA: writing code</h4>
+<ul class="syllabus-list">
+          <li>an introduction to VBA</li>
+          <li>the VBA editor</li>
+          <li>variables and data types</li>
+          <li>conditions</li>
+          <li>loops</li>
+          <li>working with ranges</li>
+          <li>automating formatting</li>
+          <li>automating repetitive tasks</li>
+          <li>simple automated reports</li>
+        </ul>
+        <h4>Practice in the tool:</h4>
+        <p>write a loop that runs your macro across three sheets, with a condition that</p>
+        <p>skips an empty one</p>
+        <h4>Module 26: Advanced financial and business applications</h4>
+<ul class="syllabus-list">
+          <li>sales analysis</li>
+          <li>profitability analysis</li>
+          <li>budget preparation</li>
+          <li>cash flow tracking</li>
+          <li>financial statement analysis</li>
+          <li>inventory management</li>
+          <li>employee performance analysis</li>
+          <li>payroll calculations</li>
+          <li>customer analysis</li>
+          <li>business forecasting</li>
+          <li>stock and investment tracking</li>
+          <li>portfolio return calculations</li>
+          <li>risk and performance metrics</li>
+        </ul>
+        <h4>Practice in the tool:</h4>
+        <p>build one of these for a real business, and write the one page that says</p>
+        <p>what it shows and what it does not</p>
+        <h4>Module 27: Advanced data analysis</h4>
+<ul class="syllabus-list">
+          <li>descriptive statistics</li>
+          <li>mean, median and mode</li>
+          <li>variance and standard deviation</li>
+          <li>correlation</li>
+          <li>a regression introduction</li>
+          <li>trend analysis</li>
+          <li>the forecast sheet</li>
+          <li>moving averages</li>
+          <li>identifying outliers</li>
+          <li>analysing business performance</li>
+          <li>interpreting data and communicating insights</li>
+        </ul>
+        <h4>Practice in the tool:</h4>
+        <p>run the descriptive statistics on a supplied dataset, find the outliers, and</p>
+        <p>write five sentences a manager could act on</p>
+        <h4>This week’s assessed work: P4, The business financial model.</h4>
+        <p>The brief, the deliverable</p>
+        <p>and the marking criteria are set out in full under The six projects.</p>
+        <h3>Week 10</h3>
+        <h4>Module 28: Excel integration with other applications</h4>
+<ul class="syllabus-list">
+          <li>Excel and Word</li>
+          <li>Excel and PowerPoint</li>
+          <li>Excel and Outlook</li>
+          <li>importing and exporting data</li>
+          <li>connecting Excel to Power BI</li>
+          <li>CSV files</li>
+          <li>an introduction to external data connections</li>
+          <li>sharing reports</li>
+          <li>cloud-based workbook collaboration</li>
+        </ul>
+        <h4>Practice in the tool:</h4>
+        <p>link a table into Word and a chart into PowerPoint, so that both update</p>
+        <p>when the workbook changes, and export the workbook to a CSV without breaking a date</p>
+        <h4>Module 29: AI and Excel</h4>
+<ul class="syllabus-list">
+          <li>AI in spreadsheets</li>
+          <li>Copilot where available</li>
+          <li>asking AI to explain a formula</li>
+          <li>generating formulas with AI</li>
+          <li>analysing data with AI</li>
+          <li>identifying errors</li>
+          <li>creating insights and summaries</li>
+          <li>AI for data cleaning</li>
+          <li>verifying AI-generated formulas</li>
+          <li>responsible use of business data with AI</li>
+        </ul>
+        <h4>Practice in the tool:</h4>
+        <p>ask an assistant for three formulas, test each against a hand calculation,</p>
+        <p>and record which one was wrong and why</p>
+        <h4>Module 30: Accessibility and assistive technology: navigating and reading</h4>
+<ul class="syllabus-list">
+          <li>advanced keyboard navigation</li>
+          <li>JAWS and NVDA Excel commands</li>
+          <li>reading formulas and cell values</li>
+          <li>navigating pivot tables with screen readers</li>
+          <li>keyboard-only data analysis</li>
+        </ul>
+        <h4>Practice in the tool:</h4>
+        <p>navigate your own workbook by keyboard only, read a pivot table with the</p>
+        <p>screen reader, and record what could not be reached</p>
+        <h4>This week’s assessed work: Exercise, the automation pair.</h4>
+        <p>Complete two practical</p>
+        <p>assignments: a recorded macro, and an advanced business dashboard. Hand in both with the macro security setting you chose and why. Deliverable: The two completed assignments and the note. Marked on: Both work; the note is specific; the hand check agrees.</p>
+        <h3>Week 11</h3>
+        <h4>Module 31: Accessibility and assistive technology: structure and output</h4>
+<ul class="syllabus-list">
+          <li>accessible workbook structure</li>
+          <li>meaningful sheet names</li>
+          <li>clear column headings</li>
+          <li>accessible tables</li>
+          <li>accessible charts and descriptions</li>
+          <li>low-vision display and magnification</li>
+          <li>accessible dashboards</li>
+          <li>testing workbook accessibility</li>
+        </ul>
+        <h4>Practice in the tool:</h4>
+        <p>add a description to every chart, rename every sheet meaningfully, and</p>
+        <p>pass the Accessibility Checker on your dashboard</p>
+        <h4>Module 32: Advanced reporting and dashboard development</h4>
+<ul class="syllabus-list">
+          <li>understanding dashboards</li>
+          <li>defining business KPIs</li>
+          <li>selecting relevant metrics</li>
+          <li>preparing source datasets</li>
+          <li>pivot tables</li>
+          <li>pivot charts</li>
+          <li>slicers</li>
+          <li>interactive dashboards</li>
+          <li>dashboard layouts</li>
+          <li>management reports</li>
+          <li>updating dashboards</li>
+          <li>presenting insights</li>
+        </ul>
+        <h4>Practice in the tool:</h4>
+        <p>build the one-page dashboard for a real business: three KPIs, one trend,</p>
+        <p>one exception list, and a written line under each number</p>
+        <h4>Module 33: Practical assignments</h4>
+<ul class="syllabus-list">
+          <li>the multiple-criteria lookup system</li>
+          <li>the customer database cleaned with text functions</li>
+          <li>the employee service-period calculator</li>
+          <li>the dynamic report with FILTER and UNIQUE</li>
+          <li>the pivot table sales analysis</li>
+          <li>the interactive pivot chart</li>
+          <li>the break-even analysis</li>
+          <li>the loan EMI calculator</li>
+          <li>the Power Query import and clean</li>
+          <li>the Power Pivot data model</li>
+          <li>the recorded macro</li>
+          <li>the advanced business dashboard</li>
+        </ul>
+        <h4>Practice in the tool:</h4>
+        <p>complete the twelve practical assignments and hand them in as one</p>
+        <p>workbook set with a note on each</p>
+        <h4>This week’s assessed work: P5, The automated reporting system.</h4>
+        <p>The brief, the deliverable</p>
+        <p>and the marking criteria are set out in full under The six projects.</p>
+        <h3>Week 12</h3>
+        <h4>Module 34: Major projects</h4>
+<ul class="syllabus-list">
+          <li>the advanced sales analysis system</li>
+          <li>the employee analytics system</li>
+          <li>the personal finance and investment analysis</li>
+          <li>the business financial model</li>
+          <li>the automated reporting system</li>
+        </ul>
+        <h4>Practice in the tool:</h4>
+        <p>start the five major projects and agree the reader and the deadline for</p>
+        <p>each with your teacher</p>
+        <h4>Module 35: Final assessment</h4>
+<ul class="syllabus-list">
+          <li>the advanced formula examination</li>
+          <li>the lookup functions practical</li>
+          <li>the data cleaning examination</li>
+          <li>the pivot table and pivot chart test</li>
+          <li>the Power Query practical</li>
+          <li>the financial modelling test</li>
+          <li>the VBA and automation exercise</li>
+          <li>the dashboard development task</li>
+          <li>the accessibility assessment</li>
+          <li>the final project presentation</li>
+        </ul>
+        <h4>Practice in the tool:</h4>
+        <p>sit the advanced formula examination and the lookup practical, then</p>
+        <p>prepare the final project presentation</p>
+        <h4>Module 36: Integration: the model handed over</h4>
+<ul class="syllabus-list">
+          <li>No new technique. The student finishes the five major projects, runs the accessibility assessment on their own workbooks, proves every key number against a second method, and hands over the model with its one-page guide. Then the portfolio is assembled against the marked rubrics and a ten-minute walkthrough is recorded</li>
+        </ul>
+        <h4>Practice in the tool:</h4>
+        <p>finish the five major projects, prove every key number against a second</p>
+        <p>method, and hand over the model with its one-page guide</p>
+        <h4>This week’s assessed work: P6, The final project and its handover.</h4>
+        <p>The brief, the</p>
+        <p>deliverable and the marking criteria are set out in full under The six projects.</p>
+        <h2>The six projects</h2>
+        <p>The six projects are a ladder. Each one removes a support and adds a demand, and the six together become the portfolio an employer sees.</p>
+        <h3>P1: The advanced sales analysis system</h3>
+        <p>Set in week 1. Due at the end of week 2. A distributor gives you two years of sales by product, region and month. Build a system, not a sheet: Power Query to bring the files in, a data model with the product and region tables, pivot tables for the analysis and a summary that names the three findings. Every number must be traceable.</p>
+<ul class="syllabus-list">
+          <li>Deliverable: The workbook, the query, and the three findings.</li>
+          <li>Marked on: The query refreshes; the model is a star; the findings reconcile.</li>
+          <li>Time: 5 hours.</li>
+        </ul>
+        <h3>P2: The employee analytics system</h3>
+        <p>Set in week 3. Due at the end of week 3. Build the HR workbook: a cleaned staff list from a dirty export, service periods with DATEDIF, a multiple-criteria lookup for grade and salary band, an attendance pivot and a page of five KPIs. Then write what the data cannot tell you about performance.</p>
+<ul class="syllabus-list">
+          <li>Deliverable: The workbook and the honest limits note.</li>
+          <li>Marked on: The lookups hold; the KPIs are defined; the limits are real.</li>
+          <li>Time: 5 hours.</li>
+        </ul>
+        <h3>P3: The personal finance and investment analysis</h3>
+        <p>Set in week 6. Due at the end of week 4. Build a model for a household: income, expenses, savings rate, a loan EMI schedule, an investment growth projection and a two-variable sensitivity table on the rate and the years. Every assumption sits in its own input cell with a note beside it.</p>
+<ul class="syllabus-list">
+          <li>Deliverable: The model and the assumption sheet.</li>
+          <li>Marked on: Inputs are separate; the EMI is right; the sensitivity table works.</li>
+          <li>Time: 4 hours.</li>
+        </ul>
+        <h3>P4: The business financial model</h3>
+        <p>Set in week 9. Due at the end of week 5. Build a twelve-month financial model for a small business: revenue build, cost base, profit and loss, cash flow, break-even and a scenario switch. Then a one-page board summary that names the decision the numbers support and the assumption that would break it.</p>
+<ul class="syllabus-list">
+          <li>Deliverable: The model, the scenario switch and the board page.</li>
+          <li>Marked on: The model balances; the scenario works; the board page is honest.</li>
+          <li>Time: 6 hours.</li>
+        </ul>
+        <h3>P5: The automated reporting system</h3>
+        <p>Set in week 11. Due at the end of week 6. Build the monthly report so it runs itself: a Power Query import, a pivot refresh, a macro that formats the output, and a dashboard page. Hand it over with a note saying what to do when it fails at six in the morning.</p>
+<ul class="syllabus-list">
+          <li>Deliverable: The workbook, the macro and the failure note.</li>
+          <li>Marked on: One action refreshes everything; the macro is safe; the note is usable.</li>
+          <li>Time: 5 hours.</li>
+        </ul>
+        <h3>P6: The final project and its handover</h3>
+        <p>Set in week 12. Due two weeks after the course ends. Finish the five major projects as one portfolio and present the dashboard to somebody who has not seen the course, with the screen reader running. Then write the handover: what each workbook does, which cells may be typed into, what it costs to run and where it fails.</p>
+<ul class="syllabus-list">
+          <li>Deliverable: The portfolio, the recording and the handover page.</li>
+          <li>Marked on: The portfolio is complete; the dashboard reads aloud; the handover is honest.</li>
+          <li>Time: 10 hours.</li>
+        </ul>
+        <h2>Assessment and certificate</h2>
+        <p>Weights:</p>
+<ul class="syllabus-list">
+          <li>Coursework, meaning the six projects and the weekly work: 40 percent.</li>
+          <li>Final practical, a task done live or recorded with a time limit: 30 percent.</li>
+          <li>Spoken walkthrough and questions on one project: 20 percent.</li>
+          <li>Attendance and participation: 10 percent.</li>
+        </ul>
+        <p>The pass rule:</p>
+<ul class="syllabus-list">
+          <li>40 percent or more overall, and</li>
+          <li>at least 40 percent on the final practical, and</li>
+          <li>all six projects submitted.</li>
+        </ul>
+        <p>Grades: Pass 40 to 54. Merit 55 to 69. Distinction 70 and above. The score is printed on the certificate, not only the grade. Feedback is spoken and comes within three days of each piece of work. The final practical is a 60-minute task on an unseen 300-row export: clean it, build a lookup, a PivotTable and one chart, and write three sentences on what the data shows. The certificate states the course name and level, the length and total hours, the date of completion, the overall score and grade, the assessment method in one line, the six project titles, a certificate ID, and the address accessibleknowledgehub@gmail.com for an employer to verify it.</p>
+        <h2>Accessibility</h2>
+<ul class="syllabus-list">
+          <li>The screen reader is on from the first minute of the first class. No lesson begins with “look at the screen”.</li>
+          <li>NVDA is the default; the JAWS route is given wherever the keys or the announcements differ.</li>
+          <li>Every task is keyboard only, taught as keys named aloud in order.</li>
+          <li>The student is taught to hear the context: the cell address, value, formula and number format, and the row and column headers in a table or PivotTable.</li>
+          <li>Every handout is a tagged PDF or a Word file with real headings. Every chart, image or diagram that carries meaning has alt text, and the course teaches the student to write it.</li>
+          <li>Versions are pinned: Windows 11, Microsoft 365 Excel (desktop), NVDA 2024 or later, JAWS 2024 or later.</li>
+          <li>Extra time of 25 percent is given in every assessment by default, and more on request.</li>
+          <li>The final practical is done in the tool itself, with the examiner hearing the screen reader output. No task needs a mouse, colour, drag and drop, or an image-only question.</li>
+          <li>Class recordings and a written summary of each class are provided.</li>
+        </ul>
+        <p>Accessible Study Hub exists to teach this subject to visually impaired people, low vision people and people with disabilities. Every class in this course is built so that a visually impaired or low vision student can follow it from the first minute without asking for an exception: the screen reader is on, the keyboard does the work, and the material is written to be heard.</p>
+        <h2>What comes next</h2>
+        <p>This course is the analyst standard in Excel. What comes next is Power BI Advanced or Power BI Complete, which take the same model and measures into a published, secured report, or SQL Complete, which fixes the data before it ever reaches a workbook.</p>
+        <h2>Disclaimer</h2>
+        <p>This course is for education. It is not advice, and nothing in it is a recommendation to act in any particular way. Every decision a student takes with what they learn here is their own.</p>
+        <h2>Final assessment</h2>
+        <p>The course ends with ten assessments: an advanced formula examination; a lookup functions practical; a data cleaning examination; a pivot table and pivot chart test; a Power Query practical; a financial modelling test; a VBA and automation exercise; a dashboard development task; an accessibility assessment; and the final project presentation.</p>
+        <h2>The practical assignments</h2>
+        <p>Twelve assignments run through the course and each one is marked: a multiple-criteria lookup system; a customer database cleaned with text functions; an employee service-period calculator; a dynamic report with FILTER and UNIQUE; a pivot table sales analysis; an interactive pivot chart; a break-even analysis; a loan EMI calculator; data imported and cleaned with Power Query; a data model with Power Pivot; a recorded macro; and an advanced business dashboard.</p>
+        <h2>Contact and credits</h2>
+        <p>Accessible Study Hub, Hyderabad, India Email: accessibleknowledgehub@gmail.com Prepared by Vishal Jain.</p>
+      </div>
+      <p><a href="courses.html">Back to all courses</a></p>  </div>
+</main>
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div>
+        <p class="footer-title">Accessible Study Hub</p>
+        <p><span data-hi="बाड़मेर, राजस्थान, भारत। ईमेल ">Barmer, Rajasthan, India. Email </span><a href="mailto:accessiblestudyhub@gmail.com">accessiblestudyhub@<wbr>gmail.com</a></p>
+      </div>
+      <div>
+        <h2 class="footer-heading" data-hi="नीति और सुगम्यता">Policies and accessibility</h2>
+        <ul role="list" class="footer-links">
+          <li><a href="accessibilitystatement.html" data-hi="एक्सेसिबिलिटी विवरण">Accessibility Statement</a></li>
+          <li><a href="privacypolicy.html" data-hi="गोपनीयता नीति">Privacy Policy</a></li>
+          <li><a href="termsandconditions.html" data-hi="नियम और शर्तें">Terms and Conditions</a></li>
+        </ul>
+        <p data-hi="यह साइट WCAG 2.2 स्तर AA को पूरा करने का लक्ष्य रखती है।">This site aims to meet WCAG 2.2 Level AA.</p>
+      </div>
+    </div>
+  </div>
+</footer>
+<script src="site.js"></script>
+<script type="module" src="site-auth.js"></script>
+
+</body>
+</html>

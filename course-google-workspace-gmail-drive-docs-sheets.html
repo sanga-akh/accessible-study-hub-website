@@ -1,0 +1,930 @@
+<!DOCTYPE html>
+<html lang="en-IN" data-lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Google Workspace (Gmail, Drive, Docs, Sheets): course syllabus - Accessible Study Hub</title>
+<meta name="description" content="Course syllabus for Google Workspace (Gmail, Drive, Docs, Sheets): modules, weeks, projects and fees.">
+<link rel="stylesheet" href="styles.css">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+</head>
+<body>
+<a class="skip-link" href="#main">Skip to main content</a>
+<header class="site-header">
+  <div class="wrap">
+    <div class="header-top">
+    <p class="site-name"><a href="index.html">Accessible Study Hub</a></p>
+    <div class="account-bar">
+      <p id="account-bar-status" class="account-status-text" data-hi="साइन इन नहीं हैं।">Not signed in.</p>
+      <ul role="list" class="account-links">
+        <li><button type="button" id="account-bar-signin" class="link-button" aria-expanded="false" aria-controls="account-app" data-hi="साइन इन करें">Sign in</button></li>
+        <li><button type="button" id="account-bar-create" class="link-button" data-hi="नया खाता बनाएँ">Create an account</button></li>
+      </ul>
+      <p id="account-bar-note" class="account-note" role="status" hidden></p>
+      <noscript><p class="account-note">Signing in needs JavaScript, which is switched off in this browser. Everything else on this site works without it: the courses, the pages, and the forms, which open your email app.</p></noscript>
+    </div>
+
+    </div>
+    <nav aria-label="Main" data-aria-hi="मुख्य मेन्यू">
+      <button type="button" id="menu-toggle" class="menu-toggle" aria-expanded="true" aria-controls="main-menu" data-hi="मेन्यू">Menu</button>
+      <div id="main-menu" class="menu-panel">
+          <ul class="nav-list" role="list">
+        <li><a href="index.html" data-hi="होम">Home</a></li>
+        <li><a href="aboutus.html" data-hi="हमारे बारे में">About us</a></li>
+        <li><a href="courses.html" aria-current="page" data-hi="कोर्स">Courses</a></li>
+        <li><a href="registrations.html" data-hi="रजिस्ट्रेशन">Registrations</a></li>
+        <li><a href="downloadtheapp.html" data-hi="ऐप डाउनलोड करें">Download the app</a></li>
+        <li><a href="blog.html" data-hi="ब्लॉग">Blog</a></li>
+        <li><a href="contactus.html" data-hi="संपर्क करें">Contact us</a></li>
+          </ul>
+          <ul class="nav-list nav-legal" role="list">
+        <li><a href="accessibilitystatement.html" data-hi="एक्सेसिबिलिटी विवरण">Accessibility Statement</a></li>
+        <li><a href="privacypolicy.html" data-hi="गोपनीयता नीति">Privacy Policy</a></li>
+        <li><a href="termsandconditions.html" data-hi="नियम और शर्तें">Terms and Conditions</a></li>
+          </ul>
+      </div>
+    </nav>
+    <section id="account-app" class="account-panel" aria-labelledby="account-panel-title" hidden>
+      <h2 id="account-panel-title" data-hi="आपका खाता">Your account</h2>
+      <p id="account-status" role="status"></p>
+
+      <div id="account-signed-in" hidden>
+        <p><span data-hi="आप साइन इन हैं: ">You are signed in as </span><strong id="account-email"></strong><span data-hi="।">.</span></p>
+        <p data-hi="इस वेबसाइट के फ़ॉर्म आपका खाता साथ ले जाते हैं, इसलिए आपको एक ही जानकारी दो बार नहीं देनी पड़ती।">Forms on this website will carry your account with them, so you do not have to give the same details twice.</p>
+
+        <h3 data-hi="आपकी प्रोफ़ाइल">Your profile</h3>
+        <dl id="account-profile" class="account-facts"></dl>
+        <p id="account-profile-empty" role="status" hidden data-hi="इस खाते के साथ अभी कोई प्रोफ़ाइल जानकारी नहीं मिली।">We could not find any profile details saved against this account yet.</p>
+
+        <h3 data-hi="आपके कोर्स">Your courses</h3>
+        <p id="account-courses" role="status" data-hi="आपके खाते के कोर्स देखे जा रहे हैं।">Checking the courses on your account.</p>
+
+        <h3 data-hi="आपके रजिस्ट्रेशन">Your registrations</h3>
+        <p id="account-registrations" role="status" data-hi="आपके खाते के रजिस्ट्रेशन देखे जा रहे हैं।">Checking the registrations on your account.</p>
+
+        <h3 data-hi="आपके सबमिशन">Your submissions</h3>
+        <p id="account-submissions" role="status" data-hi="आपके खाते के सबमिशन देखे जा रहे हैं।">Checking the submissions on your account.</p>
+
+        <p><button type="button" id="account-signout" class="secondary" data-hi="साइन आउट करें">Sign out</button></p>
+      </div>
+
+      <div id="account-signed-out">
+        <h3 data-hi="Google से साइन इन करें">Sign in with Google</h3>
+        <p data-hi="अगर आप Accessible Study Hub ऐप में Google इस्तेमाल करते हैं, तो यहाँ उसी Google खाते से साइन इन करें। यह वही खाता है, नया नहीं।">If you already use Google with the Accessible Study Hub app, sign in here with that same Google account. It is the same account, not a new one.</p>
+        <p><button type="button" id="google-signin" class="secondary" aria-describedby="google-note" data-hi="Google से साइन इन करें">Sign in with Google</button></p>
+        <p id="google-note" role="status"></p>
+
+        <h3 data-hi="अपने ईमेल पते से साइन इन करें">Sign in with your email address</h3>
+        <p data-hi="ऐप में जो खाता आपके पास पहले से है वही इस्तेमाल करें: वही ईमेल पता और पासवर्ड यहाँ भी चलता है।">Use the account you already have in the Android app: the same email address and password work here.</p>
+        <form id="signin-form" class="account-form" novalidate>
+          <p class="error-summary" id="signin-error" role="alert" tabindex="-1" hidden></p>
+          <div class="form-field">
+            <label for="signin-email" data-hi="ईमेल पता">Email address</label>
+            <input type="email" id="signin-email" name="email" autocomplete="email" spellcheck="false" maxlength="254" required>
+          </div>
+          <div class="form-field">
+            <label for="signin-password" data-hi="पासवर्ड">Password</label>
+            <input type="password" id="signin-password" name="password" autocomplete="current-password" required>
+          </div>
+          <p><button type="submit" data-hi="साइन इन करें">Sign in</button></p>
+          <p><button type="button" class="secondary" id="reset-password" data-hi="पासवर्ड भूल गए?">Forgot your password?</button></p>
+          <p id="signin-note" role="status"></p>
+        </form>
+
+        <h3 data-hi="नया खाता बनाएँ">Create an account</h3>
+        <p data-hi="नए हैं? एक खाता बनाएँ और उसे वेबसाइट और ऐप दोनों में इस्तेमाल करें।">New here? Create one account and use it on the website and in the app.</p>
+        <form id="create-form" class="account-form" novalidate>
+          <p class="error-summary" id="create-error" role="alert" tabindex="-1" hidden></p>
+          <div class="form-field">
+            <label for="create-name" data-hi="आपका नाम">Your name</label>
+            <input type="text" id="create-name" name="name" autocomplete="name" maxlength="100" required>
+          </div>
+          <div class="form-field">
+            <label for="create-email" data-hi="ईमेल पता">Email address</label>
+            <input type="email" id="create-email" name="email" autocomplete="email" spellcheck="false" maxlength="254" required>
+          </div>
+          <div class="form-field">
+            <label for="create-password" data-hi="पासवर्ड चुनें">Choose a password</label>
+            <input type="password" id="create-password" name="password" autocomplete="new-password" aria-describedby="create-password-hint" required>
+            <span class="hint" id="create-password-hint" data-hi="कम से कम 6 अक्षर। यही पासवर्ड Android ऐप में भी चलेगा।">At least 6 characters. You will use the same password in the Android app.</span>
+          </div>
+          <p><button type="submit" data-hi="मेरा खाता बनाएँ">Create my account</button></p>
+          <p id="create-note" role="status"></p>
+        </form>
+      </div>
+    </section>
+  </div>
+</header>
+
+<main id="main" tabindex="-1">
+  <div class="wrap">
+      <div class="page-header">
+        <h1>Google Workspace (Gmail, Drive, Docs, Sheets)</h1>
+        <p class="lead">Google Workspace - Complete Professional Certification Training The whole of Google Workspace, beginner to advanced and accessibility first, in one hundred modules, from a Google account to a scripted, integrated and accessible system.</p>
+      </div>
+      <div class="syllabus">
+        <h2>About this course</h2>
+        <p>This is the complete Google Workspace course: one hundred modules from beginner to advanced, accessibility first, taught entirely from the keyboard with a screen reader. It begins with the account, the applications and the accessibility settings, then works through Google Docs, Sheets and Drive in depth, then Gmail, Slides, Forms, Meet, Calendar, Chat, Keep and Sites, and ends with security, administration, automation, Apps Script, integrations and a capstone project. Every module carries a practical exercise, every week carries one piece of assessed work, and six projects build a complete accessible Workspace system for a small organisation.</p>
+        <h2>Course at a glance</h2>
+<ul class="syllabus-list">
+          <li>Course: Google Workspace (Gmail, Drive, Docs, Sheets)</li>
+          <li>Group: Career</li>
+          <li>Provider: Accessible Study Hub</li>
+          <li>Level: Beginner to Advanced</li>
+          <li>Length: 5 months, 20 weeks</li>
+          <li>Total hours: about 300 hours of student work, of which 100 are live class hours</li>
+          <li>Classes: five one-hour classes a week, Monday to Friday, so 5 live hours a week</li>
+          <li>Weekend: Saturday and Sunday are for the week’s assignment. There are no classes at the weekend.</li>
+          <li>Class length: one hour</li>
+          <li>Modules: 100, with the integration inside the final module, five a week across twenty weeks</li>
+          <li>Format: taught screen-reader first and keyboard only, and taken live, recorded, or one to one</li>
+          <li>Screen readers: NVDA 2024 or later on Windows 11, with the JAWS 2024 route given wherever the keys differ, and TalkBack for the mobile lessons</li>
+          <li>Class size: 12 to 15 students</li>
+          <li>Teacher ratio: one teacher to 12 students, plus a teaching assistant above 12</li>
+          <li>Coursework: one piece of assessed work every week, taken from the practical exercise attached to that week’s modules, and six projects of which the capstone is completed</li>
+          <li>Fee: Rs 4,000 live</li>
+          <li>Recorded: Rs 3,500</li>
+          <li>Self coaching, one to one: Rs 5,000</li>
+          <li>Status: Coming Soon</li>
+        </ul>
+        <h2>Three ways to take this course</h2>
+<ul class="syllabus-list">
+          <li>Recorded. The classes are watched at any time, to suit the student’s own schedule.</li>
+          <li>Live stream with other members. The class runs live with a group, and the timing is decided by what suits the majority of that group.</li>
+          <li>Self coaching, one to one. The student works at a time they choose, to their own schedule, with the teacher to themselves.</li>
+        </ul>
+        <p>The three fees are in Course at a glance.</p>
+        <h2>Course introduction</h2>
+        <p>The course covers Google Docs, Google Sheets, Google Slides, Gmail, Google Drive, Google Forms, Google Meet, Google Calendar, Google Chat, Google Sites, Google Keep and Google Workspace administration. The whole curriculum is designed around keyboard accessibility, screen readers, magnification, voice typing, TalkBack, JAWS, NVDA and accessible document creation. It is designed for blind users, people with low vision, people with visual impairments, people with physical disabilities, neurodivergent learners, students, teachers, working professionals and entrepreneurs. The course has two parts. The first is the complete curriculum of one hundred modules, set out below in order, from the account and its accessibility settings through every application to administration, automation and a capstone project. The second is the practical training syllabus, which gives the teaching content, the practical exercises and the accessibility skills for each application.</p>
+        <h2>The ten sections</h2>
+        <p>Section 1, Google Workspace fundamentals: modules 1 to 10. Section 2, Google Docs: modules 11 to 30. Section 3, Google Sheets: modules 31 to 55. Section 4, Google Drive: modules 56 to 66. Section 5, Gmail: modules 67 to 79. Section 6, Google Slides: modules 80 to 87. Section 7, Google Forms: modules 88 to 92. Section 8, Google Meet and Calendar: modules 93 to 97. Section 9, Google Chat, Keep and Sites: modules 98 and 99. Section 10, professional and advanced skills: module 100, security, administration, automation, Apps Script, integrations and the capstone project.</p>
+        <h2>What you will be able to do</h2>
+<ul class="syllabus-list">
+          <li>Create and secure a Google account and set up its accessibility options.</li>
+          <li>Write, structure and share documents that a screen reader can navigate.</li>
+          <li>Build spreadsheets with formulas, lookups, validation, pivot tables and accessible charts.</li>
+          <li>Organise, share and recover files in Google Drive, including shared drives.</li>
+          <li>Run an inbox with labels, filters, search operators and a professional signature.</li>
+          <li>Build presentations and forms that are usable by keyboard and by screen reader.</li>
+          <li>Run accessible online meetings with captions and shared material.</li>
+          <li>Manage a calendar, invitations and a team chat space.</li>
+          <li>Administer a Workspace: users, groups, shared drives, security and storage.</li>
+          <li>Automate a task and write a small Apps Script, then integrate two applications in a capstone system.</li>
+        </ul>
+        <h2>Prerequisites</h2>
+<ul class="syllabus-list">
+          <li>You can use a computer and a browser, or you have passed Basic Computer.</li>
+          <li>You have a Google account, or you will create one in module 3.</li>
+          <li>You have NVDA, JAWS or TalkBack installed, and you can move around a browser with it.</li>
+          <li>No previous experience of Google Workspace is needed.</li>
+        </ul>
+        <h2>How the course is taught</h2>
+<ul class="syllabus-list">
+          <li>Every class is demonstrated live with the screen reader speaking, and the student follows along on their own machine.</li>
+          <li>Every task is taught from the keyboard, with the keys named aloud in order. Nothing depends on a mouse, on colour, or on seeing the screen.</li>
+          <li>TalkBack is the screen reader throughout. Every gesture is named aloud, performed once, then repeated with the phone in the hand.</li>
+          <li>Every module carries a practice task in the tool. The modules in a week give that week’s practice, and the week’s single piece of assessed work is set out separately below them.</li>
+          <li>Every week carries one piece of assessed work. It is marked within three days with spoken feedback that names one thing to keep and one thing to change.</li>
+          <li>A failed project may be resubmitted once, within a week, and the resubmission is marked rather than the first attempt.</li>
+          <li>The student receives every handout as a tagged PDF or a Word file with real headings, so it can be navigated by heading with a screen reader.</li>
+        </ul>
+        <h2>Course outline</h2>
+        <p>The course runs for 20 weeks and 100 one-hour classes, and the 100 modules run five a week across twenty weeks, so the outline below shows the week each module starts. Classes run Monday to Friday, and Saturday and Sunday are for the week’s assignment. Module 1 is the introduction and starts from zero; the last module is integration, where no new technique is taught and the hardest task is done end to end.</p>
+        <h3>Week 1</h3>
+        <h4>Module 1: Introduction to Google Workspace</h4>
+        <h4>Practice in the tool:</h4>
+        <p>open a Google account and name, from the interface, five Workspace</p>
+        <p>applications and what each is for</p>
+        <h4>Module 2: Google Workspace applications overview</h4>
+        <h4>Practice in the tool:</h4>
+        <p>list every application in the suite and write one line on the job it does</p>
+        <h4>Module 3: Creating a Google Account</h4>
+        <h4>Practice in the tool:</h4>
+        <p>create an account from the keyboard, complete the recovery details and</p>
+        <p>sign in again from a fresh browser</p>
+        <h4>Module 4: Understanding Google Account settings</h4>
+        <h4>Practice in the tool:</h4>
+        <p>find the security, privacy and accessibility settings and change one setting</p>
+        <p>you will keep</p>
+        <h4>Module 5: Navigating the Google Workspace interface</h4>
+        <h4>Practice in the tool:</h4>
+        <p>move between applications with the app launcher and the address bar,</p>
+        <p>without a mouse</p>
+        <h4>This week’s assessed work: The week’s practical work.</h4>
+        <p>Open a Google account and name,</p>
+        <p>from the interface, five Workspace applications and what each is for. List every application in the suite and write one line on the job it does. Create an account from the keyboard, complete the recovery details and sign in again from a fresh browser. Find the security, privacy and accessibility settings and change one setting you will keep. Move between applications with the app launcher and the address bar, without a mouse. Deliverable: The finished work and a one-line note on what it taught you. Marked on: It is complete; it works with a screen reader; the note is honest.</p>
+        <h3>Week 2</h3>
+        <h4>Module 6: Google Workspace on desktop and mobile</h4>
+        <h4>Practice in the tool:</h4>
+        <p>open the same document on a computer and a phone and find three</p>
+        <p>differences in the interface</p>
+        <h4>Module 7: Keyboard accessibility fundamentals</h4>
+        <h4>Practice in the tool:</h4>
+        <p>complete a task in each of three applications using only the keyboard, and</p>
+        <p>record the keys used</p>
+        <h4>Module 8: Screen readers: JAWS, NVDA and TalkBack</h4>
+        <h4>Practice in the tool:</h4>
+        <p>read one document and one spreadsheet with your screen reader and</p>
+        <p>record what it announces and what it skips</p>
+        <h4>Module 9: Browser accessibility and magnification</h4>
+        <h4>Practice in the tool:</h4>
+        <p>set magnification and a high-contrast theme, then read a page and record</p>
+        <p>what changed</p>
+        <h4>Module 10: Accessibility settings and personalization</h4>
+        <h4>Practice in the tool:</h4>
+        <p>set up the accessibility options you will keep and write a one-page note on</p>
+        <p>why each one</p>
+        <h4>This week’s assessed work: The week’s practical work.</h4>
+        <p>Open the same document on a</p>
+        <p>computer and a phone and find three differences in the interface. Complete a task in each of three applications using only the keyboard, and record the keys used. Read one document and one spreadsheet with your screen reader and record what it announces and what it skips. Set magnification and a high-contrast theme, then read a page and record what changed. Set up the accessibility options you will keep and write a one-page note on why each one. Deliverable: The finished work and a one-line note on what it taught you. Marked on: It is complete; it works with a screen reader; the note is honest.</p>
+        <h3>Week 3</h3>
+        <h4>Module 11: Introduction to Google Docs</h4>
+        <h4>Practice in the tool:</h4>
+        <p>create a document, type a paragraph and find the menus by keyboard</p>
+        <h4>Module 12: Creating and opening documents</h4>
+        <h4>Practice in the tool:</h4>
+        <p>create a document from the template gallery and open an existing one by</p>
+        <p>search</p>
+        <h4>Module 13: Understanding the Docs interface</h4>
+        <h4>Practice in the tool:</h4>
+        <p>identify the menu bar, toolbar, editing area and status bar by keyboard</p>
+        <h4>Module 14: Keyboard navigation in Google Docs</h4>
+        <h4>Practice in the tool:</h4>
+        <p>move by character, word, paragraph and heading through a two-page</p>
+        <p>document using only keys</p>
+        <h4>Module 15: Screen reader support in Google Docs</h4>
+        <h4>Practice in the tool:</h4>
+        <p>read and edit a document with the screen reader, including a table and a</p>
+        <p>heading</p>
+        <h4>This week’s assessed work: The week’s practical work.</h4>
+        <p>Create a document, type a</p>
+        <p>paragraph and find the menus by keyboard. Create a document from the template gallery and open an existing one by search. Identify the menu bar, toolbar, editing area and status bar by keyboard. Move by character, word, paragraph and heading through a two-page document using only keys. Read and edit a document with the screen reader, including a table and a heading. Deliverable: The finished work and a one-line note on what it taught you. Marked on: It is complete; it works with a screen reader; the note is honest.</p>
+        <h3>Week 4</h3>
+        <h4>Module 16: Typing, selecting and editing text</h4>
+        <h4>Practice in the tool:</h4>
+        <p>select by word, sentence and block, then cut, copy, paste and undo a set</p>
+        <p>of edits</p>
+        <h4>Module 17: Text formatting and paragraph formatting</h4>
+        <h4>Practice in the tool:</h4>
+        <p>apply bold, italics, alignment, spacing and indents, and clear the</p>
+        <p>formatting afterwards</p>
+        <h4>Module 18: Headings and document structure</h4>
+        <h4>Practice in the tool:</h4>
+        <p>build a document with three heading levels and navigate it by heading with</p>
+        <p>the screen reader</p>
+        <h4>Module 19: Lists, numbering and indentation</h4>
+        <h4>Practice in the tool:</h4>
+        <p>build a numbered list, a bulleted list and a nested list, and change the level</p>
+        <p>by keyboard</p>
+        <h4>Module 20: Tables and accessible table formatting</h4>
+        <h4>Practice in the tool:</h4>
+        <p>insert a table, add a header row, and add alt text to the table</p>
+        <h4>This week’s assessed work: P1, The accessible document set.</h4>
+        <p>The brief, the deliverable</p>
+        <p>and the marking criteria are set out in full under The six projects.</p>
+        <h3>Week 5</h3>
+        <h4>Module 21: Page setup and margins</h4>
+        <h4>Practice in the tool:</h4>
+        <p>set orientation, margins and page size, and check the change in print</p>
+        <p>preview</p>
+        <h4>Module 22: Headers, footers and page numbers</h4>
+        <h4>Practice in the tool:</h4>
+        <p>add a header, a footer and page numbers, with a different first page</p>
+        <h4>Module 23: Inserting images and alternative text</h4>
+        <h4>Practice in the tool:</h4>
+        <p>insert an image and write alt text that says what the image is for</p>
+        <h4>Module 24: Links, bookmarks and document navigation</h4>
+        <h4>Practice in the tool:</h4>
+        <p>add a link and a bookmark and jump between them by keyboard</p>
+        <h4>Module 25: Voice typing and speech-to-text</h4>
+        <h4>Practice in the tool:</h4>
+        <p>dictate a paragraph with voice typing, then correct it by keyboard</p>
+        <h4>This week’s assessed work: The week’s practical work.</h4>
+        <p>Set orientation, margins and page</p>
+        <p>size, and check the change in print preview. Add a header, a footer and page numbers, with a different first page. Insert an image and write alt text that says what the image is for. Add a link and a bookmark and jump between them by keyboard. Dictate a paragraph with voice typing, then correct it by keyboard. Deliverable: The finished work and a one-line note on what it taught you. Marked on: It is complete; it works with a screen reader; the note is honest.</p>
+        <h3>Week 6</h3>
+        <h4>Module 26: Comments and suggestions mode</h4>
+        <h4>Practice in the tool:</h4>
+        <p>leave a comment, make a suggestion, and accept one change</p>
+        <h4>Module 27: Collaboration and document sharing</h4>
+        <h4>Practice in the tool:</h4>
+        <p>share a document at two permission levels and check what each recipient</p>
+        <p>can do</p>
+        <h4>Module 28: Templates and document styles</h4>
+        <h4>Practice in the tool:</h4>
+        <p>build a template with your own styles and create a document from it</p>
+        <h4>Module 29: Downloading and exporting documents</h4>
+        <h4>Practice in the tool:</h4>
+        <p>export a document as PDF and as Word, and check the headings survived</p>
+        <h4>Module 30: Advanced Google Docs productivity</h4>
+        <h4>Practice in the tool:</h4>
+        <p>build a long document with a table of contents, a heading structure and</p>
+        <p>cross-references</p>
+        <h4>This week’s assessed work: The week’s practical work.</h4>
+        <p>Leave a comment, make a</p>
+        <p>suggestion, and accept one change. Share a document at two permission levels and check what each recipient can do. Build a template with your own styles and create a document from it. Export a document as PDF and as Word, and check the headings survived. Build a long document with a table of contents, a heading structure and cross-references. Deliverable: The finished work and a one-line note on what it taught you. Marked on: It is complete; it works with a screen reader; the note is honest.</p>
+        <h3>Week 7</h3>
+        <h4>Module 31: Introduction to Google Sheets</h4>
+        <h4>Practice in the tool:</h4>
+        <p>create a spreadsheet, enter a row of data and find the menus by keyboard</p>
+        <h4>Module 32: Creating spreadsheets and worksheets</h4>
+        <h4>Practice in the tool:</h4>
+        <p>create a workbook with three sheets and rename, copy and reorder them</p>
+        <h4>Module 33: Rows, columns and cells</h4>
+        <h4>Practice in the tool:</h4>
+        <p>insert and delete rows and columns, and resize them without a mouse</p>
+        <h4>Module 34: Keyboard navigation in Sheets</h4>
+        <h4>Practice in the tool:</h4>
+        <p>move through a data range by keyboard, including jumping to the last cell</p>
+        <h4>Module 35: Screen reader accessibility in Sheets</h4>
+        <h4>Practice in the tool:</h4>
+        <p>read a range, a formula and a header row with the screen reader, and</p>
+        <p>record what it announces</p>
+        <h4>This week’s assessed work: The week’s practical work.</h4>
+        <p>Create a spreadsheet, enter a row</p>
+        <p>of data and find the menus by keyboard. Create a workbook with three sheets and rename, copy and reorder them. Insert and delete rows and columns, and resize them without a mouse. Move through a data range by keyboard, including jumping to the last cell. Read a range, a formula and a header row with the screen reader, and record what it announces. Deliverable: The finished work and a one-line note on what it taught you. Marked on: It is complete; it works with a screen reader; the note is honest.</p>
+        <h3>Week 8</h3>
+        <h4>Module 36: Entering and editing data</h4>
+        <h4>Practice in the tool:</h4>
+        <p>enter a table of twenty rows and correct three errors by keyboard</p>
+        <h4>Module 37: Formatting cells and ranges</h4>
+        <h4>Practice in the tool:</h4>
+        <p>apply number formats, borders, fill and text wrapping to a range</p>
+        <h4>Module 38: Number, date and currency formats</h4>
+        <h4>Practice in the tool:</h4>
+        <p>format a column of amounts as currency and a column of dates as dates,</p>
+        <p>and check the sort</p>
+        <h4>Module 39: Sorting and filtering data</h4>
+        <h4>Practice in the tool:</h4>
+        <p>sort a table by two columns and filter it to one category</p>
+        <h4>Module 40: Basic mathematical formulas</h4>
+        <h4>Practice in the tool:</h4>
+        <p>write formulas for addition, subtraction, multiplication, division and</p>
+        <p>percentages</p>
+        <h4>This week’s assessed work: P2, The business workbook.</h4>
+        <p>The brief, the deliverable and the</p>
+        <p>marking criteria are set out in full under The six projects.</p>
+        <h3>Week 9</h3>
+        <h4>Module 41: SUM, AVERAGE, MIN and MAX</h4>
+        <h4>Practice in the tool:</h4>
+        <p>write the four functions over a real range and check each answer by hand</p>
+        <h4>Module 42: COUNT, COUNTA and COUNTIF</h4>
+        <h4>Practice in the tool:</h4>
+        <p>count numbers, non-blank cells and one condition, and explain the</p>
+        <p>difference</p>
+        <h4>Module 43: IF, AND, OR and nested IF</h4>
+        <h4>Practice in the tool:</h4>
+        <p>write a nested IF that grades a marks column and a formula that combines</p>
+        <p>AND and OR</p>
+        <h4>Module 44: VLOOKUP and HLOOKUP</h4>
+        <h4>Practice in the tool:</h4>
+        <p>look up a value from a second sheet with VLOOKUP and from a row with</p>
+        <p>HLOOKUP</p>
+        <h4>Module 45: XLOOKUP and INDEX-MATCH</h4>
+        <h4>Practice in the tool:</h4>
+        <p>repeat the lookups with XLOOKUP and with INDEX-MATCH and say</p>
+        <p>which you would keep</p>
+        <h4>This week’s assessed work: The week’s practical work.</h4>
+        <p>Write the four functions over a real</p>
+        <p>range and check each answer by hand. Count numbers, non-blank cells and one condition, and explain the difference. Write a nested IF that grades a marks column and a formula that combines AND and OR. Look up a value from a second sheet with VLOOKUP and from a row with HLOOKUP. Repeat the lookups with XLOOKUP and with INDEX-MATCH and say which you would keep. Deliverable: The finished work and a one-line note on what it taught you. Marked on: It is complete; it works with a screen reader; the note is honest.</p>
+        <h3>Week 10</h3>
+        <h4>Module 46: Text functions and date functions</h4>
+        <h4>Practice in the tool:</h4>
+        <p>join, split, trim and change the case of text, then calculate a date</p>
+        <p>difference</p>
+        <h4>Module 47: Conditional formatting</h4>
+        <h4>Practice in the tool:</h4>
+        <p>highlight a range by rule and explain what the rule tests</p>
+        <h4>Module 48: Data validation and dropdown lists</h4>
+        <h4>Practice in the tool:</h4>
+        <p>add a dropdown list and a validation rule that rejects a wrong entry</p>
+        <h4>Module 49: Charts and accessible data visualization</h4>
+        <h4>Practice in the tool:</h4>
+        <p>build a chart, give it a title and a description, and put the data table beside</p>
+        <p>it</p>
+        <h4>Module 50: Pivot tables and summaries</h4>
+        <h4>Practice in the tool:</h4>
+        <p>build a pivot table that summarises a sales sheet by region and month</p>
+        <h4>This week’s assessed work: The week’s practical work.</h4>
+        <p>Join, split, trim and change the case</p>
+        <p>of text, then calculate a date difference. Highlight a range by rule and explain what the rule tests. Add a dropdown list and a validation rule that rejects a wrong entry. Build a chart, give it a title and a description, and put the data table beside it. Build a pivot table that summarises a sales sheet by region and month. Deliverable: The finished work and a one-line note on what it taught you. Marked on: It is complete; it works with a screen reader; the note is honest.</p>
+        <h3>Week 11</h3>
+        <h4>Module 51: Importing and exporting data</h4>
+        <h4>Practice in the tool:</h4>
+        <p>import a CSV, fix one wrong data type, and export the sheet as CSV and</p>
+        <p>as PDF</p>
+        <h4>Module 52: Protecting sheets and ranges</h4>
+        <h4>Practice in the tool:</h4>
+        <p>protect a range and a sheet, then test what a second account can edit</p>
+        <h4>Module 53: Collaboration and comments</h4>
+        <h4>Practice in the tool:</h4>
+        <p>share a sheet, leave a comment, assign it and resolve it</p>
+        <h4>Module 54: Advanced spreadsheet analysis</h4>
+        <h4>Practice in the tool:</h4>
+        <p>build a summary sheet that answers three business questions from a data</p>
+        <p>sheet</p>
+        <h4>Module 55: Google Sheets practical business projects</h4>
+        <h4>Practice in the tool:</h4>
+        <p>complete a business workbook end to end: data, formulas, a pivot table, a</p>
+        <p>chart and a summary</p>
+        <h4>This week’s assessed work: The week’s practical work.</h4>
+        <p>Import a CSV, fix one wrong data</p>
+        <p>type, and export the sheet as CSV and as PDF. Protect a range and a sheet, then test what a second account can edit. Share a sheet, leave a comment, assign it and resolve it. Build a summary sheet that answers three business questions from a data sheet. Complete a business workbook end to end: data, formulas, a pivot table, a chart and a summary. Deliverable: The finished work and a one-line note on what it taught you. Marked on: It is complete; it works with a screen reader; the note is honest.</p>
+        <h3>Week 12</h3>
+        <h4>Module 56: Introduction to Google Drive</h4>
+        <h4>Practice in the tool:</h4>
+        <p>open Drive, find My Drive and Shared drives, and explain what each holds</p>
+        <h4>Module 57: Creating folders and organizing files</h4>
+        <h4>Practice in the tool:</h4>
+        <p>build a folder structure three levels deep and move five files into it by</p>
+        <p>keyboard</p>
+        <h4>Module 58: Uploading and downloading files</h4>
+        <h4>Practice in the tool:</h4>
+        <p>upload a document and a spreadsheet, then download both and check</p>
+        <p>them</p>
+        <h4>Module 59: Keyboard navigation in Drive</h4>
+        <h4>Practice in the tool:</h4>
+        <p>move through the file list, open a file and return, using only the keyboard</p>
+        <h4>Module 60: Screen reader accessibility in Drive</h4>
+        <h4>Practice in the tool:</h4>
+        <p>read the file list and the details pane with the screen reader and record</p>
+        <p>what it announces</p>
+        <h4>This week’s assessed work: P3, The organised Drive and inbox.</h4>
+        <p>The brief, the deliverable</p>
+        <p>and the marking criteria are set out in full under The six projects.</p>
+        <h3>Week 13</h3>
+        <h4>Module 61: Searching and locating documents</h4>
+        <h4>Practice in the tool:</h4>
+        <p>find a file by name, by type and by owner using the search bar and its</p>
+        <p>filters</p>
+        <h4>Module 62: File sharing and permission management</h4>
+        <h4>Practice in the tool:</h4>
+        <p>share a file at three permission levels and check what each recipient sees</p>
+        <h4>Module 63: Managing shared drives</h4>
+        <h4>Practice in the tool:</h4>
+        <p>create a shared drive folder, add a member and set their role</p>
+        <h4>Module 64: Version history and file recovery</h4>
+        <h4>Practice in the tool:</h4>
+        <p>restore an earlier version of a document and recover a deleted file from</p>
+        <p>the bin</p>
+        <h4>Module 65: Offline access and synchronization</h4>
+        <h4>Practice in the tool:</h4>
+        <p>turn on offline access and open a document with the network off</p>
+        <h4>This week’s assessed work: The week’s practical work.</h4>
+        <p>Find a file by name, by type and by</p>
+        <p>owner using the search bar and its filters. Share a file at three permission levels and check what each recipient sees. Create a shared drive folder, add a member and set their role. Restore an earlier version of a document and recover a deleted file from the bin. Turn on offline access and open a document with the network off. Deliverable: The finished work and a one-line note on what it taught you. Marked on: It is complete; it works with a screen reader; the note is honest.</p>
+        <h3>Week 14</h3>
+        <h4>Module 66: Storage management and security</h4>
+        <h4>Practice in the tool:</h4>
+        <p>check storage use, find the largest files and set up two-step verification</p>
+        <h4>Module 67: Introduction to Gmail</h4>
+        <h4>Practice in the tool:</h4>
+        <p>open Gmail, read the inbox and identify the labels, the reading pane and</p>
+        <p>the toolbar by keyboard</p>
+        <h4>Module 68: Creating and configuring Gmail</h4>
+        <h4>Practice in the tool:</h4>
+        <p>set up a signature, a display name and the inbox layout you will keep</p>
+        <h4>Module 69: Inbox navigation and organization</h4>
+        <h4>Practice in the tool:</h4>
+        <p>move through the inbox by keyboard, archive, and return to the inbox</p>
+        <h4>Module 70: Keyboard shortcuts in Gmail</h4>
+        <h4>Practice in the tool:</h4>
+        <p>turn on shortcuts and complete five actions without touching the mouse</p>
+        <h4>This week’s assessed work: The week’s practical work.</h4>
+        <p>Check storage use, find the largest</p>
+        <p>files and set up two-step verification. Open Gmail, read the inbox and identify the labels, the reading pane and the toolbar by keyboard. Set up a signature, a display name and the inbox layout you will keep. Move through the inbox by keyboard, archive, and return to the inbox. Turn on shortcuts and complete five actions without touching the mouse. Deliverable: The finished work and a one-line note on what it taught you. Marked on: It is complete; it works with a screen reader; the note is honest.</p>
+        <h3>Week 15</h3>
+        <h4>Module 71: Screen reader support in Gmail</h4>
+        <h4>Practice in the tool:</h4>
+        <p>read a message, its headers and its attachments with the screen reader</p>
+        <h4>Module 72: Composing and formatting emails</h4>
+        <h4>Practice in the tool:</h4>
+        <p>write a message with a subject, a greeting, a structured body and a</p>
+        <p>signature</p>
+        <h4>Module 73: Attachments and file sharing</h4>
+        <h4>Practice in the tool:</h4>
+        <p>attach a file from Drive and from the computer, and check the recipient’s</p>
+        <p>access</p>
+        <h4>Module 74: Reply, reply all and forwarding</h4>
+        <h4>Practice in the tool:</h4>
+        <p>reply, reply all and forward with a note, and explain when each is right</p>
+        <h4>Module 75: Labels, categories and filters</h4>
+        <h4>Practice in the tool:</h4>
+        <p>create three labels and a filter that files one sender automatically</p>
+        <h4>This week’s assessed work: The week’s practical work.</h4>
+        <p>Read a message, its headers and</p>
+        <p>its attachments with the screen reader. Write a message with a subject, a greeting, a structured body and a signature. Attach a file from Drive and from the computer, and check the recipient’s access. Reply, reply all and forward with a note, and explain when each is right. Create three labels and a filter that files one sender automatically. Deliverable: The finished work and a one-line note on what it taught you. Marked on: It is complete; it works with a screen reader; the note is honest.</p>
+        <h3>Week 16</h3>
+        <h4>Module 76: Search operators and advanced search</h4>
+        <h4>Practice in the tool:</h4>
+        <p>find a message by sender, date, attachment and label using search</p>
+        <p>operators</p>
+        <h4>Module 77: Spam, phishing and email security</h4>
+        <h4>Practice in the tool:</h4>
+        <p>identify three phishing signs in a sample message and report it</p>
+        <h4>Module 78: Signatures, vacation replies and scheduling</h4>
+        <h4>Practice in the tool:</h4>
+        <p>set a vacation reply and schedule a message to send later</p>
+        <h4>Module 79: Gmail productivity and professional communication</h4>
+        <h4>Practice in the tool:</h4>
+        <p>write and file five professional messages that each do one job</p>
+        <h4>Module 80: Introduction to Google Slides</h4>
+        <h4>Practice in the tool:</h4>
+        <p>create a presentation, add a slide and find the menus by keyboard</p>
+        <h4>This week’s assessed work: P4, The accessible presentation and form.</h4>
+        <p>The brief, the</p>
+        <p>deliverable and the marking criteria are set out in full under The six projects.</p>
+        <h3>Week 17</h3>
+        <h4>Module 81: Creating and editing presentations</h4>
+        <h4>Practice in the tool:</h4>
+        <p>build a five-slide deck with a title, an agenda and three content slides</p>
+        <h4>Module 82: Themes, layouts and slide formatting</h4>
+        <h4>Practice in the tool:</h4>
+        <p>apply a theme, choose a layout and keep the formatting consistent</p>
+        <h4>Module 83: Keyboard accessibility in Slides</h4>
+        <h4>Practice in the tool:</h4>
+        <p>build and reorder slides using only the keyboard</p>
+        <h4>Module 84: Screen reader navigation in Slides</h4>
+        <h4>Practice in the tool:</h4>
+        <p>move between slides and read the speaker notes with the screen reader</p>
+        <h4>Module 85: Images, alternative text and diagrams</h4>
+        <h4>Practice in the tool:</h4>
+        <p>add an image and a diagram, and give each alt text</p>
+        <h4>This week’s assessed work: The week’s practical work.</h4>
+        <p>Build a five-slide deck with a title,</p>
+        <p>an agenda and three content slides. Apply a theme, choose a layout and keep the formatting consistent. Build and reorder slides using only the keyboard. Move between slides and read the speaker notes with the screen reader. Add an image and a diagram, and give each alt text. Deliverable: The finished work and a one-line note on what it taught you. Marked on: It is complete; it works with a screen reader; the note is honest.</p>
+        <h3>Week 18</h3>
+        <h4>Module 86: Speaker notes and presenting</h4>
+        <h4>Practice in the tool:</h4>
+        <p>write speaker notes and present the deck with the screen reader speaking</p>
+        <h4>Module 87: Sharing and collaborating on presentations</h4>
+        <h4>Practice in the tool:</h4>
+        <p>share the deck for comment and for edit, and check what each can do</p>
+        <h4>Module 88: Introduction to Google Forms</h4>
+        <h4>Practice in the tool:</h4>
+        <p>create a form, add a title and a description and open the responses tab</p>
+        <h4>Module 89: Creating accessible forms</h4>
+        <h4>Practice in the tool:</h4>
+        <p>build a form a screen-reader user can complete, with labels and</p>
+        <p>instructions</p>
+        <h4>Module 90: Question types and response validation</h4>
+        <h4>Practice in the tool:</h4>
+        <p>use five question types and add validation to two of them</p>
+        <h4>This week’s assessed work: P5, The accessible online meeting.</h4>
+        <p>The brief, the deliverable</p>
+        <p>and the marking criteria are set out in full under The six projects.</p>
+        <h3>Week 19</h3>
+        <h4>Module 91: Form settings and accessibility</h4>
+        <h4>Practice in the tool:</h4>
+        <p>set the form to collect email addresses, limit responses and show a</p>
+        <p>confirmation</p>
+        <h4>Module 92: Collecting and analyzing responses</h4>
+        <h4>Practice in the tool:</h4>
+        <p>collect ten responses and summarise them in the linked spreadsheet</p>
+        <h4>Module 93: Google Meet fundamentals</h4>
+        <h4>Practice in the tool:</h4>
+        <p>start a meeting, join it from a second device and test the audio</p>
+        <h4>Module 94: Accessible online meetings and captions</h4>
+        <h4>Practice in the tool:</h4>
+        <p>turn on captions, test them, and record what works and what does not</p>
+        <h4>Module 95: Screen sharing and meeting controls</h4>
+        <h4>Practice in the tool:</h4>
+        <p>share a window, share a tab, and find the meeting controls by keyboard</p>
+        <h4>This week’s assessed work: The week’s practical work.</h4>
+        <p>Set the form to collect email</p>
+        <p>addresses, limit responses and show a confirmation. Collect ten responses and summarise them in the linked spreadsheet. Start a meeting, join it from a second device and test the audio. Turn on captions, test them, and record what works and what does not. Share a window, share a tab, and find the meeting controls by keyboard. Deliverable: The finished work and a one-line note on what it taught you. Marked on: It is complete; it works with a screen reader; the note is honest.</p>
+        <h3>Week 20</h3>
+        <h4>Module 96: Google Calendar and event management</h4>
+        <h4>Practice in the tool:</h4>
+        <p>create events, invite a guest and set a reminder</p>
+        <h4>Module 97: Scheduling meetings and invitations</h4>
+        <h4>Practice in the tool:</h4>
+        <p>use a booking page or a poll to find a time, and send the invitation</p>
+        <h4>Module 98: Google Chat and team communication</h4>
+        <h4>Practice in the tool:</h4>
+        <p>send a direct message, create a space and share a file in it</p>
+        <h4>Module 99: Google Keep and Google Sites fundamentals</h4>
+        <h4>Practice in the tool:</h4>
+        <p>take three notes in Keep and publish a one-page site with a heading and</p>
+        <p>an image</p>
+        <h4>Module 100: Google Workspace security, administration, automation, Apps Script,</h4>
+        <h4>integrations and capstone project</h4>
+        <h4>Practice in the tool:</h4>
+        <p>complete the capstone: an accessible Workspace system for a small</p>
+        <p>organisation, covering security, administration, one automation and one Apps Script, and present it</p>
+        <h4>This week’s assessed work: P6, The capstone: an accessible Workspace system.</h4>
+        <p>The</p>
+        <p>brief, the deliverable and the marking criteria are set out in full under The six projects.</p>
+        <h2>The six projects</h2>
+        <p>The six projects are a ladder. Each one removes a support and adds a demand, and the six together become the portfolio an employer sees.</p>
+        <h3>P1: The accessible document set</h3>
+        <p>Set in week 3. Due at the end of week 4. Produce a set of four documents for a small organisation: a letter, a report with headings and a table of contents, a form letter built from a template, and a one-page accessible notice with alt text on every image. Every document must be readable by heading with a screen reader and export cleanly to PDF.</p>
+<ul class="syllabus-list">
+          <li>Deliverable: The four documents, exported as PDF, and a note on the accessibility choices.</li>
+          <li>Marked on: Headings are real headings; tables have header rows; alt text is meaningful; the PDF exports keep the structure.</li>
+          <li>Time: 12 hours.</li>
+        </ul>
+        <h3>P2: The business workbook</h3>
+        <p>Set in week 6. Due at the end of week 8. Build a workbook for a small business: a data sheet, a summary sheet with SUM, COUNTIF, IF and a lookup, a pivot table by month and category, a chart with a data table beside it, validation on the entry column and protection on the formula column.</p>
+<ul class="syllabus-list">
+          <li>Deliverable: The workbook, a one-page summary of what it answers, and the protection demonstrated.</li>
+          <li>Marked on: The formulas are right; the pivot table reconciles; validation rejects a wrong entry; the chart has an accessible table.</li>
+          <li>Time: 15 hours.</li>
+        </ul>
+        <h3>P3: The organised Drive and inbox</h3>
+        <p>Set in week 10. Due at the end of week 12. Build a Drive structure and a Gmail system for a working week: a three-level folder structure, a shared drive with a member and a role, a naming convention, five labels, two filters, a signature and a vacation reply. Show the inbox at zero and the files findable in under a minute.</p>
+<ul class="syllabus-list">
+          <li>Deliverable: The Drive structure, the labels and filters, and a written key to both.</li>
+          <li>Marked on: The structure is used, not just built; the filters fire; the key is accurate.</li>
+          <li>Time: 12 hours.</li>
+        </ul>
+        <h3>P4: The accessible presentation and form</h3>
+        <p>Set in week 14. Due at the end of week 16. Build a presentation of eight slides with a theme, a consistent layout, alt text on every image, speaker notes, and a Google Form that collects feedback on it. The form must be completable with a screen reader and its responses must land in a sheet with a summary.</p>
+<ul class="syllabus-list">
+          <li>Deliverable: The deck, the form, the response sheet and the summary.</li>
+          <li>Marked on: Every slide is navigable by keyboard; alt text is meaningful; the form has labels and validation; the summary is correct.</li>
+          <li>Time: 12 hours.</li>
+        </ul>
+        <h3>P5: The accessible online meeting</h3>
+        <p>Set in week 17. Due at the end of week 18. Run a thirty-minute meeting end to end: create the event with a guest and a reminder, start the Meet, turn on captions, share a document, record the actions in Keep, post the summary in a Chat space and publish a one-page Sites recap.</p>
+<ul class="syllabus-list">
+          <li>Deliverable: The event, the recording or the transcript, the notes, the chat summary and the site page.</li>
+          <li>Marked on: The meeting runs keyboard-only; captions work or the limitation is recorded; every action is written down and owned.</li>
+          <li>Time: 10 hours.</li>
+        </ul>
+        <h3>P6: The capstone: an accessible Workspace system</h3>
+        <p>Set in week 19. Due at the end of week 20. The capstone the course ends on: an accessible Google Workspace system for a small organisation. It must cover security (two-step verification, sharing policy), administration (users, groups, shared drives), one automation (a filter, a rule or a scheduled task), one Apps Script that does something useful, and one integration between two applications. It is presented and defended, with the examiner hearing the screen reader output.</p>
+<ul class="syllabus-list">
+          <li>Deliverable: The working system, the script, a one-page administrator’s guide and the presentation.</li>
+          <li>Marked on: Every part works; the system is usable keyboard-only; the guide is accurate; the limitations are stated honestly.</li>
+          <li>Time: 20 hours.</li>
+        </ul>
+        <h2>Assessment and certificate</h2>
+        <p>Weights:</p>
+<ul class="syllabus-list">
+          <li>Coursework, meaning the weekly practical work and the projects: 40 percent.</li>
+          <li>Final practical, a task done live or recorded with a time limit: 30 percent.</li>
+          <li>Spoken walkthrough and questions on one project: 20 percent.</li>
+          <li>Attendance and participation: 10 percent.</li>
+          <li>Total: 100 percent.</li>
+        </ul>
+        <p>The pass rule:</p>
+<ul class="syllabus-list">
+          <li>40 percent or more overall, and</li>
+          <li>at least 40 percent on the final practical, and</li>
+          <li>all six projects submitted and the capstone presented.</li>
+        </ul>
+        <p>Grades: Pass 40 to 54. Merit 55 to 69. Distinction 70 and above. The score is printed on the certificate, not only the grade. Feedback is spoken and comes within three days of each piece of work. The final practical is a timed task in an unseen account: produce a formatted document, a formula sheet, a shared folder and a filed inbox in ninety minutes, with the examiner hearing the screen reader output. The certificate states the course name and level, the length and total hours, the date of completion, the overall score and grade, the assessment method in one line, the six project titles, a certificate ID, and the address accessibleknowledgehub@gmail.com for an employer to verify it.</p>
+        <h2>Accessibility</h2>
+<ul class="syllabus-list">
+          <li>The screen reader is on from the first minute of the first class. No lesson begins with “look at the screen”.</li>
+          <li>NVDA is the default; the JAWS route is given wherever the keys or the announcements differ.</li>
+          <li>Every task is keyboard only, taught as keys named aloud in order.</li>
+          <li>The student is taught to hear the context: the application you are in, the menu or toolbar that has focus, the heading or table cell the screen reader announces, and the state of the control you are on</li>
+          <li>Every handout is a tagged PDF or a Word file with real headings. Every chart, image or diagram that carries meaning has alt text, and the course teaches the student to write it.</li>
+          <li>Versions are pinned: Windows 11, a current version of Chrome or Edge, a Google account with access to Google Workspace applications, NVDA 2024 or later, JAWS 2024 or later, TalkBack on Android where the mobile lessons are taken.</li>
+          <li>Extra time of 25 percent is given in every assessment by default, and more on request.</li>
+          <li>The final practical is done in the tool itself, with the examiner hearing the screen reader output. No task needs a mouse, colour, drag and drop, or an image-only question.</li>
+          <li>Class recordings and a written summary of each class are provided.</li>
+        </ul>
+        <p>Accessible Study Hub exists to teach this subject to visually impaired people, low vision people and people with disabilities. Every class in this course is built so that a visually impaired or low vision student can follow it from the first minute without asking for an exception: the screen reader is on, the keyboard does the work, and the material is written to be heard.</p>
+        <h2>What comes next</h2>
+        <p>Google Workspace sits beside the Microsoft Office courses: MS Office Complete covers the same work in the Microsoft applications, and Outlook Complete covers mail and calendar in depth. Basic Computer is the entry point for anyone new to a keyboard and a screen reader.</p>
+        <h2>Disclaimer</h2>
+        <p>This course is for education. It is not advice, and nothing in it is a recommendation to act in any particular way. Every decision a student takes with what they learn here is their own.</p>
+        <h2>Practical training: Google Workspace fundamentals</h2>
+        <p>Teaching content: Modules 1 to 10: Introduction to Google Workspace, Google Workspace applications overview, Creating a Google Account, Understanding Google Account settings, Navigating the Google Workspace interface, Google Workspace on desktop and mobile, Keyboard accessibility fundamentals, Screen readers: JAWS, NVDA and TalkBack, Browser accessibility and magnification, Accessibility settings and personalization. Practical exercises:</p>
+<ul class="syllabus-list">
+          <li>Open a Google account and name, from the interface, five Workspace applications and what each is for.</li>
+          <li>List every application in the suite and write one line on the job it does.</li>
+          <li>Create an account from the keyboard, complete the recovery details and sign in again from a fresh browser.</li>
+          <li>Find the security, privacy and accessibility settings and change one setting you will keep.</li>
+          <li>Move between applications with the app launcher and the address bar, without a mouse.</li>
+          <li>Open the same document on a computer and a phone and find three differences in the interface.</li>
+          <li>Complete a task in each of three applications using only the keyboard, and record the keys used.</li>
+          <li>Read one document and one spreadsheet with your screen reader and record what it announces and what it skips.</li>
+          <li>Set magnification and a high-contrast theme, then read a page and record what changed.</li>
+          <li>Set up the accessibility options you will keep and write a one-page note on why each one.</li>
+        </ul>
+        <p>Accessibility skills taught in this block:</p>
+<ul class="syllabus-list">
+          <li>creating and securing an account, and the recovery details that keep it</li>
+          <li>the app launcher, the browser address bar and the account menu, all reachable from the keyboard</li>
+          <li>screen-reader choice and configuration for a browser-based application</li>
+          <li>browser magnification, zoom and high-contrast themes, and what each one changes</li>
+        </ul>
+        <h2>Practical training: Google Docs</h2>
+        <p>Teaching content: Modules 11 to 30: Introduction to Google Docs, Creating and opening documents, Understanding the Docs interface, Keyboard navigation in Google Docs, Screen reader support in Google Docs, Typing, selecting and editing text, Text formatting and paragraph formatting, Headings and document structure, Lists, numbering and indentation, Tables and accessible table formatting, Page setup and margins, Headers, footers and page numbers, Inserting images and alternative text, Links, bookmarks and document navigation, Voice typing and speech-to-text, Comments and suggestions mode, Collaboration and document sharing, Templates and document styles, Downloading and exporting documents, Advanced Google Docs productivity. Practical exercises:</p>
+<ul class="syllabus-list">
+          <li>Create a document, type a paragraph and find the menus by keyboard.</li>
+          <li>Create a document from the template gallery and open an existing one by search.</li>
+          <li>Identify the menu bar, toolbar, editing area and status bar by keyboard.</li>
+          <li>Move by character, word, paragraph and heading through a two-page document using only keys.</li>
+          <li>Read and edit a document with the screen reader, including a table and a heading.</li>
+          <li>Select by word, sentence and block, then cut, copy, paste and undo a set of edits.</li>
+          <li>Apply bold, italics, alignment, spacing and indents, and clear the formatting afterwards.</li>
+          <li>Build a document with three heading levels and navigate it by heading with the screen reader.</li>
+          <li>Build a numbered list, a bulleted list and a nested list, and change the level by keyboard.</li>
+          <li>Insert a table, add a header row, and add alt text to the table.</li>
+          <li>Set orientation, margins and page size, and check the change in print preview.</li>
+          <li>Add a header, a footer and page numbers, with a different first page.</li>
+          <li>Insert an image and write alt text that says what the image is for.</li>
+          <li>Add a link and a bookmark and jump between them by keyboard.</li>
+          <li>Dictate a paragraph with voice typing, then correct it by keyboard.</li>
+          <li>Leave a comment, make a suggestion, and accept one change.</li>
+          <li>Share a document at two permission levels and check what each recipient can do.</li>
+          <li>Build a template with your own styles and create a document from it.</li>
+          <li>Export a document as PDF and as Word, and check the headings survived.</li>
+          <li>Build a long document with a table of contents, a heading structure and cross-references.</li>
+        </ul>
+        <p>Accessibility skills taught in this block:</p>
+<ul class="syllabus-list">
+          <li>real headings rather than bold text, so a screen reader can navigate the document</li>
+          <li>tables with a header row and alt text on the table itself</li>
+          <li>alt text on every image, written as what the image is for</li>
+          <li>the keyboard routes for selection, formatting and the menus</li>
+        </ul>
+        <h2>Practical training: Google Sheets</h2>
+        <p>Teaching content: Modules 31 to 55: Introduction to Google Sheets, Creating spreadsheets and worksheets, Rows, columns and cells, Keyboard navigation in Sheets, Screen reader accessibility in Sheets, Entering and editing data, Formatting cells and ranges, Number, date and currency formats, Sorting and filtering data, Basic mathematical formulas, SUM, AVERAGE, MIN and MAX, COUNT, COUNTA and COUNTIF, IF, AND, OR and nested IF, VLOOKUP and HLOOKUP, XLOOKUP and INDEX-MATCH, Text functions and date functions, Conditional formatting, Data validation and dropdown lists, Charts and accessible data visualization, Pivot tables and summaries, Importing and exporting data, Protecting sheets and ranges, Collaboration and comments, Advanced spreadsheet analysis, Google Sheets practical business projects. Practical exercises:</p>
+<ul class="syllabus-list">
+          <li>Create a spreadsheet, enter a row of data and find the menus by keyboard.</li>
+          <li>Create a workbook with three sheets and rename, copy and reorder them.</li>
+          <li>Insert and delete rows and columns, and resize them without a mouse.</li>
+          <li>Move through a data range by keyboard, including jumping to the last cell.</li>
+          <li>Read a range, a formula and a header row with the screen reader, and record what it announces.</li>
+          <li>Enter a table of twenty rows and correct three errors by keyboard.</li>
+          <li>Apply number formats, borders, fill and text wrapping to a range.</li>
+          <li>Format a column of amounts as currency and a column of dates as dates, and check the sort.</li>
+          <li>Sort a table by two columns and filter it to one category.</li>
+          <li>Write formulas for addition, subtraction, multiplication, division and percentages.</li>
+          <li>Write the four functions over a real range and check each answer by hand.</li>
+          <li>Count numbers, non-blank cells and one condition, and explain the difference.</li>
+          <li>Write a nested IF that grades a marks column and a formula that combines AND and OR.</li>
+          <li>Look up a value from a second sheet with VLOOKUP and from a row with HLOOKUP.</li>
+          <li>Repeat the lookups with XLOOKUP and with INDEX-MATCH and say which you would keep.</li>
+          <li>Join, split, trim and change the case of text, then calculate a date difference.</li>
+          <li>Highlight a range by rule and explain what the rule tests.</li>
+          <li>Add a dropdown list and a validation rule that rejects a wrong entry.</li>
+          <li>Build a chart, give it a title and a description, and put the data table beside it.</li>
+          <li>Build a pivot table that summarises a sales sheet by region and month.</li>
+          <li>Import a CSV, fix one wrong data type, and export the sheet as CSV and as PDF.</li>
+          <li>Protect a range and a sheet, then test what a second account can edit.</li>
+          <li>Share a sheet, leave a comment, assign it and resolve it.</li>
+          <li>Build a summary sheet that answers three business questions from a data sheet.</li>
+          <li>Complete a business workbook end to end: data, formulas, a pivot table, a chart and a summary.</li>
+        </ul>
+        <p>Accessibility skills taught in this block:</p>
+<ul class="syllabus-list">
+          <li>reading a range, a formula and a header row aloud, and what the screen reader skips</li>
+          <li>the keyboard route to every cell, range and sheet</li>
+          <li>charts that carry a title, a description and a data table beside them</li>
+          <li>pivot tables as the accessible way to summarise</li>
+        </ul>
+        <h2>Practical training: Google Drive</h2>
+        <p>Teaching content: Modules 56 to 66: Introduction to Google Drive, Creating folders and organizing files, Uploading and downloading files, Keyboard navigation in Drive, Screen reader accessibility in Drive, Searching and locating documents, File sharing and permission management, Managing shared drives, Version history and file recovery, Offline access and synchronization, Storage management and security. Practical exercises:</p>
+<ul class="syllabus-list">
+          <li>Open Drive, find My Drive and Shared drives, and explain what each holds.</li>
+          <li>Build a folder structure three levels deep and move five files into it by keyboard.</li>
+          <li>Upload a document and a spreadsheet, then download both and check them.</li>
+          <li>Move through the file list, open a file and return, using only the keyboard.</li>
+          <li>Read the file list and the details pane with the screen reader and record what it announces.</li>
+          <li>Find a file by name, by type and by owner using the search bar and its filters.</li>
+          <li>Share a file at three permission levels and check what each recipient sees.</li>
+          <li>Create a shared drive folder, add a member and set their role.</li>
+          <li>Restore an earlier version of a document and recover a deleted file from the bin.</li>
+          <li>Turn on offline access and open a document with the network off.</li>
+          <li>Check storage use, find the largest files and set up two-step verification.</li>
+        </ul>
+        <p>Accessibility skills taught in this block:</p>
+<ul class="syllabus-list">
+          <li>the file list and details pane as the screen reader announces them</li>
+          <li>keyboard navigation of a folder tree and a file list</li>
+          <li>sharing and permissions explained, so nobody over-shares by accident</li>
+          <li>version history and recovery as a safety net</li>
+        </ul>
+        <h2>Practical training: Gmail</h2>
+        <p>Teaching content: Modules 67 to 79: Introduction to Gmail, Creating and configuring Gmail, Inbox navigation and organization, Keyboard shortcuts in Gmail, Screen reader support in Gmail, Composing and formatting emails, Attachments and file sharing, Reply, reply all and forwarding, Labels, categories and filters, Search operators and advanced search, Spam, phishing and email security, Signatures, vacation replies and scheduling, Gmail productivity and professional communication. Practical exercises:</p>
+<ul class="syllabus-list">
+          <li>Open Gmail, read the inbox and identify the labels, the reading pane and the toolbar by keyboard.</li>
+          <li>Set up a signature, a display name and the inbox layout you will keep.</li>
+          <li>Move through the inbox by keyboard, archive, and return to the inbox.</li>
+          <li>Turn on shortcuts and complete five actions without touching the mouse.</li>
+          <li>Read a message, its headers and its attachments with the screen reader.</li>
+          <li>Write a message with a subject, a greeting, a structured body and a signature.</li>
+          <li>Attach a file from Drive and from the computer, and check the recipient’s access.</li>
+          <li>Reply, reply all and forward with a note, and explain when each is right.</li>
+          <li>Create three labels and a filter that files one sender automatically.</li>
+          <li>Find a message by sender, date, attachment and label using search operators.</li>
+          <li>Identify three phishing signs in a sample message and report it.</li>
+          <li>Set a vacation reply and schedule a message to send later.</li>
+          <li>Write and file five professional messages that each do one job.</li>
+        </ul>
+        <p>Accessibility skills taught in this block:</p>
+<ul class="syllabus-list">
+          <li>the reading pane, message headers and attachments announced in full</li>
+          <li>keyboard shortcuts for archive, reply, forward and search</li>
+          <li>labels and filters as the accessible way to keep an inbox at zero</li>
+          <li>phishing signs that can be heard rather than seen</li>
+        </ul>
+        <h2>Practical training: Google Slides</h2>
+        <p>Teaching content: Modules 80 to 87: Introduction to Google Slides, Creating and editing presentations, Themes, layouts and slide formatting, Keyboard accessibility in Slides, Screen reader navigation in Slides, Images, alternative text and diagrams, Speaker notes and presenting, Sharing and collaborating on presentations. Practical exercises:</p>
+<ul class="syllabus-list">
+          <li>Create a presentation, add a slide and find the menus by keyboard.</li>
+          <li>Build a five-slide deck with a title, an agenda and three content slides.</li>
+          <li>Apply a theme, choose a layout and keep the formatting consistent.</li>
+          <li>Build and reorder slides using only the keyboard.</li>
+          <li>Move between slides and read the speaker notes with the screen reader.</li>
+          <li>Add an image and a diagram, and give each alt text.</li>
+          <li>Write speaker notes and present the deck with the screen reader speaking.</li>
+          <li>Share the deck for comment and for edit, and check what each can do.</li>
+        </ul>
+        <p>Accessibility skills taught in this block:</p>
+<ul class="syllabus-list">
+          <li>moving between slides and reading speaker notes with the screen reader</li>
+          <li>keyboard-only slide creation, reordering and layout</li>
+          <li>alt text on images and diagrams</li>
+          <li>a deck that can be presented without a mouse</li>
+        </ul>
+        <h2>Practical training: Google Forms</h2>
+        <p>Teaching content: Modules 88 to 92: Introduction to Google Forms, Creating accessible forms, Question types and response validation, Form settings and accessibility, Collecting and analyzing responses. Practical exercises:</p>
+<ul class="syllabus-list">
+          <li>Create a form, add a title and a description and open the responses tab.</li>
+          <li>Build a form a screen-reader user can complete, with labels and instructions.</li>
+          <li>Use five question types and add validation to two of them.</li>
+          <li>Set the form to collect email addresses, limit responses and show a confirmation.</li>
+          <li>Collect ten responses and summarise them in the linked spreadsheet.</li>
+        </ul>
+        <p>Accessibility skills taught in this block:</p>
+<ul class="syllabus-list">
+          <li>labels and instructions that a screen reader reads in the right order</li>
+          <li>validation that explains the error rather than only colouring the field</li>
+          <li>a confirmation message that says what happens next</li>
+        </ul>
+        <h2>Practical training: Google Meet and Calendar</h2>
+        <p>Teaching content: Modules 93 to 97: Google Meet fundamentals, Accessible online meetings and captions, Screen sharing and meeting controls, Google Calendar and event management, Scheduling meetings and invitations. Practical exercises:</p>
+<ul class="syllabus-list">
+          <li>Start a meeting, join it from a second device and test the audio.</li>
+          <li>Turn on captions, test them, and record what works and what does not.</li>
+          <li>Share a window, share a tab, and find the meeting controls by keyboard.</li>
+          <li>Create events, invite a guest and set a reminder.</li>
+          <li>Use a booking page or a poll to find a time, and send the invitation.</li>
+        </ul>
+        <p>Accessibility skills taught in this block:</p>
+<ul class="syllabus-list">
+          <li>captions, and what to do when they fail</li>
+          <li>screen sharing a window and a tab from the keyboard</li>
+          <li>meeting controls and calendar navigation by keyboard</li>
+        </ul>
+        <h2>Practical training: Google Chat, Keep and Sites</h2>
+        <p>Teaching content: Modules 98 to 99: Google Chat and team communication, Google Keep and Google Sites fundamentals. Practical exercises:</p>
+<ul class="syllabus-list">
+          <li>Send a direct message, create a space and share a file in it.</li>
+          <li>Take three notes in Keep and publish a one-page site with a heading and an image.</li>
+        </ul>
+        <p>Accessibility skills taught in this block:</p>
+<ul class="syllabus-list">
+          <li>keyboard navigation of a chat space and a message thread</li>
+          <li>notes that can be found and read later</li>
+          <li>a published page with real headings and alt text</li>
+        </ul>
+        <h2>Practical training: Administration, automation and Apps Script</h2>
+        <p>Teaching content: Modules 100 to 100: Google Workspace security, administration, automation, Apps Script, integrations and capstone project. Practical exercises:</p>
+<ul class="syllabus-list">
+          <li>Complete the capstone: an accessible Workspace system for a small organisation, covering security, administration, one automation and one Apps Script, and present it.</li>
+        </ul>
+        <p>Accessibility skills taught in this block:</p>
+<ul class="syllabus-list">
+          <li>two-step verification and a sharing policy that can be explained</li>
+          <li>shared drives, groups and roles administered from the keyboard</li>
+          <li>an Apps Script read and edited in the browser editor</li>
+          <li>an integration tested end to end, with the failure recorded</li>
+        </ul>
+        <h2>Contact and credits</h2>
+        <p>Accessible Study Hub, Hyderabad, India Email: accessibleknowledgehub@gmail.com Prepared by Vishal Jain.</p>
+      </div>
+      <p><a href="courses.html">Back to all courses</a></p>  </div>
+</main>
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div>
+        <p class="footer-title">Accessible Study Hub</p>
+        <p><span data-hi="बाड़मेर, राजस्थान, भारत। ईमेल ">Barmer, Rajasthan, India. Email </span><a href="mailto:accessiblestudyhub@gmail.com">accessiblestudyhub@<wbr>gmail.com</a></p>
+      </div>
+      <div>
+        <h2 class="footer-heading" data-hi="नीति और सुगम्यता">Policies and accessibility</h2>
+        <ul role="list" class="footer-links">
+          <li><a href="accessibilitystatement.html" data-hi="एक्सेसिबिलिटी विवरण">Accessibility Statement</a></li>
+          <li><a href="privacypolicy.html" data-hi="गोपनीयता नीति">Privacy Policy</a></li>
+          <li><a href="termsandconditions.html" data-hi="नियम और शर्तें">Terms and Conditions</a></li>
+        </ul>
+        <p data-hi="यह साइट WCAG 2.2 स्तर AA को पूरा करने का लक्ष्य रखती है।">This site aims to meet WCAG 2.2 Level AA.</p>
+      </div>
+    </div>
+  </div>
+</footer>
+<script src="site.js"></script>
+<script type="module" src="site-auth.js"></script>
+
+</body>
+</html>

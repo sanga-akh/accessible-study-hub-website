@@ -1,0 +1,1984 @@
+<!DOCTYPE html>
+<html lang="en-IN" data-lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Mutual Funds, REITs, InvITs and ETFs: course syllabus - Accessible Study Hub</title>
+<meta name="description" content="Course syllabus for Mutual Funds, REITs, InvITs and ETFs: modules, weeks, projects and fees.">
+<link rel="stylesheet" href="styles.css">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+</head>
+<body>
+<a class="skip-link" href="#main">Skip to main content</a>
+<header class="site-header">
+  <div class="wrap">
+    <div class="header-top">
+    <p class="site-name"><a href="index.html">Accessible Study Hub</a></p>
+    <div class="account-bar">
+      <p id="account-bar-status" class="account-status-text" data-hi="साइन इन नहीं हैं।">Not signed in.</p>
+      <ul role="list" class="account-links">
+        <li><button type="button" id="account-bar-signin" class="link-button" aria-expanded="false" aria-controls="account-app" data-hi="साइन इन करें">Sign in</button></li>
+        <li><button type="button" id="account-bar-create" class="link-button" data-hi="नया खाता बनाएँ">Create an account</button></li>
+      </ul>
+      <p id="account-bar-note" class="account-note" role="status" hidden></p>
+      <noscript><p class="account-note">Signing in needs JavaScript, which is switched off in this browser. Everything else on this site works without it: the courses, the pages, and the forms, which open your email app.</p></noscript>
+    </div>
+
+    </div>
+    <nav aria-label="Main" data-aria-hi="मुख्य मेन्यू">
+      <button type="button" id="menu-toggle" class="menu-toggle" aria-expanded="true" aria-controls="main-menu" data-hi="मेन्यू">Menu</button>
+      <div id="main-menu" class="menu-panel">
+          <ul class="nav-list" role="list">
+        <li><a href="index.html" data-hi="होम">Home</a></li>
+        <li><a href="aboutus.html" data-hi="हमारे बारे में">About us</a></li>
+        <li><a href="courses.html" aria-current="page" data-hi="कोर्स">Courses</a></li>
+        <li><a href="registrations.html" data-hi="रजिस्ट्रेशन">Registrations</a></li>
+        <li><a href="downloadtheapp.html" data-hi="ऐप डाउनलोड करें">Download the app</a></li>
+        <li><a href="blog.html" data-hi="ब्लॉग">Blog</a></li>
+        <li><a href="contactus.html" data-hi="संपर्क करें">Contact us</a></li>
+          </ul>
+          <ul class="nav-list nav-legal" role="list">
+        <li><a href="accessibilitystatement.html" data-hi="एक्सेसिबिलिटी विवरण">Accessibility Statement</a></li>
+        <li><a href="privacypolicy.html" data-hi="गोपनीयता नीति">Privacy Policy</a></li>
+        <li><a href="termsandconditions.html" data-hi="नियम और शर्तें">Terms and Conditions</a></li>
+          </ul>
+      </div>
+    </nav>
+    <section id="account-app" class="account-panel" aria-labelledby="account-panel-title" hidden>
+      <h2 id="account-panel-title" data-hi="आपका खाता">Your account</h2>
+      <p id="account-status" role="status"></p>
+
+      <div id="account-signed-in" hidden>
+        <p><span data-hi="आप साइन इन हैं: ">You are signed in as </span><strong id="account-email"></strong><span data-hi="।">.</span></p>
+        <p data-hi="इस वेबसाइट के फ़ॉर्म आपका खाता साथ ले जाते हैं, इसलिए आपको एक ही जानकारी दो बार नहीं देनी पड़ती।">Forms on this website will carry your account with them, so you do not have to give the same details twice.</p>
+
+        <h3 data-hi="आपकी प्रोफ़ाइल">Your profile</h3>
+        <dl id="account-profile" class="account-facts"></dl>
+        <p id="account-profile-empty" role="status" hidden data-hi="इस खाते के साथ अभी कोई प्रोफ़ाइल जानकारी नहीं मिली।">We could not find any profile details saved against this account yet.</p>
+
+        <h3 data-hi="आपके कोर्स">Your courses</h3>
+        <p id="account-courses" role="status" data-hi="आपके खाते के कोर्स देखे जा रहे हैं।">Checking the courses on your account.</p>
+
+        <h3 data-hi="आपके रजिस्ट्रेशन">Your registrations</h3>
+        <p id="account-registrations" role="status" data-hi="आपके खाते के रजिस्ट्रेशन देखे जा रहे हैं।">Checking the registrations on your account.</p>
+
+        <h3 data-hi="आपके सबमिशन">Your submissions</h3>
+        <p id="account-submissions" role="status" data-hi="आपके खाते के सबमिशन देखे जा रहे हैं।">Checking the submissions on your account.</p>
+
+        <p><button type="button" id="account-signout" class="secondary" data-hi="साइन आउट करें">Sign out</button></p>
+      </div>
+
+      <div id="account-signed-out">
+        <h3 data-hi="Google से साइन इन करें">Sign in with Google</h3>
+        <p data-hi="अगर आप Accessible Study Hub ऐप में Google इस्तेमाल करते हैं, तो यहाँ उसी Google खाते से साइन इन करें। यह वही खाता है, नया नहीं।">If you already use Google with the Accessible Study Hub app, sign in here with that same Google account. It is the same account, not a new one.</p>
+        <p><button type="button" id="google-signin" class="secondary" aria-describedby="google-note" data-hi="Google से साइन इन करें">Sign in with Google</button></p>
+        <p id="google-note" role="status"></p>
+
+        <h3 data-hi="अपने ईमेल पते से साइन इन करें">Sign in with your email address</h3>
+        <p data-hi="ऐप में जो खाता आपके पास पहले से है वही इस्तेमाल करें: वही ईमेल पता और पासवर्ड यहाँ भी चलता है।">Use the account you already have in the Android app: the same email address and password work here.</p>
+        <form id="signin-form" class="account-form" novalidate>
+          <p class="error-summary" id="signin-error" role="alert" tabindex="-1" hidden></p>
+          <div class="form-field">
+            <label for="signin-email" data-hi="ईमेल पता">Email address</label>
+            <input type="email" id="signin-email" name="email" autocomplete="email" spellcheck="false" maxlength="254" required>
+          </div>
+          <div class="form-field">
+            <label for="signin-password" data-hi="पासवर्ड">Password</label>
+            <input type="password" id="signin-password" name="password" autocomplete="current-password" required>
+          </div>
+          <p><button type="submit" data-hi="साइन इन करें">Sign in</button></p>
+          <p><button type="button" class="secondary" id="reset-password" data-hi="पासवर्ड भूल गए?">Forgot your password?</button></p>
+          <p id="signin-note" role="status"></p>
+        </form>
+
+        <h3 data-hi="नया खाता बनाएँ">Create an account</h3>
+        <p data-hi="नए हैं? एक खाता बनाएँ और उसे वेबसाइट और ऐप दोनों में इस्तेमाल करें।">New here? Create one account and use it on the website and in the app.</p>
+        <form id="create-form" class="account-form" novalidate>
+          <p class="error-summary" id="create-error" role="alert" tabindex="-1" hidden></p>
+          <div class="form-field">
+            <label for="create-name" data-hi="आपका नाम">Your name</label>
+            <input type="text" id="create-name" name="name" autocomplete="name" maxlength="100" required>
+          </div>
+          <div class="form-field">
+            <label for="create-email" data-hi="ईमेल पता">Email address</label>
+            <input type="email" id="create-email" name="email" autocomplete="email" spellcheck="false" maxlength="254" required>
+          </div>
+          <div class="form-field">
+            <label for="create-password" data-hi="पासवर्ड चुनें">Choose a password</label>
+            <input type="password" id="create-password" name="password" autocomplete="new-password" aria-describedby="create-password-hint" required>
+            <span class="hint" id="create-password-hint" data-hi="कम से कम 6 अक्षर। यही पासवर्ड Android ऐप में भी चलेगा।">At least 6 characters. You will use the same password in the Android app.</span>
+          </div>
+          <p><button type="submit" data-hi="मेरा खाता बनाएँ">Create my account</button></p>
+          <p id="create-note" role="status"></p>
+        </form>
+      </div>
+    </section>
+  </div>
+</header>
+
+<main id="main" tabindex="-1">
+  <div class="wrap">
+      <div class="page-header">
+        <h1>Mutual Funds, REITs, InvITs and ETFs</h1>
+        <p class="lead">The whole pooled-investment shelf in one course: mutual funds, REITs, ETFs and InvITs, from NAV and expense ratios to distributions, concession life, tracking, taxation and analysis, on the Indian market.</p>
+      </div>
+      <div class="syllabus">
+        <h2>About this course</h2>
+        <p>This course covers mutual funds, REITs and ETFs, for investors, students, financial educators and aspiring distributors, at beginner to advanced level. It runs in the fifty modules in this order: mutual funds first, from what a fund is through the Indian industry, the structure, the categories, equity, debt and hybrid funds, NAV, SIP and lump-sum investing, direct and regular plans, growth and IDCW, expenses, returns, risk, portfolio analysis, selection, transactions, taxation, distribution and research, then REITs, from real estate as an asset through the Indian framework, the types, rental income, the financial terminology, valuation, performance, the listed REITs, the risks, the comparisons, taxation and research, then ETFs, from the structure and creation mechanism through the categories, index tracking, NAV against market price, costs and performance, gold and silver, debt, the comparison with mutual funds, trading, selection, portfolio management, taxation and the advanced concepts. Each subject closes with the practical projects. Seventeen projects and one five-part assessment cover the whole course, the accessibility section stands on its own, and everything is keyboard-first with a screen reader. Then an InvIT section, written and not by him, in the same shape and depth as the REIT modules: infrastructure as an asset class, what an InvIT is and how it is structured, the types, how the cash flow reaches the unitholder, the terminology, valuation, performance, the Indian market, the risks, the comparison with other income investments, taxation, research and its own practical projects. The fifty modules stand exactly as he sent them, and the InvIT section is.</p>
+        <h2>Course at a glance</h2>
+<ul class="syllabus-list">
+          <li>Course: Mutual Funds, REITs, InvITs and ETFs</li>
+          <li>Group: Finance</li>
+          <li>Provider: Accessible Study Hub</li>
+          <li>Level: Foundation</li>
+          <li>Length: 5.5 months, 22 weeks</li>
+          <li>Total hours: about 330 hours of student work, of which 110 are live class hours</li>
+          <li>Classes: five one-hour classes a week, Monday to Friday, so 5 live hours a week</li>
+          <li>Weekend: Saturday and Sunday are for the week’s assignment. There are no classes at the weekend.</li>
+          <li>Class length: one hour</li>
+          <li>Modules: 50 across the three subjects, plus the InvIT section and the integration module, three a week across twenty-two weeks</li>
+          <li>Format: taught screen-reader first and keyboard only, and taken live, recorded, or one to one</li>
+          <li>Screen readers: NVDA 2024 or later on Windows 11, with the JAWS 2024 route given wherever the keys differ</li>
+          <li>Class size: 12 to 15 students</li>
+          <li>Teacher ratio: one teacher to 12 students, plus a teaching assistant above 12</li>
+          <li>Coursework: one piece of assessed work every week and seventeen projects</li>
+          <li>Fee: Rs 5,000 live</li>
+          <li>Recorded: Rs 4,500</li>
+          <li>Self coaching, one to one: Rs 5,500</li>
+          <li>Status: Coming Soon</li>
+        </ul>
+        <h2>Three ways to take this course</h2>
+<ul class="syllabus-list">
+          <li>Recorded. The classes are watched at any time, to suit the student’s own schedule.</li>
+          <li>Live stream with other members. The class runs live with a group, and the timing is decided by what suits the majority of that group.</li>
+          <li>Self coaching, one to one. The student works at a time they choose, to their own schedule, with the teacher to themselves.</li>
+        </ul>
+        <p>The three fees are in Course at a glance.</p>
+        <h2>Course introduction</h2>
+        <p>A mutual fund collects money from many investors and invests it in shares, bonds, government securities or money-market instruments to a defined objective. A REIT lets an investor hold income-producing real estate without buying a building. An ETF is a fund whose units trade on an exchange, and most track an index, a commodity or another asset. The course covers all three in that order: their structures, categories, pricing, costs, taxation, risks and analysis, on the Indian market, for investors, students, financial educators and aspiring distributors.</p>
+        <h2>Course objectives</h2>
+<ul class="syllabus-list">
+          <li>Understand how mutual funds operate.</li>
+          <li>Learn the structure of the Indian mutual fund industry.</li>
+          <li>Understand different mutual fund categories.</li>
+          <li>Analyse mutual fund schemes.</li>
+          <li>Understand NAV, expense ratio and returns.</li>
+          <li>Understand SIP and lump-sum investing.</li>
+          <li>Compare direct and regular plans.</li>
+          <li>Understand growth and IDCW options.</li>
+          <li>Learn mutual fund risk and taxation.</li>
+          <li>Prepare mutual fund comparisons and reports.</li>
+        </ul>
+        <h2>Accessibility training</h2>
+<ul class="syllabus-list">
+          <li>Keyboard navigation of fund, REIT and ETF websites, and of the annual reports and factsheets behind them.</li>
+          <li>JAWS and NVDA with the research sites, the documents and Excel.</li>
+          <li>TalkBack where the research is done on a phone.</li>
+          <li>Magnification, high contrast and display settings.</li>
+          <li>Screen-reader-friendly mutual fund research and accessible AMC websites.</li>
+          <li>Accessible factsheet interpretation, and reading tables and portfolio disclosures.</li>
+          <li>Excel-based SIP calculators.</li>
+          <li>Accessible investor education materials.</li>
+          <li>Accessible REIT investor websites, and reading annual reports with a screen reader.</li>
+          <li>Accessible financial tables, and alternative descriptions of property portfolio charts.</li>
+          <li>Excel-based REIT analysis.</li>
+          <li>Accessible investment presentations.</li>
+          <li>Accessible ETF research websites and accessible ETF data tables.</li>
+          <li>Reading NAV and market-price information side by side.</li>
+          <li>Excel-based ETF comparison.</li>
+          <li>Accessible charts and reports, and alternative descriptions for visual information.</li>
+        </ul>
+        <h2>The time this course takes</h2>
+        <p>The course is also described as sixty to seventy-five, thirty-five to forty-five and forty to fifty hours respectively.</p>
+        <h2>What you will be able to do</h2>
+<ul class="syllabus-list">
+          <li>Understand how mutual funds operate, and the Indian industry and its structure.</li>
+          <li>Analyse mutual fund schemes from their own documents.</li>
+          <li>Understand NAV, expense ratio, SIP and returns.</li>
+          <li>Understand REIT structures, property portfolios, rental income and distributions.</li>
+          <li>Value a REIT, read its reports, and compare it with other investments.</li>
+          <li>Understand ETF structures, categories and index tracking.</li>
+          <li>Analyse tracking error, tracking difference, liquidity and the bid-ask spread.</li>
+          <li>Trade and cost an ETF, and understand its taxation.</li>
+          <li>Build a sample portfolio across funds, REITs and ETFs.</li>
+          <li>Prepare comparisons and research reports for all three.</li>
+        </ul>
+        <h2>Prerequisites</h2>
+<ul class="syllabus-list">
+          <li>You can start Windows, sign in and use a browser, or you have passed Basic Computer.</li>
+          <li>You can type on a keyboard, or you are willing to practise.</li>
+          <li>You can start NVDA or JAWS and read a window, a table and a PDF with it.</li>
+          <li>You have Excel, or the free web version, for the SIP, yield and tracking work.</li>
+          <li>No previous knowledge of funds, REITs or ETFs is needed, and no money is invested anywhere in this course.</li>
+        </ul>
+        <h2>How the course is taught</h2>
+<ul class="syllabus-list">
+          <li>Every class is demonstrated live with the screen reader speaking, and the student follows along on their own machine.</li>
+          <li>Every task is taught from the keyboard, with the keys named aloud in order. Nothing depends on a mouse, on colour, or on seeing the screen.</li>
+          <li>NVDA is the default screen reader. Where JAWS needs a different key or a different setting, both routes are given.</li>
+          <li>Every module carries a practice task in the tool. The modules in a week give that week’s practice, and the week’s single piece of assessed work is set out separately below them.</li>
+          <li>Every week carries one piece of assessed work. It is marked within three days with spoken feedback that names one thing to keep and one thing to change.</li>
+          <li>A failed project may be resubmitted once, within a week, and the resubmission is marked rather than the first attempt.</li>
+          <li>The student receives every handout as a tagged PDF or a Word file with real headings, so it can be navigated by heading with a screen reader.</li>
+        </ul>
+        <h2>Course outline</h2>
+        <p>The course runs for 22 weeks and 110 one-hour classes, and the 65 modules run three modules a week, so the outline below shows the week each module starts. Classes run Monday to Friday, and Saturday and Sunday are for the week’s assignment. Module 1 is the introduction and starts from zero; the last module is integration, where no new technique is taught and the hardest task is done end to end.</p>
+        <h3>Week 1</h3>
+        <h4>Module 1: Introduction to mutual funds</h4>
+<ul class="syllabus-list">
+          <li>meaning of mutual funds</li>
+          <li>why mutual funds exist</li>
+          <li>how they collect money</li>
+          <li>how they invest</li>
+          <li>role of professional fund management</li>
+          <li>advantages</li>
+          <li>limitations</li>
+          <li>mutual funds versus direct stocks</li>
+          <li>versus fixed deposits</li>
+          <li>versus ETFs</li>
+        </ul>
+        <h4>Practice in the tool:</h4>
+        <p>write, in your own words, what a mutual fund does with your money and</p>
+        <p>who decides where it goes</p>
+        <h4>Module 2: Mutual fund industry in India</h4>
+<ul class="syllabus-list">
+          <li>history in India</li>
+          <li>role of SEBI</li>
+          <li>role of AMFI</li>
+          <li>Asset Management Companies</li>
+          <li>trustees</li>
+          <li>custodians</li>
+          <li>Registrar and Transfer Agents</li>
+          <li>distributors</li>
+          <li>investment advisers</li>
+          <li>mutual fund investors</li>
+          <li>investor rights and responsibilities</li>
+        </ul>
+        <h4>Practice in the tool:</h4>
+        <p>find one AMC, its trustee and its registrar on AMFI and write down what</p>
+        <p>each one is responsible for</p>
+        <h4>Module 3: Mutual fund structure</h4>
+<ul class="syllabus-list">
+          <li>sponsor</li>
+          <li>trustees</li>
+          <li>Asset Management Company</li>
+          <li>fund manager</li>
+          <li>custodian</li>
+          <li>Registrar and Transfer Agent</li>
+          <li>distributor</li>
+          <li>Scheme Information Document</li>
+          <li>Statement of Additional Information</li>
+          <li>Key Information Memorandum</li>
+          <li>factsheet</li>
+          <li>scheme disclosures</li>
+        </ul>
+        <h4>Practice in the tool:</h4>
+        <p>download the Scheme Information Document and the factsheet for one</p>
+        <p>scheme and find three facts that appear in both</p>
+        <h4>This week’s assessed work: Exercise, reading the three kinds of document.</h4>
+        <p>Take one</p>
+        <p>mutual fund factsheet, one REIT annual report and one ETF page. For each, find the price or NAV, the cost figure, the distribution or dividend, and the risk statement, and write where each one sits. Deliverable: The three-document map and the note. Marked on: Every item is found and cited; the note says which document was hardest to read.</p>
+        <h3>Week 2</h3>
+        <h4>Module 4: Types of mutual funds</h4>
+<ul class="syllabus-list">
+          <li>equity</li>
+          <li>debt</li>
+          <li>hybrid</li>
+          <li>solution-oriented funds</li>
+          <li>other schemes</li>
+          <li>open-ended</li>
+          <li>close-ended</li>
+          <li>interval funds</li>
+          <li>active funds</li>
+          <li>passive funds</li>
+        </ul>
+        <h4>Practice in the tool:</h4>
+        <p>sort ten schemes from a comparison site into these categories and say</p>
+        <p>how you decided each</p>
+        <h4>Module 5: Equity mutual funds</h4>
+<ul class="syllabus-list">
+          <li>large-cap</li>
+          <li>mid-cap</li>
+          <li>small-cap</li>
+          <li>multi-cap</li>
+          <li>flexi-cap</li>
+          <li>large and mid-cap</li>
+          <li>focused</li>
+          <li>sectoral</li>
+          <li>thematic</li>
+          <li>ELSS</li>
+          <li>value</li>
+          <li>contra</li>
+          <li>dividend-yield</li>
+          <li>business cycle</li>
+          <li>risk and return characteristics</li>
+        </ul>
+        <h4>Practice in the tool:</h4>
+        <p>compare a large-cap and a small-cap scheme on the same day and</p>
+        <p>explain why their volatility differs</p>
+        <h4>Module 6: Debt mutual funds</h4>
+<ul class="syllabus-list">
+          <li>meaning of debt funds</li>
+          <li>overnight</li>
+          <li>liquid</li>
+          <li>ultra-short-duration</li>
+          <li>low-duration</li>
+          <li>money-market</li>
+          <li>short-duration</li>
+          <li>medium-duration</li>
+          <li>corporate bond</li>
+          <li>banking and PSU</li>
+          <li>gilt</li>
+          <li>dynamic bond</li>
+          <li>credit risk funds</li>
+          <li>interest-rate risk</li>
+          <li>credit risk</li>
+          <li>duration and maturity</li>
+        </ul>
+        <h4>Practice in the tool:</h4>
+        <p>compare a liquid fund and a gilt fund on duration and credit risk, and say</p>
+        <p>who each suits</p>
+        <h4>This week’s assessed work: P1, Three large-cap mutual funds compared.</h4>
+        <p>The brief, the</p>
+        <p>deliverable and the marking criteria are set out in full under The seventeen projects.</p>
+        <h3>Week 3</h3>
+        <h4>Module 7: Hybrid and other mutual funds</h4>
+<ul class="syllabus-list">
+          <li>conservative hybrid</li>
+          <li>balanced hybrid</li>
+          <li>aggressive hybrid</li>
+          <li>dynamic asset allocation</li>
+          <li>balanced advantage</li>
+          <li>multi-asset allocation</li>
+          <li>arbitrage</li>
+          <li>equity savings</li>
+          <li>gold funds</li>
+          <li>international funds</li>
+          <li>Fund of Funds</li>
+        </ul>
+        <h4>Practice in the tool:</h4>
+        <p>find one scheme of each hybrid type and write its equity and debt split</p>
+        <p>from the factsheet</p>
+        <h4>Module 8: Understanding NAV</h4>
+<ul class="syllabus-list">
+          <li>meaning of Net Asset Value</li>
+          <li>how NAV is calculated</li>
+          <li>total assets</li>
+          <li>total liabilities</li>
+          <li>outstanding units</li>
+          <li>NAV per unit</li>
+          <li>market value of investments</li>
+          <li>daily NAV declaration</li>
+          <li>NAV and purchase transactions</li>
+          <li>why a lower NAV does not automatically mean a cheaper or better fund</li>
+          <li>NAV and investment returns</li>
+        </ul>
+        <h4>Practice in the tool:</h4>
+        <p>calculate a sample NAV using a hypothetical portfolio</p>
+        <h4>Module 9: SIP and lump-sum investing</h4>
+<ul class="syllabus-list">
+          <li>meaning of SIP</li>
+          <li>how SIP works</li>
+          <li>monthly</li>
+          <li>weekly</li>
+          <li>quarterly</li>
+          <li>lump-sum investment</li>
+          <li>SIP versus lump sum</li>
+          <li>rupee cost averaging</li>
+          <li>compounding</li>
+          <li>SIP instalment dates</li>
+          <li>missed instalments</li>
+          <li>SIP cancellation</li>
+          <li>SIP pause</li>
+          <li>step-up SIP</li>
+          <li>Systematic Transfer Plan</li>
+          <li>Systematic Withdrawal Plan</li>
+        </ul>
+        <h4>Practice in the tool:</h4>
+        <p>work out on paper what a monthly SIP of a stated amount becomes in five</p>
+        <p>years at two different rates</p>
+        <h4>This week’s assessed work: P2, Three debt mutual funds compared.</h4>
+        <p>The brief, the</p>
+        <p>deliverable and the marking criteria are set out in full under The seventeen projects.</p>
+        <h3>Week 4</h3>
+        <h4>Module 10: Direct and regular mutual funds</h4>
+<ul class="syllabus-list">
+          <li>meaning of direct plans</li>
+          <li>meaning of regular plans</li>
+          <li>the difference</li>
+          <li>role of distributors</li>
+          <li>distribution commission</li>
+          <li>expense ratio differences</li>
+          <li>investor support</li>
+          <li>choosing the appropriate plan</li>
+          <li>distributor responsibilities</li>
+          <li>disclosure and transparency</li>
+        </ul>
+        <h4>Practice in the tool:</h4>
+        <p>compare the direct and regular expense ratios of one scheme and</p>
+        <p>compute what the gap costs on a stated amount</p>
+        <h4>Module 11: Growth and IDCW options</h4>
+<ul class="syllabus-list">
+          <li>growth option</li>
+          <li>Income Distribution cum Capital Withdrawal option</li>
+          <li>understanding IDCW</li>
+          <li>how distributions affect NAV</li>
+          <li>growth versus IDCW</li>
+          <li>reinvestment</li>
+          <li>cash payout</li>
+          <li>distribution taxation basics</li>
+          <li>common investor misconceptions</li>
+        </ul>
+        <h4>Practice in the tool:</h4>
+        <p>explain why a distribution lowers the NAV, using the scheme documents</p>
+        <p>as the source</p>
+        <h4>Module 12: Mutual fund expenses</h4>
+<ul class="syllabus-list">
+          <li>Total Expense Ratio</li>
+          <li>management fees</li>
+          <li>distribution expenses</li>
+          <li>administrative expenses</li>
+          <li>exit load</li>
+          <li>entry load history</li>
+          <li>transaction charges</li>
+          <li>impact of expenses on returns</li>
+          <li>direct versus regular expense ratios</li>
+          <li>reading scheme expense disclosures</li>
+        </ul>
+        <h4>Practice in the tool:</h4>
+        <p>find the expense ratio and the exit load of three schemes and write the</p>
+        <p>total cost of a one-year holding</p>
+        <h4>This week’s assessed work: P3, SIP returns calculated in Excel.</h4>
+        <p>The brief, the deliverable</p>
+        <p>and the marking criteria are set out in full under The seventeen projects.</p>
+        <h3>Week 5</h3>
+        <h4>Module 13: Mutual fund returns</h4>
+<ul class="syllabus-list">
+          <li>absolute returns</li>
+          <li>annualised returns</li>
+          <li>CAGR</li>
+          <li>XIRR</li>
+          <li>point-to-point returns</li>
+          <li>rolling returns</li>
+          <li>benchmark returns</li>
+          <li>category average</li>
+          <li>risk-adjusted returns</li>
+          <li>understanding negative returns</li>
+          <li>why past performance does not guarantee future returns</li>
+        </ul>
+        <h4>Practice in the tool:</h4>
+        <p>calculate absolute return, CAGR and XIRR for the same investment and</p>
+        <p>explain why the three differ</p>
+        <h4>Module 14: Mutual fund risk analysis</h4>
+<ul class="syllabus-list">
+          <li>market risk</li>
+          <li>credit risk</li>
+          <li>interest-rate risk</li>
+          <li>liquidity risk</li>
+          <li>concentration risk</li>
+          <li>volatility</li>
+          <li>standard deviation</li>
+          <li>beta</li>
+          <li>Sharpe ratio</li>
+          <li>Sortino ratio</li>
+          <li>maximum drawdown</li>
+          <li>riskometer</li>
+          <li>portfolio diversification</li>
+        </ul>
+        <h4>Practice in the tool:</h4>
+        <p>read the riskometer and the standard deviation of three schemes and rank</p>
+        <p>them, then check the ranking against the riskometer</p>
+        <h4>Module 15: Mutual fund portfolio analysis</h4>
+<ul class="syllabus-list">
+          <li>fund holdings</li>
+          <li>sector allocation</li>
+          <li>market-cap allocation</li>
+          <li>top holdings</li>
+          <li>portfolio turnover</li>
+          <li>fund manager analysis</li>
+          <li>benchmark comparison</li>
+          <li>asset allocation</li>
+          <li>portfolio overlap</li>
+          <li>concentration analysis</li>
+          <li>investment style</li>
+          <li>fund performance consistency</li>
+        </ul>
+        <h4>Practice in the tool:</h4>
+        <p>take the portfolio disclosures of two schemes and work out their overlap</p>
+        <h4>This week’s assessed work: P4, A mutual fund factsheet analysed.</h4>
+        <p>The brief, the</p>
+        <p>deliverable and the marking criteria are set out in full under The seventeen projects.</p>
+        <h3>Week 6</h3>
+        <h4>Module 16: Mutual fund selection</h4>
+<ul class="syllabus-list">
+          <li>identifying investment goals</li>
+          <li>investment time horizon</li>
+          <li>risk tolerance</li>
+          <li>fund category selection</li>
+          <li>benchmark selection</li>
+          <li>fund manager experience</li>
+          <li>performance analysis</li>
+          <li>expense ratio analysis</li>
+          <li>portfolio quality</li>
+          <li>scheme consistency</li>
+          <li>comparing similar schemes</li>
+          <li>avoiding performance chasing</li>
+        </ul>
+        <h4>Practice in the tool:</h4>
+        <p>write a one-page selection note for a stated goal, horizon and risk</p>
+        <p>tolerance, naming the benchmark you used</p>
+        <h4>Module 17: Mutual fund transactions</h4>
+<ul class="syllabus-list">
+          <li>KYC</li>
+          <li>PAN verification</li>
+          <li>bank account registration</li>
+          <li>nomination</li>
+          <li>folio number</li>
+          <li>purchase</li>
+          <li>additional purchase</li>
+          <li>redemption</li>
+          <li>switch</li>
+          <li>SIP registration</li>
+          <li>statement of account</li>
+          <li>Consolidated Account Statement</li>
+          <li>transaction confirmation</li>
+        </ul>
+        <h4>Practice in the tool:</h4>
+        <p>walk through a purchase, a switch and a redemption on a simulator and</p>
+        <p>read the confirmation of each</p>
+        <h4>Module 18: Mutual fund taxation in India</h4>
+<ul class="syllabus-list">
+          <li>capital gains basics</li>
+          <li>equity-oriented fund taxation</li>
+          <li>specified debt mutual fund taxation</li>
+          <li>holding period</li>
+          <li>short-term capital gains</li>
+          <li>long-term capital gains</li>
+          <li>IDCW taxation</li>
+          <li>tax reporting</li>
+          <li>tax statements</li>
+          <li>understanding current tax rules</li>
+          <li>importance of checking the latest tax provisions</li>
+        </ul>
+        <h4>Practice in the tool:</h4>
+        <p>write the tax treatment of an equity fund and a debt fund for a stated</p>
+        <p>holding period, citing the source and its date</p>
+        <h4>This week’s assessed work: P5, A diversified sample mutual fund portfolio.</h4>
+        <p>The brief, the</p>
+        <p>deliverable and the marking criteria are set out in full under The seventeen projects.</p>
+        <h3>Week 7</h3>
+        <h4>Module 19: Mutual fund distribution and investor education</h4>
+<ul class="syllabus-list">
+          <li>role of a Mutual Fund Distributor</li>
+          <li>AMFI registration</li>
+          <li>ARN and EUIN concepts</li>
+          <li>distributor responsibilities</li>
+          <li>understanding investor requirements</li>
+          <li>risk profiling</li>
+          <li>product suitability</li>
+          <li>explaining scheme documents</li>
+          <li>investor onboarding</li>
+          <li>KYC assistance</li>
+          <li>transaction support</li>
+          <li>disclosure of commissions</li>
+          <li>ethical distribution</li>
+          <li>investor grievance redressal</li>
+        </ul>
+        <h4>Practice in the tool:</h4>
+        <p>role-play one investor conversation: profile, suitable category, the two</p>
+        <p>documents to hand over, and the commission disclosure</p>
+        <h4>Module 20: Mutual fund research tools</h4>
+<ul class="syllabus-list">
+          <li>AMFI resources</li>
+          <li>SEBI resources</li>
+          <li>AMC websites</li>
+          <li>scheme factsheets</li>
+          <li>Scheme Information Documents</li>
+          <li>fund comparison platforms</li>
+          <li>portfolio disclosure</li>
+          <li>historical NAV data</li>
+          <li>Excel-based comparison</li>
+          <li>creating a mutual fund research report</li>
+        </ul>
+        <h4>Practice in the tool:</h4>
+        <p>build a comparison sheet in Excel from the NAV history of three schemes</p>
+        <p>and write the research report from it</p>
+        <h4>Module 21: Practical projects</h4>
+<ul class="syllabus-list">
+          <li>compare three large-cap mutual funds</li>
+          <li>compare three debt mutual funds</li>
+          <li>calculate SIP returns using Excel</li>
+          <li>analyse a mutual fund factsheet</li>
+          <li>create a diversified sample mutual fund portfolio</li>
+          <li>prepare a mutual fund investor education presentation</li>
+        </ul>
+        <h4>Practice in the tool:</h4>
+        <p>complete the six projects and hand them in as one pack with a one-page</p>
+        <p>index</p>
+        <h4>This week’s assessed work: P6, An investor education presentation.</h4>
+        <p>The brief, the</p>
+        <p>deliverable and the marking criteria are set out in full under The seventeen projects.</p>
+        <h3>Week 8</h3>
+        <h4>Module 22: Introduction to real estate investment</h4>
+<ul class="syllabus-list">
+          <li>meaning of real estate</li>
+          <li>residential</li>
+          <li>commercial</li>
+          <li>industrial</li>
+          <li>retail properties</li>
+          <li>office spaces</li>
+          <li>warehouses</li>
+          <li>rental income</li>
+          <li>capital appreciation</li>
+          <li>direct versus indirect real estate investment</li>
+        </ul>
+        <h4>Practice in the tool:</h4>
+        <p>list the kinds of property you have seen, and say which of them produce</p>
+        <p>rent and which only produce a sale price</p>
+        <h4>Module 23: Introduction to REITs</h4>
+<ul class="syllabus-list">
+          <li>meaning of a REIT</li>
+          <li>history of REITs</li>
+          <li>why REITs were introduced</li>
+          <li>how REITs collect money</li>
+          <li>how REITs invest in properties</li>
+          <li>how investors earn returns</li>
+          <li>listed REITs</li>
+          <li>private REIT structures</li>
+          <li>advantages</li>
+          <li>limitations</li>
+        </ul>
+        <h4>Practice in the tool:</h4>
+        <p>write, in your own words, how money goes from an investor into a building</p>
+        <p>and back again</p>
+        <h4>Module 24: REIT structure in India</h4>
+<ul class="syllabus-list">
+          <li>SEBI’s role</li>
+          <li>REIT sponsor</li>
+          <li>trustee</li>
+          <li>investment manager</li>
+          <li>project manager</li>
+          <li>Special Purpose Vehicles</li>
+          <li>property-owning entities</li>
+          <li>unit holders</li>
+          <li>depositories</li>
+          <li>stock exchange listing</li>
+          <li>regulatory disclosures</li>
+          <li>distribution requirements</li>
+        </ul>
+        <h4>Practice in the tool:</h4>
+        <p>find the sponsor, the trustee and the investment manager of one listed</p>
+        <p>REIT in its annual report</p>
+        <h4>This week’s assessed work: P7, A report on an Indian listed REIT.</h4>
+        <p>The brief, the deliverable</p>
+        <p>and the marking criteria are set out in full under The seventeen projects.</p>
+        <h3>Week 9</h3>
+        <h4>Module 25: Types of REITs</h4>
+<ul class="syllabus-list">
+          <li>equity REITs</li>
+          <li>mortgage REITs</li>
+          <li>hybrid REITs</li>
+          <li>office REITs</li>
+          <li>retail REITs</li>
+          <li>industrial REITs</li>
+          <li>healthcare REITs</li>
+          <li>data-centre REITs</li>
+          <li>hospitality REITs</li>
+          <li>diversified REITs</li>
+        </ul>
+        <h4>Practice in the tool:</h4>
+        <p>sort the Indian listed REITs into these types from their own portfolio</p>
+        <p>disclosures</p>
+        <h4>Module 26: How REITs generate income</h4>
+<ul class="syllabus-list">
+          <li>rental income</li>
+          <li>lease agreements</li>
+          <li>tenant payments</li>
+          <li>property management</li>
+          <li>operating expenses</li>
+          <li>maintenance costs</li>
+          <li>property occupancy</li>
+          <li>rental escalation</li>
+          <li>lease renewals</li>
+          <li>property appreciation</li>
+          <li>property acquisitions and disposals</li>
+        </ul>
+        <h4>Practice in the tool:</h4>
+        <p>take one REIT and find its rental income, its occupancy and its largest</p>
+        <p>tenant in the latest report</p>
+        <h4>Module 27: Understanding REIT financial terminology</h4>
+<ul class="syllabus-list">
+          <li>Net Asset Value</li>
+          <li>Gross Asset Value</li>
+          <li>Net Operating Income</li>
+          <li>Funds From Operations</li>
+          <li>Adjusted Funds From Operations</li>
+          <li>net distributable cash flow</li>
+          <li>distribution per unit</li>
+          <li>distribution yield</li>
+          <li>occupancy rate</li>
+          <li>weighted average lease expiry</li>
+          <li>capitalisation rate</li>
+          <li>loan-to-value ratio</li>
+          <li>debt maturity</li>
+          <li>rental reversion</li>
+        </ul>
+        <h4>Practice in the tool:</h4>
+        <p>build your own glossary of the fourteen terms from one annual report, with</p>
+        <p>the figure each one takes there</p>
+        <h4>This week’s assessed work: P8, Distribution yield calculated.</h4>
+        <p>The brief, the deliverable and</p>
+        <p>the marking criteria are set out in full under The seventeen projects.</p>
+        <h3>Week 10</h3>
+        <h4>Module 28: REIT valuation</h4>
+<ul class="syllabus-list">
+          <li>understanding property valuation</li>
+          <li>market value</li>
+          <li>book value</li>
+          <li>NAV per unit</li>
+          <li>price-to-NAV</li>
+          <li>distribution yield</li>
+          <li>price-to-FFO</li>
+          <li>price-to-AFFO</li>
+          <li>net operating income</li>
+          <li>capitalisation rate</li>
+          <li>comparable property analysis</li>
+          <li>discounted cash flow introduction</li>
+        </ul>
+        <h4>Practice in the tool:</h4>
+        <p>compute price to NAV and the distribution yield for one REIT on one date,</p>
+        <p>and say what each tells you</p>
+        <h4>Module 29: REIT performance analysis</h4>
+<ul class="syllabus-list">
+          <li>revenue growth</li>
+          <li>rental income growth</li>
+          <li>occupancy trends</li>
+          <li>tenant quality</li>
+          <li>lease expiry profile</li>
+          <li>distribution consistency</li>
+          <li>debt levels</li>
+          <li>interest coverage</li>
+          <li>property portfolio diversification</li>
+          <li>financial statement analysis</li>
+        </ul>
+        <h4>Practice in the tool:</h4>
+        <p>compare two REITs on occupancy, lease expiry and debt, and say which</p>
+        <p>carries more risk and why</p>
+        <h4>Module 30: REITs in India</h4>
+<ul class="syllabus-list">
+          <li>Indian listed REITs</li>
+          <li>regulatory framework</li>
+          <li>listing and trading</li>
+          <li>REIT unit prices</li>
+          <li>distribution history</li>
+          <li>portfolio disclosures</li>
+          <li>annual reports</li>
+          <li>quarterly reports</li>
+          <li>investor presentations</li>
+          <li>property portfolio updates</li>
+        </ul>
+        <h4>Practice in the tool:</h4>
+        <p>list the Indian listed REITs with their property types and their latest</p>
+        <p>distribution per unit</p>
+        <h4>This week’s assessed work: P9, Occupancy and rental income analysed.</h4>
+        <p>The brief, the</p>
+        <p>deliverable and the marking criteria are set out in full under The seventeen projects.</p>
+        <h3>Week 11</h3>
+        <h4>Module 31: REIT risks</h4>
+<ul class="syllabus-list">
+          <li>interest-rate risk</li>
+          <li>property market risk</li>
+          <li>tenant concentration risk</li>
+          <li>vacancy risk</li>
+          <li>liquidity risk</li>
+          <li>leverage risk</li>
+          <li>refinancing risk</li>
+          <li>regulatory risk</li>
+          <li>economic slowdown</li>
+          <li>changes in rental demand</li>
+        </ul>
+        <h4>Practice in the tool:</h4>
+        <p>rank the ten risks for one REIT in your own order and give the reason for</p>
+        <p>the top three</p>
+        <h4>Module 32: REITs versus other investments</h4>
+<ul class="syllabus-list">
+          <li>versus direct property ownership</li>
+          <li>versus real estate mutual funds</li>
+          <li>versus stocks</li>
+          <li>versus bonds</li>
+          <li>versus InvITs</li>
+          <li>versus physical gold</li>
+          <li>liquidity comparison</li>
+          <li>income comparison</li>
+          <li>risk comparison</li>
+          <li>taxation comparison</li>
+        </ul>
+        <h4>Practice in the tool:</h4>
+        <p>build a five-row comparison table of REITs against direct property on cost,</p>
+        <p>liquidity, income and effort</p>
+        <h4>This week’s assessed work: P10, Two REITs compared from their reports.</h4>
+        <p>The brief, the</p>
+        <p>deliverable and the marking criteria are set out in full under The seventeen projects.</p>
+        <h3>Week 12</h3>
+        <h4>Module 33: REIT taxation in India</h4>
+<ul class="syllabus-list">
+          <li>distribution components</li>
+          <li>dividend income</li>
+          <li>interest income</li>
+          <li>rental income</li>
+          <li>capital gains</li>
+          <li>holding period</li>
+          <li>tax reporting</li>
+          <li>tax statements</li>
+          <li>applicable tax treatment</li>
+          <li>checking current tax rules</li>
+        </ul>
+        <h4>Practice in the tool:</h4>
+        <p>write how one REIT distribution is taxed, component by component, citing</p>
+        <p>the source and its date</p>
+        <h4>Module 34: REIT research and analysis</h4>
+<ul class="syllabus-list">
+          <li>reading annual reports</li>
+          <li>reading quarterly reports</li>
+          <li>understanding property portfolios</li>
+          <li>analysing rental income</li>
+          <li>analysing occupancy</li>
+          <li>comparing distribution yields</li>
+          <li>comparing NAV</li>
+          <li>analysing debt</li>
+          <li>evaluating management</li>
+          <li>preparing a REIT research report</li>
+        </ul>
+        <h4>Practice in the tool:</h4>
+        <p>build the one-page research report template you would use for any REIT,</p>
+        <p>and fill it for one</p>
+        <h4>Module 35: Practical projects</h4>
+<ul class="syllabus-list">
+          <li>a report on an Indian listed REIT</li>
+          <li>calculate distribution yield</li>
+          <li>analyse occupancy and rental income</li>
+          <li>compare two REITs using their financial reports</li>
+          <li>build a REIT tracking dashboard in Excel</li>
+        </ul>
+        <h4>Practice in the tool:</h4>
+        <p>complete the five projects and hand them in as one pack with a one-page</p>
+        <p>index</p>
+        <h4>This week’s assessed work: P11, A REIT tracking dashboard in Excel.</h4>
+        <p>The brief, the</p>
+        <p>deliverable and the marking criteria are set out in full under The seventeen projects.</p>
+        <h3>Week 13</h3>
+        <h4>Module 36: Introduction to ETFs</h4>
+<ul class="syllabus-list">
+          <li>meaning of Exchange-Traded Funds</li>
+          <li>history</li>
+          <li>how ETFs operate</li>
+          <li>creation and redemption</li>
+          <li>role of authorised participants</li>
+          <li>market makers</li>
+          <li>unit creation</li>
+          <li>unit redemption</li>
+          <li>ETF trading</li>
+          <li>advantages and limitations</li>
+        </ul>
+        <h4>Practice in the tool:</h4>
+        <p>write, in your own words, how an ETF unit gets created and how it gets</p>
+        <p>redeemed</p>
+        <h4>Module 37: ETF structure</h4>
+<ul class="syllabus-list">
+          <li>Asset Management Company</li>
+          <li>fund manager</li>
+          <li>custodian</li>
+          <li>trustee</li>
+          <li>index provider</li>
+          <li>market maker</li>
+          <li>authorised participant</li>
+          <li>stock exchange</li>
+          <li>depository</li>
+          <li>investors</li>
+        </ul>
+        <h4>Practice in the tool:</h4>
+        <p>find each of these parties for one Indian ETF and write what each one</p>
+        <p>does</p>
+        <h4>Module 38: Types of ETFs</h4>
+<ul class="syllabus-list">
+          <li>equity ETFs</li>
+          <li>index ETFs</li>
+          <li>sectoral ETFs</li>
+          <li>banking ETFs</li>
+          <li>IT ETFs</li>
+          <li>international ETFs</li>
+          <li>debt ETFs</li>
+          <li>government bond ETFs</li>
+          <li>gold ETFs</li>
+          <li>silver ETFs</li>
+          <li>commodity ETFs</li>
+          <li>smart beta ETFs</li>
+          <li>thematic ETFs</li>
+          <li>factor-based ETFs</li>
+          <li>international market ETFs</li>
+        </ul>
+        <h4>Practice in the tool:</h4>
+        <p>list one real ETF of each type available in India, with its expense ratio</p>
+        <h4>This week’s assessed work: P12, Three NIFTY 50 ETFs compared.</h4>
+        <p>The brief, the</p>
+        <p>deliverable and the marking criteria are set out in full under The seventeen projects.</p>
+        <h3>Week 14</h3>
+        <h4>Module 39: Index-based ETFs</h4>
+<ul class="syllabus-list">
+          <li>meaning of an index</li>
+          <li>NIFTY 50</li>
+          <li>SENSEX</li>
+          <li>NIFTY Bank</li>
+          <li>NIFTY Next 50</li>
+          <li>sectoral indices</li>
+          <li>index constituents</li>
+          <li>index rebalancing</li>
+          <li>weightage methodology</li>
+          <li>index tracking</li>
+        </ul>
+        <h4>Practice in the tool:</h4>
+        <p>take the NIFTY 50 constituents and weights and explain what rebalancing</p>
+        <p>would do to a tracking ETF</p>
+        <h4>Module 40: ETF NAV and market price</h4>
+<ul class="syllabus-list">
+          <li>meaning of NAV</li>
+          <li>NAV calculation</li>
+          <li>ETF market price</li>
+          <li>intraday indicative NAV</li>
+          <li>premium to NAV</li>
+          <li>discount to NAV</li>
+          <li>market demand and supply</li>
+          <li>bid price</li>
+          <li>ask price</li>
+          <li>last traded price</li>
+          <li>understanding price differences</li>
+        </ul>
+        <h4>Practice in the tool:</h4>
+        <p>compare the NAV and the market price of one ETF on three days and</p>
+        <p>record the premium or discount each day</p>
+        <h4>Module 41: ETF costs and performance</h4>
+<ul class="syllabus-list">
+          <li>Total Expense Ratio</li>
+          <li>brokerage</li>
+          <li>exchange transaction charges</li>
+          <li>bid-ask spread</li>
+          <li>tracking error</li>
+          <li>tracking difference</li>
+          <li>fund returns</li>
+          <li>benchmark returns</li>
+          <li>liquidity</li>
+          <li>trading volume</li>
+          <li>assets under management</li>
+          <li>impact of costs on long-term returns</li>
+        </ul>
+        <h4>Practice in the tool:</h4>
+        <p>compute the total cost of one ETF purchase including the spread, and</p>
+        <p>compare it with the expense ratio alone</p>
+        <h4>This week’s assessed work: P13, A gold ETF against physical gold.</h4>
+        <p>The brief, the</p>
+        <p>deliverable and the marking criteria are set out in full under The seventeen projects.</p>
+        <h3>Week 15</h3>
+        <h4>Module 42: Gold and silver ETFs</h4>
+<ul class="syllabus-list">
+          <li>introduction to gold ETFs</li>
+          <li>how they work</li>
+          <li>gold prices and ETF prices</li>
+          <li>physical gold backing</li>
+          <li>gold ETF expenses</li>
+          <li>silver ETFs</li>
+          <li>commodity price movements</li>
+          <li>tracking differences</li>
+          <li>gold ETFs versus physical gold</li>
+          <li>silver ETFs versus physical silver</li>
+        </ul>
+        <h4>Practice in the tool:</h4>
+        <p>compare a gold ETF with physical gold on cost, storage, purity and</p>
+        <p>liquidity</p>
+        <h4>Module 43: Debt and bond ETFs</h4>
+<ul class="syllabus-list">
+          <li>introduction to debt ETFs</li>
+          <li>government securities ETFs</li>
+          <li>corporate bond ETFs</li>
+          <li>target maturity ETFs</li>
+          <li>bond maturity</li>
+          <li>duration</li>
+          <li>yield</li>
+          <li>interest-rate risk</li>
+          <li>credit risk</li>
+          <li>liquidity risk</li>
+          <li>understanding bond ETF portfolios</li>
+        </ul>
+        <h4>Practice in the tool:</h4>
+        <p>take one target maturity ETF and say what happens to it as the maturity</p>
+        <p>date approaches</p>
+        <h4>Module 44: ETF versus mutual funds</h4>
+<ul class="syllabus-list">
+          <li>ETF structure</li>
+          <li>mutual fund structure</li>
+          <li>intraday trading</li>
+          <li>end-of-day NAV transactions</li>
+          <li>minimum investment</li>
+          <li>demat account requirements</li>
+          <li>liquidity</li>
+          <li>expense ratios</li>
+          <li>tracking error</li>
+          <li>direct and regular mutual fund plans</li>
+          <li>active and passive management</li>
+          <li>comparison examples</li>
+        </ul>
+        <h4>Practice in the tool:</h4>
+        <p>compare an index ETF with an index mutual fund on cost, execution and</p>
+        <p>effort, with real figures</p>
+        <h4>This week’s assessed work: P14, A debt ETF analysed.</h4>
+        <p>The brief, the deliverable and the</p>
+        <p>marking criteria are set out in full under The seventeen projects.</p>
+        <h3>Week 16</h3>
+        <h4>Module 45: ETF trading</h4>
+<ul class="syllabus-list">
+          <li>opening a trading account</li>
+          <li>searching for ETFs</li>
+          <li>reading ETF information</li>
+          <li>checking NAV</li>
+          <li>checking bid and ask prices</li>
+          <li>market orders</li>
+          <li>limit orders</li>
+          <li>buying ETF units</li>
+          <li>selling ETF units</li>
+          <li>settlement</li>
+          <li>understanding brokerage and charges</li>
+          <li>liquidity considerations</li>
+        </ul>
+        <h4>Practice in the tool:</h4>
+        <p>place a market order and a limit order for an ETF on a simulator and read</p>
+        <p>the spread before and after</p>
+        <h4>Module 46: ETF research and selection</h4>
+<ul class="syllabus-list">
+          <li>identifying investment objectives</li>
+          <li>selecting an index</li>
+          <li>analysing benchmark performance</li>
+          <li>expense ratio</li>
+          <li>tracking error</li>
+          <li>tracking difference</li>
+          <li>assets under management</li>
+          <li>trading volume</li>
+          <li>bid-ask spread</li>
+          <li>fund history</li>
+          <li>fund structure</li>
+          <li>portfolio composition</li>
+          <li>comparing similar ETFs</li>
+        </ul>
+        <h4>Practice in the tool:</h4>
+        <p>build a one-page selection note for a stated goal, naming the index, the</p>
+        <p>ETF and the tracking evidence</p>
+        <h4>Module 47: ETF portfolio management</h4>
+<ul class="syllabus-list">
+          <li>asset allocation</li>
+          <li>equity ETF allocation</li>
+          <li>debt ETF allocation</li>
+          <li>gold ETF allocation</li>
+          <li>international ETF allocation</li>
+          <li>diversification</li>
+          <li>rebalancing</li>
+          <li>investment horizon</li>
+          <li>risk tolerance</li>
+          <li>portfolio monitoring</li>
+          <li>performance measurement</li>
+        </ul>
+        <h4>Practice in the tool:</h4>
+        <p>build a sample allocation across four ETF types for a stated horizon, with</p>
+        <p>the rebalancing rule written down</p>
+        <h4>This week’s assessed work: P15, Tracking error calculated.</h4>
+        <p>The brief, the deliverable and</p>
+        <p>the marking criteria are set out in full under The seventeen projects.</p>
+        <h3>Week 17</h3>
+        <h4>Module 48: ETF taxation in India</h4>
+<ul class="syllabus-list">
+          <li>capital gains basics</li>
+          <li>equity-oriented ETF taxation</li>
+          <li>debt ETF taxation</li>
+          <li>gold ETF taxation</li>
+          <li>international ETF taxation</li>
+          <li>holding period</li>
+          <li>short-term capital gains</li>
+          <li>long-term capital gains</li>
+          <li>tax reporting</li>
+          <li>checking current tax provisions</li>
+        </ul>
+        <h4>Practice in the tool:</h4>
+        <p>write the tax treatment of an equity ETF and a gold ETF for a stated</p>
+        <p>holding period, with the source and date</p>
+        <h4>Module 49: Advanced ETF concepts</h4>
+<ul class="syllabus-list">
+          <li>creation basket</li>
+          <li>redemption basket</li>
+          <li>in-kind creation</li>
+          <li>cash creation and redemption</li>
+          <li>premium and discount management</li>
+          <li>arbitrage mechanism</li>
+          <li>index rebalancing impact</li>
+          <li>synthetic ETFs introduction</li>
+          <li>leveraged ETFs introduction</li>
+          <li>inverse ETFs introduction</li>
+          <li>risks of leveraged and inverse products</li>
+        </ul>
+        <h4>Practice in the tool:</h4>
+        <p>explain the arbitrage that keeps an ETF price near its NAV, and what</p>
+        <p>happens when it fails</p>
+        <h4>Module 50: ETF practical projects</h4>
+<ul class="syllabus-list">
+          <li>compare three NIFTY 50 ETFs</li>
+          <li>compare a gold ETF and physical gold as investment structures</li>
+          <li>analyse a debt ETF</li>
+          <li>calculate tracking error using sample data</li>
+          <li>build an ETF portfolio tracker in Excel</li>
+          <li>prepare a comparison report covering expenses, liquidity and tracking difference</li>
+        </ul>
+        <h4>Practice in the tool:</h4>
+        <p>complete the six projects and hand them in as one pack with a one-page</p>
+        <p>index</p>
+        <h4>This week’s assessed work: P16, An ETF portfolio tracker in Excel.</h4>
+        <p>The brief, the</p>
+        <p>deliverable and the marking criteria are set out in full under The seventeen projects.</p>
+        <h3>Week 18</h3>
+        <h4>Module 51: Introduction to infrastructure investment</h4>
+        <h4>1.1 What infrastructure is</h4>
+<ul class="syllabus-list">
+          <li>roads and highways</li>
+          <li>power transmission</li>
+          <li>gas pipelines</li>
+          <li>water and sewerage</li>
+          <li>renewable energy generation</li>
+          <li>telecom towers</li>
+          <li>ports and airports</li>
+          <li>social infrastructure such as hospitals and schools</li>
+        </ul>
+        <h4>1.2 Why infrastructure is a separate asset class</h4>
+<ul class="syllabus-list">
+          <li>long concession lives</li>
+          <li>regulated or contracted revenue</li>
+          <li>high capital cost</li>
+          <li>predictable cash flow once built</li>
+          <li>low correlation with equity markets</li>
+        </ul>
+        <h4>1.3 The two stages of an infrastructure asset</h4>
+<ul class="syllabus-list">
+          <li>construction and commissioning</li>
+          <li>operations and maintenance</li>
+          <li>why the risk profile changes at commissioning</li>
+        </ul>
+        <h4>1.4 How infrastructure is funded in India</h4>
+<ul class="syllabus-list">
+          <li>public budget</li>
+          <li>bank debt</li>
+          <li>bonds</li>
+          <li>infrastructure finance companies</li>
+          <li>public-private partnerships</li>
+          <li>infrastructure investment trusts</li>
+        </ul>
+        <h4>1.5 What an income investor is buying</h4>
+<ul class="syllabus-list">
+          <li>a share of a toll, a tariff or a lease payment</li>
+          <li>the difference between owning the asset and owning a claim on its cash flow</li>
+        </ul>
+        <h4>1.6 The vocabulary of the asset class</h4>
+<ul class="syllabus-list">
+          <li>concession</li>
+          <li>concessionaire</li>
+          <li>special purpose vehicle</li>
+          <li>annuity</li>
+          <li>toll</li>
+          <li>availability</li>
+          <li>counterparty</li>
+          <li>tariff order</li>
+        </ul>
+        <h4>Practice in the tool:</h4>
+        <p>find one Indian infrastructure asset near you, name its asset class, and</p>
+        <p>write down who pays for the service it provides</p>
+        <h4>Module 52: Introduction to InvITs</h4>
+        <h4>2.1 Meaning of an InvIT</h4>
+<ul class="syllabus-list">
+          <li>Infrastructure Investment Trust</li>
+          <li>a pooled vehicle that owns operating infrastructure assets and distributes their cash flow to unitholders</li>
+        </ul>
+        <h4>2.2 Why InvITs were created in India</h4>
+<ul class="syllabus-list">
+          <li>to recycle capital out of completed projects</li>
+          <li>to give retail and institutional investors a route into infrastructure</li>
+          <li>to free sponsors to build the next project</li>
+        </ul>
+        <h4>2.3 How an InvIT is regulated</h4>
+<ul class="syllabus-list">
+          <li>the SEBI InvIT Regulations</li>
+          <li>registration with SEBI</li>
+          <li>the trustee</li>
+          <li>the investment manager</li>
+          <li>the disclosure regime</li>
+          <li>the mandatory distribution rule</li>
+        </ul>
+        <h4>2.4 What an InvIT may own</h4>
+<ul class="syllabus-list">
+          <li>completed and revenue-generating assets</li>
+          <li>under-construction assets within limits</li>
+          <li>assets held through special purpose vehicles</li>
+          <li>not more than the permitted share in a single asset</li>
+        </ul>
+        <h4>2.5 How an InvIT is bought and sold</h4>
+<ul class="syllabus-list">
+          <li>units listed on an exchange</li>
+          <li>the market price against the net asset value</li>
+          <li>the difference between a listed InvIT and a privately placed one</li>
+        </ul>
+        <h4>2.6 What an InvIT is not</h4>
+<ul class="syllabus-list">
+          <li>not a mutual fund</li>
+          <li>not a fixed deposit</li>
+          <li>not a bond with a promised coupon</li>
+          <li>not a guaranteed yield</li>
+        </ul>
+        <h4>Practice in the tool:</h4>
+        <p>write a one-page note in plain English explaining an InvIT to someone who</p>
+        <p>has only ever used a fixed deposit</p>
+        <h4>Module 53: InvIT structure in India</h4>
+        <h4>3.1 The parties</h4>
+<ul class="syllabus-list">
+          <li>the sponsor</li>
+          <li>the trustee</li>
+          <li>the investment manager</li>
+          <li>the project manager</li>
+          <li>the unitholders</li>
+        </ul>
+        <h4>3.2 The sponsor</h4>
+<ul class="syllabus-list">
+          <li>who the sponsor is</li>
+          <li>the sponsor’s minimum unit holding</li>
+          <li>the lock-in</li>
+          <li>the sponsor’s role in sourcing and supporting assets</li>
+        </ul>
+        <h4>3.3 The trustee</h4>
+<ul class="syllabus-list">
+          <li>a SEBI-registered debenture trustee</li>
+          <li>holding the assets for the unitholders</li>
+          <li>overseeing the investment manager</li>
+          <li>the trustee’s reporting duty</li>
+        </ul>
+        <h4>3.4 The investment manager</h4>
+<ul class="syllabus-list">
+          <li>selecting assets</li>
+          <li>managing the portfolio</li>
+          <li>arranging finance</li>
+          <li>making distributions</li>
+          <li>the fees it may charge</li>
+        </ul>
+        <h4>3.5 The project manager</h4>
+<ul class="syllabus-list">
+          <li>operating and maintaining the assets</li>
+          <li>meeting the concession obligations</li>
+          <li>the operations and maintenance contract</li>
+        </ul>
+        <h4>3.6 The special purpose vehicle</h4>
+<ul class="syllabus-list">
+          <li>why each asset sits in its own company</li>
+          <li>ring-fencing the debt</li>
+          <li>the InvIT’s holding structure</li>
+        </ul>
+        <h4>3.7 The distribution rule</h4>
+<ul class="syllabus-list">
+          <li>the share of net distributable cash flow that must be distributed</li>
+          <li>how often distributions are made</li>
+          <li>what happens when cash is retained</li>
+        </ul>
+        <h4>Practice in the tool:</h4>
+        <p>draw the structure of an InvIT from memory: sponsor, trustee, investment</p>
+        <p>manager, project manager, SPV and unitholder, with one line on what each does</p>
+        <h4>This week’s assessed work: P17, The comparison report.</h4>
+        <p>The brief, the deliverable and the</p>
+        <p>marking criteria are set out in full under The seventeen projects.</p>
+        <h3>Week 19</h3>
+        <h4>Module 54: Types of InvITs</h4>
+        <h4>4.1 By asset class</h4>
+<ul class="syllabus-list">
+          <li>road and highway InvITs</li>
+          <li>power transmission InvITs</li>
+          <li>gas pipeline InvITs</li>
+          <li>renewable energy InvITs</li>
+          <li>telecom tower InvITs</li>
+          <li>mixed or diversified InvITs</li>
+        </ul>
+        <h4>4.2 By revenue model</h4>
+<ul class="syllabus-list">
+          <li>toll-based assets, where income depends on traffic</li>
+          <li>annuity-based assets, where income is a contracted payment</li>
+          <li>availability-based assets, where income depends on uptime</li>
+          <li>hybrid assets with both toll and annuity</li>
+        </ul>
+        <h4>4.3 By listing</h4>
+<ul class="syllabus-list">
+          <li>publicly listed InvITs, whose units trade on an exchange</li>
+          <li>privately placed InvITs, held by institutions</li>
+          <li>the difference in liquidity and disclosure</li>
+        </ul>
+        <h4>4.4 By asset stage</h4>
+<ul class="syllabus-list">
+          <li>operating assets only</li>
+          <li>a mix of operating and under-construction assets</li>
+          <li>the risk each stage carries</li>
+        </ul>
+        <h4>4.5 By geography and concentration</h4>
+<ul class="syllabus-list">
+          <li>a single-asset InvIT</li>
+          <li>a portfolio InvIT</li>
+          <li>concentration risk when one asset or one state dominates</li>
+        </ul>
+        <h4>4.6 Reading the label</h4>
+<ul class="syllabus-list">
+          <li>how to tell from the name, the asset list and the revenue model what an InvIT actually holds</li>
+        </ul>
+        <h4>Practice in the tool:</h4>
+        <p>classify three InvITs by asset class, revenue model and listing status,</p>
+        <p>using only their published asset lists</p>
+        <h4>Module 55: How InvITs generate income</h4>
+        <h4>5.1 The sources of revenue</h4>
+<ul class="syllabus-list">
+          <li>toll collections</li>
+          <li>transmission charges</li>
+          <li>pipeline tariffs</li>
+          <li>lease rentals</li>
+          <li>availability payments</li>
+          <li>other operating income</li>
+        </ul>
+        <h4>5.2 From revenue to net distributable cash flow</h4>
+<ul class="syllabus-list">
+          <li>operating revenue</li>
+          <li>operating expenses</li>
+          <li>operations and maintenance cost</li>
+          <li>interest on debt</li>
+          <li>principal repayment</li>
+          <li>capital expenditure</li>
+          <li>reserves</li>
+          <li>tax</li>
+          <li>the cash left for distribution</li>
+        </ul>
+        <h4>5.3 The three components of a distribution</h4>
+<ul class="syllabus-list">
+          <li>interest on the debt the InvIT has lent to its SPVs</li>
+          <li>dividend from the SPVs</li>
+          <li>repayment of capital</li>
+        </ul>
+        <h4>5.4 Why the mix matters</h4>
+<ul class="syllabus-list">
+          <li>interest and dividend are taxed in the unitholder’s hands</li>
+          <li>repayment of capital is not income and reduces the cost of the units</li>
+        </ul>
+        <h4>5.5 Distribution frequency and stability</h4>
+<ul class="syllabus-list">
+          <li>quarterly distributions</li>
+          <li>what a cut in distribution signals</li>
+          <li>the difference between a stable distribution and a growing one</li>
+        </ul>
+        <h4>5.6 The concession clock</h4>
+<ul class="syllabus-list">
+          <li>every asset has a finite life</li>
+          <li>the tail of the concession</li>
+          <li>why a distribution that looks high may be paying back capital</li>
+        </ul>
+        <h4>5.7 Distribution coverage</h4>
+<ul class="syllabus-list">
+          <li>net distributable cash flow against the distribution paid</li>
+          <li>what a coverage below one means</li>
+        </ul>
+        <h4>Practice in the tool:</h4>
+        <p>take one InvIT distribution announcement and split it into interest, dividend</p>
+        <p>and repayment of capital, then say what each part means for a unitholder</p>
+        <h4>Module 56: Understanding InvIT financial terminology</h4>
+        <h4>6.1 Net asset value</h4>
+<ul class="syllabus-list">
+          <li>what it measures</li>
+          <li>how it is calculated</li>
+          <li>why the market price can sit below it</li>
+        </ul>
+        <h4>6.2 Distribution per unit</h4>
+<ul class="syllabus-list">
+          <li>what DPU is</li>
+          <li>how it is annualised</li>
+          <li>why an annualised quarter can mislead</li>
+        </ul>
+        <h4>6.3 Net distributable cash flow</h4>
+<ul class="syllabus-list">
+          <li>the definition</li>
+          <li>how it differs from profit</li>
+          <li>why it is the number that matters</li>
+        </ul>
+        <h4>6.4 Yield</h4>
+<ul class="syllabus-list">
+          <li>distribution yield on the market price</li>
+          <li>yield on the issue price</li>
+          <li>the difference between yield and total return</li>
+        </ul>
+        <h4>6.5 Enterprise value and EBITDA</h4>
+<ul class="syllabus-list">
+          <li>why infrastructure is valued on cash flow rather than earnings</li>
+          <li>the role of debt</li>
+        </ul>
+        <h4>6.6 Debt measures</h4>
+<ul class="syllabus-list">
+          <li>net debt to EBITDA</li>
+          <li>the debt service coverage ratio</li>
+          <li>the credit rating</li>
+          <li>the refinancing date</li>
+        </ul>
+        <h4>6.7 Asset measures</h4>
+<ul class="syllabus-list">
+          <li>concession life remaining</li>
+          <li>traffic or availability growth</li>
+          <li>the counterparty and its payment record</li>
+        </ul>
+        <h4>6.8 Portfolio measures</h4>
+<ul class="syllabus-list">
+          <li>number of assets</li>
+          <li>share of revenue from the largest asset</li>
+          <li>share from the largest state or counterparty</li>
+        </ul>
+        <h4>Practice in the tool:</h4>
+        <p>build a one-page glossary of the eight InvIT terms that matter most, each</p>
+        <p>in one sentence of plain English</p>
+        <h4>This week’s assessed work: InvIT exercise one.</h4>
+        <p>Find one Indian infrastructure asset near</p>
+        <p>you, name its asset class, and write down who pays for the service it provides. Then write a one-page note explaining an InvIT to someone who has only ever used a fixed deposit. Deliverable: The finished work and a one-line note on what it taught you. Marked on: It is complete; it works with a screen reader; the note is honest.</p>
+        <h3>Week 20</h3>
+        <h4>Module 57: InvIT valuation</h4>
+        <h4>7.1 The three approaches</h4>
+<ul class="syllabus-list">
+          <li>the income approach through discounted cash flow</li>
+          <li>the market approach through comparable yields</li>
+          <li>the asset approach through net asset value</li>
+        </ul>
+        <h4>7.2 Discounted cash flow for an InvIT</h4>
+<ul class="syllabus-list">
+          <li>projecting distributable cash flow</li>
+          <li>the concession life</li>
+          <li>the discount rate</li>
+          <li>the terminal value problem when the asset has a finite life</li>
+        </ul>
+        <h4>7.3 Distribution yield valuation</h4>
+<ul class="syllabus-list">
+          <li>the required yield</li>
+          <li>the implied price</li>
+          <li>how a change in the required yield changes the price</li>
+        </ul>
+        <h4>7.4 Net asset value against market price</h4>
+<ul class="syllabus-list">
+          <li>when a discount is normal</li>
+          <li>when a discount signals doubt about cash flow or governance</li>
+        </ul>
+        <h4>7.5 What moves the valuation</h4>
+<ul class="syllabus-list">
+          <li>traffic or availability</li>
+          <li>a tariff or toll revision</li>
+          <li>interest rates</li>
+          <li>a new asset acquisition</li>
+          <li>a credit rating change</li>
+          <li>a distribution cut</li>
+        </ul>
+        <h4>7.6 The traps</h4>
+<ul class="syllabus-list">
+          <li>comparing yields without comparing asset life</li>
+          <li>treating a high yield as safe</li>
+          <li>ignoring the debt at the SPV level</li>
+        </ul>
+        <h4>Practice in the tool:</h4>
+        <p>value one InvIT on distribution yield and on net asset value, and write</p>
+        <p>down why the two answers differ</p>
+        <h4>Module 58: InvIT performance analysis</h4>
+        <h4>8.1 What to track every quarter</h4>
+<ul class="syllabus-list">
+          <li>distribution per unit</li>
+          <li>net distributable cash flow</li>
+          <li>coverage</li>
+          <li>traffic or availability</li>
+          <li>revenue</li>
+          <li>operating cost</li>
+          <li>debt</li>
+        </ul>
+        <h4>8.2 Distribution growth against distribution stability</h4>
+<ul class="syllabus-list">
+          <li>which matters more for an income investor and why</li>
+        </ul>
+        <h4>8.3 Asset performance</h4>
+<ul class="syllabus-list">
+          <li>toll growth against the concession agreement</li>
+          <li>availability against the penalty threshold</li>
+          <li>tariff order outcomes</li>
+        </ul>
+        <h4>8.4 Portfolio changes</h4>
+<ul class="syllabus-list">
+          <li>a new asset acquired</li>
+          <li>an asset divested</li>
+          <li>the effect on concentration and on the distribution</li>
+        </ul>
+        <h4>8.5 Balance sheet health</h4>
+<ul class="syllabus-list">
+          <li>net debt to EBITDA</li>
+          <li>the maturity profile</li>
+          <li>the cost of debt</li>
+          <li>the credit rating and its direction</li>
+        </ul>
+        <h4>8.6 Reading the trustee’s report and the investment manager’s report</h4>
+<ul class="syllabus-list">
+          <li>what each discloses and what it leaves out</li>
+        </ul>
+        <h4>8.7 Comparing InvITs against each other</h4>
+<ul class="syllabus-list">
+          <li>a like-for-like table of yield, coverage, asset life, concentration and debt</li>
+        </ul>
+        <h4>Practice in the tool:</h4>
+        <p>build a four-quarter comparison table for two InvITs covering DPU,</p>
+        <p>coverage, debt and asset life, and mark which one looks steadier</p>
+        <h4>Module 59: InvITs in India</h4>
+        <h4>9.1 The Indian listed InvITs</h4>
+<ul class="syllabus-list">
+          <li>the names to know, as examples only, with the current list to be checked on the exchange before teaching: India Grid Trust, PowerGrid Infrastructure Investment Trust, IRB InvIT Fund, Oriental InfraTrust, Bharat Highways InvIT, Shrem InvIT</li>
+        </ul>
+        <h4>9.2 The privately placed InvITs</h4>
+<ul class="syllabus-list">
+          <li>what they are</li>
+          <li>who holds them</li>
+          <li>why a retail investor cannot buy them</li>
+        </ul>
+        <h4>9.3 The asset classes actually listed</h4>
+<ul class="syllabus-list">
+          <li>transmission</li>
+          <li>roads</li>
+          <li>gas pipelines</li>
+          <li>renewable energy</li>
+          <li>what is still missing from the market</li>
+        </ul>
+        <h4>9.4 The regulator and the rulebook</h4>
+<ul class="syllabus-list">
+          <li>SEBI’s InvIT Regulations</li>
+          <li>the amendments</li>
+          <li>the consultation papers a student should watch</li>
+        </ul>
+        <h4>9.5 How an InvIT is created</h4>
+<ul class="syllabus-list">
+          <li>the sponsor transfers completed assets to an SPV</li>
+          <li>the InvIT buys the SPV</li>
+          <li>units are issued</li>
+          <li>the units are listed</li>
+        </ul>
+        <h4>9.6 The market’s size and its limits</h4>
+<ul class="syllabus-list">
+          <li>few listed vehicles</li>
+          <li>concentrated ownership</li>
+          <li>thin trading in some units</li>
+          <li>the liquidity a student must expect</li>
+        </ul>
+        <h4>Practice in the tool:</h4>
+        <p>list the Indian InvITs trading on the exchange today, with their asset class</p>
+        <p>and their distribution yield, from the exchange website</p>
+        <h4>This week’s assessed work: InvIT exercises two and three.</h4>
+        <p>Classify three InvITs by asset</p>
+        <p>class, revenue model and listing status from their published asset lists. Then take one InvIT distribution announcement and split it into interest, dividend and repayment of capital. Deliverable: The finished work and a one-line note on what it taught you. Marked on: It is complete; it works with a screen reader; the note is honest.</p>
+        <h3>Week 21</h3>
+        <h4>Module 60: InvIT risks</h4>
+        <h4>10.1 Traffic and demand risk</h4>
+<ul class="syllabus-list">
+          <li>a toll road with fewer vehicles than projected</li>
+          <li>the effect on distributions</li>
+        </ul>
+        <h4>10.2 Availability and performance risk</h4>
+<ul class="syllabus-list">
+          <li>a transmission asset penalised for downtime</li>
+          <li>the availability threshold in the contract</li>
+        </ul>
+        <h4>10.3 Counterparty risk</h4>
+<ul class="syllabus-list">
+          <li>a state utility that pays late</li>
+          <li>the receivable days</li>
+          <li>what a rising receivable balance means</li>
+        </ul>
+        <h4>10.4 Interest-rate and refinancing risk</h4>
+<ul class="syllabus-list">
+          <li>the cost of debt at refinancing</li>
+          <li>the effect of a rate rise on distributions and on price</li>
+        </ul>
+        <h4>10.5 Concession and regulatory risk</h4>
+<ul class="syllabus-list">
+          <li>a toll revision refused</li>
+          <li>a tariff order appealed</li>
+          <li>the end of a concession</li>
+        </ul>
+        <h4>10.6 Construction risk</h4>
+<ul class="syllabus-list">
+          <li>an under-construction asset that is delayed</li>
+          <li>cost overruns</li>
+          <li>the InvIT’s exposure</li>
+        </ul>
+        <h4>10.7 Concentration and liquidity risk</h4>
+<ul class="syllabus-list">
+          <li>one asset or one state carrying the portfolio</li>
+          <li>units that cannot be sold quickly</li>
+        </ul>
+        <h4>10.8 Governance and related-party risk</h4>
+<ul class="syllabus-list">
+          <li>the sponsor’s influence</li>
+          <li>the fees of the investment manager</li>
+          <li>a related-party acquisition</li>
+        </ul>
+        <h4>10.9 Tax and structure risk</h4>
+<ul class="syllabus-list">
+          <li>a change in the tax treatment of distributions</li>
+          <li>a change in the distribution rule</li>
+        </ul>
+        <h4>Practice in the tool:</h4>
+        <p>write a risk note on one InvIT naming its three largest risks and the</p>
+        <p>evidence in its last annual report for each</p>
+        <h4>Module 61: InvITs versus other investments</h4>
+        <h4>11.1 InvITs against REITs</h4>
+<ul class="syllabus-list">
+          <li>infrastructure against real estate</li>
+          <li>contracted cash flow against rentals</li>
+          <li>concession life against freehold</li>
+          <li>the yield each typically offers</li>
+        </ul>
+        <h4>11.2 InvITs against bonds and deposits</h4>
+<ul class="syllabus-list">
+          <li>a promised coupon against a distributed cash flow</li>
+          <li>credit risk against asset risk</li>
+          <li>liquidity</li>
+        </ul>
+        <h4>11.3 InvITs against infrastructure mutual funds</h4>
+<ul class="syllabus-list">
+          <li>direct ownership of assets against a managed portfolio</li>
+          <li>concentration</li>
+          <li>the tax treatment</li>
+        </ul>
+        <h4>11.4 InvITs against direct infrastructure equity</h4>
+<ul class="syllabus-list">
+          <li>a listed EPC contractor against the operating asset</li>
+          <li>where the risk sits</li>
+        </ul>
+        <h4>11.5 InvITs against ETFs and index funds</h4>
+<ul class="syllabus-list">
+          <li>a basket of companies against a share of specific assets</li>
+        </ul>
+        <h4>11.6 Who an InvIT suits</h4>
+<ul class="syllabus-list">
+          <li>an income investor with a long horizon who can read a cash-flow statement</li>
+          <li>who it does not suit</li>
+        </ul>
+        <h4>Practice in the tool:</h4>
+        <p>write half a page comparing an InvIT with a bond and a REIT for an</p>
+        <p>investor who needs quarterly income</p>
+        <h4>Module 62: InvIT taxation in India</h4>
+        <h4>12.1 Why the tax treatment is unusual</h4>
+<ul class="syllabus-list">
+          <li>the distribution arrives in three parts and each is taxed differently</li>
+        </ul>
+        <h4>12.2 Interest component</h4>
+<ul class="syllabus-list">
+          <li>taxed as income in the unitholder’s hands at the applicable slab</li>
+        </ul>
+        <h4>12.3 Dividend component</h4>
+<ul class="syllabus-list">
+          <li>taxed as income in the unitholder’s hands</li>
+        </ul>
+        <h4>12.4 Repayment of capital</h4>
+<ul class="syllabus-list">
+          <li>not taxed as income</li>
+          <li>it reduces the cost of the units, which changes the capital gain later</li>
+        </ul>
+        <h4>12.5 Capital gains on selling units</h4>
+<ul class="syllabus-list">
+          <li>the holding period</li>
+          <li>long-term against short-term</li>
+          <li>the rate that applies to listed units</li>
+        </ul>
+        <h4>12.6 Tax deducted at source</h4>
+<ul class="syllabus-list">
+          <li>when it applies to a distribution</li>
+          <li>the forms a unitholder may need</li>
+        </ul>
+        <h4>12.7 The warning</h4>
+<ul class="syllabus-list">
+          <li>tax rates, thresholds and rules change, so the current provisions must be checked with a qualified professional before any decision</li>
+          <li>this module teaches the categories, not the current rates</li>
+        </ul>
+        <h4>Practice in the tool:</h4>
+        <p>take one distribution announcement and label each of its three</p>
+        <p>components with how it is likely to be taxed, then note the rule that must be checked for the current year</p>
+        <h4>This week’s assessed work: InvIT exercises four and five.</h4>
+        <p>Build a one-page glossary of the</p>
+        <p>eight InvIT terms that matter most. Then value one InvIT on distribution yield and on net asset value and explain why the two answers differ. Deliverable: The finished work and a one-line note on what it taught you. Marked on: It is complete; it works with a screen reader; the note is honest.</p>
+        <h3>Week 22</h3>
+        <h4>Module 63: InvIT research and analysis</h4>
+        <h4>12A.1 Where the documents live</h4>
+<ul class="syllabus-list">
+          <li>the exchange filings</li>
+          <li>the InvIT’s own website</li>
+          <li>the trustee’s reports</li>
+          <li>the credit rating agency’s releases</li>
+        </ul>
+        <h4>12A.2 The annual report</h4>
+<ul class="syllabus-list">
+          <li>the asset list</li>
+          <li>the concession details</li>
+          <li>the distribution history</li>
+          <li>the debt schedule</li>
+          <li>the related-party transactions</li>
+        </ul>
+        <h4>12A.3 The quarterly report</h4>
+<ul class="syllabus-list">
+          <li>distribution declared</li>
+          <li>net distributable cash flow</li>
+          <li>coverage</li>
+          <li>traffic or availability</li>
+          <li>receivables</li>
+        </ul>
+        <h4>12A.4 The rating report</h4>
+<ul class="syllabus-list">
+          <li>what a rating agency says about the assets, the debt and the sponsor</li>
+          <li>what a downgrade warns of</li>
+        </ul>
+        <h4>12A.5 The earnings call or investor presentation</h4>
+<ul class="syllabus-list">
+          <li>the manager’s own account of the quarter</li>
+          <li>the questions analysts ask</li>
+        </ul>
+        <h4>12A.6 Building a research note</h4>
+<ul class="syllabus-list">
+          <li>the asset</li>
+          <li>the cash flow</li>
+          <li>the yield</li>
+          <li>the risks</li>
+          <li>the price against value</li>
+          <li>the conclusion in one paragraph</li>
+        </ul>
+        <h4>12A.7 What a screen-reader user should ask for</h4>
+<ul class="syllabus-list">
+          <li>the filing in a tagged PDF or a spreadsheet</li>
+          <li>the data tables behind every chart</li>
+        </ul>
+        <h4>Practice in the tool:</h4>
+        <p>read one InvIT’s latest quarterly report and extract five facts: DPU,</p>
+        <p>coverage, net debt to EBITDA, the largest asset’s share of revenue, and the receivable days</p>
+        <h4>Module 64: InvIT practical projects</h4>
+        <h4>12B.1 The projects, of which the student completes at least two</h4>
+<ul class="syllabus-list">
+          <li>compare two listed InvITs on distribution yield and coverage</li>
+          <li>read one annual report and extract its assets, concession lives and debt</li>
+          <li>calculate distribution yield and coverage from a factsheet</li>
+          <li>model the effect of a ten percent traffic shortfall on distributions in Excel</li>
+          <li>build a quarterly DPU tracker for three InvITs</li>
+          <li>write a one-page note on whether an InvIT suits an income investor</li>
+        </ul>
+        <h4>12B.2 The standard every project is held to</h4>
+<ul class="syllabus-list">
+          <li>the figures traceable to a filing</li>
+          <li>the calculation shown in Excel with a screen reader</li>
+          <li>the conclusion written in plain English</li>
+          <li>the limitations stated</li>
+        </ul>
+        <h4>Practice in the tool:</h4>
+        <p>complete at least two of these projects and present one of them, with the</p>
+        <p>examiner hearing the screen reader output</p>
+        <h4>Module 65: Integration: the comparison report defended</h4>
+<ul class="syllabus-list">
+          <li>no new technique</li>
+          <li>one report across all three subjects, presented and defended</li>
+          <li>every figure traced to its document and date</li>
+          <li>the distribution yield, the tracking difference and the NAV recomputed in front of the examiner</li>
+          <li>the investor education talk delivered to a listener who has never invested</li>
+        </ul>
+        <h4>Practice in the tool:</h4>
+        <p>present the report, defend three figures, recompute the three numbers</p>
+        <p>live, and deliver the talk</p>
+        <h4>This week’s assessed work: InvIT exercises six and seven.</h4>
+        <p>Build a four-quarter comparison</p>
+        <p>table for two InvITs covering distribution per unit, coverage, debt and asset life. Then write a risk note on one InvIT naming its three largest risks with the evidence for each. Deliverable: The finished work and a one-line note on what it taught you. Marked on: It is complete; it works with a screen reader; the note is honest.</p>
+        <h2>The seventeen projects</h2>
+        <p>The seventeen projects are a ladder. Each one removes a support and adds a demand, and the seventeen together become the portfolio an employer sees.</p>
+        <h3>P1: Three large-cap mutual funds compared</h3>
+        <p>Set in week 3. Due at the end of week 3. Compare three large-cap schemes on the same date: category, benchmark, expense ratio for direct and regular, exit load, AUM, five-year CAGR, standard deviation, Sharpe ratio and the top ten holdings. Every figure sourced and dated. Then say which one you would choose for a ten- year goal and why.</p>
+<ul class="syllabus-list">
+          <li>Deliverable: The comparison sheet and the one-page note.</li>
+          <li>Marked on: Every figure is sourced and dated; the ratios are read correctly; the choice is argued.</li>
+          <li>Time: 10 hours.</li>
+        </ul>
+        <h3>P2: Three debt mutual funds compared</h3>
+        <p>Set in week 3. Due at the end of week 4. Compare three debt schemes of different durations: category, average maturity, credit quality, expense ratio, yield to maturity and the interest-rate risk each carries. Then say what would happen to each if rates moved one percent either way.</p>
+<ul class="syllabus-list">
+          <li>Deliverable: The comparison sheet and the rate-sensitivity note.</li>
+          <li>Marked on: Duration and credit risk are distinguished; the rate effect is reasoned, not guessed.</li>
+          <li>Time: 10 hours.</li>
+        </ul>
+        <h3>P3: SIP returns calculated in Excel</h3>
+        <p>Set in week 4. Due at the end of week 5. Build the SIP calculator in Excel: instalment amount, date, NAV on each date, units allotted, total units, current value, absolute return, CAGR and XIRR. Run it on the real NAV history of one scheme for three different start dates and say why the three answers differ.</p>
+<ul class="syllabus-list">
+          <li>Deliverable: The workbook and the note on the three start dates.</li>
+          <li>Marked on: The XIRR is right; units are computed from actual NAVs; the difference is explained.</li>
+          <li>Time: 10 hours.</li>
+        </ul>
+        <h3>P4: A mutual fund factsheet analysed</h3>
+        <p>Set in week 5. Due at the end of week 6. Take one factsheet and pull out everything it actually says: the objective, the benchmark, the portfolio, the sector and market-cap split, the turnover, the fund manager and tenure, the returns against the benchmark, and the risk measures. Then list what the factsheet does not tell you.</p>
+<ul class="syllabus-list">
+          <li>Deliverable: The analysis and the list of what is missing.</li>
+          <li>Marked on: Nothing is invented; the benchmark comparison is read correctly; the gaps are real.</li>
+          <li>Time: 8 hours.</li>
+        </ul>
+        <h3>P5: A diversified sample mutual fund portfolio</h3>
+        <p>Set in week 6. Due at the end of week 7. Build a sample portfolio on paper for a stated goal, horizon and risk tolerance: four to six schemes across categories, the allocation and the reason for each, the overlap you checked, and the rebalancing rule you would follow. No money is invested.</p>
+<ul class="syllabus-list">
+          <li>Deliverable: The allocation table, the overlap check and the rule.</li>
+          <li>Marked on: The allocation matches the stated goal; overlap is checked; the rule is specific.</li>
+          <li>Time: 10 hours.</li>
+        </ul>
+        <h3>P6: An investor education presentation</h3>
+        <p>Set in week 7. Due at the end of week 8. Prepare and deliver a twenty-minute talk for somebody who has never invested: what a mutual fund is, what NAV and expense ratio mean, what a SIP does, what the risks are, and what the documents are called. It must be accessible: real slide titles, a reading order, and a transcript.</p>
+<ul class="syllabus-list">
+          <li>Deliverable: The deck, the transcript and the recording.</li>
+          <li>Marked on: A beginner could follow it; the deck is accessible; the recording is complete.</li>
+          <li>Time: 10 hours.</li>
+        </ul>
+        <h3>P7: A report on an Indian listed REIT</h3>
+        <p>Set in week 2. Due at the end of week 2. Write the report on one listed REIT: the structure, the sponsor and manager, the property portfolio, occupancy, the largest tenants, rental income, debt and the distribution history. Every figure sourced to a page of a published report and dated.</p>
+<ul class="syllabus-list">
+          <li>Deliverable: The report, tagged as a PDF, with page references.</li>
+          <li>Marked on: Every figure is traceable; the portfolio is described accurately; the debt is not glossed over.</li>
+          <li>Time: 10 hours.</li>
+        </ul>
+        <h3>P8: Distribution yield calculated</h3>
+        <p>Set in week 9. Due at the end of week 3. Calculate the distribution yield for two REITs on the same date: distributions over the last four quarters against the unit price, and against NAV. Show the working, and say which basis you would use and why.</p>
+<ul class="syllabus-list">
+          <li>Deliverable: The working sheet and the note.</li>
+          <li>Marked on: The arithmetic is right; both bases are shown; the choice is argued.</li>
+          <li>Time: 8 hours.</li>
+        </ul>
+        <h3>P9: Occupancy and rental income analysed</h3>
+        <p>Set in week 10. Due at the end of week 4. Analyse occupancy and rental income over three years for one REIT: occupancy by property, rental reversion, lease expiry profile and the effect of any acquisition or disposal. Then say what the trend would look like if the largest tenant left.</p>
+<ul class="syllabus-list">
+          <li>Deliverable: The analysis and the tenant-loss scenario.</li>
+          <li>Marked on: The trend is read correctly; the scenario is reasoned from the data.</li>
+          <li>Time: 10 hours.</li>
+        </ul>
+        <h3>P10: Two REITs compared from their reports</h3>
+        <p>Set in week 11. Due at the end of week 5. Compare two listed REITs side by side on portfolio, occupancy, tenant concentration, lease expiry, debt, NAV, price to NAV and distribution yield. Then say which you would choose for income and which for safety, and why.</p>
+<ul class="syllabus-list">
+          <li>Deliverable: The comparison sheet and the two-line conclusion.</li>
+          <li>Marked on: The comparison is like for like; the conclusion follows from the numbers.</li>
+          <li>Time: 10 hours.</li>
+        </ul>
+        <h3>P11: A REIT tracking dashboard in Excel</h3>
+        <p>Set in week 12. Due at the end of week 6. Build the dashboard: unit price, distribution per unit, yield, NAV, price to NAV and debt for each REIT, refreshed from a data sheet, with one chart. It must work from the keyboard and read correctly with a screen reader: real column headings, no merged cells, and a description for the chart.</p>
+<ul class="syllabus-list">
+          <li>Deliverable: The workbook and a one-page guide.</li>
+          <li>Marked on: The figures are right; the workbook is navigable; the chart has a description.</li>
+          <li>Time: 12 hours.</li>
+        </ul>
+        <h3>P12: Three NIFTY 50 ETFs compared</h3>
+        <p>Set in week 13. Due at the end of week 1. Compare three NIFTY 50 ETFs on the same date: expense ratio, AUM, tracking error, tracking difference, bid-ask spread and average daily volume. Every figure sourced and dated. Then say which one you would use for a five-year holding and why.</p>
+<ul class="syllabus-list">
+          <li>Deliverable: The comparison sheet and the note.</li>
+          <li>Marked on: The figures are sourced; tracking evidence is used, not just the expense ratio; the choice is argued.</li>
+          <li>Time: 10 hours.</li>
+        </ul>
+        <h3>P13: A gold ETF against physical gold</h3>
+        <p>Set in week 14. Due at the end of week 2. Compare a gold ETF with physical gold as investment structures: purchase cost, making charges, storage, purity, liquidity, spread, tax and the effort of holding each. Use real figures for one year and state which suits a stated investor.</p>
+<ul class="syllabus-list">
+          <li>Deliverable: The comparison table and the recommendation.</li>
+          <li>Marked on: The costs are complete; the spread is included; the recommendation fits the stated investor.</li>
+          <li>Time: 10 hours.</li>
+        </ul>
+        <h3>P14: A debt ETF analysed</h3>
+        <p>Set in week 15. Due at the end of week 3. Analyse one debt ETF: the underlying bonds, the average maturity, the yield, the credit quality and what happens to the price if rates move one percent either way. Say who it suits and who it does not.</p>
+<ul class="syllabus-list">
+          <li>Deliverable: The analysis and the two-line verdict.</li>
+          <li>Marked on: Duration is handled correctly; the rate sensitivity is reasoned.</li>
+          <li>Time: 10 hours.</li>
+        </ul>
+        <h3>P15: Tracking error calculated</h3>
+        <p>Set in week 16. Due at the end of week 4. Using the NAV history of one ETF and its index, calculate the tracking difference over one year and the tracking error as the standard deviation of the daily differences. Show the working in Excel and explain what the two numbers mean for an investor.</p>
+<ul class="syllabus-list">
+          <li>Deliverable: The workbook and the explanation.</li>
+          <li>Marked on: Both measures are computed correctly and distinguished from each other.</li>
+          <li>Time: 10 hours.</li>
+        </ul>
+        <h3>P16: An ETF portfolio tracker in Excel</h3>
+        <p>Set in week 17. Due at the end of week 5. Build the tracker: holdings, units, average cost, current NAV, current market price, value, gain, weight and drift from target allocation, with the totals on one sheet. Keyboard-only and readable with a screen reader.</p>
+<ul class="syllabus-list">
+          <li>Deliverable: The workbook and a one-page guide.</li>
+          <li>Marked on: The weights are right; the drift is shown; the workbook is navigable.</li>
+          <li>Time: 10 hours.</li>
+        </ul>
+        <h3>P17: The comparison report</h3>
+        <p>Set in week 18. Due at the end of week 6. Pull the course together into one report on three ETFs of different types: expenses, liquidity and tracking difference side by side, the method stated, every figure sourced and dated, and a conclusion that says which you would hold and what would change your mind.</p>
+<ul class="syllabus-list">
+          <li>Deliverable: The report, tagged as a PDF, with the source list.</li>
+          <li>Marked on: The method is stated; the figures are sourced; the conclusion is falsifiable.</li>
+          <li>Time: 12 hours.</li>
+        </ul>
+        <h2>Assessment and certificate</h2>
+        <p>Weights:</p>
+<ul class="syllabus-list">
+          <li>Fundamentals of mutual funds, REITs and ETFs: 20 marks.</li>
+          <li>Categories, structures and regulation across the three: 20 marks.</li>
+          <li>NAV, pricing, returns and distributions: 20 marks.</li>
+          <li>Research and comparison project: 20 marks.</li>
+          <li>Final examination: 20 marks.</li>
+        </ul>
+        <p>The pass rule:</p>
+<ul class="syllabus-list">
+          <li>40 percent or more overall, and</li>
+          <li>at least 40 percent on the research and comparison project, and</li>
+          <li>all seventeen projects submitted.</li>
+        </ul>
+        <p>Grades: Pass 40 to 54. Merit 55 to 69. Distinction 70 and above. The score is printed on the certificate, not only the grade. Feedback is spoken and comes within three days of each piece of work. The final practical is a research and comparison project across the three subjects, on live documents, with the examiner hearing the screen reader output. The certificate states the course name and level, the length and total hours, the date of completion, the overall score and grade, the assessment method in one line, the five assessment marks, a certificate ID, and the address accessibleknowledgehub@gmail.com for an employer to verify it.</p>
+        <h2>Accessibility</h2>
+<ul class="syllabus-list">
+          <li>The screen reader is on from the first minute of the first class. No lesson begins with “look at the screen”.</li>
+          <li>NVDA is the default; the JAWS route is given wherever the keys or the announcements differ.</li>
+          <li>Every task is keyboard only, taught as keys named aloud in order.</li>
+          <li>The student is taught to hear the context: the scheme or instrument, the plan, the date, the column and the figure that has focus</li>
+          <li>Every handout is a tagged PDF or a Word file with real headings. Every chart, image or diagram that carries meaning has alt text, and the course teaches the student to write it.</li>
+          <li>Versions are pinned: Windows 11, a browser for AMFI, SEBI, the AMC, REIT and ETF pages, Microsoft Excel, NVDA 2024 or later, and JAWS 2024 or later.</li>
+          <li>Extra time of 25 percent is given in every assessment by default, and more on request.</li>
+          <li>The final practical is done in the tool itself, with the examiner hearing the screen reader output. No task needs a mouse, colour, drag and drop, or an image-only question.</li>
+          <li>Class recordings and a written summary of each class are provided.</li>
+        </ul>
+        <p>Accessible Study Hub exists to teach this subject to visually impaired people, low vision people and people with disabilities. Every class in this course is built so that a visually impaired or low vision student can follow it from the first minute without asking for an exception: the screen reader is on, the keyboard does the work, and the material is written to be heard.</p>
+        <h2>What comes next</h2>
+        <p>Technical Analysis and Fundamental Analysis cover the securities these instruments hold, and Basics of Stock Market covers the market they trade on. Nothing in this course repeats them.</p>
+        <h2>Disclaimer</h2>
+        <p>This course is for education. It is not advice, and nothing in it is a recommendation to act in any particular way. Every decision a student takes with what they learn here is their own. This course is not investment advice and nothing in it is a recommendation to buy, hold or sell any security. No company is named as a suggestion. Markets carry risk, including the loss of the money invested. This course is for financial education. It does not guarantee returns or recommend a particular mutual fund scheme. Tax rules and regulatory requirements can change. REIT distributions and market prices can fluctuate. Past distributions are not guaranteed to continue. ETFs are market-linked products. Their prices can fluctuate, and tracking performance is not guaranteed. Every figure in this course comes from a scheme document, a factsheet, a published annual report or a regulatory source, and each is dated. A return or a distribution shown in an example is a record of the past and not a promise, and the tax treatment described is the position at the time of writing: the current rules must be checked before acting on them.</p>
+        <h2>Final assessment</h2>
+        <p>The course ends with one assessment in five parts of 20 marks each, marked out of a hundred, covering the whole course: the fundamentals of all three subjects, their categories, structures and regulation, NAV, pricing, returns and distributions, the research and comparison project, and a final examination. The three original breakdowns were identical in shape, so they are presented as one scheme spanning the three subjects rather than repeated three times.</p>
+        <h2>Important note</h2>
+        <p>This course teaches how funds, REITs and ETFs work and how to read their documents. It does not recommend any scheme, REIT or ETF, and no money is invested at any point in this course.</p>
+        <h2>Contact and credits</h2>
+        <p>Accessible Study Hub, Hyderabad, India Email: accessibleknowledgehub@gmail.com Prepared by Vishal Jain.</p>
+      </div>
+      <p><a href="courses.html">Back to all courses</a></p>  </div>
+</main>
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div>
+        <p class="footer-title">Accessible Study Hub</p>
+        <p><span data-hi="बाड़मेर, राजस्थान, भारत। ईमेल ">Barmer, Rajasthan, India. Email </span><a href="mailto:accessiblestudyhub@gmail.com">accessiblestudyhub@<wbr>gmail.com</a></p>
+      </div>
+      <div>
+        <h2 class="footer-heading" data-hi="नीति और सुगम्यता">Policies and accessibility</h2>
+        <ul role="list" class="footer-links">
+          <li><a href="accessibilitystatement.html" data-hi="एक्सेसिबिलिटी विवरण">Accessibility Statement</a></li>
+          <li><a href="privacypolicy.html" data-hi="गोपनीयता नीति">Privacy Policy</a></li>
+          <li><a href="termsandconditions.html" data-hi="नियम और शर्तें">Terms and Conditions</a></li>
+        </ul>
+        <p data-hi="यह साइट WCAG 2.2 स्तर AA को पूरा करने का लक्ष्य रखती है।">This site aims to meet WCAG 2.2 Level AA.</p>
+      </div>
+    </div>
+  </div>
+</footer>
+<script src="site.js"></script>
+<script type="module" src="site-auth.js"></script>
+
+</body>
+</html>

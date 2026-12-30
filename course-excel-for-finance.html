@@ -1,0 +1,400 @@
+<!DOCTYPE html>
+<html lang="en-IN" data-lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Excel for Finance: course syllabus - Accessible Study Hub</title>
+<meta name="description" content="Course syllabus for Excel for Finance: modules, weeks, projects and fees.">
+<link rel="stylesheet" href="styles.css">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+</head>
+<body>
+<a class="skip-link" href="#main">Skip to main content</a>
+<header class="site-header">
+  <div class="wrap">
+    <div class="header-top">
+    <p class="site-name"><a href="index.html">Accessible Study Hub</a></p>
+    <div class="account-bar">
+      <p id="account-bar-status" class="account-status-text" data-hi="साइन इन नहीं हैं।">Not signed in.</p>
+      <ul role="list" class="account-links">
+        <li><button type="button" id="account-bar-signin" class="link-button" aria-expanded="false" aria-controls="account-app" data-hi="साइन इन करें">Sign in</button></li>
+        <li><button type="button" id="account-bar-create" class="link-button" data-hi="नया खाता बनाएँ">Create an account</button></li>
+      </ul>
+      <p id="account-bar-note" class="account-note" role="status" hidden></p>
+      <noscript><p class="account-note">Signing in needs JavaScript, which is switched off in this browser. Everything else on this site works without it: the courses, the pages, and the forms, which open your email app.</p></noscript>
+    </div>
+
+    </div>
+    <nav aria-label="Main" data-aria-hi="मुख्य मेन्यू">
+      <button type="button" id="menu-toggle" class="menu-toggle" aria-expanded="true" aria-controls="main-menu" data-hi="मेन्यू">Menu</button>
+      <div id="main-menu" class="menu-panel">
+          <ul class="nav-list" role="list">
+        <li><a href="index.html" data-hi="होम">Home</a></li>
+        <li><a href="aboutus.html" data-hi="हमारे बारे में">About us</a></li>
+        <li><a href="courses.html" aria-current="page" data-hi="कोर्स">Courses</a></li>
+        <li><a href="registrations.html" data-hi="रजिस्ट्रेशन">Registrations</a></li>
+        <li><a href="downloadtheapp.html" data-hi="ऐप डाउनलोड करें">Download the app</a></li>
+        <li><a href="blog.html" data-hi="ब्लॉग">Blog</a></li>
+        <li><a href="contactus.html" data-hi="संपर्क करें">Contact us</a></li>
+          </ul>
+          <ul class="nav-list nav-legal" role="list">
+        <li><a href="accessibilitystatement.html" data-hi="एक्सेसिबिलिटी विवरण">Accessibility Statement</a></li>
+        <li><a href="privacypolicy.html" data-hi="गोपनीयता नीति">Privacy Policy</a></li>
+        <li><a href="termsandconditions.html" data-hi="नियम और शर्तें">Terms and Conditions</a></li>
+          </ul>
+      </div>
+    </nav>
+    <section id="account-app" class="account-panel" aria-labelledby="account-panel-title" hidden>
+      <h2 id="account-panel-title" data-hi="आपका खाता">Your account</h2>
+      <p id="account-status" role="status"></p>
+
+      <div id="account-signed-in" hidden>
+        <p><span data-hi="आप साइन इन हैं: ">You are signed in as </span><strong id="account-email"></strong><span data-hi="।">.</span></p>
+        <p data-hi="इस वेबसाइट के फ़ॉर्म आपका खाता साथ ले जाते हैं, इसलिए आपको एक ही जानकारी दो बार नहीं देनी पड़ती।">Forms on this website will carry your account with them, so you do not have to give the same details twice.</p>
+
+        <h3 data-hi="आपकी प्रोफ़ाइल">Your profile</h3>
+        <dl id="account-profile" class="account-facts"></dl>
+        <p id="account-profile-empty" role="status" hidden data-hi="इस खाते के साथ अभी कोई प्रोफ़ाइल जानकारी नहीं मिली।">We could not find any profile details saved against this account yet.</p>
+
+        <h3 data-hi="आपके कोर्स">Your courses</h3>
+        <p id="account-courses" role="status" data-hi="आपके खाते के कोर्स देखे जा रहे हैं।">Checking the courses on your account.</p>
+
+        <h3 data-hi="आपके रजिस्ट्रेशन">Your registrations</h3>
+        <p id="account-registrations" role="status" data-hi="आपके खाते के रजिस्ट्रेशन देखे जा रहे हैं।">Checking the registrations on your account.</p>
+
+        <h3 data-hi="आपके सबमिशन">Your submissions</h3>
+        <p id="account-submissions" role="status" data-hi="आपके खाते के सबमिशन देखे जा रहे हैं।">Checking the submissions on your account.</p>
+
+        <p><button type="button" id="account-signout" class="secondary" data-hi="साइन आउट करें">Sign out</button></p>
+      </div>
+
+      <div id="account-signed-out">
+        <h3 data-hi="Google से साइन इन करें">Sign in with Google</h3>
+        <p data-hi="अगर आप Accessible Study Hub ऐप में Google इस्तेमाल करते हैं, तो यहाँ उसी Google खाते से साइन इन करें। यह वही खाता है, नया नहीं।">If you already use Google with the Accessible Study Hub app, sign in here with that same Google account. It is the same account, not a new one.</p>
+        <p><button type="button" id="google-signin" class="secondary" aria-describedby="google-note" data-hi="Google से साइन इन करें">Sign in with Google</button></p>
+        <p id="google-note" role="status"></p>
+
+        <h3 data-hi="अपने ईमेल पते से साइन इन करें">Sign in with your email address</h3>
+        <p data-hi="ऐप में जो खाता आपके पास पहले से है वही इस्तेमाल करें: वही ईमेल पता और पासवर्ड यहाँ भी चलता है।">Use the account you already have in the Android app: the same email address and password work here.</p>
+        <form id="signin-form" class="account-form" novalidate>
+          <p class="error-summary" id="signin-error" role="alert" tabindex="-1" hidden></p>
+          <div class="form-field">
+            <label for="signin-email" data-hi="ईमेल पता">Email address</label>
+            <input type="email" id="signin-email" name="email" autocomplete="email" spellcheck="false" maxlength="254" required>
+          </div>
+          <div class="form-field">
+            <label for="signin-password" data-hi="पासवर्ड">Password</label>
+            <input type="password" id="signin-password" name="password" autocomplete="current-password" required>
+          </div>
+          <p><button type="submit" data-hi="साइन इन करें">Sign in</button></p>
+          <p><button type="button" class="secondary" id="reset-password" data-hi="पासवर्ड भूल गए?">Forgot your password?</button></p>
+          <p id="signin-note" role="status"></p>
+        </form>
+
+        <h3 data-hi="नया खाता बनाएँ">Create an account</h3>
+        <p data-hi="नए हैं? एक खाता बनाएँ और उसे वेबसाइट और ऐप दोनों में इस्तेमाल करें।">New here? Create one account and use it on the website and in the app.</p>
+        <form id="create-form" class="account-form" novalidate>
+          <p class="error-summary" id="create-error" role="alert" tabindex="-1" hidden></p>
+          <div class="form-field">
+            <label for="create-name" data-hi="आपका नाम">Your name</label>
+            <input type="text" id="create-name" name="name" autocomplete="name" maxlength="100" required>
+          </div>
+          <div class="form-field">
+            <label for="create-email" data-hi="ईमेल पता">Email address</label>
+            <input type="email" id="create-email" name="email" autocomplete="email" spellcheck="false" maxlength="254" required>
+          </div>
+          <div class="form-field">
+            <label for="create-password" data-hi="पासवर्ड चुनें">Choose a password</label>
+            <input type="password" id="create-password" name="password" autocomplete="new-password" aria-describedby="create-password-hint" required>
+            <span class="hint" id="create-password-hint" data-hi="कम से कम 6 अक्षर। यही पासवर्ड Android ऐप में भी चलेगा।">At least 6 characters. You will use the same password in the Android app.</span>
+          </div>
+          <p><button type="submit" data-hi="मेरा खाता बनाएँ">Create my account</button></p>
+          <p id="create-note" role="status"></p>
+        </form>
+      </div>
+    </section>
+  </div>
+</header>
+
+<main id="main" tabindex="-1">
+  <div class="wrap">
+      <div class="page-header">
+        <h1>Excel for Finance</h1>
+        <p class="lead">Building financial models in Excel that another person can read, check and trust.</p>
+      </div>
+      <div class="syllabus">
+        <h2>About this course</h2>
+        <p>This course teaches Excel as a finance tool: the layout that makes a model auditable, the money functions Excel already has, a loan schedule, a project appraisal, a budget, the three financial statements, what-if analysis and a one-page report. It assumes basic Excel and teaches the finance from the beginning, so no finance qualification is needed. Every model is built from the keyboard with NVDA and is designed to be checked by a second person, because a financial number that cannot be defended is worse than no number. The six projects build one model from inputs to a board page.</p>
+        <h2>Course at a glance</h2>
+<ul class="syllabus-list">
+          <li>Course: Excel for Finance</li>
+          <li>Group: Finance and Stock Market</li>
+          <li>Level: Foundation</li>
+          <li>Length: 1 month, 4 weeks</li>
+          <li>Total hours: about 75 hours of student work, of which 20 are live class hours</li>
+          <li>Classes: five one-hour classes a week, Monday to Friday, so 5 live hours a week</li>
+          <li>Weekend: Saturday and Sunday are for the week’s assignment. There are no classes at the weekend.</li>
+          <li>Class length: one hour</li>
+          <li>Modules: 8, two modules a week</li>
+          <li>Format: taught screen-reader first and keyboard only, and taken live, recorded, or one to one</li>
+          <li>Screen readers: NVDA 2024 or later on Windows 11, with the JAWS 2024 route given wherever the keys differ</li>
+          <li>Class size: 12 to 15 students</li>
+          <li>Teacher ratio: one teacher to 12 students, plus a teaching assistant above 12</li>
+          <li>Coursework: one piece of assessed work every week and six projects</li>
+          <li>Fee: Rs 1,500 live</li>
+          <li>Recorded: Rs 1,000</li>
+          <li>Self coaching, one to one: Rs 2,500</li>
+          <li>Status: Coming Soon</li>
+        </ul>
+        <h2>Three ways to take this course</h2>
+<ul class="syllabus-list">
+          <li>Recorded. The classes are watched at any time, to suit the student’s own schedule.</li>
+          <li>Live stream with other members. The class runs live with a group, and the timing is decided by what suits the majority of that group.</li>
+          <li>Self coaching, one to one. The student works at a time they choose, to their own schedule, with the teacher to themselves.</li>
+        </ul>
+        <p>The three fees are in Course at a glance.</p>
+        <h2>What you will be able to do</h2>
+<ul class="syllabus-list">
+          <li>Lay out a financial model so inputs, calculations and outputs are separate and auditable.</li>
+          <li>Use PV, FV, PMT, RATE, NPV and IRR correctly and explain what each answers.</li>
+          <li>Build a loan schedule and compare two loan offers on total cost.</li>
+          <li>Build a budget with actual against budget and a variance column.</li>
+          <li>Build simple profit and loss, balance sheet and cash flow statements that tie together.</li>
+          <li>Run a one- and two-input data table and a scenario summary.</li>
+          <li>Produce a one-page financial summary a manager can act on, with the assumptions beside it.</li>
+        </ul>
+        <h2>Prerequisites</h2>
+<ul class="syllabus-list">
+          <li>You can write SUM, AVERAGE and IF, and you understand relative and absolute references.</li>
+          <li>You can format currency and dates and print a sheet to one page, or you have passed Microsoft Excel Basic.</li>
+          <li>You can read a formula back with your screen reader.</li>
+          <li>You have Microsoft 365 Excel on Windows 11, and NVDA 2024 or later.</li>
+          <li>No finance qualification is needed; every finance term is explained when it first appears.</li>
+        </ul>
+        <h2>How the course is taught</h2>
+<ul class="syllabus-list">
+          <li>Every class is demonstrated live with the screen reader speaking, and the student follows along on their own machine.</li>
+          <li>Every task is taught from the keyboard, with the keys named aloud in order. Nothing depends on a mouse, on colour, or on seeing the screen.</li>
+          <li>NVDA is the default screen reader. Where JAWS needs a different key or a different setting, both routes are given.</li>
+          <li>Every module carries a practice task in the tool. The modules in a week give that week’s practice, and the week’s single piece of assessed work is set out separately below them.</li>
+          <li>Every week carries one piece of assessed work. It is marked within three days with spoken feedback that names one thing to keep and one thing to change.</li>
+          <li>A failed project may be resubmitted once, within a week, and the resubmission is marked rather than the first attempt.</li>
+          <li>The student receives every handout as a tagged PDF or a Word file with real headings, so it can be navigated by heading with a screen reader.</li>
+        </ul>
+        <h2>Course outline</h2>
+        <p>The course runs for 4 weeks, two modules a week, and 20 one-hour classes. Classes run Monday to Friday, and Saturday and Sunday are for the week’s assignment. Module 1 is the introduction and starts from zero; the last module is integration, where no new technique is taught and the hardest task is done end to end.</p>
+        <h3>Week 1</h3>
+        <h4>Module 1: Introduction: what a financial model is, how this course goes about it, and</h4>
+        <h4>what it will make you able to do</h4>
+<ul class="syllabus-list">
+          <li>what a financial model is: a spreadsheet built so that a change in one number shows what happens to every other number that depends on it</li>
+          <li>why it matters: models are how a loan is priced, a business plan is tested, a budget is defended to a board and a project is argued for or against, and the person who can build one is trusted with the numbers</li>
+          <li>how this course goes about it: every model is built from the keyboard with NVDA speaking, on a layout that a second person can check, and every function is paired with a year-by- year table so the answer can be verified by hand</li>
+          <li>how this course differs from the thing it is usually confused with: it is not an advanced Excel course. It does not teach pivot tables, Power Query or macros, and it does not assume an accounting qualification. Nor is it a course in investing or in company valuation: it teaches the arithmetic and the layout that finance work rests on, which is why the models here are a loan, a project, a budget and three simple statements</li>
+          <li>the tools used, named: Microsoft Excel on Windows 11 with NVDA 2024 and the JAWS 2024 route, the PV, FV, PMT, RATE, NPER, NPV and IRR functions, named ranges, data tables for what-if work, and Excel’s own chart tool</li>
+          <li>two pieces of work this course makes possible: a loan comparison that answers in one cell which of two offers is cheaper, and a twelve-month cash forecast that shows the month the money runs out</li>
+          <li>what this course assumes from basic Excel, and what it assumes from finance, which is nothing</li>
+          <li>the vocabulary defined once: input, calculation, output, assumption, nominal and effective rate, amortisation, present value, net present value, internal rate of return, variance</li>
+          <li>the first task: open Excel, lay out a sheet with the inputs at the top and the calculations below, and name one range</li>
+        </ul>
+        <h4>Practice in the tool:</h4>
+        <p>open Excel, lay out a model sheet with inputs apart from calculations,</p>
+        <p>name two ranges, and read the whole sheet back by cell to prove it is navigable</p>
+        <h4>Module 2: Model layout and good practice</h4>
+<ul class="syllabus-list">
+          <li>Inputs, calculations and outputs kept apart</li>
+          <li>one input per cell</li>
+          <li>labels in a column and numbers in a row</li>
+          <li>currency and percentage formats</li>
+          <li>a colour convention that is documented rather than assumed, because colour is not available to every reader</li>
+          <li>a text summary block beside every screen</li>
+          <li>naming ranges so that a formula can be read aloud</li>
+        </ul>
+        <h4>Practice in the tool:</h4>
+        <p>take a supplied badly laid out sheet and rebuild it to the layout rule, then</p>
+        <p>read one formula aloud and have a partner check it against the sheet</p>
+        <h4>Module 3: The time value of money</h4>
+<ul class="syllabus-list">
+          <li>What interest really means</li>
+          <li>present value and future value</li>
+          <li>the PV and FV functions and each argument in turn</li>
+          <li>simple against compound interest</li>
+          <li>compounding frequency and what changes when it changes</li>
+          <li>a year-by-year growth table beside the function so the result can be checked by hand</li>
+        </ul>
+        <h4>Practice in the tool:</h4>
+        <p>compute the present value of a supplied series with the PV function, then</p>
+        <p>rebuild the same answer as a year-by-year table and reconcile the two</p>
+        <h4>This week’s assessed work: P1, The loan in three blocks.</h4>
+        <p>The brief, the deliverable and the</p>
+        <p>marking criteria are set out in full under The six projects.</p>
+        <h3>Week 2</h3>
+        <h4>Module 4: Loans and EMIs</h4>
+<ul class="syllabus-list">
+          <li>PMT, RATE and NPER</li>
+          <li>an amortisation schedule with opening balance, interest, principal and closing balance</li>
+          <li>the effect of a prepayment on total interest</li>
+          <li>comparing two offers on total cost rather than on the monthly payment</li>
+          <li>what an arrangement fee does to the comparison</li>
+        </ul>
+        <h4>Practice in the tool:</h4>
+        <p>build an amortisation schedule for a supplied loan, add a prepayment in</p>
+        <p>month seven, and say which of two supplied offers costs less over the full term</p>
+        <h4>Module 5: Investment appraisal</h4>
+<ul class="syllabus-list">
+          <li>NPV and IRR and when each is the right test</li>
+          <li>a cash flow series in Excel</li>
+          <li>payback period by formula</li>
+          <li>comparing two projects</li>
+          <li>why a higher IRR is not automatically better</li>
+          <li>documenting the assumptions beside the result so the reader can disagree with them</li>
+        </ul>
+        <h4>Practice in the tool:</h4>
+        <p>appraise two supplied projects with NPV, IRR and payback, then write the</p>
+        <p>three lines that say which one you would fund and what would change your mind</p>
+        <h4>Module 6: Budgeting</h4>
+<ul class="syllabus-list">
+          <li>A monthly and an annual budget</li>
+          <li>fixed and variable costs</li>
+          <li>actual against budget and the variance</li>
+          <li>a rolling twelve-month view</li>
+          <li>a summary sheet that pulls from the monthly sheets</li>
+          <li>a variance chart that a screen reader can read through its data</li>
+        </ul>
+        <h4>Practice in the tool:</h4>
+        <p>build a twelve-month budget from supplied figures, compare it against</p>
+        <p>supplied actuals, and explain the three largest variances in writing</p>
+        <h4>This week’s assessed work: P2, The loan schedule.</h4>
+        <p>The brief, the deliverable and the</p>
+        <p>marking criteria are set out in full under The six projects.</p>
+        <h3>Week 3</h3>
+        <h4>Module 7: The three statements</h4>
+<ul class="syllabus-list">
+          <li>What a profit and loss statement, a balance sheet and a cash flow statement each answer</li>
+          <li>building a simple version of each</li>
+          <li>linking profit into the balance sheet</li>
+          <li>the check that assets equal liabilities plus equity</li>
+          <li>why profit and cash are not the same number and which one closes a business</li>
+        </ul>
+        <h4>Practice in the tool:</h4>
+        <p>build the three statements from one supplied set of figures, make the</p>
+        <p>balance sheet balance, and write the one paragraph explaining why the cash figure differs from the profit figure</p>
+        <h4>Module 8: Integration: the board page</h4>
+<ul class="syllabus-list">
+          <li>No new technique. The student takes the model built during the course and produces the one page a board actually reads: the headline numbers, the assumptions beside them, one chart, and a spoken summary of the decision it supports. Then the portfolio is assembled against the marked rubrics and a three-minute walkthrough is recorded</li>
+        </ul>
+        <h4>Practice in the tool:</h4>
+        <p>produce the one-page board summary from your own model, record the</p>
+        <p>three-minute spoken walkthrough, and hand in the workbook with the summary page</p>
+        <h4>This week’s assessed work: P3, Two projects, one decision.</h4>
+        <p>The brief, the deliverable and</p>
+        <p>the marking criteria are set out in full under The six projects.</p>
+        <h3>Week 4</h3>
+        <h4>This week’s assessed work: P4, The budget that varies.</h4>
+        <p>The brief, the deliverable and the</p>
+        <p>marking criteria are set out in full under The six projects.</p>
+        <h2>The six projects</h2>
+        <p>The six projects are a ladder. Each one removes a support and adds a demand, and the six together become the portfolio an employer sees.</p>
+        <h3>P1: The loan in three blocks</h3>
+        <p>Set in week 1. Due at the end of week 1. You are the accounts assistant at a 30-person manufacturer that is buying a delivery vehicle. The manager has given you the price, the down payment, the interest rate and the term. Build a model sheet with an inputs block, a calculation block and an output block, in that order, with every cell labelled. Hand in the workbook and three sentences saying which number in it the manager will ask about first, and why.</p>
+<ul class="syllabus-list">
+          <li>Deliverable: One workbook with three clearly separated blocks.</li>
+          <li>Marked on: Inputs and calculations are separated; every cell is labelled; the three sentences show an understanding of the decision.</li>
+          <li>Time: 2 hours.</li>
+        </ul>
+        <h3>P2: The loan schedule</h3>
+        <p>Set in week 2. Due at the end of week 2. You are the finance assistant at a company choosing between two vehicle loans: one at 9.5 percent over four years, one at 10.2 percent over five years with a lower processing fee. Build an amortisation schedule for each, and a comparison sheet that states which is cheaper over the full term and by how much. Hand in the workbook and a three-sentence note on why the cheaper monthly payment is not the cheaper loan.</p>
+<ul class="syllabus-list">
+          <li>Deliverable: Two schedules and a comparison sheet.</li>
+          <li>Marked on: Every schedule recalculates correctly; the comparison uses total cost; the note explains the trap.</li>
+          <li>Time: 2.5 hours.</li>
+        </ul>
+        <h3>P3: Two projects, one decision</h3>
+        <p>Set in week 3. Due at the end of week 3. You are analysing two investment options for a small firm: a second machine and a second outlet. You are given the cash flows for five years and the cost of capital. Compute NPV, IRR and payback for both, present them in one table, and write a recommendation in four sentences that names the assumption the decision depends on most. Hand in the workbook and the recommendation.</p>
+<ul class="syllabus-list">
+          <li>Deliverable: A workbook with both appraisals and a four-sentence recommendation.</li>
+          <li>Marked on: NPV and IRR are right on the supplied cash flows; the table is readable; the recommendation names the sensitive assumption.</li>
+          <li>Time: 3 hours.</li>
+        </ul>
+        <h3>P4: The budget that varies</h3>
+        <p>Set in week 4. Due at the end of week 4. You are the management accountant for a 12-outlet chain preparing next year’s budget. From the supplied actuals and the assumptions the director gives you, build a twelve-month budget with actual against budget and a variance column, a summary sheet that pulls the months together, and a variance chart with a title and alt text. Hand in the workbook and three sentences on the two lines the director should look at first.</p>
+<ul class="syllabus-list">
+          <li>Deliverable: A budget workbook with a summary sheet and a variance chart.</li>
+          <li>Marked on: The monthly sheets feed the summary; variances are correct; the two lines named are the biggest on the data.</li>
+          <li>Time: 3 hours.</li>
+        </ul>
+        <h3>P5: The board page</h3>
+        <p>Set in week 4. Set in the last class, due within one week of the course ending. You are preparing the one page a board of five people will read before a funding decision. From your model, produce a page with three headline numbers, the assumptions that drive them, one chart with alt text, and a recommendation in three sentences. Print it to one page and record a 90-second summary naming the number the decision turns on. Hand in the page, the PDF and the recording.</p>
+<ul class="syllabus-list">
+          <li>Deliverable: A one-page summary, a PDF, and a 90-second recording.</li>
+          <li>Marked on: The page stands alone; assumptions are visible; the recording names the decision-critical number.</li>
+          <li>Time: 3 hours.</li>
+        </ul>
+        <h3>P6: A model for a real reader</h3>
+        <p>Set in week 4. Set in the last class, due within ten days of the course ending. Build a financial model for a real reader outside Accessible Study Hub: a family business, a society, a small trust. It must have an inputs sheet, a calculation sheet, an output page and a documented assumption list, and it must answer one question the reader actually has, such as whether they can afford a second machine. Record a three-minute walkthrough in which you change one input and explain what moved. Hand in the model, the output page and the recording, plus one sentence from the reader.</p>
+<ul class="syllabus-list">
+          <li>Deliverable: The model, the output page, a three-minute recording, and one sentence of feedback.</li>
+          <li>Marked on: The reader could change an input and understand the result; assumptions are documented; the walkthrough is accurate.</li>
+          <li>Time: 4 to 6 hours.</li>
+        </ul>
+        <h2>Assessment and certificate</h2>
+        <p>Weights:</p>
+<ul class="syllabus-list">
+          <li>Coursework, meaning the six projects and the weekly work: 40 percent.</li>
+          <li>Final practical, a task done live or recorded with a time limit: 30 percent.</li>
+          <li>Spoken walkthrough and questions on one project: 20 percent.</li>
+          <li>Attendance and participation: 10 percent.</li>
+        </ul>
+        <p>The pass rule:</p>
+<ul class="syllabus-list">
+          <li>40 percent or more overall, and</li>
+          <li>at least 40 percent on the final practical, and</li>
+          <li>all six projects submitted.</li>
+        </ul>
+        <p>Grades: Pass 40 to 54. Merit 55 to 69. Distinction 70 and above. The score is printed on the certificate, not only the grade. Feedback is spoken and comes within three days of each piece of work. The final practical is a 50-minute task on unseen figures: build a loan schedule, compute NPV for a supplied cash flow, and produce a one-page summary with the assumptions stated. The certificate states the course name and level, the length and total hours, the date of completion, the overall score and grade, the assessment method in one line, the six project titles, a certificate ID, and the address accessibleknowledgehub@gmail.com for an employer to verify it.</p>
+        <h2>Accessibility</h2>
+<ul class="syllabus-list">
+          <li>The screen reader is on from the first minute of the first class. No lesson begins with “look at the screen”.</li>
+          <li>NVDA is the default; the JAWS route is given wherever the keys or the announcements differ.</li>
+          <li>Every task is keyboard only, taught as keys named aloud in order.</li>
+          <li>The student is taught to hear the context: the cell address, value, formula and number format, and whether the cell is an input, a calculation or an output.</li>
+          <li>Every handout is a tagged PDF or a Word file with real headings. Every chart, image or diagram that carries meaning has alt text, and the course teaches the student to write it.</li>
+          <li>Versions are pinned: Windows 11, Microsoft 365 Excel (desktop), NVDA 2024 or later, JAWS 2024 or later.</li>
+          <li>Extra time of 25 percent is given in every assessment by default, and more on request.</li>
+          <li>The final practical is done in the tool itself, with the examiner hearing the screen reader output. No task needs a mouse, colour, drag and drop, or an image-only question.</li>
+          <li>Class recordings and a written summary of each class are provided.</li>
+        </ul>
+        <p>Accessible Study Hub exists to teach this subject to visually impaired people, low vision people and people with disabilities. Every class in this course is built so that a visually impaired or low vision student can follow it from the first minute without asking for an exception: the screen reader is on, the keyboard does the work, and the material is written to be heard.</p>
+        <h2>What comes next</h2>
+        <p>Fundamental and Technical Analysis is the natural next course for someone who wants to apply these figures to a listed company, and Microsoft Excel Advanced for someone who wants deeper spreadsheet technique. This course does not repeat basic Excel, and neither of those repeats the money functions.</p>
+        <h2>Disclaimer</h2>
+        <p>This course is for education. It is not advice, and nothing in it is a recommendation to act in any particular way. Every decision a student takes with what they learn here is their own.</p>
+        <h2>Contact and credits</h2>
+        <p>Accessible Study Hub, Hyderabad, India Email: accessibleknowledgehub@gmail.com Prepared by Vishal Jain.</p>
+      </div>
+      <p><a href="courses.html">Back to all courses</a></p>  </div>
+</main>
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div>
+        <p class="footer-title">Accessible Study Hub</p>
+        <p><span data-hi="बाड़मेर, राजस्थान, भारत। ईमेल ">Barmer, Rajasthan, India. Email </span><a href="mailto:accessiblestudyhub@gmail.com">accessiblestudyhub@<wbr>gmail.com</a></p>
+      </div>
+      <div>
+        <h2 class="footer-heading" data-hi="नीति और सुगम्यता">Policies and accessibility</h2>
+        <ul role="list" class="footer-links">
+          <li><a href="accessibilitystatement.html" data-hi="एक्सेसिबिलिटी विवरण">Accessibility Statement</a></li>
+          <li><a href="privacypolicy.html" data-hi="गोपनीयता नीति">Privacy Policy</a></li>
+          <li><a href="termsandconditions.html" data-hi="नियम और शर्तें">Terms and Conditions</a></li>
+        </ul>
+        <p data-hi="यह साइट WCAG 2.2 स्तर AA को पूरा करने का लक्ष्य रखती है।">This site aims to meet WCAG 2.2 Level AA.</p>
+      </div>
+    </div>
+  </div>
+</footer>
+<script src="site.js"></script>
+<script type="module" src="site-auth.js"></script>
+
+</body>
+</html>

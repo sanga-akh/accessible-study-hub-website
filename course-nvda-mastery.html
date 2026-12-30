@@ -1,0 +1,656 @@
+<!DOCTYPE html>
+<html lang="en-IN" data-lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>NVDA Mastery: course syllabus - Accessible Study Hub</title>
+<meta name="description" content="Course syllabus for NVDA Mastery: modules, weeks, projects and fees.">
+<link rel="stylesheet" href="styles.css">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+</head>
+<body>
+<a class="skip-link" href="#main">Skip to main content</a>
+<header class="site-header">
+  <div class="wrap">
+    <div class="header-top">
+    <p class="site-name"><a href="index.html">Accessible Study Hub</a></p>
+    <div class="account-bar">
+      <p id="account-bar-status" class="account-status-text" data-hi="साइन इन नहीं हैं।">Not signed in.</p>
+      <ul role="list" class="account-links">
+        <li><button type="button" id="account-bar-signin" class="link-button" aria-expanded="false" aria-controls="account-app" data-hi="साइन इन करें">Sign in</button></li>
+        <li><button type="button" id="account-bar-create" class="link-button" data-hi="नया खाता बनाएँ">Create an account</button></li>
+      </ul>
+      <p id="account-bar-note" class="account-note" role="status" hidden></p>
+      <noscript><p class="account-note">Signing in needs JavaScript, which is switched off in this browser. Everything else on this site works without it: the courses, the pages, and the forms, which open your email app.</p></noscript>
+    </div>
+
+    </div>
+    <nav aria-label="Main" data-aria-hi="मुख्य मेन्यू">
+      <button type="button" id="menu-toggle" class="menu-toggle" aria-expanded="true" aria-controls="main-menu" data-hi="मेन्यू">Menu</button>
+      <div id="main-menu" class="menu-panel">
+          <ul class="nav-list" role="list">
+        <li><a href="index.html" data-hi="होम">Home</a></li>
+        <li><a href="aboutus.html" data-hi="हमारे बारे में">About us</a></li>
+        <li><a href="courses.html" aria-current="page" data-hi="कोर्स">Courses</a></li>
+        <li><a href="registrations.html" data-hi="रजिस्ट्रेशन">Registrations</a></li>
+        <li><a href="downloadtheapp.html" data-hi="ऐप डाउनलोड करें">Download the app</a></li>
+        <li><a href="blog.html" data-hi="ब्लॉग">Blog</a></li>
+        <li><a href="contactus.html" data-hi="संपर्क करें">Contact us</a></li>
+          </ul>
+          <ul class="nav-list nav-legal" role="list">
+        <li><a href="accessibilitystatement.html" data-hi="एक्सेसिबिलिटी विवरण">Accessibility Statement</a></li>
+        <li><a href="privacypolicy.html" data-hi="गोपनीयता नीति">Privacy Policy</a></li>
+        <li><a href="termsandconditions.html" data-hi="नियम और शर्तें">Terms and Conditions</a></li>
+          </ul>
+      </div>
+    </nav>
+    <section id="account-app" class="account-panel" aria-labelledby="account-panel-title" hidden>
+      <h2 id="account-panel-title" data-hi="आपका खाता">Your account</h2>
+      <p id="account-status" role="status"></p>
+
+      <div id="account-signed-in" hidden>
+        <p><span data-hi="आप साइन इन हैं: ">You are signed in as </span><strong id="account-email"></strong><span data-hi="।">.</span></p>
+        <p data-hi="इस वेबसाइट के फ़ॉर्म आपका खाता साथ ले जाते हैं, इसलिए आपको एक ही जानकारी दो बार नहीं देनी पड़ती।">Forms on this website will carry your account with them, so you do not have to give the same details twice.</p>
+
+        <h3 data-hi="आपकी प्रोफ़ाइल">Your profile</h3>
+        <dl id="account-profile" class="account-facts"></dl>
+        <p id="account-profile-empty" role="status" hidden data-hi="इस खाते के साथ अभी कोई प्रोफ़ाइल जानकारी नहीं मिली।">We could not find any profile details saved against this account yet.</p>
+
+        <h3 data-hi="आपके कोर्स">Your courses</h3>
+        <p id="account-courses" role="status" data-hi="आपके खाते के कोर्स देखे जा रहे हैं।">Checking the courses on your account.</p>
+
+        <h3 data-hi="आपके रजिस्ट्रेशन">Your registrations</h3>
+        <p id="account-registrations" role="status" data-hi="आपके खाते के रजिस्ट्रेशन देखे जा रहे हैं।">Checking the registrations on your account.</p>
+
+        <h3 data-hi="आपके सबमिशन">Your submissions</h3>
+        <p id="account-submissions" role="status" data-hi="आपके खाते के सबमिशन देखे जा रहे हैं।">Checking the submissions on your account.</p>
+
+        <p><button type="button" id="account-signout" class="secondary" data-hi="साइन आउट करें">Sign out</button></p>
+      </div>
+
+      <div id="account-signed-out">
+        <h3 data-hi="Google से साइन इन करें">Sign in with Google</h3>
+        <p data-hi="अगर आप Accessible Study Hub ऐप में Google इस्तेमाल करते हैं, तो यहाँ उसी Google खाते से साइन इन करें। यह वही खाता है, नया नहीं।">If you already use Google with the Accessible Study Hub app, sign in here with that same Google account. It is the same account, not a new one.</p>
+        <p><button type="button" id="google-signin" class="secondary" aria-describedby="google-note" data-hi="Google से साइन इन करें">Sign in with Google</button></p>
+        <p id="google-note" role="status"></p>
+
+        <h3 data-hi="अपने ईमेल पते से साइन इन करें">Sign in with your email address</h3>
+        <p data-hi="ऐप में जो खाता आपके पास पहले से है वही इस्तेमाल करें: वही ईमेल पता और पासवर्ड यहाँ भी चलता है।">Use the account you already have in the Android app: the same email address and password work here.</p>
+        <form id="signin-form" class="account-form" novalidate>
+          <p class="error-summary" id="signin-error" role="alert" tabindex="-1" hidden></p>
+          <div class="form-field">
+            <label for="signin-email" data-hi="ईमेल पता">Email address</label>
+            <input type="email" id="signin-email" name="email" autocomplete="email" spellcheck="false" maxlength="254" required>
+          </div>
+          <div class="form-field">
+            <label for="signin-password" data-hi="पासवर्ड">Password</label>
+            <input type="password" id="signin-password" name="password" autocomplete="current-password" required>
+          </div>
+          <p><button type="submit" data-hi="साइन इन करें">Sign in</button></p>
+          <p><button type="button" class="secondary" id="reset-password" data-hi="पासवर्ड भूल गए?">Forgot your password?</button></p>
+          <p id="signin-note" role="status"></p>
+        </form>
+
+        <h3 data-hi="नया खाता बनाएँ">Create an account</h3>
+        <p data-hi="नए हैं? एक खाता बनाएँ और उसे वेबसाइट और ऐप दोनों में इस्तेमाल करें।">New here? Create one account and use it on the website and in the app.</p>
+        <form id="create-form" class="account-form" novalidate>
+          <p class="error-summary" id="create-error" role="alert" tabindex="-1" hidden></p>
+          <div class="form-field">
+            <label for="create-name" data-hi="आपका नाम">Your name</label>
+            <input type="text" id="create-name" name="name" autocomplete="name" maxlength="100" required>
+          </div>
+          <div class="form-field">
+            <label for="create-email" data-hi="ईमेल पता">Email address</label>
+            <input type="email" id="create-email" name="email" autocomplete="email" spellcheck="false" maxlength="254" required>
+          </div>
+          <div class="form-field">
+            <label for="create-password" data-hi="पासवर्ड चुनें">Choose a password</label>
+            <input type="password" id="create-password" name="password" autocomplete="new-password" aria-describedby="create-password-hint" required>
+            <span class="hint" id="create-password-hint" data-hi="कम से कम 6 अक्षर। यही पासवर्ड Android ऐप में भी चलेगा।">At least 6 characters. You will use the same password in the Android app.</span>
+          </div>
+          <p><button type="submit" data-hi="मेरा खाता बनाएँ">Create my account</button></p>
+          <p id="create-note" role="status"></p>
+        </form>
+      </div>
+    </section>
+  </div>
+</header>
+
+<main id="main" tabindex="-1">
+  <div class="wrap">
+      <div class="page-header">
+        <h1>NVDA Mastery</h1>
+        <p class="lead">NVDA from the first command to independent work: Windows, Office, the web, email, braille, coding, AI tools and the workplace.</p>
+      </div>
+      <div class="syllabus">
+        <h2>About this course</h2>
+        <p>This course covers NVDA Mastery, for visually impaired, low vision and disabled learners. It runs in the twenty modules in this order: what a screen reader is and how NVDA works, the Windows fundamentals, the command set, reading and navigation, browse and focus mode, files, Word, Excel, PowerPoint, the web, email, PDFs and OCR, the settings and profiles, add- ons, braille, AI tools, programming, online learning, troubleshooting, and the practical projects module to close. Four of the modules carry enough to need two slots each. Every module has a practice line, and the course ends with the seven projects, the final practical examination and the independent computer-use assessment.</p>
+        <h2>Course at a glance</h2>
+<ul class="syllabus-list">
+          <li>Course: NVDA Mastery</li>
+          <li>Group: Screen Readers and Accessibility</li>
+          <li>Level: Mastery</li>
+          <li>Length: 2 months, 8 weeks</li>
+          <li>Total hours: about 135 hours of student work, of which 40 are live class hours</li>
+          <li>Classes: five one-hour classes a week, Monday to Friday, so 5 live hours a week</li>
+          <li>Weekend: Saturday and Sunday are for the week’s assignment. There are no classes at the weekend.</li>
+          <li>Class length: one hour</li>
+          <li>Modules: 24, three modules a week</li>
+          <li>Format: taught screen-reader first and keyboard only, and taken live, recorded, or one to one</li>
+          <li>Screen readers: NVDA 2024 or later on Windows 11; JAWS 2024 is used only for comparison where the two differ</li>
+          <li>Class size: 12 to 15 students</li>
+          <li>Teacher ratio: one teacher to 12 students, plus a teaching assistant above 12</li>
+          <li>Coursework: one piece of assessed work every week and seven projects</li>
+          <li>Fee: Rs 1,000 live</li>
+          <li>Recorded: Rs 500</li>
+          <li>Self coaching, one to one: Rs 2,000</li>
+          <li>Status: Coming Soon</li>
+        </ul>
+        <h2>Three ways to take this course</h2>
+<ul class="syllabus-list">
+          <li>Recorded. The classes are watched at any time, to suit the student’s own schedule.</li>
+          <li>Live stream with other members. The class runs live with a group, and the timing is decided by what suits the majority of that group.</li>
+          <li>Self coaching, one to one. The student works at a time they choose, to their own schedule, with the teacher to themselves.</li>
+        </ul>
+        <p>The three fees are in Course at a glance.</p>
+        <h2>How this course is taught</h2>
+        <p>The course is keyboard-first, practical and step by step, and the software is NonVisual Desktop Access, NVDA, for Windows. NVDA is free, so every student can install it on their own machine before the first class and keep it afterwards. Every command is taught as keys named aloud in order, demonstrated with NVDA speaking, and repeated by the student. Where JAWS needs a different key or setting, both routes are given. Every handout is a tagged PDF or a Word file with real headings.</p>
+        <h2>What you will be able to do</h2>
+<ul class="syllabus-list">
+          <li>Use NVDA independently with Windows.</li>
+          <li>Work with Microsoft Office.</li>
+          <li>Browse websites.</li>
+          <li>Manage email.</li>
+          <li>Use accessible AI tools.</li>
+          <li>Explore programming.</li>
+          <li>Perform common educational and professional tasks.</li>
+        </ul>
+        <h2>Prerequisites</h2>
+<ul class="syllabus-list">
+          <li>You can start a Windows computer, sign in and shut it down.</li>
+          <li>You can type without looking at the keyboard, or you are willing to practise.</li>
+          <li>You can hear speech output through headphones or speakers.</li>
+          <li>You have a Windows 11 machine you can install software on, or you have passed Basic Computer.</li>
+          <li>No previous experience of NVDA is needed, and NVDA is free to download.</li>
+        </ul>
+        <h2>How the course is taught</h2>
+<ul class="syllabus-list">
+          <li>Every class is demonstrated live with the screen reader speaking, and the student follows along on their own machine.</li>
+          <li>Every task is taught from the keyboard, with the keys named aloud in order. Nothing depends on a mouse, on colour, or on seeing the screen.</li>
+          <li>NVDA is the default screen reader. Where JAWS needs a different key or a different setting, both routes are given.</li>
+          <li>Every module carries a practice task in the tool. The modules in a week give that week’s practice, and the week’s single piece of assessed work is set out separately below them.</li>
+          <li>Every week carries one piece of assessed work. It is marked within three days with spoken feedback that names one thing to keep and one thing to change.</li>
+          <li>A failed project may be resubmitted once, within a week, and the resubmission is marked rather than the first attempt.</li>
+          <li>The student receives every handout as a tagged PDF or a Word file with real headings, so it can be navigated by heading with a screen reader.</li>
+        </ul>
+        <h2>Course outline</h2>
+        <p>The course runs for 8 weeks, three modules a week, and 40 one-hour classes. Classes run Monday to Friday, and Saturday and Sunday are for the week’s assignment. Module 1 is the introduction and starts from zero; the last module is integration, where no new technique is taught and the hardest task is done end to end.</p>
+        <h3>Week 1</h3>
+        <h4>Module 1: Introduction to NVDA</h4>
+<ul class="syllabus-list">
+          <li>what a screen reader is</li>
+          <li>an introduction to NVDA</li>
+          <li>how NVDA works</li>
+          <li>its features and capabilities</li>
+          <li>downloading and installing</li>
+          <li>running NVDA for the first time</li>
+          <li>starting and exiting</li>
+          <li>the NVDA interface</li>
+          <li>configuring speech and voice settings</li>
+        </ul>
+        <h4>Practice in the tool:</h4>
+        <p>install NVDA, run it for the first time, set the voice and the rate, and find</p>
+        <p>the desktop, the taskbar and the Start menu by keyboard</p>
+        <h4>Module 2: Windows fundamentals with NVDA</h4>
+<ul class="syllabus-list">
+          <li>the Windows desktop</li>
+          <li>the Start menu</li>
+          <li>the taskbar</li>
+          <li>opening and closing applications</li>
+          <li>switching between open windows</li>
+          <li>File Explorer</li>
+          <li>dialog boxes</li>
+          <li>the Windows keyboard shortcuts</li>
+          <li>notifications and system settings</li>
+        </ul>
+        <h4>Practice in the tool:</h4>
+        <p>open three applications, switch between them, answer a dialog box, open</p>
+        <p>File Explorer and read a notification, all with NVDA speaking</p>
+        <h4>Module 3: NVDA keyboard commands: the core set</h4>
+<ul class="syllabus-list">
+          <li>the NVDA modifier key</li>
+          <li>the reading commands</li>
+          <li>the navigation commands</li>
+          <li>navigating menus and controls</li>
+          <li>keyboard help</li>
+          <li>practising the essential commands</li>
+          <li>building the command memory</li>
+        </ul>
+        <h4>Practice in the tool:</h4>
+        <p>run the twenty core NVDA commands from memory, then find three more</p>
+        <p>with keyboard help that you did not know</p>
+        <h4>This week’s assessed work: P1, The professional Word document.</h4>
+        <p>The brief, the</p>
+        <p>deliverable and the marking criteria are set out in full under The seven projects.</p>
+        <h3>Week 2</h3>
+        <h4>Module 4: NVDA keyboard commands: object navigation and review</h4>
+<ul class="syllabus-list">
+          <li>object navigation</li>
+          <li>the review cursor</li>
+          <li>system focus and system caret</li>
+          <li>the difference between them and when each is the only route</li>
+          <li>flat review</li>
+          <li>navigating a window that reads badly</li>
+        </ul>
+        <h4>Practice in the tool:</h4>
+        <p>read a window that will not read properly by object navigation and flat</p>
+        <p>review, and write down which one you needed and why</p>
+        <h4>Module 5: Text reading and navigation</h4>
+<ul class="syllabus-list">
+          <li>reading characters, words and lines</li>
+          <li>paragraphs</li>
+          <li>reading from the cursor</li>
+          <li>previous and next lines</li>
+          <li>selecting and copying text</li>
+          <li>punctuation settings</li>
+          <li>speech rate and voice</li>
+          <li>speech dictionaries and pronunciation</li>
+        </ul>
+        <h4>Practice in the tool:</h4>
+        <p>read a supplied document by character, word, line and paragraph, select</p>
+        <p>and copy one sentence out of it, and fix a mispronounced word in the speech dictionary</p>
+        <h4>Module 6: NVDA browse mode and focus mode</h4>
+<ul class="syllabus-list">
+          <li>browse mode</li>
+          <li>focus mode</li>
+          <li>switching between them</li>
+          <li>navigating headings</li>
+          <li>links</li>
+          <li>form fields</li>
+          <li>landmarks</li>
+          <li>web page structure</li>
+          <li>the Elements List</li>
+        </ul>
+        <h4>Practice in the tool:</h4>
+        <p>open a supplied page and use the Elements List to find its headings, links</p>
+        <p>and fields, then switch to focus mode to type in the search box and back again</p>
+        <h4>This week’s assessed work: P2, The Excel worksheet with formulas.</h4>
+        <p>The brief, the</p>
+        <p>deliverable and the marking criteria are set out in full under The seven projects.</p>
+        <h3>Week 3</h3>
+        <h4>Module 7: File and folder management</h4>
+<ul class="syllabus-list">
+          <li>creating and managing folders</li>
+          <li>copying, moving and deleting files</li>
+          <li>renaming</li>
+          <li>searching for documents</li>
+          <li>file extensions</li>
+          <li>managing downloads</li>
+          <li>ZIP files</li>
+          <li>using File Explorer efficiently</li>
+        </ul>
+        <h4>Practice in the tool:</h4>
+        <p>create a folder structure, move three files into it, rename one, zip a folder,</p>
+        <p>extract it again and find one file by search</p>
+        <h4>Module 8: Microsoft Word with NVDA</h4>
+<ul class="syllabus-list">
+          <li>creating documents</li>
+          <li>editing and formatting</li>
+          <li>navigating paragraphs</li>
+          <li>headings and styles</li>
+          <li>tables</li>
+          <li>lists</li>
+          <li>spelling and grammar</li>
+          <li>long documents</li>
+          <li>comments</li>
+          <li>track changes and document review</li>
+          <li>saving and exporting</li>
+        </ul>
+        <h4>Practice in the tool:</h4>
+        <p>write and format a two-page document with three heading levels, a table</p>
+        <p>and a list, run the spell check, and export it to a tagged PDF</p>
+        <h4>Module 9: Microsoft Excel with NVDA: data and formulas</h4>
+<ul class="syllabus-list">
+          <li>workbooks and worksheets</li>
+          <li>rows, columns and cells</li>
+          <li>entering and editing data</li>
+          <li>selecting ranges</li>
+          <li>formatting cells</li>
+          <li>formulas and functions</li>
+          <li>SUM, AVERAGE, COUNT, MAX and MIN</li>
+          <li>the NVDA and Excel accessibility features</li>
+        </ul>
+        <h4>Practice in the tool:</h4>
+        <p>build a twelve-row sheet with SUM, AVERAGE, COUNT, MAX and MIN,</p>
+        <p>read each cell’s address and formula aloud, and check one total by hand</p>
+        <h4>This week’s assessed work: P3, The accessible PowerPoint presentation.</h4>
+        <p>The brief, the</p>
+        <p>deliverable and the marking criteria are set out in full under The seven projects.</p>
+        <h3>Week 4</h3>
+        <h4>Module 10: Microsoft Excel with NVDA: lookups, tables and charts</h4>
+<ul class="syllabus-list">
+          <li>VLOOKUP, HLOOKUP and XLOOKUP</li>
+          <li>sorting and filtering</li>
+          <li>tables</li>
+          <li>navigating charts</li>
+          <li>an introduction to pivot tables</li>
+        </ul>
+        <h4>Practice in the tool:</h4>
+        <p>add a lookup that brings a value from a second sheet, sort and filter the</p>
+        <p>table, and read a chart through its data rather than its picture</p>
+        <h4>Module 11: Microsoft PowerPoint with NVDA</h4>
+<ul class="syllabus-list">
+          <li>creating presentations</li>
+          <li>navigating slides</li>
+          <li>editing slide content</li>
+          <li>layouts and themes</li>
+          <li>text boxes</li>
+          <li>images and shapes</li>
+          <li>accessible slide content</li>
+          <li>managing slide order</li>
+          <li>delivering presentations</li>
+        </ul>
+        <h4>Practice in the tool:</h4>
+        <p>build a five-slide presentation with alt text on every image, set the reading</p>
+        <p>order, deliver it with the screen reader on and pass the accessibility checker</p>
+        <h4>Module 12: Internet and web accessibility</h4>
+<ul class="syllabus-list">
+          <li>Google Chrome and Microsoft Edge</li>
+          <li>navigating websites</li>
+          <li>headings and landmarks</li>
+          <li>links and buttons</li>
+          <li>web forms</li>
+          <li>tables</li>
+          <li>browser tabs</li>
+          <li>downloading documents</li>
+          <li>inaccessible web content</li>
+          <li>using browse and focus modes effectively</li>
+        </ul>
+        <h4>Practice in the tool:</h4>
+        <p>complete one web form, read one web table cell by cell, download a</p>
+        <p>document, and name what made one supplied page unusable</p>
+        <h4>This week’s assessed work: P4, Professional email management.</h4>
+        <p>The brief, the deliverable</p>
+        <p>and the marking criteria are set out in full under The seven projects.</p>
+        <h3>Week 5</h3>
+        <h4>Module 13: Email and online communication</h4>
+<ul class="syllabus-list">
+          <li>Gmail</li>
+          <li>Microsoft Outlook</li>
+          <li>writing and sending</li>
+          <li>replying and forwarding</li>
+          <li>attachments</li>
+          <li>searching email</li>
+          <li>folders and labels</li>
+          <li>online calendars</li>
+          <li>online meetings</li>
+        </ul>
+        <h4>Practice in the tool:</h4>
+        <p>send a message with an attachment, reply and forward, file it under a</p>
+        <p>label, search for it, and put the meeting it proposes into the calendar</p>
+        <h4>Module 14: PDF, OCR and document recognition</h4>
+<ul class="syllabus-list">
+          <li>reading accessible PDFs</li>
+          <li>navigating pages</li>
+          <li>scanned PDFs</li>
+          <li>OCR tools</li>
+          <li>reading text from images</li>
+          <li>online documents</li>
+          <li>accessible and inaccessible PDF formats</li>
+        </ul>
+        <h4>Practice in the tool:</h4>
+        <p>read a tagged PDF by heading and page, run OCR on a scanned page,</p>
+        <p>and mark which of the two a screen reader can actually use</p>
+        <h4>Module 15: Advanced NVDA configuration: settings</h4>
+<ul class="syllabus-list">
+          <li>NVDA Settings</li>
+          <li>speech settings</li>
+          <li>keyboard settings</li>
+          <li>mouse settings</li>
+          <li>browse mode settings</li>
+          <li>input composition</li>
+          <li>profiles and configuration management</li>
+        </ul>
+        <h4>Practice in the tool:</h4>
+        <p>build two profiles, one for reading and one for writing, switch between</p>
+        <p>them by keyboard, and prove the difference in punctuation</p>
+        <h4>This week’s assessed work: P5, The researched report.</h4>
+        <p>The brief, the deliverable and the</p>
+        <p>marking criteria are set out in full under The seven projects.</p>
+        <h3>Week 6</h3>
+        <h4>Module 16: Advanced NVDA configuration: formatting and dictionaries</h4>
+<ul class="syllabus-list">
+          <li>document formatting</li>
+          <li>object presentation</li>
+          <li>speech dictionaries</li>
+          <li>saving and restoring settings</li>
+          <li>a portable copy on a USB stick</li>
+        </ul>
+        <h4>Practice in the tool:</h4>
+        <p>set the document formatting reports you actually want, save a portable</p>
+        <p>copy to a pen drive, and run it from a machine that is not yours</p>
+        <h4>Module 17: NVDA add-ons and extensions</h4>
+<ul class="syllabus-list">
+          <li>understanding add-ons</li>
+          <li>finding compatible ones</li>
+          <li>installing and removing</li>
+          <li>managing updates</li>
+          <li>add-on compatibility</li>
+          <li>productivity and accessibility add-ons</li>
+          <li>safety when installing extensions</li>
+        </ul>
+        <h4>Practice in the tool:</h4>
+        <p>install two add-ons and remove one, and write a line on each saying what</p>
+        <p>it adds and what it could cost you</p>
+        <h4>Module 18: Braille and advanced accessibility</h4>
+<ul class="syllabus-list">
+          <li>braille support</li>
+          <li>connecting refreshable displays</li>
+          <li>configuring braille output</li>
+          <li>braille input</li>
+          <li>speech and braille together</li>
+          <li>braille tables</li>
+          <li>navigating documents with braille</li>
+        </ul>
+        <h4>Practice in the tool:</h4>
+        <p>connect a braille display or the emulator, read one page on it, and write</p>
+        <p>what changed in your speed when speech was also on</p>
+        <h4>This week’s assessed work: P6, The online form, completed.</h4>
+        <p>The brief, the deliverable and</p>
+        <p>the marking criteria are set out in full under The seven projects.</p>
+        <h3>Week 7</h3>
+        <h4>Module 19: AI tools with NVDA</h4>
+<ul class="syllabus-list">
+          <li>ChatGPT with NVDA</li>
+          <li>Google Gemini with NVDA</li>
+          <li>writing prompts</li>
+          <li>reading AI responses</li>
+          <li>AI for research and learning</li>
+          <li>creating documents with AI</li>
+          <li>AI accessibility challenges</li>
+          <li>safe and responsible AI use</li>
+        </ul>
+        <h4>Practice in the tool:</h4>
+        <p>use one assistant for an explanation, a draft and a summary, and record</p>
+        <p>one thing it got wrong in each and how you caught it</p>
+        <h4>Module 20: Programming and technical skills: coding with NVDA</h4>
+<ul class="syllabus-list">
+          <li>coding with NVDA</li>
+          <li>code editors</li>
+          <li>Notepad and Visual Studio Code</li>
+          <li>reading code line by line</li>
+          <li>indentation and symbols</li>
+          <li>accessible coding workflows</li>
+        </ul>
+        <h4>Practice in the tool:</h4>
+        <p>open a supplied file in an editor, read it line by line, and find one</p>
+        <p>indentation error by ear alone</p>
+        <h4>Module 21: Programming and technical skills: HTML and Python</h4>
+<ul class="syllabus-list">
+          <li>an introduction to HTML</li>
+          <li>an introduction to Python</li>
+          <li>writing and running a first script</li>
+          <li>testing web page accessibility</li>
+        </ul>
+        <h4>Practice in the tool:</h4>
+        <p>write a five-line HTML page and a ten-line Python script, run both, and test</p>
+        <p>the page with NVDA and report what it reads</p>
+        <h4>This week’s assessed work: P7, The AI tool used for a learning task.</h4>
+        <p>The brief, the</p>
+        <p>deliverable and the marking criteria are set out in full under The seven projects.</p>
+        <h3>Week 8</h3>
+        <h4>Module 22: Online learning and workplace productivity</h4>
+<ul class="syllabus-list">
+          <li>Zoom</li>
+          <li>Microsoft Teams</li>
+          <li>Google Meet</li>
+          <li>accessing online courses</li>
+          <li>online examinations</li>
+          <li>digital forms</li>
+          <li>cloud storage</li>
+          <li>collaborating on documents</li>
+          <li>preparing for remote employment</li>
+        </ul>
+        <h4>Practice in the tool:</h4>
+        <p>join a meeting with captions, complete one digital form and one timed</p>
+        <p>online test, and collaborate on one shared document</p>
+        <h4>Module 23: Troubleshooting and independent use</h4>
+<ul class="syllabus-list">
+          <li>speech issues</li>
+          <li>NVDA crashes</li>
+          <li>focus problems</li>
+          <li>browser accessibility</li>
+          <li>add-on conflicts</li>
+          <li>updating NVDA</li>
+          <li>sound and audio settings</li>
+          <li>NVDA logs</li>
+          <li>independent problem-solving</li>
+        </ul>
+        <h4>Practice in the tool:</h4>
+        <p>fix five supplied faults, being no speech, a crash, lost focus, a broken</p>
+        <p>browser page and an add-on conflict, and read the log to confirm one of them</p>
+        <h4>Module 24: Integration: practical projects and final assessment</h4>
+<ul class="syllabus-list">
+          <li>No new technique. The student finishes and presents the seven projects set out in the projects section, then sits the final practical examination and the independent computer- use assessment. Then the portfolio is assembled against the marked rubrics and a ten- minute walkthrough is recorded</li>
+        </ul>
+        <h4>Practice in the tool:</h4>
+        <p>present the seven projects, sit the final practical examination and</p>
+        <p>complete the independent computer-use assessment with no help</p>
+        <h4>This week’s assessed work: Exercise, the handover rehearsal.</h4>
+        <p>Take the seven projects you</p>
+        <p>have built and write the one page a colleague would need to run them: what each does, what it does not, and where it fails. Then talk somebody who has not seen the course through one of them, and write down the question they asked that you could not answer. Deliverable: A one-page handover and the unanswered question. Marked on: The page is usable by a stranger; the gap is named honestly.</p>
+        <h2>The seven projects</h2>
+        <p>The seven projects are a ladder. Each one removes a support and adds a demand, and the seven together become the portfolio an employer sees.</p>
+        <h3>P1: The professional Word document</h3>
+        <p>Set in week 1. Due at the end of week 1. Produce a two-page professional document with NVDA alone: a title, three heading levels, a table with a header row, a bulleted list and a footer with a page number, exported to a tagged PDF. In three sentences, say which command saved you the most time and why.</p>
+<ul class="syllabus-list">
+          <li>Deliverable: The Word file, its tagged PDF and the three-sentence note.</li>
+          <li>Marked on: Headings are real styles; the table reads cell by cell; the PDF reads in order.</li>
+          <li>Time: 2 hours.</li>
+        </ul>
+        <h3>P2: The Excel worksheet with formulas</h3>
+        <p>Set in week 2. Due at the end of week 2. Build a twelve-month worksheet with SUM, AVERAGE, COUNT, MAX and MIN, one lookup from a second sheet, and a filter. Every total must be provable by hand. In three sentences, say what the sheet tells its reader that a list of numbers does not.</p>
+<ul class="syllabus-list">
+          <li>Deliverable: The workbook and the hand check of two totals.</li>
+          <li>Marked on: The formulas are right; the lookup works; the hand check agrees.</li>
+          <li>Time: 3 hours.</li>
+        </ul>
+        <h3>P3: The accessible PowerPoint presentation</h3>
+        <p>Set in week 3. Due at the end of week 3. Build a five-slide presentation on a supplied topic with alt text on every image, a reading order you have checked, speaker notes on each slide and a tagged PDF export. Deliver it to somebody with the screen reader on. In three sentences, say what the audience asked you.</p>
+<ul class="syllabus-list">
+          <li>Deliverable: The deck, the PDF and the note.</li>
+          <li>Marked on: Alt text on every image; the order is right; the deck reads aloud as a narrative.</li>
+          <li>Time: 3 hours.</li>
+        </ul>
+        <h3>P4: Professional email management</h3>
+        <p>Set in week 4. Due at the end of week 4. Take a supplied mailbox of forty messages and run it: file them, write two rules that sort automatically, reply to the three that need a reply, attach a document to one and book the meeting one of them asks for. Then write what your inbox will look like tomorrow.</p>
+<ul class="syllabus-list">
+          <li>Deliverable: The organised mailbox and the note.</li>
+          <li>Marked on: The rules fire; the replies are professional; the meeting is booked correctly.</li>
+          <li>Time: 2 hours.</li>
+        </ul>
+        <h3>P5: The researched report</h3>
+        <p>Set in week 5. Due at the end of week 5. Research a supplied question across three sources and write a two-page report with a source for every claim, a table of what each source says and one paragraph of your own conclusion. Name one website that defeated NVDA and what you did instead.</p>
+<ul class="syllabus-list">
+          <li>Deliverable: The report, its sources and the note on the inaccessible site.</li>
+          <li>Marked on: Every claim is sourced; the sources disagree where they should; the workaround is named.</li>
+          <li>Time: 4 hours.</li>
+        </ul>
+        <h3>P6: The online form, completed</h3>
+        <p>Set in week 6. Due at the end of week 6. Complete a real online form end to end with NVDA and no help: a job application, a government service or a college application. Keep the confirmation and write down each field that gave trouble and what you did about it.</p>
+<ul class="syllabus-list">
+          <li>Deliverable: The submitted form, its confirmation and the field notes.</li>
+          <li>Marked on: The form is real and submitted; every trouble is named; the workaround worked.</li>
+          <li>Time: 2 hours.</li>
+        </ul>
+        <h3>P7: The AI tool used for a learning task</h3>
+        <p>Set in week 7. Due two weeks after the course ends. Use an AI assistant for a real learning task, from writing the prompt to checking the answer. Record the prompt, the answer, the three claims you checked and what was wrong. Then write the rule you will follow about what you will and will not let it do for you.</p>
+<ul class="syllabus-list">
+          <li>Deliverable: The prompt, the answer, the three checks and the written rule.</li>
+          <li>Marked on: The checks are real; the errors are found; the rule is usable.</li>
+          <li>Time: 3 hours.</li>
+        </ul>
+        <h2>Assessment and certificate</h2>
+        <p>Weights:</p>
+<ul class="syllabus-list">
+          <li>Coursework, meaning the seven projects and the weekly work: 40 percent.</li>
+          <li>Final practical, a task done live or recorded with a time limit: 30 percent.</li>
+          <li>Spoken walkthrough and questions on one project: 20 percent.</li>
+          <li>Attendance and participation: 10 percent.</li>
+        </ul>
+        <p>The pass rule:</p>
+<ul class="syllabus-list">
+          <li>40 percent or more overall, and</li>
+          <li>at least 40 percent on the final practical, and</li>
+          <li>all seven projects submitted.</li>
+        </ul>
+        <p>Grades: Pass 40 to 54. Merit 55 to 69. Distinction 70 and above. The score is printed on the certificate, not only the grade. Feedback is spoken and comes within three days of each piece of work. The final practical is a 45-minute unseen task with NVDA: read a web page to a named section, complete a five-field form, correct a paragraph in Word and read three formulas in Excel, with the examiner hearing the speech. The certificate states the course name and level, the length and total hours, the date of completion, the overall score and grade, the assessment method in one line, the seven project titles, a certificate ID, and the address accessibleknowledgehub@gmail.com for an employer to verify it.</p>
+        <h2>Accessibility</h2>
+<ul class="syllabus-list">
+          <li>The screen reader is on from the first minute of the first class. No lesson begins with “look at the screen”.</li>
+          <li>NVDA is the default; the JAWS route is given wherever the keys or the announcements differ.</li>
+          <li>Every task is keyboard only, taught as keys named aloud in order.</li>
+          <li>The student is taught to hear the context: the control that has focus, its role and state, the heading level, and whether you are in browse or focus mode.</li>
+          <li>Every handout is a tagged PDF or a Word file with real headings. Every chart, image or diagram that carries meaning has alt text, and the course teaches the student to write it.</li>
+          <li>Versions are pinned: Windows 11, NVDA 2024 or later, Microsoft 365 (Word, Excel, Outlook), Chrome or Edge current version.</li>
+          <li>Extra time of 25 percent is given in every assessment by default, and more on request.</li>
+          <li>The final practical is done in the tool itself, with the examiner hearing the screen reader output. No task needs a mouse, colour, drag and drop, or an image-only question.</li>
+          <li>Class recordings and a written summary of each class are provided.</li>
+        </ul>
+        <p>Accessible Study Hub exists to teach this subject to visually impaired people, low vision people and people with disabilities. Every class in this course is built so that a visually impaired or low vision student can follow it from the first minute without asking for an exception: the screen reader is on, the keyboard does the work, and the material is written to be heard.</p>
+        <h2>What comes next</h2>
+        <p>JAWS Mastery is the companion course, because most workplaces use JAWS and NVDA side by side. This course does not repeat JAWS Mastery; a student who has done one learns the other in half the time.</p>
+        <h2>Disclaimer</h2>
+        <p>This course is for education. It is not advice, and nothing in it is a recommendation to act in any particular way. Every decision a student takes with what they learn here is their own.</p>
+        <h2>Final practical examination and independent computer-use</h2>
+        <h2>assessment</h2>
+        <p>The course ends with two assessments. The final practical examination is a timed set of tasks done in the tools themselves, with the examiner hearing the NVDA output. The independent computer-use assessment is an unseen task completed with no help: the student is given a short brief and must deliver the file, the message or the form it asks for, and explain afterwards what they did and why.</p>
+        <h2>Contact and credits</h2>
+        <p>Accessible Study Hub, Hyderabad, India Email: accessibleknowledgehub@gmail.com Prepared by Vishal Jain.</p>
+      </div>
+      <p><a href="courses.html">Back to all courses</a></p>  </div>
+</main>
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div>
+        <p class="footer-title">Accessible Study Hub</p>
+        <p><span data-hi="बाड़मेर, राजस्थान, भारत। ईमेल ">Barmer, Rajasthan, India. Email </span><a href="mailto:accessiblestudyhub@gmail.com">accessiblestudyhub@<wbr>gmail.com</a></p>
+      </div>
+      <div>
+        <h2 class="footer-heading" data-hi="नीति और सुगम्यता">Policies and accessibility</h2>
+        <ul role="list" class="footer-links">
+          <li><a href="accessibilitystatement.html" data-hi="एक्सेसिबिलिटी विवरण">Accessibility Statement</a></li>
+          <li><a href="privacypolicy.html" data-hi="गोपनीयता नीति">Privacy Policy</a></li>
+          <li><a href="termsandconditions.html" data-hi="नियम और शर्तें">Terms and Conditions</a></li>
+        </ul>
+        <p data-hi="यह साइट WCAG 2.2 स्तर AA को पूरा करने का लक्ष्य रखती है।">This site aims to meet WCAG 2.2 Level AA.</p>
+      </div>
+    </div>
+  </div>
+</footer>
+<script src="site.js"></script>
+<script type="module" src="site-auth.js"></script>
+
+</body>
+</html>
