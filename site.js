@@ -157,6 +157,9 @@
 
     Array.prototype.forEach.call(document.querySelectorAll('.lang-option'), function (option) {
       option.setAttribute('aria-pressed', option.getAttribute('data-lang') === (hindi ? 'hi' : 'en') ? 'true' : 'false');
+      /* Each button's own label is in the other language, so it says which
+         language it is written in: a screen reader then pronounces it right. */
+      option.setAttribute('lang', option.getAttribute('data-lang') === 'hi' ? 'hi' : 'en');
     });
 
     if (announce && languageStatus) {

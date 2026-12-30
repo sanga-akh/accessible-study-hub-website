@@ -485,6 +485,28 @@ onAuthStateChanged(auth, function (user) {
 
 /* ---- The account panel opens from the header line, on every page ---- */
 
+/* A keyboard user can close the panel with Escape, but a phone with a screen
+   reader has no Escape key. This puts a real Close button inside the panel so
+   there is always a way out. */
+function addCloseButton() {
+  if (!panel || panel.querySelector('.account-close')) { return; }
+  var button = document.createElement('button');
+  button.type = 'button';
+  button.className = 'secondary account-close';
+  button.setAttribute('data-en', 'Close');
+  button.setAttribute('data-hi', 'बंद करें');
+  button.textContent = say2('Close', 'बंद करें');
+  button.addEventListener('click', function () { closePanel(); });
+  var heading = document.getElementById('account-panel-title');
+  if (heading && heading.parentNode === panel) {
+    panel.insertBefore(button, heading.nextSibling);
+  } else {
+    panel.insertBefore(button, panel.firstChild);
+  }
+}
+
+addCloseButton();
+
 function openPanel(focusId) {
   if (!panel) { return; }
   panel.hidden = false;
