@@ -217,7 +217,10 @@ a:focus { background: var(--focus-bg); color: var(--on-surface); }
 .card > :last-child { margin-bottom: 0; }
 .card h3 { margin-top: 0; }
 
-.card-grid { list-style: none; margin: var(--space-4) 0 0; padding: 0; display: grid; gap: var(--space-4); grid-template-columns: repeat(auto-fit, minmax(16rem, 1fr)); }
+/* A card may never be wider than the space it sits in: with a large browser
+   font size, 16rem is wider than a phone, and a fixed minimum would push the
+   page sideways. min() keeps the card inside the screen. */
+.card-grid { list-style: none; margin: var(--space-4) 0 0; padding: 0; display: grid; gap: var(--space-4); grid-template-columns: repeat(auto-fit, minmax(min(16rem, 100%), 1fr)); }
 .card-grid > li {
   margin: 0; background: var(--card); border: 1px solid var(--card-border);
   border-radius: var(--radius); padding: var(--space-4);
@@ -275,7 +278,7 @@ button.secondary { background: transparent; color: var(--primary); border-color:
 .filter-row .form-field { margin: 0; }
 #filter-status { font-weight: 500; margin-top: var(--space-3); }
 
-.hub-list { list-style: none; margin: var(--space-4) 0; padding: 0; display: grid; gap: var(--space-4); grid-template-columns: repeat(auto-fit, minmax(17rem, 1fr)); }
+.hub-list { list-style: none; margin: var(--space-4) 0; padding: 0; display: grid; gap: var(--space-4); grid-template-columns: repeat(auto-fit, minmax(min(17rem, 100%), 1fr)); }
 .hub-list li {
   background: var(--card); border: 1px solid var(--card-border); border-radius: var(--radius);
   padding: var(--space-4); margin: 0;
@@ -338,13 +341,19 @@ main p > a:only-child { display: inline-block; min-height: 48px; padding: var(--
 .footer-grid { display: grid; gap: var(--space-5); grid-template-columns: minmax(0, 1fr) minmax(0, 1.1fr); }
 .footer-title { font-weight: 500; color: var(--on-surface); font-size: var(--title-large); margin: 0 0 var(--space-2); max-width: none; }
 .footer-heading { font-size: var(--title-medium); font-weight: 500; margin: 0 0 var(--space-2); color: var(--muted); }
-.footer-links { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(auto-fit, minmax(12.5rem, 1fr)); gap: 0 var(--space-4); }
+.footer-links { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(auto-fit, minmax(min(12.5rem, 100%), 1fr)); gap: 0 var(--space-4); }
 .footer-links li { margin: 0; }
 .footer-links a { display: inline-flex; align-items: center; min-height: 44px; }
 .site-footer p { max-width: 30em; }
 .site-footer a { overflow-wrap: anywhere; }
 
-main a { overflow-wrap: break-word; }
+/* anywhere, not break-word: a long file name inside an inline-block link must
+   be able to shrink its own box, or it pushes the page sideways. */
+main a { overflow-wrap: anywhere; max-width: 100%; }
+
+/* A fieldset refuses to shrink below its content by default, which pushes a
+   page sideways at large text sizes. Its border and padding are set above. */
+fieldset { min-width: 0; }
 
 .visually-hidden {
   position: absolute !important;
