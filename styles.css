@@ -154,7 +154,10 @@ a:focus { background: var(--focus-bg); color: var(--on-surface); }
   border-radius: var(--radius); text-decoration: none; color: var(--on-surface);
 }
 .nav-list a:hover { background: var(--card); text-decoration: underline; }
-.nav-list a[aria-current="page"] { background: var(--primary-container); color: var(--on-primary-container); font-weight: 500; }
+.nav-list a[aria-current="page"] {
+  background: var(--primary-container); color: var(--on-primary-container);
+  font-weight: 700; text-decoration: underline; text-decoration-thickness: 3px; text-underline-offset: 4px;
+}
 .nav-legal { margin-top: var(--space-1); padding-top: var(--space-1); border-top: 1px solid var(--divider); }
 .nav-legal a { font-size: var(--label-large); }
 
@@ -184,9 +187,13 @@ a:focus { background: var(--focus-bg); color: var(--on-surface); }
   border: 1px solid var(--outline); border-radius: var(--radius); background: transparent;
   color: var(--on-surface); font: inherit; font-weight: 500; text-decoration: underline;
 }
+/* The chosen language must still be recognisable when the colour is taken away:
+   in a high-contrast (forced colours) setting the background tint disappears, so
+   the chosen one is also heavier and underlined more thickly than the other. */
 .lang-switch .lang-option[aria-pressed="true"] {
   background: var(--primary-container); border-color: var(--primary-container);
-  color: var(--on-primary-container); text-decoration: none;
+  color: var(--on-primary-container); font-weight: 700;
+  text-decoration-thickness: 3px; text-underline-offset: 4px;
 }
 
 /* ---------- page furniture ---------- */
