@@ -30,6 +30,7 @@ export const courseTitles = {
   "vibe-coding": "Vibe Coding",
   "digital-marketing-basics": "Digital Marketing Basics",
   "digital-marketing-advanced": "Digital Marketing Advanced",
+  "digital-marketing-master-course": "Digital Marketing Master Course",
   "wordpress-complete": "WordPress Complete",
   "affiliate-marketing-complete": "Affiliate Marketing Complete",
   "freelancing-complete": "Freelancing Complete",
