@@ -1,3 +1,4 @@
+# The site is not to be indexed or submitted anywhere until hand-testing is
+# finished. Change this back to Allow when that is done.
 User-agent: *
-Allow: /
-Sitemap: https://sanga-akh.github.io/accessible-study-hub-website/sitemap.xml
+Disallow: /
