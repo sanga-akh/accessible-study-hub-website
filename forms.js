@@ -40,20 +40,66 @@ function make(tag, className, text) {
   return element;
 }
 
+/* Every word this file puts on the page carries both languages, so the
+   language switch keeps working after the form has been drawn. */
+function sayBoth(element, english, hindiText) {
+  element.setAttribute('data-en', english);
+  element.setAttribute('data-hi', hindiText);
+  element.textContent = hindi() ? hindiText : english;
+  return element;
+}
+
+/* An id is built from names an admin typed. Anything that is not safe in an id
+   becomes a dash, so aria-describedby and label/for still point at something. */
+function safeId(part) {
+  var raw = (part === undefined || part === null) ? '' : String(part);
+  return raw.replace(/[^A-Za-z0-9_-]+/g, '-').replace(/^-+|-+$/g, '') || 'field';
+}
+
 function sayStatus(textEn, textHi) {
   if (!statusEl) { return; }
-  statusEl.textContent = t(textEn, textHi);
-  statusEl.setAttribute('data-en', textEn);
-  statusEl.setAttribute('data-hi', textHi);
+  sayBoth(statusEl, textEn, textHi);
+}
+
+/* Finds a field's control by its stored key, without building a CSS selector
+   out of the key: a key containing a quote or a bracket would break one. */
+function fieldControl(form, key) {
+  var inputs = form.querySelectorAll('[data-field-key]');
+  for (var i = 0; i < inputs.length; i++) {
+    if (inputs[i].getAttribute('data-field-key') === key) { return inputs[i]; }
+  }
+  return null;
+}
+
+function showFieldError(input, error, label) {
+  if (!error) { return; }
+  sayBoth(error, 'Error: Enter ' + (label || 'this'), 'गलती: ' + (label || 'यह') + ' भरें');
+  error.hidden = false;
+  if (!input) { return; }
+  input.setAttribute('aria-invalid', 'true');
+  var ids = (input.getAttribute('aria-describedby') || '').split(/\s+/).filter(Boolean);
+  if (error.id && ids.indexOf(error.id) === -1) { ids.push(error.id); }
+  if (ids.length) { input.setAttribute('aria-describedby', ids.join(' ')); }
+}
+
+function clearFieldError(input, error) {
+  if (error) { error.hidden = true; error.textContent = ''; }
+  if (!input) { return; }
+  input.removeAttribute('aria-invalid');
+  var ids = (input.getAttribute('aria-describedby') || '').split(/\s+/).filter(Boolean);
+  if (error && error.id) { ids = ids.filter(function (id) { return id !== error.id; }); }
+  if (ids.length) { input.setAttribute('aria-describedby', ids.join(' ')); }
+  else { input.removeAttribute('aria-describedby'); }
 }
 
 function controlFor(def, field, index) {
-  var id = 'field-' + def.id + '-' + field.key;
-  var label = make('label', null, hindi() ? (field.labelHi || field.labelEn) : field.labelEn);
+  var id = 'field-' + safeId(def.id) + '-' + safeId(field.key) + (index ? '-' + index : '');
+  var label = make('label');
+  label.appendChild(sayBoth(make('span'), field.labelEn || field.key || '',
+    field.labelHi || field.labelEn || field.key || ''));
   label.setAttribute('for', id);
   if (field.required) {
-    var mark = make('span', 'required-mark', t(' (required)', ' (आवश्यक)'));
-    label.appendChild(mark);
+    label.appendChild(sayBoth(make('span', 'required-mark'), ' (required)', ' (आवश्यक)'));
   }
 
   var input;
@@ -63,21 +109,22 @@ function controlFor(def, field, index) {
     input.rows = 4;
   } else if (type === 'choice') {
     input = make('select');
-    var first = make('option', null, t('Choose one', 'एक चुनें'));
+    var first = sayBoth(make('option'), 'Choose one', 'एक चुनें');
     first.value = '';
     input.appendChild(first);
     (field.options || []).forEach(function (option) {
-      var item = make('option', null, hindi() ? (option.labelHi || option.labelEn) : option.labelEn);
+      var item = sayBoth(make('option'), option.labelEn || option.value || '',
+        option.labelHi || option.labelEn || option.value || '');
       item.value = option.value;
       input.appendChild(item);
     });
   } else if (type === 'yesno') {
     input = make('select');
-    var blank = make('option', null, t('Choose one', 'एक चुनें'));
+    var blank = sayBoth(make('option'), 'Choose one', 'एक चुनें');
     blank.value = '';
     input.appendChild(blank);
-    [['yes', t('Yes', 'हाँ')], ['no', t('No', 'नहीं')]].forEach(function (pair) {
-      var item = make('option', null, pair[1]);
+    [['yes', 'Yes', 'हाँ'], ['no', 'No', 'नहीं']].forEach(function (pair) {
+      var item = sayBoth(make('option'), pair[1], pair[2]);
       item.value = pair[0];
       input.appendChild(item);
     });
@@ -101,7 +148,7 @@ function controlFor(def, field, index) {
 
   var helpText = hindi() ? (field.helpHi || '') : (field.helpEn || '');
   if (helpText) {
-    var hint = make('span', 'hint', helpText);
+    var hint = sayBoth(make('span', 'hint'), field.helpEn || '', field.helpHi || field.helpEn || '');
     hint.id = id + '-hint';
     input.setAttribute('aria-describedby', hint.id);
     wrap.appendChild(hint);
@@ -119,10 +166,10 @@ function renderForm(def) {
   form.setAttribute('novalidate', 'novalidate');
   form.setAttribute('data-form-id', def.id);
 
-  var title = make('h2', null, hindi() ? (data.titleHi || data.titleEn) : data.titleEn);
+  var title = sayBoth(make('h2'), data.titleEn || '', data.titleHi || data.titleEn || '');
   form.appendChild(title);
   var desc = hindi() ? (data.descHi || '') : (data.descEn || '');
-  if (desc) { form.appendChild(make('p', 'lead', desc)); }
+  if (desc) { form.appendChild(sayBoth(make('p', 'lead'), data.descEn || '', data.descHi || data.descEn || '')); }
 
   var summary = make('p', 'error-summary', '');
   summary.setAttribute('role', 'alert');
@@ -134,11 +181,11 @@ function renderForm(def) {
     form.appendChild(controlFor(def, field, index));
   });
 
-  var note = make('p', null, t('If you are signed in, this goes straight to your account. If you are not, your email app opens with your answers written and you press Send there.',
+  form.appendChild(sayBoth(make('p'),
+    'If you are signed in, this goes straight to your account. If you are not, your email app opens with your answers written and you press Send there.',
     'अगर आप साइन इन हैं तो यह सीधे आपके खाते में जाता है। अगर नहीं हैं, तो आपका ईमेल ऐप आपके जवाबों के साथ खुलेगा और आप वहाँ भेजें दबाएँ।'));
-  form.appendChild(note);
 
-  var submit = make('button', null, t('Send this form', 'यह फ़ॉर्म भेजें'));
+  var submit = sayBoth(make('button'), 'Send this form', 'यह फ़ॉर्म भेजें');
   submit.type = 'submit';
   var submitRow = make('p');
   submitRow.appendChild(submit);
@@ -160,15 +207,14 @@ function collect(def, form) {
   var answers = {};
   var missing = [];
   (def.data.fields || []).forEach(function (field) {
-    var input = form.querySelector('[data-field-key="' + field.key + '"]');
+    var input = fieldControl(form, field.key);
     if (!input) { return; }
     var value = (input.value || '').trim();
-    var error = document.getElementById(input.id + '-error');
+    var error = input.id ? document.getElementById(input.id + '-error') : null;
     if (field.required && value === '') {
-      missing.push({ input: input, error: error, label: hindi() ? (field.labelHi || field.labelEn) : field.labelEn });
-    } else if (error) {
-      error.hidden = true;
-      error.textContent = '';
+      missing.push({ input: input, error: error, label: field.labelEn || field.key || '', labelHi: field.labelHi || field.labelEn || field.key || '' });
+    } else {
+      clearFieldError(input, error);
     }
     answers[field.key] = value;
   });
@@ -190,18 +236,19 @@ function submitForm(def, form, summary, formStatus) {
 
   if (collected.missing.length > 0) {
     collected.missing.forEach(function (item) {
-      if (item.error) {
-        item.error.textContent = t('Enter ' + (item.label || 'this'), (item.label || 'यह') + ' भरें');
-        item.error.hidden = false;
-      }
+      showFieldError(item.input, item.error, item.label);
+      if (item.error) { item.error.setAttribute('data-hi', 'गलती: ' + (item.labelHi || 'यह') + ' भरें'); }
     });
-    var heading = make('h3', null, t('There is a problem', 'एक समस्या है'));
-    var paragraph = make('p', null, t('Fill in the fields marked required, then send again.', 'आवश्यक खाने भरें, फिर दोबारा भेजें।'));
+    var heading = sayBoth(make('h3'), 'There is a problem', 'एक समस्या है');
+    var paragraph = sayBoth(make('p'), 'Fill in the fields marked required, then send again.',
+      'आवश्यक खाने भरें, फिर दोबारा भेजें।');
+    summary.textContent = '';
     summary.appendChild(heading);
     summary.appendChild(paragraph);
     summary.hidden = false;
+    /* Focus stays on the summary: the message is read out from there, and one
+       Tab reaches the first field. Moving focus again would cut it off. */
     summary.focus();
-    collected.missing[0].input.focus();
     return;
   }
 
@@ -212,7 +259,7 @@ function submitForm(def, form, summary, formStatus) {
 
   if (signedInUser) {
     setBusy(true);
-    formStatus.textContent = t('Sending.', 'भेजा जा रहा है।');
+    sayBoth(formStatus, 'Sending.', 'भेजा जा रहा है।');
     var record = {
       formId: def.id,
       formVersion: def.data.version === undefined ? 1 : def.data.version,
@@ -230,11 +277,11 @@ function submitForm(def, form, summary, formStatus) {
       return s.mod.addDoc(s.mod.collection(s.db, 'form_submissions'), record);
     }).then(function () {
       setBusy(false);
-      formStatus.textContent = t('Your form has been sent. The team will see it.', 'आपका फ़ॉर्म भेज दिया गया है। टीम उसे देखेगी।');
+      sayBoth(formStatus, 'Your form has been sent. The team will see it.', 'आपका फ़ॉर्म भेज दिया गया है। टीम उसे देखेगी।');
       form.reset();
     }).catch(function (error) {
       setBusy(false);
-      formStatus.textContent = t('The form could not be sent. Please try again, or write to ' + EMAIL + '.',
+      sayBoth(formStatus, 'The form could not be sent. Please try again, or write to ' + EMAIL + '.',
         'फ़ॉर्म नहीं भेजा जा सका। दोबारा कोशिश करें, या ' + EMAIL + ' पर लिखें।');
     });
     return;
@@ -249,12 +296,12 @@ function submitForm(def, form, summary, formStatus) {
   var subject = def.data.titleEn || 'Registration';
   var href = 'mailto:' + EMAIL + '?subject=' + encodeURIComponent(subject) + '&body=' + encodeURIComponent(body);
   if (href.length > 1800) {
-    formStatus.textContent = t('Your answers are too long to open in an email app. Please email ' + EMAIL + ' and paste them there. Nothing you typed is lost.',
+    sayBoth(formStatus, 'Your answers are too long to open in an email app. Please email ' + EMAIL + ' and paste them there. Nothing you typed is lost.',
       'आपके जवाब इतने लंबे हैं कि ईमेल ऐप में नहीं खुल सकते। कृपया ' + EMAIL + ' पर ईमेल करें और उन्हें वहाँ चिपकाएँ। आपने जो लिखा है वह कहीं नहीं गया।');
     return;
   }
   window.location.href = href;
-  formStatus.textContent = t('Your email app is opening with your answers written. Press Send there.', 'आपका ईमेल ऐप आपके जवाबों के साथ खुल रहा है। वहाँ भेजें दबाएँ।');
+  sayBoth(formStatus, 'Your email app is opening with your answers written. Press Send there.', 'आपका ईमेल ऐप आपके जवाबों के साथ खुल रहा है। वहाँ भेजें दबाएँ।');
 }
 
 function showFallback() {

@@ -19,9 +19,10 @@
   var say = function (english, hindi) {
     return hindiNow() ? hindi : english;
   };
-  var fieldMessage = function (field) {
+  var fieldMessage = function (field, lang) {
     var hindi = field.getAttribute('data-message-hi');
-    if (hindiNow() && hindi) { return hindi; }
+    var wantHindi = (lang === 'hi') || (lang === undefined && hindiNow());
+    if (wantHindi && hindi) { return hindi; }
     return field.getAttribute('data-message') || '';
   };
   var LANG_KEY = 'ash-language';
@@ -404,32 +405,36 @@
 
   var forms = document.querySelectorAll('form.mailto-form');
 
-  var messageFor = function (field) {
+  /* Gives the message in one language on request, so a message already on the
+     page can carry both and follow the language switch. */
+  var pick = function (lang, english, hindi) { return lang === 'hi' ? hindi : english; };
+
+  var messageFor = function (field, lang) {
     var kind = field.getAttribute('data-validate') || 'required';
     var value = (field.value || '').replace(/^\s+|\s+$/g, '');
 
     if (kind === 'group') {
       var radios = document.querySelectorAll('input[name="' + field.getAttribute('data-group-name') + '"]');
       var checked = Array.prototype.some.call(radios, function (radio) { return radio.checked; });
-      return checked ? '' : (fieldMessage(field) || 'Choose one of these options.');
+      return checked ? '' : (fieldMessage(field, lang) || pick(lang, 'Choose one of these options.', 'इनमें से एक चुनें।'));
     }
     if (value === '') {
-      return fieldMessage(field) || 'Fill in this field.';
+      return fieldMessage(field, lang) || pick(lang, 'Fill in this field.', 'यह खाना भरें।');
     }
     if (kind === 'phone') {
       var digits = value.replace(/[^0-9]/g, '');
       if (digits.length < 7 || digits.length > 15 || /[^0-9 +()\-]/.test(value)) {
-        return fieldMessage(field) || 'Enter a phone number using digits only.';
+        return fieldMessage(field, lang) || pick(lang, 'Enter a phone number using digits only.', 'फ़ोन नंबर में सिर्फ़ अंक लिखें।');
       }
     }
     if (kind === 'email') {
       if (!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(value)) {
-        return fieldMessage(field) || 'Enter an email address, for example name@example.com.';
+        return fieldMessage(field, lang) || pick(lang, 'Enter an email address, for example name@example.com.', 'ईमेल पता लिखें, जैसे name@example.com।');
       }
     }
     if (kind === 'choice') {
       if (field.value === '') {
-        return fieldMessage(field) || 'Choose one of the options.';
+        return fieldMessage(field, lang) || pick(lang, 'Choose one of the options.', 'इनमें से एक विकल्प चुनें।');
       }
     }
     return '';
@@ -560,13 +565,16 @@
       status.textContent = '';
 
       Array.prototype.forEach.call(form.querySelectorAll('[data-validate]'), function (field) {
-        var message = messageFor(field);
+        var message = messageFor(field, 'en');
+        var messageHi = messageFor(field, 'hi');
         if (message) {
-          problems.push({ field: field, message: message });
+          problems.push({ field: field, message: message, messageHi: messageHi });
           field.setAttribute('aria-invalid', 'true');
           var errorElement = document.getElementById(field.getAttribute('data-error-id'));
           if (errorElement) {
-            errorElement.textContent = say('Error: ', 'गलती: ') + message;
+            errorElement.setAttribute('data-en', 'Error: ' + message);
+            errorElement.setAttribute('data-hi', 'गलती: ' + messageHi);
+            errorElement.textContent = say('Error: ', 'गलती: ') + (hindiNow() ? messageHi : message);
             errorElement.hidden = false;
           }
         }
@@ -575,14 +583,21 @@
       if (problems.length > 0) {
         summary.textContent = '';
         var heading = document.createElement('h3');
+        heading.setAttribute('data-en', 'There is a problem');
+        heading.setAttribute('data-hi', 'एक समस्या है');
         heading.textContent = say('There is a problem', 'एक समस्या है');
         summary.appendChild(heading);
         var list = document.createElement('ol');
         problems.forEach(function (problem) {
           var item = document.createElement('li');
+          /* A group of radio buttons is a fieldset, which may have no id: give
+             it one so the link has a real target instead of a bare "#". */
+          if (!problem.field.id) { problem.field.id = 'ash-problem-' + (problems.indexOf(problem) + 1); }
           var link = document.createElement('a');
-          link.href = '#' + (problem.field.id || '');
-          link.textContent = problem.message;
+          link.href = '#' + problem.field.id;
+          link.setAttribute('data-en', problem.message);
+          link.setAttribute('data-hi', problem.messageHi || problem.message);
+          link.textContent = hindiNow() ? (problem.messageHi || problem.message) : problem.message;
           link.addEventListener('click', function (clickEvent) {
             clickEvent.preventDefault();
             problem.field.focus();
