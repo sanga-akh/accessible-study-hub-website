@@ -107,7 +107,6 @@ var PREFILL = [
 ];
 
 function say(element, message) {
-  if (!element) { return; }
   element.textContent = message;
 }
 
@@ -770,7 +769,7 @@ if (googleButton) {
     var stuck = window.setTimeout(function () {
       googleButton.removeAttribute('aria-disabled');
       say(googleNote, say2('The Google window is taking a long time. If it did not open, allow pop-ups for this site and choose Sign in with Google again.', 'Google की विंडो बहुत समय ले रही है। अगर वह खुली ही नहीं, तो इस साइट के लिए पॉप-अप की अनुमति दें और फिर Google से साइन इन करें चुनें।'));
-    }, 60000);
+    }, 10000);
     var provider = new GoogleAuthProvider();
     provider.setCustomParameters({ prompt: 'select_account' });
     signInWithPopup(auth, provider).then(function (result) {
@@ -806,14 +805,6 @@ var codeDetails = document.getElementById('code-details');
    would be typing into something they cannot see. */
 var codeError = document.getElementById('code-error');
 var codeNote = document.getElementById('code-note');
-if (!codeNote && codeForm && codeForm.parentNode) {
-  codeNote = document.createElement('p');
-  codeNote.id = 'code-note';
-  codeNote.className = 'note';
-  codeNote.setAttribute('role', 'status');
-  codeNote.setAttribute('aria-live', 'polite');
-  codeForm.parentNode.insertBefore(codeNote, codeForm);
-}
 var codeAgain = document.getElementById('code-again');
 var codeSentTo = '';
 
