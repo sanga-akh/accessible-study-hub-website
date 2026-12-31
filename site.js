@@ -574,6 +574,16 @@
       Array.prototype.forEach.call(form.querySelectorAll('[aria-invalid]'), function (element) {
         element.removeAttribute('aria-invalid');
       });
+      /* Take the last error's id back out of aria-describedby, so a field that
+         is now correct is not still read with a message that has gone. */
+      Array.prototype.forEach.call(form.querySelectorAll('[data-validate]'), function (field) {
+        var errorId = field.getAttribute('data-error-id');
+        if (!errorId) { return; }
+        var kept = (field.getAttribute('aria-describedby') || '').split(/\s+/)
+          .filter(function (id) { return id && id !== errorId; });
+        if (kept.length) { field.setAttribute('aria-describedby', kept.join(' ')); }
+        else { field.removeAttribute('aria-describedby'); }
+      });
       status.textContent = '';
 
       Array.prototype.forEach.call(form.querySelectorAll('[data-validate]'), function (field) {
@@ -582,12 +592,19 @@
         if (message) {
           problems.push({ field: field, message: message, messageHi: messageHi });
           field.setAttribute('aria-invalid', 'true');
-          var errorElement = document.getElementById(field.getAttribute('data-error-id'));
+          var errorId = field.getAttribute('data-error-id');
+          var errorElement = errorId ? document.getElementById(errorId) : null;
           if (errorElement) {
             errorElement.setAttribute('data-en', 'Error: ' + message);
             errorElement.setAttribute('data-hi', 'गलती: ' + messageHi);
             errorElement.textContent = say('Error: ', 'गलती: ') + (hindiNow() ? messageHi : message);
             errorElement.hidden = false;
+            /* Link the message to the field, so it is read again when someone
+               comes back to the field rather than only in the summary. */
+            var described = (field.getAttribute('aria-describedby') || '').split(/\s+/)
+              .filter(function (id) { return id && id !== errorId; });
+            described.push(errorId);
+            field.setAttribute('aria-describedby', described.join(' '));
           }
         }
       });
