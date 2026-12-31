@@ -712,11 +712,11 @@ textarea:focus-visible, summary:focus-visible, [tabindex]:focus-visible,
    input rather than above it, which is where the height came from. */
 @media (min-width: 75em) {
   .site-header { padding: var(--space-2) 0; }
-  .site-header > .wrap { display: flex; align-items: center; flex-wrap: wrap; gap: var(--space-2) var(--space-4); }
-  .header-top { flex: 0 0 auto; }
+  .site-header > .wrap { display: flex; align-items: flex-start; flex-wrap: wrap; gap: var(--space-2) var(--space-4); }
+  .header-top { flex: 0 0 auto; order: 1; }
   .header-top .site-name { font-size: 1.25rem; }
   .site-name a { min-height: 40px; }
-  .site-header nav { flex: 1 1 0; min-width: 0; }
+  .site-header nav { flex: 1 1 0; min-width: 0; order: 2; }
   .menu-panel { display: flex; align-items: center; flex-wrap: wrap; gap: var(--space-2) var(--space-3); }
   .menu-panel .nav-list { order: 1; flex: 0 1 auto; flex-wrap: wrap; min-width: 0; }
   .menu-panel .nav-list a { min-height: 40px; padding: var(--space-1) var(--space-2); }
@@ -751,3 +751,25 @@ textarea:focus-visible, summary:focus-visible, [tabindex]:focus-visible,
   .menu-panel .site-search-row input { flex: 1 1 auto; }
   .menu-panel .lang-switch { flex-wrap: nowrap; }
 }
+
+/* ---------- The price and enrol block (7.8) ---------- */
+.enrol-block {
+  background: var(--card-surface);
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  padding: var(--space-5);
+  margin: var(--space-5) 0;
+  display: grid;
+  gap: var(--space-3);
+  max-width: 48rem;
+}
+.enrol-heading { margin: 0; font-size: 1.375rem; }
+.enrol-formats, .enrol-facts { list-style: none; margin: 0; padding: 0; display: grid; gap: var(--space-1); }
+.enrol-formats { font-size: 1.25rem; }
+.enrol-formats .format-price { font-weight: 700; }
+.enrol-facts { color: var(--text-body); }
+.enrol-facts .fact-label { font-weight: 600; color: var(--ink); }
+.enrol-status { margin: 0; font-weight: 600; color: var(--badge-open); }
+.enrol-block .format-none { color: var(--text-body); }
+.enrol-action { margin: 0; }
+.enrol-email { margin: 0; }
