@@ -107,6 +107,8 @@ var PREFILL = [
 ];
 
 function say(element, message) {
+  /* Nothing to say it in on a page that has no account interface. */
+  if (!element) { return; }
   element.textContent = message;
 }
 
@@ -229,9 +231,11 @@ function showSignedIn(user) {
   window.ASH_ACCOUNT = account;
   try { window.localStorage.setItem(ACCOUNT_KEY, account.email); } catch (error) { /* ignore */ }
   updateBar(account);
-  signedInBox.hidden = false;
-  signedOutBox.hidden = true;
-  emailLine.textContent = account.email;
+  /* The account interface lives on account.html only, so every other page
+     reaches this with none of it in the document. */
+  if (signedInBox) { signedInBox.hidden = false; }
+  if (signedOutBox) { signedOutBox.hidden = true; }
+  if (emailLine) { emailLine.textContent = account.email; }
   sayBoth(statusLine, 'You are signed in.', 'आप साइन इन हैं।');
   ensureUserDocument(user);
   prefill(account);
@@ -244,8 +248,8 @@ function showSignedOut() {
   updateBar(null);
   var hadFocus = panel && !panel.hidden && panel.contains(document.activeElement) &&
     (!document.activeElement || document.activeElement === document.body || document.activeElement.closest('[hidden]'));
-  signedInBox.hidden = true;
-  signedOutBox.hidden = false;
+  if (signedInBox) { signedInBox.hidden = true; }
+  if (signedOutBox) { signedOutBox.hidden = false; }
   if (hadFocus) {
     var firstField = document.getElementById('signin-email');
     if (firstField) {
@@ -501,7 +505,11 @@ function addCloseButton() {
   }
 }
 
-addCloseButton();
+/* A Close button belongs to a panel that opens over the page. The account
+   interface is now a page of its own, so there is nothing to close. */
+if (panel && panel.closest('header')) {
+  addCloseButton();
+}
 
 function openPanel(focusId) {
   if (typeof showSection === 'function') {
