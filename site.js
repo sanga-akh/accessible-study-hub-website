@@ -118,8 +118,8 @@
 
   /* ---------- Search: one field in the menu, one results page ----------
      The index is a small JSON file of page titles, descriptions and section
-     headings. Nothing is fetched until someone actually searches on the
-     results page, so no other page pays for it. */
+     headings in both languages. Nothing is fetched until someone actually
+     searches on the results page, so no other page pays for it. */
 
   var searchForm = document.querySelector('.site-search');
   var searchInput = document.getElementById('site-search');
@@ -133,7 +133,15 @@
     return (text || '').toLowerCase().split(/\s+/).filter(function (w) { return w.length > 0; });
   }
 
-  function searchRender(query) {
+  function searchLang() {
+    return document.documentElement.getAttribute('data-lang') === 'hi' ? 'hi' : 'en';
+  }
+
+  function pick(en, hi) {
+    return (searchLang() === 'hi' && hi) ? hi : en;
+  }
+
+  function runSearch(query) {
     var words = searchWords(query);
     if (!searchResults || !searchStatus) { return; }
     searchResults.textContent = '';
@@ -143,49 +151,57 @@
       return;
     }
     if (!searchIndex) { return; }
-    var pages = searchIndex.pages || [];
+    var hindi = searchLang() === 'hi';
     var found = [];
-    pages.forEach(function (page, index) {
-      var hay = searchWords(page[1] + ' ' + page[2]);
-      var pageHit = words.every(function (w) { return (page[1] + ' ' + page[2]).toLowerCase().indexOf(w) >= 0; });
-      if (pageHit) {
-        found.push({ score: 2, page: page, heading: '', anchor: '' });
+    (searchIndex.pages || []).forEach(function (page, index) {
+      var en = (page[1] + ' ' + page[2]).toLowerCase();
+      var hi = ((page[4] || '') + ' ' + (page[5] || '')).toLowerCase();
+      var mine = hindi ? hi : en;
+      var other = hindi ? en : hi;
+      var inMine = words.every(function (w) { return mine.indexOf(w) >= 0; });
+      var inBoth = words.every(function (w) { return (mine + ' ' + other).indexOf(w) >= 0; });
+      if (inBoth) {
+        found.push({ score: inMine ? 2 : 1, page: page, heading: '', anchor: '' });
       }
       (searchIndex.sections || []).forEach(function (section) {
         if (section[0] !== index) { return; }
-        var headingText = section[1].toLowerCase();
-        var all = words.every(function (w) { return headingText.indexOf(w) >= 0; });
-        if (!all) { return; }
-        var exact = headingText === query.toLowerCase().trim();
-        found.push({ score: exact ? 4 : 3, page: page, heading: section[1], anchor: section[2] });
+        var sEn = (section[1] || '').toLowerCase();
+        var sHi = (section[3] || '').toLowerCase();
+        var sMine = hindi ? sHi : sEn;
+        var sBoth = sEn + ' ' + sHi;
+        var hit = words.every(function (w) { return sBoth.indexOf(w) >= 0; });
+        if (!hit) { return; }
+        var exact = sMine === query.toLowerCase().trim();
+        found.push({ score: (exact ? 6 : 4) + (words.every(function (w) { return sMine.indexOf(w) >= 0; }) ? 1 : 0),
+          page: page, heading: section[1], headingHi: section[3], anchor: section[2] });
       });
     });
     found.sort(function (a, b) { return b.score - a.score; });
-    var shown = found.slice(0, searchLimit);
-    shown.forEach(function (item) {
+    found.slice(0, searchLimit).forEach(function (item) {
       var page = item.page;
       var li = document.createElement('li');
       var href = page[0] + (item.anchor ? '#' + item.anchor : '');
       var main = document.createElement('a');
       main.setAttribute('href', href);
-      main.textContent = item.heading || page[1];
+      main.textContent = item.heading ? pick(item.heading, item.headingHi) : pick(page[1], page[4]);
       li.appendChild(main);
       var where = document.createElement('p');
       where.className = 'search-where';
-      where.textContent = item.heading ? say('On the page: ', 'पेज: ') : '';
       if (item.heading) {
+        where.appendChild(document.createTextNode(say('On the page: ', 'पेज: ')));
         var pageLink = document.createElement('a');
         pageLink.setAttribute('href', page[0]);
-        pageLink.textContent = page[1];
+        pageLink.textContent = pick(page[1], page[4]);
         where.appendChild(pageLink);
       } else {
         where.textContent = say('Page', 'पेज');
       }
       li.appendChild(where);
-      if (page[2]) {
+      var description = pick(page[2], page[5]);
+      if (description) {
         var d = document.createElement('p');
         d.className = 'search-desc';
-        d.textContent = page[2];
+        d.textContent = description;
         li.appendChild(d);
       }
       searchResults.appendChild(li);
@@ -206,7 +222,7 @@
     if (startQuery) { searchInput.value = startQuery; }
     fetch('search-index.json').then(function (response) { return response.json(); }).then(function (data) {
       searchIndex = data;
-      if (startQuery) { searchRender(startQuery); }
+      if (startQuery) { runSearch(startQuery); }
     }).catch(function () {
       if (searchStatus) {
         searchStatus.textContent = say('The search index could not be loaded. The full list below still works.',
@@ -219,11 +235,34 @@
         var query = searchInput.value.trim();
         var url = query ? 'search.html?q=' + encodeURIComponent(query) : 'search.html';
         if (window.history && window.history.replaceState) { window.history.replaceState(null, '', url); }
-        searchRender(query);
+        runSearch(query);
       });
     }
-    if (startQuery) { document.title = document.title; }
   }
+
+  /* ---------- On this page: a contents list that also opens the right tab ----------
+     Following a link to a section inside another tab would land on a hidden
+     heading, so the link opens that tab first and then puts focus on the
+     heading itself, which a screen reader then reads out. */
+
+  Array.prototype.forEach.call(document.querySelectorAll('.on-this-page a[data-target]'), function (link) {
+    link.addEventListener('click', function (event) {
+      var tabName = link.getAttribute('data-tab');
+      var target = document.getElementById(link.getAttribute('data-target'));
+      if (!target) { return; }
+      if (tabName) {
+        var tab = document.getElementById('tab-' + tabName);
+        if (tab) { tab.click(); }
+      }
+      event.preventDefault();
+      window.setTimeout(function () {
+        target.setAttribute('tabindex', '-1');
+        target.focus();
+        if (target.scrollIntoView) { target.scrollIntoView({ block: 'start' }); }
+        try { window.history.replaceState(null, '', '#' + target.id); } catch (error) { /* file: */ }
+      }, 0);
+    });
+  });
 
   /* ---------- Language: English by default, Hindi where the page has it ---------- */
 
