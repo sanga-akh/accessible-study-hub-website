@@ -702,3 +702,52 @@ textarea:focus-visible, summary:focus-visible, [tabindex]:focus-visible,
 /* A status is a status: the open course is green, the closed ones are ink. */
 .course-status { color: var(--ink); font-weight: 600; }
 .home-card:first-child .course-status { color: var(--badge-open); }
+
+/* ---------- The header: one row at 1280, and the search on its own row ----------
+   Measured: the wordmark, the seven menu items, the language choice, a search
+   with a visible label and the Accessibility button need about 1,370 pixels at
+   the brief's own sizes, and the header column is 1,140. So the search sits on
+   its own full-width row inside the header, which is what 7.5 asks for, and the
+   rest shares the row above it. The label stays visible and moves beside the
+   input rather than above it, which is where the height came from. */
+@media (min-width: 75em) {
+  .site-header { padding: var(--space-2) 0; }
+  .site-header > .wrap { display: flex; align-items: center; flex-wrap: wrap; gap: var(--space-2) var(--space-4); }
+  .header-top { flex: 0 0 auto; }
+  .header-top .site-name { font-size: 1.25rem; }
+  .site-name a { min-height: 40px; }
+  .site-header nav { flex: 1 1 0; min-width: 0; }
+  .menu-panel { display: flex; align-items: center; flex-wrap: wrap; gap: var(--space-2) var(--space-3); }
+  .menu-panel .nav-list { order: 1; flex: 0 1 auto; flex-wrap: wrap; min-width: 0; }
+  .menu-panel .nav-list a { min-height: 40px; padding: var(--space-1) var(--space-2); }
+  .menu-panel .lang-switch { order: 3; flex: 0 0 auto; flex-wrap: nowrap; }
+  .menu-panel .site-search { order: 2; flex: 1 1 16rem; display: flex; align-items: center; gap: var(--space-2); margin: 0; }
+  .menu-panel .site-search-label { margin: 0; white-space: nowrap; }
+  .menu-panel .site-search-row { display: flex; align-items: center; gap: var(--space-2); flex: 1 1 auto; }
+  .menu-panel .site-search-row input { flex: 1 1 auto; }
+  .a11y-toggle { min-height: 40px; }
+}
+
+/* Phone: the wordmark, Accessibility and the Menu button in one row. */
+@media (max-width: 60em) {
+  .site-header { padding: var(--space-2) 0; }
+  .header-top { flex-wrap: nowrap; gap: 0 var(--space-2); }
+  .header-tools { flex: 0 0 auto; }
+  .site-name { font-size: 1.25rem; min-width: 0; }
+  .site-name a { min-height: 44px; }
+}
+@media (max-width: 26em) {
+  .site-name { font-size: 1.0625rem; }
+  .menu-toggle, .a11y-toggle { padding: 0 var(--space-2); }
+}
+
+/* Between 961 and 1199 pixels the header keeps its stacked shape, because the
+   wordmark and seven items cannot share a row with it. The search label moves
+   beside its input here too, which is where the wasted height was. */
+@media (min-width: 60.0625em) and (max-width: 74.9375em) {
+  .menu-panel .site-search { display: flex; align-items: center; gap: var(--space-2); margin: 0; }
+  .menu-panel .site-search-label { margin: 0; white-space: nowrap; }
+  .menu-panel .site-search-row { display: flex; align-items: center; gap: var(--space-2); flex: 1 1 auto; }
+  .menu-panel .site-search-row input { flex: 1 1 auto; }
+  .menu-panel .lang-switch { flex-wrap: nowrap; }
+}
