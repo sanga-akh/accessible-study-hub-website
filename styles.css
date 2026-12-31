@@ -773,3 +773,7 @@ textarea:focus-visible, summary:focus-visible, [tabindex]:focus-visible,
 .enrol-block .format-none { color: var(--text-body); }
 .enrol-action { margin: 0; }
 .enrol-email { margin: 0; }
+
+/* The account panel's sections are h2: the panel's own title is the page h1,
+   so the next level down is h2, not h3. Same look as before. */
+.account-panel h2 { font-size: var(--title-medium); font-weight: 500; margin: var(--space-5) 0 var(--space-2); }
