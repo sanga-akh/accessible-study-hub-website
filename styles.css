@@ -611,3 +611,94 @@ fieldset { min-width: 0; }
   .follow-blocks { grid-template-columns: 1fr 1fr; }
 }
 .follow-blocks .section { margin: 0; }
+
+/* ==========================================================================
+   Section 7.2 to 7.4 and 7.10 of the brief: the type scale, the colour, the
+   space and the grid, applied over the app's tokens. Everything below restates
+   a value from the brief so the page has one hierarchy rather than an even
+   rhythm. Nothing here removes a focus ring or hides anything from a reader.
+   ========================================================================== */
+
+:root {
+  /* Ink, body and muted text, each measured on the paper #FAF8FF. */
+  --ink: #17181D;            /* 17:1 */
+  --text-body: #2B2D36;      /* 13.1:1 */
+  --text-muted: #55586A;     /* 6.7:1 */
+  --primary: #123A9E;        /* 9.5:1 on paper, 9.9:1 for white on it */
+  --accent: #B45309;         /* 4.8:1, the featured card and small highlights */
+  --badge-open: #0F3D2E;     /* 11.7:1, the Available Now badge */
+  --card-surface: #FFFFFF;
+  --border: #E2E0DA;
+  --wrap: 71.25rem;          /* 1,140px */
+  --prose: 45rem;            /* 720px, 65 to 70 characters at 20px */
+  --radius: 16px;            /* cards */
+  --radius-button: 10px;
+}
+
+body { color: var(--text-body); line-height: 1.6; }
+
+.wrap { padding: 0 var(--space-5); }
+
+/* Headings carry the hierarchy: ink, bold, and a scale that is visibly larger
+   than the body at every level. */
+h1, h2, h3, h4, h5 { color: var(--ink); }
+h1 {
+  font-size: 3rem;            /* 48 */
+  line-height: 1.1;
+  letter-spacing: -0.02em;
+  font-weight: 700;
+  margin: 0 0 var(--space-3);
+}
+h2 {
+  font-size: 2rem;            /* 32 */
+  line-height: 1.2;
+  font-weight: 700;
+  margin: var(--space-6) 0 var(--space-3);   /* 12px under a heading */
+}
+h3 { font-size: 1.5rem; font-weight: 600; margin: var(--space-5) 0 var(--space-3); }
+h4 { font-size: 1.25rem; font-weight: 600; margin: var(--space-5) 0 var(--space-3); }
+h5 { font-size: 1.125rem; font-weight: 600; margin: var(--space-4) 0 var(--space-2); }
+
+@media (max-width: 48rem) {
+  h1 { font-size: 2.125rem; }  /* 34 */
+  h2 { font-size: 1.625rem; }  /* 26 */
+}
+
+main p, main li, main dd, main dt { max-width: var(--prose); }
+
+/* Sections breathe at 72px, and 40px on a phone. */
+.section { margin-top: 4.5rem; }
+@media (max-width: 48rem) { .section { margin-top: 2.5rem; } }
+
+/* Course cards: three across, then two, then one. */
+.card-grid { gap: var(--space-5); grid-template-columns: 1fr; }
+@media (min-width: 40rem) { .card-grid { grid-template-columns: repeat(2, 1fr); } }
+@media (min-width: 64rem) { .card-grid { grid-template-columns: repeat(3, 1fr); } }
+.card-grid > li {
+  background: var(--card-surface);
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  padding: var(--space-5);
+  box-shadow: none;
+}
+.card-grid > li.home-card { box-shadow: 0 1px 2px rgba(23, 24, 29, 0.08); }
+.home-card h3 { font-size: 1.375rem; font-weight: 600; margin: 0 0 var(--space-2); }
+
+/* The one accent in a view: the open course. */
+.home-card:first-child { border-color: var(--accent); border-width: 2px; }
+.course-status { color: var(--badge-open); font-weight: 600; }
+.home-card .course-status:not(:empty) { color: var(--text-muted); }
+.home-card:first-child .course-status { color: var(--badge-open); }
+
+/* Buttons and focus: a 2px outline, 2px offset, on everything interactive. */
+.button, .button.secondary { border-radius: var(--radius-button); }
+a:focus-visible, button:focus-visible, input:focus-visible, select:focus-visible,
+textarea:focus-visible, summary:focus-visible, [tabindex]:focus-visible,
+.course a:focus-visible, [role="tab"]:focus-visible {
+  outline: 2px solid var(--ink);
+  outline-offset: 2px;
+}
+
+/* A status is a status: the open course is green, the closed ones are ink. */
+.course-status { color: var(--ink); font-weight: 600; }
+.home-card:first-child .course-status { color: var(--badge-open); }
