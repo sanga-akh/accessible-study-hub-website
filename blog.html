@@ -90,29 +90,29 @@
         <p><span data-hi="आप साइन इन हैं: ">You are signed in as </span><strong id="account-email"></strong><span data-hi="।">.</span></p>
         <p data-hi="इस वेबसाइट के फ़ॉर्म आपका खाता साथ ले जाते हैं, इसलिए आपको एक ही जानकारी दो बार नहीं देनी पड़ती।">Forms on this website will carry your account with them, so you do not have to give the same details twice.</p>
 
-        <h3 data-hi="आपकी प्रोफ़ाइल">Your profile</h3>
+        <h3 id="your-profile" data-hi="आपकी प्रोफ़ाइल">Your profile</h3>
         <dl id="account-profile" class="account-facts"></dl>
         <p id="account-profile-empty" role="status" hidden data-hi="इस खाते के साथ अभी कोई प्रोफ़ाइल जानकारी नहीं मिली।">We could not find any profile details saved against this account yet.</p>
 
-        <h3 data-hi="आपके कोर्स">Your courses</h3>
+        <h3 id="your-courses" data-hi="आपके कोर्स">Your courses</h3>
         <p id="account-courses" role="status" data-hi="आपके खाते के कोर्स देखे जा रहे हैं।">Checking the courses on your account.</p>
 
-        <h3 data-hi="आपके रजिस्ट्रेशन">Your registrations</h3>
+        <h3 id="your-registrations" data-hi="आपके रजिस्ट्रेशन">Your registrations</h3>
         <p id="account-registrations" role="status" data-hi="आपके खाते के रजिस्ट्रेशन देखे जा रहे हैं।">Checking the registrations on your account.</p>
 
-        <h3 data-hi="आपके सबमिशन">Your submissions</h3>
+        <h3 id="your-submissions" data-hi="आपके सबमिशन">Your submissions</h3>
         <p id="account-submissions" role="status" data-hi="आपके खाते के सबमिशन देखे जा रहे हैं।">Checking the submissions on your account.</p>
 
         <p><button type="button" id="account-signout" class="secondary" data-hi="साइन आउट करें">Sign out</button></p>
       </div>
 
       <div id="account-signed-out">
-        <h3 data-hi="Google से साइन इन करें">Sign in with Google</h3>
+        <h3 id="sign-in-with-google" data-hi="Google से साइन इन करें">Sign in with Google</h3>
         <p data-hi="अगर आप Accessible Study Hub ऐप में Google इस्तेमाल करते हैं, तो यहाँ उसी Google खाते से साइन इन करें। यह वही खाता है, नया नहीं।">If you already use Google with the Accessible Study Hub app, sign in here with that same Google account. It is the same account, not a new one.</p>
         <p><button type="button" id="google-signin" class="secondary" aria-describedby="google-note" data-hi="Google से साइन इन करें">Sign in with Google</button></p>
         <p id="google-note" role="status"></p>
 
-        <h3 data-hi="अपने ईमेल पते से साइन इन करें">Sign in with your email address</h3>
+        <h3 id="sign-in-with-your-email-address" data-hi="अपने ईमेल पते से साइन इन करें">Sign in with your email address</h3>
         <p data-hi="ऐप में जो खाता आपके पास पहले से है वही इस्तेमाल करें: वही ईमेल पता और पासवर्ड यहाँ भी चलता है।">Use the account you already have in the Android app: the same email address and password work here.</p>
         <form id="signin-form" class="account-form" novalidate>
           <p class="error-summary" id="signin-error" role="alert" tabindex="-1" hidden></p>
@@ -151,13 +151,13 @@
         </form>
         </details>
 
-        <h3 data-hi="पहली बार यहाँ आए हैं?">Is this your first time here?</h3>
+        <h3 id="is-this-your-first-time-here" data-hi="पहली बार यहाँ आए हैं?">Is this your first time here?</h3>
         <p data-hi="इस साइट का पूरा इस्तेमाल करने के लिए पहले खाता बनाना होता है। एक ही खाता वेबसाइट और Android ऐप में चलता है।">To use this site in full you first need to create an account. One account works on this website and in the Android app.</p>
         <p><button type="button" id="account-switch-create" data-hi="नया खाता बनाएँ">Create new account</button></p>
       </div>
       </div>
       <div id="account-create-section" hidden>
-        <h3 data-hi="नया खाता बनाएँ">Create new account</h3>
+        <h3 id="create-new-account" data-hi="नया खाता बनाएँ">Create new account</h3>
         <p data-hi="पहले से खाता है?">Already have an account?</p>
         <p><button type="button" class="secondary" id="account-switch-signin" data-hi="साइन इन करें">Sign in</button></p>
         <p data-hi="नए हैं? एक खाता बनाएँ और उसे वेबसाइट और ऐप दोनों में इस्तेमाल करें।">New here? Create one account and use it on the website and in the app.</p>
@@ -278,7 +278,7 @@
         <p data-hi="श्रेणी से छाँटने के लिए JavaScript चाहिए। नीचे सभी लेख पूरे दिखाए गए हैं, कुछ भी छिपा नहीं है।">Filtering by category needs JavaScript. Every article is listed in full below, so nothing is hidden.</p>
       </noscript>
 
-      <h2 data-hi="सभी लेख">All articles</h2>
+      <h2 id="all-articles" data-hi="सभी लेख">All articles</h2>
       <ul role="list">
           <li data-category="Accounting"><a href="#tally-with-a-screen-reader-first-setup" data-hi="स्क्रीन रीडर के साथ Tally: पहली एंट्री से पहले क्या सेट करें">Tally with a screen reader: what to set up before your first voucher</a> <span class="article-meta" data-hi="(26 दिसंबर 2026)">(26 December 2026)</span></li>
           <li data-category="Artificial Intelligence"><a href="#what-an-ai-chatbot-can-and-cannot-do-for-your-study" data-hi="पढ़ाई में AI चैटबॉट क्या कर सकता है और क्या नहीं">What an AI chatbot can and cannot do for your study work</a> <span class="article-meta" data-hi="(26 दिसंबर 2026)">(26 December 2026)</span></li>
@@ -298,7 +298,7 @@
       </ul>
 
 <article class="article" id="tally-with-a-screen-reader-first-setup" data-category="Accounting">
-  <h2 data-hi="स्क्रीन रीडर के साथ Tally: पहली एंट्री से पहले क्या सेट करें">Tally with a screen reader: what to set up before your first voucher</h2>
+  <h2 id="tally-with-a-screen-reader-what-to-set-u" data-hi="स्क्रीन रीडर के साथ Tally: पहली एंट्री से पहले क्या सेट करें">Tally with a screen reader: what to set up before your first voucher</h2>
   <p class="article-category" data-hi="श्रेणी: लेखांकन">Category: Accounting</p>
   <p class="article-meta" data-hi="26 दिसंबर 2026, 6 मिनट का पढ़ना"><time datetime="2026-12-26">26 December 2026</time>, 6 minute read</p>
   <p data-hi="Tally वही अकाउंटिंग प्रोग्राम है जो भारत के ज़्यादातर छोटे कारोबार इस्तेमाल करते हैं, और यह स्क्रीन रीडर को ध्यान में रखकर नहीं बना है। इसका मतलब यह नहीं कि इसे इस्तेमाल नहीं किया जा सकता। इसका मतलब यह है कि इसे देखकर नहीं, कीबोर्ड से, एक-एक स्क्रीन सीखना पड़ता है।">Tally is the accounting program most Indian small businesses use, and it was not written with screen readers in mind. That does not make it impossible. It makes it a program you learn by keyboard, one screen at a time, instead of by looking.</p>
@@ -312,7 +312,7 @@
   <p data-hi="एक काम शुरू में ही कर लें: जो आपका रिटर्न भरते हैं, उनसे पूछ लें कि हर महीने उन्हें आपसे क्या चाहिए। कौन-सी रिपोर्ट और किस तारीख तक, इनकी छोटी सूची होने से महीने का अंत बेचैनी की जगह एक आम दिन बन जाता है।">One more thing worth doing early: ask whoever files your returns what they need from you each month. A short list of the exact reports and the exact date they need them turns an anxious month end into a routine one.</p>
 </article>
 <article class="article" id="what-an-ai-chatbot-can-and-cannot-do-for-your-study" data-category="Artificial Intelligence">
-  <h2 data-hi="पढ़ाई में AI चैटबॉट क्या कर सकता है और क्या नहीं">What an AI chatbot can and cannot do for your study work</h2>
+  <h2 id="what-an-ai-chatbot-can-and-cannot-do-for" data-hi="पढ़ाई में AI चैटबॉट क्या कर सकता है और क्या नहीं">What an AI chatbot can and cannot do for your study work</h2>
   <p class="article-category" data-hi="श्रेणी: कृत्रिम बुद्धिमत्ता">Category: Artificial Intelligence</p>
   <p class="article-meta" data-hi="26 दिसंबर 2026, 6 मिनट का पढ़ना"><time datetime="2026-12-26">26 December 2026</time>, 6 minute read</p>
   <p data-hi="AI चैटबॉट मुफ़्त हैं और आसानी से मिल जाते हैं, और ठीक इसी वजह से यह तय करना ज़रूरी है कि कब उन पर भरोसा करना है। ठीक से इस्तेमाल करें तो वह एक धैर्य वाला साथी है जो आपके सवालों से कभी नहीं थकता। लापरवाही से इस्तेमाल करें तो वह एक भरोसेमंद लगने वाला अजनबी है जो जवाब गढ़ लेता है।">AI chatbots are free to use and easy to reach, and that is exactly why they need a clear rule about when to trust them. Used well, one is a patient helper that never gets tired of your questions. Used carelessly, it is a confident stranger who invents answers.</p>
@@ -326,7 +326,7 @@
   <p data-hi="एक और तरीका जानने लायक है: उससे अपना काम जाँचने को कहें। अपना लिखा एक पैराग्राफ़ चिपकाएँ और पूछें कि क्या अस्पष्ट है या क्या छूट रहा है। लिखकर देने से ज़्यादा अच्छा वह कमी पकड़ने में है, और पैराग्राफ़ आपका ही रहता है।">One last use worth knowing: ask it to check your work. Paste a paragraph you wrote and ask what is unclear or what is missing. It is much better at finding a gap in your writing than at writing the thing for you, and the paragraph stays yours.</p>
 </article>
 <article class="article" id="practising-english-speaking-without-a-partner" data-category="Communication Skills">
-  <h2 data-hi="जब साथ बोलने वाला कोई न हो तो अंग्रेज़ी बोलने का अभ्यास कैसे करें">Practising English speaking when there is nobody to practise with</h2>
+  <h2 id="practising-english-speaking-when-there-i" data-hi="जब साथ बोलने वाला कोई न हो तो अंग्रेज़ी बोलने का अभ्यास कैसे करें">Practising English speaking when there is nobody to practise with</h2>
   <p class="article-category" data-hi="श्रेणी: संवाद कौशल">Category: Communication Skills</p>
   <p class="article-meta" data-hi="26 दिसंबर 2026, 5 मिनट का पढ़ना"><time datetime="2026-12-26">26 December 2026</time>, 5 minute read</p>
   <p data-hi="अंग्रेज़ी बोलने की ज़्यादातर सलाह यह मान लेती है कि आपके साथ कोई है। छोटे शहर में, या शाम को घर पर, वह साथी अक्सर नहीं होता। अच्छी बात यह है कि बोलने का जो हिस्सा सबसे तेज़ सुधरता है, यानी रुके बिना वाक्य पूरा करना, उसके लिए किसी साथी की ज़रूरत नहीं।">Most advice about speaking English assumes a partner. In a small town, or at home in the evening, that partner is often not there. The good news is that the part of speaking that improves fastest, which is getting the sentence out without stopping, needs no partner at all.</p>
@@ -340,7 +340,7 @@
   <p data-hi="आख़िर में, घंटे नहीं, दिन गिनें। महीने भर रोज़ दस मिनट आपकी आवाज़ को हफ़्ते में एक बार की लंबी बैठक से ज़्यादा बदलते हैं, क्योंकि बोलना मुँह की आदत है, और आदत आम दिनों के दोहराव से बनती है।">Finally, count the days, not the hours. Ten minutes every day for a month changes how you sound more than a long session once a week, because speaking is a habit in the mouth, and habits come from repetition on ordinary days.</p>
 </article>
 <article class="article" id="making-a-video-on-your-phone-without-seeing-the-screen" data-category="Creative Media">
-  <h2 data-hi="जब स्क्रीन दिखाई न दे तो फ़ोन से वीडियो कैसे बनाएँ">Making a video on your phone when you cannot see the screen</h2>
+  <h2 id="making-a-video-on-your-phone-when-you-ca" data-hi="जब स्क्रीन दिखाई न दे तो फ़ोन से वीडियो कैसे बनाएँ">Making a video on your phone when you cannot see the screen</h2>
   <p class="article-category" data-hi="श्रेणी: रचनात्मक मीडिया">Category: Creative Media</p>
   <p class="article-meta" data-hi="26 दिसंबर 2026, 5 मिनट का पढ़ना"><time datetime="2026-12-26">26 December 2026</time>, 5 minute read</p>
   <p data-hi="वीडियो ज़्यादातर आवाज़ और समय का खेल है, और ये दोनों आपके हाथ में पहले से हैं। जो चीज़ ज़्यादातर नेत्रहीन क्रिएटर को रोकती है वह तस्वीर है, और सच यह है कि तस्वीर वह हिस्सा है जिसे बाद में देखने के बजाय पहले से तय करना होता है।">Video is mostly sound and timing, and both of those you already control. What stops most blind creators is the picture, and the honest answer is that the picture is the one part you plan in advance instead of watching afterwards.</p>
@@ -354,7 +354,7 @@
   <p data-hi="आख़िर में: किसी एक व्यक्ति से वीडियो देखकर दो बातें बताने को कहें, उसे क्या समझ आया और कहाँ वह भटका। यह आपकी काबिलियत का इम्तिहान नहीं है। यह वही जाँच है जो हर वीडियो को बाहर जाने से पहले चाहिए।">One last thing: ask one person to watch it and tell you two things, what they understood and where they got lost. That is not a test of your ability. It is the same review any video needs before it goes out.</p>
 </article>
 <article class="article" id="a-first-online-page-for-a-small-shop" data-category="Digital Marketing">
-  <h2 data-hi="छोटी दुकान के लिए पहला ऑनलाइन पेज, बिना विज्ञापन पर खर्च किए">A first online page for a small shop, without spending on ads</h2>
+  <h2 id="a-first-online-page-for-a-small-shop-wit" data-hi="छोटी दुकान के लिए पहला ऑनलाइन पेज, बिना विज्ञापन पर खर्च किए">A first online page for a small shop, without spending on ads</h2>
   <p class="article-category" data-hi="श्रेणी: डिजिटल मार्केटिंग">Category: Digital Marketing</p>
   <p class="article-meta" data-hi="26 दिसंबर 2026, 6 मिनट का पढ़ना"><time datetime="2026-12-26">26 December 2026</time>, 6 minute read</p>
   <p data-hi="डिजिटल मार्केटिंग सुनने में ऐसा लगता है जैसे कुछ खरीदा जाता है। छोटी दुकान के लिए यह ज़्यादातर कुछ साफ़-सुथरा बनाए रखना है: एक पेज जो बताए कि आप क्या बेचते हैं, कहाँ हैं और आप तक कैसे पहुँचा जाए, और एक आदत कि लोगों को उसी दिन जवाब मिले।">Digital marketing sounds like something you buy. For a small shop it is mostly something you keep tidy: a page that says what you sell, where you are, and how to reach you, and a habit of answering people the same day.</p>
@@ -369,7 +369,7 @@
   <p data-hi="देखने के लिए एक आँकड़ा: इस हफ़्ते कितने लोगों ने संदेश भेजा या फ़ोन किया। हर रविवार उसे एक कॉपी में लिखें। बढ़ रहा है तो आपका काम कर रहा है। एक जैसा है तो एक बार में एक चीज़ बदलें, ताकि पता चले कि फ़र्क़ किससे आया।">One number to watch: how many people messaged or called this week. Write it in a notebook every Sunday. If it is going up, what you are doing is working. If it is flat, change one thing at a time so you can tell what made the difference.</p>
 </article>
 <article class="article" id="a-monthly-money-plan-for-a-small-income" data-category="Finance">
-  <h2 data-hi="कम आय के लिए महीने का पैसा प्लान, काग़ज़ पर या फ़ोन पर">A monthly money plan for a small income, on paper or on the phone</h2>
+  <h2 id="a-monthly-money-plan-for-a-small-income-" data-hi="कम आय के लिए महीने का पैसा प्लान, काग़ज़ पर या फ़ोन पर">A monthly money plan for a small income, on paper or on the phone</h2>
   <p class="article-category" data-hi="श्रेणी: वित्त">Category: Finance</p>
   <p class="article-meta" data-hi="26 दिसंबर 2026, 6 मिनट का पढ़ना"><time datetime="2026-12-26">26 December 2026</time>, 6 minute read</p>
   <p data-hi="पैसे का प्लान निवेश के बारे में नहीं है। यह इस बारे में है कि महीना शुरू होने से पहले आपको पता हो कि कौन-से रुपये पहले से बँधे हैं और कौन-से खुले हैं। कम और अनियमित आय में यही जानकारी सब कुछ है।">A money plan is not about investing. It is about knowing, before the month starts, which rupees are already promised and which are free. With a small and irregular income, that knowledge is the whole thing.</p>
@@ -384,7 +384,7 @@
   <p data-hi="एक नियम जो बाकी सब बचाता है: इमरजेंसी का पैसा ऐसी जगह रखें जहाँ से वह जल्दी खर्च न हो सके, और अभी तय करें कि इमरजेंसी किसे कहेंगे। यह नियम न हो तो अलग रखा पैसा बस वह पैसा है जो अभी खर्च नहीं हुआ।">One rule that protects everything else: keep the emergency money somewhere you cannot spend it in a hurry, and decide now what counts as an emergency. Without that rule, the money set aside is just money you have not spent yet.</p>
 </article>
 <article class="article" id="starting-to-code-with-a-screen-reader" data-category="Programming">
-  <h2 data-hi="स्क्रीन रीडर के साथ कोडिंग शुरू करना: पहला महीना">Starting to code with a screen reader: the first month</h2>
+  <h2 id="starting-to-code-with-a-screen-reader-th" data-hi="स्क्रीन रीडर के साथ कोडिंग शुरू करना: पहला महीना">Starting to code with a screen reader: the first month</h2>
   <p class="article-category" data-hi="श्रेणी: प्रोग्रामिंग">Category: Programming</p>
   <p class="article-meta" data-hi="26 दिसंबर 2026, 6 मिनट का पढ़ना"><time datetime="2026-12-26">26 December 2026</time>, 6 minute read</p>
   <p data-hi="कोडिंग उन कुछ कामों में से है जहाँ नेत्रहीन व्यक्ति पहले दिन से वही काम, वही औज़ार इस्तेमाल करके कर सकता है जो बाकी सब करते हैं। स्क्रीन रीडर उतना रास्ते में नहीं आता जितना लोग सोचते हैं। रास्ते में वह आता है जब आप एक साथ बहुत सी चीज़ें सीखने लगते हैं।">Coding is one of the few careers where a blind person can do the same work as everyone else, with the same tools, from the first day. The screen reader does not get in the way nearly as much as people expect. What gets in the way is trying to learn too many things at once.</p>
@@ -399,7 +399,7 @@
   <p data-hi="पहले महीने में एक छोटी चीज़ पूरी करने का लक्ष्य रखें जो चले: ऐसा प्रोग्राम जो एक टेक्स्ट फ़ाइल पढ़े और उन पंक्तियों को छापे जिनमें कोई शब्द हो। यह शानदार नहीं है और शानदार होना चाहिए भी नहीं। यह सबूत है कि आप कोड लिख सकते हैं, चला सकते हैं और ठीक कर सकते हैं, और उसके बाद सब कुछ वही हुनर बड़े पैमाने पर है।">In the first month, aim to finish one small thing that runs: a program that reads a text file and prints the lines that contain a word. It is not impressive and it is not meant to be. It is proof that you can write, run and fix code, and everything after that is the same skill on a larger scale.</p>
 </article>
 <article class="article" id="starting-with-nvda-on-a-laptop" data-category="Assistive Technology">
-  <h2 data-hi="लैपटॉप पर NVDA शुरू करना: वे कुंजियाँ जो इसे काम लायक बनाती हैं">Starting with NVDA on a laptop: the keys that make it usable</h2>
+  <h2 id="starting-with-nvda-on-a-laptop-the-keys-" data-hi="लैपटॉप पर NVDA शुरू करना: वे कुंजियाँ जो इसे काम लायक बनाती हैं">Starting with NVDA on a laptop: the keys that make it usable</h2>
   <p class="article-category" data-hi="श्रेणी: सहायक तकनीक">Category: Assistive Technology</p>
   <p class="article-meta" data-hi="26 दिसंबर 2026, 6 मिनट का पढ़ना"><time datetime="2026-12-26">26 December 2026</time>, 6 minute read</p>
   <p data-hi="फ़ोन का स्क्रीन रीडर सबका ध्यान लेता है, पर फ़ॉर्म भरे जाते हैं, दस्तावेज़ टाइप होते हैं और सरकारी वेबसाइटें सचमुच काम करती हैं तो लैपटॉप पर। NVDA वही स्क्रीन रीडर है जिससे भारत में ज़्यादातर नेत्रहीन कंप्यूटर उपयोगकर्ता शुरू करते हैं, क्योंकि यह मुफ़्त है, आम Windows लैपटॉप पर चलता है और इसे अक्सर अपडेट किया जाता है।">A phone screen reader gets most of the attention, but a laptop is where forms are filled, documents are typed and government websites are actually usable. NVDA is the screen reader most blind computer users in India start with, because it is free, it runs on ordinary Windows laptops, and it is updated often.</p>
@@ -414,7 +414,7 @@
   <p data-hi="एक आदत शुरू में ही डाल लें: पंक्ति-दर-पंक्ति पढ़ने से पहले पेज का शीर्षक और शीर्षक-पंक्तियाँ पढ़ें। इसमें दस सेकंड लगते हैं और पता चल जाता है कि आप सही पेज पर हैं भी या नहीं, और सरकारी साइटों पर सबसे ज़्यादा समय इसी गलती में जाता है।">One last habit worth building early: read the page title and the headings first, before you start reading line by line. It takes ten seconds and tells you whether you are even on the right page, which is the mistake that costs the most time on government sites.</p>
 </article>
 <article class="article" id="reading-and-replying-to-email-with-a-screen-reader" data-category="Computer Skills">
-  <h2 data-hi="स्क्रीन रीडर से ईमेल पढ़ना और जवाब देना, बिना सिलसिला खोए">Reading and replying to email with a screen reader, without losing the thread</h2>
+  <h2 id="reading-and-replying-to-email-with-a-scr" data-hi="स्क्रीन रीडर से ईमेल पढ़ना और जवाब देना, बिना सिलसिला खोए">Reading and replying to email with a screen reader, without losing the thread</h2>
   <p class="article-category" data-hi="श्रेणी: कंप्यूटर कौशल">Category: Computer Skills</p>
   <p class="article-meta" data-hi="26 दिसंबर 2026, 6 मिनट का पढ़ना"><time datetime="2026-12-26">26 December 2026</time>, 6 minute read</p>
   <p data-hi="ईमेल आज भी वहीं आता है जहाँ फ़ॉर्म, आवेदन और सरकारी जवाब पहुँचते हैं, और एक बार कीबोर्ड से काम चलने लगे तो स्क्रीन रीडर से इसे चलाना आसान कामों में है। मुश्किल संदेश पढ़ना नहीं है। मुश्किल यह जानना है कि आप किस संदेश में हैं, उस पर और कौन है, और आपका जवाब एक व्यक्ति को गया या पाँच को।">Email is still where forms, applications and official replies arrive, and it is one of the easier things to run with a screen reader once the keyboard is doing the work. The difficulty is not reading a message. It is knowing which message you are in, who else is on it, and whether your reply went to one person or to five.</p>
@@ -429,7 +429,7 @@
   <p data-hi="एक आदत सबसे ज़्यादा परेशानी बचाती है: जो संदेश आगे कुछ साबित करने के काम आ सकता है, उसे कभी न मिटाएँ। उसे ऐसे नाम के फ़ोल्डर में डालें जो बताए कि वह क्या है, और रख लें। आपका भेजा संदेश, अपनी तारीख और फ़ाइल के साथ, अक्सर यह साबित करने का अकेला सबूत होता है कि दफ़्तर को वह मिला जो उसने माँगा था।">One habit that saves the most trouble: never delete a message you may need to prove something later. Move it to a folder with a name that says what it is, and keep it. The email you sent, with its date and its attachment, is often the only record that an office received what it asked for.</p>
 </article>
 <article class="article" id="spotting-a-fake-scheme-message" data-category="Government Schemes">
-  <h2 data-hi="कोई दस्तावेज़ भेजने से पहले नक़ली योजना का संदेश कैसे पहचानें">How to spot a fake scheme message before you send any documents</h2>
+  <h2 id="how-to-spot-a-fake-scheme-message-before" data-hi="कोई दस्तावेज़ भेजने से पहले नक़ली योजना का संदेश कैसे पहचानें">How to spot a fake scheme message before you send any documents</h2>
   <p class="article-category" data-hi="श्रेणी: सरकारी योजनाएँ">Category: Government Schemes</p>
   <p class="article-meta" data-hi="26 दिसंबर 2026, 5 मिनट का पढ़ना"><time datetime="2026-12-26">26 December 2026</time>, 5 minute read</p>
   <p data-hi="सरकारी योजना के नाम पर आगे भेजा गया संदेश भारत में फ़ोन पर सबसे आम चीज़ों में है, और यहीं लोग पैसा और दस्तावेज़ दोनों खोते हैं। संदेश अक्सर किसी भरोसेमंद व्यक्ति के वॉइस नोट या स्क्रीनशॉट के रूप में आता है, और यही उसे यक़ीन लायक बनाता है। इससे वह सच नहीं हो जाता।">A forwarded message about a government scheme is one of the most common things that reaches a phone in India, and it is also where people lose money and documents. The message usually arrives as a voice note or a screenshot from someone trusted, which is exactly what makes it convincing. None of that makes it true.</p>
@@ -444,49 +444,49 @@
   <p data-hi="और अगर आपने गलत जगह दस्तावेज़ या पैसा भेज दिया है, तो जल्दी से बैंक और दफ़्तर को बताएँ। शर्म से ज़्यादा ज़रूरी रफ़्तार है, और जितनी जल्दी सूचना जाएगी उतना ज़्यादा रुक सकेगा।">And if you have already sent documents or money to the wrong place, say so quickly to your bank and to the office. Speed matters far more than embarrassment, and the earlier it is reported, the more can be stopped.</p>
 </article>
 <article class="article" id="reading-a-government-form-with-talkback" data-category="Accessibility">
-  <h2 data-hi="TalkBack से सरकारी फ़ॉर्म पढ़ना: क्या काम करता है, और क्या माँगें">Reading a government form with TalkBack: what works, and what to ask for</h2>
+  <h2 id="reading-a-government-form-with-talkback-" data-hi="TalkBack से सरकारी फ़ॉर्म पढ़ना: क्या काम करता है, और क्या माँगें">Reading a government form with TalkBack: what works, and what to ask for</h2>
   <p class="article-category" data-hi="श्रेणी: सुगम्यता">Category: Accessibility</p>
   <p class="article-meta" data-hi="13 दिसंबर 2026, 6 मिनट का पढ़ना"><time datetime="2026-12-13">13 December 2026</time>, 6 minute read</p>
   <p data-hi="भारत में ज़्यादातर सरकारी फ़ॉर्म PDF, स्कैन किया पेज, या बिना लेबल का वेब फ़ॉर्म होते हैं। स्क्रीन रीडर से आप इन्हें पूरा कर सकते हैं, पर काम करने का क्रम आपके फ़ोन से ज़्यादा मायने रखता है।">Most government forms in India are a PDF, a scanned page, or a web form built without labels. With a screen reader you can still get through them, but the order you do things in matters more than the phone you use.</p>
-  <h3 data-hi="पहले देखें कि PDF में टेक्स्ट की परत है या नहीं">Find out whether the PDF has a text layer</h3>
+  <h3 id="find-out-whether-the-pdf-has-a-text-laye" data-hi="पहले देखें कि PDF में टेक्स्ट की परत है या नहीं">Find out whether the PDF has a text layer</h3>
   <p data-hi="पहले देखें कि PDF में सचमुच टेक्स्ट की परत है या नहीं। अगर TalkBack खानों को टेक्स्ट की तरह पढ़ता है और आप लाइन-दर-लाइन चल सकते हैं, तो फ़ाइल पढ़ी जा सकती है। अगर वह पूरे पेज के लिए image बोलता है, तो यह स्कैन है, और पढ़ने से पहले टेक्स्ट को पहचानना पड़ेगा। Accessible Study Hub ऐप का Document Reader यह काम फ़ोन पर ही करता है, कुछ भी अपलोड किए बिना।">First find out whether the PDF has a real text layer. If TalkBack reads the fields as text and you can move line by line, the file is readable. If it announces &quot;image&quot; for the whole page, it is a scan, and the text has to be recognised before you can read it. The Document Reader in the Accessible Study Hub app does that on the phone itself, with nothing uploaded.</p>
-  <h3 data-hi="स्कैन किए फ़ॉर्म की फ़ोटो लेना">Photographing a scanned form</h3>
+  <h3 id="photographing-a-scanned-form" data-hi="स्कैन किए फ़ॉर्म की फ़ोटो लेना">Photographing a scanned form</h3>
   <p data-hi="स्कैन किए फ़ॉर्म के लिए पेज की सीधी, अच्छी रोशनी में, पूरा पेज फ़्रेम में रखकर फ़ोटो लें। फिर कुछ भरने से पहले पहचाना गया टेक्स्ट पढ़ लें। दो-कॉलम वाले फ़ॉर्म में क्रम अक्सर लेबल, लेबल, लेबल, फिर मान, मान, मान आता है, और यह शुरू में जानना ज़रूरी है, वरना आप गलत खाना भर देंगे।">For a scanned form, photograph the page flat, in good light, with the whole page inside the frame. Then read the recognised text before you fill anything in. On a two-column form the order often comes out as label, label, label, value, value, value, and you need to know that before you start, or you will fill the wrong box.</p>
-  <h3 data-hi="जब फ़ॉर्म वेब पेज हो">When the form is a web page</h3>
+  <h3 id="when-the-form-is-a-web-page" data-hi="जब फ़ॉर्म वेब पेज हो">When the form is a web page</h3>
   <p data-hi="जब फ़ॉर्म वेब पेज हो, तो लेबल तय करते हैं कि वह चलेगा या नहीं। बिना नाम वाला edit box वह खाना है जिसे भरोसे से नहीं भरा जा सकता। दफ़्तर से फ़ॉर्म की ज़रूरतों की सादी सूची माँगें, जवाब पहले नोट्स ऐप में लिखें, फिर एक बार में भरें। अगर CAPTCHA रोके, तो उससे लड़ने के बजाय काउंटर या फ़ोन का रास्ता माँगें: यह जायज़ अनुरोध है और इसी का जवाब मिलता है।">When the form is a web page, the labels decide whether it works at all. A field announced as &quot;edit box&quot; with no name is a field you cannot fill with confidence. Ask the office for a plain list of what the form needs, write the answers in a notes app first, then type them in one pass. If a CAPTCHA blocks you, ask for the counter or phone route rather than fighting it: it is a reasonable request and it is the one that gets an answer.</p>
 </article>
 <article class="article" id="choosing-a-phone-for-screen-reader-work" data-category="Accessibility">
-  <h2 data-hi="स्क्रीन रीडर के काम के लिए फ़ोन चुनना: खरीदने से पहले क्या देखें">Choosing a phone for screen-reader work: what to check before you buy</h2>
+  <h2 id="choosing-a-phone-for-screen-reader-work-" data-hi="स्क्रीन रीडर के काम के लिए फ़ोन चुनना: खरीदने से पहले क्या देखें">Choosing a phone for screen-reader work: what to check before you buy</h2>
   <p class="article-category" data-hi="श्रेणी: सुगम्यता">Category: Accessibility</p>
   <p class="article-meta" data-hi="13 दिसंबर 2026, 5 मिनट का पढ़ना"><time datetime="2026-12-13">13 December 2026</time>, 5 minute read</p>
   <p data-hi="लगभग हर Android फ़ोन TalkBack चला लेगा। जो फ़ोन आपके साथ चल सकता है और जो नहीं, उसमें फ़र्क प्रोसेसर का कम ही होता है। फ़र्क कीबोर्ड, स्पीकर, बैटरी और यह कि बटन छूकर मिल सकते हैं या नहीं, का होता है।">Almost any Android phone will run TalkBack. What separates a phone you can live with from one you cannot is rarely the processor. It is the keyboard, the speaker, the battery, and whether the buttons can be found by touch.</p>
-  <h3 data-hi="पहले कीबोर्ड देखें">Check the keyboard first</h3>
+  <h3 id="check-the-keyboard-first" data-hi="पहले कीबोर्ड देखें">Check the keyboard first</h3>
   <p data-hi="पहले कीबोर्ड देखें। भौतिक कीबोर्ड, छोटा Bluetooth वाला भी, फ़ोन को ऐसा बना देता है जिस पर लंबा फ़ॉर्म टाइप हो सके। अगर आप घंटों जवाब टाइप करेंगे, तो दुकान में भुगतान से पहले जोड़कर देखें, बाद में नहीं।">Check the keyboard first. A physical keyboard, even a small Bluetooth one, turns a phone into something you can type a long form on. If you will be typing answers for hours, pair one in the shop before you pay, not after.</p>
-  <h3 data-hi="फिर स्पीकर">Then the speaker</h3>
+  <h3 id="then-the-speaker" data-hi="फिर स्पीकर">Then the speaker</h3>
   <p data-hi="फिर स्पीकर। स्क्रीन रीडर बैंक की कतार में, बस में, सरकारी दफ़्तर में बोलकर पढ़ा जाता है। फ़ोन को शोर वाली जगह ले जाकर पूरी आवाज़ पर सुनें। जो फ़ोन तेज़ पर धुँधला है, वह उससे बुरा है जो थोड़ा धीमा पर साफ़ है।">Then the speaker. A screen reader is read aloud, in a bank queue, on a bus, in a government office. Take the phone somewhere noisy and listen at full volume. A phone that is loud but muddy is worse than one that is slightly quieter and clear.</p>
-  <h3 data-hi="बैटरी सुनने से ज़्यादा मायने रखती है">Battery matters more than it sounds</h3>
+  <h3 id="battery-matters-more-than-it-sounds" data-hi="बैटरी सुनने से ज़्यादा मायने रखती है">Battery matters more than it sounds</h3>
   <p data-hi="बैटरी सुनने से ज़्यादा मायने रखती है, क्योंकि TalkBack, टेक्स्ट पहचान और फ़ॉर्म की फ़ोटो के लिए टॉर्च, तीनों बिजली लेते हैं। जो फ़ोन ये तीनों चलाते हुए एक कामकाजी दिन निकाल दे, वही असली कम से कम है, और छोटा पावर बैंक भारी फ़ोन से ज़्यादा काम का है।">Battery matters more than it sounds, because TalkBack, text recognition and a torch for photographing forms all draw power. A phone that lasts a working day with those three running is the real minimum, and a small power bank is worth more than a heavier phone.</p>
-  <h3 data-hi="खरीदने से पहले पूछें">Ask before you buy</h3>
+  <h3 id="ask-before-you-buy" data-hi="खरीदने से पहले पूछें">Ask before you buy</h3>
   <p data-hi="आख़िर में दुकान से दो सवाल पूछें जो उसे पसंद न आएँ: क्या यह फ़ोन Bluetooth से ब्रेल डिस्प्ले चला सकता है, और क्या मैं खरीदने से पहले दस मिनट TalkBack चालू करके इसे इस्तेमाल कर सकता हूँ? अगर दूसरे का जवाब ना हो, तो वहाँ से खरीदें जो हाँ कहे।">Last, ask two questions the shop may not like: can this phone drive a braille display over Bluetooth, and will you let me use it with TalkBack on for ten minutes before I buy? If the second answer is no, buy somewhere that says yes.</p>
 </article>
 <article class="article" id="screen-reader-testing-vs-automated-scanners" data-category="Accessibility">
-  <h2 data-hi="स्क्रीन रीडर से जाँच और ऑटोमेटेड स्कैनर: स्कैनर क्या नहीं देख पाते">What screen-reader testing actually catches that automated scanners miss</h2>
+  <h2 id="what-screen-reader-testing-actually-catc" data-hi="स्क्रीन रीडर से जाँच और ऑटोमेटेड स्कैनर: स्कैनर क्या नहीं देख पाते">What screen-reader testing actually catches that automated scanners miss</h2>
   <p class="article-category" data-hi="श्रेणी: सुगम्यता">Category: Accessibility</p>
   <p class="article-meta" data-hi="1 जुलाई 2026, 6 मिनट का पढ़ना"><time datetime="2026-07-01">1 July 2026</time>, 6 minute read</p>
   <p data-hi="ऑटोमेटिक सुगम्यता स्कैनर पहली अच्छी छँटाई हैं — वे कुछ सेकंड में मिसिंग alt टेक्स्ट, कम कंट्रास्ट और बिना लेबल वाले फ़ॉर्म खाने पकड़ लेते हैं। पर वे सिर्फ़ वही जाँच सकते हैं जो मशीन जाँच सके, और कोई पेज हर ऑटोमेटिक नियम पास करके भी स्क्रीन रीडर से बेकार हो सकता है।">Automated accessibility scanners are a good first pass — they catch missing alt text, low colour contrast, and unlabeled form fields in seconds. But they can only check what&#x27;s checkable by machine, and a page can pass every automated rule while still being unusable with a screen reader.</p>
-  <h3 data-hi="स्कैनर क्या नहीं जाँच सकता">What a scanner cannot check</h3>
+  <h3 id="what-a-scanner-cannot-check" data-hi="स्कैनर क्या नहीं जाँच सकता">What a scanner cannot check</h3>
   <p data-hi="कमियाँ वहाँ दिखती हैं जहाँ स्कैनर के पास जज करने का कोई तरीका नहीं: क्या पढ़ने का क्रम वाकई दिखने के क्रम से मिलता है, या स्क्रीन रीडर फ़ुटर से सीधे लेख के बीच कूद जाता है? कोई सबमिट बटन बताता है कि वह क्या सबमिट कर रहा है, या सिर्फ़ बटन कहता है? नई सामग्री आने पर लाइव क्षेत्र की घोषणा होती है, या चुपचाप बदल जाता है और उपयोगकर्ता को कुछ सुनाई नहीं देता?">The gaps show up in things a scanner has no way to judge: does the reading order actually match the visual order, or does a screen reader jump from the footer to the middle of an article? Does a &quot;Submit&quot; button announce what it submits, or just say &quot;button&quot;? Does a live region actually get announced when new content loads, or does it silently update while the user hears nothing?</p>
-  <h3 data-hi="हम जाँच कैसे करते हैं">How we test</h3>
+  <h3 id="how-we-test" data-hi="हम जाँच कैसे करते हैं">How we test</h3>
   <p data-hi="Accessible Study Hub में हम हर कोर्स पेज और टूल को कंप्यूटर पर NVDA और JAWS से, और मोबाइल पर TalkBack या VoiceOver से जाँचते हैं, उसी तरह चलकर जैसे कोई असली शिक्षार्थी चलता है — शीर्षक से, लैंडमार्क से, टैब क्रम से — पहले देखकर क्लिक करके नहीं। यही एक तरीका है जिससे वह मेन्यू पकड़ में आता है जो कीबोर्ड से पहुँचता है पर कभी फ़ोकस नहीं दिखाता, या वह मॉडल जो खुलता है पर फ़ोकस अपने अंदर नहीं ले जाता।">At Accessible Study Hub we test every course page and tool with NVDA and JAWS on desktop and TalkBack or VoiceOver on mobile, navigating the way a real learner would — by heading, by landmark, by tab order — not just clicking through visually first. That&#x27;s the only way we catch a menu that&#x27;s keyboard-reachable but never gets focus styling, or a modal that opens without moving focus into it.</p>
-  <h3 data-hi="स्कैनर चलाना फिर भी ज़रूरी है">Scanners are still worth running</h3>
+  <h3 id="scanners-are-still-worth-running" data-hi="स्कैनर चलाना फिर भी ज़रूरी है">Scanners are still worth running</h3>
   <p data-hi="यह सब ऑटोमेटिक स्कैनिंग की जगह नहीं लेता — वह पहली, तेज़ छँटाई है। पर अगर आपकी सुगम्यता जाँच वहीं रुक जाती है, तो आप सिर्फ़ वे हिस्से देख रहे हैं जो मशीन देख सकती है, वे नहीं जो असली स्क्रीन रीडर उपयोगकर्ता भुगतता है।">None of this replaces automated scanning — it&#x27;s the first, fast filter. But if your accessibility testing stops there, you&#x27;re only checking the parts a machine can see, not the parts a real screen-reader user actually experiences.</p>
 </article>
 <article class="article" id="five-excel-habits-for-everyone" data-category="Microsoft Office">
-  <h2 data-hi="पाँच Excel आदतें जो स्प्रेडशीट को सबके लिए आसान बनाती हैं">Five Excel habits that make spreadsheets easier for everyone to navigate</h2>
+  <h2 id="five-excel-habits-that-make-spreadsheets" data-hi="पाँच Excel आदतें जो स्प्रेडशीट को सबके लिए आसान बनाती हैं">Five Excel habits that make spreadsheets easier for everyone to navigate</h2>
   <p class="article-category" data-hi="श्रेणी: माइक्रोसॉफ्ट ऑफिस">Category: Microsoft Office</p>
   <p class="article-meta" data-hi="1 जुलाई 2026, 4 मिनट का पढ़ना"><time datetime="2026-07-01">1 July 2026</time>, 4 minute read</p>
   <p data-hi="स्प्रेडशीट देखने में बिल्कुल साफ़ लग सकती है और स्क्रीन रीडर से लगभग अपठनीय हो सकती है। शुरू में बनाई कुछ छोटी आदतें हर उस स्क्रीन रीडर उपयोगकर्ता के लिए बड़ा फ़र्क लाती हैं जो बाद में फ़ाइल खोलता है — और बाकी सबके लिए भी शीट आसान कर देती हैं।">A spreadsheet can look perfectly organized and still be nearly unreadable with a screen reader. A few small habits, built early, make a huge difference for every screen-reader user who opens the file later — and they make the sheet easier for everyone else too.</p>
-  <h3 data-hi="पाँच आदतें जो शुरू में बना लेना ठीक है">Five habits worth building early</h3>
+  <h3 id="five-habits-worth-building-early" data-hi="पाँच आदतें जो शुरू में बना लेना ठीक है">Five habits worth building early</h3>
   <ol>
     <li data-hi="अपनी रेंज और टेबल के नाम रखें, सिर्फ़ सेल संदर्भ पर निर्भर न रहें — Q1_Sales बोलकर B2:F14 से कहीं बेहतर पढ़ा जाता है।">Name your ranges and tables instead of relying on cell references alone — &quot;Q1_Sales&quot; reads far better out loud than &quot;B2:F14&quot;.</li>
     <li data-hi="असली हेडर पंक्ति इस्तेमाल करें (Excel की Table सुविधा से हेडर पंक्ति चिह्नित करें), ताकि स्क्रीन रीडर हर सेल के साथ सही कॉलम हेडर बोले, और उपयोगकर्ता को किनारे से कॉलम गिनने पर मजबूर न करे।">Use real header rows (mark the header row using Excel&#x27;s Table feature) so a screen reader announces the correct column header alongside every cell, instead of forcing the user to count columns from the edge.</li>
@@ -494,21 +494,21 @@
     <li data-hi="चार्ट को असली शीर्षक और रुझान का छोटा alt विवरण दें, सिर्फ़ Chart 1 नहीं — स्क्रीन रीडर लाइन का आकार नहीं देख सकता।">Give charts a real title and a short alt-text description of the trend, not just &quot;Chart 1&quot; — a screen reader can&#x27;t see the shape of the line.</li>
     <li data-hi="कोई भी फ़ाइल साझा करने से पहले Excel का अंदरूनी Accessibility Checker (Review टैब) चलाएँ — यह ऊपर की ज़्यादातर बातें अपने आप पकड़ लेता है और एक मिनट से कम लेता है।">Use Excel&#x27;s built-in Accessibility Checker (Review tab) before sharing any file — it catches most of the above automatically and takes under a minute.</li>
   </ol>
-  <h3 data-hi="इसमें कोई अतिरिक्त मेहनत नहीं लगती">It costs nothing extra</h3>
+  <h3 id="it-costs-nothing-extra" data-hi="इसमें कोई अतिरिक्त मेहनत नहीं लगती">It costs nothing extra</h3>
   <p data-hi="इनमें से कोई आदत शीट बनाने को धीमा नहीं करती — बस डेटा के ढाँचे के बारे में सोचना पड़ता है, सिर्फ़ उसके दिखने के बारे में नहीं, और यह आदत आपके बाद फ़ाइल खोलने वाले हर व्यक्ति के काम आती है, चाहे वह देखता हो या नहीं।">None of these habits slow down building the sheet — they just mean thinking about the data&#x27;s structure instead of only its appearance, and that habit pays off for every person who opens it after you, sighted or not.</p>
 </article>
 <article class="article" id="returning-to-work-90-day-plan" data-category="Career Development">
-  <h2 data-hi="करियर ब्रेक के बाद काम पर लौटना: 90 दिन की असली योजना">Returning to work after a career break: a realistic 90-day plan</h2>
+  <h2 id="returning-to-work-after-a-career-break-a" data-hi="करियर ब्रेक के बाद काम पर लौटना: 90 दिन की असली योजना">Returning to work after a career break: a realistic 90-day plan</h2>
   <p class="article-category" data-hi="श्रेणी: करियर विकास">Category: Career Development</p>
   <p class="article-meta" data-hi="1 जून 2026, 7 मिनट का पढ़ना"><time datetime="2026-06-01">1 June 2026</time>, 7 minute read</p>
   <p data-hi="देखभाल, स्वास्थ्य या किसी भी कारण से ब्रेक के बाद काम पर लौटना शुरू से शुरू करने जैसा लग सकता है, खासकर तब जब टूल और अपेक्षाएँ आपके बिना आगे बढ़ चुकी हों। 30-30 दिन में बँटी असली योजना सब कुछ एक साथ पकड़ने की कोशिश से कहीं आसान होती है।">Coming back to work after a break — for caregiving, health, or any other reason — can feel like starting over, especially when tools and expectations have moved on without you. A realistic plan, taken 30 days at a time, makes it far more manageable than trying to catch up on everything at once.</p>
-  <h3 data-hi="दिन 1 से 30: ताज़ा करें, घबराएँ नहीं">Days 1 to 30: refresh, do not panic</h3>
+  <h3 id="days-1-to-30-refresh-do-not-panic" data-hi="दिन 1 से 30: ताज़ा करें, घबराएँ नहीं">Days 1 to 30: refresh, do not panic</h3>
   <p data-hi="दिन 1-30: ताज़ा करें, घबराएँ नहीं। अपने क्षेत्र के मुख्य टूल आराम से दोहराएँ — हमारे कई शिक्षार्थियों के लिए इसका मतलब है Excel, Word या ईमेल में स्क्रीन रीडर के साथ चलने वाले तरीके ताज़ा करना, और उन कीबोर्ड शॉर्टकट से फिर अभ्यस्त होना जो कुछ समय से इस्तेमाल नहीं किए। यही समय है अपना रिज़्यूमे ईमानदारी से अपडेट करने का, ब्रेक को ज़्यादा समझाए बिना।">Days 1-30: refresh, don&#x27;t panic. Revisit the core tools of your field at a comfortable pace — for many of our learners this means brushing up on screen-reader-friendly workflows in Excel, Word, or email, and getting comfortable again with keyboard shortcuts you may not have used in a while. This is also the right time to update your resume honestly, without over-explaining the gap.</p>
-  <h3 data-hi="दिन 31 से 60: फिर से दिखना शुरू करें">Days 31 to 60: rebuild visibility</h3>
+  <h3 id="days-31-to-60-rebuild-visibility" data-hi="दिन 31 से 60: फिर से दिखना शुरू करें">Days 31 to 60: rebuild visibility</h3>
   <p data-hi="दिन 31-60: फिर से दिखना शुरू करें। लोगों तक पहुँचें — पुराने सहकर्मी, पूर्व छात्र समूह, विकलांगता पर काम करने वाले पेशेवर समूह — और एक साथ ढेर सारे आवेदन नहीं, लगातार आवेदन करें। इंटरव्यू को दोतरफ़ा बातचीत मानें: सुगम्यता के इंतज़ाम और दूर से या लचीले काम के विकल्प के बारे में सीधे और शुरू में पूछना जायज़ है, न कि ऑफ़र स्वीकार करने के बाद पता चले।">Days 31-60: rebuild visibility. Start reaching out — former colleagues, alumni networks, disability-focused professional groups — and apply steadily rather than in one big batch. Treat interviews as a two-way conversation: it&#x27;s reasonable to ask about accessibility accommodations and remote or flexible options directly, early, rather than discovering the answer after accepting an offer.</p>
-  <h3 data-hi="दिन 61 से 90: ध्यान और पूरा करना">Days 61 to 90: focus and follow through</h3>
+  <h3 id="days-61-to-90-focus-and-follow-through" data-hi="दिन 61 से 90: ध्यान और पूरा करना">Days 61 to 90: focus and follow through</h3>
   <p data-hi="दिन 61-90: ध्यान और पूरा करना। हर जगह आवेदन करने के बजाय उन भूमिकाओं पर ध्यान दें जो सचमुच फ़िट हैं, और खुद को बातचीत की अनुमति दें — इंतज़ाम के लिए, लचीली शुरुआत की तारीख के लिए, गति फिर बनाते समय थोड़े अलग दायरे के लिए। करियर ब्रेक काम में रुकावट है, काबिलियत में नहीं, और एक अच्छा नियोक्ता इसे वैसे ही देखेगा।">Days 61-90: focus and follow through. Narrow toward roles that are a genuine fit rather than applying everywhere, and give yourself permission to negotiate — for accommodations, for a flexible start date, for a slightly different scope while you rebuild momentum. A career break is a gap in employment, not a gap in ability, and a good employer will treat it that way.</p>
-  <h3 data-hi="कोई तय समय-सीमा नहीं है">There is no fixed timeline</h3>
+  <h3 id="there-is-no-fixed-timeline" data-hi="कोई तय समय-सीमा नहीं है">There is no fixed timeline</h3>
   <p data-hi="ऐसी कोई तय समय-सीमा नहीं है जो सबके लिए चले, और आपके क्षेत्र और हालात के हिसाब से 90 दिन लंबे भी हो सकते हैं — चरणों में बाँटने का मतलब आख़िरी तारीख नहीं, बल्कि एक योजना है जो मुझे पता नहीं कहाँ से शुरू करूँ को हर हफ़्ते एक ठोस अगले कदम में बदल देती है।">There&#x27;s no fixed timeline that works for everyone, and 90 days can stretch longer depending on your field and circumstances — the point of breaking it into phases isn&#x27;t the deadline, it&#x27;s having a plan that turns &quot;I don&#x27;t know where to start&quot; into a concrete next step each week.</p>
 </article>
 
@@ -522,7 +522,7 @@
         <p><span data-hi="हैदराबाद, तेलंगाना, भारत। ईमेल ">Hyderabad, Telangana, India. Email </span><a class="footer-email" href="mailto:accessiblestudyhub@gmail.com">accessiblestudyhub@gmail.com</a></p>
       </div>
       <div>
-        <h2 class="footer-heading" data-hi="नीति और सुगम्यता">Policies and accessibility</h2>
+        <h2 id="policies-and-accessibility" class="footer-heading" data-hi="नीति और सुगम्यता">Policies and accessibility</h2>
         <ul role="list" class="footer-links">
           <li><a href="accessibilitystatement.html" data-hi="एक्सेसिबिलिटी विवरण">Accessibility Statement</a></li>
           <li><a href="privacypolicy.html" data-hi="गोपनीयता नीति">Privacy Policy</a></li>
@@ -531,7 +531,7 @@
         <p data-hi="यह साइट WCAG 2.2 स्तर AA को पूरा करने का लक्ष्य रखती है।">This site aims to meet WCAG 2.2 Level AA.</p>
       </div>
       <div>
-        <h2 class="footer-heading" data-hi="हमें यहाँ खोजिए">Find us</h2>
+        <h2 id="find-us" class="footer-heading" data-hi="हमें यहाँ खोजिए">Find us</h2>
         <ul role="list" class="footer-links">
           <li><a href="https://youtube.com/@accessiblestudyhub" rel="noopener" data-hi="Accessible Study Hub YouTube पर">Accessible Study Hub on YouTube</a></li>
           <li><a href="https://www.linkedin.com/in/vishal-jain-analyst" rel="noopener" data-hi="Vishal Jain LinkedIn पर">Vishal Jain on LinkedIn</a></li>

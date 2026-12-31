@@ -90,29 +90,29 @@
         <p><span data-hi="आप साइन इन हैं: ">You are signed in as </span><strong id="account-email"></strong><span data-hi="।">.</span></p>
         <p data-hi="इस वेबसाइट के फ़ॉर्म आपका खाता साथ ले जाते हैं, इसलिए आपको एक ही जानकारी दो बार नहीं देनी पड़ती।">Forms on this website will carry your account with them, so you do not have to give the same details twice.</p>
 
-        <h3 data-hi="आपकी प्रोफ़ाइल">Your profile</h3>
+        <h3 id="your-profile" data-hi="आपकी प्रोफ़ाइल">Your profile</h3>
         <dl id="account-profile" class="account-facts"></dl>
         <p id="account-profile-empty" role="status" hidden data-hi="इस खाते के साथ अभी कोई प्रोफ़ाइल जानकारी नहीं मिली।">We could not find any profile details saved against this account yet.</p>
 
-        <h3 data-hi="आपके कोर्स">Your courses</h3>
+        <h3 id="your-courses" data-hi="आपके कोर्स">Your courses</h3>
         <p id="account-courses" role="status" data-hi="आपके खाते के कोर्स देखे जा रहे हैं।">Checking the courses on your account.</p>
 
-        <h3 data-hi="आपके रजिस्ट्रेशन">Your registrations</h3>
+        <h3 id="your-registrations" data-hi="आपके रजिस्ट्रेशन">Your registrations</h3>
         <p id="account-registrations" role="status" data-hi="आपके खाते के रजिस्ट्रेशन देखे जा रहे हैं।">Checking the registrations on your account.</p>
 
-        <h3 data-hi="आपके सबमिशन">Your submissions</h3>
+        <h3 id="your-submissions" data-hi="आपके सबमिशन">Your submissions</h3>
         <p id="account-submissions" role="status" data-hi="आपके खाते के सबमिशन देखे जा रहे हैं।">Checking the submissions on your account.</p>
 
         <p><button type="button" id="account-signout" class="secondary" data-hi="साइन आउट करें">Sign out</button></p>
       </div>
 
       <div id="account-signed-out">
-        <h3 data-hi="Google से साइन इन करें">Sign in with Google</h3>
+        <h3 id="sign-in-with-google" data-hi="Google से साइन इन करें">Sign in with Google</h3>
         <p data-hi="अगर आप Accessible Study Hub ऐप में Google इस्तेमाल करते हैं, तो यहाँ उसी Google खाते से साइन इन करें। यह वही खाता है, नया नहीं।">If you already use Google with the Accessible Study Hub app, sign in here with that same Google account. It is the same account, not a new one.</p>
         <p><button type="button" id="google-signin" class="secondary" aria-describedby="google-note" data-hi="Google से साइन इन करें">Sign in with Google</button></p>
         <p id="google-note" role="status"></p>
 
-        <h3 data-hi="अपने ईमेल पते से साइन इन करें">Sign in with your email address</h3>
+        <h3 id="sign-in-with-your-email-address" data-hi="अपने ईमेल पते से साइन इन करें">Sign in with your email address</h3>
         <p data-hi="ऐप में जो खाता आपके पास पहले से है वही इस्तेमाल करें: वही ईमेल पता और पासवर्ड यहाँ भी चलता है।">Use the account you already have in the Android app: the same email address and password work here.</p>
         <form id="signin-form" class="account-form" novalidate>
           <p class="error-summary" id="signin-error" role="alert" tabindex="-1" hidden></p>
@@ -151,13 +151,13 @@
         </form>
         </details>
 
-        <h3 data-hi="पहली बार यहाँ आए हैं?">Is this your first time here?</h3>
+        <h3 id="is-this-your-first-time-here" data-hi="पहली बार यहाँ आए हैं?">Is this your first time here?</h3>
         <p data-hi="इस साइट का पूरा इस्तेमाल करने के लिए पहले खाता बनाना होता है। एक ही खाता वेबसाइट और Android ऐप में चलता है।">To use this site in full you first need to create an account. One account works on this website and in the Android app.</p>
         <p><button type="button" id="account-switch-create" data-hi="नया खाता बनाएँ">Create new account</button></p>
       </div>
       </div>
       <div id="account-create-section" hidden>
-        <h3 data-hi="नया खाता बनाएँ">Create new account</h3>
+        <h3 id="create-new-account" data-hi="नया खाता बनाएँ">Create new account</h3>
         <p data-hi="पहले से खाता है?">Already have an account?</p>
         <p><button type="button" class="secondary" id="account-switch-signin" data-hi="साइन इन करें">Sign in</button></p>
         <p data-hi="नए हैं? एक खाता बनाएँ और उसे वेबसाइट और ऐप दोनों में इस्तेमाल करें।">New here? Create one account and use it on the website and in the app.</p>
@@ -252,16 +252,16 @@
             </div>
 <p data-hi="ऐप Android 7.0 और उसके बाद के संस्करणों पर चलता है। इसे TalkBack के साथ जाँचा गया है, और यह अपने आप कुछ नहीं बोलता: बोलने का काम TalkBack करता है, और हर नियंत्रण का नाम है।">The app runs on Android 7.0 and later. It is checked with TalkBack, and it never speaks on its own: TalkBack does the speaking, and every control has a name.</p>
 
-      <h2 data-hi="Google Play संस्करण आ रहा है">The Google Play version is coming</h2>
+      <h2 id="the-google-play-version-is-coming" data-hi="Google Play संस्करण आ रहा है">The Google Play version is coming</h2>
       <p data-hi="ऐप अभी Google Play पर नहीं है। यह अंतिम परीक्षण में है, और Play Store संस्करण आ रहा है। प्रकाशित होने पर यह पेज उसका लिंक देगा। तब तक आप नीचे बताए तरीके से मौजूदा संस्करण सीधे इंस्टॉल कर सकते हैं।">The app is not on Google Play yet. It is in final testing, and the Play Store version is coming. When it is published, this page will link to it. Until then, you can install the current version directly, as described below.</p>
 
-      <h2 data-hi="मौजूदा संस्करण सीधे इंस्टॉल करें">Install the current version directly</h2>
+      <h2 id="install-the-current-version-directly" data-hi="मौजूदा संस्करण सीधे इंस्टॉल करें">Install the current version directly</h2>
       <p id="app-release" role="status"><span id="app-release-version" data-hi="संस्करण 1.10.102, 31 दिसंबर 2026 को प्रकाशित।">Version 1.10.102, published on 31 December 2026.</span><span id="app-release-size" data-hi=" फ़ाइल लगभग 96 मेगाबाइट की है।"> The file is about 96 megabytes.</span></p>
       <p class="hint" id="app-release-note" data-hi="यह जानकारी पेज खुलने पर GitHub से पढ़ी जाती है। अगर वह न पढ़ी जा सके, तो ऊपर लिखा संस्करण वही है जो आख़िरी बार जाँचा गया था, और नीचे का लिंक काम करता है।" hidden>This line is read from GitHub when the page opens. If it cannot be read, the version above is the one last checked, and the link below still works.</p>
       <p><a id="app-download" href="https://github.com/sanga-akh/accessible-study-hub-releases/releases/download/v1.10.102/AccessibleStudyHub-1.10.102.apk" data-hi="AccessibleStudyHub-1.10.102.apk डाउनलोड करें (यह लिंक GitHub पर है और इसी विंडो में खुलेगा)">Download AccessibleStudyHub-1.10.102.apk (this link is on GitHub, and it stays in this window)</a></p>
       <p data-hi="डाउनलोड GitHub से आता है, जहाँ ऐप के रिलीज़ रखे जाते हैं। यह सीधे ऐप फ़ाइल का डाउनलोड है, कोई स्टोर पेज नहीं।">The download comes from GitHub, where the app's releases are kept. It is a direct download of the app file, not a store page.</p>
 
-      <h3 data-hi="इंस्टॉल कैसे करें">How to install it</h3>
+      <h3 id="how-to-install-it" data-hi="इंस्टॉल कैसे करें">How to install it</h3>
       <ol>
         <li data-hi="ऊपर दिया लिंक अपने Android फ़ोन पर खोलें और फ़ाइल डाउनलोड करें।">Open the link above on your Android phone and download the file.</li>
         <li data-hi="डाउनलोड की गई फ़ाइल को नोटिफ़िकेशन से या Downloads फ़ोल्डर से खोलें।">Open the downloaded file from your notifications or from your Downloads folder.</li>
@@ -270,10 +270,10 @@
       </ol>
       <p data-hi="आगे के संस्करण भी इसी तरह इंस्टॉल होते हैं। ऐप खुद भी अपडेट जाँचता है और नया संस्करण तैयार होने पर बताता है।">Later versions can be installed the same way. The app also checks for updates itself and tells you when a new version is ready.</p>
 
-      <h2 data-hi="दोनों जगह एक ही खाता">The same account in both places</h2>
+      <h2 id="the-same-account-in-both-places" data-hi="दोनों जगह एक ही खाता">The same account in both places</h2>
       <p><span data-hi="इस वेबसाइट पर और ऐप में एक ही ईमेल पता और पासवर्ड इस्तेमाल करें। एक ही खाता दोनों जगह चलता है: एक जगह खाता बनाइए और दूसरी जगह उसी से साइन इन कीजिए। आप ">Use the same email address and password on this website and in the app. One account works in both: sign up in one place and sign in with it in the other. You can sign in on the </span><a href="registrations.html" data-hi="रजिस्ट्रेशन पेज">Registrations page</a><span data-hi=" पर साइन इन कर सकते हैं।">.</span></p>
 
-      <h2 data-hi="अगर इंस्टॉल न हो">If the install does not work</h2>
+      <h2 id="if-the-install-does-not-work" data-hi="अगर इंस्टॉल न हो">If the install does not work</h2>
       <p><span data-hi="अपने फ़ोन का मॉडल और Android संस्करण बताकर यहाँ लिखें: ">Write to </span><a href="mailto:accessiblestudyhub@gmail.com">accessiblestudyhub@gmail.com</a><span data-hi="। अगर आप स्क्रीन रीडर इस्तेमाल करते हैं तो बताइए कौन सा, और हम उसी तरह जवाब देंगे।"> and tell us your phone model and the Android version. If you use a screen reader, tell us which one, and we will answer in the same way.</span></p>
   </div>
 </main>
@@ -285,7 +285,7 @@
         <p><span data-hi="हैदराबाद, तेलंगाना, भारत। ईमेल ">Hyderabad, Telangana, India. Email </span><a class="footer-email" href="mailto:accessiblestudyhub@gmail.com">accessiblestudyhub@gmail.com</a></p>
       </div>
       <div>
-        <h2 class="footer-heading" data-hi="नीति और सुगम्यता">Policies and accessibility</h2>
+        <h2 id="policies-and-accessibility" class="footer-heading" data-hi="नीति और सुगम्यता">Policies and accessibility</h2>
         <ul role="list" class="footer-links">
           <li><a href="accessibilitystatement.html" data-hi="एक्सेसिबिलिटी विवरण">Accessibility Statement</a></li>
           <li><a href="privacypolicy.html" data-hi="गोपनीयता नीति">Privacy Policy</a></li>
@@ -294,7 +294,7 @@
         <p data-hi="यह साइट WCAG 2.2 स्तर AA को पूरा करने का लक्ष्य रखती है।">This site aims to meet WCAG 2.2 Level AA.</p>
       </div>
       <div>
-        <h2 class="footer-heading" data-hi="हमें यहाँ खोजिए">Find us</h2>
+        <h2 id="find-us" class="footer-heading" data-hi="हमें यहाँ खोजिए">Find us</h2>
         <ul role="list" class="footer-links">
           <li><a href="https://youtube.com/@accessiblestudyhub" rel="noopener" data-hi="Accessible Study Hub YouTube पर">Accessible Study Hub on YouTube</a></li>
           <li><a href="https://www.linkedin.com/in/vishal-jain-analyst" rel="noopener" data-hi="Vishal Jain LinkedIn पर">Vishal Jain on LinkedIn</a></li>

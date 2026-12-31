@@ -83,29 +83,29 @@
         <p><span data-hi="आप साइन इन हैं: ">You are signed in as </span><strong id="account-email"></strong><span data-hi="।">.</span></p>
         <p data-hi="इस वेबसाइट के फ़ॉर्म आपका खाता साथ ले जाते हैं, इसलिए आपको एक ही जानकारी दो बार नहीं देनी पड़ती।">Forms on this website will carry your account with them, so you do not have to give the same details twice.</p>
 
-        <h3 data-hi="आपकी प्रोफ़ाइल">Your profile</h3>
+        <h3 id="your-profile" data-hi="आपकी प्रोफ़ाइल">Your profile</h3>
         <dl id="account-profile" class="account-facts"></dl>
         <p id="account-profile-empty" role="status" hidden data-hi="इस खाते के साथ अभी कोई प्रोफ़ाइल जानकारी नहीं मिली।">We could not find any profile details saved against this account yet.</p>
 
-        <h3 data-hi="आपके कोर्स">Your courses</h3>
+        <h3 id="your-courses" data-hi="आपके कोर्स">Your courses</h3>
         <p id="account-courses" role="status" data-hi="आपके खाते के कोर्स देखे जा रहे हैं।">Checking the courses on your account.</p>
 
-        <h3 data-hi="आपके रजिस्ट्रेशन">Your registrations</h3>
+        <h3 id="your-registrations" data-hi="आपके रजिस्ट्रेशन">Your registrations</h3>
         <p id="account-registrations" role="status" data-hi="आपके खाते के रजिस्ट्रेशन देखे जा रहे हैं।">Checking the registrations on your account.</p>
 
-        <h3 data-hi="आपके सबमिशन">Your submissions</h3>
+        <h3 id="your-submissions" data-hi="आपके सबमिशन">Your submissions</h3>
         <p id="account-submissions" role="status" data-hi="आपके खाते के सबमिशन देखे जा रहे हैं।">Checking the submissions on your account.</p>
 
         <p><button type="button" id="account-signout" class="secondary" data-hi="साइन आउट करें">Sign out</button></p>
       </div>
 
       <div id="account-signed-out">
-        <h3 data-hi="Google से साइन इन करें">Sign in with Google</h3>
+        <h3 id="sign-in-with-google" data-hi="Google से साइन इन करें">Sign in with Google</h3>
         <p data-hi="अगर आप Accessible Study Hub ऐप में Google इस्तेमाल करते हैं, तो यहाँ उसी Google खाते से साइन इन करें। यह वही खाता है, नया नहीं।">If you already use Google with the Accessible Study Hub app, sign in here with that same Google account. It is the same account, not a new one.</p>
         <p><button type="button" id="google-signin" class="secondary" aria-describedby="google-note" data-hi="Google से साइन इन करें">Sign in with Google</button></p>
         <p id="google-note" role="status"></p>
 
-        <h3 data-hi="अपने ईमेल पते से साइन इन करें">Sign in with your email address</h3>
+        <h3 id="sign-in-with-your-email-address" data-hi="अपने ईमेल पते से साइन इन करें">Sign in with your email address</h3>
         <p data-hi="ऐप में जो खाता आपके पास पहले से है वही इस्तेमाल करें: वही ईमेल पता और पासवर्ड यहाँ भी चलता है।">Use the account you already have in the Android app: the same email address and password work here.</p>
         <form id="signin-form" class="account-form" novalidate>
           <p class="error-summary" id="signin-error" role="alert" tabindex="-1" hidden></p>
@@ -144,13 +144,13 @@
         </form>
         </details>
 
-        <h3 data-hi="पहली बार यहाँ आए हैं?">Is this your first time here?</h3>
+        <h3 id="is-this-your-first-time-here" data-hi="पहली बार यहाँ आए हैं?">Is this your first time here?</h3>
         <p data-hi="इस साइट का पूरा इस्तेमाल करने के लिए पहले खाता बनाना होता है। एक ही खाता वेबसाइट और Android ऐप में चलता है।">To use this site in full you first need to create an account. One account works on this website and in the Android app.</p>
         <p><button type="button" id="account-switch-create" data-hi="नया खाता बनाएँ">Create new account</button></p>
       </div>
       </div>
       <div id="account-create-section" hidden>
-        <h3 data-hi="नया खाता बनाएँ">Create new account</h3>
+        <h3 id="create-new-account" data-hi="नया खाता बनाएँ">Create new account</h3>
         <p data-hi="पहले से खाता है?">Already have an account?</p>
         <p><button type="button" class="secondary" id="account-switch-signin" data-hi="साइन इन करें">Sign in</button></p>
         <p data-hi="नए हैं? एक खाता बनाएँ और उसे वेबसाइट और ऐप दोनों में इस्तेमाल करें।">New here? Create one account and use it on the website and in the app.</p>
@@ -275,7 +275,7 @@
           <button type="button" role="tab" id="tab-assignments" aria-controls="panel-assignments" aria-selected="false" tabindex="-1">Assignments</button>
         </div>
         <div class="tabpanel" role="tabpanel" id="panel-overview" aria-labelledby="tab-overview" tabindex="0">
-          <h2>Overview</h2>
+          <h2 id="overview">Overview</h2>
           <h3 id="about-this-course">About this course</h3>
           <p>This course rebuilds a resume and a LinkedIn profile from the reader’s side of the desk. It covers what a recruiter does in the first six seconds, the structure and order that works, how to write achievements with evidence instead of duties, how to tailor to one advertisement, how to format a document that both a screen reader and an applicant tracking system can read, and how the LinkedIn profile and the resume work together. It assumes you have some work, study or volunteer experience to describe. It is the first half of the Career Pack; Interview Preparation and Business Communication is the second.</p>
           <h3 id="course-at-a-glance">Course at a glance</h3>
@@ -353,7 +353,7 @@
           <p class="back-to-contents"><a href="#on-this-page">Back to contents</a></p>
         </div>
         <div class="tabpanel" role="tabpanel" id="panel-content" aria-labelledby="tab-content" tabindex="0">
-          <h2>Content</h2>
+          <h2 id="content">Content</h2>
           <h3 id="course-outline">Course outline</h3>
           <p>The course runs for 4 weeks, two modules a week, and 20 one-hour classes. Classes run Monday to Friday, and Saturday and Sunday are for the week’s assignment. Module 1 is the introduction and starts from zero; the last module is integration, where no new technique is taught and the hardest task is done end to end.</p>
             <h4>Week 1</h4>
@@ -479,7 +479,7 @@
           <p class="back-to-contents"><a href="#on-this-page">Back to contents</a></p>
         </div>
         <div class="tabpanel" role="tabpanel" id="panel-projects" aria-labelledby="tab-projects" tabindex="0">
-          <h2>Projects</h2>
+          <h2 id="projects">Projects</h2>
           <h3 id="the-six-projects">The six projects</h3>
           <p>The six projects are a ladder. Each one removes a support and adds a demand, and the six together become the portfolio an employer sees.</p>
             <h4>P1: The achievements</h4>
@@ -527,7 +527,7 @@
           <p class="back-to-contents"><a href="#on-this-page">Back to contents</a></p>
         </div>
         <div class="tabpanel" role="tabpanel" id="panel-assignments" aria-labelledby="tab-assignments" tabindex="0">
-          <h2>Assignments</h2>
+          <h2 id="assignments">Assignments</h2>
           <h3 id="assessment-and-certificate">Assessment and certificate</h3>
           <p>Weights:</p>
 <ul class="syllabus-list">
@@ -563,7 +563,7 @@
         <p><span data-hi="हैदराबाद, तेलंगाना, भारत। ईमेल ">Hyderabad, Telangana, India. Email </span><a class="footer-email" href="mailto:accessiblestudyhub@gmail.com">accessiblestudyhub@gmail.com</a></p>
       </div>
       <div>
-        <h2 class="footer-heading" data-hi="नीति और सुगम्यता">Policies and accessibility</h2>
+        <h2 id="policies-and-accessibility" class="footer-heading" data-hi="नीति और सुगम्यता">Policies and accessibility</h2>
         <ul role="list" class="footer-links">
           <li><a href="accessibilitystatement.html" data-hi="एक्सेसिबिलिटी विवरण">Accessibility Statement</a></li>
           <li><a href="privacypolicy.html" data-hi="गोपनीयता नीति">Privacy Policy</a></li>
@@ -572,7 +572,7 @@
         <p data-hi="यह साइट WCAG 2.2 स्तर AA को पूरा करने का लक्ष्य रखती है।">This site aims to meet WCAG 2.2 Level AA.</p>
       </div>
       <div>
-        <h2 class="footer-heading" data-hi="हमें यहाँ खोजिए">Find us</h2>
+        <h2 id="find-us" class="footer-heading" data-hi="हमें यहाँ खोजिए">Find us</h2>
         <ul role="list" class="footer-links">
           <li><a href="https://youtube.com/@accessiblestudyhub" rel="noopener" data-hi="Accessible Study Hub YouTube पर">Accessible Study Hub on YouTube</a></li>
           <li><a href="https://www.linkedin.com/in/vishal-jain-analyst" rel="noopener" data-hi="Vishal Jain LinkedIn पर">Vishal Jain on LinkedIn</a></li>
