@@ -623,6 +623,8 @@ if (createForm) {
     if (name === '') { showError(createError, pair('Enter your name.', 'अपना नाम लिखें।')); return; }
     if (email === '') { showError(createError, pair('Enter your email address.', 'अपना ईमेल पता लिखें।')); return; }
     if (password.length < 6) { showError(createError, pair('Choose a password of at least 6 characters.', 'कम से कम 6 अक्षरों का पासवर्ड चुनें।')); return; }
+    var age = document.getElementById('create-age');
+    if (age && !age.checked) { showError(createError, pair('Confirm that you are 18 or older, then create the account.', 'पुष्टि करें कि आप 18 वर्ष या उससे अधिक हैं, फिर खाता बनाएँ।')); return; }
 
     if (createForm.getAttribute('aria-busy') === 'true') { return; }
     createForm.setAttribute('aria-busy', 'true');
