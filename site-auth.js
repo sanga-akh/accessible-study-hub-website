@@ -14,7 +14,8 @@ import {
   signOut,
   updateProfile,
   GoogleAuthProvider,
-  signInWithPopup
+  signInWithPopup,
+  signInWithCustomToken
 } from 'https://www.gstatic.com/firebasejs/11.6.0/firebase-auth.js';
 import { describeCourses, describeRegistrations, describeSubmissions } from './account-format.js';
 import { courseTitles } from './course-titles.js';
@@ -728,4 +729,152 @@ if (googleButton) {
       showError(signInError, explainGoogle(error.code));
     });
   });
+}
+
+/* ---- Sign in with an emailed code ---- */
+
+/* The code is made and checked by the Worker in the OTP design note: a six
+ digit code lives for ten minutes, five tries, and a correct code comes back
+ as a Firebase custom token. signInWithCustomToken puts the person into the
+ same Firebase account as Google and password sign-in, so nothing downstream
+ in this file needs to know which way they came in. */
+var OTP_ENDPOINT = 'https://ashub-otp.accessible-study-hub.workers.dev';
+
+var codeForm = document.getElementById('code-form');
+var codeVerifyForm = document.getElementById('code-verify-form');
+var codeError = document.getElementById('code-error');
+var codeNote = document.getElementById('code-note');
+var codeAgain = document.getElementById('code-again');
+var codeSentTo = '';
+
+function otpExplain(reason) {
+ switch (reason) {
+ case 'bad_email':
+ return pair('That email address does not look complete. Check it and try again.', 'यह ईमेल पता पूरा नहीं लगता। उसे जाँचें और दोबारा कोशिश करें।');
+ case 'slow_down':
+ return pair('A code was sent a moment ago. Wait a minute, then ask again.', 'अभी एक कोड भेजा गया है। एक मिनट रुककर फिर माँगें।');
+ case 'too_many_codes':
+ return pair('Too many codes have been asked for with this address. Try again in an hour, or sign in with your password.', 'इस पते के लिए बहुत सारे कोड माँगे गए हैं। एक घंटे बाद कोशिश करें, या पासवर्ड से साइन इन करें।');
+ case 'mail_failed':
+ return pair('The code could not be emailed just now. Try again in a minute, or sign in with your password.', 'अभी कोड ईमेल नहीं हो सका। एक मिनट बाद दोबारा कोशिश करें, या पासवर्ड से साइन इन करें।');
+ case 'code_expired':
+ return pair('That code has expired. Ask for a new one.', 'इस कोड की अवधि पूरी हो गई। नया कोड माँगें।');
+ case 'code_wrong':
+ return pair('That code is not right. Check the six digits in the email and try again.', 'यह कोड सही नहीं है। ईमेल में दिए छह अंक जाँचें और दोबारा कोशिश करें।');
+ case 'too_many_tries':
+ return pair('That code was tried too many times. Ask for a new one.', 'इस कोड पर बहुत बार कोशिश हो चुकी है। नया कोड माँगें।');
+ case 'offline':
+ return pair('The code could not be reached. Check your internet connection and try again.', 'कोड की जाँच नहीं हो सकी। अपना इंटरनेट कनेक्शन जाँचें और दोबारा कोशिश करें।');
+ default:
+ return pair('The code could not be checked just now. Try again in a minute, or sign in with your password.', 'अभी कोड जाँचा नहीं जा सका। एक मिनट बाद दोबारा कोशिश करें, या पासवर्ड से साइन इन करें।');
+ }
+}
+
+function otpPost(path, payload) {
+ return fetch(OTP_ENDPOINT + path, {
+ method: 'POST',
+ headers: { 'content-type': 'application/json' },
+ body: JSON.stringify(payload)
+ }).then(function (response) {
+ return response.json().catch(function () { return { ok: false, error: 'server_error' }; });
+ });
+}
+
+function showCodeStep(step, email) {
+ if (codeForm) { codeForm.hidden = step !== 'email'; }
+ if (codeVerifyForm) { codeVerifyForm.hidden = step !== 'code'; }
+ if (step === 'code') {
+ var field = document.getElementById('code-value');
+ if (field) {
+ field.value = '';
+ field.focus();
+ }
+ }
+}
+
+if (codeForm) {
+ codeForm.addEventListener('submit', function (event) {
+ event.preventDefault();
+ clearError(codeError);
+ say(codeNote, '');
+
+ var email = document.getElementById('code-email').value.trim();
+ if (email === '') {
+ showError(codeError, pair('Enter your email address.', 'अपना ईमेल पता लिखें।'));
+ return;
+ }
+ if (codeForm.getAttribute('aria-busy') === 'true') { return; }
+ codeForm.setAttribute('aria-busy', 'true');
+ say(codeNote, say2('Asking for a code.', 'कोड माँगा जा रहा है।'));
+
+ otpPost('/otp/request', { email: email }).then(function (result) {
+ codeForm.removeAttribute('aria-busy');
+ if (result && result.ok) {
+ codeSentTo = email;
+ showCodeStep('code', email);
+ say(codeNote, say2('A code has been sent to ' + email + '. It works for ten minutes. Type the six digits below.', email + ' पर कोड भेज दिया गया है। यह दस मिनट तक चलेगा। नीचे छह अंक लिखें।'));
+ return;
+ }
+ say(codeNote, '');
+ showError(codeError, otpExplain(result && result.error));
+ }).catch(function () {
+ codeForm.removeAttribute('aria-busy');
+ say(codeNote, '');
+ showError(codeError, otpExplain('offline'));
+ });
+ });
+}
+
+if (codeVerifyForm) {
+ codeVerifyForm.addEventListener('submit', function (event) {
+ event.preventDefault();
+ clearError(codeError);
+ say(codeNote, '');
+
+ var email = codeSentTo || document.getElementById('code-email').value.trim();
+ var field = document.getElementById('code-value');
+ var code = field ? field.value.replace(/[^0-9]/g, '') : '';
+
+ if (code.length !== 6) {
+ showError(codeError, pair('Type the six digits from the email, with no spaces.', 'ईमेल में दिए छह अंक बिना स्पेस के लिखें।'));
+ return;
+ }
+ if (codeVerifyForm.getAttribute('aria-busy') === 'true') { return; }
+ codeVerifyForm.setAttribute('aria-busy', 'true');
+ say(codeNote, say2('Checking the code.', 'कोड जाँचा जा रहा है।'));
+
+ otpPost('/otp/verify', { email: email, code: code }).then(function (result) {
+ if (!result || !result.ok) {
+ codeVerifyForm.removeAttribute('aria-busy');
+ say(codeNote, '');
+ showError(codeError, otpExplain(result && result.error));
+ return null;
+ }
+ return signInWithCustomToken(auth, result.token).then(function () {
+ codeVerifyForm.removeAttribute('aria-busy');
+ codeVerifyForm.reset();
+ showCodeStep('email', '');
+ sayBoth(statusLine, 'You are signed in.', 'आप साइन इन हैं।');
+ say(codeNote, say2('You are signed in. The forms below will use your details.', 'आप साइन इन हैं। नीचे के फ़ॉर्म आपकी जानकारी इस्तेमाल करेंगे।'));
+ }).catch(function (error) {
+ codeVerifyForm.removeAttribute('aria-busy');
+ say(codeNote, '');
+ showError(codeError, pair('The code was right but signing in did not finish. Try again in a minute.', 'कोड सही था, पर साइन इन पूरा नहीं हो सका। एक मिनट बाद दोबारा कोशिश करें।'));
+ });
+ }).catch(function () {
+ codeVerifyForm.removeAttribute('aria-busy');
+ say(codeNote, '');
+ showError(codeError, otpExplain('offline'));
+ });
+ });
+}
+
+if (codeAgain) {
+ codeAgain.addEventListener('click', function () {
+ clearError(codeError);
+ say(codeNote, '');
+ showCodeStep('email', '');
+ var emailField = document.getElementById('code-email');
+ if (emailField) { emailField.focus(); }
+ });
 }
