@@ -212,24 +212,15 @@ function prefill(account) {
 var ACCOUNT_KEY = 'ash-account-email';
 
 function updateBar(account) {
-  var barStatus = document.getElementById('account-bar-status');
   var barSignIn = document.getElementById('account-bar-signin');
-  var barCreate = document.getElementById('account-bar-create'); /* gone from the markup: one account button now */
-  if (!barStatus) { return; }
+  if (!barSignIn) { return; }
+  /* One control, and it says what it does: "Sign in" before, "Your account"
+     after. The panel it opens holds the profile, the courses, the
+     registrations, the submissions and the Sign out button. */
   if (account) {
-    sayBoth(barStatus, 'Signed in as ' + account.email + '.', account.email + ' से साइन इन हैं।');
-    if (barSignIn) {
-      sayBoth(barSignIn, 'Sign out', 'साइन आउट करें');
-      barSignIn.setAttribute('href', '#signout');
-    }
-    if (barCreate) { barCreate.parentNode.hidden = true; }
+    sayBoth(barSignIn, 'Your account', 'आपका खाता');
   } else {
-    sayBoth(barStatus, 'Not signed in.', 'साइन इन नहीं हैं।');
-    if (barSignIn) {
-      sayBoth(barSignIn, 'Sign in', 'साइन इन करें');
-      barSignIn.setAttribute('href', '#account');
-    }
-    if (barCreate) { barCreate.parentNode.hidden = false; }
+    sayBoth(barSignIn, 'Sign in', 'साइन इन करें');
   }
 }
 
@@ -567,17 +558,10 @@ function signOutFailed() {
 
 if (barSignIn) {
   barSignIn.addEventListener('click', function () {
-    if (window.ASH_ACCOUNT) {
-      signOut(auth).then(function () {
-        sayBoth(statusLine, 'You are signed out.', 'आप साइन आउट हो गए हैं।');
-        closePanel();
-      }).catch(function () {
-        signOutFailed();
-        closePanel();
-      });
-      return;
-    }
-    openPanel('signin-email');
+    /* Always opens the one account area. When signed in, that area shows the
+       account and its own Sign out button, so nothing is signed out by a
+       stray click in the header. */
+    openPanel(window.ASH_ACCOUNT ? null : 'signin-email');
   });
 }
 

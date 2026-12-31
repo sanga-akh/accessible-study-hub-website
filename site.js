@@ -82,11 +82,11 @@
     }, 2000);
   }
 
-  /* ---------- Menu: one button on a phone, the full menu from a tablet up ---------- */
+  /* ---------- Menu: one button below 60em, the full menu above it ---------- */
 
   var menuButton = document.getElementById('menu-toggle');
   var menuPanel = document.getElementById('main-menu');
-  var phoneQuery = window.matchMedia('(max-width: 34em)');
+  var phoneQuery = window.matchMedia('(max-width: 60em)');
 
   function setMenuOpen(open) {
     if (!menuButton || !menuPanel) { return; }
@@ -114,6 +114,115 @@
     } else if (phoneQuery.addListener) {
       phoneQuery.addListener(onQueryChange);
     }
+  }
+
+  /* ---------- Search: one field in the menu, one results page ----------
+     The index is a small JSON file of page titles, descriptions and section
+     headings. Nothing is fetched until someone actually searches on the
+     results page, so no other page pays for it. */
+
+  var searchForm = document.querySelector('.site-search');
+  var searchInput = document.getElementById('site-search');
+  var searchResults = document.getElementById('search-results');
+  var searchStatus = document.getElementById('search-status');
+  var searchFallback = document.getElementById('search-fallback');
+  var searchIndex = null;
+  var searchLimit = 50;
+
+  function searchWords(text) {
+    return (text || '').toLowerCase().split(/\s+/).filter(function (w) { return w.length > 0; });
+  }
+
+  function searchRender(query) {
+    var words = searchWords(query);
+    if (!searchResults || !searchStatus) { return; }
+    searchResults.textContent = '';
+    if (words.length === 0) {
+      searchStatus.textContent = say('Type a word to search.', 'खोजने के लिए कोई शब्द लिखें।');
+      if (searchFallback) { searchFallback.hidden = false; }
+      return;
+    }
+    if (!searchIndex) { return; }
+    var pages = searchIndex.pages || [];
+    var found = [];
+    pages.forEach(function (page, index) {
+      var hay = searchWords(page[1] + ' ' + page[2]);
+      var pageHit = words.every(function (w) { return (page[1] + ' ' + page[2]).toLowerCase().indexOf(w) >= 0; });
+      if (pageHit) {
+        found.push({ score: 2, page: page, heading: '', anchor: '' });
+      }
+      (searchIndex.sections || []).forEach(function (section) {
+        if (section[0] !== index) { return; }
+        var headingText = section[1].toLowerCase();
+        var all = words.every(function (w) { return headingText.indexOf(w) >= 0; });
+        if (!all) { return; }
+        var exact = headingText === query.toLowerCase().trim();
+        found.push({ score: exact ? 4 : 3, page: page, heading: section[1], anchor: section[2] });
+      });
+    });
+    found.sort(function (a, b) { return b.score - a.score; });
+    var shown = found.slice(0, searchLimit);
+    shown.forEach(function (item) {
+      var page = item.page;
+      var li = document.createElement('li');
+      var href = page[0] + (item.anchor ? '#' + item.anchor : '');
+      var main = document.createElement('a');
+      main.setAttribute('href', href);
+      main.textContent = item.heading || page[1];
+      li.appendChild(main);
+      var where = document.createElement('p');
+      where.className = 'search-where';
+      where.textContent = item.heading ? say('On the page: ', 'पेज: ') : '';
+      if (item.heading) {
+        var pageLink = document.createElement('a');
+        pageLink.setAttribute('href', page[0]);
+        pageLink.textContent = page[1];
+        where.appendChild(pageLink);
+      } else {
+        where.textContent = say('Page', 'पेज');
+      }
+      li.appendChild(where);
+      if (page[2]) {
+        var d = document.createElement('p');
+        d.className = 'search-desc';
+        d.textContent = page[2];
+        li.appendChild(d);
+      }
+      searchResults.appendChild(li);
+    });
+    var count = found.length;
+    var message = count === 0
+      ? say('No results for ' + query + '. Try a shorter word.', query + ' के लिए कुछ नहीं मिला। छोटा शब्द आज़माएँ।')
+      : (count > searchLimit
+        ? say(count + ' results for ' + query + '. Showing the first ' + searchLimit + '.', query + ' के लिए ' + count + ' परिणाम। पहले ' + searchLimit + ' दिख रहे हैं।')
+        : say(count + (count === 1 ? ' result for ' : ' results for ') + query + '.', query + ' के लिए ' + count + ' परिणाम।'));
+    searchStatus.textContent = message;
+    if (searchFallback) { searchFallback.hidden = count > 0; }
+  }
+
+  if (searchResults && searchInput) {
+    var params = new URLSearchParams(window.location.search);
+    var startQuery = params.get('q') || '';
+    if (startQuery) { searchInput.value = startQuery; }
+    fetch('search-index.json').then(function (response) { return response.json(); }).then(function (data) {
+      searchIndex = data;
+      if (startQuery) { searchRender(startQuery); }
+    }).catch(function () {
+      if (searchStatus) {
+        searchStatus.textContent = say('The search index could not be loaded. The full list below still works.',
+          'खोज सूची लोड नहीं हो सकी। नीचे दी गई पूरी सूची अभी भी काम करती है।');
+      }
+    });
+    if (searchForm) {
+      searchForm.addEventListener('submit', function (event) {
+        event.preventDefault();
+        var query = searchInput.value.trim();
+        var url = query ? 'search.html?q=' + encodeURIComponent(query) : 'search.html';
+        if (window.history && window.history.replaceState) { window.history.replaceState(null, '', url); }
+        searchRender(query);
+      });
+    }
+    if (startQuery) { document.title = document.title; }
   }
 
   /* ---------- Language: English by default, Hindi where the page has it ---------- */

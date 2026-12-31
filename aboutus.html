@@ -68,10 +68,11 @@
   <div class="wrap">
     <div class="header-top">
     <p class="site-name"><a href="index.html">Accessible Study Hub</a></p>
+    <button type="button" id="menu-toggle" class="menu-toggle" aria-expanded="true" aria-controls="main-menu" data-hi="मेन्यू">Menu</button>
+    <div class="header-tools">
     <div class="account-bar">
-      <p id="account-bar-status" class="account-status-text" data-hi="साइन इन नहीं हैं।">Not signed in.</p>
       <ul role="list" class="account-links">
-        <li><button type="button" id="account-bar-signin" class="link-button" aria-expanded="false" aria-controls="account-app" data-hi="साइन इन करें या नया खाता बनाएँ">Sign in or create an account</button></li>
+        <li><button type="button" id="account-bar-signin" class="link-button" aria-expanded="false" aria-controls="account-app" data-hi="साइन इन करें">Sign in</button></li>
       </ul>
       <p id="account-bar-note" class="account-note" role="status" hidden></p>
       <noscript><p class="account-note">Signing in needs JavaScript, which is switched off in this browser. The course enrolment and internship forms still work without it and open your email app. The workshop registration form needs JavaScript.</p></noscript>
@@ -86,9 +87,16 @@
     </div>
     <noscript><p class="lang-noscript">The Hindi choice needs JavaScript. Without it these pages are in English.</p></noscript>
     </div>
+    </div>
     <nav aria-label="Main" data-aria-hi="मुख्य मेन्यू">
-      <button type="button" id="menu-toggle" class="menu-toggle" aria-expanded="true" aria-controls="main-menu" data-hi="मेन्यू">Menu</button>
       <div id="main-menu" class="menu-panel">
+        <form class="site-search" role="search" action="search.html" method="get">
+          <label class="site-search-label" for="site-search" data-hi="इस साइट में खोजें">Search this site</label>
+          <div class="site-search-row">
+            <input id="site-search" name="q" type="search" autocomplete="off" data-aria-hi="इस साइट में खोजें">
+            <button type="submit" class="secondary" data-hi="खोजें">Search</button>
+          </div>
+        </form>
           <ul class="nav-list" role="list">
         <li><a href="index.html" data-hi="होम">Home</a></li>
         <li><a href="aboutus.html" aria-current="page" data-hi="हमारे बारे में">About us</a></li>
