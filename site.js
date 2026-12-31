@@ -137,7 +137,7 @@
     return document.documentElement.getAttribute('data-lang') === 'hi' ? 'hi' : 'en';
   }
 
-  function pick(en, hi) {
+  function pickLocalized(en, hi) {
     return (searchLang() === 'hi' && hi) ? hi : en;
   }
 
@@ -183,7 +183,7 @@
       var href = page[0] + (item.anchor ? '#' + item.anchor : '');
       var main = document.createElement('a');
       main.setAttribute('href', href);
-      main.textContent = item.heading ? pick(item.heading, item.headingHi) : pick(page[1], page[4]);
+      main.textContent = item.heading ? pickLocalized(item.heading, item.headingHi) : pickLocalized(page[1], page[4]);
       li.appendChild(main);
       var where = document.createElement('p');
       where.className = 'search-where';
@@ -191,13 +191,13 @@
         where.appendChild(document.createTextNode(say('On the page: ', 'पेज: ')));
         var pageLink = document.createElement('a');
         pageLink.setAttribute('href', page[0]);
-        pageLink.textContent = pick(page[1], page[4]);
+        pageLink.textContent = pickLocalized(page[1], page[4]);
         where.appendChild(pageLink);
       } else {
         where.textContent = say('Page', 'पेज');
       }
       li.appendChild(where);
-      var description = pick(page[2], page[5]);
+      var description = pickLocalized(page[2], page[5]);
       if (description) {
         var d = document.createElement('p');
         d.className = 'search-desc';
@@ -675,7 +675,7 @@
 
   /* Gives the message in one language on request, so a message already on the
      page can carry both and follow the language switch. */
-  var pick = function (lang, english, hindi) { return lang === 'hi' ? hindi : english; };
+  var pickMessage = function (lang, english, hindi) { return lang === 'hi' ? hindi : english; };
 
   var messageFor = function (field, lang) {
     var kind = field.getAttribute('data-validate') || 'required';
@@ -684,25 +684,25 @@
     if (kind === 'group') {
       var radios = document.querySelectorAll('input[name="' + field.getAttribute('data-group-name') + '"]');
       var checked = Array.prototype.some.call(radios, function (radio) { return radio.checked; });
-      return checked ? '' : (fieldMessage(field, lang) || pick(lang, 'Choose one of these options.', 'इनमें से एक चुनें।'));
+      return checked ? '' : (fieldMessage(field, lang) || pickMessage(lang, 'Choose one of these options.', 'इनमें से एक चुनें।'));
     }
     if (value === '') {
-      return fieldMessage(field, lang) || pick(lang, 'Fill in this field.', 'यह खाना भरें।');
+      return fieldMessage(field, lang) || pickMessage(lang, 'Fill in this field.', 'यह खाना भरें।');
     }
     if (kind === 'phone') {
       var digits = value.replace(/[^0-9]/g, '');
       if (digits.length < 7 || digits.length > 15 || /[^0-9 +()\-]/.test(value)) {
-        return fieldMessage(field, lang) || pick(lang, 'Enter a phone number using digits only.', 'फ़ोन नंबर में सिर्फ़ अंक लिखें।');
+        return fieldMessage(field, lang) || pickMessage(lang, 'Enter a phone number using digits only.', 'फ़ोन नंबर में सिर्फ़ अंक लिखें।');
       }
     }
     if (kind === 'email') {
       if (!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(value)) {
-        return fieldMessage(field, lang) || pick(lang, 'Enter an email address, for example name@example.com.', 'ईमेल पता लिखें, जैसे name@example.com।');
+        return fieldMessage(field, lang) || pickMessage(lang, 'Enter an email address, for example name@example.com.', 'ईमेल पता लिखें, जैसे name@example.com।');
       }
     }
     if (kind === 'choice') {
       if (field.value === '') {
-        return fieldMessage(field, lang) || pick(lang, 'Choose one of the options.', 'इनमें से एक विकल्प चुनें।');
+        return fieldMessage(field, lang) || pickMessage(lang, 'Choose one of the options.', 'इनमें से एक विकल्प चुनें।');
       }
     }
     return '';
