@@ -290,6 +290,18 @@
       group.setAttribute('label', hindi ? group.getAttribute('data-label-hi') : group.getAttribute('data-label-en'));
     });
 
+    /* A picture that exists in both languages follows the page's language:
+       the app's own screen is shown as the app shows it. */
+    Array.prototype.forEach.call(document.querySelectorAll('img[data-src-hi]'), function (image) {
+      if (!image.hasAttribute('data-src-en')) {
+        image.setAttribute('data-src-en', image.getAttribute('src') || '');
+      }
+      var wanted = hindi ? image.getAttribute('data-src-hi') : image.getAttribute('data-src-en');
+      if (wanted && image.getAttribute('src') !== wanted) {
+        image.setAttribute('src', wanted);
+      }
+    });
+
     /* A picture's alternative text is part of the page's words, so a page
        shown in Hindi describes its pictures in Hindi too. */
     Array.prototype.forEach.call(document.querySelectorAll('img[data-alt-hi]'), function (image) {
