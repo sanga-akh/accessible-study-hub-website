@@ -290,6 +290,15 @@
       group.setAttribute('label', hindi ? group.getAttribute('data-label-hi') : group.getAttribute('data-label-en'));
     });
 
+    /* A picture's alternative text is part of the page's words, so a page
+       shown in Hindi describes its pictures in Hindi too. */
+    Array.prototype.forEach.call(document.querySelectorAll('img[data-alt-hi]'), function (image) {
+      if (!image.hasAttribute('data-alt-en')) {
+        image.setAttribute('data-alt-en', image.getAttribute('alt') || '');
+      }
+      image.setAttribute('alt', hindi ? image.getAttribute('data-alt-hi') : image.getAttribute('data-alt-en'));
+    });
+
     Array.prototype.forEach.call(document.querySelectorAll('[data-aria-hi]'), function (element) {
       if (!element.hasAttribute('data-aria-en')) {
         element.setAttribute('data-aria-en', element.getAttribute('aria-label') || '');
