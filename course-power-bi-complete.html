@@ -11,6 +11,7 @@
 /* Applied before the page paints, so a saved choice never flashes the wrong
    colours first. The controls themselves live in site.js. */
 (function () {
+  document.documentElement.className += ' js-tabs';
   try {
     var t = window.localStorage.getItem('ash-theme');
     var s = window.localStorage.getItem('ash-text');
@@ -231,1485 +232,1511 @@
         <p class="lead">Microsoft Power BI - Basic to Advanced The whole Power BI route in one programme: sixty modules in twelve parts, from business intelligence to a published, accessible dashboard.</p>
       </div>
       <div class="syllabus">
-        <h2>About this course</h2>
-        <p>This is the complete Power BI programme, from what business intelligence is to a published, accessible dashboard and a portfolio of six projects. It runs in sixty modules across twelve parts: the fundamentals of business intelligence and of Power BI itself, the interface, data sources and Power Query, the M language, data modelling with star and snowflake schemas and date tables, DAX from the first measure to time intelligence and advanced calculations, visualisation and dashboard design, advanced reporting, the Power BI Service and the gateway, row-level security and performance, the integrations with SQL, Excel, Python and R, Microsoft Fabric and the AI features, four modules on accessibility and assistive technology, six analytics modules across sales, finance, HR, marketing, operations and banking, six dashboard projects, interview preparation and portfolio work, business case studies, best practices, reporting automation, and a final practical assessment and capstone. Every module carries a practical exercise, every week carries one assignment, and the course ends in the capstone.</p>
-        <h2>Course at a glance</h2>
-<ul class="syllabus-list">
-          <li>Course: Power BI Complete</li>
-          <li>Group: Data and Programming</li>
-          <li>Provider: Accessible Study Hub</li>
-          <li>Level: Complete</li>
-          <li>Length: 9 months, 36 weeks</li>
-          <li>Total hours: about 540 hours of student work, of which 180 are live class hours</li>
-          <li>Classes: five one-hour classes a week, Monday to Friday, so 5 live hours a week</li>
-          <li>Weekend: Saturday and Sunday are for the week’s assignment. There are no classes at the weekend.</li>
-          <li>Class length: one hour</li>
-          <li>Modules: 60, two a week for the first twenty-four weeks and one a week after that</li>
-          <li>Format: taught screen-reader first and keyboard only, and taken live, recorded, or one to one</li>
-          <li>Screen readers: NVDA 2024 or later on Windows 11, with the JAWS 2024 route given wherever the keys differ, and Windows Narrator covered wherever the platform allows</li>
-          <li>Class size: 12 to 15 students</li>
-          <li>Teacher ratio: one teacher to 12 students, plus a teaching assistant above 12</li>
-          <li>Coursework: one piece of assessed work every week, taken from the weekly assignment set for that week, and six dashboard projects inside the course, ending in the capstone</li>
-          <li>Fee: Rs 5,500 live</li>
-          <li>Recorded: Rs 5,000</li>
-          <li>Self coaching, one to one: Rs 6,500</li>
-          <li>Status: Coming Soon</li>
-        </ul>
-        <h2>Three ways to take this course</h2>
-<ul class="syllabus-list">
-          <li>Recorded. The classes are watched at any time, to suit the student’s own schedule.</li>
-          <li>Live stream with other members. The class runs live with a group, and the timing is decided by what suits the majority of that group.</li>
-          <li>Self coaching, one to one. The student works at a time they choose, to their own schedule, with the teacher to themselves.</li>
-        </ul>
-        <p>The three fees are in Course at a glance.</p>
-        <h2>Course introduction</h2>
-        <p>A dashboard is a picture of a decision. That is what makes it worth learning, and it is also what makes it hard for a screen-reader user: the picture carries the meaning, and a picture is not information to someone who cannot see it. This course teaches Power BI and teaches it so that everything built in it can be read aloud. It starts at what business intelligence is and ends with a published, accessible dashboard and a portfolio of six projects. The order is the order the work is done in: connect and clean the data, model it, write the calculations, build the visuals, publish them, secure them, and make them readable. Accessibility is not a chapter at the end. Four of the sixty modules are given to it, and the rest are taught with the screen reader running, the keyboard doing the work, and the alt text written to state the finding rather than the chart type.</p>
-        <h2>What you will be able to do</h2>
-<ul class="syllabus-list">
-          <li>Understand Business Intelligence.</li>
-          <li>Work with multiple data sources.</li>
-          <li>Clean and transform datasets.</li>
-          <li>Use Power Query.</li>
-          <li>Write M language expressions.</li>
-          <li>Design data models.</li>
-          <li>Write basic and advanced DAX.</li>
-          <li>Develop professional dashboards.</li>
-          <li>Build interactive reports.</li>
-          <li>Use SQL with Power BI.</li>
-          <li>Publish and share reports.</li>
-          <li>Configure data security.</li>
-          <li>Optimize report performance.</li>
-          <li>Work with Microsoft Fabric fundamentals.</li>
-          <li>Develop accessible dashboards.</li>
-          <li>Complete real-world analytics projects.</li>
-          <li>Prepare for Power BI developer and data analyst interviews.</li>
-          <li>Build a professional Power BI portfolio.</li>
-        </ul>
-        <h2>Prerequisites</h2>
-<ul class="syllabus-list">
-          <li>You can use a computer and a keyboard, or you have passed Basic Computer.</li>
-          <li>You can open a spreadsheet and read a table of data, or you have passed Microsoft Excel Basic.</li>
-          <li>You have Windows 10 or later with Power BI Desktop installed, and a screen reader you can read a window with.</li>
-          <li>No previous Power BI experience is needed.</li>
-        </ul>
-        <h2>How the course is taught</h2>
-<ul class="syllabus-list">
-          <li>Every class is demonstrated live with the screen reader speaking, and the student follows along on their own machine.</li>
-          <li>Every task is taught from the keyboard, with the keys named aloud in order. Nothing depends on a mouse, on colour, or on seeing the screen.</li>
-          <li>NVDA is the default screen reader. Where JAWS needs a different key or a different setting, both routes are given.</li>
-          <li>Every module carries a practice task in the tool. The modules in a week give that week’s practice, and the week’s single piece of assessed work is set out separately below them.</li>
-          <li>Every week carries one piece of assessed work. It is marked within three days with spoken feedback that names one thing to keep and one thing to change.</li>
-          <li>A failed project may be resubmitted once, within a week, and the resubmission is marked rather than the first attempt.</li>
-          <li>The student receives every handout as a tagged PDF or a Word file with real headings, so it can be navigated by heading with a screen reader.</li>
-        </ul>
-        <h2>Course outline</h2>
-        <p>The course runs for 36 weeks and 180 one-hour classes, and the 60 modules run two a week for the first twenty-four weeks and one a week after that, so the outline below shows the week each module starts. Classes run Monday to Friday, and Saturday and Sunday are for the week’s assignment. Module 1 is the introduction and starts from zero; the last module is the capstone, where everything in the course is brought together end to end.</p>
-        <h3>Week 1</h3>
-        <h4>PART 1: POWER BI FUNDAMENTALS</h4>
-        <h4>Module 1: Introduction to Business Intelligence</h4>
-<ul class="syllabus-list">
-          <li>What is Business Intelligence?</li>
-          <li>Meaning of Business Intelligence.</li>
-          <li>Importance of Business Intelligence.</li>
-          <li>Evolution of Business Intelligence.</li>
-          <li>Traditional reporting versus modern reporting.</li>
-          <li>What is data analytics?</li>
-          <li>What is data visualization?</li>
-          <li>What is business analytics?</li>
-          <li>Applications of Business Intelligence.</li>
-          <li>Real-world examples of BI.</li>
-          <li>Role of a Power BI developer.</li>
-          <li>Career opportunities in Business Intelligence.</li>
-        </ul>
-        <h4>Practice in the tool:</h4>
-        <p>explain business intelligence in your own words, list five real-world</p>
-        <p>applications, and name three roles that use it</p>
-        <h4>Module 2: Introduction to Microsoft Power BI</h4>
-<ul class="syllabus-list">
-          <li>What is Microsoft Power BI?</li>
-          <li>History of Power BI.</li>
-          <li>Features of Power BI.</li>
-          <li>Power BI architecture.</li>
-          <li>Power BI components.</li>
-          <li>Power BI Desktop.</li>
-          <li>Power BI Service.</li>
-          <li>Power BI Mobile.</li>
-          <li>Power BI Report Builder.</li>
-          <li>Power BI Gateway.</li>
-          <li>Power BI Embedded.</li>
-          <li>Power BI licensing.</li>
-          <li>Power BI Free versus Pro versus Premium/Fabric capacity options.</li>
-          <li>Power BI use cases.</li>
-        </ul>
-        <h4>Practice in the tool:</h4>
-        <p>open Power BI Desktop, name each component of the interface, and save</p>
-        <p>your first PBIX file</p>
-        <h4>This week’s assessed work: Assignment 1.</h4>
-        <p>Explain Business Intelligence and identify five</p>
-        <p>real-world applications. Deliverable: The finished assignment, handed in at the end of the week. Marked on: It answers what the assignment asks; it is handed in on time; it works with a screen reader.</p>
-        <h3>Week 2</h3>
-        <h4>Module 3: Installing and Setting Up Power BI</h4>
-<ul class="syllabus-list">
-          <li>System requirements.</li>
-          <li>Downloading Power BI Desktop.</li>
-          <li>Installing Power BI.</li>
-          <li>First-time configuration.</li>
-          <li>Understanding the welcome screen.</li>
-          <li>Creating a Microsoft account.</li>
-          <li>Understanding workspace options.</li>
-          <li>Saving Power BI files.</li>
-          <li>Understanding PBIX files.</li>
-          <li>Power BI interface introduction.</li>
-        </ul>
-        <h4>Practice in the tool:</h4>
-        <p>install Power BI Desktop, check the system requirements, and open a</p>
-        <p>saved file from the Start menu</p>
-        <h4>Module 4: Understanding Power BI Interface</h4>
-<ul class="syllabus-list">
-          <li>Home ribbon.</li>
-          <li>Insert ribbon.</li>
-          <li>Modeling ribbon.</li>
-          <li>View ribbon.</li>
-          <li>Optimize ribbon.</li>
-          <li>Report view.</li>
-          <li>Table view.</li>
-          <li>Model view.</li>
-          <li>Data pane.</li>
-          <li>Filters pane.</li>
-          <li>Visualizations pane.</li>
-          <li>Fields and data pane.</li>
-          <li>Formula bar.</li>
-          <li>Properties and formatting.</li>
-          <li>Navigation between views.</li>
-        </ul>
-        <h4>Practice in the tool:</h4>
-        <p>find every ribbon tab and all three views from the keyboard, and name</p>
-        <p>each pane aloud</p>
-        <h4>This week’s assessed work: Assignment 2.</h4>
-        <p>Install Power BI and identify all major interface</p>
-        <p>components. Deliverable: The finished assignment, handed in at the end of the week. Marked on: It answers what the assignment asks; it is handed in on time; it works with a screen reader.</p>
-        <h3>Week 3</h3>
-        <h4>PART 2: DATA SOURCES AND DATA IMPORT</h4>
-        <h4>Module 5: Understanding Data and Databases</h4>
-<ul class="syllabus-list">
-          <li>What is data?</li>
-          <li>Structured data.</li>
-          <li>Semi-structured data.</li>
-          <li>Unstructured data.</li>
-          <li>Rows and columns.</li>
-          <li>Tables and records.</li>
-          <li>Primary keys.</li>
-          <li>Foreign keys.</li>
-          <li>Relational databases.</li>
-          <li>Database management systems.</li>
-          <li>Data warehouses.</li>
-          <li>Data lakes.</li>
-          <li>Data marts.</li>
-          <li>Introduction to ETL and ELT.</li>
-        </ul>
-        <h4>Practice in the tool:</h4>
-        <p>open a sample dataset, describe its tables, columns and keys, and say</p>
-        <p>what each row represents</p>
-        <h4>Module 6: Connecting Different Data Sources</h4>
-<ul class="syllabus-list">
-          <li>Importing Excel files.</li>
-          <li>Importing CSV files.</li>
-          <li>Importing text files.</li>
-          <li>Connecting to SQL Server.</li>
-          <li>Connecting to MySQL.</li>
-          <li>Connecting to PostgreSQL.</li>
-          <li>Connecting to SharePoint.</li>
-          <li>Connecting to OneDrive.</li>
-          <li>Connecting to Web data.</li>
-          <li>Connecting to PDF data.</li>
-          <li>Connecting to JSON.</li>
-          <li>Connecting to XML.</li>
-          <li>Connecting to folders.</li>
-          <li>Connecting to Microsoft Access.</li>
-          <li>Understanding data source credentials.</li>
-        </ul>
-        <h4>Practice in the tool:</h4>
-        <p>connect to an Excel workbook, a CSV file and a SQL database in one</p>
-        <p>report and check the row counts</p>
-        <h4>This week’s assessed work: Assignment 3.</h4>
-        <p>Connect Power BI to Excel, CSV and SQL</p>
-        <p>datasets. Deliverable: The finished assignment, handed in at the end of the week. Marked on: It answers what the assignment asks; it is handed in on time; it works with a screen reader.</p>
-        <h3>Week 4</h3>
-        <h4>Module 7: Power Query Fundamentals</h4>
-<ul class="syllabus-list">
-          <li>Introduction to Power Query.</li>
-          <li>What is ETL?</li>
-          <li>Power Query Editor interface.</li>
-          <li>Queries and applied steps.</li>
-          <li>Loading data into Power Query.</li>
-          <li>Understanding query dependencies.</li>
-          <li>Renaming queries.</li>
-          <li>Removing columns.</li>
-          <li>Selecting columns.</li>
-          <li>Filtering rows.</li>
-          <li>Sorting data.</li>
-          <li>Removing duplicate records.</li>
-          <li>Replacing values.</li>
-          <li>Changing data types.</li>
-          <li>Renaming columns.</li>
-        </ul>
-        <h4>Practice in the tool:</h4>
-        <p>load a messy table into Power Query, remove a column, filter rows and</p>
-        <p>load the result</p>
-        <h4>Module 8: Power Query Advanced Data Cleaning</h4>
-<ul class="syllabus-list">
-          <li>Handling missing values.</li>
-          <li>Handling null values.</li>
-          <li>Removing blank rows.</li>
-          <li>Splitting columns.</li>
-          <li>Merging columns.</li>
-          <li>Extracting text.</li>
-          <li>Formatting text.</li>
-          <li>Trimming spaces.</li>
-          <li>Cleaning unwanted characters.</li>
-          <li>Replacing errors.</li>
-          <li>Handling inconsistent data.</li>
-          <li>Removing unwanted rows.</li>
-          <li>Filling values up and down.</li>
-          <li>Transposing data.</li>
-          <li>Pivoting columns.</li>
-          <li>Unpivoting columns.</li>
-          <li>Grouping data.</li>
-          <li>Index columns.</li>
-          <li>Conditional columns.</li>
-          <li>Custom columns.</li>
-        </ul>
-        <h4>Practice in the tool:</h4>
-        <p>clean a dataset with three wrong data types, two errors and duplicate</p>
-        <p>rows, and record each step</p>
-        <h4>This week’s assessed work: Assignment 4.</h4>
-        <p>Import and clean a sample dataset using Power</p>
-        <p>Query. Deliverable: The finished assignment, handed in at the end of the week. Marked on: It answers what the assignment asks; it is handed in on time; it works with a screen reader.</p>
-        <h3>Week 5</h3>
-        <h4>Module 9: Power Query Advanced Transformations</h4>
-<ul class="syllabus-list">
-          <li>Merge Queries.</li>
-          <li>Append Queries.</li>
-          <li>Merge versus Append.</li>
-          <li>Join types.</li>
-          <li>Inner join.</li>
-          <li>Left outer join.</li>
-          <li>Right outer join.</li>
-          <li>Full outer join.</li>
-          <li>Left anti join.</li>
-          <li>Right anti join.</li>
-          <li>Fuzzy matching.</li>
-          <li>Combining multiple Excel files.</li>
-          <li>Combining multiple CSV files.</li>
-          <li>Parameters in Power Query.</li>
-          <li>Query references.</li>
-          <li>Query duplication.</li>
-          <li>Managing query dependencies.</li>
-        </ul>
-        <h4>Practice in the tool:</h4>
-        <p>pivot, unpivot, group and merge in Power Query, then check the result</p>
-        <p>against the source</p>
-        <h4>Module 10: Introduction to M Language</h4>
-<ul class="syllabus-list">
-          <li>What is M language?</li>
-          <li>Introduction to Power Query M.</li>
-          <li>M language syntax.</li>
-          <li>Variables.</li>
-          <li>Expressions.</li>
-          <li>Let and In statements.</li>
-          <li>Data types.</li>
-          <li>Lists.</li>
-          <li>Records.</li>
-          <li>Tables.</li>
-          <li>Functions.</li>
-          <li>Custom functions.</li>
-          <li>Conditional statements.</li>
-          <li>Error handling.</li>
-          <li>Writing custom M queries.</li>
-          <li>Understanding advanced editor.</li>
-          <li>Reusable M functions.</li>
-        </ul>
-        <h4>Practice in the tool:</h4>
-        <p>write two M expressions by hand, one that changes a type and one that</p>
-        <p>adds a conditional column</p>
-        <h4>This week’s assessed work: Assignment 5.</h4>
-        <p>Perform data cleaning and transformation.</p>
-        <p>Deliverable: The finished assignment, handed in at the end of the week. Marked on: It answers what the assignment asks; it is handed in on time; it works with a screen reader.</p>
-        <h3>Week 6</h3>
-        <h4>PART 3: DATA MODELLING</h4>
-        <h4>Module 11: Data Modelling Fundamentals</h4>
-<ul class="syllabus-list">
-          <li>What is data modelling?</li>
-          <li>Importance of data modelling.</li>
-          <li>Database relationships.</li>
-          <li>One-to-one relationships.</li>
-          <li>One-to-many relationships.</li>
-          <li>Many-to-many relationships.</li>
-          <li>Active relationships.</li>
-          <li>Inactive relationships.</li>
-          <li>Cross-filter direction.</li>
-          <li>Cardinality.</li>
-          <li>Relationship management.</li>
-          <li>Referential integrity.</li>
-        </ul>
-        <h4>Practice in the tool:</h4>
-        <p>build a model of two tables with one relationship, and check that a filter</p>
-        <p>flows the right way</p>
-        <h4>Module 12: Star and Snowflake Schema</h4>
-<ul class="syllabus-list">
-          <li>Introduction to star schema.</li>
-          <li>Introduction to snowflake schema.</li>
-          <li>Fact tables.</li>
-          <li>Dimension tables.</li>
-          <li>Fact and dimension differences.</li>
-          <li>Primary and foreign keys.</li>
-          <li>Surrogate keys.</li>
-          <li>Date dimension.</li>
-          <li>Role-playing dimensions.</li>
-          <li>Slowly changing dimensions.</li>
-          <li>Star schema versus snowflake schema.</li>
-          <li>Designing an efficient data model.</li>
-        </ul>
-        <h4>Practice in the tool:</h4>
-        <p>turn a flat table into a star schema with one fact and three dimensions,</p>
-        <p>and explain the choice</p>
-        <h4>This week’s assessed work: Assignment 6.</h4>
-        <p>Merge and append multiple datasets.</p>
-        <p>Deliverable: The finished assignment, handed in at the end of the week. Marked on: It answers what the assignment asks; it is handed in on time; it works with a screen reader.</p>
-        <h3>Week 7</h3>
-        <h4>Module 13: Date Tables and Time Intelligence Preparation</h4>
-<ul class="syllabus-list">
-          <li>Importance of date tables.</li>
-          <li>Creating a calendar table.</li>
-          <li>Date hierarchy.</li>
-          <li>Year.</li>
-          <li>Quarter.</li>
-          <li>Month.</li>
-          <li>Week.</li>
-          <li>Day.</li>
-          <li>Financial year.</li>
-          <li>Fiscal calendar.</li>
-          <li>Mark as date table.</li>
-          <li>Working with multiple date columns.</li>
-        </ul>
-        <h4>Practice in the tool:</h4>
-        <p>create a date table, mark it as a date table, and add year, quarter and</p>
-        <p>month columns</p>
-        <h4>PART 4: DAX – DATA ANALYSIS EXPRESSIONS</h4>
-        <h4>Module 14: Introduction to DAX</h4>
-<ul class="syllabus-list">
-          <li>What is DAX?</li>
-          <li>Importance of DAX.</li>
-          <li>DAX syntax.</li>
-          <li>DAX functions.</li>
-          <li>Calculated columns.</li>
-          <li>Measures.</li>
-          <li>Calculated tables.</li>
-          <li>Measures versus calculated columns.</li>
-          <li>Understanding row context.</li>
-          <li>Understanding filter context.</li>
-          <li>Context transition.</li>
-          <li>Evaluation context.</li>
-        </ul>
-        <h4>Practice in the tool:</h4>
-        <p>write your first three measures with SUM, COUNT and DISTINCTCOUNT,</p>
-        <p>and read each result aloud</p>
-        <h4>This week’s assessed work: Assignment 7.</h4>
-        <p>Create basic M language expressions.</p>
-        <p>Deliverable: The finished assignment, handed in at the end of the week. Marked on: It answers what the assignment asks; it is handed in on time; it works with a screen reader.</p>
-        <h3>Week 8</h3>
-        <h4>Module 15: DAX Basic Functions</h4>
-<ul class="syllabus-list">
-          <li>SUM.</li>
-          <li>AVERAGE.</li>
-          <li>MIN.</li>
-          <li>MAX.</li>
-          <li>COUNT.</li>
-          <li>COUNTA.</li>
-          <li>COUNTROWS.</li>
-          <li>DISTINCTCOUNT.</li>
-          <li>DIVIDE.</li>
-          <li>ROUND.</li>
-          <li>ABS.</li>
-          <li>PRODUCT.</li>
-          <li>SUMX.</li>
-          <li>AVERAGEX.</li>
-          <li>MINX.</li>
-          <li>MAXX.</li>
-        </ul>
-        <h4>Practice in the tool:</h4>
-        <p>write five basic measures, one each with SUM, AVERAGE, MIN, MAX and</p>
-        <p>DIVIDE</p>
-        <h4>Module 16: DAX Logical Functions</h4>
-<ul class="syllabus-list">
-          <li>IF.</li>
-          <li>AND.</li>
-          <li>OR.</li>
-          <li>NOT.</li>
-          <li>SWITCH.</li>
-          <li>IFERROR.</li>
-          <li>TRUE.</li>
-          <li>FALSE.</li>
-          <li>ISBLANK.</li>
-          <li>ISNUMBER.</li>
-          <li>ISERROR.</li>
-          <li>Nested IF statements.</li>
-          <li>Conditional calculations.</li>
-        </ul>
-        <h4>Practice in the tool:</h4>
-        <p>write an IF measure, a SWITCH measure and one with AND and OR, and</p>
-        <p>test each under two filters</p>
-        <h4>This week’s assessed work: Assignment 8.</h4>
-        <p>Create a relational data model.</p>
-        <p>Deliverable: The finished assignment, handed in at the end of the week. Marked on: It answers what the assignment asks; it is handed in on time; it works with a screen reader.</p>
-        <h3>Week 9</h3>
-        <h4>Module 17: DAX Text and Date Functions</h4>
-<ul class="syllabus-list">
-          <li>CONCATENATE.</li>
-          <li>CONCATENATEX.</li>
-          <li>LEFT.</li>
-          <li>RIGHT.</li>
-          <li>MID.</li>
-          <li>LEN.</li>
-          <li>UPPER.</li>
-          <li>LOWER.</li>
-          <li>TRIM.</li>
-          <li>FORMAT.</li>
-          <li>TODAY.</li>
-          <li>NOW.</li>
-          <li>YEAR.</li>
-          <li>MONTH.</li>
-          <li>DAY.</li>
-          <li>WEEKDAY.</li>
-          <li>WEEKNUM.</li>
-          <li>DATE.</li>
-          <li>EOMONTH.</li>
-          <li>DATEDIFF.</li>
-        </ul>
-        <h4>Practice in the tool:</h4>
-        <p>write a measure that formats a date, one that joins two text columns, and</p>
-        <p>one that extracts a year</p>
-        <h4>Module 18: Advanced DAX Functions</h4>
-<ul class="syllabus-list">
-          <li>CALCULATE.</li>
-          <li>FILTER.</li>
-          <li>ALL.</li>
-          <li>ALLEXCEPT.</li>
-          <li>ALLSELECTED.</li>
-          <li>REMOVEFILTERS.</li>
-          <li>VALUES.</li>
-          <li>DISTINCT.</li>
-          <li>SELECTEDVALUE.</li>
-          <li>RELATED.</li>
-          <li>RELATEDTABLE.</li>
-          <li>LOOKUPVALUE.</li>
-          <li>USERELATIONSHIP.</li>
-          <li>CROSSFILTER.</li>
-          <li>TREATAS.</li>
-          <li>KEEPFILTERS.</li>
-          <li>HASONEVALUE.</li>
-          <li>ISINSCOPE.</li>
-          <li>RANKX.</li>
-          <li>TOPN.</li>
-        </ul>
-        <h4>Practice in the tool:</h4>
-        <p>write a CALCULATE measure with two filters and an iterator measure with</p>
-        <p>SUMX, and compare them</p>
-        <h4>This week’s assessed work: Assignment 9.</h4>
-        <p>Build a star schema.</p>
-        <p>Deliverable: The finished assignment, handed in at the end of the week. Marked on: It answers what the assignment asks; it is handed in on time; it works with a screen reader.</p>
-        <h3>Week 10</h3>
-        <h4>Module 19: DAX Time Intelligence</h4>
-<ul class="syllabus-list">
-          <li>TOTALYTD.</li>
-          <li>TOTALQTD.</li>
-          <li>TOTALMTD.</li>
-          <li>SAMEPERIODLASTYEAR.</li>
-          <li>DATEADD.</li>
-          <li>DATESYTD.</li>
-          <li>DATESMTD.</li>
-          <li>DATESQTD.</li>
-          <li>PARALLELPERIOD.</li>
-          <li>PREVIOUSMONTH.</li>
-          <li>PREVIOUSQUARTER.</li>
-          <li>PREVIOUSYEAR.</li>
-          <li>NEXTMONTH.</li>
-          <li>Running totals.</li>
-          <li>Year-over-year analysis.</li>
-          <li>Month-over-month analysis.</li>
-          <li>Quarter-over-quarter analysis.</li>
-          <li>Cumulative sales.</li>
-          <li>Moving averages.</li>
-          <li>Financial year analysis.</li>
-        </ul>
-        <h4>Practice in the tool:</h4>
-        <p>write year-to-date, month-to-date and same-period-last-year measures</p>
-        <p>against your date table</p>
-        <h4>Module 20: Advanced DAX Calculations</h4>
-<ul class="syllabus-list">
-          <li>Percentage calculations.</li>
-          <li>Profit margin.</li>
-          <li>Growth rate.</li>
-          <li>Sales contribution.</li>
-          <li>Customer retention.</li>
-          <li>Customer churn.</li>
-          <li>Average order value.</li>
-          <li>Running totals.</li>
-          <li>Ranking calculations.</li>
-          <li>Dynamic measures.</li>
-          <li>Dynamic titles.</li>
-          <li>Disconnected tables.</li>
-          <li>What-if parameters.</li>
-          <li>Calculation groups.</li>
-          <li>Field parameters.</li>
-          <li>Advanced filter context.</li>
-          <li>Performance-friendly DAX.</li>
-        </ul>
-        <h4>Practice in the tool:</h4>
-        <p>write a ranking measure, a moving average and a percentage-of-total</p>
-        <p>measure, and check each result</p>
-        <h4>This week’s assessed work: Assignment 10.</h4>
-        <p>Create a calendar table.</p>
-        <p>Deliverable: The finished assignment, handed in at the end of the week. Marked on: It answers what the assignment asks; it is handed in on time; it works with a screen reader.</p>
-        <h3>Week 11</h3>
-        <h4>PART 5: DATA VISUALIZATION</h4>
-        <h4>Module 21: Introduction to Visualizations</h4>
-<ul class="syllabus-list">
-          <li>What is data visualization?</li>
-          <li>Importance of visualization.</li>
-          <li>Choosing the right chart.</li>
-          <li>Visual storytelling.</li>
-          <li>Dashboard design principles.</li>
-          <li>Avoiding misleading charts.</li>
-          <li>Data presentation techniques.</li>
-          <li>Understanding visual hierarchy.</li>
-        </ul>
-        <h4>Practice in the tool:</h4>
-        <p>add one visual of each basic type to a page and write alt text for each that</p>
-        <p>states its finding</p>
-        <h4>Module 22: Basic Power BI Charts</h4>
-<ul class="syllabus-list">
-          <li>Clustered column chart.</li>
-          <li>Stacked column chart.</li>
-          <li>100% stacked column chart.</li>
-          <li>Clustered bar chart.</li>
-          <li>Stacked bar chart.</li>
-          <li>Line chart.</li>
-          <li>Area chart.</li>
-          <li>Stacked area chart.</li>
-          <li>Pie chart.</li>
-          <li>Donut chart.</li>
-          <li>Ribbon chart.</li>
-          <li>Waterfall chart.</li>
-          <li>Funnel chart.</li>
-          <li>Scatter chart.</li>
-          <li>Bubble chart.</li>
-        </ul>
-        <h4>Practice in the tool:</h4>
-        <p>build a bar, a line, a pie and a card, and say for each what it shows and</p>
-        <p>what it hides</p>
-        <h4>This week’s assessed work: Assignment 11.</h4>
-        <p>Write basic DAX measures.</p>
-        <p>Deliverable: The finished assignment, handed in at the end of the week. Marked on: It answers what the assignment asks; it is handed in on time; it works with a screen reader.</p>
-        <h3>Week 12</h3>
-        <h4>Module 23: Advanced Power BI Visuals</h4>
-<ul class="syllabus-list">
-          <li>Matrix visual.</li>
-          <li>Table visual.</li>
-          <li>Card visual.</li>
-          <li>Multi-row card.</li>
-          <li>KPI visual.</li>
-          <li>Gauge visual.</li>
-          <li>Treemap.</li>
-          <li>Map visual.</li>
-          <li>Filled map.</li>
-          <li>Azure Maps.</li>
-          <li>Decomposition tree.</li>
-          <li>Key influencers.</li>
-          <li>Smart narrative.</li>
-          <li>Q&amp;A visual.</li>
-          <li>Paginated reports.</li>
-          <li>Custom visuals.</li>
-        </ul>
-        <h4>Practice in the tool:</h4>
-        <p>build a matrix, a scatter and a map, and give each a title and alt text that</p>
-        <p>states the finding</p>
-        <h4>Module 24: Dashboard Formatting and Design</h4>
-<ul class="syllabus-list">
-          <li>Report page setup.</li>
-          <li>Page size.</li>
-          <li>Themes.</li>
-          <li>Background formatting.</li>
-          <li>Visual formatting.</li>
-          <li>Titles and subtitles.</li>
-          <li>Borders.</li>
-          <li>Shadows.</li>
-          <li>Conditional formatting.</li>
-          <li>Data labels.</li>
-          <li>Axis formatting.</li>
-          <li>Tooltips.</li>
-          <li>Legends.</li>
-          <li>Gridlines.</li>
-          <li>Consistent colour schemes.</li>
-          <li>Professional dashboard layouts.</li>
-          <li>Executive dashboards.</li>
-        </ul>
-        <h4>Practice in the tool:</h4>
-        <p>format one page for high contrast, set the tab order, and check every</p>
-        <p>colour carries a second cue</p>
-        <h4>This week’s assessed work: Assignment 12.</h4>
-        <p>Practise logical and text functions.</p>
-        <p>Deliverable: The finished assignment, handed in at the end of the week. Marked on: It answers what the assignment asks; it is handed in on time; it works with a screen reader.</p>
-        <h3>Week 13</h3>
-        <h4>Module 25: Interactive Dashboards</h4>
-<ul class="syllabus-list">
-          <li>Filters.</li>
-          <li>Slicers.</li>
-          <li>Visual interactions.</li>
-          <li>Cross-filtering.</li>
-          <li>Cross-highlighting.</li>
-          <li>Drill-down.</li>
-          <li>Drill-up.</li>
-          <li>Drill-through.</li>
-          <li>Bookmarks.</li>
-          <li>Buttons.</li>
-          <li>Page navigation.</li>
-          <li>Report tooltips.</li>
-          <li>Sync slicers.</li>
-          <li>Dynamic filtering.</li>
-          <li>Dynamic page navigation.</li>
-        </ul>
-        <h4>Practice in the tool:</h4>
-        <p>add a slicer, a drill-through and a bookmark to one page, and drive the</p>
-        <p>whole page from the keyboard</p>
-        <h4>PART 6: ADVANCED REPORTING AND ANALYTICS</h4>
-        <h4>Module 26: Advanced Reporting</h4>
-<ul class="syllabus-list">
-          <li>Multiple report pages.</li>
-          <li>Executive summary pages.</li>
-          <li>KPI reporting.</li>
-          <li>Sales reporting.</li>
-          <li>Financial reporting.</li>
-          <li>HR reporting.</li>
-          <li>Operations reporting.</li>
-          <li>Customer analytics.</li>
-          <li>Inventory analytics.</li>
-          <li>Performance reporting.</li>
-        </ul>
-        <h4>Practice in the tool:</h4>
-        <p>build a paginated report and a report with a tooltip page, and check both</p>
-        <p>with a screen reader</p>
-        <h4>This week’s assessed work: Assignment 13.</h4>
-        <p>Practise advanced DAX functions.</p>
-        <p>Deliverable: The finished assignment, handed in at the end of the week. Marked on: It answers what the assignment asks; it is handed in on time; it works with a screen reader.</p>
-        <h3>Week 14</h3>
-        <h4>Module 27: Power BI Service</h4>
-<ul class="syllabus-list">
-          <li>Introduction to Power BI Service.</li>
-          <li>Power BI online workspace.</li>
-          <li>Creating workspaces.</li>
-          <li>Publishing reports.</li>
-          <li>Managing dashboards.</li>
-          <li>Semantic models.</li>
-          <li>Report sharing.</li>
-          <li>Workspace roles.</li>
-          <li>App publishing.</li>
-          <li>Subscriptions.</li>
-          <li>Exporting reports.</li>
-          <li>Managing permissions.</li>
-          <li>Row-level security.</li>
-          <li>Object-level security.</li>
-          <li>Scheduled refresh.</li>
-        </ul>
-        <h4>Practice in the tool:</h4>
-        <p>publish a report to the Service, open it in the browser, and set its refresh</p>
-        <p>schedule</p>
-        <h4>Module 28: Power BI Gateway</h4>
-<ul class="syllabus-list">
-          <li>What is a gateway?</li>
-          <li>Gateway architecture.</li>
-          <li>On-premises data gateway.</li>
-          <li>Standard gateway.</li>
-          <li>Personal mode gateway.</li>
-          <li>Installing a gateway.</li>
-          <li>Configuring data sources.</li>
-          <li>Gateway connections.</li>
-          <li>Scheduled refresh.</li>
-          <li>Gateway troubleshooting.</li>
-        </ul>
-        <h4>Practice in the tool:</h4>
-        <p>explain what a gateway does, and write the steps to connect one on-</p>
-        <p>premises dataset</p>
-        <h4>This week’s assessed work: Assignment 14.</h4>
-        <p>Create time intelligence calculations.</p>
-        <p>Deliverable: The finished assignment, handed in at the end of the week. Marked on: It answers what the assignment asks; it is handed in on time; it works with a screen reader.</p>
-        <h3>Week 15</h3>
-        <h4>Module 29: Row-Level and Object-Level Security</h4>
-<ul class="syllabus-list">
-          <li>Introduction to data security.</li>
-          <li>Static row-level security.</li>
-          <li>Dynamic row-level security.</li>
-          <li>Creating roles.</li>
-          <li>USERNAME.</li>
-          <li>USERPRINCIPALNAME.</li>
-          <li>Testing security roles.</li>
-          <li>Object-level security.</li>
-          <li>Managing permissions.</li>
-          <li>Security best practices.</li>
-        </ul>
-        <h4>Practice in the tool:</h4>
-        <p>add a row-level security role, test it as a second user, and record what</p>
-        <p>each role sees</p>
-        <h4>Module 30: Performance Optimization</h4>
-<ul class="syllabus-list">
-          <li>Understanding performance.</li>
-          <li>Reducing model size.</li>
-          <li>Removing unnecessary columns.</li>
-          <li>Optimizing relationships.</li>
-          <li>Optimizing DAX.</li>
-          <li>Performance Analyzer.</li>
-          <li>Query reduction.</li>
-          <li>Storage mode optimization.</li>
-          <li>Import mode.</li>
-          <li>DirectQuery mode.</li>
-          <li>Direct Lake overview.</li>
-          <li>Composite models.</li>
-          <li>Aggregations.</li>
-          <li>VertiPaq fundamentals.</li>
-          <li>DAX Studio introduction.</li>
-          <li>Troubleshooting slow reports.</li>
-        </ul>
-        <h4>Practice in the tool:</h4>
-        <p>measure the load time of one page, find the slowest visual, and reduce it</p>
-        <h4>This week’s assessed work: Assignment 15.</h4>
-        <p>Create advanced financial calculations.</p>
-        <p>Deliverable: The finished assignment, handed in at the end of the week. Marked on: It answers what the assignment asks; it is handed in on time; it works with a screen reader.</p>
-        <h3>Week 16</h3>
-        <h4>PART 7: ADVANCED POWER BI AND INTEGRATIONS</h4>
-        <h4>Module 31: Power BI with SQL</h4>
-<ul class="syllabus-list">
-          <li>Introduction to SQL.</li>
-          <li>Connecting Power BI to SQL Server.</li>
-          <li>Writing SQL queries.</li>
-          <li>SELECT statements.</li>
-          <li>WHERE clauses.</li>
-          <li>ORDER BY.</li>
-          <li>GROUP BY.</li>
-          <li>HAVING.</li>
-          <li>JOIN operations.</li>
-          <li>Subqueries.</li>
-          <li>Common table expressions.</li>
-          <li>Views.</li>
-          <li>Stored procedures.</li>
-          <li>SQL query optimization.</li>
-          <li>DirectQuery with SQL.</li>
-        </ul>
-        <h4>Practice in the tool:</h4>
-        <p>connect to a SQL database, import one table and one view, and write a</p>
-        <p>query that does the join</p>
-        <h4>Module 32: Power BI with Excel</h4>
-<ul class="syllabus-list">
-          <li>Excel data connections.</li>
-          <li>Excel tables.</li>
-          <li>Pivot tables versus Power BI.</li>
-          <li>Importing Excel reports.</li>
-          <li>Combining Excel workbooks.</li>
-          <li>Excel formulas and DAX differences.</li>
-          <li>Power Pivot fundamentals.</li>
-          <li>Excel to Power BI migration.</li>
-          <li>Automated reporting.</li>
-          <li>Excel and Power BI integration.</li>
-        </ul>
-        <h4>Practice in the tool:</h4>
-        <p>import an Excel workbook, fix one data type, and refresh it without losing</p>
-        <p>your measures</p>
-        <h4>This week’s assessed work: Assignment 16.</h4>
-        <p>Create five different chart types.</p>
-        <p>Deliverable: The finished assignment, handed in at the end of the week. Marked on: It answers what the assignment asks; it is handed in on time; it works with a screen reader.</p>
-        <h3>Week 17</h3>
-        <h4>Module 33: Power BI with Python and R</h4>
-<ul class="syllabus-list">
-          <li>Introduction to Python integration.</li>
-          <li>Python installation.</li>
-          <li>Configuring Python in Power BI.</li>
-          <li>Python data transformation.</li>
-          <li>Python visuals.</li>
-          <li>Pandas basics.</li>
-          <li>NumPy basics.</li>
-          <li>Data cleaning with Python.</li>
-          <li>Introduction to R integration.</li>
-          <li>R visuals.</li>
-          <li>Statistical analysis.</li>
-          <li>Machine learning integration overview.</li>
-        </ul>
-        <h4>Practice in the tool:</h4>
-        <p>run one Python script inside Power Query, and say what it adds and what</p>
-        <p>it costs</p>
-        <h4>Module 34: Power BI and Microsoft Fabric</h4>
-<ul class="syllabus-list">
-          <li>Introduction to Microsoft Fabric.</li>
-          <li>Fabric architecture.</li>
-          <li>OneLake.</li>
-          <li>Lakehouse.</li>
-          <li>Data warehouse.</li>
-          <li>Data pipelines.</li>
-          <li>Dataflows Gen2.</li>
-          <li>Notebooks.</li>
-          <li>Semantic models.</li>
-          <li>Direct Lake.</li>
-          <li>Fabric workspaces.</li>
-          <li>Power BI integration with Fabric.</li>
-        </ul>
-        <h4>Practice in the tool:</h4>
-        <p>explain where a Power BI dataset sits in Microsoft Fabric, and move one</p>
-        <p>dataset into a workspace</p>
-        <h4>This week’s assessed work: Assignment 17.</h4>
-        <p>Design a professional dashboard.</p>
-        <p>Deliverable: The finished assignment, handed in at the end of the week. Marked on: It answers what the assignment asks; it is handed in on time; it works with a screen reader.</p>
-        <h3>Week 18</h3>
-        <h4>Module 35: Power BI AI Features</h4>
-<ul class="syllabus-list">
-          <li>Introduction to AI in Power BI.</li>
-          <li>Q&amp;A natural language queries.</li>
-          <li>Key influencers.</li>
-          <li>Decomposition tree.</li>
-          <li>Smart narrative.</li>
-          <li>Anomaly detection.</li>
-          <li>AI-powered data analysis.</li>
-          <li>Copilot in Power BI.</li>
-          <li>AI-assisted report creation.</li>
-          <li>Natural language insights.</li>
-          <li>Limitations of AI features.</li>
-          <li>Responsible use of AI.</li>
-        </ul>
-        <h4>Practice in the tool:</h4>
-        <p>use one AI feature on a small dataset, and check its output by hand</p>
-        <h4>PART 8: ACCESSIBILITY AND ASSISTIVE TECHNOLOGY</h4>
-        <h4>Module 36: Accessibility Fundamentals</h4>
-<ul class="syllabus-list">
-          <li>Introduction to digital accessibility.</li>
-          <li>Understanding accessibility in Business Intelligence.</li>
-          <li>Inclusive dashboard design.</li>
-          <li>Accessibility principles.</li>
-          <li>WCAG fundamentals.</li>
-          <li>Keyboard accessibility.</li>
-          <li>Screen-reader compatibility.</li>
-          <li>High-contrast design.</li>
-          <li>Colour contrast.</li>
-          <li>Accessible data presentation.</li>
-        </ul>
-        <h4>Practice in the tool:</h4>
-        <p>list the four things that make a report readable by a screen reader, and</p>
-        <p>check one report against them</p>
-        <h4>This week’s assessed work: Assignment 18.</h4>
-        <p>Create an interactive dashboard.</p>
-        <p>Deliverable: The finished assignment, handed in at the end of the week. Marked on: It answers what the assignment asks; it is handed in on time; it works with a screen reader.</p>
-        <h3>Week 19</h3>
-        <h4>Module 37: Power BI with Screen Readers</h4>
-<ul class="syllabus-list">
-          <li>Introduction to screen-reader navigation.</li>
-          <li>Power BI Desktop keyboard navigation.</li>
-          <li>Using Tab and Shift+Tab.</li>
-          <li>Navigating ribbon commands.</li>
-          <li>Navigating report pages.</li>
-          <li>Accessing visual elements.</li>
-          <li>Reading chart data.</li>
-          <li>Understanding chart descriptions.</li>
-          <li>Working with tables and matrices.</li>
-          <li>Accessing filters and slicers.</li>
-          <li>Using keyboard shortcuts.</li>
-          <li>Accessible report publishing.</li>
-          <li>Testing with NVDA.</li>
-          <li>Testing with JAWS.</li>
-          <li>Testing with Windows Narrator.</li>
-          <li>Power BI Service accessibility.</li>
-          <li>Screen-reader troubleshooting.</li>
-        </ul>
-        <h4>Practice in the tool:</h4>
-        <p>navigate one report entirely with NVDA, read a table, and record what is</p>
-        <p>announced and what is not</p>
-        <h4>Module 38: Power BI for Low-Vision Users</h4>
-<ul class="syllabus-list">
-          <li>Windows magnifier.</li>
-          <li>Display scaling.</li>
-          <li>Zoom settings.</li>
-          <li>High-contrast themes.</li>
-          <li>Custom colour selection.</li>
-          <li>Font size considerations.</li>
-          <li>Accessible chart selection.</li>
-          <li>Visual spacing.</li>
-          <li>Dashboard readability.</li>
-          <li>Avoiding colour-only indicators.</li>
-          <li>Clear labels and titles.</li>
-          <li>Accessible report layouts.</li>
-        </ul>
-        <h4>Practice in the tool:</h4>
-        <p>set high contrast, magnification and a larger font, and complete one task</p>
-        <p>that way</p>
-        <h4>This week’s assessed work: Assignment 19.</h4>
-        <p>Build a sales report.</p>
-        <p>Deliverable: The finished assignment, handed in at the end of the week. Marked on: It answers what the assignment asks; it is handed in on time; it works with a screen reader.</p>
-        <h3>Week 20</h3>
-        <h4>Module 39: Power BI for People with Disabilities</h4>
-<ul class="syllabus-list">
-          <li>Accessible learning environment.</li>
-          <li>Keyboard-only operation.</li>
-          <li>Alternative input devices.</li>
-          <li>Voice access.</li>
-          <li>Speech recognition.</li>
-          <li>Switch-access considerations.</li>
-          <li>Accessible documentation.</li>
-          <li>Cognitive accessibility.</li>
-          <li>Clear navigation structures.</li>
-          <li>Simplified dashboard layouts.</li>
-          <li>Accessible charts and tables.</li>
-          <li>Testing with disabled users.</li>
-          <li>Universal design principles.</li>
-        </ul>
-        <h4>Practice in the tool:</h4>
-        <p>make one report usable with the keyboard only, and remove every colour-</p>
-        <p>only signal in it</p>
-        <h4>Module 40: Advanced Accessibility Testing</h4>
-<ul class="syllabus-list">
-          <li>Accessibility checker.</li>
-          <li>Alt text for visuals.</li>
-          <li>Reading order.</li>
-          <li>Tab order.</li>
-          <li>Keyboard focus.</li>
-          <li>Accessible report titles.</li>
-          <li>Descriptive chart names.</li>
-          <li>Meaningful labels.</li>
-          <li>Colour contrast testing.</li>
-          <li>Screen-reader testing.</li>
-          <li>Accessibility documentation.</li>
-          <li>Creating an accessible dashboard checklist.</li>
-        </ul>
-        <h4>Practice in the tool:</h4>
-        <p>run the accessibility checker, fix what it reports, and test the report with</p>
-        <p>two screen readers</p>
-        <h4>This week’s assessed work: Assignment 20.</h4>
-        <p>Publish a report to Power BI Service.</p>
-        <p>Deliverable: The finished assignment, handed in at the end of the week. Marked on: It answers what the assignment asks; it is handed in on time; it works with a screen reader.</p>
-        <h3>Week 21</h3>
-        <h4>PART 9: REAL-WORLD BUSINESS APPLICATIONS</h4>
-        <h4>Module 41: Sales Analytics</h4>
-<ul class="syllabus-list">
-          <li>Sales data understanding.</li>
-          <li>Revenue analysis.</li>
-          <li>Product-wise sales.</li>
-          <li>Region-wise sales.</li>
-          <li>Monthly sales trends.</li>
-          <li>Salesperson performance.</li>
-          <li>Sales target versus achievement.</li>
-          <li>Profitability analysis.</li>
-          <li>Customer segmentation.</li>
-          <li>Sales forecasting overview.</li>
-        </ul>
-        <h4>Practice in the tool:</h4>
-        <p>build a sales report with revenue, growth and a top-ten table, and write its</p>
-        <p>findings in three sentences</p>
-        <h4>Module 42: Financial Analytics</h4>
-<ul class="syllabus-list">
-          <li>Introduction to financial dashboards.</li>
-          <li>Revenue and expense analysis.</li>
-          <li>Profit and loss reporting.</li>
-          <li>Balance sheet reporting.</li>
-          <li>Cash flow analysis.</li>
-          <li>Budget versus actual.</li>
-          <li>Variance analysis.</li>
-          <li>Profit margin analysis.</li>
-          <li>Financial KPIs.</li>
-          <li>Financial performance dashboard.</li>
-        </ul>
-        <h4>Practice in the tool:</h4>
-        <p>build a profit and loss dashboard with margin and variance, and check</p>
-        <p>every figure against the source</p>
-        <h4>This week’s assessed work: Assignment 21.</h4>
-        <p>Configure gateway and refresh concepts.</p>
-        <p>Deliverable: The finished assignment, handed in at the end of the week. Marked on: It answers what the assignment asks; it is handed in on time; it works with a screen reader.</p>
-        <h3>Week 22</h3>
-        <h4>Module 43: HR Analytics</h4>
-<ul class="syllabus-list">
-          <li>Introduction to HR analytics.</li>
-          <li>Employee database.</li>
-          <li>Employee headcount.</li>
-          <li>Recruitment analytics.</li>
-          <li>Attrition analysis.</li>
-          <li>Employee turnover.</li>
-          <li>Attendance analysis.</li>
-          <li>Leave management.</li>
-          <li>Training analytics.</li>
-          <li>Employee performance.</li>
-          <li>Gender and department distribution.</li>
-          <li>Workforce planning.</li>
-          <li>HR KPI dashboard.</li>
-        </ul>
-        <h4>Practice in the tool:</h4>
-        <p>build an HR dashboard with headcount, attrition and tenure, and explain</p>
-        <p>one trend it shows</p>
-        <h4>Module 44: Marketing Analytics</h4>
-<ul class="syllabus-list">
-          <li>Introduction to marketing analytics.</li>
-          <li>Campaign performance.</li>
-          <li>Lead generation.</li>
-          <li>Conversion rates.</li>
-          <li>Customer acquisition cost.</li>
-          <li>Customer lifetime value.</li>
-          <li>Website analytics.</li>
-          <li>Social media performance.</li>
-          <li>Marketing ROI.</li>
-          <li>Campaign dashboard.</li>
-        </ul>
-        <h4>Practice in the tool:</h4>
-        <p>build a campaign dashboard with reach, conversion and cost per</p>
-        <p>acquisition</p>
-        <h4>This week’s assessed work: Assignment 22.</h4>
-        <p>Implement row-level security.</p>
-        <p>Deliverable: The finished assignment, handed in at the end of the week. Marked on: It answers what the assignment asks; it is handed in on time; it works with a screen reader.</p>
-        <h3>Week 23</h3>
-        <h4>Module 45: Operations and Supply Chain Analytics</h4>
-<ul class="syllabus-list">
-          <li>Inventory management.</li>
-          <li>Stock analysis.</li>
-          <li>Warehouse performance.</li>
-          <li>Supplier performance.</li>
-          <li>Procurement analytics.</li>
-          <li>Order fulfilment.</li>
-          <li>Delivery performance.</li>
-          <li>Logistics analytics.</li>
-          <li>Supply chain KPIs.</li>
-          <li>Operations dashboard.</li>
-        </ul>
-        <h4>Practice in the tool:</h4>
-        <p>build a supply chain dashboard with stock, lead time and a count of late</p>
-        <p>deliveries</p>
-        <h4>Module 46: Banking and Investment Analytics</h4>
-<ul class="syllabus-list">
-          <li>Banking data analytics.</li>
-          <li>Loan portfolio analysis.</li>
-          <li>Deposit analysis.</li>
-          <li>Credit risk reporting.</li>
-          <li>NPA analysis.</li>
-          <li>Branch performance.</li>
-          <li>Mutual fund dashboard.</li>
-          <li>Portfolio allocation analysis.</li>
-          <li>Stock market data visualization.</li>
-          <li>Investment performance dashboard.</li>
-          <li>Financial ratio visualization.</li>
-          <li>Risk and return analysis.</li>
-        </ul>
-        <h4>Practice in the tool:</h4>
-        <p>build a portfolio dashboard with return, risk and allocation, and write the</p>
-        <p>disclaimer line for it</p>
-        <h4>This week’s assessed work: Assignment 23.</h4>
-        <p>Optimize a Power BI report.</p>
-        <p>Deliverable: The finished assignment, handed in at the end of the week. Marked on: It answers what the assignment asks; it is handed in on time; it works with a screen reader.</p>
-        <h3>Week 24</h3>
-        <h4>PART 10: ADVANCED PROJECTS</h4>
-        <h4>Module 47: Project 1 – Sales Performance Dashboard</h4>
-<ul class="syllabus-list">
-          <li>Collect sales dataset.</li>
-          <li>Import Excel data.</li>
-          <li>Clean data using Power Query.</li>
-          <li>Build relationships.</li>
-          <li>Create DAX measures.</li>
-          <li>Calculate total revenue.</li>
-          <li>Calculate total profit.</li>
-          <li>Calculate profit margin.</li>
-          <li>Create sales charts.</li>
-          <li>Create regional analysis.</li>
-          <li>Create product analysis.</li>
-          <li>Create interactive dashboard.</li>
-          <li>Publish the report.</li>
-          <li>Test accessibility.</li>
-        </ul>
-        <h4>Practice in the tool:</h4>
-        <p>build the sales performance dashboard end to end, with its data model, its</p>
-        <p>measures and its alt text</p>
-        <h4>Module 48: Project 2 – HR Analytics Dashboard</h4>
-<ul class="syllabus-list">
-          <li>Collect employee dataset.</li>
-          <li>Import employee records.</li>
-          <li>Clean employee data.</li>
-          <li>Create employee measures.</li>
-          <li>Calculate headcount.</li>
-          <li>Calculate attrition rate.</li>
-          <li>Analyse recruitment.</li>
-          <li>Analyse department performance.</li>
-          <li>Create employee dashboard.</li>
-          <li>Add interactive filters.</li>
-          <li>Implement role-level security.</li>
-          <li>Perform accessibility testing.</li>
-        </ul>
-        <h4>Practice in the tool:</h4>
-        <p>build the HR analytics dashboard end to end, and test it with a screen</p>
-        <p>reader</p>
-        <h4>This week’s assessed work: Assignment 24.</h4>
-        <p>Connect Power BI with SQL.</p>
-        <p>Deliverable: The finished assignment, handed in at the end of the week. Marked on: It answers what the assignment asks; it is handed in on time; it works with a screen reader.</p>
-        <h3>Week 25</h3>
-        <h4>Module 49: Project 3 – Financial Dashboard</h4>
-<ul class="syllabus-list">
-          <li>Collect financial statements.</li>
-          <li>Import revenue data.</li>
-          <li>Import expenses.</li>
-          <li>Create financial data model.</li>
-          <li>Calculate gross profit.</li>
-          <li>Calculate net profit.</li>
-          <li>Calculate operating margin.</li>
-          <li>Create cash flow analysis.</li>
-          <li>Create budget versus actual.</li>
-          <li>Build financial dashboard.</li>
-          <li>Add financial KPIs.</li>
-          <li>Prepare executive report.</li>
-        </ul>
-        <h4>Practice in the tool:</h4>
-        <p>build the financial dashboard end to end, and check every figure against</p>
-        <p>the source data</p>
-        <h4>This week’s assessed work: Assignment 25.</h4>
-        <p>Integrate Excel and Power BI.</p>
-        <p>Deliverable: The finished assignment, handed in at the end of the week. Marked on: It answers what the assignment asks; it is handed in on time; it works with a screen reader.</p>
-        <h3>Week 26</h3>
-        <h4>Module 50: Project 4 – Stock Market Dashboard</h4>
-<ul class="syllabus-list">
-          <li>Understand financial market datasets.</li>
-          <li>Import historical stock prices.</li>
-          <li>Understand OHLC data.</li>
-          <li>Analyse daily returns.</li>
-          <li>Calculate percentage change.</li>
-          <li>Calculate moving averages.</li>
-          <li>Compare multiple stocks.</li>
-          <li>Analyse sector performance.</li>
-          <li>Create price trend charts.</li>
-          <li>Create volume analysis.</li>
-          <li>Build investment dashboard.</li>
-          <li>Add date and stock filters.</li>
-        </ul>
-        <h4>Practice in the tool:</h4>
-        <p>build the stock market dashboard end to end, with its date table and its</p>
-        <p>time intelligence measures</p>
-        <h4>This week’s assessed work: Assignment 26.</h4>
-        <p>Practise Python and Power BI integration.</p>
-        <p>Deliverable: The finished assignment, handed in at the end of the week. Marked on: It answers what the assignment asks; it is handed in on time; it works with a screen reader.</p>
-        <h3>Week 27</h3>
-        <h4>Module 51: Project 5 – E-commerce Analytics Dashboard</h4>
-<ul class="syllabus-list">
-          <li>Customer data.</li>
-          <li>Order data.</li>
-          <li>Product data.</li>
-          <li>Revenue analysis.</li>
-          <li>Customer segmentation.</li>
-          <li>Repeat purchase analysis.</li>
-          <li>Average order value.</li>
-          <li>Product performance.</li>
-          <li>Return analysis.</li>
-          <li>Build e-commerce dashboard.</li>
-        </ul>
-        <h4>Practice in the tool:</h4>
-        <p>build the e-commerce dashboard end to end, from the data model to the</p>
-        <p>published report</p>
-        <h4>This week’s assessed work: Assignment 27.</h4>
-        <p>Explore Microsoft Fabric.</p>
-        <p>Deliverable: The finished assignment, handed in at the end of the week. Marked on: It answers what the assignment asks; it is handed in on time; it works with a screen reader.</p>
-        <h3>Week 28</h3>
-        <h4>Module 52: Project 6 – Complete Business Intelligence Project</h4>
-<ul class="syllabus-list">
-          <li>Identify a business problem.</li>
-          <li>Define business requirements.</li>
-          <li>Collect data.</li>
-          <li>Connect multiple data sources.</li>
-          <li>Clean and transform data.</li>
-          <li>Create data model.</li>
-          <li>Write advanced DAX.</li>
-          <li>Create multiple reports.</li>
-          <li>Create executive dashboard.</li>
-          <li>Configure security.</li>
-          <li>Optimize performance.</li>
-          <li>Publish to Power BI Service.</li>
-          <li>Prepare project documentation.</li>
-          <li>Present business insights.</li>
-        </ul>
-        <h4>Practice in the tool:</h4>
-        <p>build the complete business intelligence project: model, measures,</p>
-        <p>dashboard, documentation and presentation</p>
-        <h4>This week’s assessed work: Assignment 28.</h4>
-        <p>Explore AI features in Power BI.</p>
-        <p>Deliverable: The finished assignment, handed in at the end of the week. Marked on: It answers what the assignment asks; it is handed in on time; it works with a screen reader.</p>
-        <h3>Week 29</h3>
-        <h4>PART 11: JOB AND CAREER PREPARATION</h4>
-        <h4>Module 53: Power BI Interview Preparation</h4>
-<ul class="syllabus-list">
-          <li>Basic Power BI interview questions.</li>
-          <li>Intermediate Power BI questions.</li>
-          <li>Advanced Power BI questions.</li>
-          <li>Power Query interview questions.</li>
-          <li>DAX interview questions.</li>
-          <li>Data modelling questions.</li>
-          <li>SQL and Power BI questions.</li>
-          <li>Dashboard design questions.</li>
-          <li>Scenario-based questions.</li>
-          <li>Real-world problem-solving questions.</li>
-        </ul>
-        <h4>Practice in the tool:</h4>
-        <p>answer ten Power BI interview questions aloud, and demonstrate two of</p>
-        <p>them in the tool</p>
-        <h4>This week’s assessed work: Assignment 29.</h4>
-        <p>Perform screen-reader accessibility testing.</p>
-        <p>Deliverable: The finished assignment, handed in at the end of the week. Marked on: It answers what the assignment asks; it is handed in on time; it works with a screen reader.</p>
-        <h3>Week 30</h3>
-        <h4>Module 54: DAX Interview Practice</h4>
-<ul class="syllabus-list">
-          <li>SUM versus SUMX.</li>
-          <li>COUNT versus COUNTROWS.</li>
-          <li>Measure versus calculated column.</li>
-          <li>CALCULATE function.</li>
-          <li>FILTER function.</li>
-          <li>ALL versus ALLSELECTED.</li>
-          <li>RELATED versus LOOKUPVALUE.</li>
-          <li>Row context versus filter context.</li>
-          <li>Time intelligence.</li>
-          <li>Advanced DAX scenarios.</li>
-        </ul>
-        <h4>Practice in the tool:</h4>
-        <p>write five DAX measures from interview-style prompts, and explain each</p>
-        <p>one aloud</p>
-        <h4>This week’s assessed work: Assignment 30.</h4>
-        <p>Design a low-vision-friendly dashboard.</p>
-        <p>Deliverable: The finished assignment, handed in at the end of the week. Marked on: It answers what the assignment asks; it is handed in on time; it works with a screen reader.</p>
-        <h3>Week 31</h3>
-        <h4>Module 55: Resume and Portfolio Development</h4>
-<ul class="syllabus-list">
-          <li>Creating a Power BI resume.</li>
-          <li>Listing technical skills.</li>
-          <li>Writing project descriptions.</li>
-          <li>Creating a project portfolio.</li>
-          <li>Publishing portfolio reports.</li>
-          <li>Writing LinkedIn project descriptions.</li>
-          <li>Preparing GitHub documentation.</li>
-          <li>Creating project screenshots.</li>
-          <li>Recording project demonstrations.</li>
-          <li>Presenting business insights.</li>
-        </ul>
-        <h4>Practice in the tool:</h4>
-        <p>publish two dashboards with a written description of each, and add them</p>
-        <p>to your resume</p>
-        <h4>This week’s assessed work: Assignment 31.</h4>
-        <p>Build a sales analytics project.</p>
-        <p>Deliverable: The finished assignment, handed in at the end of the week. Marked on: It answers what the assignment asks; it is handed in on time; it works with a screen reader.</p>
-        <h3>Week 32</h3>
-        <h4>Module 56: Practical Business Case Studies</h4>
-<ul class="syllabus-list">
-          <li>Retail business case study.</li>
-          <li>Banking case study.</li>
-          <li>Healthcare analytics case study.</li>
-          <li>HR analytics case study.</li>
-          <li>Manufacturing case study.</li>
-          <li>E-commerce case study.</li>
-          <li>Financial services case study.</li>
-          <li>Customer analytics case study.</li>
-          <li>Supply chain case study.</li>
-          <li>Business decision-making exercises.</li>
-        </ul>
-        <h4>Practice in the tool:</h4>
-        <p>work through one business case study end to end, and write the</p>
-        <p>recommendation it supports</p>
-        <h4>This week’s assessed work: Assignment 32.</h4>
-        <p>Build an HR analytics project.</p>
-        <p>Deliverable: The finished assignment, handed in at the end of the week. Marked on: It answers what the assignment asks; it is handed in on time; it works with a screen reader.</p>
-        <h3>Week 33</h3>
-        <h4>PART 12: FINAL PROFESSIONAL DEVELOPMENT</h4>
-        <h4>Module 57: Power BI Best Practices</h4>
-<ul class="syllabus-list">
-          <li>Data cleaning standards.</li>
-          <li>Naming conventions.</li>
-          <li>Data model documentation.</li>
-          <li>DAX best practices.</li>
-          <li>Dashboard design standards.</li>
-          <li>Report performance.</li>
-          <li>Data security.</li>
-          <li>Version management.</li>
-          <li>Report maintenance.</li>
-          <li>Documentation.</li>
-        </ul>
-        <h4>Practice in the tool:</h4>
-        <p>review one of your reports against ten best practices, and fix what fails</p>
-        <h4>This week’s assessed work: Assignment 33.</h4>
-        <p>Build a financial analytics project.</p>
-        <p>Deliverable: The finished assignment, handed in at the end of the week. Marked on: It answers what the assignment asks; it is handed in on time; it works with a screen reader.</p>
-        <h3>Week 34</h3>
-        <h4>Module 58: Real-World Reporting Automation</h4>
-<ul class="syllabus-list">
-          <li>Scheduled refresh.</li>
-          <li>Automated data connections.</li>
-          <li>Power BI subscriptions.</li>
-          <li>Power Automate introduction.</li>
-          <li>Email reporting workflows.</li>
-          <li>Automated alerts.</li>
-          <li>Exporting reports.</li>
-          <li>Report distribution.</li>
-          <li>Workflow automation.</li>
-          <li>Monitoring refresh failures.</li>
-        </ul>
-        <h4>Practice in the tool:</h4>
-        <p>schedule a refresh, set an alert, and show the report updating without</p>
-        <p>anyone touching it</p>
-        <h4>This week’s assessed work: Assignment 34.</h4>
-        <p>Build an investment analytics project.</p>
-        <p>Deliverable: The finished assignment, handed in at the end of the week. Marked on: It answers what the assignment asks; it is handed in on time; it works with a screen reader.</p>
-        <h3>Week 35</h3>
-        <h4>Module 59: Final Practical Assessment</h4>
-<ul class="syllabus-list">
-          <li>Data import test.</li>
-          <li>Data cleaning test.</li>
-          <li>Data modelling test.</li>
-          <li>DAX test.</li>
-          <li>Visualization test.</li>
-          <li>Dashboard development test.</li>
-          <li>Power BI Service test.</li>
-          <li>Accessibility test.</li>
-          <li>Performance optimization test.</li>
-          <li>Business presentation.</li>
-        </ul>
-        <h4>Practice in the tool:</h4>
-        <p>sit the final practical assessment: build a dashboard from an unseen</p>
-        <p>dataset under time</p>
-        <h4>This week’s assessed work: Assignment 35.</h4>
-        <p>Complete a business intelligence case study.</p>
-        <p>Deliverable: The finished assignment, handed in at the end of the week. Marked on: It answers what the assignment asks; it is handed in on time; it works with a screen reader.</p>
-        <h3>Week 36</h3>
-        <h4>Module 60: Final Capstone Project</h4>
-<ul class="syllabus-list">
-          <li>Select a business domain.</li>
-          <li>Identify a business problem.</li>
-          <li>Collect relevant datasets.</li>
-          <li>Connect at least two data sources.</li>
-          <li>Clean data using Power Query.</li>
-          <li>Design a star schema.</li>
-          <li>Create at least 15 DAX measures.</li>
-          <li>Build at least three report pages.</li>
-          <li>Create interactive dashboards.</li>
-          <li>Implement appropriate security.</li>
-          <li>Optimize the report.</li>
-          <li>Publish the report where licensing permits.</li>
-          <li>Conduct accessibility testing.</li>
-          <li>Prepare documentation.</li>
-          <li>Deliver a final presentation.</li>
-        </ul>
-        <h4>Practice in the tool:</h4>
-        <p>complete the capstone project and present it, with the examiner hearing</p>
-        <p>the screen reader read the report</p>
-        <h4>This week’s assessed work: Assignment 36.</h4>
-        <p>Complete the final capstone project and</p>
-        <p>presentation. Deliverable: The finished assignment, handed in at the end of the week. Marked on: It answers what the assignment asks; it is handed in on time; it works with a screen reader.</p>
-        <h2>Assessment and certificate</h2>
-        <p>Weights:</p>
-<ul class="syllabus-list">
-          <li>Coursework, meaning the six dashboard projects and the weekly assignments: 40 percent.</li>
-          <li>Final practical, a task done live or recorded with a time limit: 30 percent.</li>
-          <li>Spoken walkthrough and questions on one project: 20 percent.</li>
-          <li>Attendance and participation: 10 percent.</li>
-          <li>Total: 100 percent.</li>
-        </ul>
-        <p>The pass rule:</p>
-<ul class="syllabus-list">
-          <li>40 percent or more overall, and</li>
-          <li>at least 40 percent on the final practical, and</li>
-          <li>all six dashboard projects submitted and the capstone presented.</li>
-        </ul>
-        <p>Grades: Pass 40 to 54. Merit 55 to 69. Distinction 70 and above. The score is printed on the certificate, not only the grade. Feedback is spoken and comes within three days of each piece of work. The final practical is a timed task on an unseen dataset: build a small dashboard in ninety minutes, with the examiner hearing the screen reader read the report, its alt text and the keyboard navigation. The certificate states the course name and level, the length and total hours, the date of completion, the overall score and grade, the assessment method in one line, the six dashboard projects and the capstone, a certificate ID, and the address accessibleknowledgehub@gmail.com for an employer to verify it.</p>
-        <h2>Accessibility</h2>
-<ul class="syllabus-list">
-          <li>The screen reader is on from the first minute of the first class. No lesson begins with “look at the screen”.</li>
-          <li>NVDA is the default; the JAWS route is given wherever the keys or the announcements differ.</li>
-          <li>Every task is keyboard only, taught as keys named aloud in order.</li>
-          <li>The student is taught to hear the context: the field list, the visual that has focus, the values read from a table or matrix, and the alt text that is read in place of a chart</li>
-          <li>Every handout is a tagged PDF or a Word file with real headings. Every chart, image or diagram that carries meaning has alt text, and the course teaches the student to write it.</li>
-          <li>Versions are pinned: Windows 11, Power BI Desktop on the current release, Power BI Service, Microsoft Excel, SQL Server with SQL Server Management Studio, Power Query, DAX Studio, Tabular Editor, Python, Visual Studio Code, Microsoft Fabric, NVDA 2024 or later, JAWS 2024 or later, and Windows Magnifier.</li>
-          <li>Extra time of 25 percent is given in every assessment by default, and more on request.</li>
-          <li>The final practical is done in the tool itself, with the examiner hearing the screen reader output. No task needs a mouse, colour, drag and drop, or an image-only question.</li>
-          <li>Class recordings and a written summary of each class are provided.</li>
-        </ul>
-        <p>Accessible Study Hub exists to teach this subject to visually impaired people, low vision people and people with disabilities. Every class in this course is built so that a visually impaired or low vision student can follow it from the first minute without asking for an exception: the screen reader is on, the keyboard does the work, and the material is written to be heard.</p>
-        <h2>What comes next</h2>
-        <p>Power BI Basic and Power BI Advanced cover the same ground in two shorter courses, and Power BI Complete is the whole route in one. A student who wants the data work behind the dashboard should take SQL Complete, and a student who wants the analysis beyond it should take Excel for Finance or the stock market courses.</p>
-        <h2>Disclaimer</h2>
-        <p>This course is for education. It is not advice, and nothing in it is a recommendation to act in any particular way. Every decision a student takes with what they learn here is their own.</p>
-        <h2>Weekly class schedule</h2>
-        <p>Every week follows this structure: MONDAY – CONCEPTS</p>
-<ul class="syllabus-list">
-          <li>Introduce the topic.</li>
-          <li>Explain important terminology.</li>
-          <li>Explain the theoretical concepts.</li>
-          <li>Demonstrate real-world applications.</li>
-        </ul>
-        <p>TUESDAY – SOFTWARE PRACTICE</p>
-<ul class="syllabus-list">
-          <li>Demonstrate the topic in Power BI.</li>
-          <li>Explain the interface.</li>
-          <li>Perform basic exercises.</li>
-          <li>Practise keyboard navigation.</li>
-        </ul>
-        <p>WEDNESDAY – GUIDED PRACTICE</p>
-<ul class="syllabus-list">
-          <li>Solve practical examples.</li>
-          <li>Work with sample datasets.</li>
-          <li>Perform exercises independently.</li>
-          <li>Revise Monday and Tuesday concepts.</li>
-        </ul>
-        <p>THURSDAY – ADVANCED PRACTICE</p>
-<ul class="syllabus-list">
-          <li>Solve business problems.</li>
-          <li>Perform advanced exercises.</li>
-          <li>Work on DAX and dashboard tasks.</li>
-          <li>Test screen-reader accessibility.</li>
-        </ul>
-        <p>FRIDAY – ASSESSMENT AND ASSIGNMENT</p>
-<ul class="syllabus-list">
-          <li>Weekly revision.</li>
-          <li>Practical examination.</li>
-          <li>Short quiz.</li>
-          <li>Assignment submission.</li>
-          <li>Doubt-clearing session.</li>
-        </ul>
-        <h2>Accessibility requirements</h2>
-        <p>Every instructor must follow these teaching requirements:</p>
-<ul class="syllabus-list">
-          <li>Explain all steps verbally.</li>
-          <li>Never depend only on visual demonstrations.</li>
-          <li>Explain every button and menu.</li>
-          <li>Provide keyboard shortcuts.</li>
-          <li>Provide screen-reader-friendly notes.</li>
-          <li>Explain chart information in words.</li>
-          <li>Provide structured datasets.</li>
-          <li>Use accessible Excel practice files.</li>
-          <li>Avoid colour-only instructions.</li>
-          <li>Provide high-contrast examples.</li>
-          <li>Allow additional practice time.</li>
-          <li>Provide alternative assessment formats.</li>
-          <li>Test reports with NVDA, JAWS and Narrator.</li>
-          <li>Provide accessible assignments.</li>
-          <li>Give written instructions for every practical exercise.</li>
-        </ul>
-        <h2>Recommended software and tools</h2>
-<ul class="syllabus-list">
-          <li>Microsoft Power BI Desktop.</li>
-          <li>Power BI Service.</li>
-          <li>Microsoft Excel.</li>
-          <li>Microsoft SQL Server.</li>
-          <li>SQL Server Management Studio.</li>
-          <li>Power Query.</li>
-          <li>DAX Studio.</li>
-          <li>Tabular Editor.</li>
-          <li>Python.</li>
-          <li>Visual Studio Code.</li>
-          <li>Microsoft Fabric.</li>
-          <li>NVDA Screen Reader.</li>
-          <li>JAWS Screen Reader.</li>
-          <li>Windows Narrator.</li>
-          <li>Windows Magnifier.</li>
-        </ul>
-        <h2>Contact and credits</h2>
-        <p>Accessible Study Hub, Hyderabad, India Email: accessibleknowledgehub@gmail.com Prepared by Vishal Jain.</p>
+      <div class="course-buy">
+        <p class="course-price"><span class="visually-hidden">Rupees </span><span aria-hidden="true">Rs </span>5,500 <span class="price-mode">live with a group</span></p>
+        <p class="course-price"><span class="visually-hidden">Rupees </span><span aria-hidden="true">Rs </span>5,000 <span class="price-mode">recorded</span></p>
+        <!-- [BUY NOW BUTTON] Stage 3: a link to the enrolment form with this course and mode already filled in, plus "Or enrol by email" beside it. -->
+      </div>
+      <div class="course-tabs" data-course-tabs>
+        <div class="tablist" role="tablist" aria-label="Course sections">
+          <button type="button" role="tab" id="tab-overview" aria-controls="panel-overview" aria-selected="true" tabindex="0">Overview</button>
+          <button type="button" role="tab" id="tab-content" aria-controls="panel-content" aria-selected="false" tabindex="-1">Content</button>
+          <button type="button" role="tab" id="tab-projects" aria-controls="panel-projects" aria-selected="false" tabindex="-1">Projects</button>
+          <button type="button" role="tab" id="tab-assignments" aria-controls="panel-assignments" aria-selected="false" tabindex="-1">Assignments</button>
+        </div>
+        <div class="tabpanel" role="tabpanel" id="panel-overview" aria-labelledby="tab-overview" tabindex="0">
+          <h2>Overview</h2>
+          <h3>About this course</h3>
+          <p>This is the complete Power BI programme, from what business intelligence is to a published, accessible dashboard and a portfolio of six projects. It runs in sixty modules across twelve parts: the fundamentals of business intelligence and of Power BI itself, the interface, data sources and Power Query, the M language, data modelling with star and snowflake schemas and date tables, DAX from the first measure to time intelligence and advanced calculations, visualisation and dashboard design, advanced reporting, the Power BI Service and the gateway, row-level security and performance, the integrations with SQL, Excel, Python and R, Microsoft Fabric and the AI features, four modules on accessibility and assistive technology, six analytics modules across sales, finance, HR, marketing, operations and banking, six dashboard projects, interview preparation and portfolio work, business case studies, best practices, reporting automation, and a final practical assessment and capstone. Every module carries a practical exercise, every week carries one assignment, and the course ends in the capstone.</p>
+          <h3>Course at a glance</h3>
+<ul class="syllabus-list">
+            <li>Course: Power BI Complete</li>
+            <li>Group: Data and Programming</li>
+            <li>Provider: Accessible Study Hub</li>
+            <li>Level: Complete</li>
+            <li>Length: 9 months, 36 weeks</li>
+            <li>Total hours: about 540 hours of student work, of which 180 are live class hours</li>
+            <li>Classes: five one-hour classes a week, Monday to Friday, so 5 live hours a week</li>
+            <li>Weekend: Saturday and Sunday are for the week’s assignment. There are no classes at the weekend.</li>
+            <li>Class length: one hour</li>
+            <li>Modules: 60, two a week for the first twenty-four weeks and one a week after that</li>
+            <li>Format: taught screen-reader first and keyboard only, and taken live, recorded, or one to one</li>
+            <li>Screen readers: NVDA 2024 or later on Windows 11, with the JAWS 2024 route given wherever the keys differ, and Windows Narrator covered wherever the platform allows</li>
+            <li>Class size: 12 to 15 students</li>
+            <li>Teacher ratio: one teacher to 12 students, plus a teaching assistant above 12</li>
+            <li>Coursework: one piece of assessed work every week, taken from the weekly assignment set for that week, and six dashboard projects inside the course, ending in the capstone</li>
+            <li>Fee: Rs 5,500 live</li>
+            <li>Recorded: Rs 5,000</li>
+            <li>Self coaching, one to one: Rs 6,500</li>
+            <li>Status: Coming Soon</li>
+          </ul>
+          <h3>Three ways to take this course</h3>
+<ul class="syllabus-list">
+            <li>Recorded. The classes are watched at any time, to suit the student’s own schedule.</li>
+            <li>Live stream with other members. The class runs live with a group, and the timing is decided by what suits the majority of that group.</li>
+            <li>Self coaching, one to one. The student works at a time they choose, to their own schedule, with the teacher to themselves.</li>
+          </ul>
+          <p>The three fees are in Course at a glance.</p>
+          <h3>Course introduction</h3>
+          <p>A dashboard is a picture of a decision. That is what makes it worth learning, and it is also what makes it hard for a screen-reader user: the picture carries the meaning, and a picture is not information to someone who cannot see it. This course teaches Power BI and teaches it so that everything built in it can be read aloud. It starts at what business intelligence is and ends with a published, accessible dashboard and a portfolio of six projects. The order is the order the work is done in: connect and clean the data, model it, write the calculations, build the visuals, publish them, secure them, and make them readable. Accessibility is not a chapter at the end. Four of the sixty modules are given to it, and the rest are taught with the screen reader running, the keyboard doing the work, and the alt text written to state the finding rather than the chart type.</p>
+          <h3>What you will be able to do</h3>
+<ul class="syllabus-list">
+            <li>Understand Business Intelligence.</li>
+            <li>Work with multiple data sources.</li>
+            <li>Clean and transform datasets.</li>
+            <li>Use Power Query.</li>
+            <li>Write M language expressions.</li>
+            <li>Design data models.</li>
+            <li>Write basic and advanced DAX.</li>
+            <li>Develop professional dashboards.</li>
+            <li>Build interactive reports.</li>
+            <li>Use SQL with Power BI.</li>
+            <li>Publish and share reports.</li>
+            <li>Configure data security.</li>
+            <li>Optimize report performance.</li>
+            <li>Work with Microsoft Fabric fundamentals.</li>
+            <li>Develop accessible dashboards.</li>
+            <li>Complete real-world analytics projects.</li>
+            <li>Prepare for Power BI developer and data analyst interviews.</li>
+            <li>Build a professional Power BI portfolio.</li>
+          </ul>
+          <h3>Prerequisites</h3>
+<ul class="syllabus-list">
+            <li>You can use a computer and a keyboard, or you have passed Basic Computer.</li>
+            <li>You can open a spreadsheet and read a table of data, or you have passed Microsoft Excel Basic.</li>
+            <li>You have Windows 10 or later with Power BI Desktop installed, and a screen reader you can read a window with.</li>
+            <li>No previous Power BI experience is needed.</li>
+          </ul>
+          <h3>How the course is taught</h3>
+<ul class="syllabus-list">
+            <li>Every class is demonstrated live with the screen reader speaking, and the student follows along on their own machine.</li>
+            <li>Every task is taught from the keyboard, with the keys named aloud in order. Nothing depends on a mouse, on colour, or on seeing the screen.</li>
+            <li>NVDA is the default screen reader. Where JAWS needs a different key or a different setting, both routes are given.</li>
+            <li>Every module carries a practice task in the tool. The modules in a week give that week’s practice, and the week’s single piece of assessed work is set out separately below them.</li>
+            <li>Every week carries one piece of assessed work. It is marked within three days with spoken feedback that names one thing to keep and one thing to change.</li>
+            <li>A failed project may be resubmitted once, within a week, and the resubmission is marked rather than the first attempt.</li>
+            <li>The student receives every handout as a tagged PDF or a Word file with real headings, so it can be navigated by heading with a screen reader.</li>
+          </ul>
+          <h3>Accessibility</h3>
+<ul class="syllabus-list">
+            <li>The screen reader is on from the first minute of the first class. No lesson begins with “look at the screen”.</li>
+            <li>NVDA is the default; the JAWS route is given wherever the keys or the announcements differ.</li>
+            <li>Every task is keyboard only, taught as keys named aloud in order.</li>
+            <li>The student is taught to hear the context: the field list, the visual that has focus, the values read from a table or matrix, and the alt text that is read in place of a chart</li>
+            <li>Every handout is a tagged PDF or a Word file with real headings. Every chart, image or diagram that carries meaning has alt text, and the course teaches the student to write it.</li>
+            <li>Versions are pinned: Windows 11, Power BI Desktop on the current release, Power BI Service, Microsoft Excel, SQL Server with SQL Server Management Studio, Power Query, DAX Studio, Tabular Editor, Python, Visual Studio Code, Microsoft Fabric, NVDA 2024 or later, JAWS 2024 or later, and Windows Magnifier.</li>
+            <li>Extra time of 25 percent is given in every assessment by default, and more on request.</li>
+            <li>The final practical is done in the tool itself, with the examiner hearing the screen reader output. No task needs a mouse, colour, drag and drop, or an image-only question.</li>
+            <li>Class recordings and a written summary of each class are provided.</li>
+          </ul>
+          <p>Accessible Study Hub exists to teach this subject to visually impaired people, low vision people and people with disabilities. Every class in this course is built so that a visually impaired or low vision student can follow it from the first minute without asking for an exception: the screen reader is on, the keyboard does the work, and the material is written to be heard.</p>
+          <h3>What comes next</h3>
+          <p>Power BI Basic and Power BI Advanced cover the same ground in two shorter courses, and Power BI Complete is the whole route in one. A student who wants the data work behind the dashboard should take SQL Complete, and a student who wants the analysis beyond it should take Excel for Finance or the stock market courses.</p>
+          <h3>Accessibility requirements</h3>
+          <p>Every instructor must follow these teaching requirements:</p>
+<ul class="syllabus-list">
+            <li>Explain all steps verbally.</li>
+            <li>Never depend only on visual demonstrations.</li>
+            <li>Explain every button and menu.</li>
+            <li>Provide keyboard shortcuts.</li>
+            <li>Provide screen-reader-friendly notes.</li>
+            <li>Explain chart information in words.</li>
+            <li>Provide structured datasets.</li>
+            <li>Use accessible Excel practice files.</li>
+            <li>Avoid colour-only instructions.</li>
+            <li>Provide high-contrast examples.</li>
+            <li>Allow additional practice time.</li>
+            <li>Provide alternative assessment formats.</li>
+            <li>Test reports with NVDA, JAWS and Narrator.</li>
+            <li>Provide accessible assignments.</li>
+            <li>Give written instructions for every practical exercise.</li>
+          </ul>
+          <h3>Recommended software and tools</h3>
+<ul class="syllabus-list">
+            <li>Microsoft Power BI Desktop.</li>
+            <li>Power BI Service.</li>
+            <li>Microsoft Excel.</li>
+            <li>Microsoft SQL Server.</li>
+            <li>SQL Server Management Studio.</li>
+            <li>Power Query.</li>
+            <li>DAX Studio.</li>
+            <li>Tabular Editor.</li>
+            <li>Python.</li>
+            <li>Visual Studio Code.</li>
+            <li>Microsoft Fabric.</li>
+            <li>NVDA Screen Reader.</li>
+            <li>JAWS Screen Reader.</li>
+            <li>Windows Narrator.</li>
+            <li>Windows Magnifier.</li>
+          </ul>
+        </div>
+        <div class="tabpanel" role="tabpanel" id="panel-content" aria-labelledby="tab-content" tabindex="0">
+          <h2>Content</h2>
+          <h3>Course outline</h3>
+          <p>The course runs for 36 weeks and 180 one-hour classes, and the 60 modules run two a week for the first twenty-four weeks and one a week after that, so the outline below shows the week each module starts. Classes run Monday to Friday, and Saturday and Sunday are for the week’s assignment. Module 1 is the introduction and starts from zero; the last module is the capstone, where everything in the course is brought together end to end.</p>
+            <h4>Week 1</h4>
+            <h5>PART 1: POWER BI FUNDAMENTALS</h5>
+            <h5>Module 1: Introduction to Business Intelligence</h5>
+<ul class="syllabus-list">
+            <li>What is Business Intelligence?</li>
+            <li>Meaning of Business Intelligence.</li>
+            <li>Importance of Business Intelligence.</li>
+            <li>Evolution of Business Intelligence.</li>
+            <li>Traditional reporting versus modern reporting.</li>
+            <li>What is data analytics?</li>
+            <li>What is data visualization?</li>
+            <li>What is business analytics?</li>
+            <li>Applications of Business Intelligence.</li>
+            <li>Real-world examples of BI.</li>
+            <li>Role of a Power BI developer.</li>
+            <li>Career opportunities in Business Intelligence.</li>
+          </ul>
+            <h5>Practice in the tool:</h5>
+          <p>explain business intelligence in your own words, list five real-world</p>
+          <p>applications, and name three roles that use it</p>
+            <h5>Module 2: Introduction to Microsoft Power BI</h5>
+<ul class="syllabus-list">
+            <li>What is Microsoft Power BI?</li>
+            <li>History of Power BI.</li>
+            <li>Features of Power BI.</li>
+            <li>Power BI architecture.</li>
+            <li>Power BI components.</li>
+            <li>Power BI Desktop.</li>
+            <li>Power BI Service.</li>
+            <li>Power BI Mobile.</li>
+            <li>Power BI Report Builder.</li>
+            <li>Power BI Gateway.</li>
+            <li>Power BI Embedded.</li>
+            <li>Power BI licensing.</li>
+            <li>Power BI Free versus Pro versus Premium/Fabric capacity options.</li>
+            <li>Power BI use cases.</li>
+          </ul>
+            <h5>Practice in the tool:</h5>
+          <p>open Power BI Desktop, name each component of the interface, and save</p>
+          <p>your first PBIX file</p>
+            <h5>This week’s assessed work: Assignment 1.</h5>
+          <p>Explain Business Intelligence and identify five</p>
+          <p>real-world applications. Deliverable: The finished assignment, handed in at the end of the week. Marked on: It answers what the assignment asks; it is handed in on time; it works with a screen reader.</p>
+            <h4>Week 2</h4>
+            <h5>Module 3: Installing and Setting Up Power BI</h5>
+<ul class="syllabus-list">
+            <li>System requirements.</li>
+            <li>Downloading Power BI Desktop.</li>
+            <li>Installing Power BI.</li>
+            <li>First-time configuration.</li>
+            <li>Understanding the welcome screen.</li>
+            <li>Creating a Microsoft account.</li>
+            <li>Understanding workspace options.</li>
+            <li>Saving Power BI files.</li>
+            <li>Understanding PBIX files.</li>
+            <li>Power BI interface introduction.</li>
+          </ul>
+            <h5>Practice in the tool:</h5>
+          <p>install Power BI Desktop, check the system requirements, and open a</p>
+          <p>saved file from the Start menu</p>
+            <h5>Module 4: Understanding Power BI Interface</h5>
+<ul class="syllabus-list">
+            <li>Home ribbon.</li>
+            <li>Insert ribbon.</li>
+            <li>Modeling ribbon.</li>
+            <li>View ribbon.</li>
+            <li>Optimize ribbon.</li>
+            <li>Report view.</li>
+            <li>Table view.</li>
+            <li>Model view.</li>
+            <li>Data pane.</li>
+            <li>Filters pane.</li>
+            <li>Visualizations pane.</li>
+            <li>Fields and data pane.</li>
+            <li>Formula bar.</li>
+            <li>Properties and formatting.</li>
+            <li>Navigation between views.</li>
+          </ul>
+            <h5>Practice in the tool:</h5>
+          <p>find every ribbon tab and all three views from the keyboard, and name</p>
+          <p>each pane aloud</p>
+            <h5>This week’s assessed work: Assignment 2.</h5>
+          <p>Install Power BI and identify all major interface</p>
+          <p>components. Deliverable: The finished assignment, handed in at the end of the week. Marked on: It answers what the assignment asks; it is handed in on time; it works with a screen reader.</p>
+            <h4>Week 3</h4>
+            <h5>PART 2: DATA SOURCES AND DATA IMPORT</h5>
+            <h5>Module 5: Understanding Data and Databases</h5>
+<ul class="syllabus-list">
+            <li>What is data?</li>
+            <li>Structured data.</li>
+            <li>Semi-structured data.</li>
+            <li>Unstructured data.</li>
+            <li>Rows and columns.</li>
+            <li>Tables and records.</li>
+            <li>Primary keys.</li>
+            <li>Foreign keys.</li>
+            <li>Relational databases.</li>
+            <li>Database management systems.</li>
+            <li>Data warehouses.</li>
+            <li>Data lakes.</li>
+            <li>Data marts.</li>
+            <li>Introduction to ETL and ELT.</li>
+          </ul>
+            <h5>Practice in the tool:</h5>
+          <p>open a sample dataset, describe its tables, columns and keys, and say</p>
+          <p>what each row represents</p>
+            <h5>Module 6: Connecting Different Data Sources</h5>
+<ul class="syllabus-list">
+            <li>Importing Excel files.</li>
+            <li>Importing CSV files.</li>
+            <li>Importing text files.</li>
+            <li>Connecting to SQL Server.</li>
+            <li>Connecting to MySQL.</li>
+            <li>Connecting to PostgreSQL.</li>
+            <li>Connecting to SharePoint.</li>
+            <li>Connecting to OneDrive.</li>
+            <li>Connecting to Web data.</li>
+            <li>Connecting to PDF data.</li>
+            <li>Connecting to JSON.</li>
+            <li>Connecting to XML.</li>
+            <li>Connecting to folders.</li>
+            <li>Connecting to Microsoft Access.</li>
+            <li>Understanding data source credentials.</li>
+          </ul>
+            <h5>Practice in the tool:</h5>
+          <p>connect to an Excel workbook, a CSV file and a SQL database in one</p>
+          <p>report and check the row counts</p>
+            <h5>This week’s assessed work: Assignment 3.</h5>
+          <p>Connect Power BI to Excel, CSV and SQL</p>
+          <p>datasets. Deliverable: The finished assignment, handed in at the end of the week. Marked on: It answers what the assignment asks; it is handed in on time; it works with a screen reader.</p>
+            <h4>Week 4</h4>
+            <h5>Module 7: Power Query Fundamentals</h5>
+<ul class="syllabus-list">
+            <li>Introduction to Power Query.</li>
+            <li>What is ETL?</li>
+            <li>Power Query Editor interface.</li>
+            <li>Queries and applied steps.</li>
+            <li>Loading data into Power Query.</li>
+            <li>Understanding query dependencies.</li>
+            <li>Renaming queries.</li>
+            <li>Removing columns.</li>
+            <li>Selecting columns.</li>
+            <li>Filtering rows.</li>
+            <li>Sorting data.</li>
+            <li>Removing duplicate records.</li>
+            <li>Replacing values.</li>
+            <li>Changing data types.</li>
+            <li>Renaming columns.</li>
+          </ul>
+            <h5>Practice in the tool:</h5>
+          <p>load a messy table into Power Query, remove a column, filter rows and</p>
+          <p>load the result</p>
+            <h5>Module 8: Power Query Advanced Data Cleaning</h5>
+<ul class="syllabus-list">
+            <li>Handling missing values.</li>
+            <li>Handling null values.</li>
+            <li>Removing blank rows.</li>
+            <li>Splitting columns.</li>
+            <li>Merging columns.</li>
+            <li>Extracting text.</li>
+            <li>Formatting text.</li>
+            <li>Trimming spaces.</li>
+            <li>Cleaning unwanted characters.</li>
+            <li>Replacing errors.</li>
+            <li>Handling inconsistent data.</li>
+            <li>Removing unwanted rows.</li>
+            <li>Filling values up and down.</li>
+            <li>Transposing data.</li>
+            <li>Pivoting columns.</li>
+            <li>Unpivoting columns.</li>
+            <li>Grouping data.</li>
+            <li>Index columns.</li>
+            <li>Conditional columns.</li>
+            <li>Custom columns.</li>
+          </ul>
+            <h5>Practice in the tool:</h5>
+          <p>clean a dataset with three wrong data types, two errors and duplicate</p>
+          <p>rows, and record each step</p>
+            <h5>This week’s assessed work: Assignment 4.</h5>
+          <p>Import and clean a sample dataset using Power</p>
+          <p>Query. Deliverable: The finished assignment, handed in at the end of the week. Marked on: It answers what the assignment asks; it is handed in on time; it works with a screen reader.</p>
+            <h4>Week 5</h4>
+            <h5>Module 9: Power Query Advanced Transformations</h5>
+<ul class="syllabus-list">
+            <li>Merge Queries.</li>
+            <li>Append Queries.</li>
+            <li>Merge versus Append.</li>
+            <li>Join types.</li>
+            <li>Inner join.</li>
+            <li>Left outer join.</li>
+            <li>Right outer join.</li>
+            <li>Full outer join.</li>
+            <li>Left anti join.</li>
+            <li>Right anti join.</li>
+            <li>Fuzzy matching.</li>
+            <li>Combining multiple Excel files.</li>
+            <li>Combining multiple CSV files.</li>
+            <li>Parameters in Power Query.</li>
+            <li>Query references.</li>
+            <li>Query duplication.</li>
+            <li>Managing query dependencies.</li>
+          </ul>
+            <h5>Practice in the tool:</h5>
+          <p>pivot, unpivot, group and merge in Power Query, then check the result</p>
+          <p>against the source</p>
+            <h5>Module 10: Introduction to M Language</h5>
+<ul class="syllabus-list">
+            <li>What is M language?</li>
+            <li>Introduction to Power Query M.</li>
+            <li>M language syntax.</li>
+            <li>Variables.</li>
+            <li>Expressions.</li>
+            <li>Let and In statements.</li>
+            <li>Data types.</li>
+            <li>Lists.</li>
+            <li>Records.</li>
+            <li>Tables.</li>
+            <li>Functions.</li>
+            <li>Custom functions.</li>
+            <li>Conditional statements.</li>
+            <li>Error handling.</li>
+            <li>Writing custom M queries.</li>
+            <li>Understanding advanced editor.</li>
+            <li>Reusable M functions.</li>
+          </ul>
+            <h5>Practice in the tool:</h5>
+          <p>write two M expressions by hand, one that changes a type and one that</p>
+          <p>adds a conditional column</p>
+            <h5>This week’s assessed work: Assignment 5.</h5>
+          <p>Perform data cleaning and transformation.</p>
+          <p>Deliverable: The finished assignment, handed in at the end of the week. Marked on: It answers what the assignment asks; it is handed in on time; it works with a screen reader.</p>
+            <h4>Week 6</h4>
+            <h5>PART 3: DATA MODELLING</h5>
+            <h5>Module 11: Data Modelling Fundamentals</h5>
+<ul class="syllabus-list">
+            <li>What is data modelling?</li>
+            <li>Importance of data modelling.</li>
+            <li>Database relationships.</li>
+            <li>One-to-one relationships.</li>
+            <li>One-to-many relationships.</li>
+            <li>Many-to-many relationships.</li>
+            <li>Active relationships.</li>
+            <li>Inactive relationships.</li>
+            <li>Cross-filter direction.</li>
+            <li>Cardinality.</li>
+            <li>Relationship management.</li>
+            <li>Referential integrity.</li>
+          </ul>
+            <h5>Practice in the tool:</h5>
+          <p>build a model of two tables with one relationship, and check that a filter</p>
+          <p>flows the right way</p>
+            <h5>Module 12: Star and Snowflake Schema</h5>
+<ul class="syllabus-list">
+            <li>Introduction to star schema.</li>
+            <li>Introduction to snowflake schema.</li>
+            <li>Fact tables.</li>
+            <li>Dimension tables.</li>
+            <li>Fact and dimension differences.</li>
+            <li>Primary and foreign keys.</li>
+            <li>Surrogate keys.</li>
+            <li>Date dimension.</li>
+            <li>Role-playing dimensions.</li>
+            <li>Slowly changing dimensions.</li>
+            <li>Star schema versus snowflake schema.</li>
+            <li>Designing an efficient data model.</li>
+          </ul>
+            <h5>Practice in the tool:</h5>
+          <p>turn a flat table into a star schema with one fact and three dimensions,</p>
+          <p>and explain the choice</p>
+            <h5>This week’s assessed work: Assignment 6.</h5>
+          <p>Merge and append multiple datasets.</p>
+          <p>Deliverable: The finished assignment, handed in at the end of the week. Marked on: It answers what the assignment asks; it is handed in on time; it works with a screen reader.</p>
+            <h4>Week 7</h4>
+            <h5>Module 13: Date Tables and Time Intelligence Preparation</h5>
+<ul class="syllabus-list">
+            <li>Importance of date tables.</li>
+            <li>Creating a calendar table.</li>
+            <li>Date hierarchy.</li>
+            <li>Year.</li>
+            <li>Quarter.</li>
+            <li>Month.</li>
+            <li>Week.</li>
+            <li>Day.</li>
+            <li>Financial year.</li>
+            <li>Fiscal calendar.</li>
+            <li>Mark as date table.</li>
+            <li>Working with multiple date columns.</li>
+          </ul>
+            <h5>Practice in the tool:</h5>
+          <p>create a date table, mark it as a date table, and add year, quarter and</p>
+          <p>month columns</p>
+            <h5>PART 4: DAX – DATA ANALYSIS EXPRESSIONS</h5>
+            <h5>Module 14: Introduction to DAX</h5>
+<ul class="syllabus-list">
+            <li>What is DAX?</li>
+            <li>Importance of DAX.</li>
+            <li>DAX syntax.</li>
+            <li>DAX functions.</li>
+            <li>Calculated columns.</li>
+            <li>Measures.</li>
+            <li>Calculated tables.</li>
+            <li>Measures versus calculated columns.</li>
+            <li>Understanding row context.</li>
+            <li>Understanding filter context.</li>
+            <li>Context transition.</li>
+            <li>Evaluation context.</li>
+          </ul>
+            <h5>Practice in the tool:</h5>
+          <p>write your first three measures with SUM, COUNT and DISTINCTCOUNT,</p>
+          <p>and read each result aloud</p>
+            <h5>This week’s assessed work: Assignment 7.</h5>
+          <p>Create basic M language expressions.</p>
+          <p>Deliverable: The finished assignment, handed in at the end of the week. Marked on: It answers what the assignment asks; it is handed in on time; it works with a screen reader.</p>
+            <h4>Week 8</h4>
+            <h5>Module 15: DAX Basic Functions</h5>
+<ul class="syllabus-list">
+            <li>SUM.</li>
+            <li>AVERAGE.</li>
+            <li>MIN.</li>
+            <li>MAX.</li>
+            <li>COUNT.</li>
+            <li>COUNTA.</li>
+            <li>COUNTROWS.</li>
+            <li>DISTINCTCOUNT.</li>
+            <li>DIVIDE.</li>
+            <li>ROUND.</li>
+            <li>ABS.</li>
+            <li>PRODUCT.</li>
+            <li>SUMX.</li>
+            <li>AVERAGEX.</li>
+            <li>MINX.</li>
+            <li>MAXX.</li>
+          </ul>
+            <h5>Practice in the tool:</h5>
+          <p>write five basic measures, one each with SUM, AVERAGE, MIN, MAX and</p>
+          <p>DIVIDE</p>
+            <h5>Module 16: DAX Logical Functions</h5>
+<ul class="syllabus-list">
+            <li>IF.</li>
+            <li>AND.</li>
+            <li>OR.</li>
+            <li>NOT.</li>
+            <li>SWITCH.</li>
+            <li>IFERROR.</li>
+            <li>TRUE.</li>
+            <li>FALSE.</li>
+            <li>ISBLANK.</li>
+            <li>ISNUMBER.</li>
+            <li>ISERROR.</li>
+            <li>Nested IF statements.</li>
+            <li>Conditional calculations.</li>
+          </ul>
+            <h5>Practice in the tool:</h5>
+          <p>write an IF measure, a SWITCH measure and one with AND and OR, and</p>
+          <p>test each under two filters</p>
+            <h5>This week’s assessed work: Assignment 8.</h5>
+          <p>Create a relational data model.</p>
+          <p>Deliverable: The finished assignment, handed in at the end of the week. Marked on: It answers what the assignment asks; it is handed in on time; it works with a screen reader.</p>
+            <h4>Week 9</h4>
+            <h5>Module 17: DAX Text and Date Functions</h5>
+<ul class="syllabus-list">
+            <li>CONCATENATE.</li>
+            <li>CONCATENATEX.</li>
+            <li>LEFT.</li>
+            <li>RIGHT.</li>
+            <li>MID.</li>
+            <li>LEN.</li>
+            <li>UPPER.</li>
+            <li>LOWER.</li>
+            <li>TRIM.</li>
+            <li>FORMAT.</li>
+            <li>TODAY.</li>
+            <li>NOW.</li>
+            <li>YEAR.</li>
+            <li>MONTH.</li>
+            <li>DAY.</li>
+            <li>WEEKDAY.</li>
+            <li>WEEKNUM.</li>
+            <li>DATE.</li>
+            <li>EOMONTH.</li>
+            <li>DATEDIFF.</li>
+          </ul>
+            <h5>Practice in the tool:</h5>
+          <p>write a measure that formats a date, one that joins two text columns, and</p>
+          <p>one that extracts a year</p>
+            <h5>Module 18: Advanced DAX Functions</h5>
+<ul class="syllabus-list">
+            <li>CALCULATE.</li>
+            <li>FILTER.</li>
+            <li>ALL.</li>
+            <li>ALLEXCEPT.</li>
+            <li>ALLSELECTED.</li>
+            <li>REMOVEFILTERS.</li>
+            <li>VALUES.</li>
+            <li>DISTINCT.</li>
+            <li>SELECTEDVALUE.</li>
+            <li>RELATED.</li>
+            <li>RELATEDTABLE.</li>
+            <li>LOOKUPVALUE.</li>
+            <li>USERELATIONSHIP.</li>
+            <li>CROSSFILTER.</li>
+            <li>TREATAS.</li>
+            <li>KEEPFILTERS.</li>
+            <li>HASONEVALUE.</li>
+            <li>ISINSCOPE.</li>
+            <li>RANKX.</li>
+            <li>TOPN.</li>
+          </ul>
+            <h5>Practice in the tool:</h5>
+          <p>write a CALCULATE measure with two filters and an iterator measure with</p>
+          <p>SUMX, and compare them</p>
+            <h5>This week’s assessed work: Assignment 9.</h5>
+          <p>Build a star schema.</p>
+          <p>Deliverable: The finished assignment, handed in at the end of the week. Marked on: It answers what the assignment asks; it is handed in on time; it works with a screen reader.</p>
+            <h4>Week 10</h4>
+            <h5>Module 19: DAX Time Intelligence</h5>
+<ul class="syllabus-list">
+            <li>TOTALYTD.</li>
+            <li>TOTALQTD.</li>
+            <li>TOTALMTD.</li>
+            <li>SAMEPERIODLASTYEAR.</li>
+            <li>DATEADD.</li>
+            <li>DATESYTD.</li>
+            <li>DATESMTD.</li>
+            <li>DATESQTD.</li>
+            <li>PARALLELPERIOD.</li>
+            <li>PREVIOUSMONTH.</li>
+            <li>PREVIOUSQUARTER.</li>
+            <li>PREVIOUSYEAR.</li>
+            <li>NEXTMONTH.</li>
+            <li>Running totals.</li>
+            <li>Year-over-year analysis.</li>
+            <li>Month-over-month analysis.</li>
+            <li>Quarter-over-quarter analysis.</li>
+            <li>Cumulative sales.</li>
+            <li>Moving averages.</li>
+            <li>Financial year analysis.</li>
+          </ul>
+            <h5>Practice in the tool:</h5>
+          <p>write year-to-date, month-to-date and same-period-last-year measures</p>
+          <p>against your date table</p>
+            <h5>Module 20: Advanced DAX Calculations</h5>
+<ul class="syllabus-list">
+            <li>Percentage calculations.</li>
+            <li>Profit margin.</li>
+            <li>Growth rate.</li>
+            <li>Sales contribution.</li>
+            <li>Customer retention.</li>
+            <li>Customer churn.</li>
+            <li>Average order value.</li>
+            <li>Running totals.</li>
+            <li>Ranking calculations.</li>
+            <li>Dynamic measures.</li>
+            <li>Dynamic titles.</li>
+            <li>Disconnected tables.</li>
+            <li>What-if parameters.</li>
+            <li>Calculation groups.</li>
+            <li>Field parameters.</li>
+            <li>Advanced filter context.</li>
+            <li>Performance-friendly DAX.</li>
+          </ul>
+            <h5>Practice in the tool:</h5>
+          <p>write a ranking measure, a moving average and a percentage-of-total</p>
+          <p>measure, and check each result</p>
+            <h5>This week’s assessed work: Assignment 10.</h5>
+          <p>Create a calendar table.</p>
+          <p>Deliverable: The finished assignment, handed in at the end of the week. Marked on: It answers what the assignment asks; it is handed in on time; it works with a screen reader.</p>
+            <h4>Week 11</h4>
+            <h5>PART 5: DATA VISUALIZATION</h5>
+            <h5>Module 21: Introduction to Visualizations</h5>
+<ul class="syllabus-list">
+            <li>What is data visualization?</li>
+            <li>Importance of visualization.</li>
+            <li>Choosing the right chart.</li>
+            <li>Visual storytelling.</li>
+            <li>Dashboard design principles.</li>
+            <li>Avoiding misleading charts.</li>
+            <li>Data presentation techniques.</li>
+            <li>Understanding visual hierarchy.</li>
+          </ul>
+            <h5>Practice in the tool:</h5>
+          <p>add one visual of each basic type to a page and write alt text for each that</p>
+          <p>states its finding</p>
+            <h5>Module 22: Basic Power BI Charts</h5>
+<ul class="syllabus-list">
+            <li>Clustered column chart.</li>
+            <li>Stacked column chart.</li>
+            <li>100% stacked column chart.</li>
+            <li>Clustered bar chart.</li>
+            <li>Stacked bar chart.</li>
+            <li>Line chart.</li>
+            <li>Area chart.</li>
+            <li>Stacked area chart.</li>
+            <li>Pie chart.</li>
+            <li>Donut chart.</li>
+            <li>Ribbon chart.</li>
+            <li>Waterfall chart.</li>
+            <li>Funnel chart.</li>
+            <li>Scatter chart.</li>
+            <li>Bubble chart.</li>
+          </ul>
+            <h5>Practice in the tool:</h5>
+          <p>build a bar, a line, a pie and a card, and say for each what it shows and</p>
+          <p>what it hides</p>
+            <h5>This week’s assessed work: Assignment 11.</h5>
+          <p>Write basic DAX measures.</p>
+          <p>Deliverable: The finished assignment, handed in at the end of the week. Marked on: It answers what the assignment asks; it is handed in on time; it works with a screen reader.</p>
+            <h4>Week 12</h4>
+            <h5>Module 23: Advanced Power BI Visuals</h5>
+<ul class="syllabus-list">
+            <li>Matrix visual.</li>
+            <li>Table visual.</li>
+            <li>Card visual.</li>
+            <li>Multi-row card.</li>
+            <li>KPI visual.</li>
+            <li>Gauge visual.</li>
+            <li>Treemap.</li>
+            <li>Map visual.</li>
+            <li>Filled map.</li>
+            <li>Azure Maps.</li>
+            <li>Decomposition tree.</li>
+            <li>Key influencers.</li>
+            <li>Smart narrative.</li>
+            <li>Q&amp;A visual.</li>
+            <li>Paginated reports.</li>
+            <li>Custom visuals.</li>
+          </ul>
+            <h5>Practice in the tool:</h5>
+          <p>build a matrix, a scatter and a map, and give each a title and alt text that</p>
+          <p>states the finding</p>
+            <h5>Module 24: Dashboard Formatting and Design</h5>
+<ul class="syllabus-list">
+            <li>Report page setup.</li>
+            <li>Page size.</li>
+            <li>Themes.</li>
+            <li>Background formatting.</li>
+            <li>Visual formatting.</li>
+            <li>Titles and subtitles.</li>
+            <li>Borders.</li>
+            <li>Shadows.</li>
+            <li>Conditional formatting.</li>
+            <li>Data labels.</li>
+            <li>Axis formatting.</li>
+            <li>Tooltips.</li>
+            <li>Legends.</li>
+            <li>Gridlines.</li>
+            <li>Consistent colour schemes.</li>
+            <li>Professional dashboard layouts.</li>
+            <li>Executive dashboards.</li>
+          </ul>
+            <h5>Practice in the tool:</h5>
+          <p>format one page for high contrast, set the tab order, and check every</p>
+          <p>colour carries a second cue</p>
+            <h5>This week’s assessed work: Assignment 12.</h5>
+          <p>Practise logical and text functions.</p>
+          <p>Deliverable: The finished assignment, handed in at the end of the week. Marked on: It answers what the assignment asks; it is handed in on time; it works with a screen reader.</p>
+            <h4>Week 13</h4>
+            <h5>Module 25: Interactive Dashboards</h5>
+<ul class="syllabus-list">
+            <li>Filters.</li>
+            <li>Slicers.</li>
+            <li>Visual interactions.</li>
+            <li>Cross-filtering.</li>
+            <li>Cross-highlighting.</li>
+            <li>Drill-down.</li>
+            <li>Drill-up.</li>
+            <li>Drill-through.</li>
+            <li>Bookmarks.</li>
+            <li>Buttons.</li>
+            <li>Page navigation.</li>
+            <li>Report tooltips.</li>
+            <li>Sync slicers.</li>
+            <li>Dynamic filtering.</li>
+            <li>Dynamic page navigation.</li>
+          </ul>
+            <h5>Practice in the tool:</h5>
+          <p>add a slicer, a drill-through and a bookmark to one page, and drive the</p>
+          <p>whole page from the keyboard</p>
+            <h5>PART 6: ADVANCED REPORTING AND ANALYTICS</h5>
+            <h5>Module 26: Advanced Reporting</h5>
+<ul class="syllabus-list">
+            <li>Multiple report pages.</li>
+            <li>Executive summary pages.</li>
+            <li>KPI reporting.</li>
+            <li>Sales reporting.</li>
+            <li>Financial reporting.</li>
+            <li>HR reporting.</li>
+            <li>Operations reporting.</li>
+            <li>Customer analytics.</li>
+            <li>Inventory analytics.</li>
+            <li>Performance reporting.</li>
+          </ul>
+            <h5>Practice in the tool:</h5>
+          <p>build a paginated report and a report with a tooltip page, and check both</p>
+          <p>with a screen reader</p>
+            <h5>This week’s assessed work: Assignment 13.</h5>
+          <p>Practise advanced DAX functions.</p>
+          <p>Deliverable: The finished assignment, handed in at the end of the week. Marked on: It answers what the assignment asks; it is handed in on time; it works with a screen reader.</p>
+            <h4>Week 14</h4>
+            <h5>Module 27: Power BI Service</h5>
+<ul class="syllabus-list">
+            <li>Introduction to Power BI Service.</li>
+            <li>Power BI online workspace.</li>
+            <li>Creating workspaces.</li>
+            <li>Publishing reports.</li>
+            <li>Managing dashboards.</li>
+            <li>Semantic models.</li>
+            <li>Report sharing.</li>
+            <li>Workspace roles.</li>
+            <li>App publishing.</li>
+            <li>Subscriptions.</li>
+            <li>Exporting reports.</li>
+            <li>Managing permissions.</li>
+            <li>Row-level security.</li>
+            <li>Object-level security.</li>
+            <li>Scheduled refresh.</li>
+          </ul>
+            <h5>Practice in the tool:</h5>
+          <p>publish a report to the Service, open it in the browser, and set its refresh</p>
+          <p>schedule</p>
+            <h5>Module 28: Power BI Gateway</h5>
+<ul class="syllabus-list">
+            <li>What is a gateway?</li>
+            <li>Gateway architecture.</li>
+            <li>On-premises data gateway.</li>
+            <li>Standard gateway.</li>
+            <li>Personal mode gateway.</li>
+            <li>Installing a gateway.</li>
+            <li>Configuring data sources.</li>
+            <li>Gateway connections.</li>
+            <li>Scheduled refresh.</li>
+            <li>Gateway troubleshooting.</li>
+          </ul>
+            <h5>Practice in the tool:</h5>
+          <p>explain what a gateway does, and write the steps to connect one on-</p>
+          <p>premises dataset</p>
+            <h5>This week’s assessed work: Assignment 14.</h5>
+          <p>Create time intelligence calculations.</p>
+          <p>Deliverable: The finished assignment, handed in at the end of the week. Marked on: It answers what the assignment asks; it is handed in on time; it works with a screen reader.</p>
+            <h4>Week 15</h4>
+            <h5>Module 29: Row-Level and Object-Level Security</h5>
+<ul class="syllabus-list">
+            <li>Introduction to data security.</li>
+            <li>Static row-level security.</li>
+            <li>Dynamic row-level security.</li>
+            <li>Creating roles.</li>
+            <li>USERNAME.</li>
+            <li>USERPRINCIPALNAME.</li>
+            <li>Testing security roles.</li>
+            <li>Object-level security.</li>
+            <li>Managing permissions.</li>
+            <li>Security best practices.</li>
+          </ul>
+            <h5>Practice in the tool:</h5>
+          <p>add a row-level security role, test it as a second user, and record what</p>
+          <p>each role sees</p>
+            <h5>Module 30: Performance Optimization</h5>
+<ul class="syllabus-list">
+            <li>Understanding performance.</li>
+            <li>Reducing model size.</li>
+            <li>Removing unnecessary columns.</li>
+            <li>Optimizing relationships.</li>
+            <li>Optimizing DAX.</li>
+            <li>Performance Analyzer.</li>
+            <li>Query reduction.</li>
+            <li>Storage mode optimization.</li>
+            <li>Import mode.</li>
+            <li>DirectQuery mode.</li>
+            <li>Direct Lake overview.</li>
+            <li>Composite models.</li>
+            <li>Aggregations.</li>
+            <li>VertiPaq fundamentals.</li>
+            <li>DAX Studio introduction.</li>
+            <li>Troubleshooting slow reports.</li>
+          </ul>
+            <h5>Practice in the tool:</h5>
+          <p>measure the load time of one page, find the slowest visual, and reduce it</p>
+            <h5>This week’s assessed work: Assignment 15.</h5>
+          <p>Create advanced financial calculations.</p>
+          <p>Deliverable: The finished assignment, handed in at the end of the week. Marked on: It answers what the assignment asks; it is handed in on time; it works with a screen reader.</p>
+            <h4>Week 16</h4>
+            <h5>PART 7: ADVANCED POWER BI AND INTEGRATIONS</h5>
+            <h5>Module 31: Power BI with SQL</h5>
+<ul class="syllabus-list">
+            <li>Introduction to SQL.</li>
+            <li>Connecting Power BI to SQL Server.</li>
+            <li>Writing SQL queries.</li>
+            <li>SELECT statements.</li>
+            <li>WHERE clauses.</li>
+            <li>ORDER BY.</li>
+            <li>GROUP BY.</li>
+            <li>HAVING.</li>
+            <li>JOIN operations.</li>
+            <li>Subqueries.</li>
+            <li>Common table expressions.</li>
+            <li>Views.</li>
+            <li>Stored procedures.</li>
+            <li>SQL query optimization.</li>
+            <li>DirectQuery with SQL.</li>
+          </ul>
+            <h5>Practice in the tool:</h5>
+          <p>connect to a SQL database, import one table and one view, and write a</p>
+          <p>query that does the join</p>
+            <h5>Module 32: Power BI with Excel</h5>
+<ul class="syllabus-list">
+            <li>Excel data connections.</li>
+            <li>Excel tables.</li>
+            <li>Pivot tables versus Power BI.</li>
+            <li>Importing Excel reports.</li>
+            <li>Combining Excel workbooks.</li>
+            <li>Excel formulas and DAX differences.</li>
+            <li>Power Pivot fundamentals.</li>
+            <li>Excel to Power BI migration.</li>
+            <li>Automated reporting.</li>
+            <li>Excel and Power BI integration.</li>
+          </ul>
+            <h5>Practice in the tool:</h5>
+          <p>import an Excel workbook, fix one data type, and refresh it without losing</p>
+          <p>your measures</p>
+            <h5>This week’s assessed work: Assignment 16.</h5>
+          <p>Create five different chart types.</p>
+          <p>Deliverable: The finished assignment, handed in at the end of the week. Marked on: It answers what the assignment asks; it is handed in on time; it works with a screen reader.</p>
+            <h4>Week 17</h4>
+            <h5>Module 33: Power BI with Python and R</h5>
+<ul class="syllabus-list">
+            <li>Introduction to Python integration.</li>
+            <li>Python installation.</li>
+            <li>Configuring Python in Power BI.</li>
+            <li>Python data transformation.</li>
+            <li>Python visuals.</li>
+            <li>Pandas basics.</li>
+            <li>NumPy basics.</li>
+            <li>Data cleaning with Python.</li>
+            <li>Introduction to R integration.</li>
+            <li>R visuals.</li>
+            <li>Statistical analysis.</li>
+            <li>Machine learning integration overview.</li>
+          </ul>
+            <h5>Practice in the tool:</h5>
+          <p>run one Python script inside Power Query, and say what it adds and what</p>
+          <p>it costs</p>
+            <h5>Module 34: Power BI and Microsoft Fabric</h5>
+<ul class="syllabus-list">
+            <li>Introduction to Microsoft Fabric.</li>
+            <li>Fabric architecture.</li>
+            <li>OneLake.</li>
+            <li>Lakehouse.</li>
+            <li>Data warehouse.</li>
+            <li>Data pipelines.</li>
+            <li>Dataflows Gen2.</li>
+            <li>Notebooks.</li>
+            <li>Semantic models.</li>
+            <li>Direct Lake.</li>
+            <li>Fabric workspaces.</li>
+            <li>Power BI integration with Fabric.</li>
+          </ul>
+            <h5>Practice in the tool:</h5>
+          <p>explain where a Power BI dataset sits in Microsoft Fabric, and move one</p>
+          <p>dataset into a workspace</p>
+            <h5>This week’s assessed work: Assignment 17.</h5>
+          <p>Design a professional dashboard.</p>
+          <p>Deliverable: The finished assignment, handed in at the end of the week. Marked on: It answers what the assignment asks; it is handed in on time; it works with a screen reader.</p>
+            <h4>Week 18</h4>
+            <h5>Module 35: Power BI AI Features</h5>
+<ul class="syllabus-list">
+            <li>Introduction to AI in Power BI.</li>
+            <li>Q&amp;A natural language queries.</li>
+            <li>Key influencers.</li>
+            <li>Decomposition tree.</li>
+            <li>Smart narrative.</li>
+            <li>Anomaly detection.</li>
+            <li>AI-powered data analysis.</li>
+            <li>Copilot in Power BI.</li>
+            <li>AI-assisted report creation.</li>
+            <li>Natural language insights.</li>
+            <li>Limitations of AI features.</li>
+            <li>Responsible use of AI.</li>
+          </ul>
+            <h5>Practice in the tool:</h5>
+          <p>use one AI feature on a small dataset, and check its output by hand</p>
+            <h5>PART 8: ACCESSIBILITY AND ASSISTIVE TECHNOLOGY</h5>
+            <h5>Module 36: Accessibility Fundamentals</h5>
+<ul class="syllabus-list">
+            <li>Introduction to digital accessibility.</li>
+            <li>Understanding accessibility in Business Intelligence.</li>
+            <li>Inclusive dashboard design.</li>
+            <li>Accessibility principles.</li>
+            <li>WCAG fundamentals.</li>
+            <li>Keyboard accessibility.</li>
+            <li>Screen-reader compatibility.</li>
+            <li>High-contrast design.</li>
+            <li>Colour contrast.</li>
+            <li>Accessible data presentation.</li>
+          </ul>
+            <h5>Practice in the tool:</h5>
+          <p>list the four things that make a report readable by a screen reader, and</p>
+          <p>check one report against them</p>
+            <h5>This week’s assessed work: Assignment 18.</h5>
+          <p>Create an interactive dashboard.</p>
+          <p>Deliverable: The finished assignment, handed in at the end of the week. Marked on: It answers what the assignment asks; it is handed in on time; it works with a screen reader.</p>
+            <h4>Week 19</h4>
+            <h5>Module 37: Power BI with Screen Readers</h5>
+<ul class="syllabus-list">
+            <li>Introduction to screen-reader navigation.</li>
+            <li>Power BI Desktop keyboard navigation.</li>
+            <li>Using Tab and Shift+Tab.</li>
+            <li>Navigating ribbon commands.</li>
+            <li>Navigating report pages.</li>
+            <li>Accessing visual elements.</li>
+            <li>Reading chart data.</li>
+            <li>Understanding chart descriptions.</li>
+            <li>Working with tables and matrices.</li>
+            <li>Accessing filters and slicers.</li>
+            <li>Using keyboard shortcuts.</li>
+            <li>Accessible report publishing.</li>
+            <li>Testing with NVDA.</li>
+            <li>Testing with JAWS.</li>
+            <li>Testing with Windows Narrator.</li>
+            <li>Power BI Service accessibility.</li>
+            <li>Screen-reader troubleshooting.</li>
+          </ul>
+            <h5>Practice in the tool:</h5>
+          <p>navigate one report entirely with NVDA, read a table, and record what is</p>
+          <p>announced and what is not</p>
+            <h5>Module 38: Power BI for Low-Vision Users</h5>
+<ul class="syllabus-list">
+            <li>Windows magnifier.</li>
+            <li>Display scaling.</li>
+            <li>Zoom settings.</li>
+            <li>High-contrast themes.</li>
+            <li>Custom colour selection.</li>
+            <li>Font size considerations.</li>
+            <li>Accessible chart selection.</li>
+            <li>Visual spacing.</li>
+            <li>Dashboard readability.</li>
+            <li>Avoiding colour-only indicators.</li>
+            <li>Clear labels and titles.</li>
+            <li>Accessible report layouts.</li>
+          </ul>
+            <h5>Practice in the tool:</h5>
+          <p>set high contrast, magnification and a larger font, and complete one task</p>
+          <p>that way</p>
+            <h5>This week’s assessed work: Assignment 19.</h5>
+          <p>Build a sales report.</p>
+          <p>Deliverable: The finished assignment, handed in at the end of the week. Marked on: It answers what the assignment asks; it is handed in on time; it works with a screen reader.</p>
+            <h4>Week 20</h4>
+            <h5>Module 39: Power BI for People with Disabilities</h5>
+<ul class="syllabus-list">
+            <li>Accessible learning environment.</li>
+            <li>Keyboard-only operation.</li>
+            <li>Alternative input devices.</li>
+            <li>Voice access.</li>
+            <li>Speech recognition.</li>
+            <li>Switch-access considerations.</li>
+            <li>Accessible documentation.</li>
+            <li>Cognitive accessibility.</li>
+            <li>Clear navigation structures.</li>
+            <li>Simplified dashboard layouts.</li>
+            <li>Accessible charts and tables.</li>
+            <li>Testing with disabled users.</li>
+            <li>Universal design principles.</li>
+          </ul>
+            <h5>Practice in the tool:</h5>
+          <p>make one report usable with the keyboard only, and remove every colour-</p>
+          <p>only signal in it</p>
+            <h5>Module 40: Advanced Accessibility Testing</h5>
+<ul class="syllabus-list">
+            <li>Accessibility checker.</li>
+            <li>Alt text for visuals.</li>
+            <li>Reading order.</li>
+            <li>Tab order.</li>
+            <li>Keyboard focus.</li>
+            <li>Accessible report titles.</li>
+            <li>Descriptive chart names.</li>
+            <li>Meaningful labels.</li>
+            <li>Colour contrast testing.</li>
+            <li>Screen-reader testing.</li>
+            <li>Accessibility documentation.</li>
+            <li>Creating an accessible dashboard checklist.</li>
+          </ul>
+            <h5>Practice in the tool:</h5>
+          <p>run the accessibility checker, fix what it reports, and test the report with</p>
+          <p>two screen readers</p>
+            <h5>This week’s assessed work: Assignment 20.</h5>
+          <p>Publish a report to Power BI Service.</p>
+          <p>Deliverable: The finished assignment, handed in at the end of the week. Marked on: It answers what the assignment asks; it is handed in on time; it works with a screen reader.</p>
+            <h4>Week 21</h4>
+            <h5>PART 9: REAL-WORLD BUSINESS APPLICATIONS</h5>
+            <h5>Module 41: Sales Analytics</h5>
+<ul class="syllabus-list">
+            <li>Sales data understanding.</li>
+            <li>Revenue analysis.</li>
+            <li>Product-wise sales.</li>
+            <li>Region-wise sales.</li>
+            <li>Monthly sales trends.</li>
+            <li>Salesperson performance.</li>
+            <li>Sales target versus achievement.</li>
+            <li>Profitability analysis.</li>
+            <li>Customer segmentation.</li>
+            <li>Sales forecasting overview.</li>
+          </ul>
+            <h5>Practice in the tool:</h5>
+          <p>build a sales report with revenue, growth and a top-ten table, and write its</p>
+          <p>findings in three sentences</p>
+            <h5>Module 42: Financial Analytics</h5>
+<ul class="syllabus-list">
+            <li>Introduction to financial dashboards.</li>
+            <li>Revenue and expense analysis.</li>
+            <li>Profit and loss reporting.</li>
+            <li>Balance sheet reporting.</li>
+            <li>Cash flow analysis.</li>
+            <li>Budget versus actual.</li>
+            <li>Variance analysis.</li>
+            <li>Profit margin analysis.</li>
+            <li>Financial KPIs.</li>
+            <li>Financial performance dashboard.</li>
+          </ul>
+            <h5>Practice in the tool:</h5>
+          <p>build a profit and loss dashboard with margin and variance, and check</p>
+          <p>every figure against the source</p>
+            <h5>This week’s assessed work: Assignment 21.</h5>
+          <p>Configure gateway and refresh concepts.</p>
+          <p>Deliverable: The finished assignment, handed in at the end of the week. Marked on: It answers what the assignment asks; it is handed in on time; it works with a screen reader.</p>
+            <h4>Week 22</h4>
+            <h5>Module 43: HR Analytics</h5>
+<ul class="syllabus-list">
+            <li>Introduction to HR analytics.</li>
+            <li>Employee database.</li>
+            <li>Employee headcount.</li>
+            <li>Recruitment analytics.</li>
+            <li>Attrition analysis.</li>
+            <li>Employee turnover.</li>
+            <li>Attendance analysis.</li>
+            <li>Leave management.</li>
+            <li>Training analytics.</li>
+            <li>Employee performance.</li>
+            <li>Gender and department distribution.</li>
+            <li>Workforce planning.</li>
+            <li>HR KPI dashboard.</li>
+          </ul>
+            <h5>Practice in the tool:</h5>
+          <p>build an HR dashboard with headcount, attrition and tenure, and explain</p>
+          <p>one trend it shows</p>
+            <h5>Module 44: Marketing Analytics</h5>
+<ul class="syllabus-list">
+            <li>Introduction to marketing analytics.</li>
+            <li>Campaign performance.</li>
+            <li>Lead generation.</li>
+            <li>Conversion rates.</li>
+            <li>Customer acquisition cost.</li>
+            <li>Customer lifetime value.</li>
+            <li>Website analytics.</li>
+            <li>Social media performance.</li>
+            <li>Marketing ROI.</li>
+            <li>Campaign dashboard.</li>
+          </ul>
+            <h5>Practice in the tool:</h5>
+          <p>build a campaign dashboard with reach, conversion and cost per</p>
+          <p>acquisition</p>
+            <h5>This week’s assessed work: Assignment 22.</h5>
+          <p>Implement row-level security.</p>
+          <p>Deliverable: The finished assignment, handed in at the end of the week. Marked on: It answers what the assignment asks; it is handed in on time; it works with a screen reader.</p>
+            <h4>Week 23</h4>
+            <h5>Module 45: Operations and Supply Chain Analytics</h5>
+<ul class="syllabus-list">
+            <li>Inventory management.</li>
+            <li>Stock analysis.</li>
+            <li>Warehouse performance.</li>
+            <li>Supplier performance.</li>
+            <li>Procurement analytics.</li>
+            <li>Order fulfilment.</li>
+            <li>Delivery performance.</li>
+            <li>Logistics analytics.</li>
+            <li>Supply chain KPIs.</li>
+            <li>Operations dashboard.</li>
+          </ul>
+            <h5>Practice in the tool:</h5>
+          <p>build a supply chain dashboard with stock, lead time and a count of late</p>
+          <p>deliveries</p>
+            <h5>Module 46: Banking and Investment Analytics</h5>
+<ul class="syllabus-list">
+            <li>Banking data analytics.</li>
+            <li>Loan portfolio analysis.</li>
+            <li>Deposit analysis.</li>
+            <li>Credit risk reporting.</li>
+            <li>NPA analysis.</li>
+            <li>Branch performance.</li>
+            <li>Mutual fund dashboard.</li>
+            <li>Portfolio allocation analysis.</li>
+            <li>Stock market data visualization.</li>
+            <li>Investment performance dashboard.</li>
+            <li>Financial ratio visualization.</li>
+            <li>Risk and return analysis.</li>
+          </ul>
+            <h5>Practice in the tool:</h5>
+          <p>build a portfolio dashboard with return, risk and allocation, and write the</p>
+          <p>disclaimer line for it</p>
+            <h5>This week’s assessed work: Assignment 23.</h5>
+          <p>Optimize a Power BI report.</p>
+          <p>Deliverable: The finished assignment, handed in at the end of the week. Marked on: It answers what the assignment asks; it is handed in on time; it works with a screen reader.</p>
+            <h4>Week 24</h4>
+            <h5>PART 10: ADVANCED PROJECTS</h5>
+            <h5>Module 47: Project 1 – Sales Performance Dashboard</h5>
+<ul class="syllabus-list">
+            <li>Collect sales dataset.</li>
+            <li>Import Excel data.</li>
+            <li>Clean data using Power Query.</li>
+            <li>Build relationships.</li>
+            <li>Create DAX measures.</li>
+            <li>Calculate total revenue.</li>
+            <li>Calculate total profit.</li>
+            <li>Calculate profit margin.</li>
+            <li>Create sales charts.</li>
+            <li>Create regional analysis.</li>
+            <li>Create product analysis.</li>
+            <li>Create interactive dashboard.</li>
+            <li>Publish the report.</li>
+            <li>Test accessibility.</li>
+          </ul>
+            <h5>Practice in the tool:</h5>
+          <p>build the sales performance dashboard end to end, with its data model, its</p>
+          <p>measures and its alt text</p>
+            <h5>Module 48: Project 2 – HR Analytics Dashboard</h5>
+<ul class="syllabus-list">
+            <li>Collect employee dataset.</li>
+            <li>Import employee records.</li>
+            <li>Clean employee data.</li>
+            <li>Create employee measures.</li>
+            <li>Calculate headcount.</li>
+            <li>Calculate attrition rate.</li>
+            <li>Analyse recruitment.</li>
+            <li>Analyse department performance.</li>
+            <li>Create employee dashboard.</li>
+            <li>Add interactive filters.</li>
+            <li>Implement role-level security.</li>
+            <li>Perform accessibility testing.</li>
+          </ul>
+            <h5>Practice in the tool:</h5>
+          <p>build the HR analytics dashboard end to end, and test it with a screen</p>
+          <p>reader</p>
+            <h5>This week’s assessed work: Assignment 24.</h5>
+          <p>Connect Power BI with SQL.</p>
+          <p>Deliverable: The finished assignment, handed in at the end of the week. Marked on: It answers what the assignment asks; it is handed in on time; it works with a screen reader.</p>
+            <h4>Week 25</h4>
+            <h5>Module 49: Project 3 – Financial Dashboard</h5>
+<ul class="syllabus-list">
+            <li>Collect financial statements.</li>
+            <li>Import revenue data.</li>
+            <li>Import expenses.</li>
+            <li>Create financial data model.</li>
+            <li>Calculate gross profit.</li>
+            <li>Calculate net profit.</li>
+            <li>Calculate operating margin.</li>
+            <li>Create cash flow analysis.</li>
+            <li>Create budget versus actual.</li>
+            <li>Build financial dashboard.</li>
+            <li>Add financial KPIs.</li>
+            <li>Prepare executive report.</li>
+          </ul>
+            <h5>Practice in the tool:</h5>
+          <p>build the financial dashboard end to end, and check every figure against</p>
+          <p>the source data</p>
+            <h5>This week’s assessed work: Assignment 25.</h5>
+          <p>Integrate Excel and Power BI.</p>
+          <p>Deliverable: The finished assignment, handed in at the end of the week. Marked on: It answers what the assignment asks; it is handed in on time; it works with a screen reader.</p>
+            <h4>Week 26</h4>
+            <h5>Module 50: Project 4 – Stock Market Dashboard</h5>
+<ul class="syllabus-list">
+            <li>Understand financial market datasets.</li>
+            <li>Import historical stock prices.</li>
+            <li>Understand OHLC data.</li>
+            <li>Analyse daily returns.</li>
+            <li>Calculate percentage change.</li>
+            <li>Calculate moving averages.</li>
+            <li>Compare multiple stocks.</li>
+            <li>Analyse sector performance.</li>
+            <li>Create price trend charts.</li>
+            <li>Create volume analysis.</li>
+            <li>Build investment dashboard.</li>
+            <li>Add date and stock filters.</li>
+          </ul>
+            <h5>Practice in the tool:</h5>
+          <p>build the stock market dashboard end to end, with its date table and its</p>
+          <p>time intelligence measures</p>
+            <h5>This week’s assessed work: Assignment 26.</h5>
+          <p>Practise Python and Power BI integration.</p>
+          <p>Deliverable: The finished assignment, handed in at the end of the week. Marked on: It answers what the assignment asks; it is handed in on time; it works with a screen reader.</p>
+            <h4>Week 27</h4>
+            <h5>Module 51: Project 5 – E-commerce Analytics Dashboard</h5>
+<ul class="syllabus-list">
+            <li>Customer data.</li>
+            <li>Order data.</li>
+            <li>Product data.</li>
+            <li>Revenue analysis.</li>
+            <li>Customer segmentation.</li>
+            <li>Repeat purchase analysis.</li>
+            <li>Average order value.</li>
+            <li>Product performance.</li>
+            <li>Return analysis.</li>
+            <li>Build e-commerce dashboard.</li>
+          </ul>
+            <h5>Practice in the tool:</h5>
+          <p>build the e-commerce dashboard end to end, from the data model to the</p>
+          <p>published report</p>
+            <h5>This week’s assessed work: Assignment 27.</h5>
+          <p>Explore Microsoft Fabric.</p>
+          <p>Deliverable: The finished assignment, handed in at the end of the week. Marked on: It answers what the assignment asks; it is handed in on time; it works with a screen reader.</p>
+            <h4>Week 28</h4>
+            <h5>Module 52: Project 6 – Complete Business Intelligence Project</h5>
+<ul class="syllabus-list">
+            <li>Identify a business problem.</li>
+            <li>Define business requirements.</li>
+            <li>Collect data.</li>
+            <li>Connect multiple data sources.</li>
+            <li>Clean and transform data.</li>
+            <li>Create data model.</li>
+            <li>Write advanced DAX.</li>
+            <li>Create multiple reports.</li>
+            <li>Create executive dashboard.</li>
+            <li>Configure security.</li>
+            <li>Optimize performance.</li>
+            <li>Publish to Power BI Service.</li>
+            <li>Prepare project documentation.</li>
+            <li>Present business insights.</li>
+          </ul>
+            <h5>Practice in the tool:</h5>
+          <p>build the complete business intelligence project: model, measures,</p>
+          <p>dashboard, documentation and presentation</p>
+            <h5>This week’s assessed work: Assignment 28.</h5>
+          <p>Explore AI features in Power BI.</p>
+          <p>Deliverable: The finished assignment, handed in at the end of the week. Marked on: It answers what the assignment asks; it is handed in on time; it works with a screen reader.</p>
+            <h4>Week 29</h4>
+            <h5>PART 11: JOB AND CAREER PREPARATION</h5>
+            <h5>Module 53: Power BI Interview Preparation</h5>
+<ul class="syllabus-list">
+            <li>Basic Power BI interview questions.</li>
+            <li>Intermediate Power BI questions.</li>
+            <li>Advanced Power BI questions.</li>
+            <li>Power Query interview questions.</li>
+            <li>DAX interview questions.</li>
+            <li>Data modelling questions.</li>
+            <li>SQL and Power BI questions.</li>
+            <li>Dashboard design questions.</li>
+            <li>Scenario-based questions.</li>
+            <li>Real-world problem-solving questions.</li>
+          </ul>
+            <h5>Practice in the tool:</h5>
+          <p>answer ten Power BI interview questions aloud, and demonstrate two of</p>
+          <p>them in the tool</p>
+            <h5>This week’s assessed work: Assignment 29.</h5>
+          <p>Perform screen-reader accessibility testing.</p>
+          <p>Deliverable: The finished assignment, handed in at the end of the week. Marked on: It answers what the assignment asks; it is handed in on time; it works with a screen reader.</p>
+            <h4>Week 30</h4>
+            <h5>Module 54: DAX Interview Practice</h5>
+<ul class="syllabus-list">
+            <li>SUM versus SUMX.</li>
+            <li>COUNT versus COUNTROWS.</li>
+            <li>Measure versus calculated column.</li>
+            <li>CALCULATE function.</li>
+            <li>FILTER function.</li>
+            <li>ALL versus ALLSELECTED.</li>
+            <li>RELATED versus LOOKUPVALUE.</li>
+            <li>Row context versus filter context.</li>
+            <li>Time intelligence.</li>
+            <li>Advanced DAX scenarios.</li>
+          </ul>
+            <h5>Practice in the tool:</h5>
+          <p>write five DAX measures from interview-style prompts, and explain each</p>
+          <p>one aloud</p>
+            <h5>This week’s assessed work: Assignment 30.</h5>
+          <p>Design a low-vision-friendly dashboard.</p>
+          <p>Deliverable: The finished assignment, handed in at the end of the week. Marked on: It answers what the assignment asks; it is handed in on time; it works with a screen reader.</p>
+            <h4>Week 31</h4>
+            <h5>Module 55: Resume and Portfolio Development</h5>
+<ul class="syllabus-list">
+            <li>Creating a Power BI resume.</li>
+            <li>Listing technical skills.</li>
+            <li>Writing project descriptions.</li>
+            <li>Creating a project portfolio.</li>
+            <li>Publishing portfolio reports.</li>
+            <li>Writing LinkedIn project descriptions.</li>
+            <li>Preparing GitHub documentation.</li>
+            <li>Creating project screenshots.</li>
+            <li>Recording project demonstrations.</li>
+            <li>Presenting business insights.</li>
+          </ul>
+            <h5>Practice in the tool:</h5>
+          <p>publish two dashboards with a written description of each, and add them</p>
+          <p>to your resume</p>
+            <h5>This week’s assessed work: Assignment 31.</h5>
+          <p>Build a sales analytics project.</p>
+          <p>Deliverable: The finished assignment, handed in at the end of the week. Marked on: It answers what the assignment asks; it is handed in on time; it works with a screen reader.</p>
+            <h4>Week 32</h4>
+            <h5>Module 56: Practical Business Case Studies</h5>
+<ul class="syllabus-list">
+            <li>Retail business case study.</li>
+            <li>Banking case study.</li>
+            <li>Healthcare analytics case study.</li>
+            <li>HR analytics case study.</li>
+            <li>Manufacturing case study.</li>
+            <li>E-commerce case study.</li>
+            <li>Financial services case study.</li>
+            <li>Customer analytics case study.</li>
+            <li>Supply chain case study.</li>
+            <li>Business decision-making exercises.</li>
+          </ul>
+            <h5>Practice in the tool:</h5>
+          <p>work through one business case study end to end, and write the</p>
+          <p>recommendation it supports</p>
+            <h5>This week’s assessed work: Assignment 32.</h5>
+          <p>Build an HR analytics project.</p>
+          <p>Deliverable: The finished assignment, handed in at the end of the week. Marked on: It answers what the assignment asks; it is handed in on time; it works with a screen reader.</p>
+            <h4>Week 33</h4>
+            <h5>PART 12: FINAL PROFESSIONAL DEVELOPMENT</h5>
+            <h5>Module 57: Power BI Best Practices</h5>
+<ul class="syllabus-list">
+            <li>Data cleaning standards.</li>
+            <li>Naming conventions.</li>
+            <li>Data model documentation.</li>
+            <li>DAX best practices.</li>
+            <li>Dashboard design standards.</li>
+            <li>Report performance.</li>
+            <li>Data security.</li>
+            <li>Version management.</li>
+            <li>Report maintenance.</li>
+            <li>Documentation.</li>
+          </ul>
+            <h5>Practice in the tool:</h5>
+          <p>review one of your reports against ten best practices, and fix what fails</p>
+            <h5>This week’s assessed work: Assignment 33.</h5>
+          <p>Build a financial analytics project.</p>
+          <p>Deliverable: The finished assignment, handed in at the end of the week. Marked on: It answers what the assignment asks; it is handed in on time; it works with a screen reader.</p>
+            <h4>Week 34</h4>
+            <h5>Module 58: Real-World Reporting Automation</h5>
+<ul class="syllabus-list">
+            <li>Scheduled refresh.</li>
+            <li>Automated data connections.</li>
+            <li>Power BI subscriptions.</li>
+            <li>Power Automate introduction.</li>
+            <li>Email reporting workflows.</li>
+            <li>Automated alerts.</li>
+            <li>Exporting reports.</li>
+            <li>Report distribution.</li>
+            <li>Workflow automation.</li>
+            <li>Monitoring refresh failures.</li>
+          </ul>
+            <h5>Practice in the tool:</h5>
+          <p>schedule a refresh, set an alert, and show the report updating without</p>
+          <p>anyone touching it</p>
+            <h5>This week’s assessed work: Assignment 34.</h5>
+          <p>Build an investment analytics project.</p>
+          <p>Deliverable: The finished assignment, handed in at the end of the week. Marked on: It answers what the assignment asks; it is handed in on time; it works with a screen reader.</p>
+            <h4>Week 35</h4>
+            <h5>Module 59: Final Practical Assessment</h5>
+<ul class="syllabus-list">
+            <li>Data import test.</li>
+            <li>Data cleaning test.</li>
+            <li>Data modelling test.</li>
+            <li>DAX test.</li>
+            <li>Visualization test.</li>
+            <li>Dashboard development test.</li>
+            <li>Power BI Service test.</li>
+            <li>Accessibility test.</li>
+            <li>Performance optimization test.</li>
+            <li>Business presentation.</li>
+          </ul>
+            <h5>Practice in the tool:</h5>
+          <p>sit the final practical assessment: build a dashboard from an unseen</p>
+          <p>dataset under time</p>
+            <h5>This week’s assessed work: Assignment 35.</h5>
+          <p>Complete a business intelligence case study.</p>
+          <p>Deliverable: The finished assignment, handed in at the end of the week. Marked on: It answers what the assignment asks; it is handed in on time; it works with a screen reader.</p>
+            <h4>Week 36</h4>
+            <h5>Module 60: Final Capstone Project</h5>
+<ul class="syllabus-list">
+            <li>Select a business domain.</li>
+            <li>Identify a business problem.</li>
+            <li>Collect relevant datasets.</li>
+            <li>Connect at least two data sources.</li>
+            <li>Clean data using Power Query.</li>
+            <li>Design a star schema.</li>
+            <li>Create at least 15 DAX measures.</li>
+            <li>Build at least three report pages.</li>
+            <li>Create interactive dashboards.</li>
+            <li>Implement appropriate security.</li>
+            <li>Optimize the report.</li>
+            <li>Publish the report where licensing permits.</li>
+            <li>Conduct accessibility testing.</li>
+            <li>Prepare documentation.</li>
+            <li>Deliver a final presentation.</li>
+          </ul>
+            <h5>Practice in the tool:</h5>
+          <p>complete the capstone project and present it, with the examiner hearing</p>
+          <p>the screen reader read the report</p>
+            <h5>This week’s assessed work: Assignment 36.</h5>
+          <p>Complete the final capstone project and</p>
+          <p>presentation. Deliverable: The finished assignment, handed in at the end of the week. Marked on: It answers what the assignment asks; it is handed in on time; it works with a screen reader.</p>
+          <h3>Weekly class schedule</h3>
+          <p>Every week follows this structure: MONDAY – CONCEPTS</p>
+<ul class="syllabus-list">
+            <li>Introduce the topic.</li>
+            <li>Explain important terminology.</li>
+            <li>Explain the theoretical concepts.</li>
+            <li>Demonstrate real-world applications.</li>
+          </ul>
+          <p>TUESDAY – SOFTWARE PRACTICE</p>
+<ul class="syllabus-list">
+            <li>Demonstrate the topic in Power BI.</li>
+            <li>Explain the interface.</li>
+            <li>Perform basic exercises.</li>
+            <li>Practise keyboard navigation.</li>
+          </ul>
+          <p>WEDNESDAY – GUIDED PRACTICE</p>
+<ul class="syllabus-list">
+            <li>Solve practical examples.</li>
+            <li>Work with sample datasets.</li>
+            <li>Perform exercises independently.</li>
+            <li>Revise Monday and Tuesday concepts.</li>
+          </ul>
+          <p>THURSDAY – ADVANCED PRACTICE</p>
+<ul class="syllabus-list">
+            <li>Solve business problems.</li>
+            <li>Perform advanced exercises.</li>
+            <li>Work on DAX and dashboard tasks.</li>
+            <li>Test screen-reader accessibility.</li>
+          </ul>
+          <p>FRIDAY – ASSESSMENT AND ASSIGNMENT</p>
+<ul class="syllabus-list">
+            <li>Weekly revision.</li>
+            <li>Practical examination.</li>
+            <li>Short quiz.</li>
+            <li>Assignment submission.</li>
+            <li>Doubt-clearing session.</li>
+          </ul>
+        </div>
+        <div class="tabpanel" role="tabpanel" id="panel-projects" aria-labelledby="tab-projects" tabindex="0">
+          <h2>Projects</h2>
+          <p>Nothing is listed under this heading for this course yet.</p>
+        </div>
+        <div class="tabpanel" role="tabpanel" id="panel-assignments" aria-labelledby="tab-assignments" tabindex="0">
+          <h2>Assignments</h2>
+          <h3>Assessment and certificate</h3>
+          <p>Weights:</p>
+<ul class="syllabus-list">
+            <li>Coursework, meaning the six dashboard projects and the weekly assignments: 40 percent.</li>
+            <li>Final practical, a task done live or recorded with a time limit: 30 percent.</li>
+            <li>Spoken walkthrough and questions on one project: 20 percent.</li>
+            <li>Attendance and participation: 10 percent.</li>
+            <li>Total: 100 percent.</li>
+          </ul>
+          <p>The pass rule:</p>
+<ul class="syllabus-list">
+            <li>40 percent or more overall, and</li>
+            <li>at least 40 percent on the final practical, and</li>
+            <li>all six dashboard projects submitted and the capstone presented.</li>
+          </ul>
+          <p>Grades: Pass 40 to 54. Merit 55 to 69. Distinction 70 and above. The score is printed on the certificate, not only the grade. Feedback is spoken and comes within three days of each piece of work. The final practical is a timed task on an unseen dataset: build a small dashboard in ninety minutes, with the examiner hearing the screen reader read the report, its alt text and the keyboard navigation. The certificate states the course name and level, the length and total hours, the date of completion, the overall score and grade, the assessment method in one line, the six dashboard projects and the capstone, a certificate ID, and the address accessibleknowledgehub@gmail.com for an employer to verify it.</p>
+        </div>
+      </div>
+      <h2>Disclaimer</h2>
+          <p>This course is for education. It is not advice, and nothing in it is a recommendation to act in any particular way. Every decision a student takes with what they learn here is their own.</p>
+      <h2>Contact and credits</h2>
+          <p>Accessible Study Hub, Hyderabad, India Email: accessibleknowledgehub@gmail.com Prepared by Vishal Jain.</p>
       </div>
       <p><a href="courses.html">Back to all courses</a></p>  </div>
 </main>

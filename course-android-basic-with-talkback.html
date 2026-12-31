@@ -11,6 +11,7 @@
 /* Applied before the page paints, so a saved choice never flashes the wrong
    colours first. The controls themselves live in site.js. */
 (function () {
+  document.documentElement.className += ' js-tabs';
   try {
     var t = window.localStorage.getItem('ash-theme');
     var s = window.localStorage.getItem('ash-text');
@@ -231,651 +232,677 @@
         <p class="lead">The Android phone from the first touch: TalkBack, calls, messages, WhatsApp, the web, low vision settings and security, all taught step by step.</p>
       </div>
       <div class="syllabus">
-        <h2>About this course</h2>
-        <p>This course covers Android Basic with TalkBack, for people who are completely blind, people with low vision, people with partial visual impairment, students with visual disabilities, senior citizens with visual difficulties, beginners who want to learn an Android smartphone independently, and the teachers and trainers who work with them. It runs in the 20 modules in this order, from what a smartphone is and its physical buttons, through touchscreen operations, accessibility, complete beginner TalkBack training with the gesture list, calls, messaging, typing, the web, Google applications, WhatsApp, YouTube, low-vision settings, connectivity, applications, camera, security, storage and independent use. The twenty objectives, the fifteen practical assignments, the twelve-item final practical examination and the outcomes are all kept, and every module from 1 to 19 carries its practical.</p>
-        <h2>Course at a glance</h2>
+      <div class="course-buy">
+        <p class="course-price"><span class="visually-hidden">Rupees </span><span aria-hidden="true">Rs </span>1,500 <span class="price-mode">live with a group</span></p>
+        <p class="course-price"><span class="visually-hidden">Rupees </span><span aria-hidden="true">Rs </span>1,000 <span class="price-mode">recorded</span></p>
+        <!-- [BUY NOW BUTTON] Stage 3: a link to the enrolment form with this course and mode already filled in, plus "Or enrol by email" beside it. -->
+      </div>
+      <div class="course-tabs" data-course-tabs>
+        <div class="tablist" role="tablist" aria-label="Course sections">
+          <button type="button" role="tab" id="tab-overview" aria-controls="panel-overview" aria-selected="true" tabindex="0">Overview</button>
+          <button type="button" role="tab" id="tab-content" aria-controls="panel-content" aria-selected="false" tabindex="-1">Content</button>
+          <button type="button" role="tab" id="tab-projects" aria-controls="panel-projects" aria-selected="false" tabindex="-1">Projects</button>
+          <button type="button" role="tab" id="tab-assignments" aria-controls="panel-assignments" aria-selected="false" tabindex="-1">Assignments</button>
+        </div>
+        <div class="tabpanel" role="tabpanel" id="panel-overview" aria-labelledby="tab-overview" tabindex="0">
+          <h2>Overview</h2>
+          <h3>About this course</h3>
+          <p>This course covers Android Basic with TalkBack, for people who are completely blind, people with low vision, people with partial visual impairment, students with visual disabilities, senior citizens with visual difficulties, beginners who want to learn an Android smartphone independently, and the teachers and trainers who work with them. It runs in the 20 modules in this order, from what a smartphone is and its physical buttons, through touchscreen operations, accessibility, complete beginner TalkBack training with the gesture list, calls, messaging, typing, the web, Google applications, WhatsApp, YouTube, low-vision settings, connectivity, applications, camera, security, storage and independent use. The twenty objectives, the fifteen practical assignments, the twelve-item final practical examination and the outcomes are all kept, and every module from 1 to 19 carries its practical.</p>
+          <h3>Course at a glance</h3>
 <ul class="syllabus-list">
-          <li>Course: Android Basic with TalkBack</li>
-          <li>Group: Screen Readers and Accessibility</li>
-          <li>Provider: Accessible Study Hub</li>
-          <li>Level: Basic</li>
-          <li>Length: 1.5 months, 6 weeks</li>
-          <li>Total hours: about 105 hours of student work, of which 30 are live class hours</li>
-          <li>Classes: five one-hour classes a week, Monday to Friday, so 5 live hours a week</li>
-          <li>Weekend: Saturday and Sunday are for the week’s assignment. There are no classes at the weekend.</li>
-          <li>Class length: one hour</li>
-          <li>Modules: 20, plus the integration module, three or four a week across six weeks</li>
-          <li>Format: taught screen-reader first and keyboard only, and taken live, recorded, or one to one</li>
-          <li>Screen readers: TalkBack 14 or later on Android 13 or later, with the version and device differences named wherever they matter</li>
-          <li>Class size: 12 to 15 students</li>
-          <li>Teacher ratio: one teacher to 12 students, plus a teaching assistant above 12</li>
-          <li>Coursework: one block of the practical assignments every week, and the final practical examination last</li>
-          <li>Fee: Rs 1,500 live</li>
-          <li>Recorded: Rs 1,000</li>
-          <li>Self coaching, one to one: Rs 2,000</li>
-          <li>Status: Coming Soon</li>
-        </ul>
-        <h2>Three ways to take this course</h2>
+            <li>Course: Android Basic with TalkBack</li>
+            <li>Group: Screen Readers and Accessibility</li>
+            <li>Provider: Accessible Study Hub</li>
+            <li>Level: Basic</li>
+            <li>Length: 1.5 months, 6 weeks</li>
+            <li>Total hours: about 105 hours of student work, of which 30 are live class hours</li>
+            <li>Classes: five one-hour classes a week, Monday to Friday, so 5 live hours a week</li>
+            <li>Weekend: Saturday and Sunday are for the week’s assignment. There are no classes at the weekend.</li>
+            <li>Class length: one hour</li>
+            <li>Modules: 20, plus the integration module, three or four a week across six weeks</li>
+            <li>Format: taught screen-reader first and keyboard only, and taken live, recorded, or one to one</li>
+            <li>Screen readers: TalkBack 14 or later on Android 13 or later, with the version and device differences named wherever they matter</li>
+            <li>Class size: 12 to 15 students</li>
+            <li>Teacher ratio: one teacher to 12 students, plus a teaching assistant above 12</li>
+            <li>Coursework: one block of the practical assignments every week, and the final practical examination last</li>
+            <li>Fee: Rs 1,500 live</li>
+            <li>Recorded: Rs 1,000</li>
+            <li>Self coaching, one to one: Rs 2,000</li>
+            <li>Status: Coming Soon</li>
+          </ul>
+          <h3>Three ways to take this course</h3>
 <ul class="syllabus-list">
-          <li>Recorded. The classes are watched at any time, to suit the student’s own schedule.</li>
-          <li>Live stream with other members. The class runs live with a group, and the timing is decided by what suits the majority of that group.</li>
-          <li>Self coaching, one to one. The student works at a time they choose, to their own schedule, with the teacher to themselves.</li>
-        </ul>
-        <p>The three fees are in Course at a glance.</p>
-        <h2>Course introduction</h2>
-        <p>Android smartphones have become essential for communication, education, employment, banking, entertainment and everyday activities. People with visual impairments can face real difficulties: small text, complicated interfaces, inaccessible applications, touchscreen interactions and visual notifications. Android provides accessibility features that make independent use possible, and Google TalkBack is the screen reader that gives spoken feedback for everything on the screen. This course teaches spoken feedback, touch gestures, magnification, large text, voice commands and accessibility settings, starting from the very beginning.</p>
-        <h2>Course objectives</h2>
+            <li>Recorded. The classes are watched at any time, to suit the student’s own schedule.</li>
+            <li>Live stream with other members. The class runs live with a group, and the timing is decided by what suits the majority of that group.</li>
+            <li>Self coaching, one to one. The student works at a time they choose, to their own schedule, with the teacher to themselves.</li>
+          </ul>
+          <p>The three fees are in Course at a glance.</p>
+          <h3>Course introduction</h3>
+          <p>Android smartphones have become essential for communication, education, employment, banking, entertainment and everyday activities. People with visual impairments can face real difficulties: small text, complicated interfaces, inaccessible applications, touchscreen interactions and visual notifications. Android provides accessibility features that make independent use possible, and Google TalkBack is the screen reader that gives spoken feedback for everything on the screen. This course teaches spoken feedback, touch gestures, magnification, large text, voice commands and accessibility settings, starting from the very beginning.</p>
+          <h3>Course objectives</h3>
 <ul class="syllabus-list">
-          <li>Understand Android smartphones.</li>
-          <li>Identify important smartphone components.</li>
-          <li>Understand touchscreen operations.</li>
-          <li>Configure basic Android settings.</li>
-          <li>Enable and use TalkBack.</li>
-          <li>Understand basic TalkBack gestures.</li>
-          <li>Make and receive phone calls.</li>
-          <li>Send and receive text messages.</li>
-          <li>Save and manage contacts.</li>
-          <li>Connect to Wi-Fi and mobile data.</li>
-          <li>Use Google applications.</li>
-          <li>Browse the internet.</li>
-          <li>Install and uninstall applications.</li>
-          <li>Use WhatsApp.</li>
-          <li>Use YouTube.</li>
-          <li>Manage smartphone notifications.</li>
-          <li>Use voice typing.</li>
-          <li>Use magnification and large text.</li>
-          <li>Manage smartphone storage.</li>
-          <li>Maintain basic smartphone security.</li>
-        </ul>
-        <h2>A note on the manufacturers and tools named in this course</h2>
-        <p>The manufacturers and tools are named by name only, with no addresses, because the name is enough to find them: Samsung, Motorola, OnePlus, Redmi and Xiaomi, Realme, Google Pixel, Google Chrome, Gboard, Google Play Store, WhatsApp, YouTube, Google Photos, Google Maps, Google Drive, Google Calendar and Google Assistant. Their menus differ between versions and devices, and every step in this course is checked on the phone in front of the learner before it is relied on.</p>
-        <h2>The time this course takes</h2>
-        <p>The rule is three modules a week, twelve a month, and the duration comes from the module count: twenty modules is one and a half months, six weeks, with the integration module last.</p>
-        <h2>What you will be able to do</h2>
+            <li>Understand Android smartphones.</li>
+            <li>Identify important smartphone components.</li>
+            <li>Understand touchscreen operations.</li>
+            <li>Configure basic Android settings.</li>
+            <li>Enable and use TalkBack.</li>
+            <li>Understand basic TalkBack gestures.</li>
+            <li>Make and receive phone calls.</li>
+            <li>Send and receive text messages.</li>
+            <li>Save and manage contacts.</li>
+            <li>Connect to Wi-Fi and mobile data.</li>
+            <li>Use Google applications.</li>
+            <li>Browse the internet.</li>
+            <li>Install and uninstall applications.</li>
+            <li>Use WhatsApp.</li>
+            <li>Use YouTube.</li>
+            <li>Manage smartphone notifications.</li>
+            <li>Use voice typing.</li>
+            <li>Use magnification and large text.</li>
+            <li>Manage smartphone storage.</li>
+            <li>Maintain basic smartphone security.</li>
+          </ul>
+          <h3>A note on the manufacturers and tools named in this course</h3>
+          <p>The manufacturers and tools are named by name only, with no addresses, because the name is enough to find them: Samsung, Motorola, OnePlus, Redmi and Xiaomi, Realme, Google Pixel, Google Chrome, Gboard, Google Play Store, WhatsApp, YouTube, Google Photos, Google Maps, Google Drive, Google Calendar and Google Assistant. Their menus differ between versions and devices, and every step in this course is checked on the phone in front of the learner before it is relied on.</p>
+          <h3>The time this course takes</h3>
+          <p>The rule is three modules a week, twelve a month, and the duration comes from the module count: twenty modules is one and a half months, six weeks, with the integration module last.</p>
+          <h3>What you will be able to do</h3>
 <ul class="syllabus-list">
-          <li>Operate an Android smartphone with greater confidence and independence.</li>
-          <li>Understand the fundamental accessibility features of Android.</li>
-          <li>Communicate digitally: calls, messages, voice notes and email.</li>
-          <li>Access information: the web, Gmail, Drive and YouTube.</li>
-          <li>Use the common applications a beginner needs, and keep the phone secure.</li>
-        </ul>
-        <h2>Prerequisites</h2>
+            <li>Operate an Android smartphone with greater confidence and independence.</li>
+            <li>Understand the fundamental accessibility features of Android.</li>
+            <li>Communicate digitally: calls, messages, voice notes and email.</li>
+            <li>Access information: the web, Gmail, Drive and YouTube.</li>
+            <li>Use the common applications a beginner needs, and keep the phone secure.</li>
+          </ul>
+          <h3>Prerequisites</h3>
 <ul class="syllabus-list">
-          <li>You have an Android phone running Android 13 or later, or you will say which version you have.</li>
-          <li>You can hold a phone and find its buttons by touch.</li>
-          <li>You have, or can create, a Google account.</li>
-          <li>You can hear the phone at a volume that suits you, or you use headphones.</li>
-          <li>No previous smartphone experience is needed.</li>
-        </ul>
-        <h2>How the course is taught</h2>
+            <li>You have an Android phone running Android 13 or later, or you will say which version you have.</li>
+            <li>You can hold a phone and find its buttons by touch.</li>
+            <li>You have, or can create, a Google account.</li>
+            <li>You can hear the phone at a volume that suits you, or you use headphones.</li>
+            <li>No previous smartphone experience is needed.</li>
+          </ul>
+          <h3>How the course is taught</h3>
 <ul class="syllabus-list">
-          <li>Every class is demonstrated live with the screen reader speaking, and the student follows along on their own machine.</li>
-          <li>Every task is taught from the keyboard, with the keys named aloud in order. Nothing depends on a mouse, on colour, or on seeing the screen.</li>
-          <li>TalkBack is the screen reader throughout. Every gesture is named aloud, performed once, then repeated with the phone in the hand.</li>
-          <li>Every module carries a practice task in the tool. The modules in a week give that week’s practice, and the week’s single piece of assessed work is set out separately below them.</li>
-          <li>Every week carries one piece of assessed work. It is marked within three days with spoken feedback that names one thing to keep and one thing to change.</li>
-          <li>A failed project may be resubmitted once, within a week, and the resubmission is marked rather than the first attempt.</li>
-          <li>The student receives every handout as a tagged PDF or a Word file with real headings, so it can be navigated by heading with a screen reader.</li>
-        </ul>
-        <h2>Course outline</h2>
-        <p>The course runs for 6 weeks and 30 one-hour classes, and the 21 modules run three modules a week, so the outline below shows the week each module starts. Classes run Monday to Friday, and Saturday and Sunday are for the week’s assignment. Module 1 is the introduction and starts from zero; the last module is integration, where no new technique is taught and the hardest task is done end to end.</p>
-        <h3>Week 1</h3>
-        <h4>Module 1: Introduction to Android smartphones</h4>
+            <li>Every class is demonstrated live with the screen reader speaking, and the student follows along on their own machine.</li>
+            <li>Every task is taught from the keyboard, with the keys named aloud in order. Nothing depends on a mouse, on colour, or on seeing the screen.</li>
+            <li>TalkBack is the screen reader throughout. Every gesture is named aloud, performed once, then repeated with the phone in the hand.</li>
+            <li>Every module carries a practice task in the tool. The modules in a week give that week’s practice, and the week’s single piece of assessed work is set out separately below them.</li>
+            <li>Every week carries one piece of assessed work. It is marked within three days with spoken feedback that names one thing to keep and one thing to change.</li>
+            <li>A failed project may be resubmitted once, within a week, and the resubmission is marked rather than the first attempt.</li>
+            <li>The student receives every handout as a tagged PDF or a Word file with real headings, so it can be navigated by heading with a screen reader.</li>
+          </ul>
+          <h3>Accessibility</h3>
 <ul class="syllabus-list">
-          <li>what a smartphone is</li>
-          <li>what Android is</li>
-          <li>history and development of Android</li>
-          <li>smartphones versus feature phones</li>
-          <li>Android operating systems</li>
-          <li>Android versions</li>
-          <li>smartphone manufacturers: Samsung</li>
-          <li>Motorola</li>
-          <li>OnePlus</li>
-          <li>Redmi and Xiaomi</li>
-          <li>Realme</li>
-          <li>Google Pixel</li>
-          <li>smartphone specifications</li>
-          <li>RAM and internal storage</li>
-          <li>processor and battery</li>
-          <li>touchscreen technology</li>
-          <li>SIM cards and memory cards</li>
-          <li>Wi-Fi and mobile networks</li>
-          <li>smartphone applications</li>
-        </ul>
-        <h4>Practice in the tool:</h4>
-        <p>identify the Android phone each learner uses and understand its basic</p>
-        <p>features</p>
-        <h4>Module 2: Physical components of an Android phone</h4>
+            <li>The screen reader is on from the first minute of the first class. No lesson begins with “look at the screen”.</li>
+            <li>NVDA is the default; the JAWS route is given wherever the keys or the announcements differ.</li>
+            <li>Every task is keyboard only, taught as keys named aloud in order.</li>
+            <li>The student is taught to hear the context: the item with focus, the gesture that moved it, and the announcement that follows</li>
+            <li>Every handout is a tagged PDF or a Word file with real headings. Every chart, image or diagram that carries meaning has alt text, and the course teaches the student to write it.</li>
+            <li>Versions are pinned: Android 13 or later on a phone with TalkBack 14 or later, a Google account, WhatsApp, YouTube, Google Photos, Google Maps, Google Drive and Google Calendar.</li>
+            <li>Extra time of 25 percent is given in every assessment by default, and more on request.</li>
+            <li>The final practical is done in the tool itself, with the examiner hearing the screen reader output. No task needs a mouse, colour, drag and drop, or an image-only question.</li>
+            <li>Class recordings and a written summary of each class are provided.</li>
+          </ul>
+          <p>Accessible Study Hub exists to teach this subject to visually impaired people, low vision people and people with disabilities. Every class in this course is built so that a visually impaired or low vision student can follow it from the first minute without asking for an exception: the screen reader is on, the keyboard does the work, and the material is written to be heard.</p>
+          <h3>What comes next</h3>
+          <p>Android Advanced with TalkBack takes the same phone further into voice control, switches, Braille, OCR, banking, navigation and troubleshooting. Basic Computer covers the computer itself.</p>
+        </div>
+        <div class="tabpanel" role="tabpanel" id="panel-content" aria-labelledby="tab-content" tabindex="0">
+          <h2>Content</h2>
+          <h3>Course outline</h3>
+          <p>The course runs for 6 weeks and 30 one-hour classes, and the 21 modules run three modules a week, so the outline below shows the week each module starts. Classes run Monday to Friday, and Saturday and Sunday are for the week’s assignment. Module 1 is the introduction and starts from zero; the last module is integration, where no new technique is taught and the hardest task is done end to end.</p>
+            <h4>Week 1</h4>
+            <h5>Module 1: Introduction to Android smartphones</h5>
 <ul class="syllabus-list">
-          <li>the front of a smartphone</li>
-          <li>the back</li>
-          <li>the touchscreen</li>
-          <li>the power button</li>
-          <li>volume buttons</li>
-          <li>charging ports</li>
-          <li>speakers</li>
-          <li>microphones</li>
-          <li>cameras</li>
-          <li>fingerprint sensors</li>
-          <li>SIM card trays</li>
-          <li>headphone connections</li>
-          <li>vibration and haptic feedback</li>
-          <li>the phone’s orientation</li>
-          <li>how to hold a smartphone correctly</li>
-        </ul>
-        <h4>Practice in the tool:</h4>
-        <p>identify the physical buttons and components using touch</p>
-        <h4>Module 3: Introduction to touchscreen operations</h4>
+            <li>what a smartphone is</li>
+            <li>what Android is</li>
+            <li>history and development of Android</li>
+            <li>smartphones versus feature phones</li>
+            <li>Android operating systems</li>
+            <li>Android versions</li>
+            <li>smartphone manufacturers: Samsung</li>
+            <li>Motorola</li>
+            <li>OnePlus</li>
+            <li>Redmi and Xiaomi</li>
+            <li>Realme</li>
+            <li>Google Pixel</li>
+            <li>smartphone specifications</li>
+            <li>RAM and internal storage</li>
+            <li>processor and battery</li>
+            <li>touchscreen technology</li>
+            <li>SIM cards and memory cards</li>
+            <li>Wi-Fi and mobile networks</li>
+            <li>smartphone applications</li>
+          </ul>
+            <h5>Practice in the tool:</h5>
+          <p>identify the Android phone each learner uses and understand its basic</p>
+          <p>features</p>
+            <h5>Module 2: Physical components of an Android phone</h5>
 <ul class="syllabus-list">
-          <li>what a touchscreen is</li>
-          <li>touch sensitivity</li>
-          <li>single tap</li>
-          <li>double tap</li>
-          <li>long press</li>
-          <li>swiping</li>
-          <li>scrolling</li>
-          <li>dragging</li>
-          <li>pinching</li>
-          <li>zooming</li>
-          <li>touch targets</li>
-          <li>screen orientation</li>
-          <li>one-handed and two-handed interactions</li>
-          <li>accidental touches</li>
-          <li>safe touchscreen handling</li>
-        </ul>
-        <h4>Practice in the tool:</h4>
-        <p>basic touchscreen exercises on an accessible practice screen</p>
-        <h4>This week’s assessed work: Practical assignments one to three.</h4>
-        <p>Enable and configure</p>
-        <p>TalkBack, navigate the home screen with it, and make and receive a telephone call. Deliverable: The completed work and the note. Marked on: It is complete; it works with TalkBack; the note is honest.</p>
-        <h3>Week 2</h3>
-        <h4>Module 4: Introduction to Android accessibility</h4>
+            <li>the front of a smartphone</li>
+            <li>the back</li>
+            <li>the touchscreen</li>
+            <li>the power button</li>
+            <li>volume buttons</li>
+            <li>charging ports</li>
+            <li>speakers</li>
+            <li>microphones</li>
+            <li>cameras</li>
+            <li>fingerprint sensors</li>
+            <li>SIM card trays</li>
+            <li>headphone connections</li>
+            <li>vibration and haptic feedback</li>
+            <li>the phone’s orientation</li>
+            <li>how to hold a smartphone correctly</li>
+          </ul>
+            <h5>Practice in the tool:</h5>
+          <p>identify the physical buttons and components using touch</p>
+            <h5>Module 3: Introduction to touchscreen operations</h5>
 <ul class="syllabus-list">
-          <li>what accessibility is</li>
-          <li>why smartphone accessibility matters</li>
-          <li>visual accessibility</li>
-          <li>accessibility for blind users</li>
-          <li>accessibility for low-vision users</li>
-          <li>Android Accessibility settings</li>
-          <li>TalkBack</li>
-          <li>Magnification</li>
-          <li>Display Size</li>
-          <li>Font Size</li>
-          <li>Colour Correction</li>
-          <li>Colour Inversion</li>
-          <li>High Contrast Text where supported</li>
-          <li>Select to Speak</li>
-          <li>accessibility shortcuts</li>
-          <li>accessibility buttons and gestures</li>
-          <li>differences between Android manufacturers</li>
-        </ul>
-        <h4>Practice in the tool:</h4>
-        <p>open Accessibility settings and explore the available features</p>
-        <h4>Module 5: Google TalkBack: complete beginner training</h4>
+            <li>what a touchscreen is</li>
+            <li>touch sensitivity</li>
+            <li>single tap</li>
+            <li>double tap</li>
+            <li>long press</li>
+            <li>swiping</li>
+            <li>scrolling</li>
+            <li>dragging</li>
+            <li>pinching</li>
+            <li>zooming</li>
+            <li>touch targets</li>
+            <li>screen orientation</li>
+            <li>one-handed and two-handed interactions</li>
+            <li>accidental touches</li>
+            <li>safe touchscreen handling</li>
+          </ul>
+            <h5>Practice in the tool:</h5>
+          <p>basic touchscreen exercises on an accessible practice screen</p>
+            <h5>This week’s assessed work: Practical assignments one to three.</h5>
+          <p>Enable and configure</p>
+          <p>TalkBack, navigate the home screen with it, and make and receive a telephone call. Deliverable: The completed work and the note. Marked on: It is complete; it works with TalkBack; the note is honest.</p>
+            <h4>Week 2</h4>
+            <h5>Module 4: Introduction to Android accessibility</h5>
 <ul class="syllabus-list">
-          <li>what TalkBack is</li>
-          <li>why blind users need TalkBack</li>
-          <li>how it works</li>
-          <li>speech feedback</li>
-          <li>focus</li>
-          <li>accessibility announcements</li>
-          <li>enabling TalkBack</li>
-          <li>disabling TalkBack</li>
-          <li>navigating Android with TalkBack</li>
-          <li>TalkBack tutorials</li>
-          <li>TalkBack settings</li>
-          <li>speech rate</li>
-          <li>speech volume</li>
-          <li>verbosity</li>
-          <li>punctuation settings</li>
-          <li>speech languages</li>
-          <li>keyboard feedback</li>
-          <li>TalkBack menus</li>
-          <li>focus indicators</li>
-          <li>basic TalkBack troubleshooting</li>
-        </ul>
-        <h4>The basic TalkBack gestures</h4>
+            <li>what accessibility is</li>
+            <li>why smartphone accessibility matters</li>
+            <li>visual accessibility</li>
+            <li>accessibility for blind users</li>
+            <li>accessibility for low-vision users</li>
+            <li>Android Accessibility settings</li>
+            <li>TalkBack</li>
+            <li>Magnification</li>
+            <li>Display Size</li>
+            <li>Font Size</li>
+            <li>Colour Correction</li>
+            <li>Colour Inversion</li>
+            <li>High Contrast Text where supported</li>
+            <li>Select to Speak</li>
+            <li>accessibility shortcuts</li>
+            <li>accessibility buttons and gestures</li>
+            <li>differences between Android manufacturers</li>
+          </ul>
+            <h5>Practice in the tool:</h5>
+          <p>open Accessibility settings and explore the available features</p>
+            <h5>Module 5: Google TalkBack: complete beginner training</h5>
 <ul class="syllabus-list">
-          <li>swipe right to move to the next item</li>
-          <li>swipe left to move to the previous item</li>
-          <li>double tap to activate the focused item</li>
-          <li>swipe up or down to navigate using the selected navigation setting</li>
-          <li>two-finger scrolling through scrollable content</li>
-          <li>two-finger double tap for supported playback controls</li>
-          <li>explore the TalkBack tutorial for additional gestures</li>
-        </ul>
-        <h4>The important note: TalkBack gestures and shortcuts can vary by version, device and</h4>
-        <h4>configured gesture settings</h4>
-        <h4>Practice in the tool:</h4>
-        <p>enable TalkBack and navigate the home screen independently</p>
-        <h4>Module 6: Android home screen and application navigation</h4>
+            <li>what TalkBack is</li>
+            <li>why blind users need TalkBack</li>
+            <li>how it works</li>
+            <li>speech feedback</li>
+            <li>focus</li>
+            <li>accessibility announcements</li>
+            <li>enabling TalkBack</li>
+            <li>disabling TalkBack</li>
+            <li>navigating Android with TalkBack</li>
+            <li>TalkBack tutorials</li>
+            <li>TalkBack settings</li>
+            <li>speech rate</li>
+            <li>speech volume</li>
+            <li>verbosity</li>
+            <li>punctuation settings</li>
+            <li>speech languages</li>
+            <li>keyboard feedback</li>
+            <li>TalkBack menus</li>
+            <li>focus indicators</li>
+            <li>basic TalkBack troubleshooting</li>
+          </ul>
+            <h5>The basic TalkBack gestures</h5>
 <ul class="syllabus-list">
-          <li>the home screen</li>
-          <li>application icons</li>
-          <li>opening applications</li>
-          <li>closing and switching</li>
-          <li>the notification shade</li>
-          <li>quick settings</li>
-          <li>the status bar</li>
-          <li>the navigation bar</li>
-          <li>three-button navigation</li>
-          <li>gesture navigation</li>
-          <li>recent applications</li>
-          <li>returning to the home screen</li>
-          <li>searching for applications</li>
-          <li>organising icons</li>
-          <li>application folders</li>
-          <li>widgets</li>
-          <li>lock screen navigation</li>
-          <li>screen timeout</li>
-        </ul>
-        <h4>Practice in the tool:</h4>
-        <p>open five different applications and return to the home screen using</p>
-        <p>TalkBack</p>
-        <h4>Module 7: Phone calls and contact management</h4>
+            <li>swipe right to move to the next item</li>
+            <li>swipe left to move to the previous item</li>
+            <li>double tap to activate the focused item</li>
+            <li>swipe up or down to navigate using the selected navigation setting</li>
+            <li>two-finger scrolling through scrollable content</li>
+            <li>two-finger double tap for supported playback controls</li>
+            <li>explore the TalkBack tutorial for additional gestures</li>
+          </ul>
+            <h5>The important note: TalkBack gestures and shortcuts can vary by version, device and</h5>
+            <h5>configured gesture settings</h5>
+            <h5>Practice in the tool:</h5>
+          <p>enable TalkBack and navigate the home screen independently</p>
+            <h5>Module 6: Android home screen and application navigation</h5>
 <ul class="syllabus-list">
-          <li>the Phone application</li>
-          <li>opening the dialer</li>
-          <li>entering numbers</li>
-          <li>outgoing calls</li>
-          <li>incoming calls</li>
-          <li>answering</li>
-          <li>rejecting</li>
-          <li>call volume</li>
-          <li>speaker mode</li>
-          <li>microphone mute</li>
-          <li>call history</li>
-          <li>saving a new contact</li>
-          <li>editing contact details</li>
-          <li>deleting contacts</li>
-          <li>searching contacts</li>
-          <li>favourite contacts</li>
-          <li>emergency contacts</li>
-          <li>caller identification</li>
-          <li>blocking unwanted numbers</li>
-          <li>call settings</li>
-        </ul>
-        <h4>Practice in the tool:</h4>
-        <p>save five contacts and make a phone call using TalkBack</p>
-        <h4>This week’s assessed work: Practical assignments four to six.</h4>
-        <p>Save and manage contacts,</p>
-        <p>send an SMS, and type one message and dictate another with voice typing. Deliverable: The completed work and the note. Marked on: It is complete; it works with TalkBack; the note is honest.</p>
-        <h3>Week 3</h3>
-        <h4>Module 8: SMS and messaging</h4>
+            <li>the home screen</li>
+            <li>application icons</li>
+            <li>opening applications</li>
+            <li>closing and switching</li>
+            <li>the notification shade</li>
+            <li>quick settings</li>
+            <li>the status bar</li>
+            <li>the navigation bar</li>
+            <li>three-button navigation</li>
+            <li>gesture navigation</li>
+            <li>recent applications</li>
+            <li>returning to the home screen</li>
+            <li>searching for applications</li>
+            <li>organising icons</li>
+            <li>application folders</li>
+            <li>widgets</li>
+            <li>lock screen navigation</li>
+            <li>screen timeout</li>
+          </ul>
+            <h5>Practice in the tool:</h5>
+          <p>open five different applications and return to the home screen using</p>
+          <p>TalkBack</p>
+            <h5>Module 7: Phone calls and contact management</h5>
 <ul class="syllabus-list">
-          <li>what SMS is</li>
-          <li>the Messages application</li>
-          <li>reading received messages</li>
-          <li>sending text messages</li>
-          <li>writing using the touchscreen</li>
-          <li>voice typing</li>
-          <li>replying</li>
-          <li>deleting</li>
-          <li>searching conversations</li>
-          <li>message notifications</li>
-          <li>OTP messages</li>
-          <li>identifying suspicious messages</li>
-          <li>message settings</li>
-          <li>multimedia messages</li>
-          <li>message accessibility features</li>
-        </ul>
-        <h4>Practice in the tool:</h4>
-        <p>send and receive a text message independently</p>
-        <h4>Module 9: Keyboard and voice typing</h4>
+            <li>the Phone application</li>
+            <li>opening the dialer</li>
+            <li>entering numbers</li>
+            <li>outgoing calls</li>
+            <li>incoming calls</li>
+            <li>answering</li>
+            <li>rejecting</li>
+            <li>call volume</li>
+            <li>speaker mode</li>
+            <li>microphone mute</li>
+            <li>call history</li>
+            <li>saving a new contact</li>
+            <li>editing contact details</li>
+            <li>deleting contacts</li>
+            <li>searching contacts</li>
+            <li>favourite contacts</li>
+            <li>emergency contacts</li>
+            <li>caller identification</li>
+            <li>blocking unwanted numbers</li>
+            <li>call settings</li>
+          </ul>
+            <h5>Practice in the tool:</h5>
+          <p>save five contacts and make a phone call using TalkBack</p>
+            <h5>This week’s assessed work: Practical assignments four to six.</h5>
+          <p>Save and manage contacts,</p>
+          <p>send an SMS, and type one message and dictate another with voice typing. Deliverable: The completed work and the note. Marked on: It is complete; it works with TalkBack; the note is honest.</p>
+            <h4>Week 3</h4>
+            <h5>Module 8: SMS and messaging</h5>
 <ul class="syllabus-list">
-          <li>Android keyboards</li>
-          <li>the Gboard keyboard</li>
-          <li>navigating keys using TalkBack</li>
-          <li>typing individual characters</li>
-          <li>character announcements</li>
-          <li>deleting characters</li>
-          <li>creating spaces</li>
-          <li>entering numbers</li>
-          <li>special characters</li>
-          <li>capital letters</li>
-          <li>selecting text</li>
-          <li>editing text</li>
-          <li>clipboard functions</li>
-          <li>voice typing</li>
-          <li>microphone permissions</li>
-          <li>dictating messages</li>
-          <li>dictating emails</li>
-          <li>correcting voice typing mistakes</li>
-          <li>multiple languages</li>
-          <li>improving typing accuracy</li>
-        </ul>
-        <h4>Practice in the tool:</h4>
-        <p>type a paragraph and dictate another using voice typing</p>
-        <h4>Module 10: Internet and web browsing</h4>
+            <li>what SMS is</li>
+            <li>the Messages application</li>
+            <li>reading received messages</li>
+            <li>sending text messages</li>
+            <li>writing using the touchscreen</li>
+            <li>voice typing</li>
+            <li>replying</li>
+            <li>deleting</li>
+            <li>searching conversations</li>
+            <li>message notifications</li>
+            <li>OTP messages</li>
+            <li>identifying suspicious messages</li>
+            <li>message settings</li>
+            <li>multimedia messages</li>
+            <li>message accessibility features</li>
+          </ul>
+            <h5>Practice in the tool:</h5>
+          <p>send and receive a text message independently</p>
+            <h5>Module 9: Keyboard and voice typing</h5>
 <ul class="syllabus-list">
-          <li>what the internet is</li>
-          <li>websites</li>
-          <li>web browsers</li>
-          <li>Google Chrome</li>
-          <li>opening Chrome</li>
-          <li>entering addresses</li>
-          <li>searching Google</li>
-          <li>reading search results with TalkBack</li>
-          <li>opening websites</li>
-          <li>navigating headings</li>
-          <li>reading content</li>
-          <li>moving between links</li>
-          <li>buttons and forms</li>
-          <li>multiple tabs</li>
-          <li>switching tabs</li>
-          <li>downloading files</li>
-          <li>browser history</li>
-          <li>bookmarks</li>
-          <li>private browsing</li>
-          <li>safe browsing</li>
-        </ul>
-        <h4>Practice in the tool:</h4>
-        <p>search an educational topic and read a webpage using TalkBack</p>
-        <h4>This week’s assessed work: Practical assignments seven to nine.</h4>
-        <p>Connect to Wi-Fi, install</p>
-        <p>an application, and use WhatsApp to send a message, a voice note and a document. Deliverable: The completed work and the note. Marked on: It is complete; it works with TalkBack; the note is honest.</p>
-        <h3>Week 4</h3>
-        <h4>Module 11: Google account and Google applications</h4>
+            <li>Android keyboards</li>
+            <li>the Gboard keyboard</li>
+            <li>navigating keys using TalkBack</li>
+            <li>typing individual characters</li>
+            <li>character announcements</li>
+            <li>deleting characters</li>
+            <li>creating spaces</li>
+            <li>entering numbers</li>
+            <li>special characters</li>
+            <li>capital letters</li>
+            <li>selecting text</li>
+            <li>editing text</li>
+            <li>clipboard functions</li>
+            <li>voice typing</li>
+            <li>microphone permissions</li>
+            <li>dictating messages</li>
+            <li>dictating emails</li>
+            <li>correcting voice typing mistakes</li>
+            <li>multiple languages</li>
+            <li>improving typing accuracy</li>
+          </ul>
+            <h5>Practice in the tool:</h5>
+          <p>type a paragraph and dictate another using voice typing</p>
+            <h5>Module 10: Internet and web browsing</h5>
 <ul class="syllabus-list">
-          <li>what a Google account is</li>
-          <li>creating one</li>
-          <li>signing in</li>
-          <li>account settings</li>
-          <li>managing account information</li>
-          <li>Gmail</li>
-          <li>Google Maps</li>
-          <li>Google Drive</li>
-          <li>Google Photos</li>
-          <li>Google Calendar</li>
-          <li>Google Search</li>
-          <li>Google Assistant and available voice features</li>
-          <li>Google Play Store</li>
-          <li>account security</li>
-          <li>recovering access safely</li>
-        </ul>
-        <h4>Practice in the tool:</h4>
-        <p>access Gmail and Google Drive using TalkBack</p>
-        <h4>Module 12: WhatsApp for beginners</h4>
+            <li>what the internet is</li>
+            <li>websites</li>
+            <li>web browsers</li>
+            <li>Google Chrome</li>
+            <li>opening Chrome</li>
+            <li>entering addresses</li>
+            <li>searching Google</li>
+            <li>reading search results with TalkBack</li>
+            <li>opening websites</li>
+            <li>navigating headings</li>
+            <li>reading content</li>
+            <li>moving between links</li>
+            <li>buttons and forms</li>
+            <li>multiple tabs</li>
+            <li>switching tabs</li>
+            <li>downloading files</li>
+            <li>browser history</li>
+            <li>bookmarks</li>
+            <li>private browsing</li>
+            <li>safe browsing</li>
+          </ul>
+            <h5>Practice in the tool:</h5>
+          <p>search an educational topic and read a webpage using TalkBack</p>
+            <h5>This week’s assessed work: Practical assignments seven to nine.</h5>
+          <p>Connect to Wi-Fi, install</p>
+          <p>an application, and use WhatsApp to send a message, a voice note and a document. Deliverable: The completed work and the note. Marked on: It is complete; it works with TalkBack; the note is honest.</p>
+            <h4>Week 4</h4>
+            <h5>Module 11: Google account and Google applications</h5>
 <ul class="syllabus-list">
-          <li>what WhatsApp is</li>
-          <li>installing it</li>
-          <li>registering a number</li>
-          <li>WhatsApp permissions</li>
-          <li>navigating the interface</li>
-          <li>reading messages</li>
-          <li>sending text</li>
-          <li>sending voice messages</li>
-          <li>listening to voice messages</li>
-          <li>audio calls</li>
-          <li>video calls</li>
-          <li>managing contacts</li>
-          <li>creating groups</li>
-          <li>sending images</li>
-          <li>sending documents</li>
-          <li>downloading attachments</li>
-          <li>notifications</li>
-          <li>privacy settings</li>
-          <li>blocking contacts</li>
-          <li>reporting suspicious messages</li>
-        </ul>
-        <h4>Practice in the tool:</h4>
-        <p>send a message, a voice note and a document to a contact</p>
-        <h4>Module 13: YouTube and digital entertainment</h4>
+            <li>what a Google account is</li>
+            <li>creating one</li>
+            <li>signing in</li>
+            <li>account settings</li>
+            <li>managing account information</li>
+            <li>Gmail</li>
+            <li>Google Maps</li>
+            <li>Google Drive</li>
+            <li>Google Photos</li>
+            <li>Google Calendar</li>
+            <li>Google Search</li>
+            <li>Google Assistant and available voice features</li>
+            <li>Google Play Store</li>
+            <li>account security</li>
+            <li>recovering access safely</li>
+          </ul>
+            <h5>Practice in the tool:</h5>
+          <p>access Gmail and Google Drive using TalkBack</p>
+            <h5>Module 12: WhatsApp for beginners</h5>
 <ul class="syllabus-list">
-          <li>YouTube</li>
-          <li>opening it</li>
-          <li>searching for videos</li>
-          <li>playing videos</li>
-          <li>pausing</li>
-          <li>playback speed</li>
-          <li>volume</li>
-          <li>video controls</li>
-          <li>descriptions</li>
-          <li>subscribing to channels</li>
-          <li>playlists</li>
-          <li>captions</li>
-          <li>audio description</li>
-          <li>searching educational videos</li>
-          <li>YouTube accessibility settings</li>
-          <li>watch history</li>
-          <li>privacy</li>
-          <li>identifying misleading videos</li>
-        </ul>
-        <h4>Practice in the tool:</h4>
-        <p>find an educational video, play it and manage the playback settings</p>
-        <h4>Module 14: Low vision accessibility settings</h4>
+            <li>what WhatsApp is</li>
+            <li>installing it</li>
+            <li>registering a number</li>
+            <li>WhatsApp permissions</li>
+            <li>navigating the interface</li>
+            <li>reading messages</li>
+            <li>sending text</li>
+            <li>sending voice messages</li>
+            <li>listening to voice messages</li>
+            <li>audio calls</li>
+            <li>video calls</li>
+            <li>managing contacts</li>
+            <li>creating groups</li>
+            <li>sending images</li>
+            <li>sending documents</li>
+            <li>downloading attachments</li>
+            <li>notifications</li>
+            <li>privacy settings</li>
+            <li>blocking contacts</li>
+            <li>reporting suspicious messages</li>
+          </ul>
+            <h5>Practice in the tool:</h5>
+          <p>send a message, a voice note and a document to a contact</p>
+            <h5>Module 13: YouTube and digital entertainment</h5>
 <ul class="syllabus-list">
-          <li>font enlargement</li>
-          <li>increasing font size</li>
-          <li>increasing display size</li>
-          <li>screen magnification</li>
-          <li>full-screen magnification</li>
-          <li>partial-screen magnification where supported</li>
-          <li>magnification shortcuts</li>
-          <li>magnification gestures</li>
-          <li>colour correction</li>
-          <li>colour inversion</li>
-          <li>display themes</li>
-          <li>dark mode</li>
-          <li>brightness</li>
-          <li>adaptive brightness</li>
-          <li>reducing visual clutter</li>
-          <li>bold text options</li>
-          <li>screen contrast</li>
-          <li>screen timeout</li>
-          <li>reading comfort</li>
-          <li>personalised accessibility settings</li>
-        </ul>
-        <h4>Practice in the tool:</h4>
-        <p>configure a smartphone for a learner with low vision</p>
-        <h4>This week’s assessed work: Practical assignments ten to twelve.</h4>
-        <p>Search for information on</p>
-        <p>Google, watch an educational YouTube video, and configure the low-vision accessibility settings. Deliverable: The completed work and the note. Marked on: It is complete; it works with TalkBack; the note is honest.</p>
-        <h3>Week 5</h3>
-        <h4>Module 15: Wi-Fi, mobile data and connectivity</h4>
+            <li>YouTube</li>
+            <li>opening it</li>
+            <li>searching for videos</li>
+            <li>playing videos</li>
+            <li>pausing</li>
+            <li>playback speed</li>
+            <li>volume</li>
+            <li>video controls</li>
+            <li>descriptions</li>
+            <li>subscribing to channels</li>
+            <li>playlists</li>
+            <li>captions</li>
+            <li>audio description</li>
+            <li>searching educational videos</li>
+            <li>YouTube accessibility settings</li>
+            <li>watch history</li>
+            <li>privacy</li>
+            <li>identifying misleading videos</li>
+          </ul>
+            <h5>Practice in the tool:</h5>
+          <p>find an educational video, play it and manage the playback settings</p>
+            <h5>Module 14: Low vision accessibility settings</h5>
 <ul class="syllabus-list">
-          <li>mobile networks</li>
-          <li>SIM cards</li>
-          <li>enabling mobile data</li>
-          <li>disabling mobile data</li>
-          <li>connecting to Wi-Fi</li>
-          <li>disconnecting</li>
-          <li>Wi-Fi passwords</li>
-          <li>saved networks</li>
-          <li>Bluetooth</li>
-          <li>pairing Bluetooth devices</li>
-          <li>wireless earphones</li>
-          <li>mobile hotspots</li>
-          <li>sharing connections</li>
-          <li>airplane mode</li>
-          <li>network troubleshooting</li>
-        </ul>
-        <h4>Practice in the tool:</h4>
-        <p>connect to a Wi-Fi network and pair Bluetooth earphones</p>
-        <h4>Module 16: Application installation and management</h4>
+            <li>font enlargement</li>
+            <li>increasing font size</li>
+            <li>increasing display size</li>
+            <li>screen magnification</li>
+            <li>full-screen magnification</li>
+            <li>partial-screen magnification where supported</li>
+            <li>magnification shortcuts</li>
+            <li>magnification gestures</li>
+            <li>colour correction</li>
+            <li>colour inversion</li>
+            <li>display themes</li>
+            <li>dark mode</li>
+            <li>brightness</li>
+            <li>adaptive brightness</li>
+            <li>reducing visual clutter</li>
+            <li>bold text options</li>
+            <li>screen contrast</li>
+            <li>screen timeout</li>
+            <li>reading comfort</li>
+            <li>personalised accessibility settings</li>
+          </ul>
+            <h5>Practice in the tool:</h5>
+          <p>configure a smartphone for a learner with low vision</p>
+            <h5>This week’s assessed work: Practical assignments ten to twelve.</h5>
+          <p>Search for information on</p>
+          <p>Google, watch an educational YouTube video, and configure the low-vision accessibility settings. Deliverable: The completed work and the note. Marked on: It is complete; it works with TalkBack; the note is honest.</p>
+            <h4>Week 5</h4>
+            <h5>Module 15: Wi-Fi, mobile data and connectivity</h5>
 <ul class="syllabus-list">
-          <li>Android applications</li>
-          <li>Google Play Store</li>
-          <li>searching applications</li>
-          <li>installing</li>
-          <li>opening</li>
-          <li>updating</li>
-          <li>uninstalling</li>
-          <li>application permissions</li>
-          <li>application storage</li>
-          <li>background applications</li>
-          <li>default applications</li>
-          <li>identifying accessible applications</li>
-          <li>app ratings</li>
-          <li>avoiding suspicious applications</li>
-          <li>application notifications</li>
-        </ul>
-        <h4>Practice in the tool:</h4>
-        <p>install, open and uninstall a sample application</p>
-        <h4>Module 17: Camera and basic media management</h4>
+            <li>mobile networks</li>
+            <li>SIM cards</li>
+            <li>enabling mobile data</li>
+            <li>disabling mobile data</li>
+            <li>connecting to Wi-Fi</li>
+            <li>disconnecting</li>
+            <li>Wi-Fi passwords</li>
+            <li>saved networks</li>
+            <li>Bluetooth</li>
+            <li>pairing Bluetooth devices</li>
+            <li>wireless earphones</li>
+            <li>mobile hotspots</li>
+            <li>sharing connections</li>
+            <li>airplane mode</li>
+            <li>network troubleshooting</li>
+          </ul>
+            <h5>Practice in the tool:</h5>
+          <p>connect to a Wi-Fi network and pair Bluetooth earphones</p>
+            <h5>Module 16: Application installation and management</h5>
 <ul class="syllabus-list">
-          <li>the camera application</li>
-          <li>opening it</li>
-          <li>taking photographs</li>
-          <li>selfies</li>
-          <li>recording videos</li>
-          <li>camera modes</li>
-          <li>camera settings</li>
-          <li>flash</li>
-          <li>camera accessibility limitations</li>
-          <li>image descriptions</li>
-          <li>Google Photos</li>
-          <li>finding photographs</li>
-          <li>deleting</li>
-          <li>sharing</li>
-          <li>managing downloaded images</li>
-        </ul>
-        <h4>Practice in the tool:</h4>
-        <p>take a photograph and locate it in Google Photos</p>
-        <h4>This week’s assessed work: Practical assignments thirteen to fifteen.</h4>
-        <p>Manage the phone</p>
-        <p>storage, configure screen security, and complete the independent smartphone-use exercise. Deliverable: The completed work and the note. Marked on: It is complete; it works with TalkBack; the note is honest.</p>
-        <h3>Week 6</h3>
-        <h4>Module 18: Basic smartphone security</h4>
+            <li>Android applications</li>
+            <li>Google Play Store</li>
+            <li>searching applications</li>
+            <li>installing</li>
+            <li>opening</li>
+            <li>updating</li>
+            <li>uninstalling</li>
+            <li>application permissions</li>
+            <li>application storage</li>
+            <li>background applications</li>
+            <li>default applications</li>
+            <li>identifying accessible applications</li>
+            <li>app ratings</li>
+            <li>avoiding suspicious applications</li>
+            <li>application notifications</li>
+          </ul>
+            <h5>Practice in the tool:</h5>
+          <p>install, open and uninstall a sample application</p>
+            <h5>Module 17: Camera and basic media management</h5>
 <ul class="syllabus-list">
-          <li>smartphone security</li>
-          <li>setting a screen lock</li>
-          <li>creating a strong PIN</li>
-          <li>passwords</li>
-          <li>fingerprint authentication</li>
-          <li>face unlock and its limitations</li>
-          <li>OTP security</li>
-          <li>avoiding suspicious links</li>
-          <li>recognising fraudulent calls</li>
-          <li>identifying phishing messages</li>
-          <li>app permissions</li>
-          <li>avoiding unknown APK files</li>
-          <li>keeping Android updated</li>
-          <li>Google account security</li>
-          <li>protecting personal information</li>
-        </ul>
-        <h4>Practice in the tool:</h4>
-        <p>configure a secure screen lock and identify suspicious messages</p>
-        <h4>Module 19: Smartphone storage and maintenance</h4>
+            <li>the camera application</li>
+            <li>opening it</li>
+            <li>taking photographs</li>
+            <li>selfies</li>
+            <li>recording videos</li>
+            <li>camera modes</li>
+            <li>camera settings</li>
+            <li>flash</li>
+            <li>camera accessibility limitations</li>
+            <li>image descriptions</li>
+            <li>Google Photos</li>
+            <li>finding photographs</li>
+            <li>deleting</li>
+            <li>sharing</li>
+            <li>managing downloaded images</li>
+          </ul>
+            <h5>Practice in the tool:</h5>
+          <p>take a photograph and locate it in Google Photos</p>
+            <h5>This week’s assessed work: Practical assignments thirteen to fifteen.</h5>
+          <p>Manage the phone</p>
+          <p>storage, configure screen security, and complete the independent smartphone-use exercise. Deliverable: The completed work and the note. Marked on: It is complete; it works with TalkBack; the note is honest.</p>
+            <h4>Week 6</h4>
+            <h5>Module 18: Basic smartphone security</h5>
 <ul class="syllabus-list">
-          <li>internal storage</li>
-          <li>available storage</li>
-          <li>large files</li>
-          <li>downloads</li>
-          <li>deleting unwanted files</li>
-          <li>cache</li>
-          <li>application storage</li>
-          <li>photographs and videos</li>
-          <li>battery usage</li>
-          <li>battery-saving settings</li>
-          <li>charging practices</li>
-          <li>restarting</li>
-          <li>software updates</li>
-          <li>basic troubleshooting</li>
-          <li>maintaining performance</li>
-        </ul>
-        <h4>Practice in the tool:</h4>
-        <p>check storage usage and remove unnecessary files safely</p>
-        <h4>Module 20: Independent smartphone usage</h4>
+            <li>smartphone security</li>
+            <li>setting a screen lock</li>
+            <li>creating a strong PIN</li>
+            <li>passwords</li>
+            <li>fingerprint authentication</li>
+            <li>face unlock and its limitations</li>
+            <li>OTP security</li>
+            <li>avoiding suspicious links</li>
+            <li>recognising fraudulent calls</li>
+            <li>identifying phishing messages</li>
+            <li>app permissions</li>
+            <li>avoiding unknown APK files</li>
+            <li>keeping Android updated</li>
+            <li>Google account security</li>
+            <li>protecting personal information</li>
+          </ul>
+            <h5>Practice in the tool:</h5>
+          <p>configure a secure screen lock and identify suspicious messages</p>
+            <h5>Module 19: Smartphone storage and maintenance</h5>
 <ul class="syllabus-list">
-          <li>making independent calls</li>
-          <li>managing daily communication</li>
-          <li>reading notifications</li>
-          <li>messaging applications</li>
-          <li>browsing educational resources</li>
-          <li>using accessibility features</li>
-          <li>daily reminders</li>
-          <li>calendar applications</li>
-          <li>digital maps</li>
-          <li>emergency calling</li>
-          <li>accessing digital services</li>
-          <li>developing independent smartphone habits</li>
-        </ul>
-        <h4>Module 21: Integration: the final practical examination</h4>
+            <li>internal storage</li>
+            <li>available storage</li>
+            <li>large files</li>
+            <li>downloads</li>
+            <li>deleting unwanted files</li>
+            <li>cache</li>
+            <li>application storage</li>
+            <li>photographs and videos</li>
+            <li>battery usage</li>
+            <li>battery-saving settings</li>
+            <li>charging practices</li>
+            <li>restarting</li>
+            <li>software updates</li>
+            <li>basic troubleshooting</li>
+            <li>maintaining performance</li>
+          </ul>
+            <h5>Practice in the tool:</h5>
+          <p>check storage usage and remove unnecessary files safely</p>
+            <h5>Module 20: Independent smartphone usage</h5>
 <ul class="syllabus-list">
-          <li>no new technique</li>
-          <li>the twelve demonstrations of the final practical examination are performed end to end with TalkBack running, and the examiner hears the phone speak</li>
-        </ul>
-        <h4>Practice in the tool:</h4>
-        <p>perform the twelve demonstrations under examination conditions</p>
-        <h4>This week’s assessed work: The final practical examination.</h4>
-        <p>Perform the twelve</p>
-        <p>demonstrations of the final practical examination, end to end, with TalkBack running. Deliverable: The completed work and the note. Marked on: It is complete; it works with TalkBack; the note is honest.</p>
-        <h2>Assessment and certificate</h2>
-        <p>Weights:</p>
+            <li>making independent calls</li>
+            <li>managing daily communication</li>
+            <li>reading notifications</li>
+            <li>messaging applications</li>
+            <li>browsing educational resources</li>
+            <li>using accessibility features</li>
+            <li>daily reminders</li>
+            <li>calendar applications</li>
+            <li>digital maps</li>
+            <li>emergency calling</li>
+            <li>accessing digital services</li>
+            <li>developing independent smartphone habits</li>
+          </ul>
+            <h5>Module 21: Integration: the final practical examination</h5>
 <ul class="syllabus-list">
-          <li>Practical assignments: 40 percent.</li>
-          <li>Final practical examination: 40 percent.</li>
-          <li>Attendance and participation: 20 percent.</li>
-          <li>Total: 100 percent.</li>
-        </ul>
-        <p>The pass rule:</p>
+            <li>no new technique</li>
+            <li>the twelve demonstrations of the final practical examination are performed end to end with TalkBack running, and the examiner hears the phone speak</li>
+          </ul>
+            <h5>Practice in the tool:</h5>
+          <p>perform the twelve demonstrations under examination conditions</p>
+            <h5>This week’s assessed work: The final practical examination.</h5>
+          <p>Perform the twelve</p>
+          <p>demonstrations of the final practical examination, end to end, with TalkBack running. Deliverable: The completed work and the note. Marked on: It is complete; it works with TalkBack; the note is honest.</p>
+        </div>
+        <div class="tabpanel" role="tabpanel" id="panel-projects" aria-labelledby="tab-projects" tabindex="0">
+          <h2>Projects</h2>
+          <p>Nothing is listed under this heading for this course yet.</p>
+        </div>
+        <div class="tabpanel" role="tabpanel" id="panel-assignments" aria-labelledby="tab-assignments" tabindex="0">
+          <h2>Assignments</h2>
+          <h3>Assessment and certificate</h3>
+          <p>Weights:</p>
 <ul class="syllabus-list">
-          <li>40 percent or more overall, and</li>
-          <li>at least 40 percent on the final practical examination, and</li>
-          <li>all fifteen practical assignments submitted.</li>
-        </ul>
-        <p>Grades: Pass 40 to 54. Merit 55 to 69. Distinction 70 and above. The score is printed on the certificate, not only the grade. Feedback is spoken and comes within three days of each piece of work. The final practical is the twelve demonstrations of the final practical examination, performed on the device with the examiner hearing TalkBack speak. The certificate states the course name and level, the length and total hours, the date of completion, the overall score and grade, the assessment method in one line, the fifteen assignments and the final practical examination, a certificate ID, and the address accessibleknowledgehub@gmail.com for an employer to verify it.</p>
-        <h2>Accessibility</h2>
+            <li>Practical assignments: 40 percent.</li>
+            <li>Final practical examination: 40 percent.</li>
+            <li>Attendance and participation: 20 percent.</li>
+            <li>Total: 100 percent.</li>
+          </ul>
+          <p>The pass rule:</p>
 <ul class="syllabus-list">
-          <li>The screen reader is on from the first minute of the first class. No lesson begins with “look at the screen”.</li>
-          <li>NVDA is the default; the JAWS route is given wherever the keys or the announcements differ.</li>
-          <li>Every task is keyboard only, taught as keys named aloud in order.</li>
-          <li>The student is taught to hear the context: the item with focus, the gesture that moved it, and the announcement that follows</li>
-          <li>Every handout is a tagged PDF or a Word file with real headings. Every chart, image or diagram that carries meaning has alt text, and the course teaches the student to write it.</li>
-          <li>Versions are pinned: Android 13 or later on a phone with TalkBack 14 or later, a Google account, WhatsApp, YouTube, Google Photos, Google Maps, Google Drive and Google Calendar.</li>
-          <li>Extra time of 25 percent is given in every assessment by default, and more on request.</li>
-          <li>The final practical is done in the tool itself, with the examiner hearing the screen reader output. No task needs a mouse, colour, drag and drop, or an image-only question.</li>
-          <li>Class recordings and a written summary of each class are provided.</li>
-        </ul>
-        <p>Accessible Study Hub exists to teach this subject to visually impaired people, low vision people and people with disabilities. Every class in this course is built so that a visually impaired or low vision student can follow it from the first minute without asking for an exception: the screen reader is on, the keyboard does the work, and the material is written to be heard.</p>
-        <h2>What comes next</h2>
-        <p>Android Advanced with TalkBack takes the same phone further into voice control, switches, Braille, OCR, banking, navigation and troubleshooting. Basic Computer covers the computer itself.</p>
-        <h2>Disclaimer</h2>
-        <p>This course is for education. It is not advice, and nothing in it is a recommendation to act in any particular way. Every decision a student takes with what they learn here is their own. Never share an OTP, a password or a banking credential with anyone, including a trainer or a caller who says they are from the bank. No payment is confirmed without independently verifying the amount and the recipient. TalkBack gestures and shortcuts vary by version, device and configured gesture settings, so a step that works on one phone may need a different gesture on another. A smartphone supplements, and does not replace, a white cane, a guide dog, orientation and mobility skills or other appropriate travel support.</p>
-        <h2>The fifteen practical assignments</h2>
+            <li>40 percent or more overall, and</li>
+            <li>at least 40 percent on the final practical examination, and</li>
+            <li>all fifteen practical assignments submitted.</li>
+          </ul>
+          <p>Grades: Pass 40 to 54. Merit 55 to 69. Distinction 70 and above. The score is printed on the certificate, not only the grade. Feedback is spoken and comes within three days of each piece of work. The final practical is the twelve demonstrations of the final practical examination, performed on the device with the examiner hearing TalkBack speak. The certificate states the course name and level, the length and total hours, the date of completion, the overall score and grade, the assessment method in one line, the fifteen assignments and the final practical examination, a certificate ID, and the address accessibleknowledgehub@gmail.com for an employer to verify it.</p>
+          <h3>The fifteen practical assignments</h3>
 <ul class="syllabus-list">
-          <li>Enable and configure TalkBack.</li>
-          <li>Navigate the home screen using TalkBack.</li>
-          <li>Make and receive telephone calls.</li>
-          <li>Save and manage contacts.</li>
-          <li>Send SMS messages.</li>
-          <li>Use voice typing.</li>
-          <li>Connect to Wi-Fi.</li>
-          <li>Install an application.</li>
-          <li>Use WhatsApp.</li>
-          <li>Search for information on Google.</li>
-          <li>Watch an educational YouTube video.</li>
-          <li>Configure low-vision accessibility settings.</li>
-          <li>Manage smartphone storage.</li>
-          <li>Configure screen security.</li>
-          <li>Complete an independent smartphone-use exercise.</li>
-        </ul>
-        <h2>The final practical examination</h2>
-        <p>The examination is the twelve demonstrations, performed on the phone with TalkBack running:</p>
+            <li>Enable and configure TalkBack.</li>
+            <li>Navigate the home screen using TalkBack.</li>
+            <li>Make and receive telephone calls.</li>
+            <li>Save and manage contacts.</li>
+            <li>Send SMS messages.</li>
+            <li>Use voice typing.</li>
+            <li>Connect to Wi-Fi.</li>
+            <li>Install an application.</li>
+            <li>Use WhatsApp.</li>
+            <li>Search for information on Google.</li>
+            <li>Watch an educational YouTube video.</li>
+            <li>Configure low-vision accessibility settings.</li>
+            <li>Manage smartphone storage.</li>
+            <li>Configure screen security.</li>
+            <li>Complete an independent smartphone-use exercise.</li>
+          </ul>
+          <h3>The final practical examination</h3>
+          <p>The examination is the twelve demonstrations, performed on the phone with TalkBack running:</p>
 <ul class="syllabus-list">
-          <li>Unlock the smartphone.</li>
-          <li>Enable or use TalkBack.</li>
-          <li>Navigate the home screen.</li>
-          <li>Make a telephone call.</li>
-          <li>Send a WhatsApp message.</li>
-          <li>Read an SMS.</li>
-          <li>Search the internet.</li>
-          <li>Open Gmail.</li>
-          <li>Change accessibility settings.</li>
-          <li>Connect to Wi-Fi.</li>
-          <li>Install an application.</li>
-          <li>Explain basic smartphone security.</li>
-        </ul>
-        <h2>Course completion requirements</h2>
+            <li>Unlock the smartphone.</li>
+            <li>Enable or use TalkBack.</li>
+            <li>Navigate the home screen.</li>
+            <li>Make a telephone call.</li>
+            <li>Send a WhatsApp message.</li>
+            <li>Read an SMS.</li>
+            <li>Search the internet.</li>
+            <li>Open Gmail.</li>
+            <li>Change accessibility settings.</li>
+            <li>Connect to Wi-Fi.</li>
+            <li>Install an application.</li>
+            <li>Explain basic smartphone security.</li>
+          </ul>
+          <h3>Course completion requirements</h3>
 <ul class="syllabus-list">
-          <li>Complete all twenty modules.</li>
-          <li>Complete the fifteen practical assignments.</li>
-          <li>Pass the final practical examination.</li>
-          <li>Attend with your own device.</li>
-        </ul>
-        <h2>Contact and credits</h2>
-        <p>Accessible Study Hub, Hyderabad, India Email: accessibleknowledgehub@gmail.com Prepared by Vishal Jain.</p>
+            <li>Complete all twenty modules.</li>
+            <li>Complete the fifteen practical assignments.</li>
+            <li>Pass the final practical examination.</li>
+            <li>Attend with your own device.</li>
+          </ul>
+        </div>
+      </div>
+      <h2>Disclaimer</h2>
+          <p>This course is for education. It is not advice, and nothing in it is a recommendation to act in any particular way. Every decision a student takes with what they learn here is their own. Never share an OTP, a password or a banking credential with anyone, including a trainer or a caller who says they are from the bank. No payment is confirmed without independently verifying the amount and the recipient. TalkBack gestures and shortcuts vary by version, device and configured gesture settings, so a step that works on one phone may need a different gesture on another. A smartphone supplements, and does not replace, a white cane, a guide dog, orientation and mobility skills or other appropriate travel support.</p>
+      <h2>Contact and credits</h2>
+          <p>Accessible Study Hub, Hyderabad, India Email: accessibleknowledgehub@gmail.com Prepared by Vishal Jain.</p>
       </div>
       <p><a href="courses.html">Back to all courses</a></p>  </div>
 </main>

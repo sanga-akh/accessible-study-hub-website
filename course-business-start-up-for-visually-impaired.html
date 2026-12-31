@@ -11,6 +11,7 @@
 /* Applied before the page paints, so a saved choice never flashes the wrong
    colours first. The controls themselves live in site.js. */
 (function () {
+  document.documentElement.className += ' js-tabs';
   try {
     var t = window.localStorage.getItem('ash-theme');
     var s = window.localStorage.getItem('ash-text');
@@ -231,264 +232,289 @@
         <p class="lead">Turn a skill into a small business: the customer, the price, the paperwork and the first ten sales.</p>
       </div>
       <div class="syllabus">
-        <h2>About this course</h2>
-        <p>This course is for a visually impaired or low vision person who wants to earn from their own work rather than an employer’s. It covers what a business actually is, the customer and the problem, the offer and the price, costs and break-even, the registration and banking that a small Indian business needs, selling to the first ten customers, keeping records with a screen reader, and the accessibility of what you sell. It assumes no business background. It does not promise an income and does not teach investment. The six projects build one real business plan and one real sale.</p>
-        <h2>Course at a glance</h2>
+      <div class="course-buy">
+        <p class="course-price"><span class="visually-hidden">Rupees </span><span aria-hidden="true">Rs </span>1,500 <span class="price-mode">live with a group</span></p>
+        <p class="course-price"><span class="visually-hidden">Rupees </span><span aria-hidden="true">Rs </span>1,000 <span class="price-mode">recorded</span></p>
+        <!-- [BUY NOW BUTTON] Stage 3: a link to the enrolment form with this course and mode already filled in, plus "Or enrol by email" beside it. -->
+      </div>
+      <div class="course-tabs" data-course-tabs>
+        <div class="tablist" role="tablist" aria-label="Course sections">
+          <button type="button" role="tab" id="tab-overview" aria-controls="panel-overview" aria-selected="true" tabindex="0">Overview</button>
+          <button type="button" role="tab" id="tab-content" aria-controls="panel-content" aria-selected="false" tabindex="-1">Content</button>
+          <button type="button" role="tab" id="tab-projects" aria-controls="panel-projects" aria-selected="false" tabindex="-1">Projects</button>
+          <button type="button" role="tab" id="tab-assignments" aria-controls="panel-assignments" aria-selected="false" tabindex="-1">Assignments</button>
+        </div>
+        <div class="tabpanel" role="tabpanel" id="panel-overview" aria-labelledby="tab-overview" tabindex="0">
+          <h2>Overview</h2>
+          <h3>About this course</h3>
+          <p>This course is for a visually impaired or low vision person who wants to earn from their own work rather than an employer’s. It covers what a business actually is, the customer and the problem, the offer and the price, costs and break-even, the registration and banking that a small Indian business needs, selling to the first ten customers, keeping records with a screen reader, and the accessibility of what you sell. It assumes no business background. It does not promise an income and does not teach investment. The six projects build one real business plan and one real sale.</p>
+          <h3>Course at a glance</h3>
 <ul class="syllabus-list">
-          <li>Course: Business Start-up for Visually Impaired</li>
-          <li>Group: Business</li>
-          <li>Level: Foundation</li>
-          <li>Length: 1 month, 4 weeks</li>
-          <li>Total hours: about 75 hours of student work, of which 20 are live class hours</li>
-          <li>Classes: five one-hour classes a week, Monday to Friday, so 5 live hours a week</li>
-          <li>Weekend: Saturday and Sunday are for the week’s assignment. There are no classes at the weekend.</li>
-          <li>Class length: one hour</li>
-          <li>Modules: 8, two modules a week</li>
-          <li>Format: taught screen-reader first and keyboard only, and taken live, recorded, or one to one</li>
-          <li>Screen readers: NVDA 2024 or later on Windows 11, with the JAWS 2024 route given wherever the keys differ</li>
-          <li>Class size: 12 to 15 students</li>
-          <li>Teacher ratio: one teacher to 12 students, plus a teaching assistant above 12</li>
-          <li>Coursework: one piece of assessed work every week and six projects</li>
-          <li>Fee: Rs 1,500 live</li>
-          <li>Recorded: Rs 1,000</li>
-          <li>Self coaching, one to one: Rs 2,500</li>
-          <li>Status: Coming Soon</li>
-        </ul>
-        <h2>Three ways to take this course</h2>
+            <li>Course: Business Start-up for Visually Impaired</li>
+            <li>Group: Business</li>
+            <li>Level: Foundation</li>
+            <li>Length: 1 month, 4 weeks</li>
+            <li>Total hours: about 75 hours of student work, of which 20 are live class hours</li>
+            <li>Classes: five one-hour classes a week, Monday to Friday, so 5 live hours a week</li>
+            <li>Weekend: Saturday and Sunday are for the week’s assignment. There are no classes at the weekend.</li>
+            <li>Class length: one hour</li>
+            <li>Modules: 8, two modules a week</li>
+            <li>Format: taught screen-reader first and keyboard only, and taken live, recorded, or one to one</li>
+            <li>Screen readers: NVDA 2024 or later on Windows 11, with the JAWS 2024 route given wherever the keys differ</li>
+            <li>Class size: 12 to 15 students</li>
+            <li>Teacher ratio: one teacher to 12 students, plus a teaching assistant above 12</li>
+            <li>Coursework: one piece of assessed work every week and six projects</li>
+            <li>Fee: Rs 1,500 live</li>
+            <li>Recorded: Rs 1,000</li>
+            <li>Self coaching, one to one: Rs 2,500</li>
+            <li>Status: Coming Soon</li>
+          </ul>
+          <h3>Three ways to take this course</h3>
 <ul class="syllabus-list">
-          <li>Recorded. The classes are watched at any time, to suit the student’s own schedule.</li>
-          <li>Live stream with other members. The class runs live with a group, and the timing is decided by what suits the majority of that group.</li>
-          <li>Self coaching, one to one. The student works at a time they choose, to their own schedule, with the teacher to themselves.</li>
-        </ul>
-        <p>The three fees are in Course at a glance.</p>
-        <h2>What you will be able to do</h2>
+            <li>Recorded. The classes are watched at any time, to suit the student’s own schedule.</li>
+            <li>Live stream with other members. The class runs live with a group, and the timing is decided by what suits the majority of that group.</li>
+            <li>Self coaching, one to one. The student works at a time they choose, to their own schedule, with the teacher to themselves.</li>
+          </ul>
+          <p>The three fees are in Course at a glance.</p>
+          <h3>What you will be able to do</h3>
 <ul class="syllabus-list">
-          <li>Say what your business sells, to whom, and why they would pay.</li>
-          <li>Price a service so that it covers your costs and your time.</li>
-          <li>Work out what you need before the first sale and what can wait.</li>
-          <li>Complete the registration, bank and invoice basics a small business needs.</li>
-          <li>Find and approach the first ten customers without a marketing budget.</li>
-          <li>Keep records a screen reader can read and an accountant can use.</li>
-          <li>Make what you sell usable by other disabled customers.</li>
-          <li>Decide, honestly, whether to continue after three months.</li>
-        </ul>
-        <h2>Prerequisites</h2>
+            <li>Say what your business sells, to whom, and why they would pay.</li>
+            <li>Price a service so that it covers your costs and your time.</li>
+            <li>Work out what you need before the first sale and what can wait.</li>
+            <li>Complete the registration, bank and invoice basics a small business needs.</li>
+            <li>Find and approach the first ten customers without a marketing budget.</li>
+            <li>Keep records a screen reader can read and an accountant can use.</li>
+            <li>Make what you sell usable by other disabled customers.</li>
+            <li>Decide, honestly, whether to continue after three months.</li>
+          </ul>
+          <h3>Prerequisites</h3>
 <ul class="syllabus-list">
-          <li>You can use Windows with a screen reader, a browser and a spreadsheet by keyboard.</li>
-          <li>You can do one thing another person would pay for, or you are willing to learn one.</li>
-          <li>You can write a short message and read a simple table.</li>
-          <li>You have a bank account and a phone with a UPI app.</li>
-          <li>No business experience is needed.</li>
-        </ul>
-        <h2>How the course is taught</h2>
+            <li>You can use Windows with a screen reader, a browser and a spreadsheet by keyboard.</li>
+            <li>You can do one thing another person would pay for, or you are willing to learn one.</li>
+            <li>You can write a short message and read a simple table.</li>
+            <li>You have a bank account and a phone with a UPI app.</li>
+            <li>No business experience is needed.</li>
+          </ul>
+          <h3>How the course is taught</h3>
 <ul class="syllabus-list">
-          <li>Every class is demonstrated live with the screen reader speaking, and the student follows along on their own machine.</li>
-          <li>Every task is taught from the keyboard, with the keys named aloud in order. Nothing depends on a mouse, on colour, or on seeing the screen.</li>
-          <li>NVDA is the default screen reader. Where JAWS needs a different key or a different setting, both routes are given.</li>
-          <li>Every module carries a practice task in the tool. The modules in a week give that week’s practice, and the week’s single piece of assessed work is set out separately below them.</li>
-          <li>Every week carries one piece of assessed work. It is marked within three days with spoken feedback that names one thing to keep and one thing to change.</li>
-          <li>A failed project may be resubmitted once, within a week, and the resubmission is marked rather than the first attempt.</li>
-          <li>The student receives every handout as a tagged PDF or a Word file with real headings, so it can be navigated by heading with a screen reader.</li>
-        </ul>
-        <h2>Course outline</h2>
-        <p>The course runs for 4 weeks, two modules a week, and 20 one-hour classes. Classes run Monday to Friday, and Saturday and Sunday are for the week’s assignment. Module 1 is the introduction and starts from zero; the last module is integration, where no new technique is taught and the hardest task is done end to end.</p>
-        <h3>Week 1</h3>
-        <h4>Module 1: Introduction: what a business is, what it is not, and what this course will make</h4>
-        <h4>you able to do</h4>
+            <li>Every class is demonstrated live with the screen reader speaking, and the student follows along on their own machine.</li>
+            <li>Every task is taught from the keyboard, with the keys named aloud in order. Nothing depends on a mouse, on colour, or on seeing the screen.</li>
+            <li>NVDA is the default screen reader. Where JAWS needs a different key or a different setting, both routes are given.</li>
+            <li>Every module carries a practice task in the tool. The modules in a week give that week’s practice, and the week’s single piece of assessed work is set out separately below them.</li>
+            <li>Every week carries one piece of assessed work. It is marked within three days with spoken feedback that names one thing to keep and one thing to change.</li>
+            <li>A failed project may be resubmitted once, within a week, and the resubmission is marked rather than the first attempt.</li>
+            <li>The student receives every handout as a tagged PDF or a Word file with real headings, so it can be navigated by heading with a screen reader.</li>
+          </ul>
+          <h3>Accessibility</h3>
 <ul class="syllabus-list">
-          <li>what a business is: a repeatable exchange, where someone has a problem, you solve it, they pay, and it happens again next month</li>
-          <li>why it matters: it is how a person with a skill and a screen reader earns from their own work rather than waiting for an employer, and it fails for the same four reasons almost every time, being a price below cost, no records, a customer who never returns and an account frozen for want of a document</li>
-          <li>how this course goes about it: every class produces a document or a record you would actually use, built at the keyboard with a screen reader, and the course ends with one real sale with an invoice and a record behind it</li>
-          <li>how it differs from the thing it is usually confused with: a business is not a hobby with an invoice, not a scheme, and not a way to avoid the job market. Nor is it a course in investing or in company formation law: it is the customer, the price, the paperwork and the first ten sales</li>
-          <li>the tools used, named: a browser, a spreadsheet for the records, a payment app that exports a record, a document editor for the plan and the invoice, and NVDA 2024 or TalkBack 14</li>
-          <li>two pieces of work this course makes possible: a one-page plan a bank or a mentor would read, and a first sale with an invoice and a record</li>
-          <li>what you must already be able to do, and what this course assumes</li>
-          <li>the vocabulary of the course defined once: customer, offer, price, cost, margin, break-even, registration, invoice, record</li>
-          <li>what this course will and will not make you able to do</li>
-          <li>the first task: write down one thing you can do that someone would pay for, and one person who would pay for it</li>
-        </ul>
-        <h4>Practice in the tool:</h4>
-        <p>write down one thing you can do that someone would pay for, and one</p>
-        <p>person who would pay for it</p>
-        <h4>Module 2: The customer and the problem</h4>
+            <li>The screen reader is on from the first minute of the first class. No lesson begins with “look at the screen”.</li>
+            <li>NVDA is the default; the JAWS route is given wherever the keys or the announcements differ.</li>
+            <li>Every task is keyboard only, taught as keys named aloud in order.</li>
+            <li>The student is taught to hear the context: the field label, the amount, the customer name and the date.</li>
+            <li>Every handout is a tagged PDF or a Word file with real headings. Every chart, image or diagram that carries meaning has alt text, and the course teaches the student to write it.</li>
+            <li>Versions are pinned: Windows 11, NVDA 2024 or later, a browser, a spreadsheet, a document editor, a bank account and a UPI app.</li>
+            <li>Extra time of 25 percent is given in every assessment by default, and more on request.</li>
+            <li>The final practical is done in the tool itself, with the examiner hearing the screen reader output. No task needs a mouse, colour, drag and drop, or an image-only question.</li>
+            <li>Class recordings and a written summary of each class are provided.</li>
+          </ul>
+          <p>Accessible Study Hub exists to teach this subject to visually impaired people, low vision people and people with disabilities. Every class in this course is built so that a visually impaired or low vision student can follow it from the first minute without asking for an exception: the screen reader is on, the keyboard does the work, and the material is written to be heard.</p>
+          <h3>What comes next</h3>
+          <p>Freelancing Complete goes deeper into clients, proposals and contracts. Management Skills covers running other people once the business grows. Digital Marketing Basics brings the customers. This course does not repeat any of them.</p>
+        </div>
+        <div class="tabpanel" role="tabpanel" id="panel-content" aria-labelledby="tab-content" tabindex="0">
+          <h2>Content</h2>
+          <h3>Course outline</h3>
+          <p>The course runs for 4 weeks, two modules a week, and 20 one-hour classes. Classes run Monday to Friday, and Saturday and Sunday are for the week’s assignment. Module 1 is the introduction and starts from zero; the last module is integration, where no new technique is taught and the hardest task is done end to end.</p>
+            <h4>Week 1</h4>
+            <h5>Module 1: Introduction: what a business is, what it is not, and what this course will make</h5>
+            <h5>you able to do</h5>
 <ul class="syllabus-list">
-          <li>Who has the problem and how you know</li>
-          <li>the ten people you could name</li>
-          <li>what they use now</li>
-          <li>what they would pay to have it solved</li>
-          <li>the difference between a customer and a well-wisher</li>
-          <li>asking three real people and recording their words</li>
-        </ul>
-        <h4>Practice in the tool:</h4>
-        <p>ask three real people about the problem, and record their words rather</p>
-        <p>than yours</p>
-        <h4>Module 3: The offer and the price, the costs and the break-even</h4>
+            <li>what a business is: a repeatable exchange, where someone has a problem, you solve it, they pay, and it happens again next month</li>
+            <li>why it matters: it is how a person with a skill and a screen reader earns from their own work rather than waiting for an employer, and it fails for the same four reasons almost every time, being a price below cost, no records, a customer who never returns and an account frozen for want of a document</li>
+            <li>how this course goes about it: every class produces a document or a record you would actually use, built at the keyboard with a screen reader, and the course ends with one real sale with an invoice and a record behind it</li>
+            <li>how it differs from the thing it is usually confused with: a business is not a hobby with an invoice, not a scheme, and not a way to avoid the job market. Nor is it a course in investing or in company formation law: it is the customer, the price, the paperwork and the first ten sales</li>
+            <li>the tools used, named: a browser, a spreadsheet for the records, a payment app that exports a record, a document editor for the plan and the invoice, and NVDA 2024 or TalkBack 14</li>
+            <li>two pieces of work this course makes possible: a one-page plan a bank or a mentor would read, and a first sale with an invoice and a record</li>
+            <li>what you must already be able to do, and what this course assumes</li>
+            <li>the vocabulary of the course defined once: customer, offer, price, cost, margin, break-even, registration, invoice, record</li>
+            <li>what this course will and will not make you able to do</li>
+            <li>the first task: write down one thing you can do that someone would pay for, and one person who would pay for it</li>
+          </ul>
+            <h5>Practice in the tool:</h5>
+          <p>write down one thing you can do that someone would pay for, and one</p>
+          <p>person who would pay for it</p>
+            <h5>Module 2: The customer and the problem</h5>
 <ul class="syllabus-list">
-          <li>One offer described in a sentence a customer repeats</li>
-          <li>what is included and what is not</li>
-          <li>pricing from your costs and your time rather than from what feels polite</li>
-          <li>a small and a large version</li>
-          <li>when to charge a deposit</li>
-          <li>what to do when someone asks for a discount</li>
-        </ul>
-        <h4>Costs and break-even</h4>
+            <li>Who has the problem and how you know</li>
+            <li>the ten people you could name</li>
+            <li>what they use now</li>
+            <li>what they would pay to have it solved</li>
+            <li>the difference between a customer and a well-wisher</li>
+            <li>asking three real people and recording their words</li>
+          </ul>
+            <h5>Practice in the tool:</h5>
+          <p>ask three real people about the problem, and record their words rather</p>
+          <p>than yours</p>
+            <h5>Module 3: The offer and the price, the costs and the break-even</h5>
 <ul class="syllabus-list">
-          <li>Fixed and variable costs</li>
-          <li>the break-even number of sales</li>
-          <li>what the first month costs</li>
-          <li>what can wait</li>
-          <li>the equipment you already have</li>
-          <li>the one purchase that would save you the most time</li>
-        </ul>
-        <h4>Practice in the tool:</h4>
-        <p>write the one-sentence offer, the price built from your costs and your time,</p>
-        <p>and the break-even number of sales</p>
-        <h4>This week’s assessed work: P1, The customer and the offer.</h4>
-        <p>The brief, the deliverable and</p>
-        <p>the marking criteria are set out in full under The six projects.</p>
-        <h3>Week 2</h3>
-        <h4>Module 4: Registration, banking and paperwork</h4>
+            <li>One offer described in a sentence a customer repeats</li>
+            <li>what is included and what is not</li>
+            <li>pricing from your costs and your time rather than from what feels polite</li>
+            <li>a small and a large version</li>
+            <li>when to charge a deposit</li>
+            <li>what to do when someone asks for a discount</li>
+          </ul>
+            <h5>Costs and break-even</h5>
 <ul class="syllabus-list">
-          <li>Sole proprietor against a registered entity in outline</li>
-          <li>Udyam registration and what it gives you</li>
-          <li>GST and when it applies</li>
-          <li>a current account against a savings account</li>
-          <li>what an invoice must contain</li>
-          <li>a simple agreement</li>
-          <li>the documents to keep and for how long</li>
-        </ul>
-        <h4>Practice in the tool:</h4>
-        <p>work out which registration applies to you, and draft the invoice with every</p>
-        <p>field it must contain</p>
-        <h4>Module 5: The first ten customers</h4>
+            <li>Fixed and variable costs</li>
+            <li>the break-even number of sales</li>
+            <li>what the first month costs</li>
+            <li>what can wait</li>
+            <li>the equipment you already have</li>
+            <li>the one purchase that would save you the most time</li>
+          </ul>
+            <h5>Practice in the tool:</h5>
+          <p>write the one-sentence offer, the price built from your costs and your time,</p>
+          <p>and the break-even number of sales</p>
+            <h5>This week’s assessed work: P1, The customer and the offer.</h5>
+          <p>The brief, the deliverable and</p>
+          <p>the marking criteria are set out in full under The six projects.</p>
+            <h4>Week 2</h4>
+            <h5>Module 4: Registration, banking and paperwork</h5>
 <ul class="syllabus-list">
-          <li>The people who already know you</li>
-          <li>one community where your customers are</li>
-          <li>a message that says what you do in two lines</li>
-          <li>asking for a referral after a good job</li>
-          <li>a first customer offer that is not a discount</li>
-          <li>recording where each customer came from</li>
-        </ul>
-        <h4>Practice in the tool:</h4>
-        <p>name the ten people who could buy, and write the two-line message you</p>
-        <p>would send to three of them</p>
-        <h4>Module 6: Records and money with a screen reader</h4>
+            <li>Sole proprietor against a registered entity in outline</li>
+            <li>Udyam registration and what it gives you</li>
+            <li>GST and when it applies</li>
+            <li>a current account against a savings account</li>
+            <li>what an invoice must contain</li>
+            <li>a simple agreement</li>
+            <li>the documents to keep and for how long</li>
+          </ul>
+            <h5>Practice in the tool:</h5>
+          <p>work out which registration applies to you, and draft the invoice with every</p>
+          <p>field it must contain</p>
+            <h5>Module 5: The first ten customers</h5>
 <ul class="syllabus-list">
-          <li>One sheet: date, customer, what, amount, paid or not, cost</li>
-          <li>a monthly total</li>
-          <li>separating business money from personal</li>
-          <li>a payment app with a record you can export</li>
-          <li>a receipt folder that is searchable</li>
-          <li>what an accountant will ask for</li>
-        </ul>
-        <h4>Practice in the tool:</h4>
-        <p>build the records sheet, fill it with one real month, and separate business</p>
-        <p>money from personal</p>
-        <h4>This week’s assessed work: P2, The price sheet.</h4>
-        <p>The brief, the deliverable and the marking</p>
-        <p>criteria are set out in full under The six projects.</p>
-        <h3>Week 3</h3>
-        <h4>Module 7: What you sell should be usable by your customers</h4>
+            <li>The people who already know you</li>
+            <li>one community where your customers are</li>
+            <li>a message that says what you do in two lines</li>
+            <li>asking for a referral after a good job</li>
+            <li>a first customer offer that is not a discount</li>
+            <li>recording where each customer came from</li>
+          </ul>
+            <h5>Practice in the tool:</h5>
+          <p>name the ten people who could buy, and write the two-line message you</p>
+          <p>would send to three of them</p>
+            <h5>Module 6: Records and money with a screen reader</h5>
 <ul class="syllabus-list">
-          <li>The accessibility of your own service: a document with real headings, a page that works with a screen reader, a video with captions, a phone number as well as a form</li>
-          <li>asking a disabled customer what would help</li>
-          <li>the advantage of getting this right first</li>
-        </ul>
-        <h4>Practice in the tool:</h4>
-        <p>audit your own offer for accessibility, and fix the one thing that would stop</p>
-        <p>a disabled customer buying</p>
-        <h4>Module 8: Integration: the plan handed over</h4>
+            <li>One sheet: date, customer, what, amount, paid or not, cost</li>
+            <li>a monthly total</li>
+            <li>separating business money from personal</li>
+            <li>a payment app with a record you can export</li>
+            <li>a receipt folder that is searchable</li>
+            <li>what an accountant will ask for</li>
+          </ul>
+            <h5>Practice in the tool:</h5>
+          <p>build the records sheet, fill it with one real month, and separate business</p>
+          <p>money from personal</p>
+            <h5>This week’s assessed work: P2, The price sheet.</h5>
+          <p>The brief, the deliverable and the marking</p>
+          <p>criteria are set out in full under The six projects.</p>
+            <h4>Week 3</h4>
+            <h5>Module 7: What you sell should be usable by your customers</h5>
 <ul class="syllabus-list">
-          <li>No new technique. The student finishes the one-page plan, the price sheet, the records sheet and the first sale’s invoice, and presents the business to someone who has not seen the course, answering two questions. Then the portfolio is assembled with the marked rubrics and a five-minute walkthrough is recorded</li>
-        </ul>
-        <h4>Practice in the tool:</h4>
-        <p>finish the one-page plan, the price sheet, the records sheet and the first</p>
-        <p>sale’s invoice, and present the business answering two questions</p>
-        <h4>This week’s assessed work: P3, The first sale.</h4>
-        <p>The brief, the deliverable and the marking</p>
-        <p>criteria are set out in full under The six projects.</p>
-        <h3>Week 4</h3>
-        <h4>This week’s assessed work: P4, The plan.</h4>
-        <p>The brief, the deliverable and the marking criteria</p>
-        <p>are set out in full under The six projects.</p>
-        <h2>The six projects</h2>
-        <p>The six projects are a ladder. Each one removes a support and adds a demand, and the six together become the portfolio an employer sees.</p>
-        <h3>P1: The customer and the offer</h3>
-        <p>Set in week 1. Due at the end of week 1. Name ten people or organisations who could buy from you, and write the one offer you would put to them in a sentence they would repeat. Ask three of them what they would pay. Hand in the list, the sentence and the three answers. In three sentences, say what surprised you.</p>
+            <li>The accessibility of your own service: a document with real headings, a page that works with a screen reader, a video with captions, a phone number as well as a form</li>
+            <li>asking a disabled customer what would help</li>
+            <li>the advantage of getting this right first</li>
+          </ul>
+            <h5>Practice in the tool:</h5>
+          <p>audit your own offer for accessibility, and fix the one thing that would stop</p>
+          <p>a disabled customer buying</p>
+            <h5>Module 8: Integration: the plan handed over</h5>
 <ul class="syllabus-list">
-          <li>Deliverable: A ten-customer list, a one-sentence offer and three answers.</li>
-          <li>Marked on: The customers are named, not categories; the offer is one sentence; the answers are recorded in their words.</li>
-          <li>Time: 2 hours.</li>
-        </ul>
-        <h3>P2: The price sheet</h3>
-        <p>Set in week 2. Due at the end of week 2. Work out your costs, your time and your break-even, then set three prices: a small job, a standard job and a monthly arrangement. Show the arithmetic. Hand in the sheet. In three sentences, say which price you were tempted to lower and why you did not.</p>
+            <li>No new technique. The student finishes the one-page plan, the price sheet, the records sheet and the first sale’s invoice, and presents the business to someone who has not seen the course, answering two questions. Then the portfolio is assembled with the marked rubrics and a five-minute walkthrough is recorded</li>
+          </ul>
+            <h5>Practice in the tool:</h5>
+          <p>finish the one-page plan, the price sheet, the records sheet and the first</p>
+          <p>sale’s invoice, and present the business answering two questions</p>
+            <h5>This week’s assessed work: P3, The first sale.</h5>
+          <p>The brief, the deliverable and the marking</p>
+          <p>criteria are set out in full under The six projects.</p>
+            <h4>Week 4</h4>
+            <h5>This week’s assessed work: P4, The plan.</h5>
+          <p>The brief, the deliverable and the marking criteria</p>
+          <p>are set out in full under The six projects.</p>
+        </div>
+        <div class="tabpanel" role="tabpanel" id="panel-projects" aria-labelledby="tab-projects" tabindex="0">
+          <h2>Projects</h2>
+          <h3>The six projects</h3>
+          <p>The six projects are a ladder. Each one removes a support and adds a demand, and the six together become the portfolio an employer sees.</p>
+            <h4>P1: The customer and the offer</h4>
+          <p>Set in week 1. Due at the end of week 1. Name ten people or organisations who could buy from you, and write the one offer you would put to them in a sentence they would repeat. Ask three of them what they would pay. Hand in the list, the sentence and the three answers. In three sentences, say what surprised you.</p>
 <ul class="syllabus-list">
-          <li>Deliverable: A price sheet with costs, time and break-even.</li>
-          <li>Marked on: Costs are real; the break-even is correct; the pricing decision is argued.</li>
-          <li>Time: 2.5 hours.</li>
-        </ul>
-        <h3>P3: The first sale</h3>
-        <p>Set in week 3. Due at the end of week 3. Make one real sale: a real customer, a real price, a real invoice and a record. Keep the messages and the payment evidence. Hand in the invoice, the record and one sentence from the customer. In three sentences, say what you would do differently with the second customer.</p>
+            <li>Deliverable: A ten-customer list, a one-sentence offer and three answers.</li>
+            <li>Marked on: The customers are named, not categories; the offer is one sentence; the answers are recorded in their words.</li>
+            <li>Time: 2 hours.</li>
+          </ul>
+            <h4>P2: The price sheet</h4>
+          <p>Set in week 2. Due at the end of week 2. Work out your costs, your time and your break-even, then set three prices: a small job, a standard job and a monthly arrangement. Show the arithmetic. Hand in the sheet. In three sentences, say which price you were tempted to lower and why you did not.</p>
 <ul class="syllabus-list">
-          <li>Deliverable: An invoice, a record entry and one sentence of feedback.</li>
-          <li>Marked on: The sale is real; the invoice is complete; the record reconciles to the payment.</li>
-          <li>Time: 3 hours.</li>
-        </ul>
-        <h3>P4: The plan</h3>
-        <p>Set in week 4. Due at the end of week 4. Write the one-page plan: the customer, the problem, the offer, the price, the costs, the channel, the first ten customers and the number of sales you need to break even. Give it to one person who will tell you the truth. Hand in the plan and their objection.</p>
+            <li>Deliverable: A price sheet with costs, time and break-even.</li>
+            <li>Marked on: Costs are real; the break-even is correct; the pricing decision is argued.</li>
+            <li>Time: 2.5 hours.</li>
+          </ul>
+            <h4>P3: The first sale</h4>
+          <p>Set in week 3. Due at the end of week 3. Make one real sale: a real customer, a real price, a real invoice and a record. Keep the messages and the payment evidence. Hand in the invoice, the record and one sentence from the customer. In three sentences, say what you would do differently with the second customer.</p>
 <ul class="syllabus-list">
-          <li>Deliverable: A one-page plan and one reader’s objection.</li>
-          <li>Marked on: Every number is defensible; the first ten customers are named; the objection is answered.</li>
-          <li>Time: 3 hours.</li>
-        </ul>
-        <h3>P5: The paperwork</h3>
-        <p>Set in week 4. Set in the last class, due within seven days of the course ending. Complete the paperwork a small business needs: the registration you chose and why, the bank account and its documents, the invoice template, the agreement template and the records sheet with the first sale in it. Hand in the pack and a note on which step took longest.</p>
+            <li>Deliverable: An invoice, a record entry and one sentence of feedback.</li>
+            <li>Marked on: The sale is real; the invoice is complete; the record reconciles to the payment.</li>
+            <li>Time: 3 hours.</li>
+          </ul>
+            <h4>P4: The plan</h4>
+          <p>Set in week 4. Due at the end of week 4. Write the one-page plan: the customer, the problem, the offer, the price, the costs, the channel, the first ten customers and the number of sales you need to break even. Give it to one person who will tell you the truth. Hand in the plan and their objection.</p>
 <ul class="syllabus-list">
-          <li>Deliverable: A paperwork pack and a note on the slowest step.</li>
-          <li>Marked on: Every document is usable; the choices are explained; the records reconcile.</li>
-          <li>Time: 2.5 hours.</li>
-        </ul>
-        <h3>P6: The three-month test</h3>
-        <p>Set in week 4. Set in the last class, due within ten days of the course ending. Decide what you would need to see in three months to continue: the number of customers, the income, the hours, the cost. Write the plan for those three months with the weekly actions, and a page on what you would do if it did not work. Record a five-minute walkthrough of the whole business. Hand in the plan and the recording.</p>
+            <li>Deliverable: A one-page plan and one reader’s objection.</li>
+            <li>Marked on: Every number is defensible; the first ten customers are named; the objection is answered.</li>
+            <li>Time: 3 hours.</li>
+          </ul>
+            <h4>P5: The paperwork</h4>
+          <p>Set in week 4. Set in the last class, due within seven days of the course ending. Complete the paperwork a small business needs: the registration you chose and why, the bank account and its documents, the invoice template, the agreement template and the records sheet with the first sale in it. Hand in the pack and a note on which step took longest.</p>
 <ul class="syllabus-list">
-          <li>Deliverable: A three-month plan, a fallback page and a five-minute recording.</li>
-          <li>Marked on: The test is measurable; the weekly actions are concrete; the fallback is honest.</li>
-          <li>Time: 4 to 5 hours.</li>
-        </ul>
-        <h2>Assessment and certificate</h2>
-        <p>Weights:</p>
+            <li>Deliverable: A paperwork pack and a note on the slowest step.</li>
+            <li>Marked on: Every document is usable; the choices are explained; the records reconcile.</li>
+            <li>Time: 2.5 hours.</li>
+          </ul>
+            <h4>P6: The three-month test</h4>
+          <p>Set in week 4. Set in the last class, due within ten days of the course ending. Decide what you would need to see in three months to continue: the number of customers, the income, the hours, the cost. Write the plan for those three months with the weekly actions, and a page on what you would do if it did not work. Record a five-minute walkthrough of the whole business. Hand in the plan and the recording.</p>
 <ul class="syllabus-list">
-          <li>Coursework, meaning the six projects and the weekly work: 40 percent.</li>
-          <li>Final practical, a task done live or recorded with a time limit: 30 percent.</li>
-          <li>Spoken walkthrough and questions on one project: 20 percent.</li>
-          <li>Attendance and participation: 10 percent.</li>
-        </ul>
-        <p>The pass rule:</p>
+            <li>Deliverable: A three-month plan, a fallback page and a five-minute recording.</li>
+            <li>Marked on: The test is measurable; the weekly actions are concrete; the fallback is honest.</li>
+            <li>Time: 4 to 5 hours.</li>
+          </ul>
+        </div>
+        <div class="tabpanel" role="tabpanel" id="panel-assignments" aria-labelledby="tab-assignments" tabindex="0">
+          <h2>Assignments</h2>
+          <h3>Assessment and certificate</h3>
+          <p>Weights:</p>
 <ul class="syllabus-list">
-          <li>40 percent or more overall, and</li>
-          <li>at least 40 percent on the final practical, and</li>
-          <li>all six projects submitted.</li>
-        </ul>
-        <p>Grades: Pass 40 to 54. Merit 55 to 69. Distinction 70 and above. The score is printed on the certificate, not only the grade. Feedback is spoken and comes within three days of each piece of work. The final practical is a 60-minute unseen task: given a skill and a list of costs, set a price, work out the break-even, and write the two-line message you would send to a first customer. The certificate states the course name and level, the length and total hours, the date of completion, the overall score and grade, the assessment method in one line, the six project titles, a certificate ID, and the address accessibleknowledgehub@gmail.com for an employer to verify it.</p>
-        <h2>Accessibility</h2>
+            <li>Coursework, meaning the six projects and the weekly work: 40 percent.</li>
+            <li>Final practical, a task done live or recorded with a time limit: 30 percent.</li>
+            <li>Spoken walkthrough and questions on one project: 20 percent.</li>
+            <li>Attendance and participation: 10 percent.</li>
+          </ul>
+          <p>The pass rule:</p>
 <ul class="syllabus-list">
-          <li>The screen reader is on from the first minute of the first class. No lesson begins with “look at the screen”.</li>
-          <li>NVDA is the default; the JAWS route is given wherever the keys or the announcements differ.</li>
-          <li>Every task is keyboard only, taught as keys named aloud in order.</li>
-          <li>The student is taught to hear the context: the field label, the amount, the customer name and the date.</li>
-          <li>Every handout is a tagged PDF or a Word file with real headings. Every chart, image or diagram that carries meaning has alt text, and the course teaches the student to write it.</li>
-          <li>Versions are pinned: Windows 11, NVDA 2024 or later, a browser, a spreadsheet, a document editor, a bank account and a UPI app.</li>
-          <li>Extra time of 25 percent is given in every assessment by default, and more on request.</li>
-          <li>The final practical is done in the tool itself, with the examiner hearing the screen reader output. No task needs a mouse, colour, drag and drop, or an image-only question.</li>
-          <li>Class recordings and a written summary of each class are provided.</li>
-        </ul>
-        <p>Accessible Study Hub exists to teach this subject to visually impaired people, low vision people and people with disabilities. Every class in this course is built so that a visually impaired or low vision student can follow it from the first minute without asking for an exception: the screen reader is on, the keyboard does the work, and the material is written to be heard.</p>
-        <h2>What comes next</h2>
-        <p>Freelancing Complete goes deeper into clients, proposals and contracts. Management Skills covers running other people once the business grows. Digital Marketing Basics brings the customers. This course does not repeat any of them.</p>
-        <h2>Disclaimer</h2>
-        <p>This course is for education. It is not advice, and nothing in it is a recommendation to act in any particular way. Every decision a student takes with what they learn here is their own.</p>
-        <h2>Contact and credits</h2>
-        <p>Accessible Study Hub, Hyderabad, India Email: accessibleknowledgehub@gmail.com Prepared by Vishal Jain.</p>
+            <li>40 percent or more overall, and</li>
+            <li>at least 40 percent on the final practical, and</li>
+            <li>all six projects submitted.</li>
+          </ul>
+          <p>Grades: Pass 40 to 54. Merit 55 to 69. Distinction 70 and above. The score is printed on the certificate, not only the grade. Feedback is spoken and comes within three days of each piece of work. The final practical is a 60-minute unseen task: given a skill and a list of costs, set a price, work out the break-even, and write the two-line message you would send to a first customer. The certificate states the course name and level, the length and total hours, the date of completion, the overall score and grade, the assessment method in one line, the six project titles, a certificate ID, and the address accessibleknowledgehub@gmail.com for an employer to verify it.</p>
+        </div>
+      </div>
+      <h2>Disclaimer</h2>
+          <p>This course is for education. It is not advice, and nothing in it is a recommendation to act in any particular way. Every decision a student takes with what they learn here is their own.</p>
+      <h2>Contact and credits</h2>
+          <p>Accessible Study Hub, Hyderabad, India Email: accessibleknowledgehub@gmail.com Prepared by Vishal Jain.</p>
       </div>
       <p><a href="courses.html">Back to all courses</a></p>  </div>
 </main>

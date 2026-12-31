@@ -11,6 +11,7 @@
 /* Applied before the page paints, so a saved choice never flashes the wrong
    colours first. The controls themselves live in site.js. */
 (function () {
+  document.documentElement.className += ' js-tabs';
   try {
     var t = window.localStorage.getItem('ash-theme');
     var s = window.localStorage.getItem('ash-text');
@@ -231,589 +232,614 @@
         <p class="lead">Digital marketing from zero: the channels, the website, SEO, social media, content, email, design, video, analytics, advertising and AI, with two projects of your own.</p>
       </div>
       <div class="syllabus">
-        <h2>About this course</h2>
-        <p>This course covers Digital Marketing Basics, for school and college students, fresh graduates, job seekers, working professionals, entrepreneurs, small business owners, freelancers, people with disabilities and anyone interested in online marketing. It runs in the 15 modules in this order, from what digital marketing is and the ecosystem around it, through websites, SEO, social media, content, email, design, video, analytics, advertising, affiliate marketing, mobile and WhatsApp, AI tools and career development, with a practical on every module. The ten projects, of which students complete any two, the six-part marks weighting and the outcomes are all kept.</p>
-        <h2>Course at a glance</h2>
+      <div class="course-buy">
+        <p class="course-price"><span class="visually-hidden">Rupees </span><span aria-hidden="true">Rs </span>1,500 <span class="price-mode">live with a group</span></p>
+        <p class="course-price"><span class="visually-hidden">Rupees </span><span aria-hidden="true">Rs </span>1,000 <span class="price-mode">recorded</span></p>
+        <!-- [BUY NOW BUTTON] Stage 3: a link to the enrolment form with this course and mode already filled in, plus "Or enrol by email" beside it. -->
+      </div>
+      <div class="course-tabs" data-course-tabs>
+        <div class="tablist" role="tablist" aria-label="Course sections">
+          <button type="button" role="tab" id="tab-overview" aria-controls="panel-overview" aria-selected="true" tabindex="0">Overview</button>
+          <button type="button" role="tab" id="tab-content" aria-controls="panel-content" aria-selected="false" tabindex="-1">Content</button>
+          <button type="button" role="tab" id="tab-projects" aria-controls="panel-projects" aria-selected="false" tabindex="-1">Projects</button>
+          <button type="button" role="tab" id="tab-assignments" aria-controls="panel-assignments" aria-selected="false" tabindex="-1">Assignments</button>
+        </div>
+        <div class="tabpanel" role="tabpanel" id="panel-overview" aria-labelledby="tab-overview" tabindex="0">
+          <h2>Overview</h2>
+          <h3>About this course</h3>
+          <p>This course covers Digital Marketing Basics, for school and college students, fresh graduates, job seekers, working professionals, entrepreneurs, small business owners, freelancers, people with disabilities and anyone interested in online marketing. It runs in the 15 modules in this order, from what digital marketing is and the ecosystem around it, through websites, SEO, social media, content, email, design, video, analytics, advertising, affiliate marketing, mobile and WhatsApp, AI tools and career development, with a practical on every module. The ten projects, of which students complete any two, the six-part marks weighting and the outcomes are all kept.</p>
+          <h3>Course at a glance</h3>
 <ul class="syllabus-list">
-          <li>Course: Digital Marketing Basics</li>
-          <li>Group: Digital Marketing</li>
-          <li>Provider: Accessible Study Hub</li>
-          <li>Level: Basic</li>
-          <li>Length: 3 months, 12 weeks</li>
-          <li>Total hours: about 195 hours of student work, of which 60 are live class hours</li>
-          <li>Classes: five one-hour classes a week, Monday to Friday, so 5 live hours a week</li>
-          <li>Weekend: Saturday and Sunday are for the week’s assignment. There are no classes at the weekend.</li>
-          <li>Class length: one hour</li>
-          <li>Modules: 15, plus the integration module, about one a week across twelve weeks</li>
-          <li>Format: taught screen-reader first and keyboard only, and taken live, recorded, or one to one</li>
-          <li>Screen readers: NVDA 2024 or later on Windows 11, with the JAWS 2024 route given wherever the keys differ</li>
-          <li>Class size: 12 to 15 students</li>
-          <li>Teacher ratio: one teacher to 12 students, plus a teaching assistant above 12</li>
-          <li>Coursework: one block of the practicals every week, with the projects running alongside</li>
-          <li>Fee: Rs 1,500 live</li>
-          <li>Recorded: Rs 1,000</li>
-          <li>Self coaching, one to one: Rs 2,000</li>
-          <li>Status: Coming Soon</li>
-        </ul>
-        <h2>Three ways to take this course</h2>
+            <li>Course: Digital Marketing Basics</li>
+            <li>Group: Digital Marketing</li>
+            <li>Provider: Accessible Study Hub</li>
+            <li>Level: Basic</li>
+            <li>Length: 3 months, 12 weeks</li>
+            <li>Total hours: about 195 hours of student work, of which 60 are live class hours</li>
+            <li>Classes: five one-hour classes a week, Monday to Friday, so 5 live hours a week</li>
+            <li>Weekend: Saturday and Sunday are for the week’s assignment. There are no classes at the weekend.</li>
+            <li>Class length: one hour</li>
+            <li>Modules: 15, plus the integration module, about one a week across twelve weeks</li>
+            <li>Format: taught screen-reader first and keyboard only, and taken live, recorded, or one to one</li>
+            <li>Screen readers: NVDA 2024 or later on Windows 11, with the JAWS 2024 route given wherever the keys differ</li>
+            <li>Class size: 12 to 15 students</li>
+            <li>Teacher ratio: one teacher to 12 students, plus a teaching assistant above 12</li>
+            <li>Coursework: one block of the practicals every week, with the projects running alongside</li>
+            <li>Fee: Rs 1,500 live</li>
+            <li>Recorded: Rs 1,000</li>
+            <li>Self coaching, one to one: Rs 2,000</li>
+            <li>Status: Coming Soon</li>
+          </ul>
+          <h3>Three ways to take this course</h3>
 <ul class="syllabus-list">
-          <li>Recorded. The classes are watched at any time, to suit the student’s own schedule.</li>
-          <li>Live stream with other members. The class runs live with a group, and the timing is decided by what suits the majority of that group.</li>
-          <li>Self coaching, one to one. The student works at a time they choose, to their own schedule, with the teacher to themselves.</li>
-        </ul>
-        <p>The three fees are in Course at a glance.</p>
-        <h2>Course introduction</h2>
-        <p>Digital marketing is how a business is found, read and bought from online. It covers the website, the search result, the social post, the email, the video, the advertisement and the analytics that say what worked. This course starts from zero: what marketing is, what the digital channels are, and how a small business uses them honestly. Every module ends with a practical, and the student finishes with two projects of their own and a portfolio.</p>
-        <h2>A note on the platforms and tools named in this course</h2>
-        <p>The platforms and tools are named by name only, with no addresses, because the name is enough to find them: Google Search, Google Search Console, Google Analytics 4, Google Ads, Meta Ads, WordPress, Canva, WhatsApp Business, ChatGPT, Google Gemini, Microsoft Copilot, Facebook, Instagram, LinkedIn, YouTube, X and Pinterest. They are examples and not endorsements, their terms and free limits change, and each must be checked before a business relies on it.</p>
-        <h2>The time this course takes</h2>
-        <p>Digital marketing runs at a slower pace than the rest of the catalogue: the topics are larger, so a module takes a week rather than the usual three a week. That is the exception to the three-a-week rule, and it is why this course runs three months, twelve weeks.</p>
-        <h2>What you will be able to do</h2>
+            <li>Recorded. The classes are watched at any time, to suit the student’s own schedule.</li>
+            <li>Live stream with other members. The class runs live with a group, and the timing is decided by what suits the majority of that group.</li>
+            <li>Self coaching, one to one. The student works at a time they choose, to their own schedule, with the teacher to themselves.</li>
+          </ul>
+          <p>The three fees are in Course at a glance.</p>
+          <h3>Course introduction</h3>
+          <p>Digital marketing is how a business is found, read and bought from online. It covers the website, the search result, the social post, the email, the video, the advertisement and the analytics that say what worked. This course starts from zero: what marketing is, what the digital channels are, and how a small business uses them honestly. Every module ends with a practical, and the student finishes with two projects of their own and a portfolio.</p>
+          <h3>A note on the platforms and tools named in this course</h3>
+          <p>The platforms and tools are named by name only, with no addresses, because the name is enough to find them: Google Search, Google Search Console, Google Analytics 4, Google Ads, Meta Ads, WordPress, Canva, WhatsApp Business, ChatGPT, Google Gemini, Microsoft Copilot, Facebook, Instagram, LinkedIn, YouTube, X and Pinterest. They are examples and not endorsements, their terms and free limits change, and each must be checked before a business relies on it.</p>
+          <h3>The time this course takes</h3>
+          <p>Digital marketing runs at a slower pace than the rest of the catalogue: the topics are larger, so a module takes a week rather than the usual three a week. That is the exception to the three-a-week rule, and it is why this course runs three months, twelve weeks.</p>
+          <h3>What you will be able to do</h3>
 <ul class="syllabus-list">
-          <li>Understand digital marketing fundamentals.</li>
-          <li>Plan basic online marketing activities.</li>
-          <li>Create content for a business.</li>
-          <li>Understand SEO and how a page is found.</li>
-          <li>Manage social media for a business.</li>
-          <li>Explore entry-level career opportunities in digital marketing.</li>
-        </ul>
-        <h2>Prerequisites</h2>
+            <li>Understand digital marketing fundamentals.</li>
+            <li>Plan basic online marketing activities.</li>
+            <li>Create content for a business.</li>
+            <li>Understand SEO and how a page is found.</li>
+            <li>Manage social media for a business.</li>
+            <li>Explore entry-level career opportunities in digital marketing.</li>
+          </ul>
+          <h3>Prerequisites</h3>
 <ul class="syllabus-list">
-          <li>You can use a computer and a smartphone, or you have passed Basic Computer.</li>
-          <li>You can type, and read a web page with a screen reader.</li>
-          <li>You have a free Google account and a free Canva account.</li>
-          <li>You have a free account on one of the AI tools named in the course.</li>
-          <li>No marketing experience is needed.</li>
-        </ul>
-        <h2>How the course is taught</h2>
+            <li>You can use a computer and a smartphone, or you have passed Basic Computer.</li>
+            <li>You can type, and read a web page with a screen reader.</li>
+            <li>You have a free Google account and a free Canva account.</li>
+            <li>You have a free account on one of the AI tools named in the course.</li>
+            <li>No marketing experience is needed.</li>
+          </ul>
+          <h3>How the course is taught</h3>
 <ul class="syllabus-list">
-          <li>Every class is demonstrated live with the screen reader speaking, and the student follows along on their own machine.</li>
-          <li>Every task is taught from the keyboard, with the keys named aloud in order. Nothing depends on a mouse, on colour, or on seeing the screen.</li>
-          <li>NVDA is the default screen reader. Where JAWS needs a different key or a different setting, both routes are given.</li>
-          <li>Every module carries a practice task in the tool. The modules in a week give that week’s practice, and the week’s single piece of assessed work is set out separately below them.</li>
-          <li>Every week carries one piece of assessed work. It is marked within three days with spoken feedback that names one thing to keep and one thing to change.</li>
-          <li>A failed project may be resubmitted once, within a week, and the resubmission is marked rather than the first attempt.</li>
-          <li>The student receives every handout as a tagged PDF or a Word file with real headings, so it can be navigated by heading with a screen reader.</li>
-        </ul>
-        <h2>Course outline</h2>
-        <p>The course runs for 12 weeks and 60 one-hour classes, and the 16 modules run one module a week, so the outline below shows the week each module starts. Classes run Monday to Friday, and Saturday and Sunday are for the week’s assignment. Module 1 is the introduction and starts from zero; the last module is integration, where no new technique is taught and the hardest task is done end to end.</p>
-        <h3>Week 1</h3>
-        <h4>Module 1: Introduction to digital marketing</h4>
+            <li>Every class is demonstrated live with the screen reader speaking, and the student follows along on their own machine.</li>
+            <li>Every task is taught from the keyboard, with the keys named aloud in order. Nothing depends on a mouse, on colour, or on seeing the screen.</li>
+            <li>NVDA is the default screen reader. Where JAWS needs a different key or a different setting, both routes are given.</li>
+            <li>Every module carries a practice task in the tool. The modules in a week give that week’s practice, and the week’s single piece of assessed work is set out separately below them.</li>
+            <li>Every week carries one piece of assessed work. It is marked within three days with spoken feedback that names one thing to keep and one thing to change.</li>
+            <li>A failed project may be resubmitted once, within a week, and the resubmission is marked rather than the first attempt.</li>
+            <li>The student receives every handout as a tagged PDF or a Word file with real headings, so it can be navigated by heading with a screen reader.</li>
+          </ul>
+          <h3>Accessibility</h3>
 <ul class="syllabus-list">
-          <li>what marketing is</li>
-          <li>what digital marketing is</li>
-          <li>meaning and definition</li>
-          <li>history</li>
-          <li>traditional versus digital marketing</li>
-          <li>digital versus offline marketing</li>
-          <li>importance</li>
-          <li>advantages</li>
-          <li>limitations</li>
-          <li>how it works</li>
-          <li>the different channels</li>
-          <li>digital marketing in India</li>
-          <li>digital marketing in international markets</li>
-          <li>career opportunities</li>
-          <li>digital marketing for small businesses</li>
-        </ul>
-        <h4>Practice in the tool:</h4>
-        <p>identify digital marketing activities used by five popular brands</p>
-        <h4>This week’s assessed work: Practicals, modules 1 and 2.</h4>
-        <p>Identify digital marketing activities</p>
-        <p>used by five brands, and analyse the digital presence of a local business. Deliverable: The completed work and the note. Marked on: It is complete; it works with a screen reader; the note is honest.</p>
-        <h3>Week 2</h3>
-        <h4>Module 2: Understanding the digital marketing ecosystem</h4>
+            <li>The screen reader is on from the first minute of the first class. No lesson begins with “look at the screen”.</li>
+            <li>NVDA is the default; the JAWS route is given wherever the keys or the announcements differ.</li>
+            <li>Every task is keyboard only, taught as keys named aloud in order.</li>
+            <li>The student is taught to hear the context: the page or dashboard you are in, the field you are typing in, and the result the screen reader announces</li>
+            <li>Every handout is a tagged PDF or a Word file with real headings. Every chart, image or diagram that carries meaning has alt text, and the course teaches the student to write it.</li>
+            <li>Versions are pinned: Windows 11, a browser, a free Canva account, a free Google account, and free accounts on the AI tools named in the course.</li>
+            <li>Extra time of 25 percent is given in every assessment by default, and more on request.</li>
+            <li>The final practical is done in the tool itself, with the examiner hearing the screen reader output. No task needs a mouse, colour, drag and drop, or an image-only question.</li>
+            <li>Class recordings and a written summary of each class are provided.</li>
+          </ul>
+          <p>Accessible Study Hub exists to teach this subject to visually impaired people, low vision people and people with disabilities. Every class in this course is built so that a visually impaired or low vision student can follow it from the first minute without asking for an exception: the screen reader is on, the keyboard does the work, and the material is written to be heard.</p>
+          <h3>What comes next</h3>
+          <p>Digital Marketing Advanced takes the same channels further, and Affiliate Marketing Complete is the course for earning through affiliate programmes. Excel for Finance covers the numbers side.</p>
+          <h3>A final message for every learner</h3>
+          <p>A small business does not need a large budget to be found online. It needs a clear website, honest content, a search result that answers a real question, and the patience to measure what works. Everything in this course can be done from a keyboard, with a screen reader, on free accounts. The portfolio at the end is the proof of the work, and it is what an employer or a client will look at.</p>
+        </div>
+        <div class="tabpanel" role="tabpanel" id="panel-content" aria-labelledby="tab-content" tabindex="0">
+          <h2>Content</h2>
+          <h3>Course outline</h3>
+          <p>The course runs for 12 weeks and 60 one-hour classes, and the 16 modules run one module a week, so the outline below shows the week each module starts. Classes run Monday to Friday, and Saturday and Sunday are for the week’s assignment. Module 1 is the introduction and starts from zero; the last module is integration, where no new technique is taught and the hardest task is done end to end.</p>
+            <h4>Week 1</h4>
+            <h5>Module 1: Introduction to digital marketing</h5>
 <ul class="syllabus-list">
-          <li>the internet</li>
-          <li>websites and web applications</li>
-          <li>search engines</li>
-          <li>social media platforms</li>
-          <li>online marketplaces</li>
-          <li>digital advertisements</li>
-          <li>email marketing platforms</li>
-          <li>content platforms</li>
-          <li>mobile marketing</li>
-          <li>online communities</li>
-          <li>digital customers</li>
-          <li>customer buying behaviour</li>
-          <li>the digital marketing funnel</li>
-          <li>the customer journey</li>
-          <li>online brand presence</li>
-        </ul>
-        <h4>Practice in the tool:</h4>
-        <p>analyse the digital presence of a local business</p>
-        <h4>Module 3: Website fundamentals</h4>
+            <li>what marketing is</li>
+            <li>what digital marketing is</li>
+            <li>meaning and definition</li>
+            <li>history</li>
+            <li>traditional versus digital marketing</li>
+            <li>digital versus offline marketing</li>
+            <li>importance</li>
+            <li>advantages</li>
+            <li>limitations</li>
+            <li>how it works</li>
+            <li>the different channels</li>
+            <li>digital marketing in India</li>
+            <li>digital marketing in international markets</li>
+            <li>career opportunities</li>
+            <li>digital marketing for small businesses</li>
+          </ul>
+            <h5>Practice in the tool:</h5>
+          <p>identify digital marketing activities used by five popular brands</p>
+            <h5>This week’s assessed work: Practicals, modules 1 and 2.</h5>
+          <p>Identify digital marketing activities</p>
+          <p>used by five brands, and analyse the digital presence of a local business. Deliverable: The completed work and the note. Marked on: It is complete; it works with a screen reader; the note is honest.</p>
+            <h4>Week 2</h4>
+            <h5>Module 2: Understanding the digital marketing ecosystem</h5>
 <ul class="syllabus-list">
-          <li>what a website is</li>
-          <li>types of websites: business websites</li>
-          <li>personal websites</li>
-          <li>e-commerce websites</li>
-          <li>blogs</li>
-          <li>landing pages</li>
-          <li>domain names</li>
-          <li>web hosting</li>
-          <li>URLs</li>
-          <li>website navigation</li>
-          <li>homepage structure</li>
-          <li>About Us pages</li>
-          <li>contact pages</li>
-          <li>product and service pages</li>
-          <li>website content</li>
-          <li>mobile-friendly websites</li>
-          <li>website accessibility</li>
-          <li>WordPress</li>
-          <li>website maintenance</li>
-        </ul>
-        <h4>Practice in the tool:</h4>
-        <p>plan a basic website structure for a small business</p>
-        <h4>This week’s assessed work: P1 and P2, the social media plan and the SEO strategy.</h4>
-        <p>The</p>
-        <p>brief, the deliverable and the marking criteria are set out in full under The ten projects.</p>
-        <h3>Week 3</h3>
-        <h4>Module 4: Search engine optimisation: SEO fundamentals</h4>
+            <li>the internet</li>
+            <li>websites and web applications</li>
+            <li>search engines</li>
+            <li>social media platforms</li>
+            <li>online marketplaces</li>
+            <li>digital advertisements</li>
+            <li>email marketing platforms</li>
+            <li>content platforms</li>
+            <li>mobile marketing</li>
+            <li>online communities</li>
+            <li>digital customers</li>
+            <li>customer buying behaviour</li>
+            <li>the digital marketing funnel</li>
+            <li>the customer journey</li>
+            <li>online brand presence</li>
+          </ul>
+            <h5>Practice in the tool:</h5>
+          <p>analyse the digital presence of a local business</p>
+            <h5>Module 3: Website fundamentals</h5>
 <ul class="syllabus-list">
-          <li>what SEO is</li>
-          <li>how search engines work</li>
-          <li>Google Search</li>
-          <li>crawling, indexing and ranking</li>
-          <li>organic results</li>
-          <li>paid results</li>
-          <li>keywords</li>
-          <li>short-tail keywords</li>
-          <li>long-tail keywords</li>
-          <li>search intent</li>
-          <li>keyword research fundamentals</li>
-          <li>on-page SEO</li>
-          <li>off-page SEO</li>
-          <li>technical SEO fundamentals</li>
-          <li>SEO titles</li>
-          <li>meta descriptions</li>
-          <li>heading structures</li>
-          <li>image alt text</li>
-          <li>internal linking</li>
-          <li>backlinks</li>
-          <li>local SEO fundamentals</li>
-          <li>Google Search Console</li>
-        </ul>
-        <h4>Practice in the tool:</h4>
-        <p>find twenty keywords for a sample business and prepare an SEO content</p>
-        <p>outline</p>
-        <h4>This week’s assessed work: Practicals, modules 3 and 4.</h4>
-        <p>Plan a website structure for a</p>
-        <p>small business, and find twenty keywords with an SEO content outline. Deliverable: The completed work and the note. Marked on: It is complete; it works with a screen reader; the note is honest.</p>
-        <h3>Week 4</h3>
-        <h4>Module 5: Social media marketing</h4>
+            <li>what a website is</li>
+            <li>types of websites: business websites</li>
+            <li>personal websites</li>
+            <li>e-commerce websites</li>
+            <li>blogs</li>
+            <li>landing pages</li>
+            <li>domain names</li>
+            <li>web hosting</li>
+            <li>URLs</li>
+            <li>website navigation</li>
+            <li>homepage structure</li>
+            <li>About Us pages</li>
+            <li>contact pages</li>
+            <li>product and service pages</li>
+            <li>website content</li>
+            <li>mobile-friendly websites</li>
+            <li>website accessibility</li>
+            <li>WordPress</li>
+            <li>website maintenance</li>
+          </ul>
+            <h5>Practice in the tool:</h5>
+          <p>plan a basic website structure for a small business</p>
+            <h5>This week’s assessed work: P1 and P2, the social media plan and the SEO strategy.</h5>
+          <p>The</p>
+          <p>brief, the deliverable and the marking criteria are set out in full under The ten projects.</p>
+            <h4>Week 3</h4>
+            <h5>Module 4: Search engine optimisation: SEO fundamentals</h5>
 <ul class="syllabus-list">
-          <li>what social media marketing is</li>
-          <li>importance of social media</li>
-          <li>understanding audiences</li>
-          <li>Facebook marketing</li>
-          <li>Instagram marketing</li>
-          <li>LinkedIn marketing</li>
-          <li>YouTube marketing</li>
-          <li>X marketing</li>
-          <li>Pinterest marketing</li>
-          <li>social media profiles</li>
-          <li>creating business pages</li>
-          <li>writing captions</li>
-          <li>creating posts</li>
-          <li>hashtags</li>
-          <li>engagement</li>
-          <li>likes, comments and shares</li>
-          <li>community management</li>
-          <li>content calendars</li>
-          <li>analytics fundamentals</li>
-          <li>marketing ethics</li>
-        </ul>
-        <h4>Practice in the tool:</h4>
-        <p>create a seven-day social media content calendar</p>
-        <h4>This week’s assessed work: P3 and P4, the campaign and the content strategy.</h4>
-        <p>The brief,</p>
-        <p>the deliverable and the marking criteria are set out in full under The ten projects.</p>
-        <h3>Week 5</h3>
-        <h4>Module 6: Content marketing fundamentals</h4>
+            <li>what SEO is</li>
+            <li>how search engines work</li>
+            <li>Google Search</li>
+            <li>crawling, indexing and ranking</li>
+            <li>organic results</li>
+            <li>paid results</li>
+            <li>keywords</li>
+            <li>short-tail keywords</li>
+            <li>long-tail keywords</li>
+            <li>search intent</li>
+            <li>keyword research fundamentals</li>
+            <li>on-page SEO</li>
+            <li>off-page SEO</li>
+            <li>technical SEO fundamentals</li>
+            <li>SEO titles</li>
+            <li>meta descriptions</li>
+            <li>heading structures</li>
+            <li>image alt text</li>
+            <li>internal linking</li>
+            <li>backlinks</li>
+            <li>local SEO fundamentals</li>
+            <li>Google Search Console</li>
+          </ul>
+            <h5>Practice in the tool:</h5>
+          <p>find twenty keywords for a sample business and prepare an SEO content</p>
+          <p>outline</p>
+            <h5>This week’s assessed work: Practicals, modules 3 and 4.</h5>
+          <p>Plan a website structure for a</p>
+          <p>small business, and find twenty keywords with an SEO content outline. Deliverable: The completed work and the note. Marked on: It is complete; it works with a screen reader; the note is honest.</p>
+            <h4>Week 4</h4>
+            <h5>Module 5: Social media marketing</h5>
 <ul class="syllabus-list">
-          <li>what content marketing is</li>
-          <li>its importance</li>
-          <li>understanding target audiences</li>
-          <li>content strategy fundamentals</li>
-          <li>blog writing</li>
-          <li>article writing</li>
-          <li>educational content</li>
-          <li>informational content</li>
-          <li>promotional content</li>
-          <li>storytelling</li>
-          <li>writing headlines</li>
-          <li>writing introductions</li>
-          <li>writing effective conclusions</li>
-          <li>content calendars</li>
-          <li>repurposing content</li>
-          <li>content formats</li>
-          <li>content distribution</li>
-          <li>measuring content performance</li>
-        </ul>
-        <h4>Practice in the tool:</h4>
-        <p>write a 500-word blog article for a sample business</p>
-        <h4>Module 7: Email marketing fundamentals</h4>
+            <li>what social media marketing is</li>
+            <li>importance of social media</li>
+            <li>understanding audiences</li>
+            <li>Facebook marketing</li>
+            <li>Instagram marketing</li>
+            <li>LinkedIn marketing</li>
+            <li>YouTube marketing</li>
+            <li>X marketing</li>
+            <li>Pinterest marketing</li>
+            <li>social media profiles</li>
+            <li>creating business pages</li>
+            <li>writing captions</li>
+            <li>creating posts</li>
+            <li>hashtags</li>
+            <li>engagement</li>
+            <li>likes, comments and shares</li>
+            <li>community management</li>
+            <li>content calendars</li>
+            <li>analytics fundamentals</li>
+            <li>marketing ethics</li>
+          </ul>
+            <h5>Practice in the tool:</h5>
+          <p>create a seven-day social media content calendar</p>
+            <h5>This week’s assessed work: P3 and P4, the campaign and the content strategy.</h5>
+          <p>The brief,</p>
+          <p>the deliverable and the marking criteria are set out in full under The ten projects.</p>
+            <h4>Week 5</h4>
+            <h5>Module 6: Content marketing fundamentals</h5>
 <ul class="syllabus-list">
-          <li>what email marketing is</li>
-          <li>its importance</li>
-          <li>types of marketing emails</li>
-          <li>building a subscriber list</li>
-          <li>permission-based email marketing</li>
-          <li>subject lines</li>
-          <li>writing marketing emails</li>
-          <li>newsletters</li>
-          <li>welcome emails</li>
-          <li>promotional emails</li>
-          <li>follow-up emails</li>
-          <li>email templates</li>
-          <li>email scheduling</li>
-          <li>email marketing platforms</li>
-          <li>open rates</li>
-          <li>click-through rates</li>
-          <li>unsubscribe management</li>
-          <li>email marketing ethics</li>
-          <li>spam prevention</li>
-          <li>data privacy and consent</li>
-        </ul>
-        <h4>Practice in the tool:</h4>
-        <p>create a three-email welcome campaign</p>
-        <h4>This week’s assessed work: Practicals, modules 5 and 6.</h4>
-        <p>Build a seven-day social media</p>
-        <p>content calendar, and write a 500-word blog article. Deliverable: The completed work and the note. Marked on: It is complete; it works with a screen reader; the note is honest.</p>
-        <h3>Week 6</h3>
-        <h4>Module 8: Introduction to graphic design for marketing</h4>
+            <li>what content marketing is</li>
+            <li>its importance</li>
+            <li>understanding target audiences</li>
+            <li>content strategy fundamentals</li>
+            <li>blog writing</li>
+            <li>article writing</li>
+            <li>educational content</li>
+            <li>informational content</li>
+            <li>promotional content</li>
+            <li>storytelling</li>
+            <li>writing headlines</li>
+            <li>writing introductions</li>
+            <li>writing effective conclusions</li>
+            <li>content calendars</li>
+            <li>repurposing content</li>
+            <li>content formats</li>
+            <li>content distribution</li>
+            <li>measuring content performance</li>
+          </ul>
+            <h5>Practice in the tool:</h5>
+          <p>write a 500-word blog article for a sample business</p>
+            <h5>Module 7: Email marketing fundamentals</h5>
 <ul class="syllabus-list">
-          <li>what graphic design is</li>
-          <li>importance of visual communication</li>
-          <li>colours</li>
-          <li>typography</li>
-          <li>fonts and readability</li>
-          <li>layouts</li>
-          <li>Canva</li>
-          <li>creating social media graphics</li>
-          <li>posters</li>
-          <li>promotional banners</li>
-          <li>business advertisements</li>
-          <li>thumbnails</li>
-          <li>presentations</li>
-          <li>image dimensions</li>
-          <li>copyright</li>
-          <li>creating accessible designs</li>
-          <li>image descriptions and alt text</li>
-        </ul>
-        <h4>Practice in the tool:</h4>
-        <p>design a promotional poster for a product or service</p>
-        <h4>This week’s assessed work: P5 and P6, the email campaign and the Canva design.</h4>
-        <p>The</p>
-        <p>brief, the deliverable and the marking criteria are set out in full under The ten projects.</p>
-        <h3>Week 7</h3>
-        <h4>Module 9: Video marketing fundamentals</h4>
+            <li>what email marketing is</li>
+            <li>its importance</li>
+            <li>types of marketing emails</li>
+            <li>building a subscriber list</li>
+            <li>permission-based email marketing</li>
+            <li>subject lines</li>
+            <li>writing marketing emails</li>
+            <li>newsletters</li>
+            <li>welcome emails</li>
+            <li>promotional emails</li>
+            <li>follow-up emails</li>
+            <li>email templates</li>
+            <li>email scheduling</li>
+            <li>email marketing platforms</li>
+            <li>open rates</li>
+            <li>click-through rates</li>
+            <li>unsubscribe management</li>
+            <li>email marketing ethics</li>
+            <li>spam prevention</li>
+            <li>data privacy and consent</li>
+          </ul>
+            <h5>Practice in the tool:</h5>
+          <p>create a three-email welcome campaign</p>
+            <h5>This week’s assessed work: Practicals, modules 5 and 6.</h5>
+          <p>Build a seven-day social media</p>
+          <p>content calendar, and write a 500-word blog article. Deliverable: The completed work and the note. Marked on: It is complete; it works with a screen reader; the note is honest.</p>
+            <h4>Week 6</h4>
+            <h5>Module 8: Introduction to graphic design for marketing</h5>
 <ul class="syllabus-list">
-          <li>what video marketing is</li>
-          <li>importance of video content</li>
-          <li>types of marketing videos</li>
-          <li>YouTube videos</li>
-          <li>Instagram Reels</li>
-          <li>Facebook videos</li>
-          <li>short-form content</li>
-          <li>long-form content</li>
-          <li>script writing</li>
-          <li>video editing</li>
-          <li>captions</li>
-          <li>subtitles</li>
-          <li>thumbnails</li>
-          <li>descriptions</li>
-          <li>titles</li>
-          <li>publishing</li>
-          <li>engagement</li>
-          <li>measuring performance</li>
-        </ul>
-        <h4>Practice in the tool:</h4>
-        <p>prepare a short promotional video script and a video content plan</p>
-        <h4>This week’s assessed work: Practicals, modules 7 to 9.</h4>
-        <p>Create a three-email welcome</p>
-        <p>campaign, design a promotional poster with its alt text, and prepare a video script and plan. Deliverable: The completed work and the note. Marked on: It is complete; it works with a screen reader; the note is honest.</p>
-        <h3>Week 8</h3>
-        <h4>Module 10: Introduction to Google Analytics and digital measurement</h4>
+            <li>what graphic design is</li>
+            <li>importance of visual communication</li>
+            <li>colours</li>
+            <li>typography</li>
+            <li>fonts and readability</li>
+            <li>layouts</li>
+            <li>Canva</li>
+            <li>creating social media graphics</li>
+            <li>posters</li>
+            <li>promotional banners</li>
+            <li>business advertisements</li>
+            <li>thumbnails</li>
+            <li>presentations</li>
+            <li>image dimensions</li>
+            <li>copyright</li>
+            <li>creating accessible designs</li>
+            <li>image descriptions and alt text</li>
+          </ul>
+            <h5>Practice in the tool:</h5>
+          <p>design a promotional poster for a product or service</p>
+            <h5>This week’s assessed work: P5 and P6, the email campaign and the Canva design.</h5>
+          <p>The</p>
+          <p>brief, the deliverable and the marking criteria are set out in full under The ten projects.</p>
+            <h4>Week 7</h4>
+            <h5>Module 9: Video marketing fundamentals</h5>
 <ul class="syllabus-list">
-          <li>what digital analytics is</li>
-          <li>importance of marketing measurement</li>
-          <li>Google Analytics 4</li>
-          <li>understanding website visitors</li>
-          <li>users and sessions</li>
-          <li>traffic sources</li>
-          <li>organic traffic</li>
-          <li>direct traffic</li>
-          <li>referral traffic</li>
-          <li>social traffic</li>
-          <li>engagement</li>
-          <li>conversion fundamentals</li>
-          <li>events</li>
-          <li>reports</li>
-          <li>Google Search Console</li>
-          <li>measuring website performance</li>
-          <li>marketing KPIs</li>
-        </ul>
-        <h4>Practice in the tool:</h4>
-        <p>analyse a sample website analytics report</p>
-        <h4>Module 11: Introduction to online advertising</h4>
+            <li>what video marketing is</li>
+            <li>importance of video content</li>
+            <li>types of marketing videos</li>
+            <li>YouTube videos</li>
+            <li>Instagram Reels</li>
+            <li>Facebook videos</li>
+            <li>short-form content</li>
+            <li>long-form content</li>
+            <li>script writing</li>
+            <li>video editing</li>
+            <li>captions</li>
+            <li>subtitles</li>
+            <li>thumbnails</li>
+            <li>descriptions</li>
+            <li>titles</li>
+            <li>publishing</li>
+            <li>engagement</li>
+            <li>measuring performance</li>
+          </ul>
+            <h5>Practice in the tool:</h5>
+          <p>prepare a short promotional video script and a video content plan</p>
+            <h5>This week’s assessed work: Practicals, modules 7 to 9.</h5>
+          <p>Create a three-email welcome</p>
+          <p>campaign, design a promotional poster with its alt text, and prepare a video script and plan. Deliverable: The completed work and the note. Marked on: It is complete; it works with a screen reader; the note is honest.</p>
+            <h4>Week 8</h4>
+            <h5>Module 10: Introduction to Google Analytics and digital measurement</h5>
 <ul class="syllabus-list">
-          <li>what online advertising is</li>
-          <li>organic versus paid marketing</li>
-          <li>Google Ads</li>
-          <li>Meta Ads</li>
-          <li>search advertising</li>
-          <li>display advertising</li>
-          <li>video advertising</li>
-          <li>social media advertising</li>
-          <li>advertising campaigns</li>
-          <li>target audiences</li>
-          <li>budgets</li>
-          <li>CPC</li>
-          <li>CPM</li>
-          <li>CTR</li>
-          <li>conversion rate</li>
-          <li>advertising creatives</li>
-          <li>landing pages</li>
-          <li>advertising reports</li>
-        </ul>
-        <h4>Practice in the tool:</h4>
-        <p>create a mock advertising campaign without spending real money</p>
-        <h4>This week’s assessed work: P7 and P8, the affiliate plan and the WhatsApp Business</h4>
-        <h4>plan.</h4>
-        <p>The brief, the deliverable and the marking criteria are set out in full under The ten projects.</p>
-        <h3>Week 9</h3>
-        <h4>Module 12: Affiliate marketing fundamentals</h4>
+            <li>what digital analytics is</li>
+            <li>importance of marketing measurement</li>
+            <li>Google Analytics 4</li>
+            <li>understanding website visitors</li>
+            <li>users and sessions</li>
+            <li>traffic sources</li>
+            <li>organic traffic</li>
+            <li>direct traffic</li>
+            <li>referral traffic</li>
+            <li>social traffic</li>
+            <li>engagement</li>
+            <li>conversion fundamentals</li>
+            <li>events</li>
+            <li>reports</li>
+            <li>Google Search Console</li>
+            <li>measuring website performance</li>
+            <li>marketing KPIs</li>
+          </ul>
+            <h5>Practice in the tool:</h5>
+          <p>analyse a sample website analytics report</p>
+            <h5>Module 11: Introduction to online advertising</h5>
 <ul class="syllabus-list">
-          <li>what affiliate marketing is</li>
-          <li>how it works</li>
-          <li>advertisers</li>
-          <li>publishers</li>
-          <li>affiliate networks</li>
-          <li>affiliate links</li>
-          <li>commission structures</li>
-          <li>affiliate marketing models</li>
-          <li>pay per click</li>
-          <li>pay per lead</li>
-          <li>pay per sale</li>
-          <li>selecting a niche</li>
-          <li>product research</li>
-          <li>affiliate content creation</li>
-          <li>blog-based affiliate marketing</li>
-          <li>social media affiliate marketing</li>
-          <li>YouTube affiliate marketing</li>
-          <li>tracking affiliate performance</li>
-          <li>affiliate disclosure</li>
-          <li>ethical affiliate marketing</li>
-        </ul>
-        <h4>Practice in the tool:</h4>
-        <p>create an affiliate marketing plan for one product category</p>
-        <h4>This week’s assessed work: Practicals, modules 10 to 12.</h4>
-        <p>Analyse a sample analytics</p>
-        <p>report, build a mock advertising campaign without spending money, and create an affiliate marketing plan. Deliverable: The completed work and the note. Marked on: It is complete; it works with a screen reader; the note is honest.</p>
-        <h3>Week 10</h3>
-        <h4>Module 13: Mobile marketing and WhatsApp Business</h4>
+            <li>what online advertising is</li>
+            <li>organic versus paid marketing</li>
+            <li>Google Ads</li>
+            <li>Meta Ads</li>
+            <li>search advertising</li>
+            <li>display advertising</li>
+            <li>video advertising</li>
+            <li>social media advertising</li>
+            <li>advertising campaigns</li>
+            <li>target audiences</li>
+            <li>budgets</li>
+            <li>CPC</li>
+            <li>CPM</li>
+            <li>CTR</li>
+            <li>conversion rate</li>
+            <li>advertising creatives</li>
+            <li>landing pages</li>
+            <li>advertising reports</li>
+          </ul>
+            <h5>Practice in the tool:</h5>
+          <p>create a mock advertising campaign without spending real money</p>
+            <h5>This week’s assessed work: P7 and P8, the affiliate plan and the WhatsApp Business</h5>
+            <h5>plan.</h5>
+          <p>The brief, the deliverable and the marking criteria are set out in full under The ten projects.</p>
+            <h4>Week 9</h4>
+            <h5>Module 12: Affiliate marketing fundamentals</h5>
 <ul class="syllabus-list">
-          <li>what mobile marketing is</li>
-          <li>its importance</li>
-          <li>SMS marketing</li>
-          <li>mobile applications</li>
-          <li>push notifications</li>
-          <li>WhatsApp Business</li>
-          <li>creating a business profile</li>
-          <li>product catalogues</li>
-          <li>greeting messages</li>
-          <li>quick replies</li>
-          <li>business labels</li>
-          <li>customer communication</li>
-          <li>WhatsApp Business policies</li>
-          <li>mobile-friendly marketing</li>
-          <li>customer privacy</li>
-        </ul>
-        <h4>Practice in the tool:</h4>
-        <p>set up a sample WhatsApp Business profile</p>
-        <h4>This week’s assessed work: P9, the Google Ads campaign structure.</h4>
-        <p>The brief, the</p>
-        <p>deliverable and the marking criteria are set out in full under The ten projects.</p>
-        <h3>Week 11</h3>
-        <h4>Module 14: Introduction to AI in digital marketing</h4>
+            <li>what affiliate marketing is</li>
+            <li>how it works</li>
+            <li>advertisers</li>
+            <li>publishers</li>
+            <li>affiliate networks</li>
+            <li>affiliate links</li>
+            <li>commission structures</li>
+            <li>affiliate marketing models</li>
+            <li>pay per click</li>
+            <li>pay per lead</li>
+            <li>pay per sale</li>
+            <li>selecting a niche</li>
+            <li>product research</li>
+            <li>affiliate content creation</li>
+            <li>blog-based affiliate marketing</li>
+            <li>social media affiliate marketing</li>
+            <li>YouTube affiliate marketing</li>
+            <li>tracking affiliate performance</li>
+            <li>affiliate disclosure</li>
+            <li>ethical affiliate marketing</li>
+          </ul>
+            <h5>Practice in the tool:</h5>
+          <p>create an affiliate marketing plan for one product category</p>
+            <h5>This week’s assessed work: Practicals, modules 10 to 12.</h5>
+          <p>Analyse a sample analytics</p>
+          <p>report, build a mock advertising campaign without spending money, and create an affiliate marketing plan. Deliverable: The completed work and the note. Marked on: It is complete; it works with a screen reader; the note is honest.</p>
+            <h4>Week 10</h4>
+            <h5>Module 13: Mobile marketing and WhatsApp Business</h5>
 <ul class="syllabus-list">
-          <li>what Artificial Intelligence is</li>
-          <li>what Generative AI is</li>
-          <li>ChatGPT</li>
-          <li>Google Gemini</li>
-          <li>Microsoft Copilot</li>
-          <li>AI content generation</li>
-          <li>AI for blog writing</li>
-          <li>AI for social media captions</li>
-          <li>AI for keyword brainstorming</li>
-          <li>AI for email writing</li>
-          <li>AI for marketing research</li>
-          <li>AI for image generation</li>
-          <li>AI for video scripts</li>
-          <li>prompt engineering</li>
-          <li>fact-checking AI-generated content</li>
-          <li>responsible AI use in marketing</li>
-        </ul>
-        <h4>Practice in the tool:</h4>
-        <p>create a complete week’s marketing content using AI assistance</p>
-        <h4>Module 15: Digital marketing career development</h4>
+            <li>what mobile marketing is</li>
+            <li>its importance</li>
+            <li>SMS marketing</li>
+            <li>mobile applications</li>
+            <li>push notifications</li>
+            <li>WhatsApp Business</li>
+            <li>creating a business profile</li>
+            <li>product catalogues</li>
+            <li>greeting messages</li>
+            <li>quick replies</li>
+            <li>business labels</li>
+            <li>customer communication</li>
+            <li>WhatsApp Business policies</li>
+            <li>mobile-friendly marketing</li>
+            <li>customer privacy</li>
+          </ul>
+            <h5>Practice in the tool:</h5>
+          <p>set up a sample WhatsApp Business profile</p>
+            <h5>This week’s assessed work: P9, the Google Ads campaign structure.</h5>
+          <p>The brief, the</p>
+          <p>deliverable and the marking criteria are set out in full under The ten projects.</p>
+            <h4>Week 11</h4>
+            <h5>Module 14: Introduction to AI in digital marketing</h5>
 <ul class="syllabus-list">
-          <li>understanding digital marketing job roles: SEO executive</li>
-          <li>social media executive</li>
-          <li>content writer</li>
-          <li>digital marketing executive</li>
-          <li>email marketing specialist</li>
-          <li>performance marketing executive</li>
-          <li>affiliate marketing specialist</li>
-          <li>digital marketing analyst</li>
-          <li>building a resume</li>
-          <li>creating a LinkedIn profile</li>
-          <li>preparing for interviews</li>
-          <li>building a portfolio</li>
-          <li>freelancing fundamentals</li>
-          <li>starting a digital marketing service</li>
-        </ul>
-        <h4>Practice in the tool:</h4>
-        <p>prepare a digital marketing portfolio containing three sample projects</p>
-        <h4>This week’s assessed work: Practicals, modules 13 to 15.</h4>
-        <p>Set up a sample WhatsApp</p>
-        <p>Business profile, create a week of marketing content with AI assistance, and prepare a three-project portfolio. Deliverable: The completed work and the note. Marked on: It is complete; it works with a screen reader; the note is honest.</p>
-        <h3>Week 12</h3>
-        <h4>Module 16: Integration: the projects defended</h4>
+            <li>what Artificial Intelligence is</li>
+            <li>what Generative AI is</li>
+            <li>ChatGPT</li>
+            <li>Google Gemini</li>
+            <li>Microsoft Copilot</li>
+            <li>AI content generation</li>
+            <li>AI for blog writing</li>
+            <li>AI for social media captions</li>
+            <li>AI for keyword brainstorming</li>
+            <li>AI for email writing</li>
+            <li>AI for marketing research</li>
+            <li>AI for image generation</li>
+            <li>AI for video scripts</li>
+            <li>prompt engineering</li>
+            <li>fact-checking AI-generated content</li>
+            <li>responsible AI use in marketing</li>
+          </ul>
+            <h5>Practice in the tool:</h5>
+          <p>create a complete week’s marketing content using AI assistance</p>
+            <h5>Module 15: Digital marketing career development</h5>
 <ul class="syllabus-list">
-          <li>no new technique</li>
-          <li>two of the ten projects are presented and defended</li>
-          <li>the plan, the content and the measurement are explained</li>
-          <li>the work is shown with a screen reader running</li>
-          <li>what the tools could not do is stated</li>
-        </ul>
-        <h4>Practice in the tool:</h4>
-        <p>present two projects, defend three decisions, and show the work working</p>
-        <p>with a screen reader</p>
-        <h4>This week’s assessed work: P10, the digital marketing portfolio, presented and defended.</h4>
-        <p>The brief, the deliverable and the marking criteria are set out in full under The ten projects.</p>
-        <h2>The ten projects</h2>
-        <p>The ten projects are listed below, and a student completes any two of them. The two chosen are presented and defended at the end, and together they are the portfolio an employer or a client is shown.</p>
-        <h3>P1: A social media marketing plan</h3>
-        <p>Set in week 2. Due by the end of the course. A social media plan for a sample business: the audience, the platforms, the posting rhythm, the content calendar and how the result would be measured. Name the audience, the platforms and the posting rhythm, and say what the first month would look like week by week.</p>
+            <li>understanding digital marketing job roles: SEO executive</li>
+            <li>social media executive</li>
+            <li>content writer</li>
+            <li>digital marketing executive</li>
+            <li>email marketing specialist</li>
+            <li>performance marketing executive</li>
+            <li>affiliate marketing specialist</li>
+            <li>digital marketing analyst</li>
+            <li>building a resume</li>
+            <li>creating a LinkedIn profile</li>
+            <li>preparing for interviews</li>
+            <li>building a portfolio</li>
+            <li>freelancing fundamentals</li>
+            <li>starting a digital marketing service</li>
+          </ul>
+            <h5>Practice in the tool:</h5>
+          <p>prepare a digital marketing portfolio containing three sample projects</p>
+            <h5>This week’s assessed work: Practicals, modules 13 to 15.</h5>
+          <p>Set up a sample WhatsApp</p>
+          <p>Business profile, create a week of marketing content with AI assistance, and prepare a three-project portfolio. Deliverable: The completed work and the note. Marked on: It is complete; it works with a screen reader; the note is honest.</p>
+            <h4>Week 12</h4>
+            <h5>Module 16: Integration: the projects defended</h5>
 <ul class="syllabus-list">
-          <li>Deliverable: The plan and the calendar.</li>
-          <li>Marked on: The plan is specific to the business; the calendar is complete; the measurement is defined.</li>
-          <li>Time: 10 hours.</li>
-        </ul>
-        <h3>P2: An SEO strategy for a sample website</h3>
-        <p>Set in week 2. Due by the end of the course. An SEO strategy: twenty keywords with their intent, the page structure, the titles and meta descriptions, the internal links and the local SEO basics. For each keyword, say what the searcher wants and which page answers it, and list the pages that must exist before the strategy can work.</p>
+            <li>no new technique</li>
+            <li>two of the ten projects are presented and defended</li>
+            <li>the plan, the content and the measurement are explained</li>
+            <li>the work is shown with a screen reader running</li>
+            <li>what the tools could not do is stated</li>
+          </ul>
+            <h5>Practice in the tool:</h5>
+          <p>present two projects, defend three decisions, and show the work working</p>
+          <p>with a screen reader</p>
+            <h5>This week’s assessed work: P10, the digital marketing portfolio, presented and defended.</h5>
+          <p>The brief, the deliverable and the marking criteria are set out in full under The ten projects.</p>
+        </div>
+        <div class="tabpanel" role="tabpanel" id="panel-projects" aria-labelledby="tab-projects" tabindex="0">
+          <h2>Projects</h2>
+          <h3>The ten projects</h3>
+          <p>The ten projects are listed below, and a student completes any two of them. The two chosen are presented and defended at the end, and together they are the portfolio an employer or a client is shown.</p>
+            <h4>P1: A social media marketing plan</h4>
+          <p>Set in week 2. Due by the end of the course. A social media plan for a sample business: the audience, the platforms, the posting rhythm, the content calendar and how the result would be measured. Name the audience, the platforms and the posting rhythm, and say what the first month would look like week by week.</p>
 <ul class="syllabus-list">
-          <li>Deliverable: The strategy document and the keyword sheet.</li>
-          <li>Marked on: The keywords are researched, not guessed; every page has a purpose; the plan is one a beginner could follow.</li>
-          <li>Time: 10 hours.</li>
-        </ul>
-        <h3>P3: A digital marketing campaign</h3>
-        <p>Set in week 4. Due by the end of the course. A campaign for a sample business: the objective, the audience, the channels, the content, the budget and the way success would be measured. Include the content for each channel, the timing, the budget in rupees, and the one number that would tell you whether it worked.</p>
+            <li>Deliverable: The plan and the calendar.</li>
+            <li>Marked on: The plan is specific to the business; the calendar is complete; the measurement is defined.</li>
+            <li>Time: 10 hours.</li>
+          </ul>
+            <h4>P2: An SEO strategy for a sample website</h4>
+          <p>Set in week 2. Due by the end of the course. An SEO strategy: twenty keywords with their intent, the page structure, the titles and meta descriptions, the internal links and the local SEO basics. For each keyword, say what the searcher wants and which page answers it, and list the pages that must exist before the strategy can work.</p>
 <ul class="syllabus-list">
-          <li>Deliverable: The campaign plan and its assets.</li>
-          <li>Marked on: The channels fit the audience; the budget is realistic; success is measurable.</li>
-          <li>Time: 10 hours.</li>
-        </ul>
-        <h3>P4: A blog and content strategy</h3>
-        <p>Set in week 4. Due by the end of the course. A content strategy: the audience, the topics, the formats, the calendar, the repurposing plan and how performance would be measured. List ten topics with the question each one answers, the format for each, and where each piece will be published and repurposed.</p>
+            <li>Deliverable: The strategy document and the keyword sheet.</li>
+            <li>Marked on: The keywords are researched, not guessed; every page has a purpose; the plan is one a beginner could follow.</li>
+            <li>Time: 10 hours.</li>
+          </ul>
+            <h4>P3: A digital marketing campaign</h4>
+          <p>Set in week 4. Due by the end of the course. A campaign for a sample business: the objective, the audience, the channels, the content, the budget and the way success would be measured. Include the content for each channel, the timing, the budget in rupees, and the one number that would tell you whether it worked.</p>
 <ul class="syllabus-list">
-          <li>Deliverable: The strategy and three sample outlines.</li>
-          <li>Marked on: The topics answer real questions; the calendar is realistic; the measurement is defined.</li>
-          <li>Time: 10 hours.</li>
-        </ul>
-        <h3>P5: An email marketing campaign</h3>
-        <p>Set in week 6. Due by the end of the course. A three-email welcome campaign: the sign-up promise, the subject lines, the bodies, the scheduling and the unsubscribe and consent handling. Write the subject lines, the body of each email, the send schedule and the line that tells the reader how to leave the list.</p>
+            <li>Deliverable: The campaign plan and its assets.</li>
+            <li>Marked on: The channels fit the audience; the budget is realistic; success is measurable.</li>
+            <li>Time: 10 hours.</li>
+          </ul>
+            <h4>P4: A blog and content strategy</h4>
+          <p>Set in week 4. Due by the end of the course. A content strategy: the audience, the topics, the formats, the calendar, the repurposing plan and how performance would be measured. List ten topics with the question each one answers, the format for each, and where each piece will be published and repurposed.</p>
 <ul class="syllabus-list">
-          <li>Deliverable: The three emails and the schedule.</li>
-          <li>Marked on: Consent is respected; the emails read well; the calls to action are clear.</li>
-          <li>Time: 8 hours.</li>
-        </ul>
-        <h3>P6: A Canva promotional design</h3>
-        <p>Set in week 6. Due by the end of the course. A promotional design for a product or service: the poster or social graphic, its alt text, its reading order and a note on why the design works. Export the design, write the alt text for every meaningful element, and note the reading order a screen reader should follow.</p>
+            <li>Deliverable: The strategy and three sample outlines.</li>
+            <li>Marked on: The topics answer real questions; the calendar is realistic; the measurement is defined.</li>
+            <li>Time: 10 hours.</li>
+          </ul>
+            <h4>P5: An email marketing campaign</h4>
+          <p>Set in week 6. Due by the end of the course. A three-email welcome campaign: the sign-up promise, the subject lines, the bodies, the scheduling and the unsubscribe and consent handling. Write the subject lines, the body of each email, the send schedule and the line that tells the reader how to leave the list.</p>
 <ul class="syllabus-list">
-          <li>Deliverable: The design file and its alt text.</li>
-          <li>Marked on: The design is readable; alt text is written; the reading order makes sense.</li>
-          <li>Time: 8 hours.</li>
-        </ul>
-        <h3>P7: An affiliate marketing plan</h3>
-        <p>Set in week 8. Due by the end of the course. An affiliate plan for one product category: the niche, the programme, the content plan, the disclosure and how performance would be tracked. Name the programme, the commission structure, the content you would publish, and the disclosure you would put on every page.</p>
+            <li>Deliverable: The three emails and the schedule.</li>
+            <li>Marked on: Consent is respected; the emails read well; the calls to action are clear.</li>
+            <li>Time: 8 hours.</li>
+          </ul>
+            <h4>P6: A Canva promotional design</h4>
+          <p>Set in week 6. Due by the end of the course. A promotional design for a product or service: the poster or social graphic, its alt text, its reading order and a note on why the design works. Export the design, write the alt text for every meaningful element, and note the reading order a screen reader should follow.</p>
 <ul class="syllabus-list">
-          <li>Deliverable: The plan and the disclosure line.</li>
-          <li>Marked on: The disclosure is present; the niche is researched; tracking is explained.</li>
-          <li>Time: 10 hours.</li>
-        </ul>
-        <h3>P8: A WhatsApp Business marketing plan</h3>
-        <p>Set in week 8. Due by the end of the course. A WhatsApp Business plan: the profile, the catalogue, the greeting, the quick replies, the labels and the customer communication routine. Write the greeting, the quick replies, the catalogue entries and the labels you would use to sort customers, with the privacy setting for each.</p>
+            <li>Deliverable: The design file and its alt text.</li>
+            <li>Marked on: The design is readable; alt text is written; the reading order makes sense.</li>
+            <li>Time: 8 hours.</li>
+          </ul>
+            <h4>P7: An affiliate marketing plan</h4>
+          <p>Set in week 8. Due by the end of the course. An affiliate plan for one product category: the niche, the programme, the content plan, the disclosure and how performance would be tracked. Name the programme, the commission structure, the content you would publish, and the disclosure you would put on every page.</p>
 <ul class="syllabus-list">
-          <li>Deliverable: The plan and the message templates.</li>
-          <li>Marked on: The profile is complete; the templates are usable; privacy is respected.</li>
-          <li>Time: 8 hours.</li>
-        </ul>
-        <h3>P9: A basic Google Ads campaign structure</h3>
-        <p>Set in week 10. Due by the end of the course. A Google Ads campaign structure without spending money: the objective, the campaign type, the ad groups, the keywords, the ads, the budget and the landing page.</p>
+            <li>Deliverable: The plan and the disclosure line.</li>
+            <li>Marked on: The disclosure is present; the niche is researched; tracking is explained.</li>
+            <li>Time: 10 hours.</li>
+          </ul>
+            <h4>P8: A WhatsApp Business marketing plan</h4>
+          <p>Set in week 8. Due by the end of the course. A WhatsApp Business plan: the profile, the catalogue, the greeting, the quick replies, the labels and the customer communication routine. Write the greeting, the quick replies, the catalogue entries and the labels you would use to sort customers, with the privacy setting for each.</p>
 <ul class="syllabus-list">
-          <li>Deliverable: The campaign structure and the mock ads.</li>
-          <li>Marked on: The structure is coherent; the keywords match the ads; the budget is realistic.</li>
-          <li>Time: 10 hours.</li>
-        </ul>
-        <h3>P10: A digital marketing portfolio</h3>
-        <p>Set in week 11. Due by the end of the course. A portfolio of three sample projects from this course, presented so an employer can see what you can do. Choose the three projects that show different skills, and write two lines for each on what you did and what the result was.</p>
+            <li>Deliverable: The plan and the message templates.</li>
+            <li>Marked on: The profile is complete; the templates are usable; privacy is respected.</li>
+            <li>Time: 8 hours.</li>
+          </ul>
+            <h4>P9: A basic Google Ads campaign structure</h4>
+          <p>Set in week 10. Due by the end of the course. A Google Ads campaign structure without spending money: the objective, the campaign type, the ad groups, the keywords, the ads, the budget and the landing page.</p>
 <ul class="syllabus-list">
-          <li>Deliverable: The portfolio document.</li>
-          <li>Marked on: Three projects are complete; each shows the work and the result; it is readable with a screen reader.</li>
-          <li>Time: 12 hours.</li>
-        </ul>
-        <h2>Assessment and certificate</h2>
-        <p>Weights:</p>
+            <li>Deliverable: The campaign structure and the mock ads.</li>
+            <li>Marked on: The structure is coherent; the keywords match the ads; the budget is realistic.</li>
+            <li>Time: 10 hours.</li>
+          </ul>
+            <h4>P10: A digital marketing portfolio</h4>
+          <p>Set in week 11. Due by the end of the course. A portfolio of three sample projects from this course, presented so an employer can see what you can do. Choose the three projects that show different skills, and write two lines for each on what you did and what the result was.</p>
 <ul class="syllabus-list">
-          <li>Module tests: 20 percent.</li>
-          <li>SEO practical: 15 percent.</li>
-          <li>Social media project: 15 percent.</li>
-          <li>Content and email marketing: 15 percent.</li>
-          <li>Advertising assignment: 15 percent.</li>
-          <li>Final project: 20 percent.</li>
-          <li>Total: 100 percent.</li>
-        </ul>
-        <p>The pass rule:</p>
+            <li>Deliverable: The portfolio document.</li>
+            <li>Marked on: Three projects are complete; each shows the work and the result; it is readable with a screen reader.</li>
+            <li>Time: 12 hours.</li>
+          </ul>
+        </div>
+        <div class="tabpanel" role="tabpanel" id="panel-assignments" aria-labelledby="tab-assignments" tabindex="0">
+          <h2>Assignments</h2>
+          <h3>Assessment and certificate</h3>
+          <p>Weights:</p>
 <ul class="syllabus-list">
-          <li>40 percent or more overall, and</li>
-          <li>at least 40 percent on the module tests and the practicals together, and</li>
-          <li>two of the ten projects submitted and presented.</li>
-        </ul>
-        <p>Grades: Pass 40 to 54. Merit 55 to 69. Distinction 70 and above. The score is printed on the certificate, not only the grade. Feedback is spoken and comes within three days of each piece of work. The final practical is two of the ten projects, presented and defended with the examiner hearing the screen reader output. The certificate states the course name and level, the length and total hours, the date of completion, the overall score and grade, the assessment method in one line, the two projects completed and the six assessment parts, a certificate ID, and the address accessibleknowledgehub@gmail.com for an employer to verify it.</p>
-        <h2>Accessibility</h2>
+            <li>Module tests: 20 percent.</li>
+            <li>SEO practical: 15 percent.</li>
+            <li>Social media project: 15 percent.</li>
+            <li>Content and email marketing: 15 percent.</li>
+            <li>Advertising assignment: 15 percent.</li>
+            <li>Final project: 20 percent.</li>
+            <li>Total: 100 percent.</li>
+          </ul>
+          <p>The pass rule:</p>
 <ul class="syllabus-list">
-          <li>The screen reader is on from the first minute of the first class. No lesson begins with “look at the screen”.</li>
-          <li>NVDA is the default; the JAWS route is given wherever the keys or the announcements differ.</li>
-          <li>Every task is keyboard only, taught as keys named aloud in order.</li>
-          <li>The student is taught to hear the context: the page or dashboard you are in, the field you are typing in, and the result the screen reader announces</li>
-          <li>Every handout is a tagged PDF or a Word file with real headings. Every chart, image or diagram that carries meaning has alt text, and the course teaches the student to write it.</li>
-          <li>Versions are pinned: Windows 11, a browser, a free Canva account, a free Google account, and free accounts on the AI tools named in the course.</li>
-          <li>Extra time of 25 percent is given in every assessment by default, and more on request.</li>
-          <li>The final practical is done in the tool itself, with the examiner hearing the screen reader output. No task needs a mouse, colour, drag and drop, or an image-only question.</li>
-          <li>Class recordings and a written summary of each class are provided.</li>
-        </ul>
-        <p>Accessible Study Hub exists to teach this subject to visually impaired people, low vision people and people with disabilities. Every class in this course is built so that a visually impaired or low vision student can follow it from the first minute without asking for an exception: the screen reader is on, the keyboard does the work, and the material is written to be heard.</p>
-        <h2>What comes next</h2>
-        <p>Digital Marketing Advanced takes the same channels further, and Affiliate Marketing Complete is the course for earning through affiliate programmes. Excel for Finance covers the numbers side.</p>
-        <h2>Disclaimer</h2>
-        <p>This course is for education. It is not advice, and nothing in it is a recommendation to act in any particular way. Every decision a student takes with what they learn here is their own. No claim in a marketing plan, an advertisement or a post is to be published unless it can be supported. Testimonials, prices, offers and results must be true, and affiliate or sponsored content must be disclosed. No personal data is collected or used without consent, and every email list, catalogue and customer record must follow the platform policy and the law that applies where the business trades.</p>
-        <h2>Course completion requirements</h2>
+            <li>40 percent or more overall, and</li>
+            <li>at least 40 percent on the module tests and the practicals together, and</li>
+            <li>two of the ten projects submitted and presented.</li>
+          </ul>
+          <p>Grades: Pass 40 to 54. Merit 55 to 69. Distinction 70 and above. The score is printed on the certificate, not only the grade. Feedback is spoken and comes within three days of each piece of work. The final practical is two of the ten projects, presented and defended with the examiner hearing the screen reader output. The certificate states the course name and level, the length and total hours, the date of completion, the overall score and grade, the assessment method in one line, the two projects completed and the six assessment parts, a certificate ID, and the address accessibleknowledgehub@gmail.com for an employer to verify it.</p>
+          <h3>Course completion requirements</h3>
 <ul class="syllabus-list">
-          <li>Complete all fifteen modules.</li>
-          <li>Complete the practical on every module.</li>
-          <li>Complete at least two of the ten projects.</li>
-          <li>Submit the final project.</li>
-          <li>Pass the module tests.</li>
-        </ul>
-        <h2>A final message for every learner</h2>
-        <p>A small business does not need a large budget to be found online. It needs a clear website, honest content, a search result that answers a real question, and the patience to measure what works. Everything in this course can be done from a keyboard, with a screen reader, on free accounts. The portfolio at the end is the proof of the work, and it is what an employer or a client will look at.</p>
-        <h2>Contact and credits</h2>
-        <p>Accessible Study Hub, Hyderabad, India Email: accessibleknowledgehub@gmail.com Prepared by Vishal Jain.</p>
+            <li>Complete all fifteen modules.</li>
+            <li>Complete the practical on every module.</li>
+            <li>Complete at least two of the ten projects.</li>
+            <li>Submit the final project.</li>
+            <li>Pass the module tests.</li>
+          </ul>
+        </div>
+      </div>
+      <h2>Disclaimer</h2>
+          <p>This course is for education. It is not advice, and nothing in it is a recommendation to act in any particular way. Every decision a student takes with what they learn here is their own. No claim in a marketing plan, an advertisement or a post is to be published unless it can be supported. Testimonials, prices, offers and results must be true, and affiliate or sponsored content must be disclosed. No personal data is collected or used without consent, and every email list, catalogue and customer record must follow the platform policy and the law that applies where the business trades.</p>
+      <h2>Contact and credits</h2>
+          <p>Accessible Study Hub, Hyderabad, India Email: accessibleknowledgehub@gmail.com Prepared by Vishal Jain.</p>
       </div>
       <p><a href="courses.html">Back to all courses</a></p>  </div>
 </main>

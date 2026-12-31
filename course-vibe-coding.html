@@ -11,6 +11,7 @@
 /* Applied before the page paints, so a saved choice never flashes the wrong
    colours first. The controls themselves live in site.js. */
 (function () {
+  document.documentElement.className += ' js-tabs';
   try {
     var t = window.localStorage.getItem('ash-theme');
     var s = window.localStorage.getItem('ash-text');
@@ -231,653 +232,678 @@
         <p class="lead">Building a small working tool by describing it to an AI, then testing, fixing and publishing it.</p>
       </div>
       <div class="syllabus">
-        <h2>About this course</h2>
-        <p>This course teaches application development through AI: the student describes what they want in plain language, the tool writes the code, and the student learns to read it, test it, secure it, make it accessible and put it on the internet. It runs from what Vibe Coding is, through the tools and an accessible coding environment, the basics of HTML, CSS, JavaScript, databases and APIs, prompt engineering for code, debugging with AI, deployment, AI-powered features, real projects and the career routes. No programming experience is needed and nothing depends on a mouse. The course is practical throughout: every module is done in a tool, and the six projects build one working application from a first page to a deployed product.</p>
-        <h2>Course at a glance</h2>
+      <div class="course-buy">
+        <p class="course-price"><span class="visually-hidden">Rupees </span><span aria-hidden="true">Rs </span>5,500 <span class="price-mode">live with a group</span></p>
+        <p class="course-price"><span class="visually-hidden">Rupees </span><span aria-hidden="true">Rs </span>5,000 <span class="price-mode">recorded</span></p>
+        <!-- [BUY NOW BUTTON] Stage 3: a link to the enrolment form with this course and mode already filled in, plus "Or enrol by email" beside it. -->
+      </div>
+      <div class="course-tabs" data-course-tabs>
+        <div class="tablist" role="tablist" aria-label="Course sections">
+          <button type="button" role="tab" id="tab-overview" aria-controls="panel-overview" aria-selected="true" tabindex="0">Overview</button>
+          <button type="button" role="tab" id="tab-content" aria-controls="panel-content" aria-selected="false" tabindex="-1">Content</button>
+          <button type="button" role="tab" id="tab-projects" aria-controls="panel-projects" aria-selected="false" tabindex="-1">Projects</button>
+          <button type="button" role="tab" id="tab-assignments" aria-controls="panel-assignments" aria-selected="false" tabindex="-1">Assignments</button>
+        </div>
+        <div class="tabpanel" role="tabpanel" id="panel-overview" aria-labelledby="tab-overview" tabindex="0">
+          <h2>Overview</h2>
+          <h3>About this course</h3>
+          <p>This course teaches application development through AI: the student describes what they want in plain language, the tool writes the code, and the student learns to read it, test it, secure it, make it accessible and put it on the internet. It runs from what Vibe Coding is, through the tools and an accessible coding environment, the basics of HTML, CSS, JavaScript, databases and APIs, prompt engineering for code, debugging with AI, deployment, AI-powered features, real projects and the career routes. No programming experience is needed and nothing depends on a mouse. The course is practical throughout: every module is done in a tool, and the six projects build one working application from a first page to a deployed product.</p>
+          <h3>Course at a glance</h3>
 <ul class="syllabus-list">
-          <li>Course: Vibe Coding</li>
-          <li>Group: AI</li>
-          <li>Level: Foundation</li>
-          <li>Length: 4 months, 16 weeks</li>
-          <li>Total hours: about 255 hours of student work, of which 80 are live class hours</li>
-          <li>Classes: five one-hour classes a week, Monday to Friday, so 5 live hours a week</li>
-          <li>Weekend: Saturday and Sunday are for the week’s assignment. There are no classes at the weekend.</li>
-          <li>Class length: one hour</li>
-          <li>Modules: 32, two modules a week</li>
-          <li>Format: taught screen-reader first and keyboard only, and taken live, recorded, or one to one</li>
-          <li>Screen readers: NVDA 2024 or later on Windows 11, with the JAWS 2024 route given wherever the keys differ</li>
-          <li>Class size: 12 to 15 students</li>
-          <li>Teacher ratio: one teacher to 12 students, plus a teaching assistant above 12</li>
-          <li>Coursework: one piece of assessed work every week and six projects</li>
-          <li>Fee: Rs 5,500 live</li>
-          <li>Recorded: Rs 5,000</li>
-          <li>Self coaching, one to one: Rs 6,000</li>
-          <li>Status: Coming Soon</li>
-        </ul>
-        <h2>Three ways to take this course</h2>
+            <li>Course: Vibe Coding</li>
+            <li>Group: AI</li>
+            <li>Level: Foundation</li>
+            <li>Length: 4 months, 16 weeks</li>
+            <li>Total hours: about 255 hours of student work, of which 80 are live class hours</li>
+            <li>Classes: five one-hour classes a week, Monday to Friday, so 5 live hours a week</li>
+            <li>Weekend: Saturday and Sunday are for the week’s assignment. There are no classes at the weekend.</li>
+            <li>Class length: one hour</li>
+            <li>Modules: 32, two modules a week</li>
+            <li>Format: taught screen-reader first and keyboard only, and taken live, recorded, or one to one</li>
+            <li>Screen readers: NVDA 2024 or later on Windows 11, with the JAWS 2024 route given wherever the keys differ</li>
+            <li>Class size: 12 to 15 students</li>
+            <li>Teacher ratio: one teacher to 12 students, plus a teaching assistant above 12</li>
+            <li>Coursework: one piece of assessed work every week and six projects</li>
+            <li>Fee: Rs 5,500 live</li>
+            <li>Recorded: Rs 5,000</li>
+            <li>Self coaching, one to one: Rs 6,000</li>
+            <li>Status: Coming Soon</li>
+          </ul>
+          <h3>Three ways to take this course</h3>
 <ul class="syllabus-list">
-          <li>Recorded. The classes are watched at any time, to suit the student’s own schedule.</li>
-          <li>Live stream with other members. The class runs live with a group, and the timing is decided by what suits the majority of that group.</li>
-          <li>Self coaching, one to one. The student works at a time they choose, to their own schedule, with the teacher to themselves.</li>
-        </ul>
-        <p>The three fees are in Course at a glance.</p>
-        <h2>Course objectives</h2>
-        <p>The course is built so that a student can:</p>
+            <li>Recorded. The classes are watched at any time, to suit the student’s own schedule.</li>
+            <li>Live stream with other members. The class runs live with a group, and the timing is decided by what suits the majority of that group.</li>
+            <li>Self coaching, one to one. The student works at a time they choose, to their own schedule, with the teacher to themselves.</li>
+          </ul>
+          <p>The three fees are in Course at a glance.</p>
+          <h3>Course objectives</h3>
+          <p>The course is built so that a student can:</p>
 <ul class="syllabus-list">
-          <li>understand what Vibe Coding is;</li>
-          <li>build applications using AI tools;</li>
-          <li>create websites and web applications without extensive programming knowledge;</li>
-          <li>use screen readers and keyboard shortcuts while coding;</li>
-          <li>communicate coding requirements to AI;</li>
-          <li>build accessible and responsive applications;</li>
-          <li>identify and fix errors with AI assistance;</li>
-          <li>publish applications on the internet;</li>
-          <li>develop independent digital products and projects;</li>
-          <li>explore entrepreneurship and career opportunities through AI-assisted development.</li>
-        </ul>
-        <h2>What you will be able to do</h2>
+            <li>understand what Vibe Coding is;</li>
+            <li>build applications using AI tools;</li>
+            <li>create websites and web applications without extensive programming knowledge;</li>
+            <li>use screen readers and keyboard shortcuts while coding;</li>
+            <li>communicate coding requirements to AI;</li>
+            <li>build accessible and responsive applications;</li>
+            <li>identify and fix errors with AI assistance;</li>
+            <li>publish applications on the internet;</li>
+            <li>develop independent digital products and projects;</li>
+            <li>explore entrepreneurship and career opportunities through AI-assisted development.</li>
+          </ul>
+          <h3>What you will be able to do</h3>
 <ul class="syllabus-list">
-          <li>Understand and use AI coding assistants.</li>
-          <li>Build websites and applications using natural-language prompts.</li>
-          <li>Understand the fundamentals of HTML, CSS and JavaScript.</li>
-          <li>Work with databases and APIs.</li>
-          <li>Develop screen-reader-friendly applications.</li>
-          <li>Debug and troubleshoot applications using AI.</li>
-          <li>Deploy projects on the internet.</li>
-          <li>Build practical AI-powered products.</li>
-          <li>Develop independent projects and portfolios.</li>
-          <li>Explore freelancing, employment and entrepreneurship opportunities.</li>
-        </ul>
-        <h2>Prerequisites</h2>
+            <li>Understand and use AI coding assistants.</li>
+            <li>Build websites and applications using natural-language prompts.</li>
+            <li>Understand the fundamentals of HTML, CSS and JavaScript.</li>
+            <li>Work with databases and APIs.</li>
+            <li>Develop screen-reader-friendly applications.</li>
+            <li>Debug and troubleshoot applications using AI.</li>
+            <li>Deploy projects on the internet.</li>
+            <li>Build practical AI-powered products.</li>
+            <li>Develop independent projects and portfolios.</li>
+            <li>Explore freelancing, employment and entrepreneurship opportunities.</li>
+          </ul>
+          <h3>Prerequisites</h3>
 <ul class="syllabus-list">
-          <li>You can use a computer with a screen reader and a browser by keyboard.</li>
-          <li>You have an internet connection and can create accounts on free services.</li>
-          <li>You can copy, paste and edit text and manage files and folders.</li>
-          <li>You have a free account on at least one AI coding tool, or you create one in the first class.</li>
-          <li>No programming experience is needed.</li>
-        </ul>
-        <h2>How the course is taught</h2>
+            <li>You can use a computer with a screen reader and a browser by keyboard.</li>
+            <li>You have an internet connection and can create accounts on free services.</li>
+            <li>You can copy, paste and edit text and manage files and folders.</li>
+            <li>You have a free account on at least one AI coding tool, or you create one in the first class.</li>
+            <li>No programming experience is needed.</li>
+          </ul>
+          <h3>How the course is taught</h3>
 <ul class="syllabus-list">
-          <li>Every class is demonstrated live with the screen reader speaking, and the student follows along on their own machine.</li>
-          <li>Every task is taught from the keyboard, with the keys named aloud in order. Nothing depends on a mouse, on colour, or on seeing the screen.</li>
-          <li>NVDA is the default screen reader. Where JAWS needs a different key or a different setting, both routes are given.</li>
-          <li>Every module carries a practice task in the tool. The modules in a week give that week’s practice, and the week’s single piece of assessed work is set out separately below them.</li>
-          <li>Every week carries one piece of assessed work. It is marked within three days with spoken feedback that names one thing to keep and one thing to change.</li>
-          <li>A failed project may be resubmitted once, within a week, and the resubmission is marked rather than the first attempt.</li>
-          <li>The student receives every handout as a tagged PDF or a Word file with real headings, so it can be navigated by heading with a screen reader.</li>
-        </ul>
-        <h2>Course outline</h2>
-        <p>The course runs for 16 weeks, two modules a week, and 80 one-hour classes. Classes run Monday to Friday, and Saturday and Sunday are for the week’s assignment. Module 1 is the introduction and starts from zero; the last module is integration, where no new technique is taught and the hardest task is done end to end.</p>
-        <h3>Week 1</h3>
-        <h4>Module 1: Introduction to Vibe Coding (part 1)</h4>
+            <li>Every class is demonstrated live with the screen reader speaking, and the student follows along on their own machine.</li>
+            <li>Every task is taught from the keyboard, with the keys named aloud in order. Nothing depends on a mouse, on colour, or on seeing the screen.</li>
+            <li>NVDA is the default screen reader. Where JAWS needs a different key or a different setting, both routes are given.</li>
+            <li>Every module carries a practice task in the tool. The modules in a week give that week’s practice, and the week’s single piece of assessed work is set out separately below them.</li>
+            <li>Every week carries one piece of assessed work. It is marked within three days with spoken feedback that names one thing to keep and one thing to change.</li>
+            <li>A failed project may be resubmitted once, within a week, and the resubmission is marked rather than the first attempt.</li>
+            <li>The student receives every handout as a tagged PDF or a Word file with real headings, so it can be navigated by heading with a screen reader.</li>
+          </ul>
+          <h3>Accessibility</h3>
 <ul class="syllabus-list">
-          <li>what is Vibe Coding</li>
-          <li>history and evolution of AI-assisted coding</li>
-          <li>how Vibe Coding works</li>
-          <li>traditional coding versus AI-assisted coding</li>
-          <li>how AI understands natural-language instructions</li>
-          <li>introduction to Large Language Models</li>
-        </ul>
-        <h4>Practice in the tool:</h4>
-        <p>open one AI coding assistant and ask it to explain, in plain words, what it</p>
-        <p>can and cannot build, then write down the three things you want to build in this course</p>
-        <h4>Module 2: Introduction to Vibe Coding (part 2)</h4>
+            <li>The screen reader is on from the first minute of the first class. No lesson begins with “look at the screen”.</li>
+            <li>NVDA is the default; the JAWS route is given wherever the keys or the announcements differ.</li>
+            <li>Every task is keyboard only, taught as keys named aloud in order.</li>
+            <li>The student is taught to hear the context: the page title, the form field or button that has focus, and whether the code is in the editor or the preview.</li>
+            <li>Every handout is a tagged PDF or a Word file with real headings. Every chart, image or diagram that carries meaning has alt text, and the course teaches the student to write it.</li>
+            <li>Versions are pinned: Windows 11, NVDA 2024 or later, Chrome or Edge current version, an AI assistant account that can write code.</li>
+            <li>Extra time of 25 percent is given in every assessment by default, and more on request.</li>
+            <li>The final practical is done in the tool itself, with the examiner hearing the screen reader output. No task needs a mouse, colour, drag and drop, or an image-only question.</li>
+            <li>Class recordings and a written summary of each class are provided.</li>
+          </ul>
+          <p>Accessible Study Hub exists to teach this subject to visually impaired people, low vision people and people with disabilities. Every class in this course is built so that a visually impaired or low vision student can follow it from the first minute without asking for an exception: the screen reader is on, the keyboard does the work, and the material is written to be heard.</p>
+          <h3>What comes next</h3>
+          <p>Prompt Engineering goes deeper on the craft of instruction and is a natural companion. Python Complete is the route for anyone who wants to read and write the code rather than direct it. Freelancing Complete covers selling this work. This course does not repeat any of them.</p>
+          <h3>Special accessibility teaching approach</h3>
 <ul class="syllabus-list">
-          <li>introduction to AI coding assistants</li>
-          <li>role of prompts in application development</li>
-          <li>understanding frontend and backend development</li>
-          <li>understanding websites, applications and software</li>
-          <li>opportunities for people with disabilities in Vibe Coding</li>
-        </ul>
-        <h4>Practice in the tool:</h4>
-        <p>list the parts of a web application you can already name, frontend,</p>
-        <p>backend and data, and say which part you are most unsure about</p>
-        <h4>Module 3: Introduction to AI Tools for Coding (part 1)</h4>
+            <li>Keyboard-first instruction for every practical activity.</li>
+            <li>Screen-reader-friendly learning materials.</li>
+            <li>Step-by-step verbal explanations.</li>
+            <li>Accessible coding platforms wherever possible.</li>
+            <li>AI-generated code explained in simple language.</li>
+            <li>No activity that depends on a mouse.</li>
+            <li>Practical exercises with real-world examples.</li>
+            <li>Low-vision-friendly text, layouts and contrast.</li>
+            <li>Recorded explanations and accessible notes.</li>
+            <li>Flexible learning activities for learners with different disabilities.</li>
+          </ul>
+        </div>
+        <div class="tabpanel" role="tabpanel" id="panel-content" aria-labelledby="tab-content" tabindex="0">
+          <h2>Content</h2>
+          <h3>Course outline</h3>
+          <p>The course runs for 16 weeks, two modules a week, and 80 one-hour classes. Classes run Monday to Friday, and Saturday and Sunday are for the week’s assignment. Module 1 is the introduction and starts from zero; the last module is integration, where no new technique is taught and the hardest task is done end to end.</p>
+            <h4>Week 1</h4>
+            <h5>Module 1: Introduction to Vibe Coding (part 1)</h5>
 <ul class="syllabus-list">
-          <li>ChatGPT</li>
-          <li>Claude</li>
-          <li>Google Gemini</li>
-          <li>GitHub Copilot</li>
-          <li>Cursor</li>
-          <li>Replit</li>
-        </ul>
-        <h4>Practice in the tool:</h4>
-        <p>build the same one-line page in two of these tools and record which was</p>
-        <p>easier to drive with a screen reader</p>
-        <h4>This week’s assessed work: Exercise, the tool comparison.</h4>
-        <p>Build the same one-page site in</p>
-        <p>two different AI coding tools. Record which was easier to drive with a screen reader, which produced cleaner code, and which you would keep. Deliverable: Two versions of one page and a written comparison. Marked on: Both are built; the comparison is specific; the choice is argued.</p>
-        <h3>Week 2</h3>
-        <h4>Module 4: Introduction to AI Tools for Coding (part 2)</h4>
+            <li>what is Vibe Coding</li>
+            <li>history and evolution of AI-assisted coding</li>
+            <li>how Vibe Coding works</li>
+            <li>traditional coding versus AI-assisted coding</li>
+            <li>how AI understands natural-language instructions</li>
+            <li>introduction to Large Language Models</li>
+          </ul>
+            <h5>Practice in the tool:</h5>
+          <p>open one AI coding assistant and ask it to explain, in plain words, what it</p>
+          <p>can and cannot build, then write down the three things you want to build in this course</p>
+            <h5>Module 2: Introduction to Vibe Coding (part 2)</h5>
 <ul class="syllabus-list">
-          <li>Lovable</li>
-          <li>Bolt</li>
-          <li>comparing AI coding platforms</li>
-          <li>choosing the right tool for different projects</li>
-          <li>free and paid AI tools</li>
-          <li>privacy and security while using AI coding tools</li>
-        </ul>
-        <h4>Practice in the tool:</h4>
-        <p>write the one-page tool choice sheet you would keep: which tool for which</p>
-        <p>job, what each costs, and what never goes into a prompt</p>
-        <h4>Module 5: Accessible Computer and Coding Environment (part 1)</h4>
+            <li>introduction to AI coding assistants</li>
+            <li>role of prompts in application development</li>
+            <li>understanding frontend and backend development</li>
+            <li>understanding websites, applications and software</li>
+            <li>opportunities for people with disabilities in Vibe Coding</li>
+          </ul>
+            <h5>Practice in the tool:</h5>
+          <p>list the parts of a web application you can already name, frontend,</p>
+          <p>backend and data, and say which part you are most unsure about</p>
+            <h5>Module 3: Introduction to AI Tools for Coding (part 1)</h5>
 <ul class="syllabus-list">
-          <li>understanding accessible coding environments</li>
-          <li>introduction to screen readers</li>
-          <li>using JAWS for coding</li>
-          <li>using NVDA for coding</li>
-          <li>using TalkBack for coding</li>
-          <li>keyboard-only navigation</li>
-          <li>accessible menus and buttons</li>
-        </ul>
-        <h4>Practice in the tool:</h4>
-        <p>set up one code editor so NVDA announces indentation, line numbers and</p>
-        <p>punctuation, and prove it by reading a twenty-line file aloud</p>
-        <h4>Module 6: Accessible Computer and Coding Environment (part 2)</h4>
+            <li>ChatGPT</li>
+            <li>Claude</li>
+            <li>Google Gemini</li>
+            <li>GitHub Copilot</li>
+            <li>Cursor</li>
+            <li>Replit</li>
+          </ul>
+            <h5>Practice in the tool:</h5>
+          <p>build the same one-line page in two of these tools and record which was</p>
+          <p>easier to drive with a screen reader</p>
+            <h5>This week’s assessed work: Exercise, the tool comparison.</h5>
+          <p>Build the same one-page site in</p>
+          <p>two different AI coding tools. Record which was easier to drive with a screen reader, which produced cleaner code, and which you would keep. Deliverable: Two versions of one page and a written comparison. Marked on: Both are built; the comparison is specific; the choice is argued.</p>
+            <h4>Week 2</h4>
+            <h5>Module 4: Introduction to AI Tools for Coding (part 2)</h5>
 <ul class="syllabus-list">
-          <li>browser accessibility settings</li>
-          <li>working with code editors using a screen reader</li>
-          <li>code announcements and cursor navigation</li>
-          <li>managing files and folders</li>
-          <li>copying, pasting and editing code</li>
-          <li>troubleshooting inaccessible interfaces</li>
-          <li>using AI to describe visual interfaces</li>
-        </ul>
-        <h4>Practice in the tool:</h4>
-        <p>break your editor setup on purpose, then repair it and write down the five</p>
-        <p>settings that matter</p>
-        <h4>This week’s assessed work: P1, The first page.</h4>
-        <p>The brief, the deliverable and the marking</p>
-        <p>criteria are set out in full under The six projects.</p>
-        <h3>Week 3</h3>
-        <h4>Module 7: Understanding the Basics of Web Development (part 1)</h4>
+            <li>Lovable</li>
+            <li>Bolt</li>
+            <li>comparing AI coding platforms</li>
+            <li>choosing the right tool for different projects</li>
+            <li>free and paid AI tools</li>
+            <li>privacy and security while using AI coding tools</li>
+          </ul>
+            <h5>Practice in the tool:</h5>
+          <p>write the one-page tool choice sheet you would keep: which tool for which</p>
+          <p>job, what each costs, and what never goes into a prompt</p>
+            <h5>Module 5: Accessible Computer and Coding Environment (part 1)</h5>
 <ul class="syllabus-list">
-          <li>what is a website</li>
-          <li>how websites work</li>
-          <li>introduction to HTML</li>
-          <li>HTML document structure</li>
-          <li>headings, paragraphs and links</li>
-          <li>images and alternative text</li>
-          <li>forms and input fields</li>
-        </ul>
-        <h4>Practice in the tool:</h4>
-        <p>hand-write a page of HTML with a heading, a paragraph, a link, an image</p>
-        <p>with alt text and a form, without asking AI, then open it in the browser</p>
-        <h4>Module 8: Understanding the Basics of Web Development (part 2)</h4>
+            <li>understanding accessible coding environments</li>
+            <li>introduction to screen readers</li>
+            <li>using JAWS for coding</li>
+            <li>using NVDA for coding</li>
+            <li>using TalkBack for coding</li>
+            <li>keyboard-only navigation</li>
+            <li>accessible menus and buttons</li>
+          </ul>
+            <h5>Practice in the tool:</h5>
+          <p>set up one code editor so NVDA announces indentation, line numbers and</p>
+          <p>punctuation, and prove it by reading a twenty-line file aloud</p>
+            <h5>Module 6: Accessible Computer and Coding Environment (part 2)</h5>
 <ul class="syllabus-list">
-          <li>introduction to CSS</li>
-          <li>colours, fonts and layouts</li>
-          <li>introduction to JavaScript</li>
-          <li>variables and data types</li>
-          <li>functions and events</li>
-        </ul>
-        <h4>Practice in the tool:</h4>
-        <p>style the page you wrote, then add one JavaScript button that changes</p>
-        <p>something on it and explain what fired</p>
-        <h4>Module 9: Understanding the Basics of Web Development (part 3)</h4>
+            <li>browser accessibility settings</li>
+            <li>working with code editors using a screen reader</li>
+            <li>code announcements and cursor navigation</li>
+            <li>managing files and folders</li>
+            <li>copying, pasting and editing code</li>
+            <li>troubleshooting inaccessible interfaces</li>
+            <li>using AI to describe visual interfaces</li>
+          </ul>
+            <h5>Practice in the tool:</h5>
+          <p>break your editor setup on purpose, then repair it and write down the five</p>
+          <p>settings that matter</p>
+            <h5>This week’s assessed work: P1, The first page.</h5>
+          <p>The brief, the deliverable and the marking</p>
+          <p>criteria are set out in full under The six projects.</p>
+            <h4>Week 3</h4>
+            <h5>Module 7: Understanding the Basics of Web Development (part 1)</h5>
 <ul class="syllabus-list">
-          <li>understanding frontend development</li>
-          <li>understanding backend development</li>
-          <li>introduction to databases</li>
-        </ul>
-        <h4>Practice in the tool:</h4>
-        <p>draw the three layers of your own project on one page and say where</p>
-        <p>each piece of data lives</p>
-        <h4>This week’s assessed work: Exercise, the real-world project sprint.</h4>
-        <p>Choose one of the</p>
-        <p>twelve real-world projects and build a working first version in a week by reusing what you already have. Record what you reused and what you had to build. Deliverable: A working first version and a reuse note. Marked on: It runs; the reuse is real; the note is specific.</p>
-        <h3>Week 4</h3>
-        <h4>Module 10: Prompt Engineering for Vibe Coding (part 1)</h4>
+            <li>what is a website</li>
+            <li>how websites work</li>
+            <li>introduction to HTML</li>
+            <li>HTML document structure</li>
+            <li>headings, paragraphs and links</li>
+            <li>images and alternative text</li>
+            <li>forms and input fields</li>
+          </ul>
+            <h5>Practice in the tool:</h5>
+          <p>hand-write a page of HTML with a heading, a paragraph, a link, an image</p>
+          <p>with alt text and a form, without asking AI, then open it in the browser</p>
+            <h5>Module 8: Understanding the Basics of Web Development (part 2)</h5>
 <ul class="syllabus-list">
-          <li>what is prompt engineering</li>
-          <li>how to write effective coding prompts</li>
-          <li>understanding context and instructions</li>
-          <li>giving clear application requirements</li>
-          <li>breaking complex projects into smaller tasks</li>
-          <li>asking AI to generate website structures</li>
-          <li>asking AI to create frontend interfaces</li>
-        </ul>
-        <h4>Practice in the tool:</h4>
-        <p>take one vague prompt and rewrite it four times until the same tool</p>
-        <p>produces working code, keeping each version and what changed</p>
-        <h4>Module 11: Prompt Engineering for Vibe Coding (part 2)</h4>
+            <li>introduction to CSS</li>
+            <li>colours, fonts and layouts</li>
+            <li>introduction to JavaScript</li>
+            <li>variables and data types</li>
+            <li>functions and events</li>
+          </ul>
+            <h5>Practice in the tool:</h5>
+          <p>style the page you wrote, then add one JavaScript button that changes</p>
+          <p>something on it and explain what fired</p>
+            <h5>Module 9: Understanding the Basics of Web Development (part 3)</h5>
 <ul class="syllabus-list">
-          <li>asking AI to develop backend functionality</li>
-          <li>asking AI to explain generated code</li>
-          <li>asking AI to identify and fix errors</li>
-          <li>iterative prompting and improving results</li>
-          <li>creating reusable coding prompts</li>
-          <li>testing AI-generated code</li>
-          <li>avoiding vague and incomplete prompts</li>
-        </ul>
-        <h4>Practice in the tool:</h4>
-        <p>build a reusable prompt template with slots for the job, the data and the</p>
-        <p>constraints, and use it three times</p>
-        <h4>Module 12: Building Your First Website Using AI (part 1)</h4>
+            <li>understanding frontend development</li>
+            <li>understanding backend development</li>
+            <li>introduction to databases</li>
+          </ul>
+            <h5>Practice in the tool:</h5>
+          <p>draw the three layers of your own project on one page and say where</p>
+          <p>each piece of data lives</p>
+            <h5>This week’s assessed work: Exercise, the real-world project sprint.</h5>
+          <p>Choose one of the</p>
+          <p>twelve real-world projects and build a working first version in a week by reusing what you already have. Record what you reused and what you had to build. Deliverable: A working first version and a reuse note. Marked on: It runs; the reuse is real; the note is specific.</p>
+            <h4>Week 4</h4>
+            <h5>Module 10: Prompt Engineering for Vibe Coding (part 1)</h5>
 <ul class="syllabus-list">
-          <li>selecting an AI coding platform</li>
-          <li>understanding the project workspace</li>
-          <li>writing your first website prompt</li>
-          <li>generating a website using AI</li>
-          <li>creating a homepage</li>
-          <li>adding navigation menus</li>
-        </ul>
-        <h4>Practice in the tool:</h4>
-        <p>generate a homepage and a menu from prompts and open both with a</p>
-        <p>screen reader</p>
-        <h4>This week’s assessed work: P2, The accessible page.</h4>
-        <p>The brief, the deliverable and the</p>
-        <p>marking criteria are set out in full under The six projects.</p>
-        <h3>Week 5</h3>
-        <h4>Module 13: Building Your First Website Using AI (part 2)</h4>
+            <li>what is prompt engineering</li>
+            <li>how to write effective coding prompts</li>
+            <li>understanding context and instructions</li>
+            <li>giving clear application requirements</li>
+            <li>breaking complex projects into smaller tasks</li>
+            <li>asking AI to generate website structures</li>
+            <li>asking AI to create frontend interfaces</li>
+          </ul>
+            <h5>Practice in the tool:</h5>
+          <p>take one vague prompt and rewrite it four times until the same tool</p>
+          <p>produces working code, keeping each version and what changed</p>
+            <h5>Module 11: Prompt Engineering for Vibe Coding (part 2)</h5>
 <ul class="syllabus-list">
-          <li>creating About Us and Contact pages</li>
-          <li>adding forms and buttons</li>
-          <li>creating responsive website layouts</li>
-          <li>improving the website using follow-up prompts</li>
-          <li>testing website functionality</li>
-          <li>publishing your first website</li>
-          <li>practical project: build a personal portfolio website</li>
-        </ul>
-        <h4>Practice in the tool:</h4>
-        <p>build and publish the personal portfolio website, then open it on a phone</p>
-        <p>and read it with a screen reader</p>
-        <h4>Module 14: Building Web Applications Using AI (part 1)</h4>
+            <li>asking AI to develop backend functionality</li>
+            <li>asking AI to explain generated code</li>
+            <li>asking AI to identify and fix errors</li>
+            <li>iterative prompting and improving results</li>
+            <li>creating reusable coding prompts</li>
+            <li>testing AI-generated code</li>
+            <li>avoiding vague and incomplete prompts</li>
+          </ul>
+            <h5>Practice in the tool:</h5>
+          <p>build a reusable prompt template with slots for the job, the data and the</p>
+          <p>constraints, and use it three times</p>
+            <h5>Module 12: Building Your First Website Using AI (part 1)</h5>
 <ul class="syllabus-list">
-          <li>website versus web application</li>
-          <li>understanding application requirements</li>
-          <li>creating user registration pages</li>
-          <li>creating login systems</li>
-          <li>creating user dashboards</li>
-          <li>building forms and data-entry systems</li>
-          <li>creating search functionality</li>
-        </ul>
-        <h4>Practice in the tool:</h4>
-        <p>build the registration, login and dashboard of a small application, and</p>
-        <p>record what the AI got wrong first time</p>
-        <h4>Module 15: Building Web Applications Using AI (part 2)</h4>
+            <li>selecting an AI coding platform</li>
+            <li>understanding the project workspace</li>
+            <li>writing your first website prompt</li>
+            <li>generating a website using AI</li>
+            <li>creating a homepage</li>
+            <li>adding navigation menus</li>
+          </ul>
+            <h5>Practice in the tool:</h5>
+          <p>generate a homepage and a menu from prompts and open both with a</p>
+          <p>screen reader</p>
+            <h5>This week’s assessed work: P2, The accessible page.</h5>
+          <p>The brief, the deliverable and the</p>
+          <p>marking criteria are set out in full under The six projects.</p>
+            <h4>Week 5</h4>
+            <h5>Module 13: Building Your First Website Using AI (part 2)</h5>
 <ul class="syllabus-list">
-          <li>creating calculators</li>
-          <li>building interactive tools</li>
-          <li>connecting frontend and backend</li>
-          <li>understanding databases</li>
-          <li>storing and retrieving information</li>
-          <li>testing application functionality</li>
-          <li>improving application performance</li>
-          <li>practical projects: a student management system, an expense tracker, an online quiz application, a personal finance calculator</li>
-        </ul>
-        <h4>Practice in the tool:</h4>
-        <p>build one of the four practical applications with a working data-entry form</p>
-        <p>and a search, and time how long it takes to load</p>
-        <h4>This week’s assessed work: Exercise, the accessible editor.</h4>
-        <p>Set up one code editor and</p>
-        <p>one browser so NVDA announces indentation, line numbers and punctuation. Prove it by reading a twenty-line file aloud, then break the setup and repair it, recording the five settings that matter. Deliverable: A recorded read-through and a five-setting note. Marked on: The settings are real; the read-through is audible; the note would let someone else repeat it.</p>
-        <h3>Week 6</h3>
-        <h4>Module 16: Backend Development and Databases (part 1)</h4>
+            <li>creating About Us and Contact pages</li>
+            <li>adding forms and buttons</li>
+            <li>creating responsive website layouts</li>
+            <li>improving the website using follow-up prompts</li>
+            <li>testing website functionality</li>
+            <li>publishing your first website</li>
+            <li>practical project: build a personal portfolio website</li>
+          </ul>
+            <h5>Practice in the tool:</h5>
+          <p>build and publish the personal portfolio website, then open it on a phone</p>
+          <p>and read it with a screen reader</p>
+            <h5>Module 14: Building Web Applications Using AI (part 1)</h5>
 <ul class="syllabus-list">
-          <li>understanding backend development</li>
-          <li>introduction to servers</li>
-          <li>introduction to APIs</li>
-          <li>HTTP requests and responses</li>
-          <li>introduction to databases</li>
-          <li>SQL fundamentals</li>
-          <li>tables, rows and columns</li>
-        </ul>
-        <h4>Practice in the tool:</h4>
-        <p>create a table, insert five records and read them back with a query you</p>
-        <p>wrote yourself</p>
-        <h4>Module 17: Backend Development and Databases (part 2)</h4>
+            <li>website versus web application</li>
+            <li>understanding application requirements</li>
+            <li>creating user registration pages</li>
+            <li>creating login systems</li>
+            <li>creating user dashboards</li>
+            <li>building forms and data-entry systems</li>
+            <li>creating search functionality</li>
+          </ul>
+            <h5>Practice in the tool:</h5>
+          <p>build the registration, login and dashboard of a small application, and</p>
+          <p>record what the AI got wrong first time</p>
+            <h5>Module 15: Building Web Applications Using AI (part 2)</h5>
 <ul class="syllabus-list">
-          <li>creating and managing database records</li>
-          <li>user authentication</li>
-          <li>user permissions</li>
-          <li>connecting APIs with applications</li>
-          <li>backend error handling</li>
-          <li>data validation</li>
-          <li>database security and backups</li>
-        </ul>
-        <h4>Practice in the tool:</h4>
-        <p>try to read another user’s record through your own application and prove</p>
-        <p>that permissions stop you</p>
-        <h4>Module 18: Accessible Web Design and Development (part 1)</h4>
+            <li>creating calculators</li>
+            <li>building interactive tools</li>
+            <li>connecting frontend and backend</li>
+            <li>understanding databases</li>
+            <li>storing and retrieving information</li>
+            <li>testing application functionality</li>
+            <li>improving application performance</li>
+            <li>practical projects: a student management system, an expense tracker, an online quiz application, a personal finance calculator</li>
+          </ul>
+            <h5>Practice in the tool:</h5>
+          <p>build one of the four practical applications with a working data-entry form</p>
+          <p>and a search, and time how long it takes to load</p>
+            <h5>This week’s assessed work: Exercise, the accessible editor.</h5>
+          <p>Set up one code editor and</p>
+          <p>one browser so NVDA announces indentation, line numbers and punctuation. Prove it by reading a twenty-line file aloud, then break the setup and repair it, recording the five settings that matter. Deliverable: A recorded read-through and a five-setting note. Marked on: The settings are real; the read-through is audible; the note would let someone else repeat it.</p>
+            <h4>Week 6</h4>
+            <h5>Module 16: Backend Development and Databases (part 1)</h5>
 <ul class="syllabus-list">
-          <li>introduction to digital accessibility</li>
-          <li>WCAG guidelines</li>
-          <li>semantic HTML</li>
-          <li>accessible headings and page structure</li>
-          <li>accessible forms and labels</li>
-          <li>alternative text for images</li>
-          <li>keyboard accessibility</li>
-          <li>screen-reader compatibility</li>
-        </ul>
-        <h4>Practice in the tool:</h4>
-        <p>run an accessibility audit on your own application with a screen reader and</p>
-        <p>fix five faults, recording each one</p>
-        <h4>This week’s assessed work: Exercise, the hand-written page.</h4>
-        <p>Write a page of HTML by</p>
-        <p>hand, with no AI help: a heading, a paragraph, a link, an image with alt text and a form. Open it in the browser, read it with a screen reader, and list what you had to look up. Deliverable: A hand-written page and a list of what you looked up. Marked on: Every element is present; it renders; the list is honest.</p>
-        <h3>Week 7</h3>
-        <h4>Module 19: Accessible Web Design and Development (part 2)</h4>
+            <li>understanding backend development</li>
+            <li>introduction to servers</li>
+            <li>introduction to APIs</li>
+            <li>HTTP requests and responses</li>
+            <li>introduction to databases</li>
+            <li>SQL fundamentals</li>
+            <li>tables, rows and columns</li>
+          </ul>
+            <h5>Practice in the tool:</h5>
+          <p>create a table, insert five records and read them back with a query you</p>
+          <p>wrote yourself</p>
+            <h5>Module 17: Backend Development and Databases (part 2)</h5>
 <ul class="syllabus-list">
-          <li>accessible navigation menus</li>
-          <li>colour contrast and readable typography</li>
-          <li>focus indicators</li>
-          <li>accessible error messages</li>
-          <li>accessible tables and data presentation</li>
-          <li>testing websites using screen readers</li>
-          <li>accessibility testing tools</li>
-          <li>creating inclusive digital experiences</li>
-        </ul>
-        <h4>Practice in the tool:</h4>
-        <p>test your application with two screen readers and one checker, and record</p>
-        <p>where the three disagree</p>
-        <h4>Module 20: Debugging and Troubleshooting Using AI (part 1)</h4>
+            <li>creating and managing database records</li>
+            <li>user authentication</li>
+            <li>user permissions</li>
+            <li>connecting APIs with applications</li>
+            <li>backend error handling</li>
+            <li>data validation</li>
+            <li>database security and backups</li>
+          </ul>
+            <h5>Practice in the tool:</h5>
+          <p>try to read another user’s record through your own application and prove</p>
+          <p>that permissions stop you</p>
+            <h5>Module 18: Accessible Web Design and Development (part 1)</h5>
 <ul class="syllabus-list">
-          <li>what is debugging</li>
-          <li>understanding programming errors</li>
-          <li>syntax errors</li>
-          <li>runtime errors</li>
-          <li>logical errors</li>
-          <li>understanding error messages</li>
-          <li>asking AI to explain errors</li>
-          <li>asking AI to fix code</li>
-        </ul>
-        <h4>Practice in the tool:</h4>
-        <p>break your application on purpose in three ways and find, explain and fix</p>
-        <p>each from the error message alone</p>
-        <h4>Module 21: Debugging and Troubleshooting Using AI (part 2)</h4>
+            <li>introduction to digital accessibility</li>
+            <li>WCAG guidelines</li>
+            <li>semantic HTML</li>
+            <li>accessible headings and page structure</li>
+            <li>accessible forms and labels</li>
+            <li>alternative text for images</li>
+            <li>keyboard accessibility</li>
+            <li>screen-reader compatibility</li>
+          </ul>
+            <h5>Practice in the tool:</h5>
+          <p>run an accessibility audit on your own application with a screen reader and</p>
+          <p>fix five faults, recording each one</p>
+            <h5>This week’s assessed work: Exercise, the hand-written page.</h5>
+          <p>Write a page of HTML by</p>
+          <p>hand, with no AI help: a heading, a paragraph, a link, an image with alt text and a form. Open it in the browser, read it with a screen reader, and list what you had to look up. Deliverable: A hand-written page and a list of what you looked up. Marked on: Every element is present; it renders; the list is honest.</p>
+            <h4>Week 7</h4>
+            <h5>Module 19: Accessible Web Design and Development (part 2)</h5>
 <ul class="syllabus-list">
-          <li>identifying broken website functionality</li>
-          <li>testing individual features</li>
-          <li>debugging frontend applications</li>
-          <li>debugging backend applications</li>
-          <li>browser developer tools</li>
-          <li>preventing repeated errors</li>
-          <li>maintaining and improving existing projects</li>
-        </ul>
-        <h4>Practice in the tool:</h4>
-        <p>test every feature of your application one by one and write the test list you</p>
-        <p>will reuse after every change</p>
-        <h4>This week’s assessed work: P3, The application with a login.</h4>
-        <p>The brief, the deliverable and</p>
-        <p>the marking criteria are set out in full under The six projects.</p>
-        <h3>Week 8</h3>
-        <h4>Module 22: Advanced Vibe Coding (part 1)</h4>
+            <li>accessible navigation menus</li>
+            <li>colour contrast and readable typography</li>
+            <li>focus indicators</li>
+            <li>accessible error messages</li>
+            <li>accessible tables and data presentation</li>
+            <li>testing websites using screen readers</li>
+            <li>accessibility testing tools</li>
+            <li>creating inclusive digital experiences</li>
+          </ul>
+            <h5>Practice in the tool:</h5>
+          <p>test your application with two screen readers and one checker, and record</p>
+          <p>where the three disagree</p>
+            <h5>Module 20: Debugging and Troubleshooting Using AI (part 1)</h5>
 <ul class="syllabus-list">
-          <li>building complex applications</li>
-          <li>application architecture</li>
-          <li>working with multiple files</li>
-          <li>integrating third-party APIs</li>
-          <li>payment gateway integration</li>
-          <li>user authentication and authorisation</li>
-          <li>admin dashboards</li>
-        </ul>
-        <h4>Practice in the tool:</h4>
-        <p>split your project into multiple files and add one third-party API that is not</p>
-        <p>an AI service</p>
-        <h4>Module 23: Advanced Vibe Coding (part 2)</h4>
+            <li>what is debugging</li>
+            <li>understanding programming errors</li>
+            <li>syntax errors</li>
+            <li>runtime errors</li>
+            <li>logical errors</li>
+            <li>understanding error messages</li>
+            <li>asking AI to explain errors</li>
+            <li>asking AI to fix code</li>
+          </ul>
+            <h5>Practice in the tool:</h5>
+          <p>break your application on purpose in three ways and find, explain and fix</p>
+          <p>each from the error message alone</p>
+            <h5>Module 21: Debugging and Troubleshooting Using AI (part 2)</h5>
 <ul class="syllabus-list">
-          <li>real-time features</li>
-          <li>AI chatbot integration</li>
-          <li>connecting applications with AI models</li>
-          <li>automating repetitive tasks</li>
-          <li>application security</li>
-          <li>performance optimisation</li>
-          <li>version control using Git and GitHub</li>
-          <li>maintaining and updating applications</li>
-        </ul>
-        <h4>Practice in the tool:</h4>
-        <p>put the project in a Git repository and make five commits that each say</p>
-        <p>what changed and why</p>
-        <h4>Module 24: Deployment and Hosting (part 1)</h4>
+            <li>identifying broken website functionality</li>
+            <li>testing individual features</li>
+            <li>debugging frontend applications</li>
+            <li>debugging backend applications</li>
+            <li>browser developer tools</li>
+            <li>preventing repeated errors</li>
+            <li>maintaining and improving existing projects</li>
+          </ul>
+            <h5>Practice in the tool:</h5>
+          <p>test every feature of your application one by one and write the test list you</p>
+          <p>will reuse after every change</p>
+            <h5>This week’s assessed work: P3, The application with a login.</h5>
+          <p>The brief, the deliverable and</p>
+          <p>the marking criteria are set out in full under The six projects.</p>
+            <h4>Week 8</h4>
+            <h5>Module 22: Advanced Vibe Coding (part 1)</h5>
 <ul class="syllabus-list">
-          <li>what is web hosting</li>
-          <li>understanding domains</li>
-          <li>introduction to GitHub</li>
-          <li>creating a GitHub account</li>
-          <li>uploading project files</li>
-          <li>Git repositories</li>
-          <li>introduction to Netlify</li>
-        </ul>
-        <h4>Practice in the tool:</h4>
-        <p>push your project to GitHub and deploy it from there so a push updates</p>
-        <p>the live site</p>
-        <h4>This week’s assessed work: Exercise, the prompt template.</h4>
-        <p>Build a reusable coding prompt</p>
-        <p>with slots for the job, the data and the constraints, then use it three times on three different tasks and record which slot mattered most. Deliverable: One template and three uses. Marked on: The template is reusable; all three runs produced working code; the reflection is specific.</p>
-        <h3>Week 9</h3>
-        <h4>Module 25: Deployment and Hosting (part 2)</h4>
+            <li>building complex applications</li>
+            <li>application architecture</li>
+            <li>working with multiple files</li>
+            <li>integrating third-party APIs</li>
+            <li>payment gateway integration</li>
+            <li>user authentication and authorisation</li>
+            <li>admin dashboards</li>
+          </ul>
+            <h5>Practice in the tool:</h5>
+          <p>split your project into multiple files and add one third-party API that is not</p>
+          <p>an AI service</p>
+            <h5>Module 23: Advanced Vibe Coding (part 2)</h5>
 <ul class="syllabus-list">
-          <li>introduction to Vercel</li>
-          <li>introduction to Render</li>
-          <li>deploying a website</li>
-          <li>deploying a web application</li>
-          <li>connecting a custom domain</li>
-          <li>managing application updates</li>
-          <li>hosting costs</li>
-          <li>troubleshooting deployment errors</li>
-        </ul>
-        <h4>Practice in the tool:</h4>
-        <p>record every deployment error you hit and what fixed it, and note the</p>
-        <p>monthly cost of keeping it live</p>
-        <h4>Module 26: Building AI-Powered Applications (part 1)</h4>
+            <li>real-time features</li>
+            <li>AI chatbot integration</li>
+            <li>connecting applications with AI models</li>
+            <li>automating repetitive tasks</li>
+            <li>application security</li>
+            <li>performance optimisation</li>
+            <li>version control using Git and GitHub</li>
+            <li>maintaining and updating applications</li>
+          </ul>
+            <h5>Practice in the tool:</h5>
+          <p>put the project in a Git repository and make five commits that each say</p>
+          <p>what changed and why</p>
+            <h5>Module 24: Deployment and Hosting (part 1)</h5>
 <ul class="syllabus-list">
-          <li>introduction to AI APIs</li>
-          <li>understanding AI models</li>
-          <li>connecting ChatGPT-compatible APIs</li>
-          <li>building AI chatbots</li>
-          <li>AI-powered content generators</li>
-          <li>AI summarisation tools</li>
-          <li>document-reading applications</li>
-        </ul>
-        <h4>Practice in the tool:</h4>
-        <p>add one AI feature to your application through an API with the key kept out</p>
-        <p>of the code</p>
-        <h4>Module 27: Building AI-Powered Applications (part 2)</h4>
+            <li>what is web hosting</li>
+            <li>understanding domains</li>
+            <li>introduction to GitHub</li>
+            <li>creating a GitHub account</li>
+            <li>uploading project files</li>
+            <li>Git repositories</li>
+            <li>introduction to Netlify</li>
+          </ul>
+            <h5>Practice in the tool:</h5>
+          <p>push your project to GitHub and deploy it from there so a push updates</p>
+          <p>the live site</p>
+            <h5>This week’s assessed work: Exercise, the prompt template.</h5>
+          <p>Build a reusable coding prompt</p>
+          <p>with slots for the job, the data and the constraints, then use it three times on three different tasks and record which slot mattered most. Deliverable: One template and three uses. Marked on: The template is reusable; all three runs produced working code; the reflection is specific.</p>
+            <h4>Week 9</h4>
+            <h5>Module 25: Deployment and Hosting (part 2)</h5>
 <ul class="syllabus-list">
-          <li>AI-powered educational tools</li>
-          <li>voice-enabled applications</li>
-          <li>speech-to-text</li>
-          <li>text-to-speech</li>
-          <li>API keys and usage limits</li>
-          <li>protecting user data</li>
-          <li>testing AI-powered applications</li>
-        </ul>
-        <h4>Practice in the tool:</h4>
-        <p>test the AI feature with ten inputs, including three that should fail, and</p>
-        <p>record what it cost to run</p>
-        <h4>This week’s assessed work: Exercise, the database query.</h4>
-        <p>Create a table, insert five</p>
-        <p>records, and read them back with a query you wrote yourself rather than one the AI wrote. Then try to read another user’s record and prove the permissions stop you. Deliverable: A working query and a permissions test. Marked on: The query is the student’s own; the permission test is real; the result is shown.</p>
-        <h3>Week 10</h3>
-        <h4>Module 28: Real-World Projects (part 1)</h4>
+            <li>introduction to Vercel</li>
+            <li>introduction to Render</li>
+            <li>deploying a website</li>
+            <li>deploying a web application</li>
+            <li>connecting a custom domain</li>
+            <li>managing application updates</li>
+            <li>hosting costs</li>
+            <li>troubleshooting deployment errors</li>
+          </ul>
+            <h5>Practice in the tool:</h5>
+          <p>record every deployment error you hit and what fixed it, and note the</p>
+          <p>monthly cost of keeping it live</p>
+            <h5>Module 26: Building AI-Powered Applications (part 1)</h5>
 <ul class="syllabus-list">
-          <li>build a personal portfolio website</li>
-          <li>an accessible online learning platform</li>
-          <li>a student management system</li>
-          <li>a stock market information dashboard</li>
-          <li>a personal expense tracker</li>
-          <li>an AI-powered resume generator</li>
-        </ul>
-        <h4>Practice in the tool:</h4>
-        <p>choose one of the twelve real-world projects and build a working first</p>
-        <p>version in a week by reusing what you already have</p>
-        <h4>Module 29: Real-World Projects (part 2)</h4>
+            <li>introduction to AI APIs</li>
+            <li>understanding AI models</li>
+            <li>connecting ChatGPT-compatible APIs</li>
+            <li>building AI chatbots</li>
+            <li>AI-powered content generators</li>
+            <li>AI summarisation tools</li>
+            <li>document-reading applications</li>
+          </ul>
+            <h5>Practice in the tool:</h5>
+          <p>add one AI feature to your application through an API with the key kept out</p>
+          <p>of the code</p>
+            <h5>Module 27: Building AI-Powered Applications (part 2)</h5>
 <ul class="syllabus-list">
-          <li>an accessible document reader</li>
-          <li>an AI-powered chatbot</li>
-          <li>an online course registration system</li>
-          <li>a job portal for people with disabilities</li>
-          <li>an accessible financial education platform</li>
-          <li>an AI-powered voice assistant</li>
-        </ul>
-        <h4>Practice in the tool:</h4>
-        <p>write the requirement list for your chosen project, with what it must do and</p>
-        <p>what it will not do in the first version</p>
-        <h4>Module 30: Career and Entrepreneurship Opportunities (part 1)</h4>
+            <li>AI-powered educational tools</li>
+            <li>voice-enabled applications</li>
+            <li>speech-to-text</li>
+            <li>text-to-speech</li>
+            <li>API keys and usage limits</li>
+            <li>protecting user data</li>
+            <li>testing AI-powered applications</li>
+          </ul>
+            <h5>Practice in the tool:</h5>
+          <p>test the AI feature with ten inputs, including three that should fail, and</p>
+          <p>record what it cost to run</p>
+            <h5>This week’s assessed work: Exercise, the database query.</h5>
+          <p>Create a table, insert five</p>
+          <p>records, and read them back with a query you wrote yourself rather than one the AI wrote. Then try to read another user’s record and prove the permissions stop you. Deliverable: A working query and a permissions test. Marked on: The query is the student’s own; the permission test is real; the result is shown.</p>
+            <h4>Week 10</h4>
+            <h5>Module 28: Real-World Projects (part 1)</h5>
 <ul class="syllabus-list">
-          <li>career opportunities in AI-assisted development</li>
-          <li>freelancing using Vibe Coding</li>
-          <li>building websites for clients</li>
-          <li>developing applications for businesses</li>
-          <li>creating and selling digital products</li>
-          <li>starting a technology-based business</li>
-          <li>building SaaS products</li>
-        </ul>
-        <h4>Practice in the tool:</h4>
-        <p>write the one-page offer you would put to a client, with a price and a</p>
-        <p>delivery date, and the portfolio page that supports it</p>
-        <h4>This week’s assessed work: P4, The debugged application.</h4>
-        <p>The brief, the deliverable and</p>
-        <p>the marking criteria are set out in full under The six projects.</p>
-        <h3>Week 11</h3>
-        <h4>Module 31: Career and Entrepreneurship Opportunities (part 2)</h4>
+            <li>build a personal portfolio website</li>
+            <li>an accessible online learning platform</li>
+            <li>a student management system</li>
+            <li>a stock market information dashboard</li>
+            <li>a personal expense tracker</li>
+            <li>an AI-powered resume generator</li>
+          </ul>
+            <h5>Practice in the tool:</h5>
+          <p>choose one of the twelve real-world projects and build a working first</p>
+          <p>version in a week by reusing what you already have</p>
+            <h5>Module 29: Real-World Projects (part 2)</h5>
 <ul class="syllabus-list">
-          <li>understanding client requirements</li>
-          <li>project pricing and estimation</li>
-          <li>building a professional portfolio</li>
-          <li>finding freelance projects</li>
-          <li>creating a personal technology brand</li>
-          <li>opportunities for entrepreneurs with disabilities</li>
-          <li>building accessible products for the disability community</li>
-        </ul>
-        <h4>Practice in the tool:</h4>
-        <p>price your last project three ways and record which the client would have</p>
-        <p>preferred and which paid you better</p>
-        <h4>Module 32: Integration: the application handed over</h4>
+            <li>an accessible document reader</li>
+            <li>an AI-powered chatbot</li>
+            <li>an online course registration system</li>
+            <li>a job portal for people with disabilities</li>
+            <li>an accessible financial education platform</li>
+            <li>an AI-powered voice assistant</li>
+          </ul>
+            <h5>Practice in the tool:</h5>
+          <p>write the requirement list for your chosen project, with what it must do and</p>
+          <p>what it will not do in the first version</p>
+            <h5>Module 30: Career and Entrepreneurship Opportunities (part 1)</h5>
 <ul class="syllabus-list">
-          <li>No new technique. The student finishes the final course project, runs the accessibility and error checks, deploys it, writes the documentation and presents it. Then the portfolio is assembled with the marked rubrics and a five-minute walkthrough is recorded</li>
-        </ul>
-        <h4>Practice in the tool:</h4>
-        <p>finish the final project, deploy it, document it and present it</p>
-        <h4>This week’s assessed work: Exercise, the accessibility audit.</h4>
-        <p>Run a full accessibility audit</p>
-        <p>on your own application with two screen readers and one automated checker, and record where the three disagree and which one you trust. Deliverable: A three-way audit record with a judgement. Marked on: All three tools are used; the disagreements are real; the judgement is argued.</p>
-        <h3>Week 12</h3>
-        <h4>This week’s assessed work: Exercise, the test list.</h4>
-        <p>Write the test list you will run after every</p>
-        <p>change: every feature, what good looks like, and how you would know it broke. Run it once and record what it caught. Deliverable: A reusable test list and one run. Marked on: Every feature is covered; the run is real; something was caught.</p>
-        <h3>Week 13</h3>
-        <h4>This week’s assessed work: P5, The AI-powered feature.</h4>
-        <p>The brief, the deliverable and the</p>
-        <p>marking criteria are set out in full under The six projects.</p>
-        <h3>Week 14</h3>
-        <h4>This week’s assessed work: Exercise, the deployment log.</h4>
-        <p>Deploy your application and</p>
-        <p>record every error you hit and what fixed it, plus the monthly cost of keeping it live. Then push one change and prove the live site updated. Deliverable: A deployment log, a cost note and a live update. Marked on: The log is complete; the cost is measured; the update is visible.</p>
-        <h3>Week 15</h3>
-        <h4>This week’s assessed work: Exercise, the client offer.</h4>
-        <p>Write the one-page offer you would</p>
-        <p>put to a client: what you would build, what it costs, when it would be ready, and what you would not include. Add the portfolio page that supports it. Deliverable: A one-page offer and a portfolio page. Marked on: The scope is clear; the price is defensible; the portfolio supports the claim.</p>
-        <h3>Week 16</h3>
-        <h4>This week’s assessed work: P6, The deployed product.</h4>
-        <p>The brief, the deliverable and the</p>
-        <p>marking criteria are set out in full under The six projects.</p>
-        <h2>The six projects</h2>
-        <p>The six projects are a ladder. Each one removes a support and adds a demand, and the six together become the portfolio an employer sees.</p>
-        <h3>P1: The first page</h3>
-        <p>Set in week 2. Due at the end of week 1. Build and publish a personal portfolio page from prompts alone: a heading that says who you are, what you do and how to reach you, one image with alt text, and a contact link. Then open it on a phone and read it with a screen reader. Hand in the address and a note on what the AI got wrong first time.</p>
+            <li>career opportunities in AI-assisted development</li>
+            <li>freelancing using Vibe Coding</li>
+            <li>building websites for clients</li>
+            <li>developing applications for businesses</li>
+            <li>creating and selling digital products</li>
+            <li>starting a technology-based business</li>
+            <li>building SaaS products</li>
+          </ul>
+            <h5>Practice in the tool:</h5>
+          <p>write the one-page offer you would put to a client, with a price and a</p>
+          <p>delivery date, and the portfolio page that supports it</p>
+            <h5>This week’s assessed work: P4, The debugged application.</h5>
+          <p>The brief, the deliverable and</p>
+          <p>the marking criteria are set out in full under The six projects.</p>
+            <h4>Week 11</h4>
+            <h5>Module 31: Career and Entrepreneurship Opportunities (part 2)</h5>
 <ul class="syllabus-list">
-          <li>Deliverable: A published page and a note on the first failure.</li>
-          <li>Marked on: The page loads; alt text is meaningful; the note names a real failure.</li>
-          <li>Time: 3 hours.</li>
-        </ul>
-        <h3>P2: The accessible page</h3>
-        <p>Set in week 4. Due at the end of week 2. Take the page from week 1 and rebuild it to the accessibility standard: semantic HTML, headings in order, labelled form fields, keyboard access throughout, visible focus, and contrast that passes. Run a screen reader and a checker over it and fix five faults. Hand in the page and the fault record.</p>
+            <li>understanding client requirements</li>
+            <li>project pricing and estimation</li>
+            <li>building a professional portfolio</li>
+            <li>finding freelance projects</li>
+            <li>creating a personal technology brand</li>
+            <li>opportunities for entrepreneurs with disabilities</li>
+            <li>building accessible products for the disability community</li>
+          </ul>
+            <h5>Practice in the tool:</h5>
+          <p>price your last project three ways and record which the client would have</p>
+          <p>preferred and which paid you better</p>
+            <h5>Module 32: Integration: the application handed over</h5>
 <ul class="syllabus-list">
-          <li>Deliverable: An accessible page and a five-fault record.</li>
-          <li>Marked on: Every fault is real and fixed; keyboard access works; the record shows before and after.</li>
-          <li>Time: 3.5 hours.</li>
-        </ul>
-        <h3>P3: The application with a login</h3>
-        <p>Set in week 7. Due at the end of week 3. Build a small web application with a registration page, a login, a dashboard and one data-entry form that stores what is entered and reads it back. Use AI for each part, and keep a log of every prompt that produced code you kept. Hand in the working application and the prompt log.</p>
+            <li>No new technique. The student finishes the final course project, runs the accessibility and error checks, deploys it, writes the documentation and presents it. Then the portfolio is assembled with the marked rubrics and a five-minute walkthrough is recorded</li>
+          </ul>
+            <h5>Practice in the tool:</h5>
+          <p>finish the final project, deploy it, document it and present it</p>
+            <h5>This week’s assessed work: Exercise, the accessibility audit.</h5>
+          <p>Run a full accessibility audit</p>
+          <p>on your own application with two screen readers and one automated checker, and record where the three disagree and which one you trust. Deliverable: A three-way audit record with a judgement. Marked on: All three tools are used; the disagreements are real; the judgement is argued.</p>
+            <h4>Week 12</h4>
+            <h5>This week’s assessed work: Exercise, the test list.</h5>
+          <p>Write the test list you will run after every</p>
+          <p>change: every feature, what good looks like, and how you would know it broke. Run it once and record what it caught. Deliverable: A reusable test list and one run. Marked on: Every feature is covered; the run is real; something was caught.</p>
+            <h4>Week 13</h4>
+            <h5>This week’s assessed work: P5, The AI-powered feature.</h5>
+          <p>The brief, the deliverable and the</p>
+          <p>marking criteria are set out in full under The six projects.</p>
+            <h4>Week 14</h4>
+            <h5>This week’s assessed work: Exercise, the deployment log.</h5>
+          <p>Deploy your application and</p>
+          <p>record every error you hit and what fixed it, plus the monthly cost of keeping it live. Then push one change and prove the live site updated. Deliverable: A deployment log, a cost note and a live update. Marked on: The log is complete; the cost is measured; the update is visible.</p>
+            <h4>Week 15</h4>
+            <h5>This week’s assessed work: Exercise, the client offer.</h5>
+          <p>Write the one-page offer you would</p>
+          <p>put to a client: what you would build, what it costs, when it would be ready, and what you would not include. Add the portfolio page that supports it. Deliverable: A one-page offer and a portfolio page. Marked on: The scope is clear; the price is defensible; the portfolio supports the claim.</p>
+            <h4>Week 16</h4>
+            <h5>This week’s assessed work: P6, The deployed product.</h5>
+          <p>The brief, the deliverable and the</p>
+          <p>marking criteria are set out in full under The six projects.</p>
+        </div>
+        <div class="tabpanel" role="tabpanel" id="panel-projects" aria-labelledby="tab-projects" tabindex="0">
+          <h2>Projects</h2>
+          <h3>The six projects</h3>
+          <p>The six projects are a ladder. Each one removes a support and adds a demand, and the six together become the portfolio an employer sees.</p>
+            <h4>P1: The first page</h4>
+          <p>Set in week 2. Due at the end of week 1. Build and publish a personal portfolio page from prompts alone: a heading that says who you are, what you do and how to reach you, one image with alt text, and a contact link. Then open it on a phone and read it with a screen reader. Hand in the address and a note on what the AI got wrong first time.</p>
 <ul class="syllabus-list">
-          <li>Deliverable: A working application with a login and stored data.</li>
-          <li>Marked on: Registration and login work; data persists; the prompt log is honest.</li>
-          <li>Time: 4 hours.</li>
-        </ul>
-        <h3>P4: The debugged application</h3>
-        <p>Set in week 10. Due at the end of week 4. Break your application on purpose in three ways: a syntax error, a runtime error and a logical error. Find each from the error message, explain it in plain words, fix it, and say how you would have prevented it. Hand in the three fault reports.</p>
+            <li>Deliverable: A published page and a note on the first failure.</li>
+            <li>Marked on: The page loads; alt text is meaningful; the note names a real failure.</li>
+            <li>Time: 3 hours.</li>
+          </ul>
+            <h4>P2: The accessible page</h4>
+          <p>Set in week 4. Due at the end of week 2. Take the page from week 1 and rebuild it to the accessibility standard: semantic HTML, headings in order, labelled form fields, keyboard access throughout, visible focus, and contrast that passes. Run a screen reader and a checker over it and fix five faults. Hand in the page and the fault record.</p>
 <ul class="syllabus-list">
-          <li>Deliverable: Three fault reports with the fix and the prevention.</li>
-          <li>Marked on: All three kinds are covered; the explanations are plain; the prevention is practical.</li>
-          <li>Time: 3.5 hours.</li>
-        </ul>
-        <h3>P5: The AI-powered feature</h3>
-        <p>Set in week 13. Due at the end of week 5. Add one AI feature to the application through an API: a summary, a chatbot or a document reader. Keep the key out of the code, handle the failure when the API is down or over its limit, and test it with ten inputs. Hand in the feature, the ten tests and a note on what it cost to run.</p>
+            <li>Deliverable: An accessible page and a five-fault record.</li>
+            <li>Marked on: Every fault is real and fixed; keyboard access works; the record shows before and after.</li>
+            <li>Time: 3.5 hours.</li>
+          </ul>
+            <h4>P3: The application with a login</h4>
+          <p>Set in week 7. Due at the end of week 3. Build a small web application with a registration page, a login, a dashboard and one data-entry form that stores what is entered and reads it back. Use AI for each part, and keep a log of every prompt that produced code you kept. Hand in the working application and the prompt log.</p>
 <ul class="syllabus-list">
-          <li>Deliverable: A working AI feature, ten tests and a cost note.</li>
-          <li>Marked on: The key is not in the code; failures are handled; the cost is measured.</li>
-          <li>Time: 4 hours.</li>
-        </ul>
-        <h3>P6: The deployed product</h3>
-        <p>Set in week 16. Set in the last module, due within ten days of the course ending. Deliver the final course project: one complete working application with a problem statement, requirements, the AI-generated structure, a frontend, a backend and database where it needs one, accessibility testing, debugging, deployment, documentation and a presentation. Record a five-minute walkthrough for someone who will maintain it. Hand in the repository, the live address, the documentation and the recording.</p>
+            <li>Deliverable: A working application with a login and stored data.</li>
+            <li>Marked on: Registration and login work; data persists; the prompt log is honest.</li>
+            <li>Time: 4 hours.</li>
+          </ul>
+            <h4>P4: The debugged application</h4>
+          <p>Set in week 10. Due at the end of week 4. Break your application on purpose in three ways: a syntax error, a runtime error and a logical error. Find each from the error message, explain it in plain words, fix it, and say how you would have prevented it. Hand in the three fault reports.</p>
 <ul class="syllabus-list">
-          <li>Deliverable: A deployed application, documentation and a five-minute recording.</li>
-          <li>Marked on: It runs in public; a visually impaired user can operate it; the documentation would let someone else take it on.</li>
-          <li>Time: 6 hours.</li>
-        </ul>
-        <h2>Assessment and certificate</h2>
-        <p>Weights:</p>
+            <li>Deliverable: Three fault reports with the fix and the prevention.</li>
+            <li>Marked on: All three kinds are covered; the explanations are plain; the prevention is practical.</li>
+            <li>Time: 3.5 hours.</li>
+          </ul>
+            <h4>P5: The AI-powered feature</h4>
+          <p>Set in week 13. Due at the end of week 5. Add one AI feature to the application through an API: a summary, a chatbot or a document reader. Keep the key out of the code, handle the failure when the API is down or over its limit, and test it with ten inputs. Hand in the feature, the ten tests and a note on what it cost to run.</p>
 <ul class="syllabus-list">
-          <li>Coursework, meaning the six projects and the weekly work: 40 percent.</li>
-          <li>Final practical, a task done live or recorded with a time limit: 30 percent.</li>
-          <li>Spoken walkthrough and questions on one project: 20 percent.</li>
-          <li>Attendance and participation: 10 percent.</li>
-        </ul>
-        <p>The pass rule:</p>
+            <li>Deliverable: A working AI feature, ten tests and a cost note.</li>
+            <li>Marked on: The key is not in the code; failures are handled; the cost is measured.</li>
+            <li>Time: 4 hours.</li>
+          </ul>
+            <h4>P6: The deployed product</h4>
+          <p>Set in week 16. Set in the last module, due within ten days of the course ending. Deliver the final course project: one complete working application with a problem statement, requirements, the AI-generated structure, a frontend, a backend and database where it needs one, accessibility testing, debugging, deployment, documentation and a presentation. Record a five-minute walkthrough for someone who will maintain it. Hand in the repository, the live address, the documentation and the recording.</p>
 <ul class="syllabus-list">
-          <li>40 percent or more overall, and</li>
-          <li>at least 40 percent on the final practical, and</li>
-          <li>all six projects submitted.</li>
-        </ul>
-        <p>Grades: Pass 40 to 54. Merit 55 to 69. Distinction 70 and above. The score is printed on the certificate, not only the grade. Feedback is spoken and comes within three days of each piece of work. The final practical is a 60-minute unseen task: given a one-line description of a small tool, write the prompt, produce a working first version, and name the two accessibility checks you would run before showing it to anyone. The certificate states the course name and level, the length and total hours, the date of completion, the overall score and grade, the assessment method in one line, the six project titles, a certificate ID, and the address accessibleknowledgehub@gmail.com for an employer to verify it.</p>
-        <h2>Accessibility</h2>
+            <li>Deliverable: A deployed application, documentation and a five-minute recording.</li>
+            <li>Marked on: It runs in public; a visually impaired user can operate it; the documentation would let someone else take it on.</li>
+            <li>Time: 6 hours.</li>
+          </ul>
+          <h3>Final course project</h3>
+          <p>Every student builds one complete working application using AI-assisted development, alone or with one other student. It must include:</p>
 <ul class="syllabus-list">
-          <li>The screen reader is on from the first minute of the first class. No lesson begins with “look at the screen”.</li>
-          <li>NVDA is the default; the JAWS route is given wherever the keys or the announcements differ.</li>
-          <li>Every task is keyboard only, taught as keys named aloud in order.</li>
-          <li>The student is taught to hear the context: the page title, the form field or button that has focus, and whether the code is in the editor or the preview.</li>
-          <li>Every handout is a tagged PDF or a Word file with real headings. Every chart, image or diagram that carries meaning has alt text, and the course teaches the student to write it.</li>
-          <li>Versions are pinned: Windows 11, NVDA 2024 or later, Chrome or Edge current version, an AI assistant account that can write code.</li>
-          <li>Extra time of 25 percent is given in every assessment by default, and more on request.</li>
-          <li>The final practical is done in the tool itself, with the examiner hearing the screen reader output. No task needs a mouse, colour, drag and drop, or an image-only question.</li>
-          <li>Class recordings and a written summary of each class are provided.</li>
-        </ul>
-        <p>Accessible Study Hub exists to teach this subject to visually impaired people, low vision people and people with disabilities. Every class in this course is built so that a visually impaired or low vision student can follow it from the first minute without asking for an exception: the screen reader is on, the keyboard does the work, and the material is written to be heard.</p>
-        <h2>What comes next</h2>
-        <p>Prompt Engineering goes deeper on the craft of instruction and is a natural companion. Python Complete is the route for anyone who wants to read and write the code rather than direct it. Freelancing Complete covers selling this work. This course does not repeat any of them.</p>
-        <h2>Disclaimer</h2>
-        <p>This course is for education. It is not advice, and nothing in it is a recommendation to act in any particular way. Every decision a student takes with what they learn here is their own. AI-generated code may contain errors or security vulnerabilities. Students must learn to review, test and validate applications before publishing them.</p>
-        <h2>Final course project</h2>
-        <p>Every student builds one complete working application using AI-assisted development, alone or with one other student. It must include:</p>
+            <li>a clearly defined problem statement;</li>
+            <li>application planning and requirements;</li>
+            <li>AI-generated application structure;</li>
+            <li>frontend development;</li>
+            <li>backend and database integration where the application needs it;</li>
+            <li>accessibility testing;</li>
+            <li>error identification and debugging;</li>
+            <li>application deployment;</li>
+            <li>project documentation;</li>
+            <li>a final presentation of the project.</li>
+          </ul>
+        </div>
+        <div class="tabpanel" role="tabpanel" id="panel-assignments" aria-labelledby="tab-assignments" tabindex="0">
+          <h2>Assignments</h2>
+          <h3>Assessment and certificate</h3>
+          <p>Weights:</p>
 <ul class="syllabus-list">
-          <li>a clearly defined problem statement;</li>
-          <li>application planning and requirements;</li>
-          <li>AI-generated application structure;</li>
-          <li>frontend development;</li>
-          <li>backend and database integration where the application needs it;</li>
-          <li>accessibility testing;</li>
-          <li>error identification and debugging;</li>
-          <li>application deployment;</li>
-          <li>project documentation;</li>
-          <li>a final presentation of the project.</li>
-        </ul>
-        <h2>Special accessibility teaching approach</h2>
+            <li>Coursework, meaning the six projects and the weekly work: 40 percent.</li>
+            <li>Final practical, a task done live or recorded with a time limit: 30 percent.</li>
+            <li>Spoken walkthrough and questions on one project: 20 percent.</li>
+            <li>Attendance and participation: 10 percent.</li>
+          </ul>
+          <p>The pass rule:</p>
 <ul class="syllabus-list">
-          <li>Keyboard-first instruction for every practical activity.</li>
-          <li>Screen-reader-friendly learning materials.</li>
-          <li>Step-by-step verbal explanations.</li>
-          <li>Accessible coding platforms wherever possible.</li>
-          <li>AI-generated code explained in simple language.</li>
-          <li>No activity that depends on a mouse.</li>
-          <li>Practical exercises with real-world examples.</li>
-          <li>Low-vision-friendly text, layouts and contrast.</li>
-          <li>Recorded explanations and accessible notes.</li>
-          <li>Flexible learning activities for learners with different disabilities.</li>
-        </ul>
-        <h2>Contact and credits</h2>
-        <p>Accessible Study Hub, Hyderabad, India Email: accessibleknowledgehub@gmail.com Prepared by Vishal Jain.</p>
+            <li>40 percent or more overall, and</li>
+            <li>at least 40 percent on the final practical, and</li>
+            <li>all six projects submitted.</li>
+          </ul>
+          <p>Grades: Pass 40 to 54. Merit 55 to 69. Distinction 70 and above. The score is printed on the certificate, not only the grade. Feedback is spoken and comes within three days of each piece of work. The final practical is a 60-minute unseen task: given a one-line description of a small tool, write the prompt, produce a working first version, and name the two accessibility checks you would run before showing it to anyone. The certificate states the course name and level, the length and total hours, the date of completion, the overall score and grade, the assessment method in one line, the six project titles, a certificate ID, and the address accessibleknowledgehub@gmail.com for an employer to verify it.</p>
+        </div>
+      </div>
+      <h2>Disclaimer</h2>
+          <p>This course is for education. It is not advice, and nothing in it is a recommendation to act in any particular way. Every decision a student takes with what they learn here is their own. AI-generated code may contain errors or security vulnerabilities. Students must learn to review, test and validate applications before publishing them.</p>
+      <h2>Contact and credits</h2>
+          <p>Accessible Study Hub, Hyderabad, India Email: accessibleknowledgehub@gmail.com Prepared by Vishal Jain.</p>
       </div>
       <p><a href="courses.html">Back to all courses</a></p>  </div>
 </main>

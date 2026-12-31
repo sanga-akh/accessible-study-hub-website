@@ -11,6 +11,7 @@
 /* Applied before the page paints, so a saved choice never flashes the wrong
    colours first. The controls themselves live in site.js. */
 (function () {
+  document.documentElement.className += ' js-tabs';
   try {
     var t = window.localStorage.getItem('ash-theme');
     var s = window.localStorage.getItem('ash-text');
@@ -231,798 +232,823 @@
         <p class="lead">Professional digital marketing: strategy, SEO, performance marketing, analytics, automation, AI and the law, ending in a capstone of your own.</p>
       </div>
       <div class="syllabus">
-        <h2>About this course</h2>
-        <p>This course covers Digital Marketing Advanced, for digital marketing professionals, SEO executives, social media managers, marketing managers, business owners, entrepreneurs, freelancers, affiliate marketers, content creators, marketing analysts and students who have completed Digital Marketing Basics. It runs in the 20 modules in this order, from strategy, advanced SEO, content and social media, through performance marketing, Google Ads, Meta advertising, email automation, affiliate marketing, GA4, conversion optimisation, e-commerce, AI, CRM, influencer marketing, analytics and reporting, local SEO, freelancing, law and ethics, to an integrated campaign. The six specialisation tracks, the ten capstone projects of which the participant completes at least one, the six-part marks weighting, the fourteen outcomes and the closing message are all kept.</p>
-        <h2>Course at a glance</h2>
+      <div class="course-buy">
+        <p class="course-price"><span class="visually-hidden">Rupees </span><span aria-hidden="true">Rs </span>3,000 <span class="price-mode">live with a group</span></p>
+        <p class="course-price"><span class="visually-hidden">Rupees </span><span aria-hidden="true">Rs </span>2,500 <span class="price-mode">recorded</span></p>
+        <!-- [BUY NOW BUTTON] Stage 3: a link to the enrolment form with this course and mode already filled in, plus "Or enrol by email" beside it. -->
+      </div>
+      <div class="course-tabs" data-course-tabs>
+        <div class="tablist" role="tablist" aria-label="Course sections">
+          <button type="button" role="tab" id="tab-overview" aria-controls="panel-overview" aria-selected="true" tabindex="0">Overview</button>
+          <button type="button" role="tab" id="tab-content" aria-controls="panel-content" aria-selected="false" tabindex="-1">Content</button>
+          <button type="button" role="tab" id="tab-projects" aria-controls="panel-projects" aria-selected="false" tabindex="-1">Projects</button>
+          <button type="button" role="tab" id="tab-assignments" aria-controls="panel-assignments" aria-selected="false" tabindex="-1">Assignments</button>
+        </div>
+        <div class="tabpanel" role="tabpanel" id="panel-overview" aria-labelledby="tab-overview" tabindex="0">
+          <h2>Overview</h2>
+          <h3>About this course</h3>
+          <p>This course covers Digital Marketing Advanced, for digital marketing professionals, SEO executives, social media managers, marketing managers, business owners, entrepreneurs, freelancers, affiliate marketers, content creators, marketing analysts and students who have completed Digital Marketing Basics. It runs in the 20 modules in this order, from strategy, advanced SEO, content and social media, through performance marketing, Google Ads, Meta advertising, email automation, affiliate marketing, GA4, conversion optimisation, e-commerce, AI, CRM, influencer marketing, analytics and reporting, local SEO, freelancing, law and ethics, to an integrated campaign. The six specialisation tracks, the ten capstone projects of which the participant completes at least one, the six-part marks weighting, the fourteen outcomes and the closing message are all kept.</p>
+          <h3>Course at a glance</h3>
 <ul class="syllabus-list">
-          <li>Course: Digital Marketing Advanced</li>
-          <li>Group: Digital Marketing</li>
-          <li>Provider: Accessible Study Hub</li>
-          <li>Level: Advanced</li>
-          <li>Length: 3 months, 12 weeks</li>
-          <li>Total hours: about 195 hours of student work, of which 60 are live class hours</li>
-          <li>Classes: five one-hour classes a week, Monday to Friday, so 5 live hours a week</li>
-          <li>Weekend: Saturday and Sunday are for the week’s assignment. There are no classes at the weekend.</li>
-          <li>Class length: one hour</li>
-          <li>Modules: 20, plus the integration module, one or two a week across twelve weeks</li>
-          <li>Format: taught screen-reader first and keyboard only, and taken live, recorded, or one to one</li>
-          <li>Screen readers: NVDA 2024 or later on Windows 11, with the JAWS 2024 route given wherever the keys differ</li>
-          <li>Class size: 12 to 15 students</li>
-          <li>Teacher ratio: one teacher to 12 students, plus a teaching assistant above 12</li>
-          <li>Coursework: one block of the practicals every week, with the capstones running alongside</li>
-          <li>Fee: Rs 3,000 live</li>
-          <li>Recorded: Rs 2,500</li>
-          <li>Self coaching, one to one: Rs 3,500</li>
-          <li>Status: Coming Soon</li>
-        </ul>
-        <h2>Three ways to take this course</h2>
+            <li>Course: Digital Marketing Advanced</li>
+            <li>Group: Digital Marketing</li>
+            <li>Provider: Accessible Study Hub</li>
+            <li>Level: Advanced</li>
+            <li>Length: 3 months, 12 weeks</li>
+            <li>Total hours: about 195 hours of student work, of which 60 are live class hours</li>
+            <li>Classes: five one-hour classes a week, Monday to Friday, so 5 live hours a week</li>
+            <li>Weekend: Saturday and Sunday are for the week’s assignment. There are no classes at the weekend.</li>
+            <li>Class length: one hour</li>
+            <li>Modules: 20, plus the integration module, one or two a week across twelve weeks</li>
+            <li>Format: taught screen-reader first and keyboard only, and taken live, recorded, or one to one</li>
+            <li>Screen readers: NVDA 2024 or later on Windows 11, with the JAWS 2024 route given wherever the keys differ</li>
+            <li>Class size: 12 to 15 students</li>
+            <li>Teacher ratio: one teacher to 12 students, plus a teaching assistant above 12</li>
+            <li>Coursework: one block of the practicals every week, with the capstones running alongside</li>
+            <li>Fee: Rs 3,000 live</li>
+            <li>Recorded: Rs 2,500</li>
+            <li>Self coaching, one to one: Rs 3,500</li>
+            <li>Status: Coming Soon</li>
+          </ul>
+          <h3>Three ways to take this course</h3>
 <ul class="syllabus-list">
-          <li>Recorded. The classes are watched at any time, to suit the student’s own schedule.</li>
-          <li>Live stream with other members. The class runs live with a group, and the timing is decided by what suits the majority of that group.</li>
-          <li>Self coaching, one to one. The student works at a time they choose, to their own schedule, with the teacher to themselves.</li>
-        </ul>
-        <p>The three fees are in Course at a glance.</p>
-        <h2>Course introduction</h2>
-        <p>Advanced digital marketing is professional marketing: strategy, performance measurement, campaign management, customer acquisition, conversion optimisation and business growth. It is where a campaign stops being a set of posts and becomes a plan with a budget, a funnel and a number that says whether it worked. Participants learn to develop strategies, manage advertising campaigns, optimise websites, analyse customer behaviour, build funnels and use AI and automation. The programme is built on practical industry applications and real business scenarios, and it ends with a capstone in the learner’s own specialisation.</p>
-        <h2>Course objectives</h2>
+            <li>Recorded. The classes are watched at any time, to suit the student’s own schedule.</li>
+            <li>Live stream with other members. The class runs live with a group, and the timing is decided by what suits the majority of that group.</li>
+            <li>Self coaching, one to one. The student works at a time they choose, to their own schedule, with the teacher to themselves.</li>
+          </ul>
+          <p>The three fees are in Course at a glance.</p>
+          <h3>Course introduction</h3>
+          <p>Advanced digital marketing is professional marketing: strategy, performance measurement, campaign management, customer acquisition, conversion optimisation and business growth. It is where a campaign stops being a set of posts and becomes a plan with a budget, a funnel and a number that says whether it worked. Participants learn to develop strategies, manage advertising campaigns, optimise websites, analyse customer behaviour, build funnels and use AI and automation. The programme is built on practical industry applications and real business scenarios, and it ends with a capstone in the learner’s own specialisation.</p>
+          <h3>Course objectives</h3>
 <ul class="syllabus-list">
-          <li>Develop advanced digital marketing strategies.</li>
-          <li>Plan and manage performance marketing campaigns.</li>
-          <li>Optimise websites for search.</li>
-          <li>Analyse marketing data and measure performance.</li>
-          <li>Build and optimise conversion funnels.</li>
-          <li>Manage paid advertising across Google and Meta.</li>
-          <li>Build marketing automation and CRM workflows.</li>
-          <li>Use AI tools in marketing responsibly.</li>
-          <li>Apply affiliate, e-commerce and influencer marketing.</li>
-          <li>Apply marketing law, ethics and data protection.</li>
-          <li>Report to management in business terms.</li>
-          <li>Build a specialisation of your own.</li>
-          <li>Run an integrated campaign end to end.</li>
-          <li>Measure the value a campaign created.</li>
-          <li>Prepare a portfolio an employer can check.</li>
-          <li>Price and sell digital marketing services.</li>
-          <li>Audit a campaign for consent and transparency.</li>
-          <li>Choose the channels that fit a business.</li>
-          <li>Plan a budget and defend it.</li>
-          <li>Present a strategy to a client or a board.</li>
-        </ul>
-        <h2>A note on the platforms and tools named in this course</h2>
-        <p>The platforms and tools are named by name only, with no addresses, because the name is enough to find them: Google Search Console, Google Ads, Meta Ads, Facebook Ads Manager, Google Analytics 4, Looker Studio, Power BI, Excel, ChatGPT, Gemini, Claude, Microsoft Copilot, Amazon and Flipkart marketplaces, and Google Business Profile. Their terms, interfaces and free limits change, and each must be checked before a business relies on it.</p>
-        <h2>The time this course takes</h2>
-        <p>Digital marketing runs at a slower pace than the rest of the catalogue: the topics are larger, so a module takes a week rather than the usual three a week. That is the exception to the three-a-week rule, and it is why this course runs three months, twelve weeks.</p>
-        <h2>What you will be able to do</h2>
+            <li>Develop advanced digital marketing strategies.</li>
+            <li>Plan and manage performance marketing campaigns.</li>
+            <li>Optimise websites for search.</li>
+            <li>Analyse marketing data and measure performance.</li>
+            <li>Build and optimise conversion funnels.</li>
+            <li>Manage paid advertising across Google and Meta.</li>
+            <li>Build marketing automation and CRM workflows.</li>
+            <li>Use AI tools in marketing responsibly.</li>
+            <li>Apply affiliate, e-commerce and influencer marketing.</li>
+            <li>Apply marketing law, ethics and data protection.</li>
+            <li>Report to management in business terms.</li>
+            <li>Build a specialisation of your own.</li>
+            <li>Run an integrated campaign end to end.</li>
+            <li>Measure the value a campaign created.</li>
+            <li>Prepare a portfolio an employer can check.</li>
+            <li>Price and sell digital marketing services.</li>
+            <li>Audit a campaign for consent and transparency.</li>
+            <li>Choose the channels that fit a business.</li>
+            <li>Plan a budget and defend it.</li>
+            <li>Present a strategy to a client or a board.</li>
+          </ul>
+          <h3>A note on the platforms and tools named in this course</h3>
+          <p>The platforms and tools are named by name only, with no addresses, because the name is enough to find them: Google Search Console, Google Ads, Meta Ads, Facebook Ads Manager, Google Analytics 4, Looker Studio, Power BI, Excel, ChatGPT, Gemini, Claude, Microsoft Copilot, Amazon and Flipkart marketplaces, and Google Business Profile. Their terms, interfaces and free limits change, and each must be checked before a business relies on it.</p>
+          <h3>The time this course takes</h3>
+          <p>Digital marketing runs at a slower pace than the rest of the catalogue: the topics are larger, so a module takes a week rather than the usual three a week. That is the exception to the three-a-week rule, and it is why this course runs three months, twelve weeks.</p>
+          <h3>What you will be able to do</h3>
 <ul class="syllabus-list">
-          <li>Develop professional digital marketing strategies.</li>
-          <li>Conduct advanced SEO activities.</li>
-          <li>Manage advertising campaigns.</li>
-          <li>Optimise marketing performance.</li>
-          <li>Analyse customer behaviour.</li>
-          <li>Develop content strategies.</li>
-          <li>Manage marketing automation.</li>
-          <li>Use AI in marketing operations.</li>
-          <li>Build marketing dashboards.</li>
-          <li>Develop affiliate and e-commerce marketing strategies.</li>
-          <li>Manage marketing budgets.</li>
-          <li>Work on professional marketing projects.</li>
-          <li>Build freelance or agency service offerings.</li>
-          <li>Measure marketing results and business growth.</li>
-        </ul>
-        <h2>Prerequisites</h2>
+            <li>Develop professional digital marketing strategies.</li>
+            <li>Conduct advanced SEO activities.</li>
+            <li>Manage advertising campaigns.</li>
+            <li>Optimise marketing performance.</li>
+            <li>Analyse customer behaviour.</li>
+            <li>Develop content strategies.</li>
+            <li>Manage marketing automation.</li>
+            <li>Use AI in marketing operations.</li>
+            <li>Build marketing dashboards.</li>
+            <li>Develop affiliate and e-commerce marketing strategies.</li>
+            <li>Manage marketing budgets.</li>
+            <li>Work on professional marketing projects.</li>
+            <li>Build freelance or agency service offerings.</li>
+            <li>Measure marketing results and business growth.</li>
+          </ul>
+          <h3>Prerequisites</h3>
 <ul class="syllabus-list">
-          <li>You have completed Digital Marketing Basics, or you know the channels to that level.</li>
-          <li>You can read a dashboard and a spreadsheet with a screen reader.</li>
-          <li>You have a Google account with Analytics 4 and Search Console access, and a Meta Business account.</li>
-          <li>You have Excel or Power BI, and free accounts on the AI tools named in the course.</li>
-          <li>No programming knowledge is needed.</li>
-        </ul>
-        <h2>How the course is taught</h2>
+            <li>You have completed Digital Marketing Basics, or you know the channels to that level.</li>
+            <li>You can read a dashboard and a spreadsheet with a screen reader.</li>
+            <li>You have a Google account with Analytics 4 and Search Console access, and a Meta Business account.</li>
+            <li>You have Excel or Power BI, and free accounts on the AI tools named in the course.</li>
+            <li>No programming knowledge is needed.</li>
+          </ul>
+          <h3>How the course is taught</h3>
 <ul class="syllabus-list">
-          <li>Every class is demonstrated live with the screen reader speaking, and the student follows along on their own machine.</li>
-          <li>Every task is taught from the keyboard, with the keys named aloud in order. Nothing depends on a mouse, on colour, or on seeing the screen.</li>
-          <li>NVDA is the default screen reader. Where JAWS needs a different key or a different setting, both routes are given.</li>
-          <li>Every module carries a practice task in the tool. The modules in a week give that week’s practice, and the week’s single piece of assessed work is set out separately below them.</li>
-          <li>Every week carries one piece of assessed work. It is marked within three days with spoken feedback that names one thing to keep and one thing to change.</li>
-          <li>A failed project may be resubmitted once, within a week, and the resubmission is marked rather than the first attempt.</li>
-          <li>The student receives every handout as a tagged PDF or a Word file with real headings, so it can be navigated by heading with a screen reader.</li>
-        </ul>
-        <h2>Course outline</h2>
-        <p>The course runs for 12 weeks and 60 one-hour classes, and the 21 modules run one module a week, so the outline below shows the week each module starts. Classes run Monday to Friday, and Saturday and Sunday are for the week’s assignment. Module 1 is the introduction and starts from zero; the last module is integration, where no new technique is taught and the hardest task is done end to end.</p>
-        <h3>Week 1</h3>
-        <h4>Module 1: Advanced digital marketing strategy</h4>
+            <li>Every class is demonstrated live with the screen reader speaking, and the student follows along on their own machine.</li>
+            <li>Every task is taught from the keyboard, with the keys named aloud in order. Nothing depends on a mouse, on colour, or on seeing the screen.</li>
+            <li>NVDA is the default screen reader. Where JAWS needs a different key or a different setting, both routes are given.</li>
+            <li>Every module carries a practice task in the tool. The modules in a week give that week’s practice, and the week’s single piece of assessed work is set out separately below them.</li>
+            <li>Every week carries one piece of assessed work. It is marked within three days with spoken feedback that names one thing to keep and one thing to change.</li>
+            <li>A failed project may be resubmitted once, within a week, and the resubmission is marked rather than the first attempt.</li>
+            <li>The student receives every handout as a tagged PDF or a Word file with real headings, so it can be navigated by heading with a screen reader.</li>
+          </ul>
+          <h3>Accessibility</h3>
 <ul class="syllabus-list">
-          <li>strategic digital marketing</li>
-          <li>business objectives</li>
-          <li>market analysis</li>
-          <li>competitor analysis</li>
-          <li>customer research</li>
-          <li>customer segmentation</li>
-          <li>customer personas</li>
-          <li>buying behaviour</li>
-          <li>customer journey mapping</li>
-          <li>the digital marketing funnel: awareness</li>
-          <li>consideration</li>
-          <li>conversion</li>
-          <li>retention</li>
-          <li>advocacy</li>
-          <li>marketing channel selection</li>
-          <li>budget allocation</li>
-          <li>campaign planning</li>
-          <li>marketing KPIs</li>
-          <li>measuring strategic performance</li>
-        </ul>
-        <h4>Practice in the tool:</h4>
-        <p>develop a complete digital marketing strategy for a business</p>
-        <h4>Module 2: Advanced search engine optimisation</h4>
+            <li>The screen reader is on from the first minute of the first class. No lesson begins with “look at the screen”.</li>
+            <li>NVDA is the default; the JAWS route is given wherever the keys or the announcements differ.</li>
+            <li>Every task is keyboard only, taught as keys named aloud in order.</li>
+            <li>The student is taught to hear the context: the dashboard or account you are in, the filter or field you are typing in, and the figure the screen reader announces</li>
+            <li>Every handout is a tagged PDF or a Word file with real headings. Every chart, image or diagram that carries meaning has alt text, and the course teaches the student to write it.</li>
+            <li>Versions are pinned: Windows 11, a browser, a Google account with access to Analytics 4 and Search Console, a Meta Business account, Excel or Power BI, Looker Studio and free accounts on the AI tools named in the course.</li>
+            <li>Extra time of 25 percent is given in every assessment by default, and more on request.</li>
+            <li>The final practical is done in the tool itself, with the examiner hearing the screen reader output. No task needs a mouse, colour, drag and drop, or an image-only question.</li>
+            <li>Class recordings and a written summary of each class are provided.</li>
+          </ul>
+          <p>Accessible Study Hub exists to teach this subject to visually impaired people, low vision people and people with disabilities. Every class in this course is built so that a visually impaired or low vision student can follow it from the first minute without asking for an exception: the screen reader is on, the keyboard does the work, and the material is written to be heard.</p>
+          <h3>What comes next</h3>
+          <p>Affiliate Marketing Complete goes deeper on earning through affiliate programmes, and Excel for Finance covers the numbers. Prompt Engineering and AI Advanced take the AI tools further.</p>
+          <h3>The six specialisation tracks</h3>
+          <p>The course carries six specialisation tracks. A participant takes the core modules and then works the track that matches their work, using that track’s subjects and its capstone.</p>
 <ul class="syllabus-list">
-          <li>advanced SEO concepts</li>
-          <li>search engine algorithms</li>
-          <li>search intent analysis</li>
-          <li>advanced keyword research</li>
-          <li>keyword clustering</li>
-          <li>competitor keyword analysis</li>
-          <li>keyword mapping</li>
-          <li>on-page SEO optimisation</li>
-          <li>technical SEO</li>
-          <li>website architecture</li>
-          <li>URL optimisation</li>
-          <li>canonical tags</li>
-          <li>robots.txt</li>
-          <li>XML sitemaps</li>
-          <li>structured data</li>
-          <li>schema markup</li>
-          <li>Core Web Vitals</li>
-          <li>website speed optimisation</li>
-          <li>mobile SEO</li>
-          <li>internal linking strategy</li>
-          <li>backlink analysis</li>
-          <li>link-building strategies</li>
-          <li>digital PR</li>
-          <li>local SEO</li>
-          <li>international SEO fundamentals</li>
-          <li>SEO auditing</li>
-          <li>SEO performance measurement</li>
-          <li>Google Search Console analysis</li>
-          <li>search visibility</li>
-          <li>SEO reporting</li>
-        </ul>
-        <h4>Practice in the tool:</h4>
-        <p>conduct a technical and on-page SEO audit of a website</p>
-        <h4>This week’s assessed work: Practicals, modules 1 and 2.</h4>
-        <p>Develop a complete digital</p>
-        <p>marketing strategy for a business, and conduct a technical and on-page SEO audit of a website. Deliverable: The completed work and the note. Marked on: It is complete; it works with a screen reader; the note is honest.</p>
-        <h3>Week 2</h3>
-        <h4>Module 3: Advanced content marketing strategy</h4>
+            <li>Track A, Search Engine Optimisation Specialist: technical SEO, on-page, off-page, local SEO, keyword research, SEO auditing, Search Console, SEO reporting.</li>
+            <li>Track B, Performance Marketing Specialist: Google Ads, Meta Ads, campaign management, conversion tracking, retargeting, budget optimisation, performance analytics.</li>
+            <li>Track C, Social Media Marketing Specialist: strategy, content planning, community management, influencer marketing, social advertising, social analytics.</li>
+            <li>Track D, Marketing Analytics Specialist: GA4, Excel, Power BI, Looker Studio, dashboards, attribution analysis, data-driven decisions.</li>
+            <li>Track E, Affiliate Marketing Specialist: affiliate networks, niche research, content strategy, affiliate SEO, campaign tracking, conversion optimisation.</li>
+            <li>Track F, AI Digital Marketing Specialist: AI content creation, AI research, prompt engineering, AI image generation, AI video generation, marketing automation, AI analytics.</li>
+          </ul>
+          <h3>A final message for every learner</h3>
+          <p>Digital marketing is a combination of creativity, technology, communication, analytics and business strategy. None of those alone is enough: a beautiful campaign that cannot be measured is a guess, and a dashboard nobody acts on is decoration. The advanced programme is designed to help learners plan the work, run it, measure it honestly and explain the result to the person paying for it. Its objective is professionals who can create measurable value through digital platforms.</p>
+        </div>
+        <div class="tabpanel" role="tabpanel" id="panel-content" aria-labelledby="tab-content" tabindex="0">
+          <h2>Content</h2>
+          <h3>Course outline</h3>
+          <p>The course runs for 12 weeks and 60 one-hour classes, and the 21 modules run one module a week, so the outline below shows the week each module starts. Classes run Monday to Friday, and Saturday and Sunday are for the week’s assignment. Module 1 is the introduction and starts from zero; the last module is integration, where no new technique is taught and the hardest task is done end to end.</p>
+            <h4>Week 1</h4>
+            <h5>Module 1: Advanced digital marketing strategy</h5>
 <ul class="syllabus-list">
-          <li>advanced content strategy</li>
-          <li>audience research</li>
-          <li>content positioning</li>
-          <li>topic cluster development</li>
-          <li>pillar page strategy</li>
-          <li>content gap analysis</li>
-          <li>competitor content analysis</li>
-          <li>editorial calendars</li>
-          <li>long-form content</li>
-          <li>short-form content</li>
-          <li>educational content</li>
-          <li>thought leadership</li>
-          <li>case studies</li>
-          <li>white papers</li>
-          <li>e-books</li>
-          <li>content repurposing</li>
-          <li>content distribution</li>
-          <li>content performance analysis</li>
-          <li>content optimisation</li>
-          <li>content governance</li>
-          <li>editorial quality control</li>
-          <li>E-E-A-T concepts in Google’s search guidance</li>
-        </ul>
-        <h4>Practice in the tool:</h4>
-        <p>develop a 90-day content marketing strategy</p>
-        <h4>This week’s assessed work: P1 and P2, the SEO strategy and the Google Ads strategy.</h4>
-        <p>The brief, the deliverable and the marking criteria are set out in full under The ten projects.</p>
-        <h3>Week 3</h3>
-        <h4>Module 4: Advanced social media marketing</h4>
+            <li>strategic digital marketing</li>
+            <li>business objectives</li>
+            <li>market analysis</li>
+            <li>competitor analysis</li>
+            <li>customer research</li>
+            <li>customer segmentation</li>
+            <li>customer personas</li>
+            <li>buying behaviour</li>
+            <li>customer journey mapping</li>
+            <li>the digital marketing funnel: awareness</li>
+            <li>consideration</li>
+            <li>conversion</li>
+            <li>retention</li>
+            <li>advocacy</li>
+            <li>marketing channel selection</li>
+            <li>budget allocation</li>
+            <li>campaign planning</li>
+            <li>marketing KPIs</li>
+            <li>measuring strategic performance</li>
+          </ul>
+            <h5>Practice in the tool:</h5>
+          <p>develop a complete digital marketing strategy for a business</p>
+            <h5>Module 2: Advanced search engine optimisation</h5>
 <ul class="syllabus-list">
-          <li>advanced social media strategy</li>
-          <li>platform-specific marketing: Facebook</li>
-          <li>Instagram</li>
-          <li>LinkedIn</li>
-          <li>YouTube</li>
-          <li>X</li>
-          <li>Pinterest</li>
-          <li>audience segmentation</li>
-          <li>social media positioning</li>
-          <li>community development</li>
-          <li>influencer marketing</li>
-          <li>brand collaborations</li>
-          <li>social listening</li>
-          <li>reputation management</li>
-          <li>content distribution</li>
-          <li>social media campaigns</li>
-          <li>engagement optimisation</li>
-          <li>social media analytics</li>
-          <li>social media reporting</li>
-          <li>crisis communication</li>
-          <li>social media brand guidelines</li>
-        </ul>
-        <h4>Practice in the tool:</h4>
-        <p>build a complete social media strategy for a brand</p>
-        <h4>Module 5: Performance marketing</h4>
+            <li>advanced SEO concepts</li>
+            <li>search engine algorithms</li>
+            <li>search intent analysis</li>
+            <li>advanced keyword research</li>
+            <li>keyword clustering</li>
+            <li>competitor keyword analysis</li>
+            <li>keyword mapping</li>
+            <li>on-page SEO optimisation</li>
+            <li>technical SEO</li>
+            <li>website architecture</li>
+            <li>URL optimisation</li>
+            <li>canonical tags</li>
+            <li>robots.txt</li>
+            <li>XML sitemaps</li>
+            <li>structured data</li>
+            <li>schema markup</li>
+            <li>Core Web Vitals</li>
+            <li>website speed optimisation</li>
+            <li>mobile SEO</li>
+            <li>internal linking strategy</li>
+            <li>backlink analysis</li>
+            <li>link-building strategies</li>
+            <li>digital PR</li>
+            <li>local SEO</li>
+            <li>international SEO fundamentals</li>
+            <li>SEO auditing</li>
+            <li>SEO performance measurement</li>
+            <li>Google Search Console analysis</li>
+            <li>search visibility</li>
+            <li>SEO reporting</li>
+          </ul>
+            <h5>Practice in the tool:</h5>
+          <p>conduct a technical and on-page SEO audit of a website</p>
+            <h5>This week’s assessed work: Practicals, modules 1 and 2.</h5>
+          <p>Develop a complete digital</p>
+          <p>marketing strategy for a business, and conduct a technical and on-page SEO audit of a website. Deliverable: The completed work and the note. Marked on: It is complete; it works with a screen reader; the note is honest.</p>
+            <h4>Week 2</h4>
+            <h5>Module 3: Advanced content marketing strategy</h5>
 <ul class="syllabus-list">
-          <li>what performance marketing is</li>
-          <li>performance marketing models</li>
-          <li>campaign objectives</li>
-          <li>customer acquisition cost</li>
-          <li>customer lifetime value</li>
-          <li>cost per acquisition</li>
-          <li>cost per click</li>
-          <li>cost per lead</li>
-          <li>cost per thousand impressions</li>
-          <li>return on ad spend</li>
-          <li>return on investment</li>
-          <li>conversion tracking</li>
-          <li>campaign optimisation</li>
-          <li>budget allocation</li>
-          <li>audience targeting</li>
-          <li>retargeting</li>
-          <li>campaign experimentation</li>
-          <li>performance dashboards</li>
-          <li>marketing attribution</li>
-          <li>performance reporting</li>
-        </ul>
-        <h4>Practice in the tool:</h4>
-        <p>develop a performance marketing dashboard using sample campaign data</p>
-        <h4>This week’s assessed work: Practicals, modules 3 to 5.</h4>
-        <p>Develop a 90-day content strategy,</p>
-        <p>build a social media strategy for a brand, and build a performance marketing dashboard from sample data. Deliverable: The completed work and the note. Marked on: It is complete; it works with a screen reader; the note is honest.</p>
-        <h3>Week 4</h3>
-        <h4>Module 6: Advanced Google Ads</h4>
+            <li>advanced content strategy</li>
+            <li>audience research</li>
+            <li>content positioning</li>
+            <li>topic cluster development</li>
+            <li>pillar page strategy</li>
+            <li>content gap analysis</li>
+            <li>competitor content analysis</li>
+            <li>editorial calendars</li>
+            <li>long-form content</li>
+            <li>short-form content</li>
+            <li>educational content</li>
+            <li>thought leadership</li>
+            <li>case studies</li>
+            <li>white papers</li>
+            <li>e-books</li>
+            <li>content repurposing</li>
+            <li>content distribution</li>
+            <li>content performance analysis</li>
+            <li>content optimisation</li>
+            <li>content governance</li>
+            <li>editorial quality control</li>
+            <li>E-E-A-T concepts in Google’s search guidance</li>
+          </ul>
+            <h5>Practice in the tool:</h5>
+          <p>develop a 90-day content marketing strategy</p>
+            <h5>This week’s assessed work: P1 and P2, the SEO strategy and the Google Ads strategy.</h5>
+          <p>The brief, the deliverable and the marking criteria are set out in full under The ten projects.</p>
+            <h4>Week 3</h4>
+            <h5>Module 4: Advanced social media marketing</h5>
 <ul class="syllabus-list">
-          <li>the Google Ads ecosystem</li>
-          <li>account structure</li>
-          <li>campaign structure</li>
-          <li>search campaigns</li>
-          <li>display campaigns</li>
-          <li>video campaigns</li>
-          <li>shopping campaigns</li>
-          <li>Performance Max campaigns</li>
-          <li>keyword match types</li>
-          <li>negative keywords</li>
-          <li>search term analysis</li>
-          <li>ad copywriting</li>
-          <li>responsive search ads</li>
-          <li>audience signals</li>
-          <li>bidding strategies</li>
-          <li>budget management</li>
-          <li>conversion tracking</li>
-          <li>landing page optimisation</li>
-          <li>campaign experiments</li>
-          <li>quality and relevance considerations</li>
-          <li>Google Ads reporting</li>
-          <li>campaign optimisation</li>
-        </ul>
-        <h4>Practice in the tool:</h4>
-        <p>create a complete Google Ads campaign structure using a demonstration</p>
-        <p>account</p>
-        <h4>Module 7: Advanced Meta advertising</h4>
+            <li>advanced social media strategy</li>
+            <li>platform-specific marketing: Facebook</li>
+            <li>Instagram</li>
+            <li>LinkedIn</li>
+            <li>YouTube</li>
+            <li>X</li>
+            <li>Pinterest</li>
+            <li>audience segmentation</li>
+            <li>social media positioning</li>
+            <li>community development</li>
+            <li>influencer marketing</li>
+            <li>brand collaborations</li>
+            <li>social listening</li>
+            <li>reputation management</li>
+            <li>content distribution</li>
+            <li>social media campaigns</li>
+            <li>engagement optimisation</li>
+            <li>social media analytics</li>
+            <li>social media reporting</li>
+            <li>crisis communication</li>
+            <li>social media brand guidelines</li>
+          </ul>
+            <h5>Practice in the tool:</h5>
+          <p>build a complete social media strategy for a brand</p>
+            <h5>Module 5: Performance marketing</h5>
 <ul class="syllabus-list">
-          <li>the Meta advertising ecosystem</li>
-          <li>Facebook Ads Manager</li>
-          <li>Instagram advertising</li>
-          <li>campaign objectives</li>
-          <li>campaign structure</li>
-          <li>audience targeting</li>
-          <li>custom audiences</li>
-          <li>lookalike audiences</li>
-          <li>geographic targeting</li>
-          <li>demographic targeting</li>
-          <li>interest-based targeting</li>
-          <li>creative development</li>
-          <li>ad copywriting</li>
-          <li>video advertisements</li>
-          <li>lead generation campaigns</li>
-          <li>conversion campaigns</li>
-          <li>retargeting</li>
-          <li>Pixel and Conversions API fundamentals</li>
-          <li>campaign optimisation</li>
-          <li>Meta Ads reporting</li>
-        </ul>
-        <h4>Practice in the tool:</h4>
-        <p>develop a mock lead-generation campaign for a business</p>
-        <h4>This week’s assessed work: P3 and P4, the Meta campaign and the affiliate business</h4>
-        <h4>plan.</h4>
-        <p>The brief, the deliverable and the marking criteria are set out in full under The ten projects.</p>
-        <h3>Week 5</h3>
-        <h4>Module 8: Advanced email marketing and automation</h4>
+            <li>what performance marketing is</li>
+            <li>performance marketing models</li>
+            <li>campaign objectives</li>
+            <li>customer acquisition cost</li>
+            <li>customer lifetime value</li>
+            <li>cost per acquisition</li>
+            <li>cost per click</li>
+            <li>cost per lead</li>
+            <li>cost per thousand impressions</li>
+            <li>return on ad spend</li>
+            <li>return on investment</li>
+            <li>conversion tracking</li>
+            <li>campaign optimisation</li>
+            <li>budget allocation</li>
+            <li>audience targeting</li>
+            <li>retargeting</li>
+            <li>campaign experimentation</li>
+            <li>performance dashboards</li>
+            <li>marketing attribution</li>
+            <li>performance reporting</li>
+          </ul>
+            <h5>Practice in the tool:</h5>
+          <p>develop a performance marketing dashboard using sample campaign data</p>
+            <h5>This week’s assessed work: Practicals, modules 3 to 5.</h5>
+          <p>Develop a 90-day content strategy,</p>
+          <p>build a social media strategy for a brand, and build a performance marketing dashboard from sample data. Deliverable: The completed work and the note. Marked on: It is complete; it works with a screen reader; the note is honest.</p>
+            <h4>Week 4</h4>
+            <h5>Module 6: Advanced Google Ads</h5>
 <ul class="syllabus-list">
-          <li>email marketing strategy</li>
-          <li>subscriber acquisition</li>
-          <li>list segmentation</li>
-          <li>customer lifecycle marketing</li>
-          <li>welcome sequences</li>
-          <li>lead nurturing</li>
-          <li>promotional campaigns</li>
-          <li>abandoned cart emails</li>
-          <li>re-engagement campaigns</li>
-          <li>email personalisation</li>
-          <li>subject line optimisation</li>
-          <li>A/B testing</li>
-          <li>email deliverability</li>
-          <li>SPF, DKIM and DMARC fundamentals</li>
-          <li>marketing automation</li>
-          <li>trigger-based emails</li>
-          <li>customer journey automation</li>
-          <li>email performance analytics</li>
-          <li>subscriber retention</li>
-          <li>consent and compliance</li>
-        </ul>
-        <h4>Practice in the tool:</h4>
-        <p>build a five-email automated customer nurturing sequence</p>
-        <h4>Module 9: Advanced affiliate marketing</h4>
+            <li>the Google Ads ecosystem</li>
+            <li>account structure</li>
+            <li>campaign structure</li>
+            <li>search campaigns</li>
+            <li>display campaigns</li>
+            <li>video campaigns</li>
+            <li>shopping campaigns</li>
+            <li>Performance Max campaigns</li>
+            <li>keyword match types</li>
+            <li>negative keywords</li>
+            <li>search term analysis</li>
+            <li>ad copywriting</li>
+            <li>responsive search ads</li>
+            <li>audience signals</li>
+            <li>bidding strategies</li>
+            <li>budget management</li>
+            <li>conversion tracking</li>
+            <li>landing page optimisation</li>
+            <li>campaign experiments</li>
+            <li>quality and relevance considerations</li>
+            <li>Google Ads reporting</li>
+            <li>campaign optimisation</li>
+          </ul>
+            <h5>Practice in the tool:</h5>
+          <p>create a complete Google Ads campaign structure using a demonstration</p>
+          <p>account</p>
+            <h5>Module 7: Advanced Meta advertising</h5>
 <ul class="syllabus-list">
-          <li>affiliate marketing business models</li>
-          <li>affiliate network selection</li>
-          <li>affiliate programme evaluation</li>
-          <li>niche research</li>
-          <li>product research</li>
-          <li>commission structures</li>
-          <li>affiliate content strategy</li>
-          <li>SEO-based affiliate marketing</li>
-          <li>social media affiliate marketing</li>
-          <li>YouTube affiliate marketing</li>
-          <li>email-based affiliate marketing</li>
-          <li>affiliate landing pages</li>
-          <li>conversion optimisation</li>
-          <li>affiliate link tracking</li>
-          <li>performance analysis</li>
-          <li>affiliate campaign management</li>
-          <li>affiliate disclosures</li>
-          <li>fraud prevention</li>
-          <li>affiliate programme compliance</li>
-          <li>scaling affiliate marketing operations</li>
-        </ul>
-        <h4>Practice in the tool:</h4>
-        <p>develop a complete affiliate marketing business plan</p>
-        <h4>This week’s assessed work: Practicals, modules 6 and 7.</h4>
-        <p>Create a Google Ads campaign</p>
-        <p>structure in a demonstration account, and develop a mock Meta lead-generation campaign. Deliverable: The completed work and the note. Marked on: It is complete; it works with a screen reader; the note is honest.</p>
-        <h3>Week 6</h3>
-        <h4>Module 10: Advanced web analytics and Google Analytics 4</h4>
+            <li>the Meta advertising ecosystem</li>
+            <li>Facebook Ads Manager</li>
+            <li>Instagram advertising</li>
+            <li>campaign objectives</li>
+            <li>campaign structure</li>
+            <li>audience targeting</li>
+            <li>custom audiences</li>
+            <li>lookalike audiences</li>
+            <li>geographic targeting</li>
+            <li>demographic targeting</li>
+            <li>interest-based targeting</li>
+            <li>creative development</li>
+            <li>ad copywriting</li>
+            <li>video advertisements</li>
+            <li>lead generation campaigns</li>
+            <li>conversion campaigns</li>
+            <li>retargeting</li>
+            <li>Pixel and Conversions API fundamentals</li>
+            <li>campaign optimisation</li>
+            <li>Meta Ads reporting</li>
+          </ul>
+            <h5>Practice in the tool:</h5>
+          <p>develop a mock lead-generation campaign for a business</p>
+            <h5>This week’s assessed work: P3 and P4, the Meta campaign and the affiliate business</h5>
+            <h5>plan.</h5>
+          <p>The brief, the deliverable and the marking criteria are set out in full under The ten projects.</p>
+            <h4>Week 5</h4>
+            <h5>Module 8: Advanced email marketing and automation</h5>
 <ul class="syllabus-list">
-          <li>advanced analytics</li>
-          <li>Google Analytics 4 architecture</li>
-          <li>data streams</li>
-          <li>events</li>
-          <li>key events</li>
-          <li>conversions and business outcomes</li>
-          <li>user acquisition reports</li>
-          <li>traffic acquisition reports</li>
-          <li>engagement reports</li>
-          <li>landing page analysis</li>
-          <li>audience analysis</li>
-          <li>e-commerce analytics</li>
-          <li>funnel exploration</li>
-          <li>path exploration</li>
-          <li>UTM tracking</li>
-          <li>campaign attribution</li>
-          <li>data quality</li>
-          <li>custom reports</li>
-          <li>Looker Studio integration</li>
-          <li>analytics interpretation</li>
-          <li>reporting and insights</li>
-          <li>privacy considerations</li>
-        </ul>
-        <h4>Practice in the tool:</h4>
-        <p>create a marketing performance report using sample GA4 data</p>
-        <h4>This week’s assessed work: P5 and P6, the e-commerce strategy and the automation</h4>
-        <h4>workflow.</h4>
-        <p>The brief, the deliverable and the marking criteria are set out in full under The ten</p>
-        <p>projects.</p>
-        <h3>Week 7</h3>
-        <h4>Module 11: Conversion rate optimisation</h4>
+            <li>email marketing strategy</li>
+            <li>subscriber acquisition</li>
+            <li>list segmentation</li>
+            <li>customer lifecycle marketing</li>
+            <li>welcome sequences</li>
+            <li>lead nurturing</li>
+            <li>promotional campaigns</li>
+            <li>abandoned cart emails</li>
+            <li>re-engagement campaigns</li>
+            <li>email personalisation</li>
+            <li>subject line optimisation</li>
+            <li>A/B testing</li>
+            <li>email deliverability</li>
+            <li>SPF, DKIM and DMARC fundamentals</li>
+            <li>marketing automation</li>
+            <li>trigger-based emails</li>
+            <li>customer journey automation</li>
+            <li>email performance analytics</li>
+            <li>subscriber retention</li>
+            <li>consent and compliance</li>
+          </ul>
+            <h5>Practice in the tool:</h5>
+          <p>build a five-email automated customer nurturing sequence</p>
+            <h5>Module 9: Advanced affiliate marketing</h5>
 <ul class="syllabus-list">
-          <li>what conversion rate optimisation is</li>
-          <li>understanding website conversions</li>
-          <li>conversion funnel analysis</li>
-          <li>landing page optimisation</li>
-          <li>website user experience</li>
-          <li>call-to-action optimisation</li>
-          <li>form optimisation</li>
-          <li>checkout optimisation</li>
-          <li>understanding customer objections</li>
-          <li>behaviour analysis</li>
-          <li>heatmap fundamentals</li>
-          <li>user testing</li>
-          <li>A/B testing</li>
-          <li>multivariate testing concepts</li>
-          <li>experiment design</li>
-          <li>conversion tracking</li>
-          <li>identifying friction points</li>
-          <li>conversion reporting</li>
-        </ul>
-        <h4>Practice in the tool:</h4>
-        <p>analyse a landing page and prepare a conversion improvement plan</p>
-        <h4>Module 12: E-commerce digital marketing</h4>
+            <li>affiliate marketing business models</li>
+            <li>affiliate network selection</li>
+            <li>affiliate programme evaluation</li>
+            <li>niche research</li>
+            <li>product research</li>
+            <li>commission structures</li>
+            <li>affiliate content strategy</li>
+            <li>SEO-based affiliate marketing</li>
+            <li>social media affiliate marketing</li>
+            <li>YouTube affiliate marketing</li>
+            <li>email-based affiliate marketing</li>
+            <li>affiliate landing pages</li>
+            <li>conversion optimisation</li>
+            <li>affiliate link tracking</li>
+            <li>performance analysis</li>
+            <li>affiliate campaign management</li>
+            <li>affiliate disclosures</li>
+            <li>fraud prevention</li>
+            <li>affiliate programme compliance</li>
+            <li>scaling affiliate marketing operations</li>
+          </ul>
+            <h5>Practice in the tool:</h5>
+          <p>develop a complete affiliate marketing business plan</p>
+            <h5>This week’s assessed work: Practicals, modules 6 and 7.</h5>
+          <p>Create a Google Ads campaign</p>
+          <p>structure in a demonstration account, and develop a mock Meta lead-generation campaign. Deliverable: The completed work and the note. Marked on: It is complete; it works with a screen reader; the note is honest.</p>
+            <h4>Week 6</h4>
+            <h5>Module 10: Advanced web analytics and Google Analytics 4</h5>
 <ul class="syllabus-list">
-          <li>introduction to e-commerce</li>
-          <li>e-commerce business models</li>
-          <li>online store development</li>
-          <li>product research</li>
-          <li>product descriptions</li>
-          <li>product page optimisation</li>
-          <li>shopping advertisements</li>
-          <li>marketplace marketing</li>
-          <li>Amazon marketplace fundamentals</li>
-          <li>Flipkart marketplace fundamentals</li>
-          <li>customer acquisition</li>
-          <li>cart abandonment</li>
-          <li>retention marketing</li>
-          <li>customer reviews</li>
-          <li>e-commerce SEO</li>
-          <li>e-commerce analytics</li>
-          <li>sales funnel optimisation</li>
-          <li>customer lifetime value</li>
-          <li>repeat purchases</li>
-          <li>e-commerce marketing strategy</li>
-        </ul>
-        <h4>Practice in the tool:</h4>
-        <p>prepare an e-commerce marketing plan for an online store</p>
-        <h4>This week’s assessed work: Practicals, modules 8 and 9.</h4>
-        <p>Build a five-email automated</p>
-        <p>nurturing sequence, and develop a complete affiliate marketing business plan. Deliverable: The completed work and the note. Marked on: It is complete; it works with a screen reader; the note is honest.</p>
-        <h3>Week 8</h3>
-        <h4>Module 13: Advanced AI for digital marketing</h4>
+            <li>advanced analytics</li>
+            <li>Google Analytics 4 architecture</li>
+            <li>data streams</li>
+            <li>events</li>
+            <li>key events</li>
+            <li>conversions and business outcomes</li>
+            <li>user acquisition reports</li>
+            <li>traffic acquisition reports</li>
+            <li>engagement reports</li>
+            <li>landing page analysis</li>
+            <li>audience analysis</li>
+            <li>e-commerce analytics</li>
+            <li>funnel exploration</li>
+            <li>path exploration</li>
+            <li>UTM tracking</li>
+            <li>campaign attribution</li>
+            <li>data quality</li>
+            <li>custom reports</li>
+            <li>Looker Studio integration</li>
+            <li>analytics interpretation</li>
+            <li>reporting and insights</li>
+            <li>privacy considerations</li>
+          </ul>
+            <h5>Practice in the tool:</h5>
+          <p>create a marketing performance report using sample GA4 data</p>
+            <h5>This week’s assessed work: P5 and P6, the e-commerce strategy and the automation</h5>
+            <h5>workflow.</h5>
+          <p>The brief, the deliverable and the marking criteria are set out in full under The ten</p>
+          <p>projects.</p>
+            <h4>Week 7</h4>
+            <h5>Module 11: Conversion rate optimisation</h5>
 <ul class="syllabus-list">
-          <li>AI in modern marketing</li>
-          <li>generative AI applications</li>
-          <li>AI marketing assistants</li>
-          <li>ChatGPT for marketing</li>
-          <li>Gemini for marketing</li>
-          <li>Claude for marketing</li>
-          <li>Microsoft Copilot for marketing</li>
-          <li>AI-based market research</li>
-          <li>AI-based competitor analysis</li>
-          <li>AI-assisted keyword research</li>
-          <li>AI content generation</li>
-          <li>AI copywriting</li>
-          <li>AI image generation</li>
-          <li>AI video generation</li>
-          <li>AI-assisted social media management</li>
-          <li>AI-assisted email marketing</li>
-          <li>AI data analysis</li>
-          <li>AI customer segmentation</li>
-          <li>AI-powered personalisation</li>
-          <li>AI marketing ethics</li>
-          <li>fact-checking AI output</li>
-          <li>copyright and privacy considerations</li>
-        </ul>
-        <h4>Practice in the tool:</h4>
-        <p>develop a complete AI-assisted marketing campaign</p>
-        <h4>Module 14: Marketing automation and CRM</h4>
+            <li>what conversion rate optimisation is</li>
+            <li>understanding website conversions</li>
+            <li>conversion funnel analysis</li>
+            <li>landing page optimisation</li>
+            <li>website user experience</li>
+            <li>call-to-action optimisation</li>
+            <li>form optimisation</li>
+            <li>checkout optimisation</li>
+            <li>understanding customer objections</li>
+            <li>behaviour analysis</li>
+            <li>heatmap fundamentals</li>
+            <li>user testing</li>
+            <li>A/B testing</li>
+            <li>multivariate testing concepts</li>
+            <li>experiment design</li>
+            <li>conversion tracking</li>
+            <li>identifying friction points</li>
+            <li>conversion reporting</li>
+          </ul>
+            <h5>Practice in the tool:</h5>
+          <p>analyse a landing page and prepare a conversion improvement plan</p>
+            <h5>Module 12: E-commerce digital marketing</h5>
 <ul class="syllabus-list">
-          <li>introduction to marketing automation</li>
-          <li>understanding CRM systems</li>
-          <li>customer relationship management</li>
-          <li>lead management</li>
-          <li>lead scoring</li>
-          <li>customer segmentation</li>
-          <li>marketing automation workflows</li>
-          <li>automated email campaigns</li>
-          <li>automated customer communication</li>
-          <li>lead nurturing</li>
-          <li>customer lifecycle management</li>
-          <li>CRM reporting</li>
-          <li>sales and marketing alignment</li>
-          <li>workflow triggers</li>
-          <li>workflow conditions</li>
-          <li>no-code automation</li>
-          <li>integration between applications</li>
-          <li>automation testing</li>
-          <li>human approval systems</li>
-          <li>marketing automation optimisation</li>
-        </ul>
-        <h4>Practice in the tool:</h4>
-        <p>create a sample lead management workflow</p>
-        <h4>This week’s assessed work: P7 and P8, the AI content system and the analytics</h4>
-        <h4>dashboard.</h4>
-        <p>The brief, the deliverable and the marking criteria are set out in full under The ten</p>
-        <p>projects.</p>
-        <h3>Week 9</h3>
-        <h4>Module 15: Influencer marketing and brand management</h4>
+            <li>introduction to e-commerce</li>
+            <li>e-commerce business models</li>
+            <li>online store development</li>
+            <li>product research</li>
+            <li>product descriptions</li>
+            <li>product page optimisation</li>
+            <li>shopping advertisements</li>
+            <li>marketplace marketing</li>
+            <li>Amazon marketplace fundamentals</li>
+            <li>Flipkart marketplace fundamentals</li>
+            <li>customer acquisition</li>
+            <li>cart abandonment</li>
+            <li>retention marketing</li>
+            <li>customer reviews</li>
+            <li>e-commerce SEO</li>
+            <li>e-commerce analytics</li>
+            <li>sales funnel optimisation</li>
+            <li>customer lifetime value</li>
+            <li>repeat purchases</li>
+            <li>e-commerce marketing strategy</li>
+          </ul>
+            <h5>Practice in the tool:</h5>
+          <p>prepare an e-commerce marketing plan for an online store</p>
+            <h5>This week’s assessed work: Practicals, modules 8 and 9.</h5>
+          <p>Build a five-email automated</p>
+          <p>nurturing sequence, and develop a complete affiliate marketing business plan. Deliverable: The completed work and the note. Marked on: It is complete; it works with a screen reader; the note is honest.</p>
+            <h4>Week 8</h4>
+            <h5>Module 13: Advanced AI for digital marketing</h5>
 <ul class="syllabus-list">
-          <li>understanding influencer marketing</li>
-          <li>types of influencers: nano</li>
-          <li>micro</li>
-          <li>macro</li>
-          <li>celebrity</li>
-          <li>influencer research</li>
-          <li>influencer selection</li>
-          <li>campaign planning</li>
-          <li>influencer agreements</li>
-          <li>brand collaborations</li>
-          <li>campaign tracking</li>
-          <li>influencer performance</li>
-          <li>brand identity</li>
-          <li>brand positioning</li>
-          <li>brand storytelling</li>
-          <li>brand reputation</li>
-          <li>online reputation management</li>
-          <li>measuring brand awareness</li>
-          <li>influencer marketing ethics and disclosure</li>
-        </ul>
-        <h4>Practice in the tool:</h4>
-        <p>create an influencer marketing proposal for a brand</p>
-        <h4>Module 16: Advanced digital marketing analytics and reporting</h4>
+            <li>AI in modern marketing</li>
+            <li>generative AI applications</li>
+            <li>AI marketing assistants</li>
+            <li>ChatGPT for marketing</li>
+            <li>Gemini for marketing</li>
+            <li>Claude for marketing</li>
+            <li>Microsoft Copilot for marketing</li>
+            <li>AI-based market research</li>
+            <li>AI-based competitor analysis</li>
+            <li>AI-assisted keyword research</li>
+            <li>AI content generation</li>
+            <li>AI copywriting</li>
+            <li>AI image generation</li>
+            <li>AI video generation</li>
+            <li>AI-assisted social media management</li>
+            <li>AI-assisted email marketing</li>
+            <li>AI data analysis</li>
+            <li>AI customer segmentation</li>
+            <li>AI-powered personalisation</li>
+            <li>AI marketing ethics</li>
+            <li>fact-checking AI output</li>
+            <li>copyright and privacy considerations</li>
+          </ul>
+            <h5>Practice in the tool:</h5>
+          <p>develop a complete AI-assisted marketing campaign</p>
+            <h5>Module 14: Marketing automation and CRM</h5>
 <ul class="syllabus-list">
-          <li>marketing analytics frameworks</li>
-          <li>marketing performance indicators</li>
-          <li>customer acquisition cost</li>
-          <li>customer lifetime value</li>
-          <li>marketing ROI</li>
-          <li>return on ad spend</li>
-          <li>conversion rates</li>
-          <li>retention rates</li>
-          <li>churn rates</li>
-          <li>channel performance</li>
-          <li>campaign performance</li>
-          <li>attribution models</li>
-          <li>marketing dashboards</li>
-          <li>Excel for marketing analytics</li>
-          <li>Power BI for marketing analytics</li>
-          <li>Looker Studio</li>
-          <li>data visualisation</li>
-          <li>business reporting</li>
-          <li>marketing insights</li>
-          <li>data-driven decision-making</li>
-        </ul>
-        <h4>Practice in the tool:</h4>
-        <p>build a digital marketing dashboard in Excel or Power BI</p>
-        <h4>This week’s assessed work: Practicals, modules 10 to 12.</h4>
-        <p>Create a marketing performance</p>
-        <p>report from sample GA4 data, prepare a conversion improvement plan, and prepare an e-commerce marketing plan. Deliverable: The completed work and the note. Marked on: It is complete; it works with a screen reader; the note is honest.</p>
-        <h3>Week 10</h3>
-        <h4>Module 17: Local SEO and business growth</h4>
+            <li>introduction to marketing automation</li>
+            <li>understanding CRM systems</li>
+            <li>customer relationship management</li>
+            <li>lead management</li>
+            <li>lead scoring</li>
+            <li>customer segmentation</li>
+            <li>marketing automation workflows</li>
+            <li>automated email campaigns</li>
+            <li>automated customer communication</li>
+            <li>lead nurturing</li>
+            <li>customer lifecycle management</li>
+            <li>CRM reporting</li>
+            <li>sales and marketing alignment</li>
+            <li>workflow triggers</li>
+            <li>workflow conditions</li>
+            <li>no-code automation</li>
+            <li>integration between applications</li>
+            <li>automation testing</li>
+            <li>human approval systems</li>
+            <li>marketing automation optimisation</li>
+          </ul>
+            <h5>Practice in the tool:</h5>
+          <p>create a sample lead management workflow</p>
+            <h5>This week’s assessed work: P7 and P8, the AI content system and the analytics</h5>
+            <h5>dashboard.</h5>
+          <p>The brief, the deliverable and the marking criteria are set out in full under The ten</p>
+          <p>projects.</p>
+            <h4>Week 9</h4>
+            <h5>Module 15: Influencer marketing and brand management</h5>
 <ul class="syllabus-list">
-          <li>introduction to local SEO</li>
-          <li>Google Business Profile</li>
-          <li>business profile optimisation</li>
-          <li>local keyword research</li>
-          <li>location-based content</li>
-          <li>local search visibility</li>
-          <li>local citations</li>
-          <li>customer reviews</li>
-          <li>reputation management</li>
-          <li>local link building</li>
-          <li>local landing pages</li>
-          <li>multi-location SEO</li>
-          <li>local advertising</li>
-          <li>local customer acquisition</li>
-          <li>measuring local marketing performance</li>
-        </ul>
-        <h4>Practice in the tool:</h4>
-        <p>create a local SEO strategy for a Hyderabad-based business</p>
-        <h4>This week’s assessed work: P9, the social media growth strategy.</h4>
-        <p>The brief, the deliverable</p>
-        <p>and the marking criteria are set out in full under The ten projects.</p>
-        <h3>Week 11</h3>
-        <h4>Module 18: Digital marketing for entrepreneurs and freelancers</h4>
+            <li>understanding influencer marketing</li>
+            <li>types of influencers: nano</li>
+            <li>micro</li>
+            <li>macro</li>
+            <li>celebrity</li>
+            <li>influencer research</li>
+            <li>influencer selection</li>
+            <li>campaign planning</li>
+            <li>influencer agreements</li>
+            <li>brand collaborations</li>
+            <li>campaign tracking</li>
+            <li>influencer performance</li>
+            <li>brand identity</li>
+            <li>brand positioning</li>
+            <li>brand storytelling</li>
+            <li>brand reputation</li>
+            <li>online reputation management</li>
+            <li>measuring brand awareness</li>
+            <li>influencer marketing ethics and disclosure</li>
+          </ul>
+            <h5>Practice in the tool:</h5>
+          <p>create an influencer marketing proposal for a brand</p>
+            <h5>Module 16: Advanced digital marketing analytics and reporting</h5>
 <ul class="syllabus-list">
-          <li>starting a digital marketing business</li>
-          <li>selecting a niche</li>
-          <li>identifying target customers</li>
-          <li>creating service packages</li>
-          <li>pricing services</li>
-          <li>client acquisition</li>
-          <li>preparing proposals</li>
-          <li>client communication</li>
-          <li>project management</li>
-          <li>client reporting</li>
-          <li>managing marketing budgets</li>
-          <li>building a professional portfolio</li>
-          <li>creating a personal brand</li>
-          <li>freelance marketplaces</li>
-          <li>building long-term client relationships</li>
-          <li>agency operations</li>
-          <li>managing teams</li>
-          <li>business growth strategy</li>
-        </ul>
-        <h4>Practice in the tool:</h4>
-        <p>create a digital marketing agency business plan and service proposal</p>
-        <h4>Module 19: Digital marketing law, ethics and data privacy</h4>
+            <li>marketing analytics frameworks</li>
+            <li>marketing performance indicators</li>
+            <li>customer acquisition cost</li>
+            <li>customer lifetime value</li>
+            <li>marketing ROI</li>
+            <li>return on ad spend</li>
+            <li>conversion rates</li>
+            <li>retention rates</li>
+            <li>churn rates</li>
+            <li>channel performance</li>
+            <li>campaign performance</li>
+            <li>attribution models</li>
+            <li>marketing dashboards</li>
+            <li>Excel for marketing analytics</li>
+            <li>Power BI for marketing analytics</li>
+            <li>Looker Studio</li>
+            <li>data visualisation</li>
+            <li>business reporting</li>
+            <li>marketing insights</li>
+            <li>data-driven decision-making</li>
+          </ul>
+            <h5>Practice in the tool:</h5>
+          <p>build a digital marketing dashboard in Excel or Power BI</p>
+            <h5>This week’s assessed work: Practicals, modules 10 to 12.</h5>
+          <p>Create a marketing performance</p>
+          <p>report from sample GA4 data, prepare a conversion improvement plan, and prepare an e-commerce marketing plan. Deliverable: The completed work and the note. Marked on: It is complete; it works with a screen reader; the note is honest.</p>
+            <h4>Week 10</h4>
+            <h5>Module 17: Local SEO and business growth</h5>
 <ul class="syllabus-list">
-          <li>responsible digital marketing</li>
-          <li>consumer privacy</li>
-          <li>personal data protection</li>
-          <li>consent-based marketing</li>
-          <li>copyright</li>
-          <li>intellectual property</li>
-          <li>advertising transparency</li>
-          <li>influencer disclosure</li>
-          <li>email marketing compliance</li>
-          <li>spam prevention</li>
-          <li>misleading advertisements</li>
-          <li>false claims</li>
-          <li>data security</li>
-          <li>responsible AI usage</li>
-          <li>digital advertising policies</li>
-          <li>understanding Indian digital marketing regulations</li>
-          <li>understanding the Digital Personal Data Protection framework</li>
-          <li>ethical marketing practices</li>
-        </ul>
-        <h4>Practice in the tool:</h4>
-        <p>audit a sample marketing campaign for privacy, consent and advertising</p>
-        <p>transparency</p>
-        <h4>This week’s assessed work: Practicals, modules 13 to 20.</h4>
-        <p>Develop an AI-assisted</p>
-        <p>campaign, a lead management workflow, an influencer proposal, a marketing dashboard, a local SEO strategy, an agency business plan, a campaign audit for consent and transparency, and an integrated strategy. Deliverable: The completed work and the note. Marked on: It is complete; it works with a screen reader; the note is honest.</p>
-        <h3>Week 12</h3>
-        <h4>Module 20: Advanced digital marketing project and strategy</h4>
+            <li>introduction to local SEO</li>
+            <li>Google Business Profile</li>
+            <li>business profile optimisation</li>
+            <li>local keyword research</li>
+            <li>location-based content</li>
+            <li>local search visibility</li>
+            <li>local citations</li>
+            <li>customer reviews</li>
+            <li>reputation management</li>
+            <li>local link building</li>
+            <li>local landing pages</li>
+            <li>multi-location SEO</li>
+            <li>local advertising</li>
+            <li>local customer acquisition</li>
+            <li>measuring local marketing performance</li>
+          </ul>
+            <h5>Practice in the tool:</h5>
+          <p>create a local SEO strategy for a Hyderabad-based business</p>
+            <h5>This week’s assessed work: P9, the social media growth strategy.</h5>
+          <p>The brief, the deliverable</p>
+          <p>and the marking criteria are set out in full under The ten projects.</p>
+            <h4>Week 11</h4>
+            <h5>Module 18: Digital marketing for entrepreneurs and freelancers</h5>
 <ul class="syllabus-list">
-          <li>understanding business objectives</li>
-          <li>conducting market research</li>
-          <li>performing competitor analysis</li>
-          <li>defining target audiences</li>
-          <li>developing a marketing strategy</li>
-          <li>selecting marketing channels</li>
-          <li>creating a content strategy</li>
-          <li>developing an SEO strategy</li>
-          <li>planning paid advertisements</li>
-          <li>creating email campaigns</li>
-          <li>developing social media campaigns</li>
-          <li>implementing analytics</li>
-          <li>setting KPIs</li>
-          <li>developing marketing budgets</li>
-          <li>monitoring campaign performance</li>
-          <li>optimising campaigns</li>
-          <li>preparing management reports</li>
-          <li>measuring business results</li>
-        </ul>
-        <h4>Practice in the tool:</h4>
-        <p>develop and present an integrated digital marketing strategy</p>
-        <h4>Module 21: Integration: the capstone defended</h4>
+            <li>starting a digital marketing business</li>
+            <li>selecting a niche</li>
+            <li>identifying target customers</li>
+            <li>creating service packages</li>
+            <li>pricing services</li>
+            <li>client acquisition</li>
+            <li>preparing proposals</li>
+            <li>client communication</li>
+            <li>project management</li>
+            <li>client reporting</li>
+            <li>managing marketing budgets</li>
+            <li>building a professional portfolio</li>
+            <li>creating a personal brand</li>
+            <li>freelance marketplaces</li>
+            <li>building long-term client relationships</li>
+            <li>agency operations</li>
+            <li>managing teams</li>
+            <li>business growth strategy</li>
+          </ul>
+            <h5>Practice in the tool:</h5>
+          <p>create a digital marketing agency business plan and service proposal</p>
+            <h5>Module 19: Digital marketing law, ethics and data privacy</h5>
 <ul class="syllabus-list">
-          <li>no new technique</li>
-          <li>the capstone is presented and defended</li>
-          <li>the strategy, the campaigns, the analytics and the AI use are explained</li>
-          <li>the work is shown with a screen reader running</li>
-          <li>what the tools could not do and what was checked are stated</li>
-        </ul>
-        <h4>Practice in the tool:</h4>
-        <p>present the capstone, defend three decisions, and show the work working</p>
-        <p>with a screen reader</p>
-        <h4>This week’s assessed work: P10, the integrated campaign, presented and defended.</h4>
-        <p>The</p>
-        <p>brief, the deliverable and the marking criteria are set out in full under The ten projects.</p>
-        <h2>The ten projects</h2>
-        <p>The ten capstone projects are listed below, and a participant completes at least one, choosing the one that matches their specialisation track. The one completed is presented and defended, and it is what an employer or a client is shown.</p>
-        <h3>P1: A complete SEO strategy for a business</h3>
-        <p>Set in week 2. Due by the end of the course. A complete SEO strategy: the audit, the keyword clusters, the page plan, the technical fixes, the internal links and the reporting. List every fix in priority order with the effort it needs, and say which three would move visibility fastest for this business.</p>
+            <li>responsible digital marketing</li>
+            <li>consumer privacy</li>
+            <li>personal data protection</li>
+            <li>consent-based marketing</li>
+            <li>copyright</li>
+            <li>intellectual property</li>
+            <li>advertising transparency</li>
+            <li>influencer disclosure</li>
+            <li>email marketing compliance</li>
+            <li>spam prevention</li>
+            <li>misleading advertisements</li>
+            <li>false claims</li>
+            <li>data security</li>
+            <li>responsible AI usage</li>
+            <li>digital advertising policies</li>
+            <li>understanding Indian digital marketing regulations</li>
+            <li>understanding the Digital Personal Data Protection framework</li>
+            <li>ethical marketing practices</li>
+          </ul>
+            <h5>Practice in the tool:</h5>
+          <p>audit a sample marketing campaign for privacy, consent and advertising</p>
+          <p>transparency</p>
+            <h5>This week’s assessed work: Practicals, modules 13 to 20.</h5>
+          <p>Develop an AI-assisted</p>
+          <p>campaign, a lead management workflow, an influencer proposal, a marketing dashboard, a local SEO strategy, an agency business plan, a campaign audit for consent and transparency, and an integrated strategy. Deliverable: The completed work and the note. Marked on: It is complete; it works with a screen reader; the note is honest.</p>
+            <h4>Week 12</h4>
+            <h5>Module 20: Advanced digital marketing project and strategy</h5>
 <ul class="syllabus-list">
-          <li>Deliverable: The strategy document, the audit and the keyword sheet.</li>
-          <li>Marked on: The audit is real; every fix has a reason; the reporting is defined.</li>
-          <li>Time: 20 hours.</li>
-        </ul>
-        <h3>P2: A Google Ads campaign strategy</h3>
-        <p>Set in week 2. Due by the end of the course. A Google Ads campaign strategy built in a demonstration account: the account and campaign structure, the keywords, the ads, the bidding, the budget and the conversion tracking.</p>
+            <li>understanding business objectives</li>
+            <li>conducting market research</li>
+            <li>performing competitor analysis</li>
+            <li>defining target audiences</li>
+            <li>developing a marketing strategy</li>
+            <li>selecting marketing channels</li>
+            <li>creating a content strategy</li>
+            <li>developing an SEO strategy</li>
+            <li>planning paid advertisements</li>
+            <li>creating email campaigns</li>
+            <li>developing social media campaigns</li>
+            <li>implementing analytics</li>
+            <li>setting KPIs</li>
+            <li>developing marketing budgets</li>
+            <li>monitoring campaign performance</li>
+            <li>optimising campaigns</li>
+            <li>preparing management reports</li>
+            <li>measuring business results</li>
+          </ul>
+            <h5>Practice in the tool:</h5>
+          <p>develop and present an integrated digital marketing strategy</p>
+            <h5>Module 21: Integration: the capstone defended</h5>
 <ul class="syllabus-list">
-          <li>Deliverable: The campaign structure and the mock ads.</li>
-          <li>Marked on: The structure is coherent; the negatives are handled; the budget is realistic.</li>
-          <li>Time: 20 hours.</li>
-        </ul>
-        <h3>P3: A Meta Ads campaign strategy</h3>
-        <p>Set in week 4. Due by the end of the course. A Meta Ads campaign strategy: the objective, the audiences, the creative, the copy, the retargeting and the reporting, built as a mock lead-generation campaign.</p>
+            <li>no new technique</li>
+            <li>the capstone is presented and defended</li>
+            <li>the strategy, the campaigns, the analytics and the AI use are explained</li>
+            <li>the work is shown with a screen reader running</li>
+            <li>what the tools could not do and what was checked are stated</li>
+          </ul>
+            <h5>Practice in the tool:</h5>
+          <p>present the capstone, defend three decisions, and show the work working</p>
+          <p>with a screen reader</p>
+            <h5>This week’s assessed work: P10, the integrated campaign, presented and defended.</h5>
+          <p>The</p>
+          <p>brief, the deliverable and the marking criteria are set out in full under The ten projects.</p>
+        </div>
+        <div class="tabpanel" role="tabpanel" id="panel-projects" aria-labelledby="tab-projects" tabindex="0">
+          <h2>Projects</h2>
+          <h3>The ten projects</h3>
+          <p>The ten capstone projects are listed below, and a participant completes at least one, choosing the one that matches their specialisation track. The one completed is presented and defended, and it is what an employer or a client is shown.</p>
+            <h4>P1: A complete SEO strategy for a business</h4>
+          <p>Set in week 2. Due by the end of the course. A complete SEO strategy: the audit, the keyword clusters, the page plan, the technical fixes, the internal links and the reporting. List every fix in priority order with the effort it needs, and say which three would move visibility fastest for this business.</p>
 <ul class="syllabus-list">
-          <li>Deliverable: The campaign plan and the creative.</li>
-          <li>Marked on: The audiences are defined; the creative matches the audience; the reporting is defined.</li>
-          <li>Time: 20 hours.</li>
-        </ul>
-        <h3>P4: An affiliate marketing business plan</h3>
-        <p>Set in week 4. Due by the end of the course. An affiliate business plan: the niche, the programme, the content strategy, the tracking, the disclosure and the path to a first commission. State the commission structure, the tracking method, and the monthly number of hours you would put in before the first commission is likely.</p>
+            <li>Deliverable: The strategy document, the audit and the keyword sheet.</li>
+            <li>Marked on: The audit is real; every fix has a reason; the reporting is defined.</li>
+            <li>Time: 20 hours.</li>
+          </ul>
+            <h4>P2: A Google Ads campaign strategy</h4>
+          <p>Set in week 2. Due by the end of the course. A Google Ads campaign strategy built in a demonstration account: the account and campaign structure, the keywords, the ads, the bidding, the budget and the conversion tracking.</p>
 <ul class="syllabus-list">
-          <li>Deliverable: The plan and the disclosure line.</li>
-          <li>Marked on: The disclosure is present; the numbers are explained; nothing is promised as guaranteed.</li>
-          <li>Time: 20 hours.</li>
-        </ul>
-        <h3>P5: An e-commerce marketing strategy</h3>
-        <p>Set in week 6. Due by the end of the course. An e-commerce strategy for an online store: the product pages, the shopping campaigns, the marketplace plan, the cart abandonment recovery and the retention plan.</p>
+            <li>Deliverable: The campaign structure and the mock ads.</li>
+            <li>Marked on: The structure is coherent; the negatives are handled; the budget is realistic.</li>
+            <li>Time: 20 hours.</li>
+          </ul>
+            <h4>P3: A Meta Ads campaign strategy</h4>
+          <p>Set in week 4. Due by the end of the course. A Meta Ads campaign strategy: the objective, the audiences, the creative, the copy, the retargeting and the reporting, built as a mock lead-generation campaign.</p>
 <ul class="syllabus-list">
-          <li>Deliverable: The strategy document.</li>
-          <li>Marked on: The product pages are optimised; abandonment is addressed; retention is planned.</li>
-          <li>Time: 20 hours.</li>
-        </ul>
-        <h3>P6: A marketing automation workflow</h3>
-        <p>Set in week 6. Due by the end of the course. A lead management workflow: the capture, the scoring, the nurturing sequence, the triggers, the human approval point and the CRM reporting. Name every trigger and every condition, say where a person approves the send, and show one test run with the record it produced.</p>
+            <li>Deliverable: The campaign plan and the creative.</li>
+            <li>Marked on: The audiences are defined; the creative matches the audience; the reporting is defined.</li>
+            <li>Time: 20 hours.</li>
+          </ul>
+            <h4>P4: An affiliate marketing business plan</h4>
+          <p>Set in week 4. Due by the end of the course. An affiliate business plan: the niche, the programme, the content strategy, the tracking, the disclosure and the path to a first commission. State the commission structure, the tracking method, and the monthly number of hours you would put in before the first commission is likely.</p>
 <ul class="syllabus-list">
-          <li>Deliverable: The workflow design and one run end to end.</li>
-          <li>Marked on: It runs end to end; the approval point is explicit; the reporting works.</li>
-          <li>Time: 20 hours.</li>
-        </ul>
-        <h3>P7: An AI-powered content marketing system</h3>
-        <p>Set in week 8. Due by the end of the course. A content system built with AI: the topic clusters, the prompts, the drafting, the fact-checking, the editorial control and the distribution plan. Describe the editorial control: who checks a draft, against what, and what happens when a claim cannot be supported.</p>
+            <li>Deliverable: The plan and the disclosure line.</li>
+            <li>Marked on: The disclosure is present; the numbers are explained; nothing is promised as guaranteed.</li>
+            <li>Time: 20 hours.</li>
+          </ul>
+            <h4>P5: An e-commerce marketing strategy</h4>
+          <p>Set in week 6. Due by the end of the course. An e-commerce strategy for an online store: the product pages, the shopping campaigns, the marketplace plan, the cart abandonment recovery and the retention plan.</p>
 <ul class="syllabus-list">
-          <li>Deliverable: The system, its prompts and three finished pieces.</li>
-          <li>Marked on: Every claim is checked; the prompts are reusable; the editorial control is described.</li>
-          <li>Time: 20 hours.</li>
-        </ul>
-        <h3>P8: A digital marketing analytics dashboard</h3>
-        <p>Set in week 8. Due by the end of the course. A dashboard in Excel, Power BI or Looker Studio: the data, the indicators, the charts, the attribution view and the recommendations a manager could act on.</p>
+            <li>Deliverable: The strategy document.</li>
+            <li>Marked on: The product pages are optimised; abandonment is addressed; retention is planned.</li>
+            <li>Time: 20 hours.</li>
+          </ul>
+            <h4>P6: A marketing automation workflow</h4>
+          <p>Set in week 6. Due by the end of the course. A lead management workflow: the capture, the scoring, the nurturing sequence, the triggers, the human approval point and the CRM reporting. Name every trigger and every condition, say where a person approves the send, and show one test run with the record it produced.</p>
 <ul class="syllabus-list">
-          <li>Deliverable: The dashboard and the written analysis.</li>
-          <li>Marked on: The indicators are defined; the conclusions follow from the data; the dashboard is readable with a screen reader.</li>
-          <li>Time: 20 hours.</li>
-        </ul>
-        <h3>P9: A social media growth strategy</h3>
-        <p>Set in week 10. Due by the end of the course. A social media growth strategy: the positioning, the platform choice, the content plan, the community plan, the influencer plan and the measurement. Name the platform you would lead with and why, the posting rhythm, the community routine and the one number you would watch each month.</p>
+            <li>Deliverable: The workflow design and one run end to end.</li>
+            <li>Marked on: It runs end to end; the approval point is explicit; the reporting works.</li>
+            <li>Time: 20 hours.</li>
+          </ul>
+            <h4>P7: An AI-powered content marketing system</h4>
+          <p>Set in week 8. Due by the end of the course. A content system built with AI: the topic clusters, the prompts, the drafting, the fact-checking, the editorial control and the distribution plan. Describe the editorial control: who checks a draft, against what, and what happens when a claim cannot be supported.</p>
 <ul class="syllabus-list">
-          <li>Deliverable: The strategy and the content calendar.</li>
-          <li>Marked on: The plan fits the brand; the measurement is defined; the community work is real, not only posting.</li>
-          <li>Time: 20 hours.</li>
-        </ul>
-        <h3>P10: A complete integrated digital marketing campaign</h3>
-        <p>Set in week 11. Due by the end of the course. An integrated campaign: the business objective, the audience, the channels, the content, the paid media, the automation, the analytics and the management report, presented and defended.</p>
+            <li>Deliverable: The system, its prompts and three finished pieces.</li>
+            <li>Marked on: Every claim is checked; the prompts are reusable; the editorial control is described.</li>
+            <li>Time: 20 hours.</li>
+          </ul>
+            <h4>P8: A digital marketing analytics dashboard</h4>
+          <p>Set in week 8. Due by the end of the course. A dashboard in Excel, Power BI or Looker Studio: the data, the indicators, the charts, the attribution view and the recommendations a manager could act on.</p>
 <ul class="syllabus-list">
-          <li>Deliverable: The campaign plan, the assets and the presentation.</li>
-          <li>Marked on: Every channel has a job; the measurement is honest; the defence is convincing.</li>
-          <li>Time: 25 hours.</li>
-        </ul>
-        <h2>Assessment and certificate</h2>
-        <p>Weights:</p>
+            <li>Deliverable: The dashboard and the written analysis.</li>
+            <li>Marked on: The indicators are defined; the conclusions follow from the data; the dashboard is readable with a screen reader.</li>
+            <li>Time: 20 hours.</li>
+          </ul>
+            <h4>P9: A social media growth strategy</h4>
+          <p>Set in week 10. Due by the end of the course. A social media growth strategy: the positioning, the platform choice, the content plan, the community plan, the influencer plan and the measurement. Name the platform you would lead with and why, the posting rhythm, the community routine and the one number you would watch each month.</p>
 <ul class="syllabus-list">
-          <li>Advanced SEO project: 15 percent.</li>
-          <li>Advertising campaign project: 15 percent.</li>
-          <li>Analytics assignment: 15 percent.</li>
-          <li>Marketing automation project: 15 percent.</li>
-          <li>AI marketing assignment: 15 percent.</li>
-          <li>Final capstone project: 25 percent.</li>
-          <li>Total: 100 percent.</li>
-        </ul>
-        <p>The pass rule:</p>
+            <li>Deliverable: The strategy and the content calendar.</li>
+            <li>Marked on: The plan fits the brand; the measurement is defined; the community work is real, not only posting.</li>
+            <li>Time: 20 hours.</li>
+          </ul>
+            <h4>P10: A complete integrated digital marketing campaign</h4>
+          <p>Set in week 11. Due by the end of the course. An integrated campaign: the business objective, the audience, the channels, the content, the paid media, the automation, the analytics and the management report, presented and defended.</p>
 <ul class="syllabus-list">
-          <li>40 percent or more overall, and</li>
-          <li>at least 40 percent on the final capstone project, and</li>
-          <li>one capstone submitted and presented.</li>
-        </ul>
-        <p>Grades: Pass 40 to 54. Merit 55 to 69. Distinction 70 and above. The score is printed on the certificate, not only the grade. Feedback is spoken and comes within three days of each piece of work. The final practical is one capstone project, presented and defended with the examiner hearing the screen reader output, with the dashboards and campaigns shown live. The certificate states the course name and level, the length and total hours, the date of completion, the overall score and grade, the assessment method in one line, the capstone completed and the six assessment parts, a certificate ID, and the address accessibleknowledgehub@gmail.com for an employer to verify it.</p>
-        <h2>Accessibility</h2>
+            <li>Deliverable: The campaign plan, the assets and the presentation.</li>
+            <li>Marked on: Every channel has a job; the measurement is honest; the defence is convincing.</li>
+            <li>Time: 25 hours.</li>
+          </ul>
+        </div>
+        <div class="tabpanel" role="tabpanel" id="panel-assignments" aria-labelledby="tab-assignments" tabindex="0">
+          <h2>Assignments</h2>
+          <h3>Assessment and certificate</h3>
+          <p>Weights:</p>
 <ul class="syllabus-list">
-          <li>The screen reader is on from the first minute of the first class. No lesson begins with “look at the screen”.</li>
-          <li>NVDA is the default; the JAWS route is given wherever the keys or the announcements differ.</li>
-          <li>Every task is keyboard only, taught as keys named aloud in order.</li>
-          <li>The student is taught to hear the context: the dashboard or account you are in, the filter or field you are typing in, and the figure the screen reader announces</li>
-          <li>Every handout is a tagged PDF or a Word file with real headings. Every chart, image or diagram that carries meaning has alt text, and the course teaches the student to write it.</li>
-          <li>Versions are pinned: Windows 11, a browser, a Google account with access to Analytics 4 and Search Console, a Meta Business account, Excel or Power BI, Looker Studio and free accounts on the AI tools named in the course.</li>
-          <li>Extra time of 25 percent is given in every assessment by default, and more on request.</li>
-          <li>The final practical is done in the tool itself, with the examiner hearing the screen reader output. No task needs a mouse, colour, drag and drop, or an image-only question.</li>
-          <li>Class recordings and a written summary of each class are provided.</li>
-        </ul>
-        <p>Accessible Study Hub exists to teach this subject to visually impaired people, low vision people and people with disabilities. Every class in this course is built so that a visually impaired or low vision student can follow it from the first minute without asking for an exception: the screen reader is on, the keyboard does the work, and the material is written to be heard.</p>
-        <h2>What comes next</h2>
-        <p>Affiliate Marketing Complete goes deeper on earning through affiliate programmes, and Excel for Finance covers the numbers. Prompt Engineering and AI Advanced take the AI tools further.</p>
-        <h2>Disclaimer</h2>
-        <p>This course is for education. It is not advice, and nothing in it is a recommendation to act in any particular way. Every decision a student takes with what they learn here is their own. No claim in a campaign, an advertisement or a report is to be published unless it can be supported. Results are reported as they are, including the campaigns that failed, and no figure is presented without saying where it came from. No personal data is collected or used without consent. Every campaign must follow the platform policy, the Digital Personal Data Protection framework and the law that applies where the business trades, and every affiliate or sponsored placement must be disclosed.</p>
-        <h2>The six specialisation tracks</h2>
-        <p>The course carries six specialisation tracks. A participant takes the core modules and then works the track that matches their work, using that track’s subjects and its capstone.</p>
+            <li>Advanced SEO project: 15 percent.</li>
+            <li>Advertising campaign project: 15 percent.</li>
+            <li>Analytics assignment: 15 percent.</li>
+            <li>Marketing automation project: 15 percent.</li>
+            <li>AI marketing assignment: 15 percent.</li>
+            <li>Final capstone project: 25 percent.</li>
+            <li>Total: 100 percent.</li>
+          </ul>
+          <p>The pass rule:</p>
 <ul class="syllabus-list">
-          <li>Track A, Search Engine Optimisation Specialist: technical SEO, on-page, off-page, local SEO, keyword research, SEO auditing, Search Console, SEO reporting.</li>
-          <li>Track B, Performance Marketing Specialist: Google Ads, Meta Ads, campaign management, conversion tracking, retargeting, budget optimisation, performance analytics.</li>
-          <li>Track C, Social Media Marketing Specialist: strategy, content planning, community management, influencer marketing, social advertising, social analytics.</li>
-          <li>Track D, Marketing Analytics Specialist: GA4, Excel, Power BI, Looker Studio, dashboards, attribution analysis, data-driven decisions.</li>
-          <li>Track E, Affiliate Marketing Specialist: affiliate networks, niche research, content strategy, affiliate SEO, campaign tracking, conversion optimisation.</li>
-          <li>Track F, AI Digital Marketing Specialist: AI content creation, AI research, prompt engineering, AI image generation, AI video generation, marketing automation, AI analytics.</li>
-        </ul>
-        <h2>Course completion requirements</h2>
+            <li>40 percent or more overall, and</li>
+            <li>at least 40 percent on the final capstone project, and</li>
+            <li>one capstone submitted and presented.</li>
+          </ul>
+          <p>Grades: Pass 40 to 54. Merit 55 to 69. Distinction 70 and above. The score is printed on the certificate, not only the grade. Feedback is spoken and comes within three days of each piece of work. The final practical is one capstone project, presented and defended with the examiner hearing the screen reader output, with the dashboards and campaigns shown live. The certificate states the course name and level, the length and total hours, the date of completion, the overall score and grade, the assessment method in one line, the capstone completed and the six assessment parts, a certificate ID, and the address accessibleknowledgehub@gmail.com for an employer to verify it.</p>
+          <h3>Course completion requirements</h3>
 <ul class="syllabus-list">
-          <li>Complete all twenty modules.</li>
-          <li>Complete the practical on every module.</li>
-          <li>Complete at least one capstone project.</li>
-          <li>Submit the analytics assignment and the AI marketing assignment.</li>
-          <li>Pass the final assessment.</li>
-        </ul>
-        <h2>A final message for every learner</h2>
-        <p>Digital marketing is a combination of creativity, technology, communication, analytics and business strategy. None of those alone is enough: a beautiful campaign that cannot be measured is a guess, and a dashboard nobody acts on is decoration. The advanced programme is designed to help learners plan the work, run it, measure it honestly and explain the result to the person paying for it. Its objective is professionals who can create measurable value through digital platforms.</p>
-        <h2>Contact and credits</h2>
-        <p>Accessible Study Hub, Hyderabad, India Email: accessibleknowledgehub@gmail.com Prepared by Vishal Jain.</p>
+            <li>Complete all twenty modules.</li>
+            <li>Complete the practical on every module.</li>
+            <li>Complete at least one capstone project.</li>
+            <li>Submit the analytics assignment and the AI marketing assignment.</li>
+            <li>Pass the final assessment.</li>
+          </ul>
+        </div>
+      </div>
+      <h2>Disclaimer</h2>
+          <p>This course is for education. It is not advice, and nothing in it is a recommendation to act in any particular way. Every decision a student takes with what they learn here is their own. No claim in a campaign, an advertisement or a report is to be published unless it can be supported. Results are reported as they are, including the campaigns that failed, and no figure is presented without saying where it came from. No personal data is collected or used without consent. Every campaign must follow the platform policy, the Digital Personal Data Protection framework and the law that applies where the business trades, and every affiliate or sponsored placement must be disclosed.</p>
+      <h2>Contact and credits</h2>
+          <p>Accessible Study Hub, Hyderabad, India Email: accessibleknowledgehub@gmail.com Prepared by Vishal Jain.</p>
       </div>
       <p><a href="courses.html">Back to all courses</a></p>  </div>
 </main>

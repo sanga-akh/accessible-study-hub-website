@@ -11,6 +11,7 @@
 /* Applied before the page paints, so a saved choice never flashes the wrong
    colours first. The controls themselves live in site.js. */
 (function () {
+  document.documentElement.className += ' js-tabs';
   try {
     var t = window.localStorage.getItem('ash-theme');
     var s = window.localStorage.getItem('ash-text');
@@ -231,651 +232,676 @@
         <p class="lead">Advanced Computer Skills and Digital Productivity: Windows, Office, data, AI, programming, security and collaboration at a professional standard.</p>
       </div>
       <div class="syllabus">
-        <h2>About this course</h2>
-        <p>This course covers Advanced Computer Skills and Digital Productivity, for visually impaired, low vision and disabled learners who already use a computer and now need to work at a professional standard. It runs in the eighteen modules, in this order: advanced Windows and screen reader work, Word, Excel and PowerPoint in depth, Outlook, the web and Google Workspace, accessibility technology, AI tools, data analytics, programming, web and database fundamentals, cybersecurity, networking, collaboration and professional documentation. Six of the modules are given two slots each because of how much they carry, and the practical projects module closes the course. Every module carries a practice line, and the course ends with the final assessment and the capstone project.</p>
-        <h2>Course at a glance</h2>
+      <div class="course-buy">
+        <p class="course-price"><span class="visually-hidden">Rupees </span><span aria-hidden="true">Rs </span>3,000 <span class="price-mode">live with a group</span></p>
+        <p class="course-price"><span class="visually-hidden">Rupees </span><span aria-hidden="true">Rs </span>2,500 <span class="price-mode">recorded</span></p>
+        <!-- [BUY NOW BUTTON] Stage 3: a link to the enrolment form with this course and mode already filled in, plus "Or enrol by email" beside it. -->
+      </div>
+      <div class="course-tabs" data-course-tabs>
+        <div class="tablist" role="tablist" aria-label="Course sections">
+          <button type="button" role="tab" id="tab-overview" aria-controls="panel-overview" aria-selected="true" tabindex="0">Overview</button>
+          <button type="button" role="tab" id="tab-content" aria-controls="panel-content" aria-selected="false" tabindex="-1">Content</button>
+          <button type="button" role="tab" id="tab-projects" aria-controls="panel-projects" aria-selected="false" tabindex="-1">Projects</button>
+          <button type="button" role="tab" id="tab-assignments" aria-controls="panel-assignments" aria-selected="false" tabindex="-1">Assignments</button>
+        </div>
+        <div class="tabpanel" role="tabpanel" id="panel-overview" aria-labelledby="tab-overview" tabindex="0">
+          <h2>Overview</h2>
+          <h3>About this course</h3>
+          <p>This course covers Advanced Computer Skills and Digital Productivity, for visually impaired, low vision and disabled learners who already use a computer and now need to work at a professional standard. It runs in the eighteen modules, in this order: advanced Windows and screen reader work, Word, Excel and PowerPoint in depth, Outlook, the web and Google Workspace, accessibility technology, AI tools, data analytics, programming, web and database fundamentals, cybersecurity, networking, collaboration and professional documentation. Six of the modules are given two slots each because of how much they carry, and the practical projects module closes the course. Every module carries a practice line, and the course ends with the final assessment and the capstone project.</p>
+          <h3>Course at a glance</h3>
 <ul class="syllabus-list">
-          <li>Course: Advanced Computer</li>
-          <li>Group: Computer Basics</li>
-          <li>Level: Advanced</li>
-          <li>Length: 2 months, 8 weeks</li>
-          <li>Total hours: about 135 hours of student work, of which 40 are live class hours</li>
-          <li>Classes: five one-hour classes a week, Monday to Friday, so 5 live hours a week</li>
-          <li>Weekend: Saturday and Sunday are for the week’s assignment. There are no classes at the weekend.</li>
-          <li>Class length: one hour</li>
-          <li>Modules: 24, three modules a week</li>
-          <li>Format: taught screen-reader first and keyboard only, and taken live, recorded, or one to one</li>
-          <li>Screen readers: NVDA 2024 or later on Windows 11, with the JAWS 2024 route given wherever the keys differ</li>
-          <li>Class size: 12 to 15 students</li>
-          <li>Teacher ratio: one teacher to 12 students, plus a teaching assistant above 12</li>
-          <li>Coursework: one piece of assessed work every week and six projects</li>
-          <li>Fee: Rs 3,000 live</li>
-          <li>Recorded: Rs 2,500</li>
-          <li>Self coaching, one to one: Rs 3,500</li>
-          <li>Status: Coming Soon</li>
-        </ul>
-        <h2>Three ways to take this course</h2>
+            <li>Course: Advanced Computer</li>
+            <li>Group: Computer Basics</li>
+            <li>Level: Advanced</li>
+            <li>Length: 2 months, 8 weeks</li>
+            <li>Total hours: about 135 hours of student work, of which 40 are live class hours</li>
+            <li>Classes: five one-hour classes a week, Monday to Friday, so 5 live hours a week</li>
+            <li>Weekend: Saturday and Sunday are for the week’s assignment. There are no classes at the weekend.</li>
+            <li>Class length: one hour</li>
+            <li>Modules: 24, three modules a week</li>
+            <li>Format: taught screen-reader first and keyboard only, and taken live, recorded, or one to one</li>
+            <li>Screen readers: NVDA 2024 or later on Windows 11, with the JAWS 2024 route given wherever the keys differ</li>
+            <li>Class size: 12 to 15 students</li>
+            <li>Teacher ratio: one teacher to 12 students, plus a teaching assistant above 12</li>
+            <li>Coursework: one piece of assessed work every week and six projects</li>
+            <li>Fee: Rs 3,000 live</li>
+            <li>Recorded: Rs 2,500</li>
+            <li>Self coaching, one to one: Rs 3,500</li>
+            <li>Status: Coming Soon</li>
+          </ul>
+          <h3>Three ways to take this course</h3>
 <ul class="syllabus-list">
-          <li>Recorded. The classes are watched at any time, to suit the student’s own schedule.</li>
-          <li>Live stream with other members. The class runs live with a group, and the timing is decided by what suits the majority of that group.</li>
-          <li>Self coaching, one to one. The student works at a time they choose, to their own schedule, with the teacher to themselves.</li>
-        </ul>
-        <p>The three fees are in Course at a glance.</p>
-        <h2>Course objectives</h2>
-        <p>The course exists to develop advanced computer operating skills, productivity with Microsoft Office, advanced Excel and data management, professional digital communication, cloud computing and collaboration, programming and technical skills, advanced accessibility technologies, AI tools for productivity and digital workplace skills. It prepares a student for employment, freelancing and entrepreneurship, and it assumes that the student will do real work rather than watch a demonstration.</p>
-        <h2>The time this course takes</h2>
-        <p>In total the course is about 135 hours of student work, of which 40 are live class hours.</p>
-        <h2>What you will be able to do</h2>
+            <li>Recorded. The classes are watched at any time, to suit the student’s own schedule.</li>
+            <li>Live stream with other members. The class runs live with a group, and the timing is decided by what suits the majority of that group.</li>
+            <li>Self coaching, one to one. The student works at a time they choose, to their own schedule, with the teacher to themselves.</li>
+          </ul>
+          <p>The three fees are in Course at a glance.</p>
+          <h3>Course objectives</h3>
+          <p>The course exists to develop advanced computer operating skills, productivity with Microsoft Office, advanced Excel and data management, professional digital communication, cloud computing and collaboration, programming and technical skills, advanced accessibility technologies, AI tools for productivity and digital workplace skills. It prepares a student for employment, freelancing and entrepreneurship, and it assumes that the student will do real work rather than watch a demonstration.</p>
+          <h3>The time this course takes</h3>
+          <p>In total the course is about 135 hours of student work, of which 40 are live class hours.</p>
+          <h3>What you will be able to do</h3>
 <ul class="syllabus-list">
-          <li>Operate Windows independently at an advanced level.</li>
-          <li>Use screen readers efficiently in professional environments.</li>
-          <li>Create advanced documents and presentations.</li>
-          <li>Advanced data analysis in Excel.</li>
-          <li>Cloud productivity tools.</li>
-          <li>AI for professional productivity.</li>
-          <li>Understand programming and web development.</li>
-          <li>Basic database operations.</li>
-          <li>Cybersecurity and networking.</li>
-          <li>Digital collaboration platforms.</li>
-          <li>Professional digital portfolios.</li>
-          <li>Preparation for technology-enabled employment.</li>
-          <li>Independent projects and digital products.</li>
-        </ul>
-        <h2>Prerequisites</h2>
+            <li>Operate Windows independently at an advanced level.</li>
+            <li>Use screen readers efficiently in professional environments.</li>
+            <li>Create advanced documents and presentations.</li>
+            <li>Advanced data analysis in Excel.</li>
+            <li>Cloud productivity tools.</li>
+            <li>AI for professional productivity.</li>
+            <li>Understand programming and web development.</li>
+            <li>Basic database operations.</li>
+            <li>Cybersecurity and networking.</li>
+            <li>Digital collaboration platforms.</li>
+            <li>Professional digital portfolios.</li>
+            <li>Preparation for technology-enabled employment.</li>
+            <li>Independent projects and digital products.</li>
+          </ul>
+          <h3>Prerequisites</h3>
 <ul class="syllabus-list">
-          <li>You can start Windows, manage windows and move files, or you have passed Basic Computer.</li>
-          <li>You can type without looking at the keyboard.</li>
-          <li>You can start NVDA or JAWS and read a window and a dialogue box with it.</li>
-          <li>You can create and save a document in Word and enter numbers in Excel.</li>
-          <li>No programming experience is needed.</li>
-        </ul>
-        <h2>How the course is taught</h2>
+            <li>You can start Windows, manage windows and move files, or you have passed Basic Computer.</li>
+            <li>You can type without looking at the keyboard.</li>
+            <li>You can start NVDA or JAWS and read a window and a dialogue box with it.</li>
+            <li>You can create and save a document in Word and enter numbers in Excel.</li>
+            <li>No programming experience is needed.</li>
+          </ul>
+          <h3>How the course is taught</h3>
 <ul class="syllabus-list">
-          <li>Every class is demonstrated live with the screen reader speaking, and the student follows along on their own machine.</li>
-          <li>Every task is taught from the keyboard, with the keys named aloud in order. Nothing depends on a mouse, on colour, or on seeing the screen.</li>
-          <li>NVDA is the default screen reader. Where JAWS needs a different key or a different setting, both routes are given.</li>
-          <li>Every module carries a practice task in the tool. The modules in a week give that week’s practice, and the week’s single piece of assessed work is set out separately below them.</li>
-          <li>Every week carries one piece of assessed work. It is marked within three days with spoken feedback that names one thing to keep and one thing to change.</li>
-          <li>A failed project may be resubmitted once, within a week, and the resubmission is marked rather than the first attempt.</li>
-          <li>The student receives every handout as a tagged PDF or a Word file with real headings, so it can be navigated by heading with a screen reader.</li>
-        </ul>
-        <h2>Course outline</h2>
-        <p>The course runs for 8 weeks, three modules a week, and 40 one-hour classes. Classes run Monday to Friday, and Saturday and Sunday are for the week’s assignment. Module 1 is the introduction and starts from zero; the last module is integration, where no new technique is taught and the hardest task is done end to end.</p>
-        <h3>Week 1</h3>
-        <h4>Module 1: Advanced Windows operating system</h4>
+            <li>Every class is demonstrated live with the screen reader speaking, and the student follows along on their own machine.</li>
+            <li>Every task is taught from the keyboard, with the keys named aloud in order. Nothing depends on a mouse, on colour, or on seeing the screen.</li>
+            <li>NVDA is the default screen reader. Where JAWS needs a different key or a different setting, both routes are given.</li>
+            <li>Every module carries a practice task in the tool. The modules in a week give that week’s practice, and the week’s single piece of assessed work is set out separately below them.</li>
+            <li>Every week carries one piece of assessed work. It is marked within three days with spoken feedback that names one thing to keep and one thing to change.</li>
+            <li>A failed project may be resubmitted once, within a week, and the resubmission is marked rather than the first attempt.</li>
+            <li>The student receives every handout as a tagged PDF or a Word file with real headings, so it can be navigated by heading with a screen reader.</li>
+          </ul>
+          <h3>Accessibility</h3>
 <ul class="syllabus-list">
-          <li>advanced Windows navigation</li>
-          <li>managing multiple applications</li>
-          <li>advanced File Explorer operations</li>
-          <li>file extensions and file associations</li>
-          <li>managing system settings</li>
-          <li>the Windows accessibility settings</li>
-          <li>advanced keyboard shortcuts</li>
-          <li>Task Manager and process management</li>
-          <li>managing startup applications</li>
-          <li>installing and uninstalling software</li>
-          <li>Windows Update management</li>
-          <li>managing storage and disk space</li>
-          <li>user accounts</li>
-          <li>managing permissions</li>
-          <li>system backup and restore</li>
-          <li>advanced troubleshooting</li>
-          <li>Command Prompt fundamentals</li>
-          <li>Windows PowerShell</li>
-        </ul>
-        <h4>Practice in the tool:</h4>
-        <p>open Task Manager, end one process, disable two startup applications,</p>
-        <p>and record the change in start-up time</p>
-        <h4>Module 2: Advanced screen reader skills</h4>
+            <li>The screen reader is on from the first minute of the first class. No lesson begins with “look at the screen”.</li>
+            <li>NVDA is the default; the JAWS route is given wherever the keys or the announcements differ.</li>
+            <li>Every task is keyboard only, taught as keys named aloud in order.</li>
+            <li>The student is taught to hear the context: the dialog name, the tab and the control that has focus, and the state of a checkbox or a list item.</li>
+            <li>Every handout is a tagged PDF or a Word file with real headings. Every chart, image or diagram that carries meaning has alt text, and the course teaches the student to write it.</li>
+            <li>Versions are pinned: Windows 11, NVDA 2024 or later, JAWS 2024 or later, Microsoft Edge or Chrome current version.</li>
+            <li>Extra time of 25 percent is given in every assessment by default, and more on request.</li>
+            <li>The final practical is done in the tool itself, with the examiner hearing the screen reader output. No task needs a mouse, colour, drag and drop, or an image-only question.</li>
+            <li>Class recordings and a written summary of each class are provided.</li>
+          </ul>
+          <p>Accessible Study Hub exists to teach this subject to visually impaired people, low vision people and people with disabilities. Every class in this course is built so that a visually impaired or low vision student can follow it from the first minute without asking for an exception: the screen reader is on, the keyboard does the work, and the material is written to be heard.</p>
+          <h3>What comes next</h3>
+          <p>There is no further Computer Basics course in the catalogue. A student who wants a work skill next should take Google Workspace or Microsoft Excel Basic. This course does not repeat switching on, windows, files and folders, typing, the internet or email.</p>
+          <h3>Accessibility-first teaching methodology</h3>
+          <p>Instruction is keyboard-first and practical throughout. Materials are screen-reader friendly, and every step is explained verbally. Exercises are demonstrated in both JAWS and NVDA. Low-vision students are given text and display settings that suit them, with high-contrast materials. Assignments and examinations are accessible, the methods are flexible enough for different disabilities, the examples are real work, and the learning is project-based and independent.</p>
+          <h3>Important note</h3>
+          <p>Some professional applications, especially Power BI Desktop, Tableau and certain advanced developer interfaces, may have accessibility limitations. Students are taught accessible workflows, alternatives and independent verification rather than being promised complete screen-reader compatibility.</p>
+        </div>
+        <div class="tabpanel" role="tabpanel" id="panel-content" aria-labelledby="tab-content" tabindex="0">
+          <h2>Content</h2>
+          <h3>Course outline</h3>
+          <p>The course runs for 8 weeks, three modules a week, and 40 one-hour classes. Classes run Monday to Friday, and Saturday and Sunday are for the week’s assignment. Module 1 is the introduction and starts from zero; the last module is integration, where no new technique is taught and the hardest task is done end to end.</p>
+            <h4>Week 1</h4>
+            <h5>Module 1: Advanced Windows operating system</h5>
 <ul class="syllabus-list">
-          <li>advanced JAWS navigation</li>
-          <li>advanced NVDA navigation</li>
-          <li>screen reader configuration</li>
-          <li>customising keyboard commands</li>
-          <li>the virtual cursor and focus mode</li>
-          <li>reading tables and complex documents</li>
-          <li>navigating web applications</li>
-          <li>dynamic web content</li>
-          <li>ARIA labels and roles</li>
-          <li>complex forms</li>
-          <li>screen reader interaction with Microsoft Office</li>
-          <li>advanced browser accessibility</li>
-          <li>OCR features</li>
-          <li>screen recognition</li>
-          <li>accessible PDF navigation</li>
-          <li>troubleshooting</li>
-          <li>identifying an inaccessible application</li>
-          <li>screen reader productivity</li>
-        </ul>
-        <h4>Practice in the tool:</h4>
-        <p>configure both NVDA and JAWS to your own settings, then read a</p>
-        <p>complex table, a complex form and an inaccessible page, and write what made the last one fail</p>
-        <h4>Module 3: Advanced Microsoft Word</h4>
+            <li>advanced Windows navigation</li>
+            <li>managing multiple applications</li>
+            <li>advanced File Explorer operations</li>
+            <li>file extensions and file associations</li>
+            <li>managing system settings</li>
+            <li>the Windows accessibility settings</li>
+            <li>advanced keyboard shortcuts</li>
+            <li>Task Manager and process management</li>
+            <li>managing startup applications</li>
+            <li>installing and uninstalling software</li>
+            <li>Windows Update management</li>
+            <li>managing storage and disk space</li>
+            <li>user accounts</li>
+            <li>managing permissions</li>
+            <li>system backup and restore</li>
+            <li>advanced troubleshooting</li>
+            <li>Command Prompt fundamentals</li>
+            <li>Windows PowerShell</li>
+          </ul>
+            <h5>Practice in the tool:</h5>
+          <p>open Task Manager, end one process, disable two startup applications,</p>
+          <p>and record the change in start-up time</p>
+            <h5>Module 2: Advanced screen reader skills</h5>
 <ul class="syllabus-list">
-          <li>advanced formatting</li>
-          <li>styles and document themes</li>
-          <li>professional reports</li>
-          <li>advanced page layout</li>
-          <li>section and page breaks</li>
-          <li>headers and footers</li>
-          <li>an automatic table of contents</li>
-          <li>footnotes and endnotes</li>
-          <li>citations and bibliographies</li>
-          <li>mail merge</li>
-          <li>advanced tables</li>
-          <li>track changes</li>
-          <li>comments and collaboration</li>
-          <li>document protection</li>
-          <li>templates</li>
-          <li>creating accessible documents</li>
-          <li>working with large documents</li>
-          <li>PDF conversion and accessibility</li>
-          <li>advanced shortcuts</li>
-        </ul>
-        <h4>Practice in the tool:</h4>
-        <p>produce a structured research document with a table of contents,</p>
-        <p>citations, a bibliography and tracked changes, then a mail merge of personalised letters from a spreadsheet</p>
-        <h4>This week’s assessed work: P1, The professional business report.</h4>
-        <p>The brief, the</p>
-        <p>deliverable and the marking criteria are set out in full under The six projects.</p>
-        <h3>Week 2</h3>
-        <h4>Module 4: Advanced Microsoft Excel: data fundamentals</h4>
+            <li>advanced JAWS navigation</li>
+            <li>advanced NVDA navigation</li>
+            <li>screen reader configuration</li>
+            <li>customising keyboard commands</li>
+            <li>the virtual cursor and focus mode</li>
+            <li>reading tables and complex documents</li>
+            <li>navigating web applications</li>
+            <li>dynamic web content</li>
+            <li>ARIA labels and roles</li>
+            <li>complex forms</li>
+            <li>screen reader interaction with Microsoft Office</li>
+            <li>advanced browser accessibility</li>
+            <li>OCR features</li>
+            <li>screen recognition</li>
+            <li>accessible PDF navigation</li>
+            <li>troubleshooting</li>
+            <li>identifying an inaccessible application</li>
+            <li>screen reader productivity</li>
+          </ul>
+            <h5>Practice in the tool:</h5>
+          <p>configure both NVDA and JAWS to your own settings, then read a</p>
+          <p>complex table, a complex form and an inaccessible page, and write what made the last one fail</p>
+            <h5>Module 3: Advanced Microsoft Word</h5>
 <ul class="syllabus-list">
-          <li>advanced cell formatting</li>
-          <li>conditional formatting</li>
-          <li>data validation</li>
-          <li>named ranges</li>
-          <li>freeze panes</li>
-          <li>sorting and filtering</li>
-          <li>advanced find and replace</li>
-          <li>managing large datasets</li>
-          <li>IF and nested IF</li>
-          <li>IFS</li>
-          <li>AND and OR</li>
-          <li>SUMIF and SUMIFS</li>
-          <li>COUNTIF and COUNTIFS</li>
-          <li>AVERAGEIF and AVERAGEIFS</li>
-          <li>VLOOKUP</li>
-          <li>HLOOKUP</li>
-          <li>XLOOKUP</li>
-          <li>INDEX and MATCH</li>
-          <li>IFERROR</li>
-          <li>LEFT, RIGHT and MID</li>
-          <li>LEN and TRIM</li>
-          <li>CONCAT and TEXTJOIN</li>
-          <li>TODAY and NOW</li>
-          <li>DATE and YEAR</li>
-          <li>ROUND and ROUNDUP</li>
-          <li>SUBTOTAL</li>
-          <li>FILTER and UNIQUE</li>
-        </ul>
-        <h4>Practice in the tool:</h4>
-        <p>build a supplied messy dataset into a clean table, then write eight formulas</p>
-        <p>covering conditional logic, a lookup and a conditional sum, and prove each against a hand total</p>
-        <h4>Module 5: Advanced Microsoft Excel: analysis and dashboards</h4>
+            <li>advanced formatting</li>
+            <li>styles and document themes</li>
+            <li>professional reports</li>
+            <li>advanced page layout</li>
+            <li>section and page breaks</li>
+            <li>headers and footers</li>
+            <li>an automatic table of contents</li>
+            <li>footnotes and endnotes</li>
+            <li>citations and bibliographies</li>
+            <li>mail merge</li>
+            <li>advanced tables</li>
+            <li>track changes</li>
+            <li>comments and collaboration</li>
+            <li>document protection</li>
+            <li>templates</li>
+            <li>creating accessible documents</li>
+            <li>working with large documents</li>
+            <li>PDF conversion and accessibility</li>
+            <li>advanced shortcuts</li>
+          </ul>
+            <h5>Practice in the tool:</h5>
+          <p>produce a structured research document with a table of contents,</p>
+          <p>citations, a bibliography and tracked changes, then a mail merge of personalised letters from a spreadsheet</p>
+            <h5>This week’s assessed work: P1, The professional business report.</h5>
+          <p>The brief, the</p>
+          <p>deliverable and the marking criteria are set out in full under The six projects.</p>
+            <h4>Week 2</h4>
+            <h5>Module 4: Advanced Microsoft Excel: data fundamentals</h5>
 <ul class="syllabus-list">
-          <li>data cleaning</li>
-          <li>removing duplicates</li>
-          <li>text to columns</li>
-          <li>flash fill</li>
-          <li>pivot tables</li>
-          <li>pivot charts</li>
-          <li>advanced filtering</li>
-          <li>what-if analysis</li>
-          <li>goal seek</li>
-          <li>data consolidation</li>
-          <li>financial analysis in Excel</li>
-          <li>dashboard creation</li>
-          <li>an introduction to Power Query</li>
-          <li>an introduction to macros</li>
-          <li>an introduction to VBA</li>
-        </ul>
-        <h4>Practice in the tool:</h4>
-        <p>build a pivot table and a pivot chart, then a one-page dashboard for the</p>
-        <p>employee salary data, with every number traced back to the source</p>
-        <h4>Module 6: Advanced Microsoft PowerPoint</h4>
+            <li>advanced cell formatting</li>
+            <li>conditional formatting</li>
+            <li>data validation</li>
+            <li>named ranges</li>
+            <li>freeze panes</li>
+            <li>sorting and filtering</li>
+            <li>advanced find and replace</li>
+            <li>managing large datasets</li>
+            <li>IF and nested IF</li>
+            <li>IFS</li>
+            <li>AND and OR</li>
+            <li>SUMIF and SUMIFS</li>
+            <li>COUNTIF and COUNTIFS</li>
+            <li>AVERAGEIF and AVERAGEIFS</li>
+            <li>VLOOKUP</li>
+            <li>HLOOKUP</li>
+            <li>XLOOKUP</li>
+            <li>INDEX and MATCH</li>
+            <li>IFERROR</li>
+            <li>LEFT, RIGHT and MID</li>
+            <li>LEN and TRIM</li>
+            <li>CONCAT and TEXTJOIN</li>
+            <li>TODAY and NOW</li>
+            <li>DATE and YEAR</li>
+            <li>ROUND and ROUNDUP</li>
+            <li>SUBTOTAL</li>
+            <li>FILTER and UNIQUE</li>
+          </ul>
+            <h5>Practice in the tool:</h5>
+          <p>build a supplied messy dataset into a clean table, then write eight formulas</p>
+          <p>covering conditional logic, a lookup and a conditional sum, and prove each against a hand total</p>
+            <h5>Module 5: Advanced Microsoft Excel: analysis and dashboards</h5>
 <ul class="syllabus-list">
-          <li>professional presentation design</li>
-          <li>the slide master</li>
-          <li>custom layouts</li>
-          <li>advanced themes</li>
-          <li>SmartArt</li>
-          <li>advanced tables and charts</li>
-          <li>data visualisation</li>
-          <li>animations and transitions</li>
-          <li>hyperlinks and action buttons</li>
-          <li>speaker notes</li>
-          <li>presenter view</li>
-          <li>recording presentations</li>
-          <li>interactive presentations</li>
-          <li>accessible slide design</li>
-          <li>screen reader navigation in PowerPoint</li>
-          <li>exporting to PDF and video</li>
-        </ul>
-        <h4>Practice in the tool:</h4>
-        <p>build a corporate presentation on the slide master with a chart from Excel,</p>
-        <p>then record it, export it to PDF, and check it with the accessibility checker</p>
-        <h4>This week’s assessed work: P2, The employee salary dashboard.</h4>
-        <p>The brief, the deliverable</p>
-        <p>and the marking criteria are set out in full under The six projects.</p>
-        <h3>Week 3</h3>
-        <h4>Module 7: Microsoft Outlook and professional communication</h4>
+            <li>data cleaning</li>
+            <li>removing duplicates</li>
+            <li>text to columns</li>
+            <li>flash fill</li>
+            <li>pivot tables</li>
+            <li>pivot charts</li>
+            <li>advanced filtering</li>
+            <li>what-if analysis</li>
+            <li>goal seek</li>
+            <li>data consolidation</li>
+            <li>financial analysis in Excel</li>
+            <li>dashboard creation</li>
+            <li>an introduction to Power Query</li>
+            <li>an introduction to macros</li>
+            <li>an introduction to VBA</li>
+          </ul>
+            <h5>Practice in the tool:</h5>
+          <p>build a pivot table and a pivot chart, then a one-page dashboard for the</p>
+          <p>employee salary data, with every number traced back to the source</p>
+            <h5>Module 6: Advanced Microsoft PowerPoint</h5>
 <ul class="syllabus-list">
-          <li>an introduction to Outlook</li>
-          <li>multiple email accounts</li>
-          <li>advanced email management</li>
-          <li>email rules</li>
-          <li>folders and categories</li>
-          <li>signatures</li>
-          <li>calendar management</li>
-          <li>scheduling meetings</li>
-          <li>contacts</li>
-          <li>tasks and reminders</li>
-          <li>meeting invitations</li>
-          <li>Teams integration</li>
-          <li>professional email etiquette</li>
-          <li>screen reader accessibility in Outlook</li>
-        </ul>
-        <h4>Practice in the tool:</h4>
-        <p>run three inbox rules on a supplied mailbox, book a meeting with two</p>
-        <p>attendees, and write one professional email that gets a reply</p>
-        <h4>Module 8: Advanced internet and web applications</h4>
+            <li>professional presentation design</li>
+            <li>the slide master</li>
+            <li>custom layouts</li>
+            <li>advanced themes</li>
+            <li>SmartArt</li>
+            <li>advanced tables and charts</li>
+            <li>data visualisation</li>
+            <li>animations and transitions</li>
+            <li>hyperlinks and action buttons</li>
+            <li>speaker notes</li>
+            <li>presenter view</li>
+            <li>recording presentations</li>
+            <li>interactive presentations</li>
+            <li>accessible slide design</li>
+            <li>screen reader navigation in PowerPoint</li>
+            <li>exporting to PDF and video</li>
+          </ul>
+            <h5>Practice in the tool:</h5>
+          <p>build a corporate presentation on the slide master with a chart from Excel,</p>
+          <p>then record it, export it to PDF, and check it with the accessibility checker</p>
+            <h5>This week’s assessed work: P2, The employee salary dashboard.</h5>
+          <p>The brief, the deliverable</p>
+          <p>and the marking criteria are set out in full under The six projects.</p>
+            <h4>Week 3</h4>
+            <h5>Module 7: Microsoft Outlook and professional communication</h5>
 <ul class="syllabus-list">
-          <li>advanced browser settings</li>
-          <li>multiple browser profiles</li>
-          <li>extensions</li>
-          <li>password management</li>
-          <li>cookies and privacy</li>
-          <li>download and upload management</li>
-          <li>cloud-based applications</li>
-          <li>web forms and complex interfaces</li>
-          <li>advanced Google search techniques</li>
-          <li>web applications with a screen reader</li>
-          <li>browser developer tools fundamentals</li>
-          <li>troubleshooting web accessibility</li>
-          <li>managing digital accounts</li>
-          <li>secure online transactions</li>
-        </ul>
-        <h4>Practice in the tool:</h4>
-        <p>set up two browser profiles, audit five extensions for the access they take,</p>
-        <p>and complete one complex web form with the screen reader alone</p>
-        <h4>Module 9: Google Workspace and cloud productivity</h4>
+            <li>an introduction to Outlook</li>
+            <li>multiple email accounts</li>
+            <li>advanced email management</li>
+            <li>email rules</li>
+            <li>folders and categories</li>
+            <li>signatures</li>
+            <li>calendar management</li>
+            <li>scheduling meetings</li>
+            <li>contacts</li>
+            <li>tasks and reminders</li>
+            <li>meeting invitations</li>
+            <li>Teams integration</li>
+            <li>professional email etiquette</li>
+            <li>screen reader accessibility in Outlook</li>
+          </ul>
+            <h5>Practice in the tool:</h5>
+          <p>run three inbox rules on a supplied mailbox, book a meeting with two</p>
+          <p>attendees, and write one professional email that gets a reply</p>
+            <h5>Module 8: Advanced internet and web applications</h5>
 <ul class="syllabus-list">
-          <li>an introduction to Google Workspace</li>
-          <li>advanced Gmail</li>
-          <li>Drive</li>
-          <li>Docs</li>
-          <li>Sheets</li>
-          <li>Slides</li>
-          <li>Forms</li>
-          <li>Calendar</li>
-          <li>Meet</li>
-          <li>Contacts</li>
-          <li>file sharing and permissions</li>
-          <li>real-time collaboration</li>
-          <li>cloud storage management</li>
-          <li>screen reader accessibility in Google Workspace</li>
-        </ul>
-        <h4>Practice in the tool:</h4>
-        <p>build a shared workspace with a folder structure, a Form, a Sheet and a</p>
-        <p>Doc, invite a partner as comment-only, and check what they can and cannot do</p>
-        <h4>This week’s assessed work: P3, The sales performance analysis.</h4>
-        <p>The brief, the deliverable</p>
-        <p>and the marking criteria are set out in full under The six projects.</p>
-        <h3>Week 4</h3>
-        <h4>Module 10: Advanced accessibility technology: tools</h4>
+            <li>advanced browser settings</li>
+            <li>multiple browser profiles</li>
+            <li>extensions</li>
+            <li>password management</li>
+            <li>cookies and privacy</li>
+            <li>download and upload management</li>
+            <li>cloud-based applications</li>
+            <li>web forms and complex interfaces</li>
+            <li>advanced Google search techniques</li>
+            <li>web applications with a screen reader</li>
+            <li>browser developer tools fundamentals</li>
+            <li>troubleshooting web accessibility</li>
+            <li>managing digital accounts</li>
+            <li>secure online transactions</li>
+          </ul>
+            <h5>Practice in the tool:</h5>
+          <p>set up two browser profiles, audit five extensions for the access they take,</p>
+          <p>and complete one complex web form with the screen reader alone</p>
+            <h5>Module 9: Google Workspace and cloud productivity</h5>
 <ul class="syllabus-list">
-          <li>understanding assistive technology</li>
-          <li>advanced JAWS features</li>
-          <li>advanced NVDA features</li>
-          <li>braille display integration</li>
-          <li>refreshable braille</li>
-          <li>screen magnification</li>
-          <li>Windows Magnifier</li>
-          <li>ZoomText</li>
-          <li>OCR and document recognition</li>
-          <li>text to speech</li>
-          <li>speech recognition</li>
-          <li>Voice Access</li>
-          <li>accessible PDF tools</li>
-          <li>accessible note-taking applications</li>
-        </ul>
-        <h4>Practice in the tool:</h4>
-        <p>connect a braille display or the emulator, run OCR on a scanned page,</p>
-        <p>and compare the three magnification routes on the same task</p>
-        <h4>Module 11: Advanced accessibility technology: standards and testing</h4>
+            <li>an introduction to Google Workspace</li>
+            <li>advanced Gmail</li>
+            <li>Drive</li>
+            <li>Docs</li>
+            <li>Sheets</li>
+            <li>Slides</li>
+            <li>Forms</li>
+            <li>Calendar</li>
+            <li>Meet</li>
+            <li>Contacts</li>
+            <li>file sharing and permissions</li>
+            <li>real-time collaboration</li>
+            <li>cloud storage management</li>
+            <li>screen reader accessibility in Google Workspace</li>
+          </ul>
+            <h5>Practice in the tool:</h5>
+          <p>build a shared workspace with a folder structure, a Form, a Sheet and a</p>
+          <p>Doc, invite a partner as comment-only, and check what they can and cannot do</p>
+            <h5>This week’s assessed work: P3, The sales performance analysis.</h5>
+          <p>The brief, the deliverable</p>
+          <p>and the marking criteria are set out in full under The six projects.</p>
+            <h4>Week 4</h4>
+            <h5>Module 10: Advanced accessibility technology: tools</h5>
 <ul class="syllabus-list">
-          <li>accessible coding environments</li>
-          <li>testing software accessibility</li>
-          <li>an introduction to WCAG</li>
-          <li>the WCAG principles in plain words</li>
-          <li>inclusive technology standards</li>
-          <li>writing an accessibility finding</li>
-          <li>what a defect report needs</li>
-          <li>what to tell a developer</li>
-          <li>what an organisation must publish</li>
-        </ul>
-        <h4>Practice in the tool:</h4>
-        <p>test one supplied application against the WCAG principles, and write three</p>
-        <p>findings a developer could act on</p>
-        <h4>Module 12: Artificial intelligence and productivity tools: working with them</h4>
+            <li>understanding assistive technology</li>
+            <li>advanced JAWS features</li>
+            <li>advanced NVDA features</li>
+            <li>braille display integration</li>
+            <li>refreshable braille</li>
+            <li>screen magnification</li>
+            <li>Windows Magnifier</li>
+            <li>ZoomText</li>
+            <li>OCR and document recognition</li>
+            <li>text to speech</li>
+            <li>speech recognition</li>
+            <li>Voice Access</li>
+            <li>accessible PDF tools</li>
+            <li>accessible note-taking applications</li>
+          </ul>
+            <h5>Practice in the tool:</h5>
+          <p>connect a braille display or the emulator, run OCR on a scanned page,</p>
+          <p>and compare the three magnification routes on the same task</p>
+            <h5>Module 11: Advanced accessibility technology: standards and testing</h5>
 <ul class="syllabus-list">
-          <li>generative AI</li>
-          <li>advanced ChatGPT usage</li>
-          <li>Google Gemini</li>
-          <li>Microsoft Copilot</li>
-          <li>Claude</li>
-          <li>prompt engineering</li>
-          <li>AI for document creation</li>
-          <li>AI for Excel formulas</li>
-          <li>AI for data analysis</li>
-          <li>AI for presentations</li>
-        </ul>
-        <h4>Practice in the tool:</h4>
-        <p>use three assistants on the same task, record where each was wrong, and</p>
-        <p>write the prompt that fixed the worst of them</p>
-        <h4>This week’s assessed work: P4, The corporate presentation.</h4>
-        <p>The brief, the deliverable and</p>
-        <p>the marking criteria are set out in full under The six projects.</p>
-        <h3>Week 5</h3>
-        <h4>Module 13: Artificial intelligence and productivity tools: limits and security</h4>
+            <li>accessible coding environments</li>
+            <li>testing software accessibility</li>
+            <li>an introduction to WCAG</li>
+            <li>the WCAG principles in plain words</li>
+            <li>inclusive technology standards</li>
+            <li>writing an accessibility finding</li>
+            <li>what a defect report needs</li>
+            <li>what to tell a developer</li>
+            <li>what an organisation must publish</li>
+          </ul>
+            <h5>Practice in the tool:</h5>
+          <p>test one supplied application against the WCAG principles, and write three</p>
+          <p>findings a developer could act on</p>
+            <h5>Module 12: Artificial intelligence and productivity tools: working with them</h5>
 <ul class="syllabus-list">
-          <li>AI for research</li>
-          <li>AI for email writing</li>
-          <li>AI for coding</li>
-          <li>voice-based AI applications</li>
-          <li>AI-based image description</li>
-          <li>AI-based document reading</li>
-          <li>AI automation</li>
-          <li>limitations and responsible usage</li>
-          <li>data privacy and AI security</li>
-          <li>what must never be pasted</li>
-          <li>a written rule for the workplace</li>
-        </ul>
-        <h4>Practice in the tool:</h4>
-        <p>write a one-page rule for what may and may not be given to an AI tool at</p>
-        <p>work, and apply it to five supplied examples</p>
-        <h4>Module 14: Data analytics and visualisation: analysis</h4>
+            <li>generative AI</li>
+            <li>advanced ChatGPT usage</li>
+            <li>Google Gemini</li>
+            <li>Microsoft Copilot</li>
+            <li>Claude</li>
+            <li>prompt engineering</li>
+            <li>AI for document creation</li>
+            <li>AI for Excel formulas</li>
+            <li>AI for data analysis</li>
+            <li>AI for presentations</li>
+          </ul>
+            <h5>Practice in the tool:</h5>
+          <p>use three assistants on the same task, record where each was wrong, and</p>
+          <p>write the prompt that fixed the worst of them</p>
+            <h5>This week’s assessed work: P4, The corporate presentation.</h5>
+          <p>The brief, the deliverable and</p>
+          <p>the marking criteria are set out in full under The six projects.</p>
+            <h4>Week 5</h4>
+            <h5>Module 13: Artificial intelligence and productivity tools: limits and security</h5>
 <ul class="syllabus-list">
-          <li>an introduction to data analytics</li>
-          <li>types of data</li>
-          <li>data collection</li>
-          <li>data cleaning</li>
-          <li>data organisation</li>
-          <li>data analysis in Excel</li>
-          <li>interpreting data and business reports</li>
-          <li>presenting analytical findings</li>
-        </ul>
-        <h4>Practice in the tool:</h4>
-        <p>take a supplied business dataset from raw to a written finding in five</p>
-        <p>sentences, with every number traceable</p>
-        <h4>Module 15: Data analytics and visualisation: tools</h4>
+            <li>AI for research</li>
+            <li>AI for email writing</li>
+            <li>AI for coding</li>
+            <li>voice-based AI applications</li>
+            <li>AI-based image description</li>
+            <li>AI-based document reading</li>
+            <li>AI automation</li>
+            <li>limitations and responsible usage</li>
+            <li>data privacy and AI security</li>
+            <li>what must never be pasted</li>
+            <li>a written rule for the workplace</li>
+          </ul>
+            <h5>Practice in the tool:</h5>
+          <p>write a one-page rule for what may and may not be given to an AI tool at</p>
+          <p>work, and apply it to five supplied examples</p>
+            <h5>Module 14: Data analytics and visualisation: analysis</h5>
 <ul class="syllabus-list">
-          <li>an introduction to Power BI</li>
-          <li>Power BI Desktop</li>
-          <li>importing data</li>
-          <li>data modelling</li>
-          <li>an introduction to DAX</li>
-          <li>creating reports</li>
-          <li>creating dashboards</li>
-          <li>an introduction to Tableau</li>
-          <li>business intelligence fundamentals</li>
-          <li>accessible data visualisation</li>
-          <li>what each tool can and cannot do with a screen reader</li>
-        </ul>
-        <h4>Practice in the tool:</h4>
-        <p>build the same one-page report in Power BI and in Tableau, then write</p>
-        <p>honestly what a screen reader could and could not reach in each</p>
-        <h4>This week’s assessed work: P5, The shared workspace.</h4>
-        <p>The brief, the deliverable and the</p>
-        <p>marking criteria are set out in full under The six projects.</p>
-        <h3>Week 6</h3>
-        <h4>Module 16: Introduction to programming: the basics</h4>
+            <li>an introduction to data analytics</li>
+            <li>types of data</li>
+            <li>data collection</li>
+            <li>data cleaning</li>
+            <li>data organisation</li>
+            <li>data analysis in Excel</li>
+            <li>interpreting data and business reports</li>
+            <li>presenting analytical findings</li>
+          </ul>
+            <h5>Practice in the tool:</h5>
+          <p>take a supplied business dataset from raw to a written finding in five</p>
+          <p>sentences, with every number traceable</p>
+            <h5>Module 15: Data analytics and visualisation: tools</h5>
 <ul class="syllabus-list">
-          <li>an introduction to programming</li>
-          <li>programming languages</li>
-          <li>an introduction to Python</li>
-          <li>installing Python</li>
-          <li>Python editors</li>
-          <li>variables and data types</li>
-          <li>operators</li>
-          <li>conditional statements</li>
-          <li>loops</li>
-          <li>functions</li>
-        </ul>
-        <h4>Practice in the tool:</h4>
-        <p>write a program with a loop, a condition and a function, run it from the</p>
-        <p>terminal, and read the output aloud</p>
-        <h4>Module 17: Introduction to programming: data and files</h4>
+            <li>an introduction to Power BI</li>
+            <li>Power BI Desktop</li>
+            <li>importing data</li>
+            <li>data modelling</li>
+            <li>an introduction to DAX</li>
+            <li>creating reports</li>
+            <li>creating dashboards</li>
+            <li>an introduction to Tableau</li>
+            <li>business intelligence fundamentals</li>
+            <li>accessible data visualisation</li>
+            <li>what each tool can and cannot do with a screen reader</li>
+          </ul>
+            <h5>Practice in the tool:</h5>
+          <p>build the same one-page report in Power BI and in Tableau, then write</p>
+          <p>honestly what a screen reader could and could not reach in each</p>
+            <h5>This week’s assessed work: P5, The shared workspace.</h5>
+          <p>The brief, the deliverable and the</p>
+          <p>marking criteria are set out in full under The six projects.</p>
+            <h4>Week 6</h4>
+            <h5>Module 16: Introduction to programming: the basics</h5>
 <ul class="syllabus-list">
-          <li>lists and tuples</li>
-          <li>dictionaries and sets</li>
-          <li>string manipulation</li>
-          <li>file handling</li>
-          <li>exception handling</li>
-          <li>modules</li>
-          <li>libraries</li>
-          <li>simple Python projects</li>
-          <li>using AI for programming assistance</li>
-          <li>writing accessible code</li>
-        </ul>
-        <h4>Practice in the tool:</h4>
-        <p>write a program that reads a supplied CSV into a dictionary, totals a</p>
-        <p>column and writes the result to a file, with the errors handled</p>
-        <h4>Module 18: Web development and database fundamentals: the web</h4>
+            <li>an introduction to programming</li>
+            <li>programming languages</li>
+            <li>an introduction to Python</li>
+            <li>installing Python</li>
+            <li>Python editors</li>
+            <li>variables and data types</li>
+            <li>operators</li>
+            <li>conditional statements</li>
+            <li>loops</li>
+            <li>functions</li>
+          </ul>
+            <h5>Practice in the tool:</h5>
+          <p>write a program with a loop, a condition and a function, run it from the</p>
+          <p>terminal, and read the output aloud</p>
+            <h5>Module 17: Introduction to programming: data and files</h5>
 <ul class="syllabus-list">
-          <li>an introduction to web development</li>
-          <li>advanced HTML</li>
-          <li>CSS fundamentals</li>
-          <li>JavaScript fundamentals</li>
-          <li>responsive web design</li>
-          <li>website accessibility</li>
-          <li>an introduction to backend development</li>
-          <li>understanding APIs</li>
-        </ul>
-        <h4>Practice in the tool:</h4>
-        <p>build a two-page site with real headings, a form and alt text, then test it</p>
-        <p>with a screen reader and fix what you find</p>
-        <h4>This week’s assessed work: P6, The independent technology project.</h4>
-        <p>The brief, the</p>
-        <p>deliverable and the marking criteria are set out in full under The six projects.</p>
-        <h3>Week 7</h3>
-        <h4>Module 19: Web development and database fundamentals: databases</h4>
+            <li>lists and tuples</li>
+            <li>dictionaries and sets</li>
+            <li>string manipulation</li>
+            <li>file handling</li>
+            <li>exception handling</li>
+            <li>modules</li>
+            <li>libraries</li>
+            <li>simple Python projects</li>
+            <li>using AI for programming assistance</li>
+            <li>writing accessible code</li>
+          </ul>
+            <h5>Practice in the tool:</h5>
+          <p>write a program that reads a supplied CSV into a dictionary, totals a</p>
+          <p>column and writes the result to a file, with the errors handled</p>
+            <h5>Module 18: Web development and database fundamentals: the web</h5>
 <ul class="syllabus-list">
-          <li>an introduction to SQL</li>
-          <li>database tables</li>
-          <li>database queries</li>
-          <li>INSERT, UPDATE and DELETE</li>
-          <li>database relationships</li>
-          <li>an introduction to MySQL</li>
-          <li>connecting an application with a database</li>
-          <li>basic website deployment</li>
-        </ul>
-        <h4>Practice in the tool:</h4>
-        <p>create a table, insert five rows, query them back, update one and delete</p>
-        <p>one, and explain what a relationship is in one sentence</p>
-        <h4>Module 20: Cybersecurity and advanced digital safety</h4>
+            <li>an introduction to web development</li>
+            <li>advanced HTML</li>
+            <li>CSS fundamentals</li>
+            <li>JavaScript fundamentals</li>
+            <li>responsive web design</li>
+            <li>website accessibility</li>
+            <li>an introduction to backend development</li>
+            <li>understanding APIs</li>
+          </ul>
+            <h5>Practice in the tool:</h5>
+          <p>build a two-page site with real headings, a form and alt text, then test it</p>
+          <p>with a screen reader and fix what you find</p>
+            <h5>This week’s assessed work: P6, The independent technology project.</h5>
+          <p>The brief, the</p>
+          <p>deliverable and the marking criteria are set out in full under The six projects.</p>
+            <h4>Week 7</h4>
+            <h5>Module 19: Web development and database fundamentals: databases</h5>
 <ul class="syllabus-list">
-          <li>advanced cybersecurity fundamentals</li>
-          <li>network security</li>
-          <li>malware and ransomware</li>
-          <li>phishing and social engineering</li>
-          <li>identity theft</li>
-          <li>password security</li>
-          <li>multi-factor authentication</li>
-          <li>data encryption</li>
-          <li>secure file sharing</li>
-          <li>cloud security</li>
-          <li>browser security</li>
-          <li>mobile security</li>
-          <li>privacy settings</li>
-          <li>safe remote access</li>
-          <li>data backup and recovery</li>
-          <li>incident reporting and response</li>
-        </ul>
-        <h4>Practice in the tool:</h4>
-        <p>run the security checklist on your own machine and accounts, then write</p>
-        <p>the first-hour plan for a supplied incident</p>
-        <h4>Module 21: Networking and computer systems</h4>
+            <li>an introduction to SQL</li>
+            <li>database tables</li>
+            <li>database queries</li>
+            <li>INSERT, UPDATE and DELETE</li>
+            <li>database relationships</li>
+            <li>an introduction to MySQL</li>
+            <li>connecting an application with a database</li>
+            <li>basic website deployment</li>
+          </ul>
+            <h5>Practice in the tool:</h5>
+          <p>create a table, insert five rows, query them back, update one and delete</p>
+          <p>one, and explain what a relationship is in one sentence</p>
+            <h5>Module 20: Cybersecurity and advanced digital safety</h5>
 <ul class="syllabus-list">
-          <li>computer networks</li>
-          <li>LAN, WAN and MAN</li>
-          <li>network topologies</li>
-          <li>IP addresses</li>
-          <li>MAC addresses</li>
-          <li>routers and switches</li>
-          <li>internet protocols</li>
-          <li>DNS</li>
-          <li>DHCP</li>
-          <li>Wi-Fi configuration</li>
-          <li>network troubleshooting</li>
-          <li>firewalls</li>
-          <li>cloud computing</li>
-          <li>virtual machines</li>
-          <li>remote desktop</li>
-          <li>basic system administration</li>
-        </ul>
-        <h4>Practice in the tool:</h4>
-        <p>find your own IP address, the router’s address and the DNS server, then</p>
-        <p>write the three steps you would take when the network fails</p>
-        <h4>This week’s assessed work: Exercise, the accessibility audit.</h4>
-        <p>Take one application you use</p>
-        <p>every day and test it against the WCAG principles: keyboard only, screen reader only, and at 200 percent zoom. Write three findings a developer could act on, each with the step that reproduces it and what should happen instead. Deliverable: Three findings, each reproducible. Marked on: Each finding reproduces; the expectation is stated; the wording is usable by a developer.</p>
-        <h3>Week 8</h3>
-        <h4>Module 22: Advanced digital communication and collaboration</h4>
+            <li>advanced cybersecurity fundamentals</li>
+            <li>network security</li>
+            <li>malware and ransomware</li>
+            <li>phishing and social engineering</li>
+            <li>identity theft</li>
+            <li>password security</li>
+            <li>multi-factor authentication</li>
+            <li>data encryption</li>
+            <li>secure file sharing</li>
+            <li>cloud security</li>
+            <li>browser security</li>
+            <li>mobile security</li>
+            <li>privacy settings</li>
+            <li>safe remote access</li>
+            <li>data backup and recovery</li>
+            <li>incident reporting and response</li>
+          </ul>
+            <h5>Practice in the tool:</h5>
+          <p>run the security checklist on your own machine and accounts, then write</p>
+          <p>the first-hour plan for a supplied incident</p>
+            <h5>Module 21: Networking and computer systems</h5>
 <ul class="syllabus-list">
-          <li>Microsoft Teams</li>
-          <li>Zoom</li>
-          <li>Google Meet</li>
-          <li>online meeting management</li>
-          <li>screen sharing</li>
-          <li>accessible video conferencing</li>
-          <li>cloud collaboration</li>
-          <li>managing shared documents</li>
-          <li>online project management</li>
-          <li>Trello and task management</li>
-          <li>Notion fundamentals</li>
-          <li>digital workplace etiquette</li>
-          <li>remote working skills</li>
-        </ul>
-        <h4>Practice in the tool:</h4>
-        <p>run one accessible meeting with captions and a recording, manage a</p>
-        <p>shared document through a review, and run one project board to a finished task</p>
-        <h4>Module 23: Professional documentation and digital business skills</h4>
+            <li>computer networks</li>
+            <li>LAN, WAN and MAN</li>
+            <li>network topologies</li>
+            <li>IP addresses</li>
+            <li>MAC addresses</li>
+            <li>routers and switches</li>
+            <li>internet protocols</li>
+            <li>DNS</li>
+            <li>DHCP</li>
+            <li>Wi-Fi configuration</li>
+            <li>network troubleshooting</li>
+            <li>firewalls</li>
+            <li>cloud computing</li>
+            <li>virtual machines</li>
+            <li>remote desktop</li>
+            <li>basic system administration</li>
+          </ul>
+            <h5>Practice in the tool:</h5>
+          <p>find your own IP address, the router’s address and the DNS server, then</p>
+          <p>write the three steps you would take when the network fails</p>
+            <h5>This week’s assessed work: Exercise, the accessibility audit.</h5>
+          <p>Take one application you use</p>
+          <p>every day and test it against the WCAG principles: keyboard only, screen reader only, and at 200 percent zoom. Write three findings a developer could act on, each with the step that reproduces it and what should happen instead. Deliverable: Three findings, each reproducible. Marked on: Each finding reproduces; the expectation is stated; the wording is usable by a developer.</p>
+            <h4>Week 8</h4>
+            <h5>Module 22: Advanced digital communication and collaboration</h5>
 <ul class="syllabus-list">
-          <li>advanced resume creation</li>
-          <li>professional cover letters</li>
-          <li>business report writing</li>
-          <li>creating invoices</li>
-          <li>business proposals</li>
-          <li>financial record management</li>
-          <li>data entry and management</li>
-          <li>digital record keeping</li>
-          <li>online research</li>
-          <li>business presentations</li>
-          <li>professional email communication</li>
-          <li>managing digital projects</li>
-          <li>freelancing platforms</li>
-          <li>online business tools</li>
-          <li>digital entrepreneurship</li>
-        </ul>
-        <h4>Practice in the tool:</h4>
-        <p>produce the professional pack: a resume, a cover letter, a business report,</p>
-        <p>an invoice and a proposal, each to the standard you would send</p>
-        <h4>Module 24: Integration: practical projects and case studies</h4>
+            <li>Microsoft Teams</li>
+            <li>Zoom</li>
+            <li>Google Meet</li>
+            <li>online meeting management</li>
+            <li>screen sharing</li>
+            <li>accessible video conferencing</li>
+            <li>cloud collaboration</li>
+            <li>managing shared documents</li>
+            <li>online project management</li>
+            <li>Trello and task management</li>
+            <li>Notion fundamentals</li>
+            <li>digital workplace etiquette</li>
+            <li>remote working skills</li>
+          </ul>
+            <h5>Practice in the tool:</h5>
+          <p>run one accessible meeting with captions and a recording, manage a</p>
+          <p>shared document through a review, and run one project board to a finished task</p>
+            <h5>Module 23: Professional documentation and digital business skills</h5>
 <ul class="syllabus-list">
-          <li>No new technique. The student finishes and presents the portfolio: an advanced Excel dashboard, a professional business report in Word, an interactive PowerPoint presentation, an employee management spreadsheet, a personal portfolio website, a simple Python application, a Google Workspace collaboration project, a business dataset analysed, a Power BI dashboard subject to accessible tool support, an accessible digital information system, a cybersecurity awareness project, and the final independent technology project. Then the portfolio is assembled against the marked rubrics and a ten-minute walkthrough is recorded</li>
-        </ul>
-        <h4>Practice in the tool:</h4>
-        <p>present the whole portfolio, run the final course assessment end to end,</p>
-        <p>and record the ten-minute walkthrough of the independent technology project</p>
-        <h4>This week’s assessed work: Exercise, the honest tool comparison.</h4>
-        <p>Run the same small</p>
-        <p>analysis in Power BI and in Tableau, and write one page on what a screen reader could reach in each, what it could not, and which you would recommend to a visually impaired colleague and why. Name the workaround you would use for each gap. Deliverable: A one-page comparison with a recommendation. Marked on: Both tools are actually used; the gaps are specific; the recommendation is argued.</p>
-        <h2>The six projects</h2>
-        <p>The six projects are a ladder. Each one removes a support and adds a demand, and the six together become the portfolio an employer sees.</p>
-        <h3>P1: The professional business report</h3>
-        <p>Set in week 1. Due at the end of week 1. A small business has asked you for a structured report on its three months of trading. Build it in Word: a cover page from a template, a table of contents that updates itself, three heading levels, two tables, one figure with alt text, footnotes and a bibliography, and a tagged PDF export. In three sentences, say what you did to make the document navigable by a screen reader and why it matters to the reader who receives it.</p>
+            <li>advanced resume creation</li>
+            <li>professional cover letters</li>
+            <li>business report writing</li>
+            <li>creating invoices</li>
+            <li>business proposals</li>
+            <li>financial record management</li>
+            <li>data entry and management</li>
+            <li>digital record keeping</li>
+            <li>online research</li>
+            <li>business presentations</li>
+            <li>professional email communication</li>
+            <li>managing digital projects</li>
+            <li>freelancing platforms</li>
+            <li>online business tools</li>
+            <li>digital entrepreneurship</li>
+          </ul>
+            <h5>Practice in the tool:</h5>
+          <p>produce the professional pack: a resume, a cover letter, a business report,</p>
+          <p>an invoice and a proposal, each to the standard you would send</p>
+            <h5>Module 24: Integration: practical projects and case studies</h5>
 <ul class="syllabus-list">
-          <li>Deliverable: A Word report, its tagged PDF, and the three-sentence note.</li>
-          <li>Marked on: The contents update; the headings are real styles; the figure has alt text; the PDF reads in order.</li>
-          <li>Time: 3 hours.</li>
-        </ul>
-        <h3>P2: The employee salary dashboard</h3>
-        <p>Set in week 2. Due at the end of week 2. You are given a payroll export for a small company. Clean it, then build a one-page dashboard: headcount and total cost as cards, cost by department as a chart, and a pivot table a reader can filter. Every number on the page must be traceable to the source. In three sentences, say which figure a manager would look at first and why.</p>
+            <li>No new technique. The student finishes and presents the portfolio: an advanced Excel dashboard, a professional business report in Word, an interactive PowerPoint presentation, an employee management spreadsheet, a personal portfolio website, a simple Python application, a Google Workspace collaboration project, a business dataset analysed, a Power BI dashboard subject to accessible tool support, an accessible digital information system, a cybersecurity awareness project, and the final independent technology project. Then the portfolio is assembled against the marked rubrics and a ten-minute walkthrough is recorded</li>
+          </ul>
+            <h5>Practice in the tool:</h5>
+          <p>present the whole portfolio, run the final course assessment end to end,</p>
+          <p>and record the ten-minute walkthrough of the independent technology project</p>
+            <h5>This week’s assessed work: Exercise, the honest tool comparison.</h5>
+          <p>Run the same small</p>
+          <p>analysis in Power BI and in Tableau, and write one page on what a screen reader could reach in each, what it could not, and which you would recommend to a visually impaired colleague and why. Name the workaround you would use for each gap. Deliverable: A one-page comparison with a recommendation. Marked on: Both tools are actually used; the gaps are specific; the recommendation is argued.</p>
+        </div>
+        <div class="tabpanel" role="tabpanel" id="panel-projects" aria-labelledby="tab-projects" tabindex="0">
+          <h2>Projects</h2>
+          <h3>The six projects</h3>
+          <p>The six projects are a ladder. Each one removes a support and adds a demand, and the six together become the portfolio an employer sees.</p>
+            <h4>P1: The professional business report</h4>
+          <p>Set in week 1. Due at the end of week 1. A small business has asked you for a structured report on its three months of trading. Build it in Word: a cover page from a template, a table of contents that updates itself, three heading levels, two tables, one figure with alt text, footnotes and a bibliography, and a tagged PDF export. In three sentences, say what you did to make the document navigable by a screen reader and why it matters to the reader who receives it.</p>
 <ul class="syllabus-list">
-          <li>Deliverable: The workbook, the cleaned data sheet and the three-sentence note.</li>
-          <li>Marked on: The numbers reconcile; the pivot table works; the page reads with a screen reader.</li>
-          <li>Time: 4 hours.</li>
-        </ul>
-        <h3>P3: The sales performance analysis</h3>
-        <p>Set in week 3. Due at the end of week 3. A distributor gives you two years of sales by product and region. Find the three findings that would change what the owner does next quarter, with the arithmetic shown, then present them as a one-page brief with one chart. In three sentences, say what the data cannot tell you and what you would ask for next.</p>
+            <li>Deliverable: A Word report, its tagged PDF, and the three-sentence note.</li>
+            <li>Marked on: The contents update; the headings are real styles; the figure has alt text; the PDF reads in order.</li>
+            <li>Time: 3 hours.</li>
+          </ul>
+            <h4>P2: The employee salary dashboard</h4>
+          <p>Set in week 2. Due at the end of week 2. You are given a payroll export for a small company. Clean it, then build a one-page dashboard: headcount and total cost as cards, cost by department as a chart, and a pivot table a reader can filter. Every number on the page must be traceable to the source. In three sentences, say which figure a manager would look at first and why.</p>
 <ul class="syllabus-list">
-          <li>Deliverable: A one-page brief with one chart and a working sheet behind it.</li>
-          <li>Marked on: The findings are evidenced; the chart states the finding; the limits are honest.</li>
-          <li>Time: 4 hours.</li>
-        </ul>
-        <h3>P4: The corporate presentation</h3>
-        <p>Set in week 4. Due at the end of week 4. Take the brief you wrote in P3 and build a twelve-slide presentation on a slide master you build yourself, with a chart from Excel, speaker notes on every slide and an accessible reading order throughout. Record the narration for three slides and export the deck to a tagged PDF. In three sentences, say what you changed from the written brief and why.</p>
+            <li>Deliverable: The workbook, the cleaned data sheet and the three-sentence note.</li>
+            <li>Marked on: The numbers reconcile; the pivot table works; the page reads with a screen reader.</li>
+            <li>Time: 4 hours.</li>
+          </ul>
+            <h4>P3: The sales performance analysis</h4>
+          <p>Set in week 3. Due at the end of week 3. A distributor gives you two years of sales by product and region. Find the three findings that would change what the owner does next quarter, with the arithmetic shown, then present them as a one-page brief with one chart. In three sentences, say what the data cannot tell you and what you would ask for next.</p>
 <ul class="syllabus-list">
-          <li>Deliverable: The deck, the recording, the tagged PDF and the note.</li>
-          <li>Marked on: The master holds; the reading order is right; the recording is clear; the checker passes.</li>
-          <li>Time: 3 hours.</li>
-        </ul>
-        <h3>P5: The shared workspace</h3>
-        <p>Set in week 5. Due at the end of week 5. Set up a working Google Workspace for a team of four: a folder structure, a Form that collects a request, a Sheet that the Form writes into, and a Doc that reports on it. Share it with one person as comment-only and one as editor, and prove what each can do. In three sentences, say what you would change before a real team used it.</p>
+            <li>Deliverable: A one-page brief with one chart and a working sheet behind it.</li>
+            <li>Marked on: The findings are evidenced; the chart states the finding; the limits are honest.</li>
+            <li>Time: 4 hours.</li>
+          </ul>
+            <h4>P4: The corporate presentation</h4>
+          <p>Set in week 4. Due at the end of week 4. Take the brief you wrote in P3 and build a twelve-slide presentation on a slide master you build yourself, with a chart from Excel, speaker notes on every slide and an accessible reading order throughout. Record the narration for three slides and export the deck to a tagged PDF. In three sentences, say what you changed from the written brief and why.</p>
 <ul class="syllabus-list">
-          <li>Deliverable: The shared workspace, two permission tests and the note.</li>
-          <li>Marked on: The form writes to the sheet; the permissions are proven; the structure is explainable.</li>
-          <li>Time: 3 hours.</li>
-        </ul>
-        <h3>P6: The independent technology project</h3>
-        <p>Set in week 6. Due two weeks after the course ends. Build something a real person or organisation will use, using at least three of the tools in this course: for example a small site, a Python tool, a dashboard, an accessible information system or a business pack. Write the handover: what it does, what it does not, how to run it, where it fails and who to tell. Present it to somebody who has not seen the course and answer their two hardest questions.</p>
+            <li>Deliverable: The deck, the recording, the tagged PDF and the note.</li>
+            <li>Marked on: The master holds; the reading order is right; the recording is clear; the checker passes.</li>
+            <li>Time: 3 hours.</li>
+          </ul>
+            <h4>P5: The shared workspace</h4>
+          <p>Set in week 5. Due at the end of week 5. Set up a working Google Workspace for a team of four: a folder structure, a Form that collects a request, a Sheet that the Form writes into, and a Doc that reports on it. Share it with one person as comment-only and one as editor, and prove what each can do. In three sentences, say what you would change before a real team used it.</p>
 <ul class="syllabus-list">
-          <li>Deliverable: The working project, the handover page and the presentation.</li>
-          <li>Marked on: It works for its user; the handover is honest; the presentation answers the questions.</li>
-          <li>Time: 12 hours.</li>
-        </ul>
-        <h2>Assessment and certificate</h2>
-        <p>Weights:</p>
+            <li>Deliverable: The shared workspace, two permission tests and the note.</li>
+            <li>Marked on: The form writes to the sheet; the permissions are proven; the structure is explainable.</li>
+            <li>Time: 3 hours.</li>
+          </ul>
+            <h4>P6: The independent technology project</h4>
+          <p>Set in week 6. Due two weeks after the course ends. Build something a real person or organisation will use, using at least three of the tools in this course: for example a small site, a Python tool, a dashboard, an accessible information system or a business pack. Write the handover: what it does, what it does not, how to run it, where it fails and who to tell. Present it to somebody who has not seen the course and answer their two hardest questions.</p>
 <ul class="syllabus-list">
-          <li>Coursework, meaning the six projects and the weekly work: 40 percent.</li>
-          <li>Final practical, a task done live or recorded with a time limit: 30 percent.</li>
-          <li>Spoken walkthrough and questions on one project: 20 percent.</li>
-          <li>Attendance and participation: 10 percent.</li>
-        </ul>
-        <p>The pass rule:</p>
+            <li>Deliverable: The working project, the handover page and the presentation.</li>
+            <li>Marked on: It works for its user; the handover is honest; the presentation answers the questions.</li>
+            <li>Time: 12 hours.</li>
+          </ul>
+        </div>
+        <div class="tabpanel" role="tabpanel" id="panel-assignments" aria-labelledby="tab-assignments" tabindex="0">
+          <h2>Assignments</h2>
+          <h3>Assessment and certificate</h3>
+          <p>Weights:</p>
 <ul class="syllabus-list">
-          <li>40 percent or more overall, and</li>
-          <li>at least 40 percent on the final practical, and</li>
-          <li>all six projects submitted.</li>
-        </ul>
-        <p>Grades: Pass 40 to 54. Merit 55 to 69. Distinction 70 and above. The score is printed on the certificate, not only the grade. Feedback is spoken and comes within three days of each piece of work. The final practical is a 45-minute task on an unseen machine: fix two faults, restore a file from a backup, set two accessibility options and print a page from a scanned PDF. The certificate states the course name and level, the length and total hours, the date of completion, the overall score and grade, the assessment method in one line, the six project titles, a certificate ID, and the address accessibleknowledgehub@gmail.com for an employer to verify it.</p>
-        <h2>Accessibility</h2>
+            <li>Coursework, meaning the six projects and the weekly work: 40 percent.</li>
+            <li>Final practical, a task done live or recorded with a time limit: 30 percent.</li>
+            <li>Spoken walkthrough and questions on one project: 20 percent.</li>
+            <li>Attendance and participation: 10 percent.</li>
+          </ul>
+          <p>The pass rule:</p>
 <ul class="syllabus-list">
-          <li>The screen reader is on from the first minute of the first class. No lesson begins with “look at the screen”.</li>
-          <li>NVDA is the default; the JAWS route is given wherever the keys or the announcements differ.</li>
-          <li>Every task is keyboard only, taught as keys named aloud in order.</li>
-          <li>The student is taught to hear the context: the dialog name, the tab and the control that has focus, and the state of a checkbox or a list item.</li>
-          <li>Every handout is a tagged PDF or a Word file with real headings. Every chart, image or diagram that carries meaning has alt text, and the course teaches the student to write it.</li>
-          <li>Versions are pinned: Windows 11, NVDA 2024 or later, JAWS 2024 or later, Microsoft Edge or Chrome current version.</li>
-          <li>Extra time of 25 percent is given in every assessment by default, and more on request.</li>
-          <li>The final practical is done in the tool itself, with the examiner hearing the screen reader output. No task needs a mouse, colour, drag and drop, or an image-only question.</li>
-          <li>Class recordings and a written summary of each class are provided.</li>
-        </ul>
-        <p>Accessible Study Hub exists to teach this subject to visually impaired people, low vision people and people with disabilities. Every class in this course is built so that a visually impaired or low vision student can follow it from the first minute without asking for an exception: the screen reader is on, the keyboard does the work, and the material is written to be heard.</p>
-        <h2>What comes next</h2>
-        <p>There is no further Computer Basics course in the catalogue. A student who wants a work skill next should take Google Workspace or Microsoft Excel Basic. This course does not repeat switching on, windows, files and folders, typing, the internet or email.</p>
-        <h2>Disclaimer</h2>
-        <p>This course is for education. It is not advice, and nothing in it is a recommendation to act in any particular way. Every decision a student takes with what they learn here is their own. This course is intended for educational and professional skill development.</p>
-        <h2>Final course assessment</h2>
-        <p>The student must complete, with no help: an advanced Windows practical; a screen reader navigation assessment; a Word practical; an advanced Excel practical; a PowerPoint presentation; an internet and email practical test; an AI tools assignment; a data analytics assignment; a programming assignment; and the final capstone project.</p>
-        <h2>Accessibility-first teaching methodology</h2>
-        <p>Instruction is keyboard-first and practical throughout. Materials are screen-reader friendly, and every step is explained verbally. Exercises are demonstrated in both JAWS and NVDA. Low-vision students are given text and display settings that suit them, with high-contrast materials. Assignments and examinations are accessible, the methods are flexible enough for different disabilities, the examples are real work, and the learning is project-based and independent.</p>
-        <h2>Important note</h2>
-        <p>Some professional applications, especially Power BI Desktop, Tableau and certain advanced developer interfaces, may have accessibility limitations. Students are taught accessible workflows, alternatives and independent verification rather than being promised complete screen-reader compatibility.</p>
-        <h2>Contact and credits</h2>
-        <p>Accessible Study Hub, Hyderabad, India Email: accessibleknowledgehub@gmail.com Prepared by Vishal Jain.</p>
+            <li>40 percent or more overall, and</li>
+            <li>at least 40 percent on the final practical, and</li>
+            <li>all six projects submitted.</li>
+          </ul>
+          <p>Grades: Pass 40 to 54. Merit 55 to 69. Distinction 70 and above. The score is printed on the certificate, not only the grade. Feedback is spoken and comes within three days of each piece of work. The final practical is a 45-minute task on an unseen machine: fix two faults, restore a file from a backup, set two accessibility options and print a page from a scanned PDF. The certificate states the course name and level, the length and total hours, the date of completion, the overall score and grade, the assessment method in one line, the six project titles, a certificate ID, and the address accessibleknowledgehub@gmail.com for an employer to verify it.</p>
+          <h3>Final course assessment</h3>
+          <p>The student must complete, with no help: an advanced Windows practical; a screen reader navigation assessment; a Word practical; an advanced Excel practical; a PowerPoint presentation; an internet and email practical test; an AI tools assignment; a data analytics assignment; a programming assignment; and the final capstone project.</p>
+        </div>
+      </div>
+      <h2>Disclaimer</h2>
+          <p>This course is for education. It is not advice, and nothing in it is a recommendation to act in any particular way. Every decision a student takes with what they learn here is their own. This course is intended for educational and professional skill development.</p>
+      <h2>Contact and credits</h2>
+          <p>Accessible Study Hub, Hyderabad, India Email: accessibleknowledgehub@gmail.com Prepared by Vishal Jain.</p>
       </div>
       <p><a href="courses.html">Back to all courses</a></p>  </div>
 </main>

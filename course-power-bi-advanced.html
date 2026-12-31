@@ -11,6 +11,7 @@
 /* Applied before the page paints, so a saved choice never flashes the wrong
    colours first. The controls themselves live in site.js. */
 (function () {
+  document.documentElement.className += ' js-tabs';
   try {
     var t = window.localStorage.getItem('ash-theme');
     var s = window.localStorage.getItem('ash-text');
@@ -231,550 +232,575 @@
         <p class="lead">Power BI at professional depth: modelling, advanced DAX, Power Query, the Service, performance and accessible reporting, in the sixteen modules, ending in a governed and accessible dashboard.</p>
       </div>
       <div class="syllabus">
-        <h2>About this course</h2>
-        <p>This course covers Power BI Advanced, the complete professional course. It runs in the sixteen modules in this order: advanced fundamentals, data connections, Power Query, data modelling, advanced DAX, visualisation, dashboard design, the Power BI Service, advanced analytics, performance optimization, integrations, accessibility for persons with disabilities, the M language, business intelligence case studies, the eight real-world projects and the career section. Module 12, accessibility, and module 16, career preparation, are kept whole. The eight projects and the six final-assessment items are named rather than written out, so they are built out here to the standard of the other courses. The whole course is taught keyboard-first with a screen reader.</p>
-        <h2>Course at a glance</h2>
+      <div class="course-buy">
+        <p class="course-price"><span class="visually-hidden">Rupees </span><span aria-hidden="true">Rs </span>5,000 <span class="price-mode">live with a group</span></p>
+        <p class="course-price"><span class="visually-hidden">Rupees </span><span aria-hidden="true">Rs </span>4,000 <span class="price-mode">recorded</span></p>
+        <!-- [BUY NOW BUTTON] Stage 3: a link to the enrolment form with this course and mode already filled in, plus "Or enrol by email" beside it. -->
+      </div>
+      <div class="course-tabs" data-course-tabs>
+        <div class="tablist" role="tablist" aria-label="Course sections">
+          <button type="button" role="tab" id="tab-overview" aria-controls="panel-overview" aria-selected="true" tabindex="0">Overview</button>
+          <button type="button" role="tab" id="tab-content" aria-controls="panel-content" aria-selected="false" tabindex="-1">Content</button>
+          <button type="button" role="tab" id="tab-projects" aria-controls="panel-projects" aria-selected="false" tabindex="-1">Projects</button>
+          <button type="button" role="tab" id="tab-assignments" aria-controls="panel-assignments" aria-selected="false" tabindex="-1">Assignments</button>
+        </div>
+        <div class="tabpanel" role="tabpanel" id="panel-overview" aria-labelledby="tab-overview" tabindex="0">
+          <h2>Overview</h2>
+          <h3>About this course</h3>
+          <p>This course covers Power BI Advanced, the complete professional course. It runs in the sixteen modules in this order: advanced fundamentals, data connections, Power Query, data modelling, advanced DAX, visualisation, dashboard design, the Power BI Service, advanced analytics, performance optimization, integrations, accessibility for persons with disabilities, the M language, business intelligence case studies, the eight real-world projects and the career section. Module 12, accessibility, and module 16, career preparation, are kept whole. The eight projects and the six final-assessment items are named rather than written out, so they are built out here to the standard of the other courses. The whole course is taught keyboard-first with a screen reader.</p>
+          <h3>Course at a glance</h3>
 <ul class="syllabus-list">
-          <li>Course: Power BI Advanced</li>
-          <li>Group: Data and Programming</li>
-          <li>Provider: Accessible Study Hub</li>
-          <li>Level: Advanced</li>
-          <li>Length: 1.5 months, 6 weeks</li>
-          <li>Total hours: about 105 hours of student work, of which 30 are live class hours</li>
-          <li>Classes: five one-hour classes a week, Monday to Friday, so 5 live hours a week</li>
-          <li>Weekend: Saturday and Sunday are for the week’s assignment. There are no classes at the weekend.</li>
-          <li>Class length: one hour</li>
-          <li>Modules: 16, with the integration slot inside the last module, about three a week across six weeks</li>
-          <li>Format: taught screen-reader first and keyboard only, and taken live, recorded, or one to one</li>
-          <li>Screen readers: NVDA 2024 or later on Windows 11, with the JAWS 2024 route given wherever the keys differ</li>
-          <li>Class size: 12 to 15 students</li>
-          <li>Teacher ratio: one teacher to 12 students, plus a teaching assistant above 12</li>
-          <li>Coursework: one piece of assessed work every week, taken from the practical exercise attached to that week’s modules, and eight projects of which the student completes at least one</li>
-          <li>Fee: Rs 5,000 live</li>
-          <li>Recorded: Rs 4,000</li>
-          <li>Self coaching, one to one: Rs 6,000</li>
-          <li>Status: Coming Soon</li>
-        </ul>
-        <h2>Three ways to take this course</h2>
+            <li>Course: Power BI Advanced</li>
+            <li>Group: Data and Programming</li>
+            <li>Provider: Accessible Study Hub</li>
+            <li>Level: Advanced</li>
+            <li>Length: 1.5 months, 6 weeks</li>
+            <li>Total hours: about 105 hours of student work, of which 30 are live class hours</li>
+            <li>Classes: five one-hour classes a week, Monday to Friday, so 5 live hours a week</li>
+            <li>Weekend: Saturday and Sunday are for the week’s assignment. There are no classes at the weekend.</li>
+            <li>Class length: one hour</li>
+            <li>Modules: 16, with the integration slot inside the last module, about three a week across six weeks</li>
+            <li>Format: taught screen-reader first and keyboard only, and taken live, recorded, or one to one</li>
+            <li>Screen readers: NVDA 2024 or later on Windows 11, with the JAWS 2024 route given wherever the keys differ</li>
+            <li>Class size: 12 to 15 students</li>
+            <li>Teacher ratio: one teacher to 12 students, plus a teaching assistant above 12</li>
+            <li>Coursework: one piece of assessed work every week, taken from the practical exercise attached to that week’s modules, and eight projects of which the student completes at least one</li>
+            <li>Fee: Rs 5,000 live</li>
+            <li>Recorded: Rs 4,000</li>
+            <li>Self coaching, one to one: Rs 6,000</li>
+            <li>Status: Coming Soon</li>
+          </ul>
+          <h3>Three ways to take this course</h3>
 <ul class="syllabus-list">
-          <li>Recorded. The classes are watched at any time, to suit the student’s own schedule.</li>
-          <li>Live stream with other members. The class runs live with a group, and the timing is decided by what suits the majority of that group.</li>
-          <li>Self coaching, one to one. The student works at a time they choose, to their own schedule, with the teacher to themselves.</li>
-        </ul>
-        <p>The three fees are in Course at a glance.</p>
-        <h2>Course objectives</h2>
-        <p>The objective:</p>
+            <li>Recorded. The classes are watched at any time, to suit the student’s own schedule.</li>
+            <li>Live stream with other members. The class runs live with a group, and the timing is decided by what suits the majority of that group.</li>
+            <li>Self coaching, one to one. The student works at a time they choose, to their own schedule, with the teacher to themselves.</li>
+          </ul>
+          <p>The three fees are in Course at a glance.</p>
+          <h3>Course objectives</h3>
+          <p>The objective:</p>
 <ul class="syllabus-list">
-          <li>Develop professional skills in Power BI, data modelling, DAX, Power Query, business intelligence, dashboard development, reporting automation, Power BI Service and accessible data analytics.</li>
-        </ul>
-        <h2>What you will be able to do</h2>
+            <li>Develop professional skills in Power BI, data modelling, DAX, Power Query, business intelligence, dashboard development, reporting automation, Power BI Service and accessible data analytics.</li>
+          </ul>
+          <h3>What you will be able to do</h3>
 <ul class="syllabus-list">
-          <li>Students will be able to connect and transform data, develop data models, write advanced DAX, create interactive reports, publish reports, optimize performance, apply security and build accessible business intelligence solutions.</li>
-        </ul>
-        <h2>Prerequisites</h2>
+            <li>Students will be able to connect and transform data, develop data models, write advanced DAX, create interactive reports, publish reports, optimize performance, apply security and build accessible business intelligence solutions.</li>
+          </ul>
+          <h3>Prerequisites</h3>
 <ul class="syllabus-list">
-          <li>You have built Power BI reports before, or you have passed Power BI Basic.</li>
-          <li>You can write a calculated column and a measure, and you know what filter context is.</li>
-          <li>You have Windows 11 and permission to install Power BI Desktop.</li>
-          <li>You have a Power BI Pro or Fabric trial licence for the Service modules.</li>
-          <li>You have NVDA, JAWS or Windows Narrator installed, and you can move around Windows with it.</li>
-        </ul>
-        <h2>How the course is taught</h2>
+            <li>You have built Power BI reports before, or you have passed Power BI Basic.</li>
+            <li>You can write a calculated column and a measure, and you know what filter context is.</li>
+            <li>You have Windows 11 and permission to install Power BI Desktop.</li>
+            <li>You have a Power BI Pro or Fabric trial licence for the Service modules.</li>
+            <li>You have NVDA, JAWS or Windows Narrator installed, and you can move around Windows with it.</li>
+          </ul>
+          <h3>How the course is taught</h3>
 <ul class="syllabus-list">
-          <li>Every class is demonstrated live with the screen reader speaking, and the student follows along on their own machine.</li>
-          <li>Every task is taught from the keyboard, with the keys named aloud in order. Nothing depends on a mouse, on colour, or on seeing the screen.</li>
-          <li>NVDA is the default screen reader. Where JAWS needs a different key or a different setting, both routes are given.</li>
-          <li>Every module carries a practice task in the tool. The modules in a week give that week’s practice, and the week’s single piece of assessed work is set out separately below them.</li>
-          <li>Every week carries one piece of assessed work. It is marked within three days with spoken feedback that names one thing to keep and one thing to change.</li>
-          <li>A failed project may be resubmitted once, within a week, and the resubmission is marked rather than the first attempt.</li>
-          <li>The student receives every handout as a tagged PDF or a Word file with real headings, so it can be navigated by heading with a screen reader.</li>
-        </ul>
-        <h2>Course outline</h2>
-        <p>The course runs for 6 weeks and 30 one-hour classes, and the 17 modules run about three a week across six weeks, so the outline below shows the week each module starts. Classes run Monday to Friday, and Saturday and Sunday are for the week’s assignment. Module 1 is the introduction and starts from zero; the last module is integration, where no new technique is taught and the hardest task is done end to end.</p>
-        <h3>Week 1</h3>
-        <h4>Module 1: Advanced Power BI fundamentals</h4>
+            <li>Every class is demonstrated live with the screen reader speaking, and the student follows along on their own machine.</li>
+            <li>Every task is taught from the keyboard, with the keys named aloud in order. Nothing depends on a mouse, on colour, or on seeing the screen.</li>
+            <li>NVDA is the default screen reader. Where JAWS needs a different key or a different setting, both routes are given.</li>
+            <li>Every module carries a practice task in the tool. The modules in a week give that week’s practice, and the week’s single piece of assessed work is set out separately below them.</li>
+            <li>Every week carries one piece of assessed work. It is marked within three days with spoken feedback that names one thing to keep and one thing to change.</li>
+            <li>A failed project may be resubmitted once, within a week, and the resubmission is marked rather than the first attempt.</li>
+            <li>The student receives every handout as a tagged PDF or a Word file with real headings, so it can be navigated by heading with a screen reader.</li>
+          </ul>
+          <h3>Accessibility</h3>
 <ul class="syllabus-list">
-          <li>introduction to business intelligence</li>
-          <li>Power BI architecture</li>
-          <li>Power BI Desktop interface</li>
-          <li>Power BI Service</li>
-          <li>Power BI Mobile</li>
-          <li>Power BI Report Server</li>
-          <li>import mode</li>
-          <li>DirectQuery mode</li>
-          <li>live connections</li>
-          <li>composite models</li>
-          <li>Power BI licensing overview</li>
-          <li>end-to-end reporting workflow</li>
-        </ul>
-        <h4>Practice in the tool:</h4>
-        <p>draw the end-to-end workflow for one report from the data source to the</p>
-        <p>published report, naming the mode used at each step</p>
-        <h4>Module 2: Advanced data connections</h4>
+            <li>The screen reader is on from the first minute of the first class. No lesson begins with “look at the screen”.</li>
+            <li>NVDA is the default; the JAWS route is given wherever the keys or the announcements differ.</li>
+            <li>Every task is keyboard only, taught as keys named aloud in order.</li>
+            <li>The student is taught to hear the context: the table and column name, the measure name, the filter context, and the visual or tile that has focus</li>
+            <li>Every handout is a tagged PDF or a Word file with real headings. Every chart, image or diagram that carries meaning has alt text, and the course teaches the student to write it.</li>
+            <li>Versions are pinned: Windows 11, Microsoft Power BI Desktop (current monthly release), the Power BI Service with a Pro or Fabric trial licence, SQL Server or another supported database, Microsoft Excel, NVDA 2024 or later, JAWS 2024 or later, Windows Narrator and Windows Magnifier.</li>
+            <li>Extra time of 25 percent is given in every assessment by default, and more on request.</li>
+            <li>The final practical is done in the tool itself, with the examiner hearing the screen reader output. No task needs a mouse, colour, drag and drop, or an image-only question.</li>
+            <li>Class recordings and a written summary of each class are provided.</li>
+          </ul>
+          <p>Accessible Study Hub exists to teach this subject to visually impaired people, low vision people and people with disabilities. Every class in this course is built so that a visually impaired or low vision student can follow it from the first minute without asking for an exception: the screen reader is on, the keyboard does the work, and the material is written to be heard.</p>
+          <h3>What comes next</h3>
+          <p>Power BI Complete is the broader programme covering this ground alongside the basics. Power BI Basic is the entry point. SQL Complete is the natural next step for anyone who wants to fix the data before it reaches the model.</p>
+        </div>
+        <div class="tabpanel" role="tabpanel" id="panel-content" aria-labelledby="tab-content" tabindex="0">
+          <h2>Content</h2>
+          <h3>Course outline</h3>
+          <p>The course runs for 6 weeks and 30 one-hour classes, and the 17 modules run about three a week across six weeks, so the outline below shows the week each module starts. Classes run Monday to Friday, and Saturday and Sunday are for the week’s assignment. Module 1 is the introduction and starts from zero; the last module is integration, where no new technique is taught and the hardest task is done end to end.</p>
+            <h4>Week 1</h4>
+            <h5>Module 1: Advanced Power BI fundamentals</h5>
 <ul class="syllabus-list">
-          <li>Excel data sources</li>
-          <li>CSV and text files</li>
-          <li>SQL Server</li>
-          <li>MySQL</li>
-          <li>PostgreSQL</li>
-          <li>SharePoint</li>
-          <li>web data sources</li>
-          <li>folder connections</li>
-          <li>APIs and JSON</li>
-          <li>cloud data sources</li>
-          <li>data source credentials</li>
-          <li>data gateway fundamentals</li>
-        </ul>
-        <h4>Practice in the tool:</h4>
-        <p>connect one workbook, one CSV and one database table, and write down</p>
-        <p>which mode and which credentials each connection uses</p>
-        <h4>Module 3: Advanced Power Query</h4>
+            <li>introduction to business intelligence</li>
+            <li>Power BI architecture</li>
+            <li>Power BI Desktop interface</li>
+            <li>Power BI Service</li>
+            <li>Power BI Mobile</li>
+            <li>Power BI Report Server</li>
+            <li>import mode</li>
+            <li>DirectQuery mode</li>
+            <li>live connections</li>
+            <li>composite models</li>
+            <li>Power BI licensing overview</li>
+            <li>end-to-end reporting workflow</li>
+          </ul>
+            <h5>Practice in the tool:</h5>
+          <p>draw the end-to-end workflow for one report from the data source to the</p>
+          <p>published report, naming the mode used at each step</p>
+            <h5>Module 2: Advanced data connections</h5>
 <ul class="syllabus-list">
-          <li>Power Query Editor</li>
-          <li>data profiling</li>
-          <li>data cleaning</li>
-          <li>removing duplicates</li>
-          <li>handling missing values</li>
-          <li>changing data types</li>
-          <li>splitting and merging columns</li>
-          <li>pivot and unpivot</li>
-          <li>merge queries</li>
-          <li>append queries</li>
-          <li>Group By</li>
-          <li>conditional columns</li>
-          <li>custom columns</li>
-          <li>parameters</li>
-          <li>query dependencies</li>
-          <li>query folding</li>
-          <li>error handling</li>
-          <li>Advanced Editor</li>
-          <li>introduction to M language</li>
-          <li>reusable transformation functions</li>
-        </ul>
-        <h4>Practice in the tool:</h4>
-        <p>take a messy sales export and produce one clean query with a parameter,</p>
-        <p>a merge, a Group By and a documented step list</p>
-        <h4>This week’s assessed work: Practical exercises one to three.</h4>
-        <p>Draw the end-to-end workflow</p>
-        <p>for one report. Connect a workbook, a CSV and a database table. Then take a messy sales export and produce one clean query with a parameter, a merge, a Group By and a documented step list. Deliverable: The finished work and a one-line note on what it taught you. Marked on: It is complete; it works with a screen reader; the note is honest.</p>
-        <h3>Week 2</h3>
-        <h4>Module 4: Data modelling</h4>
+            <li>Excel data sources</li>
+            <li>CSV and text files</li>
+            <li>SQL Server</li>
+            <li>MySQL</li>
+            <li>PostgreSQL</li>
+            <li>SharePoint</li>
+            <li>web data sources</li>
+            <li>folder connections</li>
+            <li>APIs and JSON</li>
+            <li>cloud data sources</li>
+            <li>data source credentials</li>
+            <li>data gateway fundamentals</li>
+          </ul>
+            <h5>Practice in the tool:</h5>
+          <p>connect one workbook, one CSV and one database table, and write down</p>
+          <p>which mode and which credentials each connection uses</p>
+            <h5>Module 3: Advanced Power Query</h5>
 <ul class="syllabus-list">
-          <li>database fundamentals</li>
-          <li>fact tables</li>
-          <li>dimension tables</li>
-          <li>star schema</li>
-          <li>snowflake schema</li>
-          <li>relationships</li>
-          <li>one-to-many relationships</li>
-          <li>many-to-many relationships</li>
-          <li>active and inactive relationships</li>
-          <li>cross-filter direction</li>
-          <li>role-playing dimensions</li>
-          <li>date tables</li>
-          <li>hierarchies</li>
-          <li>bridge tables</li>
-          <li>model optimization</li>
-        </ul>
-        <h4>Practice in the tool:</h4>
-        <p>build a star schema with a date table, one inactive relationship activated</p>
-        <p>by USERELATIONSHIP, and a bridge table, then explain each choice</p>
-        <h4>Module 5: Advanced DAX</h4>
+            <li>Power Query Editor</li>
+            <li>data profiling</li>
+            <li>data cleaning</li>
+            <li>removing duplicates</li>
+            <li>handling missing values</li>
+            <li>changing data types</li>
+            <li>splitting and merging columns</li>
+            <li>pivot and unpivot</li>
+            <li>merge queries</li>
+            <li>append queries</li>
+            <li>Group By</li>
+            <li>conditional columns</li>
+            <li>custom columns</li>
+            <li>parameters</li>
+            <li>query dependencies</li>
+            <li>query folding</li>
+            <li>error handling</li>
+            <li>Advanced Editor</li>
+            <li>introduction to M language</li>
+            <li>reusable transformation functions</li>
+          </ul>
+            <h5>Practice in the tool:</h5>
+          <p>take a messy sales export and produce one clean query with a parameter,</p>
+          <p>a merge, a Group By and a documented step list</p>
+            <h5>This week’s assessed work: Practical exercises one to three.</h5>
+          <p>Draw the end-to-end workflow</p>
+          <p>for one report. Connect a workbook, a CSV and a database table. Then take a messy sales export and produce one clean query with a parameter, a merge, a Group By and a documented step list. Deliverable: The finished work and a one-line note on what it taught you. Marked on: It is complete; it works with a screen reader; the note is honest.</p>
+            <h4>Week 2</h4>
+            <h5>Module 4: Data modelling</h5>
 <ul class="syllabus-list">
-          <li>introduction to DAX</li>
-          <li>calculated columns</li>
-          <li>measures</li>
-          <li>implicit and explicit measures</li>
-          <li>SUM</li>
-          <li>SUMX</li>
-          <li>AVERAGE</li>
-          <li>COUNTROWS</li>
-          <li>DISTINCTCOUNT</li>
-          <li>CALCULATE</li>
-          <li>FILTER</li>
-          <li>ALL</li>
-          <li>REMOVEFILTERS</li>
-          <li>ALLEXCEPT</li>
-          <li>RELATED</li>
-          <li>RELATEDTABLE</li>
-          <li>VALUES</li>
-          <li>SELECTEDVALUE</li>
-          <li>IF and SWITCH</li>
-          <li>DIVIDE</li>
-          <li>variables using VAR</li>
-          <li>context transition</li>
-          <li>row context</li>
-          <li>filter context</li>
-          <li>evaluation context</li>
-          <li>time intelligence</li>
-          <li>SAMEPERIODLASTYEAR</li>
-          <li>DATEADD</li>
-          <li>DATESYTD</li>
-          <li>TOTALYTD</li>
-          <li>rolling averages</li>
-          <li>running totals</li>
-          <li>ranking using RANKX</li>
-          <li>dynamic measures</li>
-          <li>calculation groups fundamentals</li>
-        </ul>
-        <h4>Practice in the tool:</h4>
-        <p>write ten measures of your own, including one with VAR, one time-</p>
-        <p>intelligence measure, one RANKX ranking and one that uses CALCULATE with a filter argument, and explain the context of each</p>
-        <h4>Module 6: Advanced visualization</h4>
+            <li>database fundamentals</li>
+            <li>fact tables</li>
+            <li>dimension tables</li>
+            <li>star schema</li>
+            <li>snowflake schema</li>
+            <li>relationships</li>
+            <li>one-to-many relationships</li>
+            <li>many-to-many relationships</li>
+            <li>active and inactive relationships</li>
+            <li>cross-filter direction</li>
+            <li>role-playing dimensions</li>
+            <li>date tables</li>
+            <li>hierarchies</li>
+            <li>bridge tables</li>
+            <li>model optimization</li>
+          </ul>
+            <h5>Practice in the tool:</h5>
+          <p>build a star schema with a date table, one inactive relationship activated</p>
+          <p>by USERELATIONSHIP, and a bridge table, then explain each choice</p>
+            <h5>Module 5: Advanced DAX</h5>
 <ul class="syllabus-list">
-          <li>bar charts</li>
-          <li>column charts</li>
-          <li>line charts</li>
-          <li>area charts</li>
-          <li>pie and donut charts</li>
-          <li>scatter charts</li>
-          <li>waterfall charts</li>
-          <li>funnel charts</li>
-          <li>treemaps</li>
-          <li>maps</li>
-          <li>KPI visuals</li>
-          <li>cards</li>
-          <li>matrix visuals</li>
-          <li>tables</li>
-          <li>decomposition tree</li>
-          <li>key influencers</li>
-          <li>small multiples</li>
-          <li>drill-down</li>
-          <li>drill-through</li>
-          <li>report page tooltips</li>
-          <li>bookmarks</li>
-          <li>buttons and navigation</li>
-          <li>conditional formatting</li>
-          <li>dynamic titles</li>
-          <li>custom visual fundamentals</li>
-        </ul>
-        <h4>Practice in the tool:</h4>
-        <p>build one report page that uses a matrix, a decomposition tree, a</p>
-        <p>bookmark and a custom tooltip, and check it keyboard-only</p>
-        <h4>This week’s assessed work: Practical exercises four to six.</h4>
-        <p>Build a star schema with a date</p>
-        <p>table, an inactive relationship and a bridge table. Write ten DAX measures including VAR, time intelligence, RANKX and CALCULATE with a filter argument. Then build one report page with a matrix, a decomposition tree, a bookmark and a custom tooltip. Deliverable: The finished work and a one-line note on what it taught you. Marked on: It is complete; it works with a screen reader; the note is honest.</p>
-        <h3>Week 3</h3>
-        <h4>Module 7: Advanced dashboard design</h4>
+            <li>introduction to DAX</li>
+            <li>calculated columns</li>
+            <li>measures</li>
+            <li>implicit and explicit measures</li>
+            <li>SUM</li>
+            <li>SUMX</li>
+            <li>AVERAGE</li>
+            <li>COUNTROWS</li>
+            <li>DISTINCTCOUNT</li>
+            <li>CALCULATE</li>
+            <li>FILTER</li>
+            <li>ALL</li>
+            <li>REMOVEFILTERS</li>
+            <li>ALLEXCEPT</li>
+            <li>RELATED</li>
+            <li>RELATEDTABLE</li>
+            <li>VALUES</li>
+            <li>SELECTEDVALUE</li>
+            <li>IF and SWITCH</li>
+            <li>DIVIDE</li>
+            <li>variables using VAR</li>
+            <li>context transition</li>
+            <li>row context</li>
+            <li>filter context</li>
+            <li>evaluation context</li>
+            <li>time intelligence</li>
+            <li>SAMEPERIODLASTYEAR</li>
+            <li>DATEADD</li>
+            <li>DATESYTD</li>
+            <li>TOTALYTD</li>
+            <li>rolling averages</li>
+            <li>running totals</li>
+            <li>ranking using RANKX</li>
+            <li>dynamic measures</li>
+            <li>calculation groups fundamentals</li>
+          </ul>
+            <h5>Practice in the tool:</h5>
+          <p>write ten measures of your own, including one with VAR, one time-</p>
+          <p>intelligence measure, one RANKX ranking and one that uses CALCULATE with a filter argument, and explain the context of each</p>
+            <h5>Module 6: Advanced visualization</h5>
 <ul class="syllabus-list">
-          <li>dashboard planning</li>
-          <li>business requirements</li>
-          <li>KPI identification</li>
-          <li>user experience principles</li>
-          <li>visual hierarchy</li>
-          <li>dashboard layouts</li>
-          <li>colour selection</li>
-          <li>consistent formatting</li>
-          <li>executive dashboards</li>
-          <li>financial dashboards</li>
-          <li>sales dashboards</li>
-          <li>HR dashboards</li>
-          <li>operations dashboards</li>
-          <li>interactive reporting</li>
-        </ul>
-        <h4>Practice in the tool:</h4>
-        <p>write the requirements for one dashboard in half a page, then build the</p>
-        <p>layout with the KPI hierarchy it implies</p>
-        <h4>Module 8: Power BI Service</h4>
+            <li>bar charts</li>
+            <li>column charts</li>
+            <li>line charts</li>
+            <li>area charts</li>
+            <li>pie and donut charts</li>
+            <li>scatter charts</li>
+            <li>waterfall charts</li>
+            <li>funnel charts</li>
+            <li>treemaps</li>
+            <li>maps</li>
+            <li>KPI visuals</li>
+            <li>cards</li>
+            <li>matrix visuals</li>
+            <li>tables</li>
+            <li>decomposition tree</li>
+            <li>key influencers</li>
+            <li>small multiples</li>
+            <li>drill-down</li>
+            <li>drill-through</li>
+            <li>report page tooltips</li>
+            <li>bookmarks</li>
+            <li>buttons and navigation</li>
+            <li>conditional formatting</li>
+            <li>dynamic titles</li>
+            <li>custom visual fundamentals</li>
+          </ul>
+            <h5>Practice in the tool:</h5>
+          <p>build one report page that uses a matrix, a decomposition tree, a</p>
+          <p>bookmark and a custom tooltip, and check it keyboard-only</p>
+            <h5>This week’s assessed work: Practical exercises four to six.</h5>
+          <p>Build a star schema with a date</p>
+          <p>table, an inactive relationship and a bridge table. Write ten DAX measures including VAR, time intelligence, RANKX and CALCULATE with a filter argument. Then build one report page with a matrix, a decomposition tree, a bookmark and a custom tooltip. Deliverable: The finished work and a one-line note on what it taught you. Marked on: It is complete; it works with a screen reader; the note is honest.</p>
+            <h4>Week 3</h4>
+            <h5>Module 7: Advanced dashboard design</h5>
 <ul class="syllabus-list">
-          <li>publishing reports</li>
-          <li>workspaces</li>
-          <li>semantic models</li>
-          <li>reports and dashboards</li>
-          <li>apps</li>
-          <li>sharing reports</li>
-          <li>workspace roles</li>
-          <li>row-level security</li>
-          <li>object-level security</li>
-          <li>scheduled refresh</li>
-          <li>on-premises data gateway</li>
-          <li>deployment pipelines</li>
-          <li>subscriptions</li>
-          <li>usage metrics</li>
-          <li>endorsement and certification</li>
-          <li>sensitivity labels and governance</li>
-        </ul>
-        <h4>Practice in the tool:</h4>
-        <p>publish a report to a workspace, apply a row-level security role, schedule</p>
-        <p>a refresh and show the role filtering a real user</p>
-        <h4>This week’s assessed work: P1, Sales performance dashboard.</h4>
-        <p>The brief, the deliverable</p>
-        <p>and the marking criteria are set out in full under The eight projects.</p>
-        <h3>Week 4</h3>
-        <h4>Module 9: Advanced data analytics</h4>
+            <li>dashboard planning</li>
+            <li>business requirements</li>
+            <li>KPI identification</li>
+            <li>user experience principles</li>
+            <li>visual hierarchy</li>
+            <li>dashboard layouts</li>
+            <li>colour selection</li>
+            <li>consistent formatting</li>
+            <li>executive dashboards</li>
+            <li>financial dashboards</li>
+            <li>sales dashboards</li>
+            <li>HR dashboards</li>
+            <li>operations dashboards</li>
+            <li>interactive reporting</li>
+          </ul>
+            <h5>Practice in the tool:</h5>
+          <p>write the requirements for one dashboard in half a page, then build the</p>
+          <p>layout with the KPI hierarchy it implies</p>
+            <h5>Module 8: Power BI Service</h5>
 <ul class="syllabus-list">
-          <li>descriptive analytics</li>
-          <li>diagnostic analytics</li>
-          <li>predictive analytics fundamentals</li>
-          <li>prescriptive analytics fundamentals</li>
-          <li>trend analysis</li>
-          <li>variance analysis</li>
-          <li>forecasting</li>
-          <li>statistical analysis</li>
-          <li>outlier detection</li>
-          <li>business performance analysis</li>
-          <li>root cause analysis</li>
-          <li>what-if parameters</li>
-          <li>scenario analysis</li>
-        </ul>
-        <h4>Practice in the tool:</h4>
-        <p>build one what-if parameter and one scenario comparison, and write three</p>
-        <p>sentences on what the variance analysis shows</p>
-        <h4>Module 10: Performance optimization</h4>
+            <li>publishing reports</li>
+            <li>workspaces</li>
+            <li>semantic models</li>
+            <li>reports and dashboards</li>
+            <li>apps</li>
+            <li>sharing reports</li>
+            <li>workspace roles</li>
+            <li>row-level security</li>
+            <li>object-level security</li>
+            <li>scheduled refresh</li>
+            <li>on-premises data gateway</li>
+            <li>deployment pipelines</li>
+            <li>subscriptions</li>
+            <li>usage metrics</li>
+            <li>endorsement and certification</li>
+            <li>sensitivity labels and governance</li>
+          </ul>
+            <h5>Practice in the tool:</h5>
+          <p>publish a report to a workspace, apply a row-level security role, schedule</p>
+          <p>a refresh and show the role filtering a real user</p>
+            <h5>This week’s assessed work: P1, Sales performance dashboard.</h5>
+          <p>The brief, the deliverable</p>
+          <p>and the marking criteria are set out in full under The eight projects.</p>
+            <h4>Week 4</h4>
+            <h5>Module 9: Advanced data analytics</h5>
 <ul class="syllabus-list">
-          <li>Performance Analyzer</li>
-          <li>DAX optimization</li>
-          <li>model size reduction</li>
-          <li>cardinality</li>
-          <li>VertiPaq fundamentals</li>
-          <li>aggregations</li>
-          <li>query performance</li>
-          <li>import versus DirectQuery optimization</li>
-          <li>incremental refresh</li>
-          <li>efficient data modelling</li>
-          <li>troubleshooting slow reports</li>
-        </ul>
-        <h4>Practice in the tool:</h4>
-        <p>record a slow page in Performance Analyzer, find the slowest visual and</p>
-        <p>the slowest query, fix one of them and show the before and after</p>
-        <h4>Module 11: Advanced integrations</h4>
+            <li>descriptive analytics</li>
+            <li>diagnostic analytics</li>
+            <li>predictive analytics fundamentals</li>
+            <li>prescriptive analytics fundamentals</li>
+            <li>trend analysis</li>
+            <li>variance analysis</li>
+            <li>forecasting</li>
+            <li>statistical analysis</li>
+            <li>outlier detection</li>
+            <li>business performance analysis</li>
+            <li>root cause analysis</li>
+            <li>what-if parameters</li>
+            <li>scenario analysis</li>
+          </ul>
+            <h5>Practice in the tool:</h5>
+          <p>build one what-if parameter and one scenario comparison, and write three</p>
+          <p>sentences on what the variance analysis shows</p>
+            <h5>Module 10: Performance optimization</h5>
 <ul class="syllabus-list">
-          <li>Power BI with Excel</li>
-          <li>Power BI with SQL</li>
-          <li>Power BI with SharePoint</li>
-          <li>Power BI with Microsoft Teams</li>
-          <li>Power BI with Power Automate</li>
-          <li>Power BI with Power Apps</li>
-          <li>Power BI with Python</li>
-          <li>Power BI with R</li>
-          <li>REST API fundamentals</li>
-          <li>embedded analytics fundamentals</li>
-        </ul>
-        <h4>Practice in the tool:</h4>
-        <p>connect Power BI to one other tool in this list and show the data moving in</p>
-        <p>one direction with a written note on what breaks it</p>
-        <h4>This week’s assessed work: P2, Financial analysis dashboard and P3, HR analytics</h4>
-        <h4>dashboard.</h4>
-        <p>The brief, the deliverable and the marking criteria are set out in full under The eight</p>
-        <p>projects.</p>
-        <h3>Week 5</h3>
-        <h4>Module 12: Accessibility for persons with disabilities</h4>
+            <li>Performance Analyzer</li>
+            <li>DAX optimization</li>
+            <li>model size reduction</li>
+            <li>cardinality</li>
+            <li>VertiPaq fundamentals</li>
+            <li>aggregations</li>
+            <li>query performance</li>
+            <li>import versus DirectQuery optimization</li>
+            <li>incremental refresh</li>
+            <li>efficient data modelling</li>
+            <li>troubleshooting slow reports</li>
+          </ul>
+            <h5>Practice in the tool:</h5>
+          <p>record a slow page in Performance Analyzer, find the slowest visual and</p>
+          <p>the slowest query, fix one of them and show the before and after</p>
+            <h5>Module 11: Advanced integrations</h5>
 <ul class="syllabus-list">
-          <li>introduction to accessible business intelligence</li>
-          <li>accessibility for blind users</li>
-          <li>accessibility for low-vision users</li>
-          <li>accessibility for screen-reader users</li>
-          <li>Windows Narrator</li>
-          <li>JAWS</li>
-          <li>NVDA</li>
-          <li>keyboard-only navigation</li>
-          <li>Tab and Shift and Tab navigation</li>
-          <li>keyboard shortcuts</li>
-          <li>accessible report structure</li>
-          <li>alternative text for visuals</li>
-          <li>screen-reader-friendly visual titles</li>
-          <li>high-contrast report design</li>
-          <li>colour contrast</li>
-          <li>avoiding colour-only communication</li>
-          <li>accessible tables and matrices</li>
-          <li>accessible filters and slicers</li>
-          <li>accessible report navigation</li>
-          <li>logical reading order</li>
-          <li>focus indicators</li>
-          <li>accessible charts and labels</li>
-          <li>testing with screen readers</li>
-          <li>accessibility limitations and workarounds</li>
-          <li>creating reports usable by people with different disabilities</li>
-        </ul>
-        <h4>Practice in the tool:</h4>
-        <p>take one report you built and make it accessible: alt text, reading order,</p>
-        <p>accessible tables, high contrast, and a keyboard-only pass with NVDA and with JAWS, then list what still does not work</p>
-        <h4>Module 13: Advanced M language</h4>
+            <li>Power BI with Excel</li>
+            <li>Power BI with SQL</li>
+            <li>Power BI with SharePoint</li>
+            <li>Power BI with Microsoft Teams</li>
+            <li>Power BI with Power Automate</li>
+            <li>Power BI with Power Apps</li>
+            <li>Power BI with Python</li>
+            <li>Power BI with R</li>
+            <li>REST API fundamentals</li>
+            <li>embedded analytics fundamentals</li>
+          </ul>
+            <h5>Practice in the tool:</h5>
+          <p>connect Power BI to one other tool in this list and show the data moving in</p>
+          <p>one direction with a written note on what breaks it</p>
+            <h5>This week’s assessed work: P2, Financial analysis dashboard and P3, HR analytics</h5>
+            <h5>dashboard.</h5>
+          <p>The brief, the deliverable and the marking criteria are set out in full under The eight</p>
+          <p>projects.</p>
+            <h4>Week 5</h4>
+            <h5>Module 12: Accessibility for persons with disabilities</h5>
 <ul class="syllabus-list">
-          <li>M language syntax</li>
-          <li>let expressions</li>
-          <li>variables</li>
-          <li>lists</li>
-          <li>records</li>
-          <li>tables</li>
-          <li>functions</li>
-          <li>error handling</li>
-          <li>reusable functions</li>
-          <li>custom data transformations</li>
-        </ul>
-        <h4>Practice in the tool:</h4>
-        <p>write one reusable M function in the Advanced Editor and call it from two</p>
-        <p>queries</p>
-        <h4>Module 14: Business intelligence case studies</h4>
+            <li>introduction to accessible business intelligence</li>
+            <li>accessibility for blind users</li>
+            <li>accessibility for low-vision users</li>
+            <li>accessibility for screen-reader users</li>
+            <li>Windows Narrator</li>
+            <li>JAWS</li>
+            <li>NVDA</li>
+            <li>keyboard-only navigation</li>
+            <li>Tab and Shift and Tab navigation</li>
+            <li>keyboard shortcuts</li>
+            <li>accessible report structure</li>
+            <li>alternative text for visuals</li>
+            <li>screen-reader-friendly visual titles</li>
+            <li>high-contrast report design</li>
+            <li>colour contrast</li>
+            <li>avoiding colour-only communication</li>
+            <li>accessible tables and matrices</li>
+            <li>accessible filters and slicers</li>
+            <li>accessible report navigation</li>
+            <li>logical reading order</li>
+            <li>focus indicators</li>
+            <li>accessible charts and labels</li>
+            <li>testing with screen readers</li>
+            <li>accessibility limitations and workarounds</li>
+            <li>creating reports usable by people with different disabilities</li>
+          </ul>
+            <h5>Practice in the tool:</h5>
+          <p>take one report you built and make it accessible: alt text, reading order,</p>
+          <p>accessible tables, high contrast, and a keyboard-only pass with NVDA and with JAWS, then list what still does not work</p>
+            <h5>Module 13: Advanced M language</h5>
 <ul class="syllabus-list">
-          <li>retail sales analysis</li>
-          <li>banking performance analysis</li>
-          <li>mutual fund portfolio analysis</li>
-          <li>stock market performance analysis</li>
-          <li>HR employee analytics</li>
-          <li>recruitment analytics</li>
-          <li>financial performance analysis</li>
-          <li>customer analytics</li>
-          <li>inventory management</li>
-          <li>marketing performance analytics</li>
-        </ul>
-        <h4>Practice in the tool:</h4>
-        <p>take one case study from this module and write the three measures a</p>
-        <p>manager would ask for first, with the model they need</p>
-        <h4>This week’s assessed work: P4, Mutual fund portfolio dashboard, P5, Stock market</h4>
-        <h4>analytics dashboard and P6, Recruitment dashboard.</h4>
-        <p>The brief, the deliverable and the</p>
-        <p>marking criteria are set out in full under The eight projects.</p>
-        <h3>Week 6</h3>
-        <h4>Module 15: Real-world projects</h4>
-        <h4>15.1 The eight projects, each set out from its own subject, with the brief, the deliverable</h4>
-        <h4>and the marking criteria set out in full under The eight projects: Project 1, sales</h4>
-        <h4>performance dashboard</h4>
+            <li>M language syntax</li>
+            <li>let expressions</li>
+            <li>variables</li>
+            <li>lists</li>
+            <li>records</li>
+            <li>tables</li>
+            <li>functions</li>
+            <li>error handling</li>
+            <li>reusable functions</li>
+            <li>custom data transformations</li>
+          </ul>
+            <h5>Practice in the tool:</h5>
+          <p>write one reusable M function in the Advanced Editor and call it from two</p>
+          <p>queries</p>
+            <h5>Module 14: Business intelligence case studies</h5>
 <ul class="syllabus-list">
-          <li>Project 2, financial analysis dashboard</li>
-          <li>Project 3, HR analytics dashboard</li>
-          <li>Project 4, mutual fund portfolio dashboard</li>
-          <li>Project 5, stock market analytics dashboard</li>
-          <li>Project 6, recruitment dashboard</li>
-          <li>Project 7, customer behaviour dashboard</li>
-          <li>Project 8, accessible executive dashboard</li>
-        </ul>
-        <h4>Practice in the tool:</h4>
-        <p>complete at least one of the eight projects end to end, and present it with</p>
-        <p>the examiner hearing the screen reader output</p>
-        <h4>Module 16: Professional and career preparation</h4>
+            <li>retail sales analysis</li>
+            <li>banking performance analysis</li>
+            <li>mutual fund portfolio analysis</li>
+            <li>stock market performance analysis</li>
+            <li>HR employee analytics</li>
+            <li>recruitment analytics</li>
+            <li>financial performance analysis</li>
+            <li>customer analytics</li>
+            <li>inventory management</li>
+            <li>marketing performance analytics</li>
+          </ul>
+            <h5>Practice in the tool:</h5>
+          <p>take one case study from this module and write the three measures a</p>
+          <p>manager would ask for first, with the model they need</p>
+            <h5>This week’s assessed work: P4, Mutual fund portfolio dashboard, P5, Stock market</h5>
+            <h5>analytics dashboard and P6, Recruitment dashboard.</h5>
+          <p>The brief, the deliverable and the</p>
+          <p>marking criteria are set out in full under The eight projects.</p>
+            <h4>Week 6</h4>
+            <h5>Module 15: Real-world projects</h5>
+            <h5>15.1 The eight projects, each set out from its own subject, with the brief, the deliverable</h5>
+            <h5>and the marking criteria set out in full under The eight projects: Project 1, sales</h5>
+            <h5>performance dashboard</h5>
 <ul class="syllabus-list">
-          <li>data analyst job responsibilities</li>
-          <li>Power BI developer responsibilities</li>
-          <li>business intelligence analyst responsibilities</li>
-          <li>real-world business requirements</li>
-          <li>building a professional portfolio</li>
-          <li>GitHub project documentation</li>
-          <li>writing project descriptions</li>
-          <li>resume preparation</li>
-          <li>LinkedIn portfolio</li>
-          <li>interview preparation</li>
-          <li>DAX interview questions</li>
-          <li>SQL and Power BI interview questions</li>
-          <li>practical assessment</li>
-          <li>freelancing opportunities</li>
-          <li>remote work opportunities</li>
-        </ul>
-        <h4>Practice in the tool:</h4>
-        <p>write your own project description and resume line for the project you</p>
-        <p>completed, and answer five DAX interview questions aloud</p>
-        <h4>Module 17: Integration: the governed model defended</h4>
+            <li>Project 2, financial analysis dashboard</li>
+            <li>Project 3, HR analytics dashboard</li>
+            <li>Project 4, mutual fund portfolio dashboard</li>
+            <li>Project 5, stock market analytics dashboard</li>
+            <li>Project 6, recruitment dashboard</li>
+            <li>Project 7, customer behaviour dashboard</li>
+            <li>Project 8, accessible executive dashboard</li>
+          </ul>
+            <h5>Practice in the tool:</h5>
+          <p>complete at least one of the eight projects end to end, and present it with</p>
+          <p>the examiner hearing the screen reader output</p>
+            <h5>Module 16: Professional and career preparation</h5>
 <ul class="syllabus-list">
-          <li>no new technique is taught here. The model, the measures, the security, the refresh, the accessibility work and the performance tuning are brought together and defended end to end, with the examiner hearing the screen reader output</li>
-        </ul>
-        <h4>This week’s assessed work: P7, Customer behaviour dashboard and P8, Accessible</h4>
-        <h4>executive dashboard.</h4>
-        <p>The brief, the deliverable and the marking criteria are set out in full</p>
-        <p>under The eight projects.</p>
-        <h2>The eight projects</h2>
-        <p>The eight projects are a ladder. Each one removes a support and adds a demand, and the eight together become the portfolio an employer sees.</p>
-        <h3>P1: Sales performance dashboard</h3>
-        <p>Set in week 3. Due at the end of week 5. Build a sales dashboard on a supplied sales workbook: a star schema with a date table, measures for revenue, margin and growth against the previous period, a region and product breakdown, and a page a manager can read in one minute.</p>
+            <li>data analyst job responsibilities</li>
+            <li>Power BI developer responsibilities</li>
+            <li>business intelligence analyst responsibilities</li>
+            <li>real-world business requirements</li>
+            <li>building a professional portfolio</li>
+            <li>GitHub project documentation</li>
+            <li>writing project descriptions</li>
+            <li>resume preparation</li>
+            <li>LinkedIn portfolio</li>
+            <li>interview preparation</li>
+            <li>DAX interview questions</li>
+            <li>SQL and Power BI interview questions</li>
+            <li>practical assessment</li>
+            <li>freelancing opportunities</li>
+            <li>remote work opportunities</li>
+          </ul>
+            <h5>Practice in the tool:</h5>
+          <p>write your own project description and resume line for the project you</p>
+          <p>completed, and answer five DAX interview questions aloud</p>
+            <h5>Module 17: Integration: the governed model defended</h5>
 <ul class="syllabus-list">
-          <li>Deliverable: The model, the measures, the report page and a one-page note on the modelling choices.</li>
-          <li>Marked on: The figures reconcile; the model is a star schema; the measures use CALCULATE and time intelligence; the page opens keyboard-only.</li>
-          <li>Time: 12 hours.</li>
-        </ul>
-        <h3>P2: Financial analysis dashboard</h3>
-        <p>Set in week 3. Due at the end of week 5. Build a financial dashboard on a supplied ledger extract: profit and loss by month, budget against actual, variance analysis with a what-if parameter, and a drill-through to the transactions behind any figure.</p>
+            <li>no new technique is taught here. The model, the measures, the security, the refresh, the accessibility work and the performance tuning are brought together and defended end to end, with the examiner hearing the screen reader output</li>
+          </ul>
+            <h5>This week’s assessed work: P7, Customer behaviour dashboard and P8, Accessible</h5>
+            <h5>executive dashboard.</h5>
+          <p>The brief, the deliverable and the marking criteria are set out in full</p>
+          <p>under The eight projects.</p>
+        </div>
+        <div class="tabpanel" role="tabpanel" id="panel-projects" aria-labelledby="tab-projects" tabindex="0">
+          <h2>Projects</h2>
+          <h3>The eight projects</h3>
+          <p>The eight projects are a ladder. Each one removes a support and adds a demand, and the eight together become the portfolio an employer sees.</p>
+            <h4>P1: Sales performance dashboard</h4>
+          <p>Set in week 3. Due at the end of week 5. Build a sales dashboard on a supplied sales workbook: a star schema with a date table, measures for revenue, margin and growth against the previous period, a region and product breakdown, and a page a manager can read in one minute.</p>
 <ul class="syllabus-list">
-          <li>Deliverable: The model, the variance measures, the report and the drill-through page.</li>
-          <li>Marked on: The variance is computed correctly; the what-if parameter works; the drill-through returns the right rows.</li>
-          <li>Time: 12 hours.</li>
-        </ul>
-        <h3>P3: HR analytics dashboard</h3>
-        <p>Set in week 4. Due at the end of week 5. Build an HR dashboard on a supplied employee table: headcount, attrition, average tenure, department and grade breakdown, and a row-level security role that shows a manager only their own department.</p>
+            <li>Deliverable: The model, the measures, the report page and a one-page note on the modelling choices.</li>
+            <li>Marked on: The figures reconcile; the model is a star schema; the measures use CALCULATE and time intelligence; the page opens keyboard-only.</li>
+            <li>Time: 12 hours.</li>
+          </ul>
+            <h4>P2: Financial analysis dashboard</h4>
+          <p>Set in week 3. Due at the end of week 5. Build a financial dashboard on a supplied ledger extract: profit and loss by month, budget against actual, variance analysis with a what-if parameter, and a drill-through to the transactions behind any figure.</p>
 <ul class="syllabus-list">
-          <li>Deliverable: The model, the measures, the report and the security role demonstrated.</li>
-          <li>Marked on: The security role filters correctly; the attrition measure is defined and defended; the page is accessible.</li>
-          <li>Time: 12 hours.</li>
-        </ul>
-        <h3>P4: Mutual fund portfolio dashboard</h3>
-        <p>Set in week 4. Due at the end of week 5. Build a dashboard on supplied scheme and NAV data: portfolio value over time, scheme-wise allocation, returns against benchmark, and expense ratio against category average. Educational only, not investment advice.</p>
+            <li>Deliverable: The model, the variance measures, the report and the drill-through page.</li>
+            <li>Marked on: The variance is computed correctly; the what-if parameter works; the drill-through returns the right rows.</li>
+            <li>Time: 12 hours.</li>
+          </ul>
+            <h4>P3: HR analytics dashboard</h4>
+          <p>Set in week 4. Due at the end of week 5. Build an HR dashboard on a supplied employee table: headcount, attrition, average tenure, department and grade breakdown, and a row-level security role that shows a manager only their own department.</p>
 <ul class="syllabus-list">
-          <li>Deliverable: The model, the return measures, the report and the data-source note.</li>
-          <li>Marked on: The returns are computed correctly; the allocation reconciles; the disclaimer is printed.</li>
-          <li>Time: 12 hours.</li>
-        </ul>
-        <h3>P5: Stock market analytics dashboard</h3>
-        <p>Set in week 4. Due at the end of week 5. Build a dashboard on supplied daily price data: OHLC charts, moving averages, volume, volatility, and a watchlist page that updates from a parameter. Educational only.</p>
+            <li>Deliverable: The model, the measures, the report and the security role demonstrated.</li>
+            <li>Marked on: The security role filters correctly; the attrition measure is defined and defended; the page is accessible.</li>
+            <li>Time: 12 hours.</li>
+          </ul>
+            <h4>P4: Mutual fund portfolio dashboard</h4>
+          <p>Set in week 4. Due at the end of week 5. Build a dashboard on supplied scheme and NAV data: portfolio value over time, scheme-wise allocation, returns against benchmark, and expense ratio against category average. Educational only, not investment advice.</p>
 <ul class="syllabus-list">
-          <li>Deliverable: The model, the indicator measures, the report and the parameter.</li>
-          <li>Marked on: The indicators are computed correctly; the parameter drives the page; the charts have accessible tables behind them.</li>
-          <li>Time: 12 hours.</li>
-        </ul>
-        <h3>P6: Recruitment dashboard</h3>
-        <p>Set in week 5. Due at the end of week 6. Build a recruitment dashboard on supplied applicant data: applications by source, time to hire, funnel conversion at each stage, and offer acceptance.</p>
+            <li>Deliverable: The model, the return measures, the report and the data-source note.</li>
+            <li>Marked on: The returns are computed correctly; the allocation reconciles; the disclaimer is printed.</li>
+            <li>Time: 12 hours.</li>
+          </ul>
+            <h4>P5: Stock market analytics dashboard</h4>
+          <p>Set in week 4. Due at the end of week 5. Build a dashboard on supplied daily price data: OHLC charts, moving averages, volume, volatility, and a watchlist page that updates from a parameter. Educational only.</p>
 <ul class="syllabus-list">
-          <li>Deliverable: The model, the funnel measures, the report and the source note.</li>
-          <li>Marked on: The funnel arithmetic is right; the stage definitions are stated; the page is keyboard-only.</li>
-          <li>Time: 10 hours.</li>
-        </ul>
-        <h3>P7: Customer behaviour dashboard</h3>
-        <p>Set in week 5. Due at the end of week 6. Build a customer dashboard on supplied transaction data: segments, repeat purchase, basket size, churn indicators and a key-influencers or decomposition tree analysis.</p>
+            <li>Deliverable: The model, the indicator measures, the report and the parameter.</li>
+            <li>Marked on: The indicators are computed correctly; the parameter drives the page; the charts have accessible tables behind them.</li>
+            <li>Time: 12 hours.</li>
+          </ul>
+            <h4>P6: Recruitment dashboard</h4>
+          <p>Set in week 5. Due at the end of week 6. Build a recruitment dashboard on supplied applicant data: applications by source, time to hire, funnel conversion at each stage, and offer acceptance.</p>
 <ul class="syllabus-list">
-          <li>Deliverable: The model, the segment measures, the report and the analysis note.</li>
-          <li>Marked on: The segments are defined and reproducible; the analysis is explained in plain English; the page is accessible.</li>
-          <li>Time: 10 hours.</li>
-        </ul>
-        <h3>P8: Accessible executive dashboard</h3>
-        <p>Set in week 5. Due at the end of week 6. The project the course is built around: an executive dashboard on any one of the earlier datasets, built to be used by a screen-reader user. Alt text, reading order, accessible tables behind every visual, high contrast, keyboard-only navigation, and a written note on what Power BI still cannot do.</p>
+            <li>Deliverable: The model, the funnel measures, the report and the source note.</li>
+            <li>Marked on: The funnel arithmetic is right; the stage definitions are stated; the page is keyboard-only.</li>
+            <li>Time: 10 hours.</li>
+          </ul>
+            <h4>P7: Customer behaviour dashboard</h4>
+          <p>Set in week 5. Due at the end of week 6. Build a customer dashboard on supplied transaction data: segments, repeat purchase, basket size, churn indicators and a key-influencers or decomposition tree analysis.</p>
 <ul class="syllabus-list">
-          <li>Deliverable: The published dashboard, the accessible tables, and the accessibility note.</li>
-          <li>Marked on: Every figure is right; the dashboard is usable keyboard-only with NVDA and JAWS; the note names the limitations honestly.</li>
-          <li>Time: 15 hours.</li>
-        </ul>
-        <h2>Assessment and certificate</h2>
-        <p>Weights:</p>
+            <li>Deliverable: The model, the segment measures, the report and the analysis note.</li>
+            <li>Marked on: The segments are defined and reproducible; the analysis is explained in plain English; the page is accessible.</li>
+            <li>Time: 10 hours.</li>
+          </ul>
+            <h4>P8: Accessible executive dashboard</h4>
+          <p>Set in week 5. Due at the end of week 6. The project the course is built around: an executive dashboard on any one of the earlier datasets, built to be used by a screen-reader user. Alt text, reading order, accessible tables behind every visual, high contrast, keyboard-only navigation, and a written note on what Power BI still cannot do.</p>
 <ul class="syllabus-list">
-          <li>Coursework, meaning the weekly practical work and the projects: 40 percent.</li>
-          <li>Final practical, a task done live or recorded with a time limit: 30 percent.</li>
-          <li>Spoken walkthrough and questions on one project: 20 percent.</li>
-          <li>Attendance and participation: 10 percent.</li>
-          <li>Total: 100 percent.</li>
-        </ul>
-        <p>The pass rule:</p>
+            <li>Deliverable: The published dashboard, the accessible tables, and the accessibility note.</li>
+            <li>Marked on: Every figure is right; the dashboard is usable keyboard-only with NVDA and JAWS; the note names the limitations honestly.</li>
+            <li>Time: 15 hours.</li>
+          </ul>
+        </div>
+        <div class="tabpanel" role="tabpanel" id="panel-assignments" aria-labelledby="tab-assignments" tabindex="0">
+          <h2>Assignments</h2>
+          <h3>Assessment and certificate</h3>
+          <p>Weights:</p>
 <ul class="syllabus-list">
-          <li>40 percent or more overall, and</li>
-          <li>at least 40 percent on the final practical, and</li>
-          <li>at least one of the eight projects completed and presented.</li>
-        </ul>
-        <p>Grades: Pass 40 to 54. Merit 55 to 69. Distinction 70 and above. The score is printed on the certificate, not only the grade. Feedback is spoken and comes within three days of each piece of work. The final practical is a 60-minute unseen task on a supplied model: fix a measure that returns the wrong total, apply a security role, make one visual accessible and explain each fix, with the examiner hearing the screen reader output. The certificate states the course name and level, the length and total hours, the date of completion, the overall score and grade, the assessment method in one line, the eight project titles, a certificate ID, and the address accessibleknowledgehub@gmail.com for an employer to verify it.</p>
-        <h2>Accessibility</h2>
+            <li>Coursework, meaning the weekly practical work and the projects: 40 percent.</li>
+            <li>Final practical, a task done live or recorded with a time limit: 30 percent.</li>
+            <li>Spoken walkthrough and questions on one project: 20 percent.</li>
+            <li>Attendance and participation: 10 percent.</li>
+            <li>Total: 100 percent.</li>
+          </ul>
+          <p>The pass rule:</p>
 <ul class="syllabus-list">
-          <li>The screen reader is on from the first minute of the first class. No lesson begins with “look at the screen”.</li>
-          <li>NVDA is the default; the JAWS route is given wherever the keys or the announcements differ.</li>
-          <li>Every task is keyboard only, taught as keys named aloud in order.</li>
-          <li>The student is taught to hear the context: the table and column name, the measure name, the filter context, and the visual or tile that has focus</li>
-          <li>Every handout is a tagged PDF or a Word file with real headings. Every chart, image or diagram that carries meaning has alt text, and the course teaches the student to write it.</li>
-          <li>Versions are pinned: Windows 11, Microsoft Power BI Desktop (current monthly release), the Power BI Service with a Pro or Fabric trial licence, SQL Server or another supported database, Microsoft Excel, NVDA 2024 or later, JAWS 2024 or later, Windows Narrator and Windows Magnifier.</li>
-          <li>Extra time of 25 percent is given in every assessment by default, and more on request.</li>
-          <li>The final practical is done in the tool itself, with the examiner hearing the screen reader output. No task needs a mouse, colour, drag and drop, or an image-only question.</li>
-          <li>Class recordings and a written summary of each class are provided.</li>
-        </ul>
-        <p>Accessible Study Hub exists to teach this subject to visually impaired people, low vision people and people with disabilities. Every class in this course is built so that a visually impaired or low vision student can follow it from the first minute without asking for an exception: the screen reader is on, the keyboard does the work, and the material is written to be heard.</p>
-        <h2>What comes next</h2>
-        <p>Power BI Complete is the broader programme covering this ground alongside the basics. Power BI Basic is the entry point. SQL Complete is the natural next step for anyone who wants to fix the data before it reaches the model.</p>
-        <h2>Disclaimer</h2>
-        <p>This course is for education. It is not advice, and nothing in it is a recommendation to act in any particular way. Every decision a student takes with what they learn here is their own.</p>
-        <h2>The final assessment, set out</h2>
-        <p>The six assessment components, each turned into a real assessment with its marks.</p>
+            <li>40 percent or more overall, and</li>
+            <li>at least 40 percent on the final practical, and</li>
+            <li>at least one of the eight projects completed and presented.</li>
+          </ul>
+          <p>Grades: Pass 40 to 54. Merit 55 to 69. Distinction 70 and above. The score is printed on the certificate, not only the grade. Feedback is spoken and comes within three days of each piece of work. The final practical is a 60-minute unseen task on a supplied model: fix a measure that returns the wrong total, apply a security role, make one visual accessible and explain each fix, with the examiner hearing the screen reader output. The certificate states the course name and level, the length and total hours, the date of completion, the overall score and grade, the assessment method in one line, the eight project titles, a certificate ID, and the address accessibleknowledgehub@gmail.com for an employer to verify it.</p>
+          <h3>The final assessment, set out</h3>
+          <p>The six assessment components, each turned into a real assessment with its marks.</p>
 <ul class="syllabus-list">
-          <li>Power Query practical examination, 20 marks: a supplied messy export cleaned to a stated schema with a parameter and a documented step list, in 45 minutes.</li>
-          <li>Data modelling assessment, 15 marks: a star schema with a date table and an inactive relationship, with the modelling choices defended in writing.</li>
-          <li>DAX practical examination, 20 marks: ten measures written against a supplied model, including time intelligence, RANKX and a CALCULATE with a filter argument.</li>
-          <li>Dashboard development assignment, 15 marks: one report page built to a written brief, published to a workspace.</li>
-          <li>Accessibility testing, 15 marks: one report made accessible and tested keyboard-only with NVDA and with JAWS, with the limitations listed.</li>
-          <li>Final business intelligence project, 15 marks: one of the eight projects, presented and defended.</li>
-          <li>Total: 100 marks.</li>
-        </ul>
-        <h2>Contact and credits</h2>
-        <p>Accessible Study Hub, Hyderabad, India Email: accessibleknowledgehub@gmail.com Prepared by Vishal Jain.</p>
+            <li>Power Query practical examination, 20 marks: a supplied messy export cleaned to a stated schema with a parameter and a documented step list, in 45 minutes.</li>
+            <li>Data modelling assessment, 15 marks: a star schema with a date table and an inactive relationship, with the modelling choices defended in writing.</li>
+            <li>DAX practical examination, 20 marks: ten measures written against a supplied model, including time intelligence, RANKX and a CALCULATE with a filter argument.</li>
+            <li>Dashboard development assignment, 15 marks: one report page built to a written brief, published to a workspace.</li>
+            <li>Accessibility testing, 15 marks: one report made accessible and tested keyboard-only with NVDA and with JAWS, with the limitations listed.</li>
+            <li>Final business intelligence project, 15 marks: one of the eight projects, presented and defended.</li>
+            <li>Total: 100 marks.</li>
+          </ul>
+        </div>
+      </div>
+      <h2>Disclaimer</h2>
+          <p>This course is for education. It is not advice, and nothing in it is a recommendation to act in any particular way. Every decision a student takes with what they learn here is their own.</p>
+      <h2>Contact and credits</h2>
+          <p>Accessible Study Hub, Hyderabad, India Email: accessibleknowledgehub@gmail.com Prepared by Vishal Jain.</p>
       </div>
       <p><a href="courses.html">Back to all courses</a></p>  </div>
 </main>

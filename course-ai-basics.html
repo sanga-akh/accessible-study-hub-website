@@ -11,6 +11,7 @@
 /* Applied before the page paints, so a saved choice never flashes the wrong
    colours first. The controls themselves live in site.js. */
 (function () {
+  document.documentElement.className += ' js-tabs';
   try {
     var t = window.localStorage.getItem('ash-theme');
     var s = window.localStorage.getItem('ash-text');
@@ -231,469 +232,495 @@
         <p class="lead">What artificial intelligence is, how it works and what it is good for, with the tools in your hands from the first week and everything done from the keyboard.</p>
       </div>
       <div class="syllabus">
-        <h2>About this course</h2>
-        <p>This course covers AI Basics: Introduction to Artificial Intelligence and Generative AI, for school and college students, working professionals, entrepreneurs, teachers, freelancers, persons with disabilities and anyone who wants to learn AI. It runs in the 13 modules in this order: what AI is, how it works, generative AI, ChatGPT, Gemini and Copilot, AI for education, business, finance, content creation and persons with disabilities, ethics, the practical projects module, and the final assessment. The marks weighting, the course completion requirements and the closing message are all kept. No programming is needed, and the whole course is keyboard-first with a screen reader.</p>
-        <h2>Course at a glance</h2>
+      <div class="course-buy">
+        <p class="course-price"><span class="visually-hidden">Rupees </span><span aria-hidden="true">Rs </span>1,500 <span class="price-mode">live with a group</span></p>
+        <p class="course-price"><span class="visually-hidden">Rupees </span><span aria-hidden="true">Rs </span>1,000 <span class="price-mode">recorded</span></p>
+        <!-- [BUY NOW BUTTON] Stage 3: a link to the enrolment form with this course and mode already filled in, plus "Or enrol by email" beside it. -->
+      </div>
+      <div class="course-tabs" data-course-tabs>
+        <div class="tablist" role="tablist" aria-label="Course sections">
+          <button type="button" role="tab" id="tab-overview" aria-controls="panel-overview" aria-selected="true" tabindex="0">Overview</button>
+          <button type="button" role="tab" id="tab-content" aria-controls="panel-content" aria-selected="false" tabindex="-1">Content</button>
+          <button type="button" role="tab" id="tab-projects" aria-controls="panel-projects" aria-selected="false" tabindex="-1">Projects</button>
+          <button type="button" role="tab" id="tab-assignments" aria-controls="panel-assignments" aria-selected="false" tabindex="-1">Assignments</button>
+        </div>
+        <div class="tabpanel" role="tabpanel" id="panel-overview" aria-labelledby="tab-overview" tabindex="0">
+          <h2>Overview</h2>
+          <h3>About this course</h3>
+          <p>This course covers AI Basics: Introduction to Artificial Intelligence and Generative AI, for school and college students, working professionals, entrepreneurs, teachers, freelancers, persons with disabilities and anyone who wants to learn AI. It runs in the 13 modules in this order: what AI is, how it works, generative AI, ChatGPT, Gemini and Copilot, AI for education, business, finance, content creation and persons with disabilities, ethics, the practical projects module, and the final assessment. The marks weighting, the course completion requirements and the closing message are all kept. No programming is needed, and the whole course is keyboard-first with a screen reader.</p>
+          <h3>Course at a glance</h3>
 <ul class="syllabus-list">
-          <li>Course: AI Basics</li>
-          <li>Group: AI</li>
-          <li>Provider: Accessible Study Hub</li>
-          <li>Level: Basic</li>
-          <li>Length: 1.5 months, 6 weeks</li>
-          <li>Total hours: about 105 hours of student work, of which 30 are live class hours</li>
-          <li>Classes: five one-hour classes a week, Monday to Friday, so 5 live hours a week</li>
-          <li>Weekend: Saturday and Sunday are for the week’s assignment. There are no classes at the weekend.</li>
-          <li>Class length: one hour</li>
-          <li>Modules: 13, plus the integration module, two or three a week across six weeks</li>
-          <li>Format: taught screen-reader first and keyboard only, and taken live, recorded, or one to one</li>
-          <li>Screen readers: NVDA 2024 or later on Windows 11, with the JAWS 2024 route given wherever the keys differ</li>
-          <li>Class size: 12 to 15 students</li>
-          <li>Teacher ratio: one teacher to 12 students, plus a teaching assistant above 12</li>
-          <li>Coursework: one piece of assessed work every week, taken from the practical assignments</li>
-          <li>Fee: Rs 1,500 live</li>
-          <li>Recorded: Rs 1,000</li>
-          <li>Self coaching, one to one: Rs 2,000</li>
-          <li>Status: Coming Soon</li>
-        </ul>
-        <h2>Three ways to take this course</h2>
+            <li>Course: AI Basics</li>
+            <li>Group: AI</li>
+            <li>Provider: Accessible Study Hub</li>
+            <li>Level: Basic</li>
+            <li>Length: 1.5 months, 6 weeks</li>
+            <li>Total hours: about 105 hours of student work, of which 30 are live class hours</li>
+            <li>Classes: five one-hour classes a week, Monday to Friday, so 5 live hours a week</li>
+            <li>Weekend: Saturday and Sunday are for the week’s assignment. There are no classes at the weekend.</li>
+            <li>Class length: one hour</li>
+            <li>Modules: 13, plus the integration module, two or three a week across six weeks</li>
+            <li>Format: taught screen-reader first and keyboard only, and taken live, recorded, or one to one</li>
+            <li>Screen readers: NVDA 2024 or later on Windows 11, with the JAWS 2024 route given wherever the keys differ</li>
+            <li>Class size: 12 to 15 students</li>
+            <li>Teacher ratio: one teacher to 12 students, plus a teaching assistant above 12</li>
+            <li>Coursework: one piece of assessed work every week, taken from the practical assignments</li>
+            <li>Fee: Rs 1,500 live</li>
+            <li>Recorded: Rs 1,000</li>
+            <li>Self coaching, one to one: Rs 2,000</li>
+            <li>Status: Coming Soon</li>
+          </ul>
+          <h3>Three ways to take this course</h3>
 <ul class="syllabus-list">
-          <li>Recorded. The classes are watched at any time, to suit the student’s own schedule.</li>
-          <li>Live stream with other members. The class runs live with a group, and the timing is decided by what suits the majority of that group.</li>
-          <li>Self coaching, one to one. The student works at a time they choose, to their own schedule, with the teacher to themselves.</li>
-        </ul>
-        <p>The three fees are in Course at a glance.</p>
-        <h2>Course introduction</h2>
-        <p>Artificial intelligence is now part of everyday work: writing, searching, planning, explaining and creating. This course teaches what it is, how it works and how to use it well, with the tools in your hands from the first week. It is written for beginners, in simple English, and every task is done from the keyboard with a screen reader running.</p>
-        <h2>A note on the tools named in this course</h2>
-        <p>The tools are named by name only, with no addresses, because the name is enough to find them: ChatGPT, Google Gemini, Claude, Microsoft Copilot, Perplexity, NotebookLM, Seeing AI, Be My Eyes, JAWS, NVDA and TalkBack. They are examples and not endorsements, their free limits and terms change, and each must be checked before a student relies on it. Nothing in this course needs a paid subscription.</p>
-        <h2>The time this course takes</h2>
-        <p>In total the course is about 105 hours of student work, of which 30 are live class hours.</p>
-        <h2>What you will be able to do</h2>
+            <li>Recorded. The classes are watched at any time, to suit the student’s own schedule.</li>
+            <li>Live stream with other members. The class runs live with a group, and the timing is decided by what suits the majority of that group.</li>
+            <li>Self coaching, one to one. The student works at a time they choose, to their own schedule, with the teacher to themselves.</li>
+          </ul>
+          <p>The three fees are in Course at a glance.</p>
+          <h3>Course introduction</h3>
+          <p>Artificial intelligence is now part of everyday work: writing, searching, planning, explaining and creating. This course teaches what it is, how it works and how to use it well, with the tools in your hands from the first week. It is written for beginners, in simple English, and every task is done from the keyboard with a screen reader running.</p>
+          <h3>A note on the tools named in this course</h3>
+          <p>The tools are named by name only, with no addresses, because the name is enough to find them: ChatGPT, Google Gemini, Claude, Microsoft Copilot, Perplexity, NotebookLM, Seeing AI, Be My Eyes, JAWS, NVDA and TalkBack. They are examples and not endorsements, their free limits and terms change, and each must be checked before a student relies on it. Nothing in this course needs a paid subscription.</p>
+          <h3>The time this course takes</h3>
+          <p>In total the course is about 105 hours of student work, of which 30 are live class hours.</p>
+          <h3>What you will be able to do</h3>
 <ul class="syllabus-list">
-          <li>Explain what artificial intelligence is and what it is not.</li>
-          <li>Describe how machine learning, deep learning and algorithms work in plain words.</li>
-          <li>Use generative AI tools deliberately, and check what they return.</li>
-          <li>Use ChatGPT, Google Gemini and Microsoft Copilot for real tasks.</li>
-          <li>Apply AI to education, business, finance and content creation.</li>
-          <li>Use AI with a screen reader and other assistive technology.</li>
-          <li>Apply the ethics and the limits of AI in your own work.</li>
-          <li>Sit the final assessment and submit the final assignment.</li>
-        </ul>
-        <h2>Prerequisites</h2>
+            <li>Explain what artificial intelligence is and what it is not.</li>
+            <li>Describe how machine learning, deep learning and algorithms work in plain words.</li>
+            <li>Use generative AI tools deliberately, and check what they return.</li>
+            <li>Use ChatGPT, Google Gemini and Microsoft Copilot for real tasks.</li>
+            <li>Apply AI to education, business, finance and content creation.</li>
+            <li>Use AI with a screen reader and other assistive technology.</li>
+            <li>Apply the ethics and the limits of AI in your own work.</li>
+            <li>Sit the final assessment and submit the final assignment.</li>
+          </ul>
+          <h3>Prerequisites</h3>
 <ul class="syllabus-list">
-          <li>You can use a computer and a smartphone, or you have passed Basic Computer.</li>
-          <li>You can type on a keyboard, or you are willing to practise.</li>
-          <li>You can start NVDA or JAWS and read a window, a web page and a text box with it.</li>
-          <li>You have a free account on one of the AI tools named in the course.</li>
-          <li>No programming knowledge is needed.</li>
-        </ul>
-        <h2>How the course is taught</h2>
+            <li>You can use a computer and a smartphone, or you have passed Basic Computer.</li>
+            <li>You can type on a keyboard, or you are willing to practise.</li>
+            <li>You can start NVDA or JAWS and read a window, a web page and a text box with it.</li>
+            <li>You have a free account on one of the AI tools named in the course.</li>
+            <li>No programming knowledge is needed.</li>
+          </ul>
+          <h3>How the course is taught</h3>
 <ul class="syllabus-list">
-          <li>Every class is demonstrated live with the screen reader speaking, and the student follows along on their own machine.</li>
-          <li>Every task is taught from the keyboard, with the keys named aloud in order. Nothing depends on a mouse, on colour, or on seeing the screen.</li>
-          <li>NVDA is the default screen reader. Where JAWS needs a different key or a different setting, both routes are given.</li>
-          <li>Every module carries a practice task in the tool. The modules in a week give that week’s practice, and the week’s single piece of assessed work is set out separately below them.</li>
-          <li>Every week carries one piece of assessed work. It is marked within three days with spoken feedback that names one thing to keep and one thing to change.</li>
-          <li>A failed project may be resubmitted once, within a week, and the resubmission is marked rather than the first attempt.</li>
-          <li>The student receives every handout as a tagged PDF or a Word file with real headings, so it can be navigated by heading with a screen reader.</li>
-        </ul>
-        <h2>Course outline</h2>
-        <p>The course runs for 6 weeks and 30 one-hour classes, and the 14 modules run two modules a week, so the outline below shows the week each module starts. Classes run Monday to Friday, and Saturday and Sunday are for the week’s assignment. Module 1 is the introduction and starts from zero; the last module is integration, where no new technique is taught and the hardest task is done end to end.</p>
-        <h3>Week 1</h3>
-        <h4>Module 1: Introduction to artificial intelligence</h4>
+            <li>Every class is demonstrated live with the screen reader speaking, and the student follows along on their own machine.</li>
+            <li>Every task is taught from the keyboard, with the keys named aloud in order. Nothing depends on a mouse, on colour, or on seeing the screen.</li>
+            <li>NVDA is the default screen reader. Where JAWS needs a different key or a different setting, both routes are given.</li>
+            <li>Every module carries a practice task in the tool. The modules in a week give that week’s practice, and the week’s single piece of assessed work is set out separately below them.</li>
+            <li>Every week carries one piece of assessed work. It is marked within three days with spoken feedback that names one thing to keep and one thing to change.</li>
+            <li>A failed project may be resubmitted once, within a week, and the resubmission is marked rather than the first attempt.</li>
+            <li>The student receives every handout as a tagged PDF or a Word file with real headings, so it can be navigated by heading with a screen reader.</li>
+          </ul>
+          <h3>Accessibility</h3>
 <ul class="syllabus-list">
-          <li>what AI is</li>
-          <li>the eight tasks AI performs: learning</li>
-          <li>reasoning</li>
-          <li>problem-solving</li>
-          <li>understanding language</li>
-          <li>recognising patterns</li>
-          <li>analysing information</li>
-          <li>generating content</li>
-          <li>making predictions</li>
-          <li>the ChatGPT example of a question and an answer</li>
-          <li>the history: 1950, Turing and the test for machine intelligence</li>
-          <li>1956, the Dartmouth workshop</li>
-          <li>the 1960s, early programmes and symbolic reasoning</li>
-          <li>the 1980s, expert systems</li>
-          <li>the 1990s, machine learning</li>
-          <li>the 2010s, deep learning</li>
-          <li>2017, the Transformer</li>
-          <li>the 2020s, generative AI and large language models</li>
-          <li>the three types: narrow AI, with voice assistants, recommendation systems, spam filters and image recognition as examples</li>
-          <li>Artificial General Intelligence</li>
-          <li>Artificial Superintelligence</li>
-          <li>the twelve applications: education</li>
-          <li>banking</li>
-          <li>healthcare</li>
-          <li>business</li>
-          <li>human resources</li>
-          <li>finance</li>
-          <li>marketing</li>
-          <li>transportation</li>
-          <li>agriculture</li>
-          <li>cybersecurity</li>
-          <li>accessibility</li>
-          <li>customer support</li>
-          <li>the seven advantages: saves time</li>
-          <li>automates repetitive work</li>
-          <li>supports decision-making</li>
-          <li>analyses large amounts of data</li>
-          <li>helps generate content</li>
-          <li>supports personalised learning</li>
-          <li>improves accessibility</li>
-          <li>the six limitations: can generate incorrect information</li>
-          <li>can produce biased results</li>
-          <li>may create privacy risks</li>
-          <li>requires human verification</li>
-          <li>may misunderstand complex instructions</li>
-          <li>can generate fabricated references</li>
-        </ul>
-        <h4>Practice in the tool:</h4>
-        <p>identify ten AI applications used in everyday life</p>
-        <h4>Module 2: Understanding how AI works</h4>
+            <li>The screen reader is on from the first minute of the first class. No lesson begins with “look at the screen”.</li>
+            <li>NVDA is the default; the JAWS route is given wherever the keys or the announcements differ.</li>
+            <li>Every task is keyboard only, taught as keys named aloud in order.</li>
+            <li>The student is taught to hear the context: the tool, the box you type in, the answer, and the control that has focus</li>
+            <li>Every handout is a tagged PDF or a Word file with real headings. Every chart, image or diagram that carries meaning has alt text, and the course teaches the student to write it.</li>
+            <li>Versions are pinned: Windows 11, a browser for the AI tools named in the course, Microsoft Word or Google Docs, NVDA 2024 or later, and JAWS 2024 or later.</li>
+            <li>Extra time of 25 percent is given in every assessment by default, and more on request.</li>
+            <li>The final practical is done in the tool itself, with the examiner hearing the screen reader output. No task needs a mouse, colour, drag and drop, or an image-only question.</li>
+            <li>Class recordings and a written summary of each class are provided.</li>
+          </ul>
+          <p>Accessible Study Hub exists to teach this subject to visually impaired people, low vision people and people with disabilities. Every class in this course is built so that a visually impaired or low vision student can follow it from the first minute without asking for an exception: the screen reader is on, the keyboard does the work, and the material is written to be heard.</p>
+          <h3>What comes next</h3>
+          <p>AI Advanced takes the same ground further into agents, APIs and application building, and Prompt Engineering goes deeper on the craft alone. AI for Students applies all of it to study.</p>
+          <h3>A final message for every learner</h3>
+          <p>You do not need to be a software engineer to begin learning AI. Students, teachers, entrepreneurs, professionals and persons with disabilities can all explore it according to their interests and abilities. For persons with disabilities, accessible AI education can support digital employment, entrepreneurship, education, research and independent work. Learn AI. Explore Technology. Develop Skills. Build Your Future.</p>
+        </div>
+        <div class="tabpanel" role="tabpanel" id="panel-content" aria-labelledby="tab-content" tabindex="0">
+          <h2>Content</h2>
+          <h3>Course outline</h3>
+          <p>The course runs for 6 weeks and 30 one-hour classes, and the 14 modules run two modules a week, so the outline below shows the week each module starts. Classes run Monday to Friday, and Saturday and Sunday are for the week’s assignment. Module 1 is the introduction and starts from zero; the last module is integration, where no new technique is taught and the hardest task is done end to end.</p>
+            <h4>Week 1</h4>
+            <h5>Module 1: Introduction to artificial intelligence</h5>
 <ul class="syllabus-list">
-          <li>machine learning, with the spam filter example</li>
-          <li>supervised learning, with three examples</li>
-          <li>unsupervised learning, with three examples</li>
-          <li>reinforcement learning, with three examples</li>
-          <li>deep learning, with five applications: speech recognition</li>
-          <li>image recognition</li>
-          <li>language translation</li>
-          <li>face recognition</li>
-          <li>AI assistants</li>
-          <li>what an algorithm is, with the four-step average example: take three numbers</li>
-          <li>add them</li>
-          <li>divide the result by three</li>
-          <li>display the answer</li>
-        </ul>
-        <h4>Practice in the tool:</h4>
-        <p>label five everyday AI features as supervised, unsupervised or</p>
-        <p>reinforcement learning, and say why</p>
-        <h4>This week’s assessed work: Practical assignment, ten AI applications.</h4>
-        <p>Identify ten AI</p>
-        <p>applications you use in everyday life, and say for each whether it is narrow AI and what task it performs. Deliverable: The completed work and the note. Marked on: It is complete; it works with a screen reader; the note is honest.</p>
-        <h3>Week 2</h3>
-        <h4>Module 3: Generative artificial intelligence</h4>
+            <li>what AI is</li>
+            <li>the eight tasks AI performs: learning</li>
+            <li>reasoning</li>
+            <li>problem-solving</li>
+            <li>understanding language</li>
+            <li>recognising patterns</li>
+            <li>analysing information</li>
+            <li>generating content</li>
+            <li>making predictions</li>
+            <li>the ChatGPT example of a question and an answer</li>
+            <li>the history: 1950, Turing and the test for machine intelligence</li>
+            <li>1956, the Dartmouth workshop</li>
+            <li>the 1960s, early programmes and symbolic reasoning</li>
+            <li>the 1980s, expert systems</li>
+            <li>the 1990s, machine learning</li>
+            <li>the 2010s, deep learning</li>
+            <li>2017, the Transformer</li>
+            <li>the 2020s, generative AI and large language models</li>
+            <li>the three types: narrow AI, with voice assistants, recommendation systems, spam filters and image recognition as examples</li>
+            <li>Artificial General Intelligence</li>
+            <li>Artificial Superintelligence</li>
+            <li>the twelve applications: education</li>
+            <li>banking</li>
+            <li>healthcare</li>
+            <li>business</li>
+            <li>human resources</li>
+            <li>finance</li>
+            <li>marketing</li>
+            <li>transportation</li>
+            <li>agriculture</li>
+            <li>cybersecurity</li>
+            <li>accessibility</li>
+            <li>customer support</li>
+            <li>the seven advantages: saves time</li>
+            <li>automates repetitive work</li>
+            <li>supports decision-making</li>
+            <li>analyses large amounts of data</li>
+            <li>helps generate content</li>
+            <li>supports personalised learning</li>
+            <li>improves accessibility</li>
+            <li>the six limitations: can generate incorrect information</li>
+            <li>can produce biased results</li>
+            <li>may create privacy risks</li>
+            <li>requires human verification</li>
+            <li>may misunderstand complex instructions</li>
+            <li>can generate fabricated references</li>
+          </ul>
+            <h5>Practice in the tool:</h5>
+          <p>identify ten AI applications used in everyday life</p>
+            <h5>Module 2: Understanding how AI works</h5>
 <ul class="syllabus-list">
-          <li>what generative AI is</li>
-          <li>the eight content types it produces: text</li>
-          <li>images</li>
-          <li>audio</li>
-          <li>video</li>
-          <li>computer code</li>
-          <li>presentations</li>
-          <li>summaries</li>
-          <li>documents</li>
-          <li>traditional AI against generative AI, with the spam filter and email example</li>
-          <li>the six tools, by name: ChatGPT</li>
-          <li>Google Gemini</li>
-          <li>Claude</li>
-          <li>Microsoft Copilot</li>
-          <li>Perplexity</li>
-          <li>NotebookLM</li>
-          <li>the nine applications: writing articles</li>
-          <li>preparing educational notes</li>
-          <li>creating presentations</li>
-          <li>generating business ideas</li>
-          <li>summarising documents</li>
-          <li>writing emails</li>
-          <li>creating code</li>
-          <li>analysing information</li>
-          <li>developing marketing content</li>
-        </ul>
-        <h4>Practice in the tool:</h4>
-        <p>use two AI tools on the same topic and compare the answers</p>
-        <h4>Module 4: Introduction to ChatGPT</h4>
+            <li>machine learning, with the spam filter example</li>
+            <li>supervised learning, with three examples</li>
+            <li>unsupervised learning, with three examples</li>
+            <li>reinforcement learning, with three examples</li>
+            <li>deep learning, with five applications: speech recognition</li>
+            <li>image recognition</li>
+            <li>language translation</li>
+            <li>face recognition</li>
+            <li>AI assistants</li>
+            <li>what an algorithm is, with the four-step average example: take three numbers</li>
+            <li>add them</li>
+            <li>divide the result by three</li>
+            <li>display the answer</li>
+          </ul>
+            <h5>Practice in the tool:</h5>
+          <p>label five everyday AI features as supervised, unsupervised or</p>
+          <p>reinforcement learning, and say why</p>
+            <h5>This week’s assessed work: Practical assignment, ten AI applications.</h5>
+          <p>Identify ten AI</p>
+          <p>applications you use in everyday life, and say for each whether it is narrow AI and what task it performs. Deliverable: The completed work and the note. Marked on: It is complete; it works with a screen reader; the note is honest.</p>
+            <h4>Week 2</h4>
+            <h5>Module 3: Generative artificial intelligence</h5>
 <ul class="syllabus-list">
-          <li>what ChatGPT is</li>
-          <li>the ten capabilities: answer questions</li>
-          <li>explain educational concepts</li>
-          <li>write articles</li>
-          <li>draft emails</li>
-          <li>generate ideas</li>
-          <li>summarise documents</li>
-          <li>assist with coding</li>
-          <li>analyse supported files</li>
-          <li>help with research</li>
-          <li>assist with learning</li>
-          <li>how to use it in seven steps: open the ChatGPT website</li>
-          <li>sign in or create an account</li>
-          <li>open a conversation</li>
-          <li>type your question</li>
-          <li>submit your prompt</li>
-          <li>review the response</li>
-          <li>ask follow-up questions when necessary</li>
-          <li>ChatGPT for students, with six applications: preparing examination notes</li>
-          <li>explaining difficult subjects</li>
-          <li>creating revision questions</li>
-          <li>preparing study plans</li>
-          <li>understanding formulas</li>
-          <li>improving grammar</li>
-          <li>ChatGPT for professionals, with six applications: writing professional emails</li>
-          <li>preparing reports</li>
-          <li>analysing business problems</li>
-          <li>creating presentations</li>
-          <li>developing strategies</li>
-          <li>preparing meeting agendas</li>
-        </ul>
-        <h4>Practice in the tool:</h4>
-        <p>take one task you do weekly and get ChatGPT to draft it, then mark what</p>
-        <p>you had to change</p>
-        <h4>Module 5: Google Gemini and Microsoft Copilot</h4>
+            <li>what generative AI is</li>
+            <li>the eight content types it produces: text</li>
+            <li>images</li>
+            <li>audio</li>
+            <li>video</li>
+            <li>computer code</li>
+            <li>presentations</li>
+            <li>summaries</li>
+            <li>documents</li>
+            <li>traditional AI against generative AI, with the spam filter and email example</li>
+            <li>the six tools, by name: ChatGPT</li>
+            <li>Google Gemini</li>
+            <li>Claude</li>
+            <li>Microsoft Copilot</li>
+            <li>Perplexity</li>
+            <li>NotebookLM</li>
+            <li>the nine applications: writing articles</li>
+            <li>preparing educational notes</li>
+            <li>creating presentations</li>
+            <li>generating business ideas</li>
+            <li>summarising documents</li>
+            <li>writing emails</li>
+            <li>creating code</li>
+            <li>analysing information</li>
+            <li>developing marketing content</li>
+          </ul>
+            <h5>Practice in the tool:</h5>
+          <p>use two AI tools on the same topic and compare the answers</p>
+            <h5>Module 4: Introduction to ChatGPT</h5>
 <ul class="syllabus-list">
-          <li>Gemini, with six applications: writing</li>
-          <li>research assistance</li>
-          <li>summarisation</li>
-          <li>image understanding</li>
-          <li>learning assistance</li>
-          <li>supported multimodal tasks</li>
-          <li>Copilot, with five applications: information assistance</li>
-          <li>writing</li>
-          <li>summarisation</li>
-          <li>productivity support</li>
-          <li>supported Microsoft 365 workflows</li>
-          <li>comparing AI tools on eight criteria: accuracy</li>
-          <li>response quality</li>
-          <li>ease of use</li>
-          <li>accessibility</li>
-          <li>supported features</li>
-          <li>privacy controls</li>
-          <li>cost</li>
-          <li>availability</li>
-        </ul>
-        <h4>Practice in the tool:</h4>
-        <p>ask ChatGPT, Gemini and Copilot to explain digital marketing and</p>
-        <p>compare the three answers</p>
-        <h4>This week’s assessed work: Practical assignment, two tools compared.</h4>
-        <p>Use two AI tools</p>
-        <p>on the same topic and compare the answers: what each got right, what each got wrong, and which you would use again. Deliverable: The completed work and the note. Marked on: It is complete; it works with a screen reader; the note is honest.</p>
-        <h3>Week 3</h3>
-        <h4>Module 6: AI for education</h4>
+            <li>what ChatGPT is</li>
+            <li>the ten capabilities: answer questions</li>
+            <li>explain educational concepts</li>
+            <li>write articles</li>
+            <li>draft emails</li>
+            <li>generate ideas</li>
+            <li>summarise documents</li>
+            <li>assist with coding</li>
+            <li>analyse supported files</li>
+            <li>help with research</li>
+            <li>assist with learning</li>
+            <li>how to use it in seven steps: open the ChatGPT website</li>
+            <li>sign in or create an account</li>
+            <li>open a conversation</li>
+            <li>type your question</li>
+            <li>submit your prompt</li>
+            <li>review the response</li>
+            <li>ask follow-up questions when necessary</li>
+            <li>ChatGPT for students, with six applications: preparing examination notes</li>
+            <li>explaining difficult subjects</li>
+            <li>creating revision questions</li>
+            <li>preparing study plans</li>
+            <li>understanding formulas</li>
+            <li>improving grammar</li>
+            <li>ChatGPT for professionals, with six applications: writing professional emails</li>
+            <li>preparing reports</li>
+            <li>analysing business problems</li>
+            <li>creating presentations</li>
+            <li>developing strategies</li>
+            <li>preparing meeting agendas</li>
+          </ul>
+            <h5>Practice in the tool:</h5>
+          <p>take one task you do weekly and get ChatGPT to draft it, then mark what</p>
+          <p>you had to change</p>
+            <h5>Module 5: Google Gemini and Microsoft Copilot</h5>
 <ul class="syllabus-list">
-          <li>the eight uses of AI in education: lesson preparation</li>
-          <li>exam notes</li>
-          <li>question papers</li>
-          <li>assignment planning</li>
-          <li>concept explanations</li>
-          <li>language improvement</li>
-          <li>study schedules</li>
-          <li>research assistance</li>
-          <li>the example prompt, kept word for word Act as an experienced BBA lecturer. Explain the meaning and importance of human resource management in simple English. Include an introduction, definition, five points, practical examples and conclusion.</li>
-        </ul>
-        <h4>Practice in the tool:</h4>
-        <p>prepare a complete lesson using an AI assistant, then check every fact in</p>
-        <p>it</p>
-        <h4>Module 7: AI for business and entrepreneurship</h4>
+            <li>Gemini, with six applications: writing</li>
+            <li>research assistance</li>
+            <li>summarisation</li>
+            <li>image understanding</li>
+            <li>learning assistance</li>
+            <li>supported multimodal tasks</li>
+            <li>Copilot, with five applications: information assistance</li>
+            <li>writing</li>
+            <li>summarisation</li>
+            <li>productivity support</li>
+            <li>supported Microsoft 365 workflows</li>
+            <li>comparing AI tools on eight criteria: accuracy</li>
+            <li>response quality</li>
+            <li>ease of use</li>
+            <li>accessibility</li>
+            <li>supported features</li>
+            <li>privacy controls</li>
+            <li>cost</li>
+            <li>availability</li>
+          </ul>
+            <h5>Practice in the tool:</h5>
+          <p>ask ChatGPT, Gemini and Copilot to explain digital marketing and</p>
+          <p>compare the three answers</p>
+            <h5>This week’s assessed work: Practical assignment, two tools compared.</h5>
+          <p>Use two AI tools</p>
+          <p>on the same topic and compare the answers: what each got right, what each got wrong, and which you would use again. Deliverable: The completed work and the note. Marked on: It is complete; it works with a screen reader; the note is honest.</p>
+            <h4>Week 3</h4>
+            <h5>Module 6: AI for education</h5>
 <ul class="syllabus-list">
-          <li>the seven business applications: business planning</li>
-          <li>market research</li>
-          <li>customer analysis</li>
-          <li>competitor research</li>
-          <li>product development</li>
-          <li>marketing strategy</li>
-          <li>customer support</li>
-          <li>the seven small-business uses: business descriptions</li>
-          <li>product descriptions</li>
-          <li>social media content</li>
-          <li>customer communication</li>
-          <li>email drafting</li>
-          <li>sales analysis</li>
-          <li>business reports</li>
-          <li>the example prompt, kept word for word Act as a business consultant. Prepare a business plan for a small online computer training company in India. Include target customers, services, pricing assumptions, marketing strategies, expenses and risks.</li>
-        </ul>
-        <h4>Practice in the tool:</h4>
-        <p>write one business document with an assistant and mark what you</p>
-        <p>changed</p>
-        <h4>This week’s assessed work: Practical assignment, three assistants on one question.</h4>
-        <p>Ask</p>
-        <p>ChatGPT, Gemini and Copilot to explain digital marketing, compare the three answers, and write which one a beginner could follow. Deliverable: The completed work and the note. Marked on: It is complete; it works with a screen reader; the note is honest.</p>
-        <h3>Week 4</h3>
-        <h4>Module 8: AI for finance and data analytics</h4>
+            <li>the eight uses of AI in education: lesson preparation</li>
+            <li>exam notes</li>
+            <li>question papers</li>
+            <li>assignment planning</li>
+            <li>concept explanations</li>
+            <li>language improvement</li>
+            <li>study schedules</li>
+            <li>research assistance</li>
+            <li>the example prompt, kept word for word Act as an experienced BBA lecturer. Explain the meaning and importance of human resource management in simple English. Include an introduction, definition, five points, practical examples and conclusion.</li>
+          </ul>
+            <h5>Practice in the tool:</h5>
+          <p>prepare a complete lesson using an AI assistant, then check every fact in</p>
+          <p>it</p>
+            <h5>Module 7: AI for business and entrepreneurship</h5>
 <ul class="syllabus-list">
-          <li>the eight applications: understanding financial terminology</li>
-          <li>explaining financial statements</li>
-          <li>preparing Excel formulas</li>
-          <li>analysing datasets</li>
-          <li>summarising annual reports</li>
-          <li>explaining mutual funds</li>
-          <li>comparing financial ratios</li>
-          <li>understanding business performance</li>
-          <li>the example prompt, kept word for word Explain the price-to-earnings ratio using an Indian stock market example. Include the formula, calculation, interpretation and limitations.</li>
-          <li>the important note to verify financial information against official disclosures, and that AI outputs are not guaranteed investment advice</li>
-        </ul>
-        <h4>Practice in the tool:</h4>
-        <p>explain five financial ratios with an AI tool and check each against a</p>
-        <p>published source</p>
-        <h4>Module 9: AI for content creation</h4>
+            <li>the seven business applications: business planning</li>
+            <li>market research</li>
+            <li>customer analysis</li>
+            <li>competitor research</li>
+            <li>product development</li>
+            <li>marketing strategy</li>
+            <li>customer support</li>
+            <li>the seven small-business uses: business descriptions</li>
+            <li>product descriptions</li>
+            <li>social media content</li>
+            <li>customer communication</li>
+            <li>email drafting</li>
+            <li>sales analysis</li>
+            <li>business reports</li>
+            <li>the example prompt, kept word for word Act as a business consultant. Prepare a business plan for a small online computer training company in India. Include target customers, services, pricing assumptions, marketing strategies, expenses and risks.</li>
+          </ul>
+            <h5>Practice in the tool:</h5>
+          <p>write one business document with an assistant and mark what you</p>
+          <p>changed</p>
+            <h5>This week’s assessed work: Practical assignment, three assistants on one question.</h5>
+          <p>Ask</p>
+          <p>ChatGPT, Gemini and Copilot to explain digital marketing, compare the three answers, and write which one a beginner could follow. Deliverable: The completed work and the note. Marked on: It is complete; it works with a screen reader; the note is honest.</p>
+            <h4>Week 4</h4>
+            <h5>Module 8: AI for finance and data analytics</h5>
 <ul class="syllabus-list">
-          <li>the eight things AI can create: blog articles</li>
-          <li>social media captions</li>
-          <li>YouTube scripts</li>
-          <li>educational posts</li>
-          <li>product descriptions</li>
-          <li>email newsletters</li>
-          <li>business introductions</li>
-          <li>presentation outlines</li>
-          <li>the example prompt, kept word for word Write an educational article explaining five benefits of digital literacy for persons with disabilities. Use simple English, practical examples and a professional but encouraging tone.</li>
-        </ul>
-        <h4>Practice in the tool:</h4>
-        <p>produce one content pack with an assistant, then check every claim in it</p>
-        <h4>This week’s assessed work: Practical assignment, a complete lesson.</h4>
-        <p>Prepare a complete</p>
-        <p>lesson with an AI assistant: objectives, explanation, examples, questions and answers. Check every fact against a source. Deliverable: The completed work and the note. Marked on: It is complete; it works with a screen reader; the note is honest.</p>
-        <h3>Week 5</h3>
-        <h4>Module 10: AI for persons with disabilities</h4>
+            <li>the eight applications: understanding financial terminology</li>
+            <li>explaining financial statements</li>
+            <li>preparing Excel formulas</li>
+            <li>analysing datasets</li>
+            <li>summarising annual reports</li>
+            <li>explaining mutual funds</li>
+            <li>comparing financial ratios</li>
+            <li>understanding business performance</li>
+            <li>the example prompt, kept word for word Explain the price-to-earnings ratio using an Indian stock market example. Include the formula, calculation, interpretation and limitations.</li>
+            <li>the important note to verify financial information against official disclosures, and that AI outputs are not guaranteed investment advice</li>
+          </ul>
+            <h5>Practice in the tool:</h5>
+          <p>explain five financial ratios with an AI tool and check each against a</p>
+          <p>published source</p>
+            <h5>Module 9: AI for content creation</h5>
 <ul class="syllabus-list">
-          <li>for blind and visually impaired people: the seven applications: image descriptions</li>
-          <li>document reading</li>
-          <li>text recognition</li>
-          <li>learning assistance</li>
-          <li>chart explanations</li>
-          <li>computer programming</li>
-          <li>spreadsheet assistance</li>
-          <li>the eight tools, by name: Seeing AI</li>
-          <li>Be My Eyes</li>
-          <li>JAWS</li>
-          <li>NVDA</li>
-          <li>TalkBack</li>
-          <li>VoiceOver</li>
-          <li>Google Lookout</li>
-          <li>Microsoft Seeing AI features</li>
-          <li>for people with low vision, the five applications: screen magnification</li>
-          <li>image descriptions</li>
-          <li>voice interaction</li>
-          <li>document summarisation</li>
-          <li>large text and high contrast</li>
-          <li>for hearing-impaired people, the five applications: automatic captions</li>
-          <li>speech-to-text</li>
-          <li>transcription</li>
-          <li>video subtitles</li>
-          <li>text-based communication</li>
-          <li>for people with physical disabilities, the five applications: voice typing</li>
-          <li>speech recognition</li>
-          <li>voice-based computer control</li>
-          <li>automated workflows</li>
-          <li>alternative input tools</li>
-          <li>for neurodivergent learners, the five applications: simplified explanations</li>
-          <li>task breakdown</li>
-          <li>study planning</li>
-          <li>summarisation</li>
-          <li>personalised learning support</li>
-        </ul>
-        <h4>Practice in the tool:</h4>
-        <p>identify five ways AI can improve digital accessibility</p>
-        <h4>Module 11: AI ethics and responsible AI</h4>
+            <li>the eight things AI can create: blog articles</li>
+            <li>social media captions</li>
+            <li>YouTube scripts</li>
+            <li>educational posts</li>
+            <li>product descriptions</li>
+            <li>email newsletters</li>
+            <li>business introductions</li>
+            <li>presentation outlines</li>
+            <li>the example prompt, kept word for word Write an educational article explaining five benefits of digital literacy for persons with disabilities. Use simple English, practical examples and a professional but encouraging tone.</li>
+          </ul>
+            <h5>Practice in the tool:</h5>
+          <p>produce one content pack with an assistant, then check every claim in it</p>
+            <h5>This week’s assessed work: Practical assignment, a complete lesson.</h5>
+          <p>Prepare a complete</p>
+          <p>lesson with an AI assistant: objectives, explanation, examples, questions and answers. Check every fact against a source. Deliverable: The completed work and the note. Marked on: It is complete; it works with a screen reader; the note is honest.</p>
+            <h4>Week 5</h4>
+            <h5>Module 10: AI for persons with disabilities</h5>
 <ul class="syllabus-list">
-          <li>the ten topics: AI bias</li>
-          <li>data privacy</li>
-          <li>copyright</li>
-          <li>misinformation</li>
-          <li>human oversight</li>
-          <li>transparency</li>
-          <li>accountability</li>
-          <li>fairness</li>
-          <li>security</li>
-          <li>responsible AI usage</li>
-          <li>the seven important rules: do not blindly trust AI answers</li>
-          <li>verify important information</li>
-          <li>never share passwords</li>
-          <li>protect confidential information</li>
-          <li>respect copyright</li>
-          <li>avoid fake content and impersonation</li>
-          <li>maintain human control over important decisions</li>
-        </ul>
-        <h4>Practice in the tool:</h4>
-        <p>write your own three rules for using AI honestly in your work or study</p>
-        <h4>Module 12: Practical AI projects</h4>
+            <li>for blind and visually impaired people: the seven applications: image descriptions</li>
+            <li>document reading</li>
+            <li>text recognition</li>
+            <li>learning assistance</li>
+            <li>chart explanations</li>
+            <li>computer programming</li>
+            <li>spreadsheet assistance</li>
+            <li>the eight tools, by name: Seeing AI</li>
+            <li>Be My Eyes</li>
+            <li>JAWS</li>
+            <li>NVDA</li>
+            <li>TalkBack</li>
+            <li>VoiceOver</li>
+            <li>Google Lookout</li>
+            <li>Microsoft Seeing AI features</li>
+            <li>for people with low vision, the five applications: screen magnification</li>
+            <li>image descriptions</li>
+            <li>voice interaction</li>
+            <li>document summarisation</li>
+            <li>large text and high contrast</li>
+            <li>for hearing-impaired people, the five applications: automatic captions</li>
+            <li>speech-to-text</li>
+            <li>transcription</li>
+            <li>video subtitles</li>
+            <li>text-based communication</li>
+            <li>for people with physical disabilities, the five applications: voice typing</li>
+            <li>speech recognition</li>
+            <li>voice-based computer control</li>
+            <li>automated workflows</li>
+            <li>alternative input tools</li>
+            <li>for neurodivergent learners, the five applications: simplified explanations</li>
+            <li>task breakdown</li>
+            <li>study planning</li>
+            <li>summarisation</li>
+            <li>personalised learning support</li>
+          </ul>
+            <h5>Practice in the tool:</h5>
+          <p>identify five ways AI can improve digital accessibility</p>
+            <h5>Module 11: AI ethics and responsible AI</h5>
 <ul class="syllabus-list">
-          <li>the eight practical projects for this module: create an educational article using AI</li>
-          <li>prepare a professional email using AI</li>
-          <li>create a business plan</li>
-          <li>generate a social media content calendar</li>
-          <li>compare three AI tools</li>
-          <li>use AI to explain an Excel formula</li>
-          <li>prepare a presentation outline</li>
-          <li>create an accessible learning resource</li>
-          <li>each is done with the tools named in the course, from the keyboard, and handed in with a note on what the tool got wrong</li>
-        </ul>
-        <h4>Practice in the tool:</h4>
-        <p>start the projects and keep every draft, including the ones you rejected</p>
-        <h4>This week’s assessed work: Practical assignment, five financial ratios.</h4>
-        <p>Explain five</p>
-        <p>financial ratios with an AI tool, then check each explanation against a published source and correct what the tool got wrong. Deliverable: The completed work and the note. Marked on: It is complete; it works with a screen reader; the note is honest.</p>
-        <h3>Week 6</h3>
-        <h4>Module 13: Final assessment</h4>
+            <li>the ten topics: AI bias</li>
+            <li>data privacy</li>
+            <li>copyright</li>
+            <li>misinformation</li>
+            <li>human oversight</li>
+            <li>transparency</li>
+            <li>accountability</li>
+            <li>fairness</li>
+            <li>security</li>
+            <li>responsible AI usage</li>
+            <li>the seven important rules: do not blindly trust AI answers</li>
+            <li>verify important information</li>
+            <li>never share passwords</li>
+            <li>protect confidential information</li>
+            <li>respect copyright</li>
+            <li>avoid fake content and impersonation</li>
+            <li>maintain human control over important decisions</li>
+          </ul>
+            <h5>Practice in the tool:</h5>
+          <p>write your own three rules for using AI honestly in your work or study</p>
+            <h5>Module 12: Practical AI projects</h5>
 <ul class="syllabus-list">
-          <li>section A: five multiple-choice questions, with the answer marked for each</li>
-          <li>section B: ten short-answer questions</li>
-          <li>section C: eight long-answer questions</li>
-        </ul>
-        <h4>Practice in the tool:</h4>
-        <p>sit sections A, B and C under time</p>
-        <h4>Module 14: Integration: the AI task defended</h4>
+            <li>the eight practical projects for this module: create an educational article using AI</li>
+            <li>prepare a professional email using AI</li>
+            <li>create a business plan</li>
+            <li>generate a social media content calendar</li>
+            <li>compare three AI tools</li>
+            <li>use AI to explain an Excel formula</li>
+            <li>prepare a presentation outline</li>
+            <li>create an accessible learning resource</li>
+            <li>each is done with the tools named in the course, from the keyboard, and handed in with a note on what the tool got wrong</li>
+          </ul>
+            <h5>Practice in the tool:</h5>
+          <p>start the projects and keep every draft, including the ones you rejected</p>
+            <h5>This week’s assessed work: Practical assignment, five financial ratios.</h5>
+          <p>Explain five</p>
+          <p>financial ratios with an AI tool, then check each explanation against a published source and correct what the tool got wrong. Deliverable: The completed work and the note. Marked on: It is complete; it works with a screen reader; the note is honest.</p>
+            <h4>Week 6</h4>
+            <h5>Module 13: Final assessment</h5>
 <ul class="syllabus-list">
-          <li>no new technique</li>
-          <li>one piece of work from the course is presented and defended</li>
-          <li>the prompt, the tool and the checking are explained</li>
-          <li>the answer is shown working with a screen reader</li>
-          <li>what the tool got wrong is stated</li>
-        </ul>
-        <h4>Practice in the tool:</h4>
-        <p>present the work, defend three decisions, and show it working with a</p>
-        <p>screen reader</p>
-        <h4>This week’s assessed work: Practical assignment, five ways AI improves accessibility.</h4>
-        <p>Identify five ways AI can improve digital accessibility, and test one of them yourself with a screen reader. Deliverable: The completed work and the note. Marked on: It is complete; it works with a screen reader; the note is honest.</p>
-        <h2>Assessment and certificate</h2>
-        <p>Weights:</p>
+            <li>section A: five multiple-choice questions, with the answer marked for each</li>
+            <li>section B: ten short-answer questions</li>
+            <li>section C: eight long-answer questions</li>
+          </ul>
+            <h5>Practice in the tool:</h5>
+          <p>sit sections A, B and C under time</p>
+            <h5>Module 14: Integration: the AI task defended</h5>
 <ul class="syllabus-list">
-          <li>Theory: 30 percent.</li>
-          <li>Practical assignments: 30 percent.</li>
-          <li>Final project: 30 percent.</li>
-          <li>Participation: 10 percent.</li>
-        </ul>
-        <p>The pass rule:</p>
+            <li>no new technique</li>
+            <li>one piece of work from the course is presented and defended</li>
+            <li>the prompt, the tool and the checking are explained</li>
+            <li>the answer is shown working with a screen reader</li>
+            <li>what the tool got wrong is stated</li>
+          </ul>
+            <h5>Practice in the tool:</h5>
+          <p>present the work, defend three decisions, and show it working with a</p>
+          <p>screen reader</p>
+            <h5>This week’s assessed work: Practical assignment, five ways AI improves accessibility.</h5>
+          <p>Identify five ways AI can improve digital accessibility, and test one of them yourself with a screen reader. Deliverable: The completed work and the note. Marked on: It is complete; it works with a screen reader; the note is honest.</p>
+        </div>
+        <div class="tabpanel" role="tabpanel" id="panel-projects" aria-labelledby="tab-projects" tabindex="0">
+          <h2>Projects</h2>
+          <p>Nothing is listed under this heading for this course yet.</p>
+        </div>
+        <div class="tabpanel" role="tabpanel" id="panel-assignments" aria-labelledby="tab-assignments" tabindex="0">
+          <h2>Assignments</h2>
+          <h3>Assessment and certificate</h3>
+          <p>Weights:</p>
 <ul class="syllabus-list">
-          <li>40 percent or more overall, and</li>
-          <li>at least 40 percent on the theory paper, and</li>
-          <li>the final assignment submitted.</li>
-        </ul>
-        <p>Grades: Pass 40 to 54. Merit 55 to 69. Distinction 70 and above. The score is printed on the certificate, not only the grade. Feedback is spoken and comes within three days of each piece of work. The final practical is a final examination and a final assignment, with the examiner hearing the screen reader output. The certificate states the course name and level, the length and total hours, the date of completion, the overall score and grade, the assessment method in one line, the five assessment parts, a certificate ID, and the address accessibleknowledgehub@gmail.com for an employer to verify it.</p>
-        <h2>Accessibility</h2>
+            <li>Theory: 30 percent.</li>
+            <li>Practical assignments: 30 percent.</li>
+            <li>Final project: 30 percent.</li>
+            <li>Participation: 10 percent.</li>
+          </ul>
+          <p>The pass rule:</p>
 <ul class="syllabus-list">
-          <li>The screen reader is on from the first minute of the first class. No lesson begins with “look at the screen”.</li>
-          <li>NVDA is the default; the JAWS route is given wherever the keys or the announcements differ.</li>
-          <li>Every task is keyboard only, taught as keys named aloud in order.</li>
-          <li>The student is taught to hear the context: the tool, the box you type in, the answer, and the control that has focus</li>
-          <li>Every handout is a tagged PDF or a Word file with real headings. Every chart, image or diagram that carries meaning has alt text, and the course teaches the student to write it.</li>
-          <li>Versions are pinned: Windows 11, a browser for the AI tools named in the course, Microsoft Word or Google Docs, NVDA 2024 or later, and JAWS 2024 or later.</li>
-          <li>Extra time of 25 percent is given in every assessment by default, and more on request.</li>
-          <li>The final practical is done in the tool itself, with the examiner hearing the screen reader output. No task needs a mouse, colour, drag and drop, or an image-only question.</li>
-          <li>Class recordings and a written summary of each class are provided.</li>
-        </ul>
-        <p>Accessible Study Hub exists to teach this subject to visually impaired people, low vision people and people with disabilities. Every class in this course is built so that a visually impaired or low vision student can follow it from the first minute without asking for an exception: the screen reader is on, the keyboard does the work, and the material is written to be heard.</p>
-        <h2>What comes next</h2>
-        <p>AI Advanced takes the same ground further into agents, APIs and application building, and Prompt Engineering goes deeper on the craft alone. AI for Students applies all of it to study.</p>
-        <h2>Disclaimer</h2>
-        <p>This course is for education. It is not advice, and nothing in it is a recommendation to act in any particular way. Every decision a student takes with what they learn here is their own. AI systems produce answers that sound confident and can be wrong. Every fact, figure and citation a model gives in this course must be checked before it is used or handed in, and no output is treated as verified because a model produced it. No personal or confidential information is to be put into a public AI tool. The privacy terms of each tool change and must be read, and any use at work must follow that organisation policy. Nothing here is investment advice, and financial information must be checked against the company own disclosures.</p>
-        <h2>Course completion requirements</h2>
+            <li>40 percent or more overall, and</li>
+            <li>at least 40 percent on the theory paper, and</li>
+            <li>the final assignment submitted.</li>
+          </ul>
+          <p>Grades: Pass 40 to 54. Merit 55 to 69. Distinction 70 and above. The score is printed on the certificate, not only the grade. Feedback is spoken and comes within three days of each piece of work. The final practical is a final examination and a final assignment, with the examiner hearing the screen reader output. The certificate states the course name and level, the length and total hours, the date of completion, the overall score and grade, the assessment method in one line, the five assessment parts, a certificate ID, and the address accessibleknowledgehub@gmail.com for an employer to verify it.</p>
+          <h3>Course completion requirements</h3>
 <ul class="syllabus-list">
-          <li>Complete all modules.</li>
-          <li>Participate in the practical exercises.</li>
-          <li>Complete at least three AI projects.</li>
-          <li>Submit the final assignment.</li>
-          <li>Pass the final examination.</li>
-        </ul>
-        <h2>Final assessment</h2>
+            <li>Complete all modules.</li>
+            <li>Participate in the practical exercises.</li>
+            <li>Complete at least three AI projects.</li>
+            <li>Submit the final assignment.</li>
+            <li>Pass the final examination.</li>
+          </ul>
+          <h3>Final assessment</h3>
 <ul class="syllabus-list">
-          <li>Section A, five multiple-choice questions. Question 1: what does AI stand for? Answer: Artificial Intelligence. Question 2: what is Machine Learning? Answer: a branch of AI. Question 3: what is ChatGPT? Answer: a generative AI tool. Question 4: what is hallucination in AI? Answer: incorrect or unsupported information generated by an AI system. Question 5: which company developed Gemini? Answer: Google.</li>
-          <li>Section B, ten short-answer questions.</li>
-          <li>Section C, eight long-answer questions.</li>
-        </ul>
-        <h2>A final message for every learner</h2>
-        <p>You do not need to be a software engineer to begin learning AI. Students, teachers, entrepreneurs, professionals and persons with disabilities can all explore it according to their interests and abilities. For persons with disabilities, accessible AI education can support digital employment, entrepreneurship, education, research and independent work. Learn AI. Explore Technology. Develop Skills. Build Your Future.</p>
-        <h2>Contact and credits</h2>
-        <p>Accessible Study Hub, Hyderabad, India Email: accessibleknowledgehub@gmail.com Prepared by Vishal Jain.</p>
+            <li>Section A, five multiple-choice questions. Question 1: what does AI stand for? Answer: Artificial Intelligence. Question 2: what is Machine Learning? Answer: a branch of AI. Question 3: what is ChatGPT? Answer: a generative AI tool. Question 4: what is hallucination in AI? Answer: incorrect or unsupported information generated by an AI system. Question 5: which company developed Gemini? Answer: Google.</li>
+            <li>Section B, ten short-answer questions.</li>
+            <li>Section C, eight long-answer questions.</li>
+          </ul>
+        </div>
+      </div>
+      <h2>Disclaimer</h2>
+          <p>This course is for education. It is not advice, and nothing in it is a recommendation to act in any particular way. Every decision a student takes with what they learn here is their own. AI systems produce answers that sound confident and can be wrong. Every fact, figure and citation a model gives in this course must be checked before it is used or handed in, and no output is treated as verified because a model produced it. No personal or confidential information is to be put into a public AI tool. The privacy terms of each tool change and must be read, and any use at work must follow that organisation policy. Nothing here is investment advice, and financial information must be checked against the company own disclosures.</p>
+      <h2>Contact and credits</h2>
+          <p>Accessible Study Hub, Hyderabad, India Email: accessibleknowledgehub@gmail.com Prepared by Vishal Jain.</p>
       </div>
       <p><a href="courses.html">Back to all courses</a></p>  </div>
 </main>

@@ -11,6 +11,7 @@
 /* Applied before the page paints, so a saved choice never flashes the wrong
    colours first. The controls themselves live in site.js. */
 (function () {
+  document.documentElement.className += ' js-tabs';
   try {
     var t = window.localStorage.getItem('ash-theme');
     var s = window.localStorage.getItem('ash-text');
@@ -231,465 +232,490 @@
         <p class="lead">Sell a skill you have, deliver it well, and get paid without chasing.</p>
       </div>
       <div class="syllabus">
-        <h2>About this course</h2>
-        <p>This course is for someone who can already do something a business will pay for and needs the rest of it: choosing a service, pricing it, writing a profile and a portfolio, finding clients, writing a proposal, agreeing scope, delivering, handling feedback, invoicing, keeping records and staying out of the traps. It assumes no business experience. It works for writing, data, design, transcription, marketing, accessibility testing or any other service. The six projects build a real freelance business: a service page, a proposal, a paid or pro-bono engagement, and the records that make the second one easier.</p>
-        <h2>Course at a glance</h2>
+      <div class="course-buy">
+        <p class="course-price"><span class="visually-hidden">Rupees </span><span aria-hidden="true">Rs </span>4,000 <span class="price-mode">live with a group</span></p>
+        <p class="course-price"><span class="visually-hidden">Rupees </span><span aria-hidden="true">Rs </span>3,500 <span class="price-mode">recorded</span></p>
+        <!-- [BUY NOW BUTTON] Stage 3: a link to the enrolment form with this course and mode already filled in, plus "Or enrol by email" beside it. -->
+      </div>
+      <div class="course-tabs" data-course-tabs>
+        <div class="tablist" role="tablist" aria-label="Course sections">
+          <button type="button" role="tab" id="tab-overview" aria-controls="panel-overview" aria-selected="true" tabindex="0">Overview</button>
+          <button type="button" role="tab" id="tab-content" aria-controls="panel-content" aria-selected="false" tabindex="-1">Content</button>
+          <button type="button" role="tab" id="tab-projects" aria-controls="panel-projects" aria-selected="false" tabindex="-1">Projects</button>
+          <button type="button" role="tab" id="tab-assignments" aria-controls="panel-assignments" aria-selected="false" tabindex="-1">Assignments</button>
+        </div>
+        <div class="tabpanel" role="tabpanel" id="panel-overview" aria-labelledby="tab-overview" tabindex="0">
+          <h2>Overview</h2>
+          <h3>About this course</h3>
+          <p>This course is for someone who can already do something a business will pay for and needs the rest of it: choosing a service, pricing it, writing a profile and a portfolio, finding clients, writing a proposal, agreeing scope, delivering, handling feedback, invoicing, keeping records and staying out of the traps. It assumes no business experience. It works for writing, data, design, transcription, marketing, accessibility testing or any other service. The six projects build a real freelance business: a service page, a proposal, a paid or pro-bono engagement, and the records that make the second one easier.</p>
+          <h3>Course at a glance</h3>
 <ul class="syllabus-list">
-          <li>Course: Freelancing Complete</li>
-          <li>Group: Digital Marketing</li>
-          <li>Level: Complete</li>
-          <li>Length: 3 months, 12 weeks</li>
-          <li>Total hours: about 195 hours of student work, of which 60 are live class hours</li>
-          <li>Classes: five one-hour classes a week, Monday to Friday, so 5 live hours a week</li>
-          <li>Weekend: Saturday and Sunday are for the week’s assignment. There are no classes at the weekend.</li>
-          <li>Class length: one hour</li>
-          <li>Modules: 24, two modules a week</li>
-          <li>Format: taught screen-reader first and keyboard only, and taken live, recorded, or one to one</li>
-          <li>Screen readers: NVDA 2024 or later on Windows 11, with the JAWS 2024 route given wherever the keys differ</li>
-          <li>Class size: 12 to 15 students</li>
-          <li>Teacher ratio: one teacher to 12 students, plus a teaching assistant above 12</li>
-          <li>Coursework: one piece of assessed work every week and six projects</li>
-          <li>Fee: Rs 4,000 live</li>
-          <li>Recorded: Rs 3,500</li>
-          <li>Self coaching, one to one: Rs 5,000</li>
-          <li>Status: Coming Soon</li>
-        </ul>
-        <h2>Three ways to take this course</h2>
+            <li>Course: Freelancing Complete</li>
+            <li>Group: Digital Marketing</li>
+            <li>Level: Complete</li>
+            <li>Length: 3 months, 12 weeks</li>
+            <li>Total hours: about 195 hours of student work, of which 60 are live class hours</li>
+            <li>Classes: five one-hour classes a week, Monday to Friday, so 5 live hours a week</li>
+            <li>Weekend: Saturday and Sunday are for the week’s assignment. There are no classes at the weekend.</li>
+            <li>Class length: one hour</li>
+            <li>Modules: 24, two modules a week</li>
+            <li>Format: taught screen-reader first and keyboard only, and taken live, recorded, or one to one</li>
+            <li>Screen readers: NVDA 2024 or later on Windows 11, with the JAWS 2024 route given wherever the keys differ</li>
+            <li>Class size: 12 to 15 students</li>
+            <li>Teacher ratio: one teacher to 12 students, plus a teaching assistant above 12</li>
+            <li>Coursework: one piece of assessed work every week and six projects</li>
+            <li>Fee: Rs 4,000 live</li>
+            <li>Recorded: Rs 3,500</li>
+            <li>Self coaching, one to one: Rs 5,000</li>
+            <li>Status: Coming Soon</li>
+          </ul>
+          <h3>Three ways to take this course</h3>
 <ul class="syllabus-list">
-          <li>Recorded. The classes are watched at any time, to suit the student’s own schedule.</li>
-          <li>Live stream with other members. The class runs live with a group, and the timing is decided by what suits the majority of that group.</li>
-          <li>Self coaching, one to one. The student works at a time they choose, to their own schedule, with the teacher to themselves.</li>
-        </ul>
-        <p>The three fees are in Course at a glance.</p>
-        <h2>What you will be able to do</h2>
+            <li>Recorded. The classes are watched at any time, to suit the student’s own schedule.</li>
+            <li>Live stream with other members. The class runs live with a group, and the timing is decided by what suits the majority of that group.</li>
+            <li>Self coaching, one to one. The student works at a time they choose, to their own schedule, with the teacher to themselves.</li>
+          </ul>
+          <p>The three fees are in Course at a glance.</p>
+          <h3>What you will be able to do</h3>
 <ul class="syllabus-list">
-          <li>Describe one service in terms a client recognises.</li>
-          <li>Price work three ways and know which fits which job.</li>
-          <li>Write a profile and a portfolio that answer a client’s real question.</li>
-          <li>Find and qualify clients without spamming anyone.</li>
-          <li>Write a proposal that states scope, price, dates and what is not included.</li>
-          <li>Deliver work, take feedback and change scope without losing money.</li>
-          <li>Invoice, get paid and keep records that survive a tax question.</li>
-          <li>Recognise the arrangements that end badly and refuse them early.</li>
-        </ul>
-        <h2>Prerequisites</h2>
+            <li>Describe one service in terms a client recognises.</li>
+            <li>Price work three ways and know which fits which job.</li>
+            <li>Write a profile and a portfolio that answer a client’s real question.</li>
+            <li>Find and qualify clients without spamming anyone.</li>
+            <li>Write a proposal that states scope, price, dates and what is not included.</li>
+            <li>Deliver work, take feedback and change scope without losing money.</li>
+            <li>Invoice, get paid and keep records that survive a tax question.</li>
+            <li>Recognise the arrangements that end badly and refuse them early.</li>
+          </ul>
+          <h3>Prerequisites</h3>
 <ul class="syllabus-list">
-          <li>You can use Windows with a screen reader, email and a word processor by keyboard.</li>
-          <li>You can do one thing a business would pay for, at a basic level.</li>
-          <li>You can write a clear paragraph and read a simple contract.</li>
-          <li>You have an email account and a bank account for payments.</li>
-          <li>No business experience is needed.</li>
-        </ul>
-        <h2>How the course is taught</h2>
+            <li>You can use Windows with a screen reader, email and a word processor by keyboard.</li>
+            <li>You can do one thing a business would pay for, at a basic level.</li>
+            <li>You can write a clear paragraph and read a simple contract.</li>
+            <li>You have an email account and a bank account for payments.</li>
+            <li>No business experience is needed.</li>
+          </ul>
+          <h3>How the course is taught</h3>
 <ul class="syllabus-list">
-          <li>Every class is demonstrated live with the screen reader speaking, and the student follows along on their own machine.</li>
-          <li>Every task is taught from the keyboard, with the keys named aloud in order. Nothing depends on a mouse, on colour, or on seeing the screen.</li>
-          <li>NVDA is the default screen reader. Where JAWS needs a different key or a different setting, both routes are given.</li>
-          <li>Every module carries a practice task in the tool. The modules in a week give that week’s practice, and the week’s single piece of assessed work is set out separately below them.</li>
-          <li>Every week carries one piece of assessed work. It is marked within three days with spoken feedback that names one thing to keep and one thing to change.</li>
-          <li>A failed project may be resubmitted once, within a week, and the resubmission is marked rather than the first attempt.</li>
-          <li>The student receives every handout as a tagged PDF or a Word file with real headings, so it can be navigated by heading with a screen reader.</li>
-        </ul>
-        <h2>Course outline</h2>
-        <p>The course runs for 12 weeks, two modules a week, and 60 one-hour classes. Classes run Monday to Friday, and Saturday and Sunday are for the week’s assignment. Module 1 is the introduction and starts from zero; the last module is integration, where no new technique is taught and the hardest task is done end to end.</p>
-        <h3>Week 1</h3>
-        <h4>Module 1: Introduction: what freelancing is, what it is not, and what this course will make</h4>
-        <h4>you able to do</h4>
+            <li>Every class is demonstrated live with the screen reader speaking, and the student follows along on their own machine.</li>
+            <li>Every task is taught from the keyboard, with the keys named aloud in order. Nothing depends on a mouse, on colour, or on seeing the screen.</li>
+            <li>NVDA is the default screen reader. Where JAWS needs a different key or a different setting, both routes are given.</li>
+            <li>Every module carries a practice task in the tool. The modules in a week give that week’s practice, and the week’s single piece of assessed work is set out separately below them.</li>
+            <li>Every week carries one piece of assessed work. It is marked within three days with spoken feedback that names one thing to keep and one thing to change.</li>
+            <li>A failed project may be resubmitted once, within a week, and the resubmission is marked rather than the first attempt.</li>
+            <li>The student receives every handout as a tagged PDF or a Word file with real headings, so it can be navigated by heading with a screen reader.</li>
+          </ul>
+          <h3>Accessibility</h3>
 <ul class="syllabus-list">
-          <li>what freelancing is: selling a defined piece of work to a client who has a problem, on terms you both wrote down</li>
-          <li>why it matters: it is how a person with a skill and a screen reader turns that skill into an income without waiting to be hired, and it fails for the same four reasons almost every time, being no pipeline, prices guessed, scope that grew and an invoice unpaid</li>
-          <li>how this course goes about it: every class produces a document a real client would receive, being a profile, a proposal, a scope, an invoice or a follow-up, all written and sent by keyboard with a screen reader</li>
-          <li>how it differs from the thing it is usually confused with: it is not a job with fewer hours, and it is not something that happens to you while you wait to be discovered. It is a small business with a pipeline, a price and a set of records, and the course treats it that way from the first week</li>
-          <li>the tools used, named: email, a word processor, a spreadsheet for the tracker and the accounts, a video call tool, a payment platform and its fee, a folder of plain text templates, and NVDA 2024 or TalkBack 14</li>
-          <li>two pieces of work this course makes possible: a first paid engagement with a written scope and an invoice paid on time, and a repeat client who comes back without being chased</li>
-          <li>what you must already be able to do, and what this course assumes from nothing</li>
-          <li>the vocabulary of the course defined once: service, scope, deliverable, rate, retainer, proposal, contract, milestone, invoice, pipeline</li>
-          <li>what this course will and will not make you able to do</li>
-          <li>the first task: write down the one thing you can do that someone would pay for, in one sentence a client would understand</li>
-        </ul>
-        <h4>Practice in the tool:</h4>
-        <p>write down the one thing you can do that someone would pay for, in one</p>
-        <p>sentence a client would understand</p>
-        <h4>Module 2: Choosing the service</h4>
+            <li>The screen reader is on from the first minute of the first class. No lesson begins with “look at the screen”.</li>
+            <li>NVDA is the default; the JAWS route is given wherever the keys or the announcements differ.</li>
+            <li>Every task is keyboard only, taught as keys named aloud in order.</li>
+            <li>The student is taught to hear the context: the field label, the message subject, the amount and the date due.</li>
+            <li>Every handout is a tagged PDF or a Word file with real headings. Every chart, image or diagram that carries meaning has alt text, and the course teaches the student to write it.</li>
+            <li>Versions are pinned: Windows 11, NVDA 2024 or later, an email account, a word processor, a spreadsheet, a payment account, a video call account.</li>
+            <li>Extra time of 25 percent is given in every assessment by default, and more on request.</li>
+            <li>The final practical is done in the tool itself, with the examiner hearing the screen reader output. No task needs a mouse, colour, drag and drop, or an image-only question.</li>
+            <li>Class recordings and a written summary of each class are provided.</li>
+          </ul>
+          <p>Accessible Study Hub exists to teach this subject to visually impaired people, low vision people and people with disabilities. Every class in this course is built so that a visually impaired or low vision student can follow it from the first minute without asking for an exception: the screen reader is on, the keyboard does the work, and the material is written to be heard.</p>
+          <h3>What comes next</h3>
+          <p>Digital Marketing Basics and WordPress Complete are the natural next steps for the services most freelancers sell. Interview Preparation and Business Communication helps with the calls. This course does not repeat either.</p>
+        </div>
+        <div class="tabpanel" role="tabpanel" id="panel-content" aria-labelledby="tab-content" tabindex="0">
+          <h2>Content</h2>
+          <h3>Course outline</h3>
+          <p>The course runs for 12 weeks, two modules a week, and 60 one-hour classes. Classes run Monday to Friday, and Saturday and Sunday are for the week’s assignment. Module 1 is the introduction and starts from zero; the last module is integration, where no new technique is taught and the hardest task is done end to end.</p>
+            <h4>Week 1</h4>
+            <h5>Module 1: Introduction: what freelancing is, what it is not, and what this course will make</h5>
+            <h5>you able to do</h5>
 <ul class="syllabus-list">
-          <li>A service against a skill: what the client buys</li>
-          <li>the difference between a task and an outcome</li>
-          <li>narrowing to one thing and why that earns more</li>
-          <li>who already pays for it</li>
-          <li>what you can deliver at a standard you would sign your name to</li>
-          <li>what to refuse</li>
-        </ul>
-        <h4>Practice in the tool:</h4>
-        <p>narrow to one service, name the outcome the client buys, and write the</p>
-        <p>sentence you would put in a profile</p>
-        <h4>Module 3: Pricing</h4>
+            <li>what freelancing is: selling a defined piece of work to a client who has a problem, on terms you both wrote down</li>
+            <li>why it matters: it is how a person with a skill and a screen reader turns that skill into an income without waiting to be hired, and it fails for the same four reasons almost every time, being no pipeline, prices guessed, scope that grew and an invoice unpaid</li>
+            <li>how this course goes about it: every class produces a document a real client would receive, being a profile, a proposal, a scope, an invoice or a follow-up, all written and sent by keyboard with a screen reader</li>
+            <li>how it differs from the thing it is usually confused with: it is not a job with fewer hours, and it is not something that happens to you while you wait to be discovered. It is a small business with a pipeline, a price and a set of records, and the course treats it that way from the first week</li>
+            <li>the tools used, named: email, a word processor, a spreadsheet for the tracker and the accounts, a video call tool, a payment platform and its fee, a folder of plain text templates, and NVDA 2024 or TalkBack 14</li>
+            <li>two pieces of work this course makes possible: a first paid engagement with a written scope and an invoice paid on time, and a repeat client who comes back without being chased</li>
+            <li>what you must already be able to do, and what this course assumes from nothing</li>
+            <li>the vocabulary of the course defined once: service, scope, deliverable, rate, retainer, proposal, contract, milestone, invoice, pipeline</li>
+            <li>what this course will and will not make you able to do</li>
+            <li>the first task: write down the one thing you can do that someone would pay for, in one sentence a client would understand</li>
+          </ul>
+            <h5>Practice in the tool:</h5>
+          <p>write down the one thing you can do that someone would pay for, in one</p>
+          <p>sentence a client would understand</p>
+            <h5>Module 2: Choosing the service</h5>
 <ul class="syllabus-list">
-          <li>Hourly, fixed price and retainer</li>
-          <li>how to work out an hourly floor from the income you need</li>
-          <li>why fixed price rewards speed and punishes scope creep</li>
-          <li>a retainer and what it includes</li>
-          <li>when to quote high and when to walk</li>
-          <li>what to do when a client says it is too expensive</li>
-        </ul>
-        <h4>Practice in the tool:</h4>
-        <p>work out your hourly floor, then price one service three ways: hourly, fixed</p>
-        <p>and retainer</p>
-        <h4>This week’s assessed work: P1, The service page.</h4>
-        <p>The brief, the deliverable and the marking</p>
-        <p>criteria are set out in full under The six projects.</p>
-        <h3>Week 2</h3>
-        <h4>Module 4: The profile and the portfolio</h4>
+            <li>A service against a skill: what the client buys</li>
+            <li>the difference between a task and an outcome</li>
+            <li>narrowing to one thing and why that earns more</li>
+            <li>who already pays for it</li>
+            <li>what you can deliver at a standard you would sign your name to</li>
+            <li>what to refuse</li>
+          </ul>
+            <h5>Practice in the tool:</h5>
+          <p>narrow to one service, name the outcome the client buys, and write the</p>
+          <p>sentence you would put in a profile</p>
+            <h5>Module 3: Pricing</h5>
 <ul class="syllabus-list">
-          <li>What a client reads first</li>
-          <li>the headline that says what you do for whom</li>
-          <li>three portfolio pieces that answer a real question</li>
-          <li>how to show work you cannot show</li>
-          <li>a sample you made for a real business with permission</li>
-          <li>what to leave off</li>
-        </ul>
-        <h4>Practice in the tool:</h4>
-        <p>write the headline and assemble three portfolio pieces, with a note on</p>
-        <p>what each one proves</p>
-        <h4>Module 5: Finding clients without spamming</h4>
+            <li>Hourly, fixed price and retainer</li>
+            <li>how to work out an hourly floor from the income you need</li>
+            <li>why fixed price rewards speed and punishes scope creep</li>
+            <li>a retainer and what it includes</li>
+            <li>when to quote high and when to walk</li>
+            <li>what to do when a client says it is too expensive</li>
+          </ul>
+            <h5>Practice in the tool:</h5>
+          <p>work out your hourly floor, then price one service three ways: hourly, fixed</p>
+          <p>and retainer</p>
+            <h5>This week’s assessed work: P1, The service page.</h5>
+          <p>The brief, the deliverable and the marking</p>
+          <p>criteria are set out in full under The six projects.</p>
+            <h4>Week 2</h4>
+            <h5>Module 4: The profile and the portfolio</h5>
 <ul class="syllabus-list">
-          <li>Where your clients already are: a marketplace, a community, a local business, a referral</li>
-          <li>the difference between a cold message and a helpful one</li>
-          <li>a shortlist of twenty real businesses</li>
-          <li>what to say in a first message</li>
-          <li>the follow-up that is not a nag</li>
-        </ul>
-        <h4>Practice in the tool:</h4>
-        <p>build the shortlist of twenty real businesses and write the first message</p>
-        <p>you would send to three of them</p>
-        <h4>Module 6: The proposal</h4>
+            <li>What a client reads first</li>
+            <li>the headline that says what you do for whom</li>
+            <li>three portfolio pieces that answer a real question</li>
+            <li>how to show work you cannot show</li>
+            <li>a sample you made for a real business with permission</li>
+            <li>what to leave off</li>
+          </ul>
+            <h5>Practice in the tool:</h5>
+          <p>write the headline and assemble three portfolio pieces, with a note on</p>
+          <p>what each one proves</p>
+            <h5>Module 5: Finding clients without spamming</h5>
 <ul class="syllabus-list">
-          <li>The client’s problem in their words</li>
-          <li>what you will do</li>
-          <li>what you will not do</li>
-          <li>the price with what it includes</li>
-          <li>the dates</li>
-          <li>how changes are handled</li>
-          <li>the one question at the end</li>
-          <li>a proposal that fits on one page</li>
-        </ul>
-        <h4>Practice in the tool:</h4>
-        <p>write a one-page proposal for one real business, with the price, the dates</p>
-        <p>and the one question at the end</p>
-        <h4>This week’s assessed work: Exercise, the second pass at pricing.</h4>
-        <p>Price your last</p>
-        <p>engagement three ways: hourly, fixed and retainer. Work out which paid you best per hour and which the client would have preferred. Write the comparison. Deliverable: A three-way price comparison with hours worked. Marked on: The hours are real; the comparison is honest; the recommendation is argued.</p>
-        <h3>Week 3</h3>
-        <h4>Module 7: Scope, agreements and the awkward conversation</h4>
+            <li>Where your clients already are: a marketplace, a community, a local business, a referral</li>
+            <li>the difference between a cold message and a helpful one</li>
+            <li>a shortlist of twenty real businesses</li>
+            <li>what to say in a first message</li>
+            <li>the follow-up that is not a nag</li>
+          </ul>
+            <h5>Practice in the tool:</h5>
+          <p>build the shortlist of twenty real businesses and write the first message</p>
+          <p>you would send to three of them</p>
+            <h5>Module 6: The proposal</h5>
 <ul class="syllabus-list">
-          <li>What a scope statement must contain</li>
-          <li>a simple agreement in plain words</li>
-          <li>a deposit and when to ask</li>
-          <li>what a change request is</li>
-          <li>saying no to extra work without losing the client</li>
-          <li>what to do when the client goes quiet</li>
-        </ul>
-        <h4>Practice in the tool:</h4>
-        <p>write the scope statement and the agreement for that job, and draft the</p>
-        <p>change-request reply</p>
-        <h4>Module 8: Delivering the work</h4>
+            <li>The client’s problem in their words</li>
+            <li>what you will do</li>
+            <li>what you will not do</li>
+            <li>the price with what it includes</li>
+            <li>the dates</li>
+            <li>how changes are handled</li>
+            <li>the one question at the end</li>
+            <li>a proposal that fits on one page</li>
+          </ul>
+            <h5>Practice in the tool:</h5>
+          <p>write a one-page proposal for one real business, with the price, the dates</p>
+          <p>and the one question at the end</p>
+            <h5>This week’s assessed work: Exercise, the second pass at pricing.</h5>
+          <p>Price your last</p>
+          <p>engagement three ways: hourly, fixed and retainer. Work out which paid you best per hour and which the client would have preferred. Write the comparison. Deliverable: A three-way price comparison with hours worked. Marked on: The hours are real; the comparison is honest; the recommendation is argued.</p>
+            <h4>Week 3</h4>
+            <h5>Module 7: Scope, agreements and the awkward conversation</h5>
 <ul class="syllabus-list">
-          <li>A delivery checklist</li>
-          <li>naming and organising files so the client can find them</li>
-          <li>a first draft against a final one</li>
-          <li>delivering early against delivering late</li>
-          <li>what to do when you find the job is bigger than you thought</li>
-        </ul>
-        <h4>Practice in the tool:</h4>
-        <p>write the delivery checklist and organise one project’s files so a client can</p>
-        <p>find them</p>
-        <h4>Module 9: Feedback and revision</h4>
+            <li>What a scope statement must contain</li>
+            <li>a simple agreement in plain words</li>
+            <li>a deposit and when to ask</li>
+            <li>what a change request is</li>
+            <li>saying no to extra work without losing the client</li>
+            <li>what to do when the client goes quiet</li>
+          </ul>
+            <h5>Practice in the tool:</h5>
+          <p>write the scope statement and the agreement for that job, and draft the</p>
+          <p>change-request reply</p>
+            <h5>Module 8: Delivering the work</h5>
 <ul class="syllabus-list">
-          <li>Asking for feedback that is specific</li>
-          <li>two rounds included and a third charged</li>
-          <li>what to do with feedback you disagree with</li>
-          <li>when to redo and when to explain</li>
-          <li>the client who keeps changing the brief</li>
-        </ul>
-        <h4>Practice in the tool:</h4>
-        <p>ask for specific feedback on a delivered piece, handle one round, and</p>
-        <p>write the two-round rule into your agreement</p>
-        <h4>This week’s assessed work: P2, The portfolio.</h4>
-        <p>The brief, the deliverable and the marking</p>
-        <p>criteria are set out in full under The six projects.</p>
-        <h3>Week 4</h3>
-        <h4>Module 10: Invoicing and getting paid</h4>
+            <li>A delivery checklist</li>
+            <li>naming and organising files so the client can find them</li>
+            <li>a first draft against a final one</li>
+            <li>delivering early against delivering late</li>
+            <li>what to do when you find the job is bigger than you thought</li>
+          </ul>
+            <h5>Practice in the tool:</h5>
+          <p>write the delivery checklist and organise one project’s files so a client can</p>
+          <p>find them</p>
+            <h5>Module 9: Feedback and revision</h5>
 <ul class="syllabus-list">
-          <li>An invoice that cannot be queried: number, date, description, amount, due date, payment details</li>
-          <li>payment terms and a late fee in the agreement</li>
-          <li>reminders that stay professional</li>
-          <li>what to do when a client does not pay</li>
-          <li>a payment platform and its fee</li>
-        </ul>
-        <h4>Practice in the tool:</h4>
-        <p>raise a real invoice with every field that cannot be queried, and write the</p>
-        <p>first reminder</p>
-        <h4>Module 11: Records, tax and the boring part</h4>
+            <li>Asking for feedback that is specific</li>
+            <li>two rounds included and a third charged</li>
+            <li>what to do with feedback you disagree with</li>
+            <li>when to redo and when to explain</li>
+            <li>the client who keeps changing the brief</li>
+          </ul>
+            <h5>Practice in the tool:</h5>
+          <p>ask for specific feedback on a delivered piece, handle one round, and</p>
+          <p>write the two-round rule into your agreement</p>
+            <h5>This week’s assessed work: P2, The portfolio.</h5>
+          <p>The brief, the deliverable and the marking</p>
+          <p>criteria are set out in full under The six projects.</p>
+            <h4>Week 4</h4>
+            <h5>Module 10: Invoicing and getting paid</h5>
 <ul class="syllabus-list">
-          <li>Income and expenses in one sheet</li>
-          <li>keeping receipts</li>
-          <li>what a tax question looks like and who to ask</li>
-          <li>setting aside money as it arrives</li>
-          <li>a separate account for the business</li>
-          <li>what to keep for three years</li>
-        </ul>
-        <h4>Practice in the tool:</h4>
-        <p>set up the income and expense sheet, record one month, and note what</p>
-        <p>you set aside</p>
-        <h4>Module 12: Clients who are a problem</h4>
+            <li>An invoice that cannot be queried: number, date, description, amount, due date, payment details</li>
+            <li>payment terms and a late fee in the agreement</li>
+            <li>reminders that stay professional</li>
+            <li>what to do when a client does not pay</li>
+            <li>a payment platform and its fee</li>
+          </ul>
+            <h5>Practice in the tool:</h5>
+          <p>raise a real invoice with every field that cannot be queried, and write the</p>
+          <p>first reminder</p>
+            <h5>Module 11: Records, tax and the boring part</h5>
 <ul class="syllabus-list">
-          <li>The signs before you start: no brief, pressure to start today, a price argument before scope, no agreement</li>
-          <li>the request to work unpaid as a test</li>
-          <li>the client who wants your source files and nothing else</li>
-          <li>how to end an engagement cleanly</li>
-        </ul>
-        <h4>Practice in the tool:</h4>
-        <p>write your own four warning signs and the sentence you would use to</p>
-        <p>decline</p>
-        <h4>This week’s assessed work: Exercise, the reading pass.</h4>
-        <p>Read the two chapters in the</p>
-        <p>course reading list on running a one-person business and write one page on the one habit you would keep and the one you would refuse. Deliverable: A one-page reading response. Marked on: The reading is used; the habit is specific to the student’s own practice.</p>
-        <h3>Week 5</h3>
-        <h4>Module 13: Repeat work and referrals</h4>
+            <li>Income and expenses in one sheet</li>
+            <li>keeping receipts</li>
+            <li>what a tax question looks like and who to ask</li>
+            <li>setting aside money as it arrives</li>
+            <li>a separate account for the business</li>
+            <li>what to keep for three years</li>
+          </ul>
+            <h5>Practice in the tool:</h5>
+          <p>set up the income and expense sheet, record one month, and note what</p>
+          <p>you set aside</p>
+            <h5>Module 12: Clients who are a problem</h5>
 <ul class="syllabus-list">
-          <li>The follow-up after delivery that earns the next job</li>
-          <li>asking for a referral without awkwardness</li>
-          <li>a retainer offer</li>
-          <li>keeping in touch without noise</li>
-          <li>the client who becomes a case study with permission</li>
-        </ul>
-        <h4>Practice in the tool:</h4>
-        <p>send the follow-up that earns the next job, and write the referral request</p>
-        <p>you would actually use</p>
-        <h4>Module 14: Working with a disability</h4>
+            <li>The signs before you start: no brief, pressure to start today, a price argument before scope, no agreement</li>
+            <li>the request to work unpaid as a test</li>
+            <li>the client who wants your source files and nothing else</li>
+            <li>how to end an engagement cleanly</li>
+          </ul>
+            <h5>Practice in the tool:</h5>
+          <p>write your own four warning signs and the sentence you would use to</p>
+          <p>decline</p>
+            <h5>This week’s assessed work: Exercise, the reading pass.</h5>
+          <p>Read the two chapters in the</p>
+          <p>course reading list on running a one-person business and write one page on the one habit you would keep and the one you would refuse. Deliverable: A one-page reading response. Marked on: The reading is used; the habit is specific to the student’s own practice.</p>
+            <h4>Week 5</h4>
+            <h5>Module 13: Repeat work and referrals</h5>
 <ul class="syllabus-list">
-          <li>What a client may assume and how to answer it</li>
-          <li>the tools that make remote work equal</li>
-          <li>asking for what you need in a contract or a call</li>
-          <li>the accessibility of your own deliverables</li>
-          <li>when to disclose and when it is none of their business</li>
-        </ul>
-        <h4>Practice in the tool:</h4>
-        <p>write the answer you would give a client who asks how you work, and</p>
-        <p>audit one of your own deliverables for accessibility</p>
-        <h4>Module 15: Growing without burning out</h4>
+            <li>The follow-up after delivery that earns the next job</li>
+            <li>asking for a referral without awkwardness</li>
+            <li>a retainer offer</li>
+            <li>keeping in touch without noise</li>
+            <li>the client who becomes a case study with permission</li>
+          </ul>
+            <h5>Practice in the tool:</h5>
+          <p>send the follow-up that earns the next job, and write the referral request</p>
+          <p>you would actually use</p>
+            <h5>Module 14: Working with a disability</h5>
 <ul class="syllabus-list">
-          <li>How many clients you can hold at once</li>
-          <li>raising your rate with existing clients</li>
-          <li>subcontracting and what it changes</li>
-          <li>a simple pipeline that takes ten minutes a week</li>
-          <li>what to stop doing</li>
-        </ul>
-        <h4>Practice in the tool:</h4>
-        <p>set the number of clients you can hold and write the ten-minute weekly</p>
-        <p>pipeline check</p>
-        <h4>This week’s assessed work: Exercise, the discovery call.</h4>
-        <p>Run a fifteen-minute discovery call</p>
-        <p>with a real or simulated client, take notes, and write the follow-up note within a day. Hand in the notes and the note. Deliverable: Call notes and a follow-up message. Marked on: The questions are open; the note restates the problem accurately; the next step is clear.</p>
-        <h3>Week 6</h3>
-        <h4>Module 16: The offer ladder</h4>
+            <li>What a client may assume and how to answer it</li>
+            <li>the tools that make remote work equal</li>
+            <li>asking for what you need in a contract or a call</li>
+            <li>the accessibility of your own deliverables</li>
+            <li>when to disclose and when it is none of their business</li>
+          </ul>
+            <h5>Practice in the tool:</h5>
+          <p>write the answer you would give a client who asks how you work, and</p>
+          <p>audit one of your own deliverables for accessibility</p>
+            <h5>Module 15: Growing without burning out</h5>
 <ul class="syllabus-list">
-          <li>One service built into four rungs: a small paid trial, a standard job, a larger project, a monthly retainer</li>
-          <li>what each includes</li>
-          <li>why the trial earns the retainer</li>
-          <li>what to stop offering</li>
-        </ul>
-        <h4>Practice in the tool:</h4>
-        <p>build your service into four rungs and write what each one includes</p>
-        <h4>Module 17: The discovery call</h4>
+            <li>How many clients you can hold at once</li>
+            <li>raising your rate with existing clients</li>
+            <li>subcontracting and what it changes</li>
+            <li>a simple pipeline that takes ten minutes a week</li>
+            <li>what to stop doing</li>
+          </ul>
+            <h5>Practice in the tool:</h5>
+          <p>set the number of clients you can hold and write the ten-minute weekly</p>
+          <p>pipeline check</p>
+            <h5>This week’s assessed work: Exercise, the discovery call.</h5>
+          <p>Run a fifteen-minute discovery call</p>
+          <p>with a real or simulated client, take notes, and write the follow-up note within a day. Hand in the notes and the note. Deliverable: Call notes and a follow-up message. Marked on: The questions are open; the note restates the problem accurately; the next step is clear.</p>
+            <h4>Week 6</h4>
+            <h5>Module 16: The offer ladder</h5>
 <ul class="syllabus-list">
-          <li>Fifteen minutes of questions</li>
-          <li>what the client has tried</li>
-          <li>who decides</li>
-          <li>the budget question asked plainly</li>
-          <li>what not to promise on a call</li>
-          <li>the follow-up note within a day</li>
-        </ul>
-        <h4>Practice in the tool:</h4>
-        <p>run a fifteen-minute discovery call with a partner, ask the budget question</p>
-        <p>plainly, and send the follow-up note within a day</p>
-        <h4>Module 18: Samples and a case study</h4>
+            <li>One service built into four rungs: a small paid trial, a standard job, a larger project, a monthly retainer</li>
+            <li>what each includes</li>
+            <li>why the trial earns the retainer</li>
+            <li>what to stop offering</li>
+          </ul>
+            <h5>Practice in the tool:</h5>
+          <p>build your service into four rungs and write what each one includes</p>
+            <h5>Module 17: The discovery call</h5>
 <ul class="syllabus-list">
-          <li>A sample built for a real business with permission</li>
-          <li>a case study in 300 words: problem, what you did, what changed</li>
-          <li>what to do when the result is not measurable</li>
-          <li>where to publish it</li>
-        </ul>
-        <h4>Practice in the tool:</h4>
-        <p>build one sample for a real business with permission, and write the 300-</p>
-        <p>word case study</p>
-        <h4>This week’s assessed work: P3, The proposal.</h4>
-        <p>The brief, the deliverable and the marking</p>
-        <p>criteria are set out in full under The six projects.</p>
-        <h3>Week 7</h3>
-        <h4>Module 19: Raising your rate</h4>
+            <li>Fifteen minutes of questions</li>
+            <li>what the client has tried</li>
+            <li>who decides</li>
+            <li>the budget question asked plainly</li>
+            <li>what not to promise on a call</li>
+            <li>the follow-up note within a day</li>
+          </ul>
+            <h5>Practice in the tool:</h5>
+          <p>run a fifteen-minute discovery call with a partner, ask the budget question</p>
+          <p>plainly, and send the follow-up note within a day</p>
+            <h5>Module 18: Samples and a case study</h5>
 <ul class="syllabus-list">
-          <li>When to raise it: after three repeat clients or a full pipeline</li>
-          <li>how to say it in one message</li>
-          <li>what to offer instead of a discount</li>
-          <li>what to do if the client leaves</li>
-          <li>the notice period in the agreement</li>
-        </ul>
-        <h4>Practice in the tool:</h4>
-        <p>write the message that raises your rate for one existing client, with what</p>
-        <p>you offer instead of a discount</p>
-        <h4>Module 20: Contracts in more detail</h4>
+            <li>A sample built for a real business with permission</li>
+            <li>a case study in 300 words: problem, what you did, what changed</li>
+            <li>what to do when the result is not measurable</li>
+            <li>where to publish it</li>
+          </ul>
+            <h5>Practice in the tool:</h5>
+          <p>build one sample for a real business with permission, and write the 300-</p>
+          <p>word case study</p>
+            <h5>This week’s assessed work: P3, The proposal.</h5>
+          <p>The brief, the deliverable and the marking</p>
+          <p>criteria are set out in full under The six projects.</p>
+            <h4>Week 7</h4>
+            <h5>Module 19: Raising your rate</h5>
 <ul class="syllabus-list">
-          <li>Payment terms and a deposit</li>
-          <li>ownership of the work and the source files</li>
-          <li>confidentiality</li>
-          <li>what happens if the client cancels</li>
-          <li>termination</li>
-          <li>the three clauses worth a lawyer’s eye</li>
-        </ul>
-        <h4>Practice in the tool:</h4>
-        <p>write the three clauses that matter into your own agreement, and mark</p>
-        <p>what you would ask a lawyer</p>
-        <h4>Module 21: Working with a client’s team</h4>
+            <li>When to raise it: after three repeat clients or a full pipeline</li>
+            <li>how to say it in one message</li>
+            <li>what to offer instead of a discount</li>
+            <li>what to do if the client leaves</li>
+            <li>the notice period in the agreement</li>
+          </ul>
+            <h5>Practice in the tool:</h5>
+          <p>write the message that raises your rate for one existing client, with what</p>
+          <p>you offer instead of a discount</p>
+            <h5>Module 20: Contracts in more detail</h5>
 <ul class="syllabus-list">
-          <li>A single point of contact</li>
-          <li>a written brief with one approver</li>
-          <li>meetings that earn their time</li>
-          <li>a shared folder with a naming rule</li>
-          <li>what to do when two people give different instructions</li>
-        </ul>
-        <h4>Practice in the tool:</h4>
-        <p>set up the single approver, the shared folder and the naming rule, and</p>
-        <p>write the reply to conflicting instructions</p>
-        <h4>This week’s assessed work: Exercise, the case study.</h4>
-        <p>Write a 300-word case study for your</p>
-        <p>first engagement: the problem, what you did, what changed. If the result is not measurable, say what would have been. Deliverable: A 300-word case study. Marked on: The problem and action are specific; the result is honest; the client is named with permission.</p>
-        <h3>Week 8</h3>
-        <h4>Module 22: Your own workspace</h4>
+            <li>Payment terms and a deposit</li>
+            <li>ownership of the work and the source files</li>
+            <li>confidentiality</li>
+            <li>what happens if the client cancels</li>
+            <li>termination</li>
+            <li>the three clauses worth a lawyer’s eye</li>
+          </ul>
+            <h5>Practice in the tool:</h5>
+          <p>write the three clauses that matter into your own agreement, and mark</p>
+          <p>what you would ask a lawyer</p>
+            <h5>Module 21: Working with a client’s team</h5>
 <ul class="syllabus-list">
-          <li>A screen reader set up for documents, spreadsheets and invoices</li>
-          <li>templates you can fill in minutes</li>
-          <li>time tracking without surveillance</li>
-          <li>a folder structure per client</li>
-          <li>backups of your own work</li>
-        </ul>
-        <h4>Practice in the tool:</h4>
-        <p>build the templates and the per-client folder structure, and prove the</p>
-        <p>invoice template fills in minutes</p>
-        <h4>Module 23: The first six months</h4>
+            <li>A single point of contact</li>
+            <li>a written brief with one approver</li>
+            <li>meetings that earn their time</li>
+            <li>a shared folder with a naming rule</li>
+            <li>what to do when two people give different instructions</li>
+          </ul>
+            <h5>Practice in the tool:</h5>
+          <p>set up the single approver, the shared folder and the naming rule, and</p>
+          <p>write the reply to conflicting instructions</p>
+            <h5>This week’s assessed work: Exercise, the case study.</h5>
+          <p>Write a 300-word case study for your</p>
+          <p>first engagement: the problem, what you did, what changed. If the result is not measurable, say what would have been. Deliverable: A 300-word case study. Marked on: The problem and action are specific; the result is honest; the client is named with permission.</p>
+            <h4>Week 8</h4>
+            <h5>Module 22: Your own workspace</h5>
 <ul class="syllabus-list">
-          <li>A target income and the number of clients it needs</li>
-          <li>the pipeline you check weekly</li>
-          <li>what to measure monthly</li>
-          <li>when to say no</li>
-          <li>the point at which this becomes a business rather than work</li>
-        </ul>
-        <h4>Practice in the tool:</h4>
-        <p>write the target income, the number of clients it needs and the monthly</p>
-        <p>numbers you will check</p>
-        <h4>Module 24: Integration: the practice handed over</h4>
+            <li>A screen reader set up for documents, spreadsheets and invoices</li>
+            <li>templates you can fill in minutes</li>
+            <li>time tracking without surveillance</li>
+            <li>a folder structure per client</li>
+            <li>backups of your own work</li>
+          </ul>
+            <h5>Practice in the tool:</h5>
+          <p>build the templates and the per-client folder structure, and prove the</p>
+          <p>invoice template fills in minutes</p>
+            <h5>Module 23: The first six months</h5>
 <ul class="syllabus-list">
-          <li>No new technique. The student finishes the service page, the proposal pack, the records and the first engagement’s paperwork, and presents the whole practice to someone who has not seen it. Then the portfolio is assembled with the marked rubrics and a five-minute walkthrough is recorded</li>
-        </ul>
-        <h4>Practice in the tool:</h4>
-        <p>finish the service page, the proposal pack, the records and the first</p>
-        <p>engagement’s paperwork, and present the whole practice</p>
-        <h4>This week’s assessed work: Exercise, the rate message.</h4>
-        <p>Write the message you would</p>
-        <p>send three existing clients to raise your rate by 20 per cent, with the notice period and what stays the same. Deliverable: One message, ready to send. Marked on: The rise is stated plainly; the notice is fair; the tone keeps the client.</p>
-        <h3>Week 9</h3>
-        <h4>This week’s assessed work: P4, The first engagement.</h4>
-        <p>The brief, the deliverable and the</p>
-        <p>marking criteria are set out in full under The six projects.</p>
-        <h3>Week 10</h3>
-        <h4>This week’s assessed work: Exercise, the contract read.</h4>
-        <p>Take a real freelance contract or</p>
-        <p>terms page and mark the five clauses that matter: payment, scope, ownership, confidentiality, termination. Write what each means in plain words. Deliverable: A marked-up contract summary. Marked on: All five clauses are found; the plain wording is accurate.</p>
-        <h3>Week 11</h3>
-        <h4>This week’s assessed work: P5, The invoice and the records.</h4>
-        <p>The brief, the deliverable and</p>
-        <p>the marking criteria are set out in full under The six projects.</p>
-        <h3>Week 12</h3>
-        <h4>This week’s assessed work: P6, The practice.</h4>
-        <p>The brief, the deliverable and the marking</p>
-        <p>criteria are set out in full under The six projects.</p>
-        <h2>The six projects</h2>
-        <p>The six projects are a ladder. Each one removes a support and adds a demand, and the six together become the portfolio an employer sees.</p>
-        <h3>P1: The service page</h3>
-        <p>Set in week 1. Due at the end of week 1. Write the page a client would read before hiring you: what you do, for whom, what they get, what it costs, how long it takes and how to start. One page, no jargon. Hand it in. In three sentences, say what you cut and why.</p>
+            <li>A target income and the number of clients it needs</li>
+            <li>the pipeline you check weekly</li>
+            <li>what to measure monthly</li>
+            <li>when to say no</li>
+            <li>the point at which this becomes a business rather than work</li>
+          </ul>
+            <h5>Practice in the tool:</h5>
+          <p>write the target income, the number of clients it needs and the monthly</p>
+          <p>numbers you will check</p>
+            <h5>Module 24: Integration: the practice handed over</h5>
 <ul class="syllabus-list">
-          <li>Deliverable: A one-page service description.</li>
-          <li>Marked on: One service; a client would recognise their problem; the price and next step are clear.</li>
-          <li>Time: 2.5 hours.</li>
-        </ul>
-        <h3>P2: The portfolio</h3>
-        <p>Set in week 3. Due at the end of week 2. Build three portfolio pieces for one real business, with permission: what the problem was, what you did, what changed. If you cannot show the work, show a sample you made for the same problem. Hand in the three pieces and the permission note. In three sentences, say which piece a client would trust most.</p>
+            <li>No new technique. The student finishes the service page, the proposal pack, the records and the first engagement’s paperwork, and presents the whole practice to someone who has not seen it. Then the portfolio is assembled with the marked rubrics and a five-minute walkthrough is recorded</li>
+          </ul>
+            <h5>Practice in the tool:</h5>
+          <p>finish the service page, the proposal pack, the records and the first</p>
+          <p>engagement’s paperwork, and present the whole practice</p>
+            <h5>This week’s assessed work: Exercise, the rate message.</h5>
+          <p>Write the message you would</p>
+          <p>send three existing clients to raise your rate by 20 per cent, with the notice period and what stays the same. Deliverable: One message, ready to send. Marked on: The rise is stated plainly; the notice is fair; the tone keeps the client.</p>
+            <h4>Week 9</h4>
+            <h5>This week’s assessed work: P4, The first engagement.</h5>
+          <p>The brief, the deliverable and the</p>
+          <p>marking criteria are set out in full under The six projects.</p>
+            <h4>Week 10</h4>
+            <h5>This week’s assessed work: Exercise, the contract read.</h5>
+          <p>Take a real freelance contract or</p>
+          <p>terms page and mark the five clauses that matter: payment, scope, ownership, confidentiality, termination. Write what each means in plain words. Deliverable: A marked-up contract summary. Marked on: All five clauses are found; the plain wording is accurate.</p>
+            <h4>Week 11</h4>
+            <h5>This week’s assessed work: P5, The invoice and the records.</h5>
+          <p>The brief, the deliverable and</p>
+          <p>the marking criteria are set out in full under The six projects.</p>
+            <h4>Week 12</h4>
+            <h5>This week’s assessed work: P6, The practice.</h5>
+          <p>The brief, the deliverable and the marking</p>
+          <p>criteria are set out in full under The six projects.</p>
+        </div>
+        <div class="tabpanel" role="tabpanel" id="panel-projects" aria-labelledby="tab-projects" tabindex="0">
+          <h2>Projects</h2>
+          <h3>The six projects</h3>
+          <p>The six projects are a ladder. Each one removes a support and adds a demand, and the six together become the portfolio an employer sees.</p>
+            <h4>P1: The service page</h4>
+          <p>Set in week 1. Due at the end of week 1. Write the page a client would read before hiring you: what you do, for whom, what they get, what it costs, how long it takes and how to start. One page, no jargon. Hand it in. In three sentences, say what you cut and why.</p>
 <ul class="syllabus-list">
-          <li>Deliverable: Three portfolio pieces and a permission note.</li>
-          <li>Marked on: Each piece answers a real problem; permission is recorded; the reflection is specific.</li>
-          <li>Time: 3 hours.</li>
-        </ul>
-        <h3>P3: The proposal</h3>
-        <p>Set in week 6. Due at the end of week 3. Write a real proposal for a real business you have shortlisted: their problem in their words, what you will do, what you will not, the price, the dates and how changes are handled. One page. Send it. Hand in the proposal and what happened. In three sentences, say what you would change next time.</p>
+            <li>Deliverable: A one-page service description.</li>
+            <li>Marked on: One service; a client would recognise their problem; the price and next step are clear.</li>
+            <li>Time: 2.5 hours.</li>
+          </ul>
+            <h4>P2: The portfolio</h4>
+          <p>Set in week 3. Due at the end of week 2. Build three portfolio pieces for one real business, with permission: what the problem was, what you did, what changed. If you cannot show the work, show a sample you made for the same problem. Hand in the three pieces and the permission note. In three sentences, say which piece a client would trust most.</p>
 <ul class="syllabus-list">
-          <li>Deliverable: A one-page proposal that was actually sent, and its outcome.</li>
-          <li>Marked on: Scope and exclusions are stated; the price is unambiguous; the outcome is reported honestly.</li>
-          <li>Time: 3 hours.</li>
-        </ul>
-        <h3>P4: The first engagement</h3>
-        <p>Set in week 9. Due at the end of week 4. Deliver one engagement, paid or pro bono, with a written scope agreed first: a deliverable, a date, two rounds of revision and a change rule. Keep the messages. Hand in the agreement, the deliverable, the messages and one sentence from the client. In three sentences, say where the scope moved.</p>
+            <li>Deliverable: Three portfolio pieces and a permission note.</li>
+            <li>Marked on: Each piece answers a real problem; permission is recorded; the reflection is specific.</li>
+            <li>Time: 3 hours.</li>
+          </ul>
+            <h4>P3: The proposal</h4>
+          <p>Set in week 6. Due at the end of week 3. Write a real proposal for a real business you have shortlisted: their problem in their words, what you will do, what you will not, the price, the dates and how changes are handled. One page. Send it. Hand in the proposal and what happened. In three sentences, say what you would change next time.</p>
 <ul class="syllabus-list">
-          <li>Deliverable: An agreement, a delivered piece of work, the messages and client feedback.</li>
-          <li>Marked on: Scope was agreed before work; the deliverable met it; the reflection finds the real drift.</li>
-          <li>Time: 4 hours.</li>
-        </ul>
-        <h3>P5: The invoice and the records</h3>
-        <p>Set in week 11. Due at the end of week 5. Invoice the engagement properly and record it: number, date, description, amount, due date, payment details. Add it to an income and expense sheet and set aside what a tax question would need. Hand in the invoice and the sheet. In three sentences, say what you would need if the client queried the amount.</p>
+            <li>Deliverable: A one-page proposal that was actually sent, and its outcome.</li>
+            <li>Marked on: Scope and exclusions are stated; the price is unambiguous; the outcome is reported honestly.</li>
+            <li>Time: 3 hours.</li>
+          </ul>
+            <h4>P4: The first engagement</h4>
+          <p>Set in week 9. Due at the end of week 4. Deliver one engagement, paid or pro bono, with a written scope agreed first: a deliverable, a date, two rounds of revision and a change rule. Keep the messages. Hand in the agreement, the deliverable, the messages and one sentence from the client. In three sentences, say where the scope moved.</p>
 <ul class="syllabus-list">
-          <li>Deliverable: An invoice, an income and expense sheet and a records note.</li>
-          <li>Marked on: The invoice cannot be queried; records reconcile to it; the tax answer is practical.</li>
-          <li>Time: 2.5 hours.</li>
-        </ul>
-        <h3>P6: The practice</h3>
-        <p>Set in week 12. Set in the last module, due within ten days of the course ending. Put the whole practice together for someone who has not seen it: the service page, three portfolio pieces, a proposal template, an agreement template, the invoice, the records sheet and a ten-minute a week pipeline. Record a five-minute walkthrough for a future collaborator. Hand in the pack and the recording. In three sentences, say what you would do in the first week if you had to earn from this next month.</p>
+            <li>Deliverable: An agreement, a delivered piece of work, the messages and client feedback.</li>
+            <li>Marked on: Scope was agreed before work; the deliverable met it; the reflection finds the real drift.</li>
+            <li>Time: 4 hours.</li>
+          </ul>
+            <h4>P5: The invoice and the records</h4>
+          <p>Set in week 11. Due at the end of week 5. Invoice the engagement properly and record it: number, date, description, amount, due date, payment details. Add it to an income and expense sheet and set aside what a tax question would need. Hand in the invoice and the sheet. In three sentences, say what you would need if the client queried the amount.</p>
 <ul class="syllabus-list">
-          <li>Deliverable: A practice pack and a five-minute recording.</li>
-          <li>Marked on: Every template is usable as it stands; the pipeline is realistic; the first-week plan is concrete.</li>
-          <li>Time: 5 to 6 hours.</li>
-        </ul>
-        <h2>Assessment and certificate</h2>
-        <p>Weights:</p>
+            <li>Deliverable: An invoice, an income and expense sheet and a records note.</li>
+            <li>Marked on: The invoice cannot be queried; records reconcile to it; the tax answer is practical.</li>
+            <li>Time: 2.5 hours.</li>
+          </ul>
+            <h4>P6: The practice</h4>
+          <p>Set in week 12. Set in the last module, due within ten days of the course ending. Put the whole practice together for someone who has not seen it: the service page, three portfolio pieces, a proposal template, an agreement template, the invoice, the records sheet and a ten-minute a week pipeline. Record a five-minute walkthrough for a future collaborator. Hand in the pack and the recording. In three sentences, say what you would do in the first week if you had to earn from this next month.</p>
 <ul class="syllabus-list">
-          <li>Coursework, meaning the six projects and the weekly work: 40 percent.</li>
-          <li>Final practical, a task done live or recorded with a time limit: 30 percent.</li>
-          <li>Spoken walkthrough and questions on one project: 20 percent.</li>
-          <li>Attendance and participation: 10 percent.</li>
-        </ul>
-        <p>The pass rule:</p>
+            <li>Deliverable: A practice pack and a five-minute recording.</li>
+            <li>Marked on: Every template is usable as it stands; the pipeline is realistic; the first-week plan is concrete.</li>
+            <li>Time: 5 to 6 hours.</li>
+          </ul>
+        </div>
+        <div class="tabpanel" role="tabpanel" id="panel-assignments" aria-labelledby="tab-assignments" tabindex="0">
+          <h2>Assignments</h2>
+          <h3>Assessment and certificate</h3>
+          <p>Weights:</p>
 <ul class="syllabus-list">
-          <li>40 percent or more overall, and</li>
-          <li>at least 40 percent on the final practical, and</li>
-          <li>all six projects submitted.</li>
-        </ul>
-        <p>Grades: Pass 40 to 54. Merit 55 to 69. Distinction 70 and above. The score is printed on the certificate, not only the grade. Feedback is spoken and comes within three days of each piece of work. The final practical is a 60-minute unseen task: given a client message with a vague brief and a small budget, write the one-page proposal with scope, exclusions, price and dates. The certificate states the course name and level, the length and total hours, the date of completion, the overall score and grade, the assessment method in one line, the six project titles, a certificate ID, and the address accessibleknowledgehub@gmail.com for an employer to verify it.</p>
-        <h2>Accessibility</h2>
+            <li>Coursework, meaning the six projects and the weekly work: 40 percent.</li>
+            <li>Final practical, a task done live or recorded with a time limit: 30 percent.</li>
+            <li>Spoken walkthrough and questions on one project: 20 percent.</li>
+            <li>Attendance and participation: 10 percent.</li>
+          </ul>
+          <p>The pass rule:</p>
 <ul class="syllabus-list">
-          <li>The screen reader is on from the first minute of the first class. No lesson begins with “look at the screen”.</li>
-          <li>NVDA is the default; the JAWS route is given wherever the keys or the announcements differ.</li>
-          <li>Every task is keyboard only, taught as keys named aloud in order.</li>
-          <li>The student is taught to hear the context: the field label, the message subject, the amount and the date due.</li>
-          <li>Every handout is a tagged PDF or a Word file with real headings. Every chart, image or diagram that carries meaning has alt text, and the course teaches the student to write it.</li>
-          <li>Versions are pinned: Windows 11, NVDA 2024 or later, an email account, a word processor, a spreadsheet, a payment account, a video call account.</li>
-          <li>Extra time of 25 percent is given in every assessment by default, and more on request.</li>
-          <li>The final practical is done in the tool itself, with the examiner hearing the screen reader output. No task needs a mouse, colour, drag and drop, or an image-only question.</li>
-          <li>Class recordings and a written summary of each class are provided.</li>
-        </ul>
-        <p>Accessible Study Hub exists to teach this subject to visually impaired people, low vision people and people with disabilities. Every class in this course is built so that a visually impaired or low vision student can follow it from the first minute without asking for an exception: the screen reader is on, the keyboard does the work, and the material is written to be heard.</p>
-        <h2>What comes next</h2>
-        <p>Digital Marketing Basics and WordPress Complete are the natural next steps for the services most freelancers sell. Interview Preparation and Business Communication helps with the calls. This course does not repeat either.</p>
-        <h2>Disclaimer</h2>
-        <p>This course is for education. It is not advice, and nothing in it is a recommendation to act in any particular way. Every decision a student takes with what they learn here is their own.</p>
-        <h2>Contact and credits</h2>
-        <p>Accessible Study Hub, Hyderabad, India Email: accessibleknowledgehub@gmail.com Prepared by Vishal Jain.</p>
+            <li>40 percent or more overall, and</li>
+            <li>at least 40 percent on the final practical, and</li>
+            <li>all six projects submitted.</li>
+          </ul>
+          <p>Grades: Pass 40 to 54. Merit 55 to 69. Distinction 70 and above. The score is printed on the certificate, not only the grade. Feedback is spoken and comes within three days of each piece of work. The final practical is a 60-minute unseen task: given a client message with a vague brief and a small budget, write the one-page proposal with scope, exclusions, price and dates. The certificate states the course name and level, the length and total hours, the date of completion, the overall score and grade, the assessment method in one line, the six project titles, a certificate ID, and the address accessibleknowledgehub@gmail.com for an employer to verify it.</p>
+        </div>
+      </div>
+      <h2>Disclaimer</h2>
+          <p>This course is for education. It is not advice, and nothing in it is a recommendation to act in any particular way. Every decision a student takes with what they learn here is their own.</p>
+      <h2>Contact and credits</h2>
+          <p>Accessible Study Hub, Hyderabad, India Email: accessibleknowledgehub@gmail.com Prepared by Vishal Jain.</p>
       </div>
       <p><a href="courses.html">Back to all courses</a></p>  </div>
 </main>

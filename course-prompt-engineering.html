@@ -11,6 +11,7 @@
 /* Applied before the page paints, so a saved choice never flashes the wrong
    colours first. The controls themselves live in site.js. */
 (function () {
+  document.documentElement.className += ' js-tabs';
   try {
     var t = window.localStorage.getItem('ash-theme');
     var s = window.localStorage.getItem('ash-text');
@@ -231,615 +232,640 @@
         <p class="lead">Writing prompts that hold up: the structure, the frameworks, the domains, the testing and the library, with every prompt written and tried from the keyboard.</p>
       </div>
       <div class="syllabus">
-        <h2>About this course</h2>
-        <p>This course covers Professional Prompt Engineering and AI Communication, for beginners through to advanced users: students, teachers, professionals, entrepreneurs, freelancers and persons with disabilities. It runs in the 20 modules in this order, from what a prompt is and the seven elements of a good one, through the frameworks and the nine subject areas covered, to multimodal prompting, testing and a professional prompt library. The ten projects, the marks weighting, the six completion requirements, the final assessment, the career section and the closing message are all kept. No programming is needed, and the whole course is keyboard-first with a screen reader.</p>
-        <h2>Course at a glance</h2>
+      <div class="course-buy">
+        <p class="course-price"><span class="visually-hidden">Rupees </span><span aria-hidden="true">Rs </span>3,000 <span class="price-mode">live with a group</span></p>
+        <p class="course-price"><span class="visually-hidden">Rupees </span><span aria-hidden="true">Rs </span>2,500 <span class="price-mode">recorded</span></p>
+        <!-- [BUY NOW BUTTON] Stage 3: a link to the enrolment form with this course and mode already filled in, plus "Or enrol by email" beside it. -->
+      </div>
+      <div class="course-tabs" data-course-tabs>
+        <div class="tablist" role="tablist" aria-label="Course sections">
+          <button type="button" role="tab" id="tab-overview" aria-controls="panel-overview" aria-selected="true" tabindex="0">Overview</button>
+          <button type="button" role="tab" id="tab-content" aria-controls="panel-content" aria-selected="false" tabindex="-1">Content</button>
+          <button type="button" role="tab" id="tab-projects" aria-controls="panel-projects" aria-selected="false" tabindex="-1">Projects</button>
+          <button type="button" role="tab" id="tab-assignments" aria-controls="panel-assignments" aria-selected="false" tabindex="-1">Assignments</button>
+        </div>
+        <div class="tabpanel" role="tabpanel" id="panel-overview" aria-labelledby="tab-overview" tabindex="0">
+          <h2>Overview</h2>
+          <h3>About this course</h3>
+          <p>This course covers Professional Prompt Engineering and AI Communication, for beginners through to advanced users: students, teachers, professionals, entrepreneurs, freelancers and persons with disabilities. It runs in the 20 modules in this order, from what a prompt is and the seven elements of a good one, through the frameworks and the nine subject areas covered, to multimodal prompting, testing and a professional prompt library. The ten projects, the marks weighting, the six completion requirements, the final assessment, the career section and the closing message are all kept. No programming is needed, and the whole course is keyboard-first with a screen reader.</p>
+          <h3>Course at a glance</h3>
 <ul class="syllabus-list">
-          <li>Course: Prompt Engineering</li>
-          <li>Group: AI</li>
-          <li>Provider: Accessible Study Hub</li>
-          <li>Level: Foundation</li>
-          <li>Length: 2 months, 8 weeks</li>
-          <li>Total hours: about 135 hours of student work, of which 40 are live class hours</li>
-          <li>Classes: five one-hour classes a week, Monday to Friday, so 5 live hours a week</li>
-          <li>Weekend: Saturday and Sunday are for the week’s assignment. There are no classes at the weekend.</li>
-          <li>Class length: one hour</li>
-          <li>Modules: 20, plus the integration module, two or three a week across eight weeks</li>
-          <li>Format: taught screen-reader first and keyboard only, and taken live, recorded, or one to one</li>
-          <li>Screen readers: NVDA 2024 or later on Windows 11, with the JAWS 2024 route given wherever the keys differ</li>
-          <li>Class size: 12 to 15 students</li>
-          <li>Teacher ratio: one teacher to 12 students, plus a teaching assistant above 12</li>
-          <li>Coursework: one piece of assessed work every week, taken from the practical assignments and the projects</li>
-          <li>Fee: Rs 3,000 live</li>
-          <li>Recorded: Rs 2,500</li>
-          <li>Self coaching, one to one: Rs 3,500</li>
-          <li>Status: Coming Soon</li>
-        </ul>
-        <h2>Three ways to take this course</h2>
+            <li>Course: Prompt Engineering</li>
+            <li>Group: AI</li>
+            <li>Provider: Accessible Study Hub</li>
+            <li>Level: Foundation</li>
+            <li>Length: 2 months, 8 weeks</li>
+            <li>Total hours: about 135 hours of student work, of which 40 are live class hours</li>
+            <li>Classes: five one-hour classes a week, Monday to Friday, so 5 live hours a week</li>
+            <li>Weekend: Saturday and Sunday are for the week’s assignment. There are no classes at the weekend.</li>
+            <li>Class length: one hour</li>
+            <li>Modules: 20, plus the integration module, two or three a week across eight weeks</li>
+            <li>Format: taught screen-reader first and keyboard only, and taken live, recorded, or one to one</li>
+            <li>Screen readers: NVDA 2024 or later on Windows 11, with the JAWS 2024 route given wherever the keys differ</li>
+            <li>Class size: 12 to 15 students</li>
+            <li>Teacher ratio: one teacher to 12 students, plus a teaching assistant above 12</li>
+            <li>Coursework: one piece of assessed work every week, taken from the practical assignments and the projects</li>
+            <li>Fee: Rs 3,000 live</li>
+            <li>Recorded: Rs 2,500</li>
+            <li>Self coaching, one to one: Rs 3,500</li>
+            <li>Status: Coming Soon</li>
+          </ul>
+          <h3>Three ways to take this course</h3>
 <ul class="syllabus-list">
-          <li>Recorded. The classes are watched at any time, to suit the student’s own schedule.</li>
-          <li>Live stream with other members. The class runs live with a group, and the timing is decided by what suits the majority of that group.</li>
-          <li>Self coaching, one to one. The student works at a time they choose, to their own schedule, with the teacher to themselves.</li>
-        </ul>
-        <p>The three fees are in Course at a glance.</p>
-        <h2>Course introduction</h2>
-        <p>A prompt is the instruction you give an AI assistant, and it is the only control you have over the answer. This course teaches how to write one deliberately: the elements that make it work, the frameworks that organise it, the domains it is used in, the way to test it, and the library that makes it reusable. It is written in simple English, it needs no programming, and every prompt in it is written, tried and improved from the keyboard with a screen reader running.</p>
-        <h2>A note on the tools named in this course</h2>
-        <p>The tools are named by name only, with no addresses, because the name is enough to find them: ChatGPT, Google Gemini, Claude, Microsoft Copilot, Perplexity and NotebookLM. They are examples and not endorsements, their free limits and terms change, and each must be checked before a student relies on it. Every prompt in this course can be written and tried on any of them, and nothing here needs a paid subscription.</p>
-        <h2>The time this course takes</h2>
-        <p>In total the course is about 135 hours of student work, of which 40 are live class hours. At the twenty modules it runs two months, eight weeks, with two or three modules starting each week and the integration module last.</p>
-        <h2>What you will be able to do</h2>
+            <li>Recorded. The classes are watched at any time, to suit the student’s own schedule.</li>
+            <li>Live stream with other members. The class runs live with a group, and the timing is decided by what suits the majority of that group.</li>
+            <li>Self coaching, one to one. The student works at a time they choose, to their own schedule, with the teacher to themselves.</li>
+          </ul>
+          <p>The three fees are in Course at a glance.</p>
+          <h3>Course introduction</h3>
+          <p>A prompt is the instruction you give an AI assistant, and it is the only control you have over the answer. This course teaches how to write one deliberately: the elements that make it work, the frameworks that organise it, the domains it is used in, the way to test it, and the library that makes it reusable. It is written in simple English, it needs no programming, and every prompt in it is written, tried and improved from the keyboard with a screen reader running.</p>
+          <h3>A note on the tools named in this course</h3>
+          <p>The tools are named by name only, with no addresses, because the name is enough to find them: ChatGPT, Google Gemini, Claude, Microsoft Copilot, Perplexity and NotebookLM. They are examples and not endorsements, their free limits and terms change, and each must be checked before a student relies on it. Every prompt in this course can be written and tried on any of them, and nothing here needs a paid subscription.</p>
+          <h3>The time this course takes</h3>
+          <p>In total the course is about 135 hours of student work, of which 40 are live class hours. At the twenty modules it runs two months, eight weeks, with two or three modules starting each week and the integration module last.</p>
+          <h3>What you will be able to do</h3>
 <ul class="syllabus-list">
-          <li>Explain what prompt engineering is and why it decides the quality of an answer.</li>
-          <li>Write a prompt with role, context, task, instructions, constraints, output format and quality requirements.</li>
-          <li>Choose between zero-shot, one-shot, few-shot, role-based, constraint-based and iterative prompting.</li>
-          <li>Use the RTF, CO-STAR, RISEN, CREATE and TASK frameworks.</li>
-          <li>Write prompts for education, business, finance, data analytics, marketing, human resources, content creation, research and coding.</li>
-          <li>Write multimodal prompts for images, documents, audio and video.</li>
-          <li>Test a prompt against criteria, record where it fails, and improve it.</li>
-          <li>Build and document a professional prompt library, and present a portfolio of fifty tested prompts.</li>
-        </ul>
-        <h2>Prerequisites</h2>
+            <li>Explain what prompt engineering is and why it decides the quality of an answer.</li>
+            <li>Write a prompt with role, context, task, instructions, constraints, output format and quality requirements.</li>
+            <li>Choose between zero-shot, one-shot, few-shot, role-based, constraint-based and iterative prompting.</li>
+            <li>Use the RTF, CO-STAR, RISEN, CREATE and TASK frameworks.</li>
+            <li>Write prompts for education, business, finance, data analytics, marketing, human resources, content creation, research and coding.</li>
+            <li>Write multimodal prompts for images, documents, audio and video.</li>
+            <li>Test a prompt against criteria, record where it fails, and improve it.</li>
+            <li>Build and document a professional prompt library, and present a portfolio of fifty tested prompts.</li>
+          </ul>
+          <h3>Prerequisites</h3>
 <ul class="syllabus-list">
-          <li>You use an AI assistant, or you have passed AI Basics.</li>
-          <li>You can type, copy and paste text, and read a long answer by heading with a screen reader.</li>
-          <li>You have a free account on one of the AI tools named in the course.</li>
-          <li>You can start NVDA or JAWS and read a window, a web page and a text box with it.</li>
-          <li>Basic knowledge of using AI tools is expected. No programming knowledge is needed.</li>
-        </ul>
-        <h2>How the course is taught</h2>
+            <li>You use an AI assistant, or you have passed AI Basics.</li>
+            <li>You can type, copy and paste text, and read a long answer by heading with a screen reader.</li>
+            <li>You have a free account on one of the AI tools named in the course.</li>
+            <li>You can start NVDA or JAWS and read a window, a web page and a text box with it.</li>
+            <li>Basic knowledge of using AI tools is expected. No programming knowledge is needed.</li>
+          </ul>
+          <h3>How the course is taught</h3>
 <ul class="syllabus-list">
-          <li>Every class is demonstrated live with the screen reader speaking, and the student follows along on their own machine.</li>
-          <li>Every task is taught from the keyboard, with the keys named aloud in order. Nothing depends on a mouse, on colour, or on seeing the screen.</li>
-          <li>NVDA is the default screen reader. Where JAWS needs a different key or a different setting, both routes are given.</li>
-          <li>Every module carries a practice task in the tool. The modules in a week give that week’s practice, and the week’s single piece of assessed work is set out separately below them.</li>
-          <li>Every week carries one piece of assessed work. It is marked within three days with spoken feedback that names one thing to keep and one thing to change.</li>
-          <li>A failed project may be resubmitted once, within a week, and the resubmission is marked rather than the first attempt.</li>
-          <li>The student receives every handout as a tagged PDF or a Word file with real headings, so it can be navigated by heading with a screen reader.</li>
-        </ul>
-        <h2>Course outline</h2>
-        <p>The course runs for 8 weeks and 40 one-hour classes, and the 21 modules run two modules a week, so the outline below shows the week each module starts. Classes run Monday to Friday, and Saturday and Sunday are for the week’s assignment. Module 1 is the introduction and starts from zero; the last module is integration, where no new technique is taught and the hardest task is done end to end.</p>
-        <h3>Week 1</h3>
-        <h4>Module 1: Introduction to prompt engineering</h4>
+            <li>Every class is demonstrated live with the screen reader speaking, and the student follows along on their own machine.</li>
+            <li>Every task is taught from the keyboard, with the keys named aloud in order. Nothing depends on a mouse, on colour, or on seeing the screen.</li>
+            <li>NVDA is the default screen reader. Where JAWS needs a different key or a different setting, both routes are given.</li>
+            <li>Every module carries a practice task in the tool. The modules in a week give that week’s practice, and the week’s single piece of assessed work is set out separately below them.</li>
+            <li>Every week carries one piece of assessed work. It is marked within three days with spoken feedback that names one thing to keep and one thing to change.</li>
+            <li>A failed project may be resubmitted once, within a week, and the resubmission is marked rather than the first attempt.</li>
+            <li>The student receives every handout as a tagged PDF or a Word file with real headings, so it can be navigated by heading with a screen reader.</li>
+          </ul>
+          <h3>Accessibility</h3>
 <ul class="syllabus-list">
-          <li>what prompt engineering is</li>
-          <li>what a prompt is, with the Explain Artificial Intelligence example</li>
-          <li>why it is important, the ten reasons: communicate their requirements clearly</li>
-          <li>obtain structured answers</li>
-          <li>reduce ambiguity</li>
-          <li>generate professional content</li>
-          <li>solve business problems</li>
-          <li>improve productivity</li>
-          <li>support research</li>
-          <li>generate and explain code</li>
-          <li>analyse information</li>
-          <li>create reusable workflows</li>
-          <li>what makes a good prompt: the seven elements, role, context, task, instructions, constraints, output format and quality requirements</li>
-          <li>the weak-against-strong prompt comparison</li>
-          <li>the weak prompt, kept word for word Write about business.</li>
-          <li>the strong prompt on entrepreneurship for BBA students, kept in full Act as an experienced business management lecturer. Explain the meaning of entrepreneurship to BBA students. Include a definition, characteristics, advantages, limitations and five practical Indian business examples. Use simple English and clear headings.</li>
-        </ul>
-        <h4>Practice in the tool:</h4>
-        <p>take one prompt you already use and mark which of the seven elements it</p>
-        <p>is missing</p>
-        <h4>Module 2: Basic prompt structure</h4>
+            <li>The screen reader is on from the first minute of the first class. No lesson begins with “look at the screen”.</li>
+            <li>NVDA is the default; the JAWS route is given wherever the keys or the announcements differ.</li>
+            <li>Every task is keyboard only, taught as keys named aloud in order.</li>
+            <li>The student is taught to hear the context: the box you type the prompt in, the answer as it arrives, and the control that has focus</li>
+            <li>Every handout is a tagged PDF or a Word file with real headings. Every chart, image or diagram that carries meaning has alt text, and the course teaches the student to write it.</li>
+            <li>Versions are pinned: Windows 11, a browser for the AI tools named in the course, Microsoft Word or Google Docs, NVDA 2024 or later, and JAWS 2024 or later.</li>
+            <li>Extra time of 25 percent is given in every assessment by default, and more on request.</li>
+            <li>The final practical is done in the tool itself, with the examiner hearing the screen reader output. No task needs a mouse, colour, drag and drop, or an image-only question.</li>
+            <li>Class recordings and a written summary of each class are provided.</li>
+          </ul>
+          <p>Accessible Study Hub exists to teach this subject to visually impaired people, low vision people and people with disabilities. Every class in this course is built so that a visually impaired or low vision student can follow it from the first minute without asking for an exception: the screen reader is on, the keyboard does the work, and the material is written to be heard.</p>
+          <h3>What comes next</h3>
+          <p>AI Advanced takes prompting into agents, APIs and application building, and AI Basics covers the tools themselves. Vibe Coding turns the same instructions into working software.</p>
+          <h3>Career opportunities</h3>
 <ul class="syllabus-list">
-          <li>the seven elements one at a time</li>
-          <li>role, with the six role examples: act as a teacher</li>
-          <li>act as a business consultant</li>
-          <li>act as a data analyst</li>
-          <li>act as an HR manager</li>
-          <li>act as a software developer</li>
-          <li>act as a marketing strategist</li>
-          <li>context, with the BBA example</li>
-          <li>task, with the recruitment example</li>
-          <li>instructions</li>
-          <li>constraints, with the constraints example</li>
-          <li>output format, with the eight output format examples: paragraphs</li>
-          <li>bullet points</li>
-          <li>tables</li>
-          <li>reports</li>
-          <li>lesson plans</li>
-          <li>step-by-step instructions</li>
-          <li>JSON</li>
-          <li>Python code</li>
-          <li>quality requirements</li>
-          <li>the complete worked prompt on the recruitment process, kept in full Act as an experienced HR lecturer. I am a BBA student. Explain the recruitment process in detail. Include the meaning, objectives, steps, advantages, limitations and a practical business example. Use simple English, headings and examination-oriented points. Finish with a short conclusion.</li>
-        </ul>
-        <h4>Practice in the tool:</h4>
-        <p>create ten prompts using all seven elements</p>
-        <h4>Module 3: Types of prompt engineering</h4>
+            <li>Prompt engineer.</li>
+            <li>AI content specialist.</li>
+            <li>AI trainer.</li>
+            <li>AI research assistant.</li>
+            <li>Generative AI specialist.</li>
+            <li>AI business analyst.</li>
+            <li>AI workflow specialist.</li>
+            <li>AI education instructor.</li>
+            <li>AI marketing specialist.</li>
+            <li>Freelance prompt consultant.</li>
+          </ul>
+          <p>Job titles and requirements vary across employers, and prompt engineering on its own does not guarantee employment. What an employer can check is the portfolio: the prompts, the tests and the record of what failed.</p>
+          <h3>A final message for every learner</h3>
+          <p>A well-designed prompt is not a trick and not a magic phrase. It is a clear instruction: who the answer is for, what it must do, what it must not do, and what shape it must take. Learn that and the same prompt becomes a lesson plan, a business document, a research brief, a piece of code, or a chart described aloud to a student who cannot see it. For persons with disabilities, prompt engineering is work that can be done entirely from the keyboard, with a screen reader, at a pace the person sets. It rewards clear thinking and careful checking rather than fast hands or a good screen. Think Clearly. Write Better Prompts. Use AI Responsibly. Build Your Future.</p>
+        </div>
+        <div class="tabpanel" role="tabpanel" id="panel-content" aria-labelledby="tab-content" tabindex="0">
+          <h2>Content</h2>
+          <h3>Course outline</h3>
+          <p>The course runs for 8 weeks and 40 one-hour classes, and the 21 modules run two modules a week, so the outline below shows the week each module starts. Classes run Monday to Friday, and Saturday and Sunday are for the week’s assignment. Module 1 is the introduction and starts from zero; the last module is integration, where no new technique is taught and the hardest task is done end to end.</p>
+            <h4>Week 1</h4>
+            <h5>Module 1: Introduction to prompt engineering</h5>
 <ul class="syllabus-list">
-          <li>zero-shot, with the customer review example Classify the following customer review as positive, negative or neutral: “The product quality is excellent.”</li>
-          <li>one-shot, with the service example</li>
-          <li>few-shot, with the three-example sentiment set and the classification prompt Review: “Excellent quality.” Sentiment: Positive. Review: “Very poor experience.” Sentiment: Negative. Review: “The product is average.” Sentiment: Neutral. Now classify: “The delivery was quick and the product was useful.”</li>
-          <li>instruction-based, with the summarise example</li>
-          <li>context-based, with the Excel-for-screen-reader-students example I teach Microsoft Excel to visually impaired students who use screen readers. Explain VLOOKUP using keyboard shortcuts and accessible instructions.</li>
-          <li>role-based, with the mutual fund educator example</li>
-          <li>constraint-based, with the 300-word article example</li>
-          <li>iterative prompting, with the six-step process: submit the initial prompt</li>
-          <li>review the answer</li>
-          <li>identify missing details</li>
-          <li>provide corrections</li>
-          <li>request improvements</li>
-          <li>verify the final response</li>
-        </ul>
-        <h4>Practice in the tool:</h4>
-        <p>write the same task as a zero-shot, a one-shot and a few-shot prompt and</p>
-        <p>compare the three answers</p>
-        <h4>This week’s assessed work: Practical assignment, ten prompts on the seven elements.</h4>
-        <p>Write ten prompts, each using all seven of the elements, and for each one say which element does the most work. Deliverable: The completed work and the note. Marked on: It is complete; it works with a screen reader; the note is honest.</p>
-        <h3>Week 2</h3>
-        <h4>Module 4: Advanced prompt engineering frameworks</h4>
-        <h4>RTF, role, task, format</h4>
+            <li>what prompt engineering is</li>
+            <li>what a prompt is, with the Explain Artificial Intelligence example</li>
+            <li>why it is important, the ten reasons: communicate their requirements clearly</li>
+            <li>obtain structured answers</li>
+            <li>reduce ambiguity</li>
+            <li>generate professional content</li>
+            <li>solve business problems</li>
+            <li>improve productivity</li>
+            <li>support research</li>
+            <li>generate and explain code</li>
+            <li>analyse information</li>
+            <li>create reusable workflows</li>
+            <li>what makes a good prompt: the seven elements, role, context, task, instructions, constraints, output format and quality requirements</li>
+            <li>the weak-against-strong prompt comparison</li>
+            <li>the weak prompt, kept word for word Write about business.</li>
+            <li>the strong prompt on entrepreneurship for BBA students, kept in full Act as an experienced business management lecturer. Explain the meaning of entrepreneurship to BBA students. Include a definition, characteristics, advantages, limitations and five practical Indian business examples. Use simple English and clear headings.</li>
+          </ul>
+            <h5>Practice in the tool:</h5>
+          <p>take one prompt you already use and mark which of the seven elements it</p>
+          <p>is missing</p>
+            <h5>Module 2: Basic prompt structure</h5>
 <ul class="syllabus-list">
-          <li>the worked example</li>
-        </ul>
-        <h4>CO-STAR, context, objective, style, tone, audience, response</h4>
+            <li>the seven elements one at a time</li>
+            <li>role, with the six role examples: act as a teacher</li>
+            <li>act as a business consultant</li>
+            <li>act as a data analyst</li>
+            <li>act as an HR manager</li>
+            <li>act as a software developer</li>
+            <li>act as a marketing strategist</li>
+            <li>context, with the BBA example</li>
+            <li>task, with the recruitment example</li>
+            <li>instructions</li>
+            <li>constraints, with the constraints example</li>
+            <li>output format, with the eight output format examples: paragraphs</li>
+            <li>bullet points</li>
+            <li>tables</li>
+            <li>reports</li>
+            <li>lesson plans</li>
+            <li>step-by-step instructions</li>
+            <li>JSON</li>
+            <li>Python code</li>
+            <li>quality requirements</li>
+            <li>the complete worked prompt on the recruitment process, kept in full Act as an experienced HR lecturer. I am a BBA student. Explain the recruitment process in detail. Include the meaning, objectives, steps, advantages, limitations and a practical business example. Use simple English, headings and examination-oriented points. Finish with a short conclusion.</li>
+          </ul>
+            <h5>Practice in the tool:</h5>
+          <p>create ten prompts using all seven elements</p>
+            <h5>Module 3: Types of prompt engineering</h5>
 <ul class="syllabus-list">
-          <li>the worked example</li>
-        </ul>
-        <h4>RISEN, role, instructions, steps, end goal, narrowing</h4>
+            <li>zero-shot, with the customer review example Classify the following customer review as positive, negative or neutral: “The product quality is excellent.”</li>
+            <li>one-shot, with the service example</li>
+            <li>few-shot, with the three-example sentiment set and the classification prompt Review: “Excellent quality.” Sentiment: Positive. Review: “Very poor experience.” Sentiment: Negative. Review: “The product is average.” Sentiment: Neutral. Now classify: “The delivery was quick and the product was useful.”</li>
+            <li>instruction-based, with the summarise example</li>
+            <li>context-based, with the Excel-for-screen-reader-students example I teach Microsoft Excel to visually impaired students who use screen readers. Explain VLOOKUP using keyboard shortcuts and accessible instructions.</li>
+            <li>role-based, with the mutual fund educator example</li>
+            <li>constraint-based, with the 300-word article example</li>
+            <li>iterative prompting, with the six-step process: submit the initial prompt</li>
+            <li>review the answer</li>
+            <li>identify missing details</li>
+            <li>provide corrections</li>
+            <li>request improvements</li>
+            <li>verify the final response</li>
+          </ul>
+            <h5>Practice in the tool:</h5>
+          <p>write the same task as a zero-shot, a one-shot and a few-shot prompt and</p>
+          <p>compare the three answers</p>
+            <h5>This week’s assessed work: Practical assignment, ten prompts on the seven elements.</h5>
+          <p>Write ten prompts, each using all seven of the elements, and for each one say which element does the most work. Deliverable: The completed work and the note. Marked on: It is complete; it works with a screen reader; the note is honest.</p>
+            <h4>Week 2</h4>
+            <h5>Module 4: Advanced prompt engineering frameworks</h5>
+            <h5>RTF, role, task, format</h5>
 <ul class="syllabus-list">
-          <li>the worked example</li>
-        </ul>
-        <h4>CREATE, context, role, explicit instructions, audience, type of output, extras</h4>
+            <li>the worked example</li>
+          </ul>
+            <h5>CO-STAR, context, objective, style, tone, audience, response</h5>
 <ul class="syllabus-list">
-          <li>the worked example</li>
-        </ul>
-        <h4>TASK, task, audience, style, knowledge requirements</h4>
+            <li>the worked example</li>
+          </ul>
+            <h5>RISEN, role, instructions, steps, end goal, narrowing</h5>
 <ul class="syllabus-list">
-          <li>the worked example</li>
-          <li>the line that these are practical methods of structuring prompts rather than formal technical standards</li>
-        </ul>
-        <h4>Practice in the tool:</h4>
-        <p>write one prompt five ways, one in each framework, and say which</p>
-        <p>produced the most usable answer</p>
-        <h4>Module 5: Prompt engineering for education</h4>
+            <li>the worked example</li>
+          </ul>
+            <h5>CREATE, context, role, explicit instructions, audience, type of output, extras</h5>
 <ul class="syllabus-list">
-          <li>the eight applications: lesson preparation</li>
-          <li>examination notes</li>
-          <li>question paper creation</li>
-          <li>concept explanations</li>
-          <li>revision materials</li>
-          <li>study schedules</li>
-          <li>assignments</li>
-          <li>learning activities</li>
-          <li>the 15-mark answer prompt Act as an experienced university lecturer. Write a detailed 15-mark answer on [TOPIC]. Include an introduction, definition, meaning, characteristics, explanation with suitable examples and conclusion. Use simple English, clear headings and examination-friendly language.</li>
-          <li>the four-mark short answer prompt Explain [TOPIC] as a four-mark examination answer. Provide a definition and five important points in simple English.</li>
-          <li>the teaching prompt Act as an experienced computer instructor. Teach [TOPIC] to beginners. Explain each concept step by step, provide practical examples and finish with five questions for students.</li>
-          <li>the 20-MCQ prompt with answer key Prepare 20 multiple-choice questions on [TOPIC]. Each question should have four options and one correct answer. Provide an answer key at the end.</li>
-        </ul>
-        <h4>Practice in the tool:</h4>
-        <p>write five educational prompts for five different subjects, each with the</p>
-        <p>output format stated</p>
-        <h4>This week’s assessed work: P1, P2 and P3, the education, business and finance</h4>
-        <h4>collections.</h4>
-        <p>The brief, the deliverable and the marking criteria are set out in full under The ten</p>
-        <p>projects.</p>
-        <h3>Week 3</h3>
-        <h4>Module 6: Prompt engineering for business</h4>
+            <li>the worked example</li>
+          </ul>
+            <h5>TASK, task, audience, style, knowledge requirements</h5>
 <ul class="syllabus-list">
-          <li>the seven applications: business planning</li>
-          <li>market research</li>
-          <li>competitor analysis</li>
-          <li>customer segmentation</li>
-          <li>product development</li>
-          <li>business communication</li>
-          <li>strategy preparation</li>
-          <li>the business plan prompt Act as an experienced business consultant. Prepare a complete business plan for a small online education company in India. Include the business idea, target market, services, competitors, marketing strategy, operating expenses, revenue model, risks and growth strategy. Clearly identify assumptions.</li>
-          <li>the market research prompt Act as a market research analyst. Analyse the Indian online education industry. Identify major customer segments, business models, market opportunities, competition and challenges. Separate verified information from assumptions.</li>
-          <li>the SWOT analysis prompt Perform a SWOT analysis of a small technology training company. Explain its strengths, weaknesses, opportunities and threats. Give practical recommendations.</li>
-          <li>the competitor analysis prompt Act as a business analyst. Compare three online education platforms based on target audience, course offerings, pricing approach, accessibility, marketing strategy and competitive advantages. Identify information that requires verification.</li>
-        </ul>
-        <h4>Practice in the tool:</h4>
-        <p>write one business prompt and check every number the answer gives</p>
-        <p>against a source</p>
-        <h4>Module 7: Prompt engineering for finance</h4>
+            <li>the worked example</li>
+            <li>the line that these are practical methods of structuring prompts rather than formal technical standards</li>
+          </ul>
+            <h5>Practice in the tool:</h5>
+          <p>write one prompt five ways, one in each framework, and say which</p>
+          <p>produced the most usable answer</p>
+            <h5>Module 5: Prompt engineering for education</h5>
 <ul class="syllabus-list">
-          <li>the nine subjects: stock market terminology</li>
-          <li>fundamental analysis</li>
-          <li>technical analysis</li>
-          <li>mutual funds</li>
-          <li>exchange-traded funds</li>
-          <li>REITs</li>
-          <li>financial ratios</li>
-          <li>financial statements</li>
-          <li>risk management</li>
-          <li>the fundamental analysis prompt Act as a financial research educator. Explain how to analyse a publicly listed company. Cover its business model, revenue, profitability, debt, cash flow, management, valuation ratios, industry position and major risks. Use publicly available financial information and distinguish facts from assumptions.</li>
-          <li>the technical analysis prompt Act as a technical analysis instructor. Explain moving averages, RSI, MACD, support, resistance and volume analysis. Give beginner-friendly examples and explain the limitations of each indicator.</li>
-          <li>the mutual funds prompt Act as a mutual fund educator in India. Explain equity mutual funds, debt mutual funds, hybrid funds and index funds. Include their objectives, risk factors, costs, suitability and examples.</li>
-          <li>the important note that AI-generated financial research must be independently verified and must not be the sole basis for investment decisions</li>
-        </ul>
-        <h4>Practice in the tool:</h4>
-        <p>write three finance prompts and verify each answer against a published</p>
-        <p>disclosure</p>
-        <h4>Module 8: Prompt engineering for data analytics</h4>
+            <li>the eight applications: lesson preparation</li>
+            <li>examination notes</li>
+            <li>question paper creation</li>
+            <li>concept explanations</li>
+            <li>revision materials</li>
+            <li>study schedules</li>
+            <li>assignments</li>
+            <li>learning activities</li>
+            <li>the 15-mark answer prompt Act as an experienced university lecturer. Write a detailed 15-mark answer on [TOPIC]. Include an introduction, definition, meaning, characteristics, explanation with suitable examples and conclusion. Use simple English, clear headings and examination-friendly language.</li>
+            <li>the four-mark short answer prompt Explain [TOPIC] as a four-mark examination answer. Provide a definition and five important points in simple English.</li>
+            <li>the teaching prompt Act as an experienced computer instructor. Teach [TOPIC] to beginners. Explain each concept step by step, provide practical examples and finish with five questions for students.</li>
+            <li>the 20-MCQ prompt with answer key Prepare 20 multiple-choice questions on [TOPIC]. Each question should have four options and one correct answer. Provide an answer key at the end.</li>
+          </ul>
+            <h5>Practice in the tool:</h5>
+          <p>write five educational prompts for five different subjects, each with the</p>
+          <p>output format stated</p>
+            <h5>This week’s assessed work: P1, P2 and P3, the education, business and finance</h5>
+            <h5>collections.</h5>
+          <p>The brief, the deliverable and the marking criteria are set out in full under The ten</p>
+          <p>projects.</p>
+            <h4>Week 3</h4>
+            <h5>Module 6: Prompt engineering for business</h5>
 <ul class="syllabus-list">
-          <li>the eight applications: Excel formulas</li>
-          <li>data cleaning</li>
-          <li>data classification</li>
-          <li>SQL queries</li>
-          <li>Python programming</li>
-          <li>data interpretation</li>
-          <li>business reporting</li>
-          <li>visualisation</li>
-          <li>the Excel VLOOKUP prompt for keyboard users Act as an advanced Microsoft Excel instructor. Explain the VLOOKUP formula. Include its syntax, arguments, example dataset, formula, result and common errors. Make the instructions suitable for keyboard users.</li>
-          <li>the sales dataset analysis prompt, with the instruction not to invent missing information Act as a data analyst. Analyse the supplied sales dataset. Identify missing values, duplicate records, monthly revenue, top-performing products and major trends. Explain the methodology and do not invent missing information.</li>
-          <li>the SQL prompt Act as a SQL instructor. Write a SQL query to calculate total sales by product category. Explain each part of the query and provide a sample dataset.</li>
-          <li>the Python prompt Act as a Python instructor. Write a programme to calculate the average of five numbers. Explain each line of code in simple English and show the expected output.</li>
-        </ul>
-        <h4>Practice in the tool:</h4>
-        <p>write a prompt that analyses a spreadsheet you already have, and check</p>
-        <p>whether the answer invented anything</p>
-        <h4>This week’s assessed work: Practical assignment, five educational prompts.</h4>
-        <p>Write five</p>
-        <p>educational prompts for five different subjects, each with its output format stated, and test each on a real question. Deliverable: The completed work and the note. Marked on: It is complete; it works with a screen reader; the note is honest.</p>
-        <h3>Week 4</h3>
-        <h4>Module 9: Prompt engineering for digital marketing</h4>
+            <li>the seven applications: business planning</li>
+            <li>market research</li>
+            <li>competitor analysis</li>
+            <li>customer segmentation</li>
+            <li>product development</li>
+            <li>business communication</li>
+            <li>strategy preparation</li>
+            <li>the business plan prompt Act as an experienced business consultant. Prepare a complete business plan for a small online education company in India. Include the business idea, target market, services, competitors, marketing strategy, operating expenses, revenue model, risks and growth strategy. Clearly identify assumptions.</li>
+            <li>the market research prompt Act as a market research analyst. Analyse the Indian online education industry. Identify major customer segments, business models, market opportunities, competition and challenges. Separate verified information from assumptions.</li>
+            <li>the SWOT analysis prompt Perform a SWOT analysis of a small technology training company. Explain its strengths, weaknesses, opportunities and threats. Give practical recommendations.</li>
+            <li>the competitor analysis prompt Act as a business analyst. Compare three online education platforms based on target audience, course offerings, pricing approach, accessibility, marketing strategy and competitive advantages. Identify information that requires verification.</li>
+          </ul>
+            <h5>Practice in the tool:</h5>
+          <p>write one business prompt and check every number the answer gives</p>
+          <p>against a source</p>
+            <h5>Module 7: Prompt engineering for finance</h5>
 <ul class="syllabus-list">
-          <li>the seven applications: SEO</li>
-          <li>social media marketing</li>
-          <li>email marketing</li>
-          <li>affiliate marketing</li>
-          <li>content creation</li>
-          <li>advertising</li>
-          <li>customer engagement</li>
-          <li>the SEO article prompt Act as an SEO content writer. Write an educational article about [TOPIC]. Include a title, introduction, relevant headings, keywords, frequently asked questions and conclusion. Avoid keyword stuffing and unsupported claims.</li>
-          <li>the seven-day social media calendar prompt Act as a social media strategist. Create a seven-day content calendar for a technology education company. Include topics, captions, target audiences, content formats and calls to action.</li>
-          <li>the email marketing prompt Act as an email marketing specialist. Write a professional email introducing a new online AI course to college students. Include the course benefits, learning outcomes and registration call to action.</li>
-          <li>the affiliate product comparison prompt, with its disclosure requirement Act as an affiliate marketing educator. Prepare a product comparison article that explains features, advantages, disadvantages, pricing considerations and suitability. Include a transparent affiliate disclosure and avoid unsupported product claims.</li>
-        </ul>
-        <h4>Practice in the tool:</h4>
-        <p>write a seven-day content calendar prompt and check the claims in the</p>
-        <p>output before using it</p>
-        <h4>Module 10: Prompt engineering for human resources</h4>
+            <li>the nine subjects: stock market terminology</li>
+            <li>fundamental analysis</li>
+            <li>technical analysis</li>
+            <li>mutual funds</li>
+            <li>exchange-traded funds</li>
+            <li>REITs</li>
+            <li>financial ratios</li>
+            <li>financial statements</li>
+            <li>risk management</li>
+            <li>the fundamental analysis prompt Act as a financial research educator. Explain how to analyse a publicly listed company. Cover its business model, revenue, profitability, debt, cash flow, management, valuation ratios, industry position and major risks. Use publicly available financial information and distinguish facts from assumptions.</li>
+            <li>the technical analysis prompt Act as a technical analysis instructor. Explain moving averages, RSI, MACD, support, resistance and volume analysis. Give beginner-friendly examples and explain the limitations of each indicator.</li>
+            <li>the mutual funds prompt Act as a mutual fund educator in India. Explain equity mutual funds, debt mutual funds, hybrid funds and index funds. Include their objectives, risk factors, costs, suitability and examples.</li>
+            <li>the important note that AI-generated financial research must be independently verified and must not be the sole basis for investment decisions</li>
+          </ul>
+            <h5>Practice in the tool:</h5>
+          <p>write three finance prompts and verify each answer against a published</p>
+          <p>disclosure</p>
+            <h5>Module 8: Prompt engineering for data analytics</h5>
 <ul class="syllabus-list">
-          <li>the six applications: recruitment</li>
-          <li>job descriptions</li>
-          <li>interview preparation</li>
-          <li>training</li>
-          <li>employee communication</li>
-          <li>HR analytics</li>
-          <li>the job description prompt Act as an HR professional. Create a job description for a junior HR executive. Include job responsibilities, educational qualifications, required skills, experience expectations and workplace accessibility considerations.</li>
-          <li>the important note that AI should not independently make consequential employment decisions</li>
-        </ul>
-        <h4>Practice in the tool:</h4>
-        <p>write a job description prompt and mark every judgement in the answer</p>
-        <p>that a person must take instead</p>
-        <h4>This week’s assessed work: P4, P5 and P6, the analytics, marketing and accessibility</h4>
-        <h4>collections.</h4>
-        <p>The brief, the deliverable and the marking criteria are set out in full under The ten</p>
-        <p>projects.</p>
-        <h3>Week 5</h3>
-        <h4>Module 11: Prompt engineering for content creation</h4>
+            <li>the eight applications: Excel formulas</li>
+            <li>data cleaning</li>
+            <li>data classification</li>
+            <li>SQL queries</li>
+            <li>Python programming</li>
+            <li>data interpretation</li>
+            <li>business reporting</li>
+            <li>visualisation</li>
+            <li>the Excel VLOOKUP prompt for keyboard users Act as an advanced Microsoft Excel instructor. Explain the VLOOKUP formula. Include its syntax, arguments, example dataset, formula, result and common errors. Make the instructions suitable for keyboard users.</li>
+            <li>the sales dataset analysis prompt, with the instruction not to invent missing information Act as a data analyst. Analyse the supplied sales dataset. Identify missing values, duplicate records, monthly revenue, top-performing products and major trends. Explain the methodology and do not invent missing information.</li>
+            <li>the SQL prompt Act as a SQL instructor. Write a SQL query to calculate total sales by product category. Explain each part of the query and provide a sample dataset.</li>
+            <li>the Python prompt Act as a Python instructor. Write a programme to calculate the average of five numbers. Explain each line of code in simple English and show the expected output.</li>
+          </ul>
+            <h5>Practice in the tool:</h5>
+          <p>write a prompt that analyses a spreadsheet you already have, and check</p>
+          <p>whether the answer invented anything</p>
+            <h5>This week’s assessed work: Practical assignment, five educational prompts.</h5>
+          <p>Write five</p>
+          <p>educational prompts for five different subjects, each with its output format stated, and test each on a real question. Deliverable: The completed work and the note. Marked on: It is complete; it works with a screen reader; the note is honest.</p>
+            <h4>Week 4</h4>
+            <h5>Module 9: Prompt engineering for digital marketing</h5>
 <ul class="syllabus-list">
-          <li>the eight content types: articles</li>
-          <li>blogs</li>
-          <li>YouTube scripts</li>
-          <li>LinkedIn posts</li>
-          <li>Instagram captions</li>
-          <li>course descriptions</li>
-          <li>newsletters</li>
-          <li>business profiles</li>
-          <li>the article writing prompt Act as a professional article writer. Write an informative article on [TOPIC]. Use an engaging introduction, clear headings, practical examples and a conclusion. The article should be suitable for beginners.</li>
-          <li>the LinkedIn post prompt Act as a LinkedIn content strategist. Write a professional and authentic LinkedIn post about [TOPIC]. Use a conversational tone, a strong opening, practical insights and a meaningful conclusion. Avoid exaggerated claims.</li>
-          <li>the YouTube script prompt Act as a YouTube educational scriptwriter. Prepare a five-minute video script about [TOPIC]. Include an introduction, explanations, practical examples, transitions and conclusion.</li>
-        </ul>
-        <h4>Practice in the tool:</h4>
-        <p>write one content pack with three prompts and check every factual claim in</p>
-        <p>it</p>
-        <h4>Module 12: Multimodal prompt engineering</h4>
+            <li>the seven applications: SEO</li>
+            <li>social media marketing</li>
+            <li>email marketing</li>
+            <li>affiliate marketing</li>
+            <li>content creation</li>
+            <li>advertising</li>
+            <li>customer engagement</li>
+            <li>the SEO article prompt Act as an SEO content writer. Write an educational article about [TOPIC]. Include a title, introduction, relevant headings, keywords, frequently asked questions and conclusion. Avoid keyword stuffing and unsupported claims.</li>
+            <li>the seven-day social media calendar prompt Act as a social media strategist. Create a seven-day content calendar for a technology education company. Include topics, captions, target audiences, content formats and calls to action.</li>
+            <li>the email marketing prompt Act as an email marketing specialist. Write a professional email introducing a new online AI course to college students. Include the course benefits, learning outcomes and registration call to action.</li>
+            <li>the affiliate product comparison prompt, with its disclosure requirement Act as an affiliate marketing educator. Prepare a product comparison article that explains features, advantages, disadvantages, pricing considerations and suitability. Include a transparent affiliate disclosure and avoid unsupported product claims.</li>
+          </ul>
+            <h5>Practice in the tool:</h5>
+          <p>write a seven-day content calendar prompt and check the claims in the</p>
+          <p>output before using it</p>
+            <h5>Module 10: Prompt engineering for human resources</h5>
 <ul class="syllabus-list">
-          <li>what multimodal prompting is</li>
-          <li>image prompting, with the example prompt</li>
-          <li>document prompting, with the example prompt</li>
-          <li>audio prompting, with the example prompt and the instruction to identify uncertain words rather than guessing them</li>
-          <li>video prompting, with the example prompt and timestamps where available</li>
-        </ul>
-        <h4>Practice in the tool:</h4>
-        <p>describe a chart aloud to a model as an image prompt, then check its</p>
-        <p>description against the chart yourself</p>
-        <h4>Module 13: Advanced prompt engineering</h4>
+            <li>the six applications: recruitment</li>
+            <li>job descriptions</li>
+            <li>interview preparation</li>
+            <li>training</li>
+            <li>employee communication</li>
+            <li>HR analytics</li>
+            <li>the job description prompt Act as an HR professional. Create a job description for a junior HR executive. Include job responsibilities, educational qualifications, required skills, experience expectations and workplace accessibility considerations.</li>
+            <li>the important note that AI should not independently make consequential employment decisions</li>
+          </ul>
+            <h5>Practice in the tool:</h5>
+          <p>write a job description prompt and mark every judgement in the answer</p>
+          <p>that a person must take instead</p>
+            <h5>This week’s assessed work: P4, P5 and P6, the analytics, marketing and accessibility</h5>
+            <h5>collections.</h5>
+          <p>The brief, the deliverable and the marking criteria are set out in full under The ten</p>
+          <p>projects.</p>
+            <h4>Week 5</h4>
+            <h5>Module 11: Prompt engineering for content creation</h5>
 <ul class="syllabus-list">
-          <li>structured output prompting, with the table example</li>
-          <li>conditional prompting, with the pass-or-fail example</li>
-          <li>multi-step task prompting, with the six stages: identify the business problem</li>
-          <li>analyse the available information</li>
-          <li>identify possible solutions</li>
-          <li>compare the solutions</li>
-          <li>recommend an approach</li>
-          <li>explain the limitations</li>
-          <li>self-checking prompts, with the review instruction</li>
-          <li>prompt chaining, with the four-step research-to-presentation example: research a business topic</li>
-          <li>summarise the research</li>
-          <li>develop a business strategy</li>
-          <li>create a presentation outline</li>
-          <li>prompt reusability, with the placeholder template</li>
-        </ul>
-        <h4>Practice in the tool:</h4>
-        <p>chain four prompts from a research question to a finished presentation</p>
-        <p>outline</p>
-        <h4>This week’s assessed work: Practical assignment, three finance prompts, verified.</h4>
-        <p>Write</p>
-        <p>the fundamental analysis, technical analysis and mutual funds prompts, run them, and verify every figure against a published disclosure. Deliverable: The completed work and the note. Marked on: It is complete; it works with a screen reader; the note is honest.</p>
-        <h3>Week 6</h3>
-        <h4>Module 14: Prompt engineering for research</h4>
+            <li>the eight content types: articles</li>
+            <li>blogs</li>
+            <li>YouTube scripts</li>
+            <li>LinkedIn posts</li>
+            <li>Instagram captions</li>
+            <li>course descriptions</li>
+            <li>newsletters</li>
+            <li>business profiles</li>
+            <li>the article writing prompt Act as a professional article writer. Write an informative article on [TOPIC]. Use an engaging introduction, clear headings, practical examples and a conclusion. The article should be suitable for beginners.</li>
+            <li>the LinkedIn post prompt Act as a LinkedIn content strategist. Write a professional and authentic LinkedIn post about [TOPIC]. Use a conversational tone, a strong opening, practical insights and a meaningful conclusion. Avoid exaggerated claims.</li>
+            <li>the YouTube script prompt Act as a YouTube educational scriptwriter. Prepare a five-minute video script about [TOPIC]. Include an introduction, explanations, practical examples, transitions and conclusion.</li>
+          </ul>
+            <h5>Practice in the tool:</h5>
+          <p>write one content pack with three prompts and check every factual claim in</p>
+          <p>it</p>
+            <h5>Module 12: Multimodal prompt engineering</h5>
 <ul class="syllabus-list">
-          <li>the eight research areas: academic research</li>
-          <li>market research</li>
-          <li>industry research</li>
-          <li>competitor analysis</li>
-          <li>product research</li>
-          <li>financial research</li>
-          <li>technology research</li>
-          <li>business reports</li>
-          <li>the research analyst example prompt Act as a research analyst. Research [TOPIC]. Identify the main developments, supporting evidence, different viewpoints and limitations. Provide reliable source links and distinguish confirmed facts from opinions.</li>
-        </ul>
-        <h4>Practice in the tool:</h4>
-        <p>run the research analyst prompt and list the sources it cites, then check</p>
-        <p>that each one exists</p>
-        <h4>Module 15: Prompt engineering for coding</h4>
+            <li>what multimodal prompting is</li>
+            <li>image prompting, with the example prompt</li>
+            <li>document prompting, with the example prompt</li>
+            <li>audio prompting, with the example prompt and the instruction to identify uncertain words rather than guessing them</li>
+            <li>video prompting, with the example prompt and timestamps where available</li>
+          </ul>
+            <h5>Practice in the tool:</h5>
+          <p>describe a chart aloud to a model as an image prompt, then check its</p>
+          <p>description against the chart yourself</p>
+            <h5>Module 13: Advanced prompt engineering</h5>
 <ul class="syllabus-list">
-          <li>code generation, with the example prompt Act as a Python developer. Write a Python programme that reads a CSV file and calculates total sales by product category. Include comments, error handling and instructions for execution.</li>
-          <li>debugging, with the example prompt Review the following Python code. Identify syntax errors, logical errors and potential runtime problems. Explain the corrections and provide the complete corrected code.</li>
-          <li>code explanation, with the example prompt Explain this Python programme line by line. Assume I am a beginner. Explain variables, functions, conditions and expected output.</li>
-          <li>software development planning, with the example prompt Act as a software architect. Prepare a development plan for an accessible educational chatbot. Include its features, user interface, technology requirements, database, accessibility standards, testing and deployment.</li>
-        </ul>
-        <h4>Practice in the tool:</h4>
-        <p>ask for a small script, then ask for an explanation of it, and check the</p>
-        <p>explanation against the code</p>
-        <h4>Module 16: Prompt engineering for persons with disabilities</h4>
+            <li>structured output prompting, with the table example</li>
+            <li>conditional prompting, with the pass-or-fail example</li>
+            <li>multi-step task prompting, with the six stages: identify the business problem</li>
+            <li>analyse the available information</li>
+            <li>identify possible solutions</li>
+            <li>compare the solutions</li>
+            <li>recommend an approach</li>
+            <li>explain the limitations</li>
+            <li>self-checking prompts, with the review instruction</li>
+            <li>prompt chaining, with the four-step research-to-presentation example: research a business topic</li>
+            <li>summarise the research</li>
+            <li>develop a business strategy</li>
+            <li>create a presentation outline</li>
+            <li>prompt reusability, with the placeholder template</li>
+          </ul>
+            <h5>Practice in the tool:</h5>
+          <p>chain four prompts from a research question to a finished presentation</p>
+          <p>outline</p>
+            <h5>This week’s assessed work: Practical assignment, three finance prompts, verified.</h5>
+          <p>Write</p>
+          <p>the fundamental analysis, technical analysis and mutual funds prompts, run them, and verify every figure against a published disclosure. Deliverable: The completed work and the note. Marked on: It is complete; it works with a screen reader; the note is honest.</p>
+            <h4>Week 6</h4>
+            <h5>Module 14: Prompt engineering for research</h5>
 <ul class="syllabus-list">
-          <li>for blind and visually impaired learners, the seven things to request: screen-reader-friendly instructions</li>
-          <li>keyboard shortcuts</li>
-          <li>clear headings</li>
-          <li>step-by-step explanations</li>
-          <li>accessible tables</li>
-          <li>descriptions of visual information</li>
-          <li>avoidance of visual-only directions</li>
-          <li>the full Excel chart prompt with JAWS Act as an accessibility-focused Microsoft Excel instructor. Teach me how to create a chart using JAWS. Provide keyboard shortcuts, explain the expected screen-reader announcements and divide the process into small steps.</li>
-          <li>for low vision learners Explain this computer task using simple instructions, clear headings and descriptions that do not depend only on visual colour differences.</li>
-          <li>for hearing-impaired learners Prepare a text-based tutorial explaining this audio editing process. Include screenshots descriptions, written steps and a glossary.</li>
-          <li>for people with physical disabilities Explain how to complete this computer task using voice commands, keyboard shortcuts and alternative input methods where supported.</li>
-          <li>for neurodivergent learners Teach me this topic in small sections. Explain one concept at a time, provide a simple example and finish with a short recap.</li>
-        </ul>
-        <h4>Practice in the tool:</h4>
-        <p>write a prompt that makes a chart described aloud, and test the</p>
-        <p>description with your own screen reader</p>
-        <h4>This week’s assessed work: Practical assignment, testing five prompts.</h4>
-        <p>Test one prompt</p>
-        <p>on five different inputs, score it against the eight evaluation criteria, and record exactly where it failed. Deliverable: The completed work and the note. Marked on: It is complete; it works with a screen reader; the note is honest.</p>
-        <h3>Week 7</h3>
-        <h4>Module 17: AI prompt testing and evaluation</h4>
+            <li>the eight research areas: academic research</li>
+            <li>market research</li>
+            <li>industry research</li>
+            <li>competitor analysis</li>
+            <li>product research</li>
+            <li>financial research</li>
+            <li>technology research</li>
+            <li>business reports</li>
+            <li>the research analyst example prompt Act as a research analyst. Research [TOPIC]. Identify the main developments, supporting evidence, different viewpoints and limitations. Provide reliable source links and distinguish confirmed facts from opinions.</li>
+          </ul>
+            <h5>Practice in the tool:</h5>
+          <p>run the research analyst prompt and list the sources it cites, then check</p>
+          <p>that each one exists</p>
+            <h5>Module 15: Prompt engineering for coding</h5>
 <ul class="syllabus-list">
-          <li>why test prompts</li>
-          <li>the eight evaluation criteria: accuracy</li>
-          <li>relevance</li>
-          <li>completeness</li>
-          <li>clarity</li>
-          <li>consistency</li>
-          <li>instruction following</li>
-          <li>output structure</li>
-          <li>safety</li>
-          <li>the eight-step testing process: prepare an initial prompt</li>
-          <li>run the prompt</li>
-          <li>review the output</li>
-          <li>identify weaknesses</li>
-          <li>modify the prompt</li>
-          <li>test again</li>
-          <li>compare the results</li>
-          <li>save the best version</li>
-          <li>the eight common prompt engineering mistakes: giving unclear instructions</li>
-          <li>providing insufficient context</li>
-          <li>asking multiple unrelated questions</li>
-          <li>not defining the audience</li>
-          <li>ignoring output format</li>
-          <li>using contradictory instructions</li>
-          <li>failing to verify answers</li>
-          <li>expecting guaranteed accuracy</li>
-        </ul>
-        <h4>Practice in the tool:</h4>
-        <p>test one prompt on five inputs, score it against the criteria, and record</p>
-        <p>where it failed</p>
-        <h4>Module 18: Building a professional prompt library</h4>
+            <li>code generation, with the example prompt Act as a Python developer. Write a Python programme that reads a CSV file and calculates total sales by product category. Include comments, error handling and instructions for execution.</li>
+            <li>debugging, with the example prompt Review the following Python code. Identify syntax errors, logical errors and potential runtime problems. Explain the corrections and provide the complete corrected code.</li>
+            <li>code explanation, with the example prompt Explain this Python programme line by line. Assume I am a beginner. Explain variables, functions, conditions and expected output.</li>
+            <li>software development planning, with the example prompt Act as a software architect. Prepare a development plan for an accessible educational chatbot. Include its features, user interface, technology requirements, database, accessibility standards, testing and deployment.</li>
+          </ul>
+            <h5>Practice in the tool:</h5>
+          <p>ask for a small script, then ask for an explanation of it, and check the</p>
+          <p>explanation against the code</p>
+            <h5>Module 16: Prompt engineering for persons with disabilities</h5>
 <ul class="syllabus-list">
-          <li>the ten categories: education</li>
-          <li>business</li>
-          <li>finance</li>
-          <li>human resources</li>
-          <li>marketing</li>
-          <li>data analytics</li>
-          <li>programming</li>
-          <li>research</li>
-          <li>content creation</li>
-          <li>accessibility</li>
-          <li>the prompt library template, with the eleven fields named: prompt name</li>
-          <li>category</li>
-          <li>role</li>
-          <li>context</li>
-          <li>task</li>
-          <li>instructions</li>
-          <li>constraints</li>
-          <li>output format</li>
-          <li>example input</li>
-          <li>expected output</li>
-          <li>testing notes</li>
-        </ul>
-        <h4>Practice in the tool:</h4>
-        <p>build your own library with ten entries in the template, tested and dated</p>
-        <h4>This week’s assessed work: P7 to P10, the workflow, the content generator, the</h4>
-        <h4>improvement challenge and the portfolio.</h4>
-        <p>The brief, the deliverable and the marking criteria</p>
-        <p>are set out in full under The ten projects.</p>
-        <h3>Week 8</h3>
-        <h4>Module 19: Practical prompt engineering projects</h4>
+            <li>for blind and visually impaired learners, the seven things to request: screen-reader-friendly instructions</li>
+            <li>keyboard shortcuts</li>
+            <li>clear headings</li>
+            <li>step-by-step explanations</li>
+            <li>accessible tables</li>
+            <li>descriptions of visual information</li>
+            <li>avoidance of visual-only directions</li>
+            <li>the full Excel chart prompt with JAWS Act as an accessibility-focused Microsoft Excel instructor. Teach me how to create a chart using JAWS. Provide keyboard shortcuts, explain the expected screen-reader announcements and divide the process into small steps.</li>
+            <li>for low vision learners Explain this computer task using simple instructions, clear headings and descriptions that do not depend only on visual colour differences.</li>
+            <li>for hearing-impaired learners Prepare a text-based tutorial explaining this audio editing process. Include screenshots descriptions, written steps and a glossary.</li>
+            <li>for people with physical disabilities Explain how to complete this computer task using voice commands, keyboard shortcuts and alternative input methods where supported.</li>
+            <li>for neurodivergent learners Teach me this topic in small sections. Explain one concept at a time, provide a simple example and finish with a short recap.</li>
+          </ul>
+            <h5>Practice in the tool:</h5>
+          <p>write a prompt that makes a chart described aloud, and test the</p>
+          <p>description with your own screen reader</p>
+            <h5>This week’s assessed work: Practical assignment, testing five prompts.</h5>
+          <p>Test one prompt</p>
+          <p>on five different inputs, score it against the eight evaluation criteria, and record exactly where it failed. Deliverable: The completed work and the note. Marked on: It is complete; it works with a screen reader; the note is honest.</p>
+            <h4>Week 7</h4>
+            <h5>Module 17: AI prompt testing and evaluation</h5>
 <ul class="syllabus-list">
-          <li>the ten projects, each done with the tools named in the course, from the keyboard, and handed in with the prompts, the outputs and a note on what failed</li>
-          <li>the final portfolio is fifty tested and categorised prompts</li>
-        </ul>
-        <h4>Practice in the tool:</h4>
-        <p>start the projects and keep every prompt, including the ones that failed</p>
-        <h4>Module 20: Final assessment</h4>
+            <li>why test prompts</li>
+            <li>the eight evaluation criteria: accuracy</li>
+            <li>relevance</li>
+            <li>completeness</li>
+            <li>clarity</li>
+            <li>consistency</li>
+            <li>instruction following</li>
+            <li>output structure</li>
+            <li>safety</li>
+            <li>the eight-step testing process: prepare an initial prompt</li>
+            <li>run the prompt</li>
+            <li>review the output</li>
+            <li>identify weaknesses</li>
+            <li>modify the prompt</li>
+            <li>test again</li>
+            <li>compare the results</li>
+            <li>save the best version</li>
+            <li>the eight common prompt engineering mistakes: giving unclear instructions</li>
+            <li>providing insufficient context</li>
+            <li>asking multiple unrelated questions</li>
+            <li>not defining the audience</li>
+            <li>ignoring output format</li>
+            <li>using contradictory instructions</li>
+            <li>failing to verify answers</li>
+            <li>expecting guaranteed accuracy</li>
+          </ul>
+            <h5>Practice in the tool:</h5>
+          <p>test one prompt on five inputs, score it against the criteria, and record</p>
+          <p>where it failed</p>
+            <h5>Module 18: Building a professional prompt library</h5>
 <ul class="syllabus-list">
-          <li>section A: eight multiple-choice questions, with the answer marked for each</li>
-          <li>section B: ten short-answer questions</li>
-          <li>section C: ten long-answer questions</li>
-        </ul>
-        <h4>Practice in the tool:</h4>
-        <p>sit sections A, B and C under time</p>
-        <h4>Module 21: Integration: the prompt portfolio defended</h4>
+            <li>the ten categories: education</li>
+            <li>business</li>
+            <li>finance</li>
+            <li>human resources</li>
+            <li>marketing</li>
+            <li>data analytics</li>
+            <li>programming</li>
+            <li>research</li>
+            <li>content creation</li>
+            <li>accessibility</li>
+            <li>the prompt library template, with the eleven fields named: prompt name</li>
+            <li>category</li>
+            <li>role</li>
+            <li>context</li>
+            <li>task</li>
+            <li>instructions</li>
+            <li>constraints</li>
+            <li>output format</li>
+            <li>example input</li>
+            <li>expected output</li>
+            <li>testing notes</li>
+          </ul>
+            <h5>Practice in the tool:</h5>
+          <p>build your own library with ten entries in the template, tested and dated</p>
+            <h5>This week’s assessed work: P7 to P10, the workflow, the content generator, the</h5>
+            <h5>improvement challenge and the portfolio.</h5>
+          <p>The brief, the deliverable and the marking criteria</p>
+          <p>are set out in full under The ten projects.</p>
+            <h4>Week 8</h4>
+            <h5>Module 19: Practical prompt engineering projects</h5>
 <ul class="syllabus-list">
-          <li>no new technique</li>
-          <li>the portfolio is presented and defended</li>
-          <li>the prompts, the tests and the failures are explained</li>
-          <li>the output is shown working with a screen reader</li>
-          <li>what the model got wrong is stated</li>
-        </ul>
-        <h4>Practice in the tool:</h4>
-        <p>present the portfolio, defend three decisions, and show one prompt</p>
-        <p>working with a screen reader</p>
-        <h4>This week’s assessed work: Practical assignment, the prompt library.</h4>
-        <p>Build your library</p>
-        <p>with ten entries in the template, tested and dated, ready to extend to fifty for the portfolio. Deliverable: The completed work and the note. Marked on: It is complete; it works with a screen reader; the note is honest.</p>
-        <h2>The ten projects</h2>
-        <p>The ten projects are a ladder. Each one removes a support and adds a demand, and the ten together become the portfolio an employer sees.</p>
-        <h3>P1: Educational prompt collection of ten</h3>
-        <p>Set in week 2. Due by the end of the course. Ten prompts for education, in the template, each tested on one real question: a 15-mark answer, a short answer, a lesson plan, an MCQ set with an answer key, and six more of your own choosing from the eight applications.</p>
+            <li>the ten projects, each done with the tools named in the course, from the keyboard, and handed in with the prompts, the outputs and a note on what failed</li>
+            <li>the final portfolio is fifty tested and categorised prompts</li>
+          </ul>
+            <h5>Practice in the tool:</h5>
+          <p>start the projects and keep every prompt, including the ones that failed</p>
+            <h5>Module 20: Final assessment</h5>
 <ul class="syllabus-list">
-          <li>Deliverable: The ten prompts, one example output for each, and a note on which one needed the most revision.</li>
-          <li>Marked on: All ten use the seven elements; each was tested; the note says what changed.</li>
-          <li>Time: 8 hours.</li>
-        </ul>
-        <h3>P2: Business prompt collection of ten</h3>
-        <p>Set in week 2. Due by the end of the course. Ten prompts for business: business plan, market research, SWOT analysis, competitor analysis, and six more from the seven applications, each written for a business you can describe in two lines.</p>
+            <li>section A: eight multiple-choice questions, with the answer marked for each</li>
+            <li>section B: ten short-answer questions</li>
+            <li>section C: ten long-answer questions</li>
+          </ul>
+            <h5>Practice in the tool:</h5>
+          <p>sit sections A, B and C under time</p>
+            <h5>Module 21: Integration: the prompt portfolio defended</h5>
 <ul class="syllabus-list">
-          <li>Deliverable: The ten prompts and one output each, with the facts in the outputs checked.</li>
-          <li>Marked on: Every number in the outputs is checked against a source, or marked unchecked.</li>
-          <li>Time: 8 hours.</li>
-        </ul>
-        <h3>P3: Finance prompt collection of ten</h3>
-        <p>Set in week 2. Due by the end of the course. Ten prompts for finance across the nine subjects, including fundamental analysis, technical analysis and mutual funds, each carrying the verification instruction inside the prompt.</p>
+            <li>no new technique</li>
+            <li>the portfolio is presented and defended</li>
+            <li>the prompts, the tests and the failures are explained</li>
+            <li>the output is shown working with a screen reader</li>
+            <li>what the model got wrong is stated</li>
+          </ul>
+            <h5>Practice in the tool:</h5>
+          <p>present the portfolio, defend three decisions, and show one prompt</p>
+          <p>working with a screen reader</p>
+            <h5>This week’s assessed work: Practical assignment, the prompt library.</h5>
+          <p>Build your library</p>
+          <p>with ten entries in the template, tested and dated, ready to extend to fifty for the portfolio. Deliverable: The completed work and the note. Marked on: It is complete; it works with a screen reader; the note is honest.</p>
+        </div>
+        <div class="tabpanel" role="tabpanel" id="panel-projects" aria-labelledby="tab-projects" tabindex="0">
+          <h2>Projects</h2>
+          <h3>The ten projects</h3>
+          <p>The ten projects are a ladder. Each one removes a support and adds a demand, and the ten together become the portfolio an employer sees.</p>
+            <h4>P1: Educational prompt collection of ten</h4>
+          <p>Set in week 2. Due by the end of the course. Ten prompts for education, in the template, each tested on one real question: a 15-mark answer, a short answer, a lesson plan, an MCQ set with an answer key, and six more of your own choosing from the eight applications.</p>
 <ul class="syllabus-list">
-          <li>Deliverable: The ten prompts, the outputs, and the source used to verify each output.</li>
-          <li>Marked on: The verification instruction is in every prompt, and the sources are named.</li>
-          <li>Time: 8 hours.</li>
-        </ul>
-        <h3>P4: Data analytics prompt collection of ten</h3>
-        <p>Set in week 4. Due by the end of the course. Ten prompts for Excel, SQL and Python: VLOOKUP and other functions for keyboard users, a sales dataset analysis with the no-invention instruction, SQL queries, Python scripts, and chart descriptions.</p>
+            <li>Deliverable: The ten prompts, one example output for each, and a note on which one needed the most revision.</li>
+            <li>Marked on: All ten use the seven elements; each was tested; the note says what changed.</li>
+            <li>Time: 8 hours.</li>
+          </ul>
+            <h4>P2: Business prompt collection of ten</h4>
+          <p>Set in week 2. Due by the end of the course. Ten prompts for business: business plan, market research, SWOT analysis, competitor analysis, and six more from the seven applications, each written for a business you can describe in two lines.</p>
 <ul class="syllabus-list">
-          <li>Deliverable: The ten prompts and their outputs, with the spreadsheet or query used.</li>
-          <li>Marked on: Nothing in the outputs is invented; missing data is reported as missing.</li>
-          <li>Time: 10 hours.</li>
-        </ul>
-        <h3>P5: Marketing prompt collection of ten</h3>
-        <p>Set in week 4. Due by the end of the course. Ten prompts for digital marketing: SEO article, seven-day social calendar, email sequence, affiliate comparison with its disclosure, and six more from the seven applications.</p>
+            <li>Deliverable: The ten prompts and one output each, with the facts in the outputs checked.</li>
+            <li>Marked on: Every number in the outputs is checked against a source, or marked unchecked.</li>
+            <li>Time: 8 hours.</li>
+          </ul>
+            <h4>P3: Finance prompt collection of ten</h4>
+          <p>Set in week 2. Due by the end of the course. Ten prompts for finance across the nine subjects, including fundamental analysis, technical analysis and mutual funds, each carrying the verification instruction inside the prompt.</p>
 <ul class="syllabus-list">
-          <li>Deliverable: The ten prompts, one output each, and the disclosure line kept wherever a comparison is made.</li>
-          <li>Marked on: The disclosure is present wherever it is needed; claims are checked.</li>
-          <li>Time: 8 hours.</li>
-        </ul>
-        <h3>P6: Accessibility prompt collection of ten</h3>
-        <p>Set in week 4. Due by the end of the course. Ten prompts written for blind and visually impaired learners: a chart described aloud, a document summarised by heading, a table read in a useful order, a screen reader route explained, and six more from the seven things to request.</p>
+            <li>Deliverable: The ten prompts, the outputs, and the source used to verify each output.</li>
+            <li>Marked on: The verification instruction is in every prompt, and the sources are named.</li>
+            <li>Time: 8 hours.</li>
+          </ul>
+            <h4>P4: Data analytics prompt collection of ten</h4>
+          <p>Set in week 4. Due by the end of the course. Ten prompts for Excel, SQL and Python: VLOOKUP and other functions for keyboard users, a sales dataset analysis with the no-invention instruction, SQL queries, Python scripts, and chart descriptions.</p>
 <ul class="syllabus-list">
-          <li>Deliverable: The ten prompts, tested with your own screen reader, with what the output got wrong.</li>
-          <li>Marked on: Each prompt was tested with a screen reader, and the failures are recorded.</li>
-          <li>Time: 10 hours.</li>
-        </ul>
-        <h3>P7: An AI research assistant workflow</h3>
-        <p>Set in week 5. Due by the end of the course. A chained workflow that takes a research question to a sourced answer: the chain, the prompts at each step, and the step where supporting sources are identified and checked.</p>
+            <li>Deliverable: The ten prompts and their outputs, with the spreadsheet or query used.</li>
+            <li>Marked on: Nothing in the outputs is invented; missing data is reported as missing.</li>
+            <li>Time: 10 hours.</li>
+          </ul>
+            <h4>P5: Marketing prompt collection of ten</h4>
+          <p>Set in week 4. Due by the end of the course. Ten prompts for digital marketing: SEO article, seven-day social calendar, email sequence, affiliate comparison with its disclosure, and six more from the seven applications.</p>
 <ul class="syllabus-list">
-          <li>Deliverable: The chain, its prompts, and one worked research question with its sources.</li>
-          <li>Marked on: The chain is reproducible, and every source cited was checked to exist.</li>
-          <li>Time: 10 hours.</li>
-        </ul>
-        <h3>P8: A reusable professional content generator</h3>
-        <p>Set in week 6. Due by the end of the course. A reusable prompt, or a small set of them, built on the placeholder template, that turns a topic and an audience into a finished content pack for a named professional use.</p>
+            <li>Deliverable: The ten prompts, one output each, and the disclosure line kept wherever a comparison is made.</li>
+            <li>Marked on: The disclosure is present wherever it is needed; claims are checked.</li>
+            <li>Time: 8 hours.</li>
+          </ul>
+            <h4>P6: Accessibility prompt collection of ten</h4>
+          <p>Set in week 4. Due by the end of the course. Ten prompts written for blind and visually impaired learners: a chart described aloud, a document summarised by heading, a table read in a useful order, a screen reader route explained, and six more from the seven things to request.</p>
 <ul class="syllabus-list">
-          <li>Deliverable: The template, its placeholders, three filled examples and the outputs.</li>
-          <li>Marked on: The placeholders are complete; three different inputs all produce usable output.</li>
-          <li>Time: 10 hours.</li>
-        </ul>
-        <h3>P9: The prompt improvement challenge</h3>
-        <p>Set in week 7. Due by the end of the course. Five weak prompts, each rewritten into a professional one, with the before and after outputs side by side and a note on which of the seven elements made the difference.</p>
+            <li>Deliverable: The ten prompts, tested with your own screen reader, with what the output got wrong.</li>
+            <li>Marked on: Each prompt was tested with a screen reader, and the failures are recorded.</li>
+            <li>Time: 10 hours.</li>
+          </ul>
+            <h4>P7: An AI research assistant workflow</h4>
+          <p>Set in week 5. Due by the end of the course. A chained workflow that takes a research question to a sourced answer: the chain, the prompts at each step, and the step where supporting sources are identified and checked.</p>
 <ul class="syllabus-list">
-          <li>Deliverable: Five before-and-after pairs with their outputs and the note.</li>
-          <li>Marked on: The improvement is shown in the output, not only claimed.</li>
-          <li>Time: 8 hours.</li>
-        </ul>
-        <h3>P10: The final portfolio of fifty tested prompts</h3>
-        <p>Set in week 7. Due by the end of the course. Fifty prompts, tested and categorised in the library template, covering at least five of the categories, with the test result and the known failure recorded for each.</p>
+            <li>Deliverable: The chain, its prompts, and one worked research question with its sources.</li>
+            <li>Marked on: The chain is reproducible, and every source cited was checked to exist.</li>
+            <li>Time: 10 hours.</li>
+          </ul>
+            <h4>P8: A reusable professional content generator</h4>
+          <p>Set in week 6. Due by the end of the course. A reusable prompt, or a small set of them, built on the placeholder template, that turns a topic and an audience into a finished content pack for a named professional use.</p>
 <ul class="syllabus-list">
-          <li>Deliverable: The portfolio as a document with real headings, ready to show an employer.</li>
-          <li>Marked on: Fifty entries, all tested, all categorised, failures recorded.</li>
-          <li>Time: 20 hours.</li>
-        </ul>
-        <h2>Assessment and certificate</h2>
-        <p>Weights:</p>
+            <li>Deliverable: The template, its placeholders, three filled examples and the outputs.</li>
+            <li>Marked on: The placeholders are complete; three different inputs all produce usable output.</li>
+            <li>Time: 10 hours.</li>
+          </ul>
+            <h4>P9: The prompt improvement challenge</h4>
+          <p>Set in week 7. Due by the end of the course. Five weak prompts, each rewritten into a professional one, with the before and after outputs side by side and a note on which of the seven elements made the difference.</p>
 <ul class="syllabus-list">
-          <li>Theory: 20 percent.</li>
-          <li>Prompt-writing exercises: 30 percent.</li>
-          <li>Practical projects: 30 percent.</li>
-          <li>Final portfolio and presentation: 20 percent.</li>
-          <li>Total: 100 percent.</li>
-        </ul>
-        <p>The pass rule:</p>
+            <li>Deliverable: Five before-and-after pairs with their outputs and the note.</li>
+            <li>Marked on: The improvement is shown in the output, not only claimed.</li>
+            <li>Time: 8 hours.</li>
+          </ul>
+            <h4>P10: The final portfolio of fifty tested prompts</h4>
+          <p>Set in week 7. Due by the end of the course. Fifty prompts, tested and categorised in the library template, covering at least five of the categories, with the test result and the known failure recorded for each.</p>
 <ul class="syllabus-list">
-          <li>40 percent or more overall, and</li>
-          <li>at least 40 percent on the theory and the prompt-writing exercises together, and</li>
-          <li>the final portfolio submitted and presented.</li>
-        </ul>
-        <p>Grades: Pass 40 to 54. Merit 55 to 69. Distinction 70 and above. The score is printed on the certificate, not only the grade. Feedback is spoken and comes within three days of each piece of work. The final practical is a final portfolio of fifty tested prompts, presented and defended with the examiner hearing the screen reader output. The certificate states the course name and level, the length and total hours, the date of completion, the overall score and grade, the assessment method in one line, the ten project titles, a certificate ID, and the address accessibleknowledgehub@gmail.com for an employer to verify it.</p>
-        <h2>Accessibility</h2>
+            <li>Deliverable: The portfolio as a document with real headings, ready to show an employer.</li>
+            <li>Marked on: Fifty entries, all tested, all categorised, failures recorded.</li>
+            <li>Time: 20 hours.</li>
+          </ul>
+        </div>
+        <div class="tabpanel" role="tabpanel" id="panel-assignments" aria-labelledby="tab-assignments" tabindex="0">
+          <h2>Assignments</h2>
+          <h3>Assessment and certificate</h3>
+          <p>Weights:</p>
 <ul class="syllabus-list">
-          <li>The screen reader is on from the first minute of the first class. No lesson begins with “look at the screen”.</li>
-          <li>NVDA is the default; the JAWS route is given wherever the keys or the announcements differ.</li>
-          <li>Every task is keyboard only, taught as keys named aloud in order.</li>
-          <li>The student is taught to hear the context: the box you type the prompt in, the answer as it arrives, and the control that has focus</li>
-          <li>Every handout is a tagged PDF or a Word file with real headings. Every chart, image or diagram that carries meaning has alt text, and the course teaches the student to write it.</li>
-          <li>Versions are pinned: Windows 11, a browser for the AI tools named in the course, Microsoft Word or Google Docs, NVDA 2024 or later, and JAWS 2024 or later.</li>
-          <li>Extra time of 25 percent is given in every assessment by default, and more on request.</li>
-          <li>The final practical is done in the tool itself, with the examiner hearing the screen reader output. No task needs a mouse, colour, drag and drop, or an image-only question.</li>
-          <li>Class recordings and a written summary of each class are provided.</li>
-        </ul>
-        <p>Accessible Study Hub exists to teach this subject to visually impaired people, low vision people and people with disabilities. Every class in this course is built so that a visually impaired or low vision student can follow it from the first minute without asking for an exception: the screen reader is on, the keyboard does the work, and the material is written to be heard.</p>
-        <h2>What comes next</h2>
-        <p>AI Advanced takes prompting into agents, APIs and application building, and AI Basics covers the tools themselves. Vibe Coding turns the same instructions into working software.</p>
-        <h2>Disclaimer</h2>
-        <p>This course is for education. It is not advice, and nothing in it is a recommendation to act in any particular way. Every decision a student takes with what they learn here is their own. AI systems produce answers that sound confident and can be wrong. Every fact, figure, quotation and citation a model returns in this course must be checked against a source before it is used, submitted or sent to anyone, and no output is treated as verified because a model produced it. No personal or confidential information is to be put into a public AI tool. The privacy terms of each tool change and must be read, and any use at work must follow that organisation policy.</p>
-        <h2>Final assessment</h2>
+            <li>Theory: 20 percent.</li>
+            <li>Prompt-writing exercises: 30 percent.</li>
+            <li>Practical projects: 30 percent.</li>
+            <li>Final portfolio and presentation: 20 percent.</li>
+            <li>Total: 100 percent.</li>
+          </ul>
+          <p>The pass rule:</p>
 <ul class="syllabus-list">
-          <li>Section A, eight multiple-choice questions, with the answer marked for each. Question 1: what is a prompt? Answer: an instruction given to an AI system. Question 2: what is prompt engineering? Answer: designing and improving AI instructions. Question 3: what is zero-shot prompting? Answer: giving a task without examples. Question 4: what is few-shot prompting? Answer: providing multiple examples. Question 5: which of these is a useful element of a professional prompt? Answer: context. Question 6: what is prompt chaining? Answer: connecting multiple prompts to complete a larger task. Question 7: what is structured output? Answer: asking AI to respond in a defined format. Question 8: why should AI responses be verified? Answer: because AI can generate incorrect information.</li>
-          <li>Section B, ten short-answer questions.</li>
-          <li>Section C, ten long-answer questions.</li>
-        </ul>
-        <h2>Course completion requirements</h2>
+            <li>40 percent or more overall, and</li>
+            <li>at least 40 percent on the theory and the prompt-writing exercises together, and</li>
+            <li>the final portfolio submitted and presented.</li>
+          </ul>
+          <p>Grades: Pass 40 to 54. Merit 55 to 69. Distinction 70 and above. The score is printed on the certificate, not only the grade. Feedback is spoken and comes within three days of each piece of work. The final practical is a final portfolio of fifty tested prompts, presented and defended with the examiner hearing the screen reader output. The certificate states the course name and level, the length and total hours, the date of completion, the overall score and grade, the assessment method in one line, the ten project titles, a certificate ID, and the address accessibleknowledgehub@gmail.com for an employer to verify it.</p>
+          <h3>Final assessment</h3>
 <ul class="syllabus-list">
-          <li>Complete all twenty modules.</li>
-          <li>Prepare at least fifty prompts.</li>
-          <li>Complete five practical assignments.</li>
-          <li>Submit a final prompt library.</li>
-          <li>Demonstrate prompt testing and improvement.</li>
-          <li>Pass the final examination.</li>
-        </ul>
-        <h2>Career opportunities</h2>
+            <li>Section A, eight multiple-choice questions, with the answer marked for each. Question 1: what is a prompt? Answer: an instruction given to an AI system. Question 2: what is prompt engineering? Answer: designing and improving AI instructions. Question 3: what is zero-shot prompting? Answer: giving a task without examples. Question 4: what is few-shot prompting? Answer: providing multiple examples. Question 5: which of these is a useful element of a professional prompt? Answer: context. Question 6: what is prompt chaining? Answer: connecting multiple prompts to complete a larger task. Question 7: what is structured output? Answer: asking AI to respond in a defined format. Question 8: why should AI responses be verified? Answer: because AI can generate incorrect information.</li>
+            <li>Section B, ten short-answer questions.</li>
+            <li>Section C, ten long-answer questions.</li>
+          </ul>
+          <h3>Course completion requirements</h3>
 <ul class="syllabus-list">
-          <li>Prompt engineer.</li>
-          <li>AI content specialist.</li>
-          <li>AI trainer.</li>
-          <li>AI research assistant.</li>
-          <li>Generative AI specialist.</li>
-          <li>AI business analyst.</li>
-          <li>AI workflow specialist.</li>
-          <li>AI education instructor.</li>
-          <li>AI marketing specialist.</li>
-          <li>Freelance prompt consultant.</li>
-        </ul>
-        <p>Job titles and requirements vary across employers, and prompt engineering on its own does not guarantee employment. What an employer can check is the portfolio: the prompts, the tests and the record of what failed.</p>
-        <h2>A final message for every learner</h2>
-        <p>A well-designed prompt is not a trick and not a magic phrase. It is a clear instruction: who the answer is for, what it must do, what it must not do, and what shape it must take. Learn that and the same prompt becomes a lesson plan, a business document, a research brief, a piece of code, or a chart described aloud to a student who cannot see it. For persons with disabilities, prompt engineering is work that can be done entirely from the keyboard, with a screen reader, at a pace the person sets. It rewards clear thinking and careful checking rather than fast hands or a good screen. Think Clearly. Write Better Prompts. Use AI Responsibly. Build Your Future.</p>
-        <h2>Contact and credits</h2>
-        <p>Accessible Study Hub, Hyderabad, India Email: accessibleknowledgehub@gmail.com Prepared by Vishal Jain.</p>
+            <li>Complete all twenty modules.</li>
+            <li>Prepare at least fifty prompts.</li>
+            <li>Complete five practical assignments.</li>
+            <li>Submit a final prompt library.</li>
+            <li>Demonstrate prompt testing and improvement.</li>
+            <li>Pass the final examination.</li>
+          </ul>
+        </div>
+      </div>
+      <h2>Disclaimer</h2>
+          <p>This course is for education. It is not advice, and nothing in it is a recommendation to act in any particular way. Every decision a student takes with what they learn here is their own. AI systems produce answers that sound confident and can be wrong. Every fact, figure, quotation and citation a model returns in this course must be checked against a source before it is used, submitted or sent to anyone, and no output is treated as verified because a model produced it. No personal or confidential information is to be put into a public AI tool. The privacy terms of each tool change and must be read, and any use at work must follow that organisation policy.</p>
+      <h2>Contact and credits</h2>
+          <p>Accessible Study Hub, Hyderabad, India Email: accessibleknowledgehub@gmail.com Prepared by Vishal Jain.</p>
       </div>
       <p><a href="courses.html">Back to all courses</a></p>  </div>
 </main>

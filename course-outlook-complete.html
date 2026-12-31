@@ -11,6 +11,7 @@
 /* Applied before the page paints, so a saved choice never flashes the wrong
    colours first. The controls themselves live in site.js. */
 (function () {
+  document.documentElement.className += ' js-tabs';
   try {
     var t = window.localStorage.getItem('ash-theme');
     var s = window.localStorage.getItem('ash-text');
@@ -231,823 +232,848 @@
         <p class="lead">The whole of Outlook: mail, folders, rules, calendar, meetings, contacts and tasks, run keyboard-first as the communication job an office actually does.</p>
       </div>
       <div class="syllabus">
-        <h2>About this course</h2>
-        <p>This course covers Outlook, for students, job seekers, employees, managers, entrepreneurs, office administrators, remote workers and people with disabilities, at beginner to advanced level. It runs in the eleven parts and thirty-five modules, in this order: Outlook and accounts, email from the first message to professional writing, inbox organisation, rules, signatures and automatic replies, the calendar from appointments to shared and online meetings, contacts and tasks, advanced management and delegation, customisation, Microsoft 365 integration and mobile, then accessibility with JAWS and NVDA, then security and troubleshooting, then the three blocks of ten assignments, the five projects and the final examination. Every module carries a practice line, and the whole course is keyboard-first with a screen reader.</p>
-        <h2>Course at a glance</h2>
+      <div class="course-buy">
+        <p class="course-price"><span class="visually-hidden">Rupees </span><span aria-hidden="true">Rs </span>3,000 <span class="price-mode">live with a group</span></p>
+        <p class="course-price"><span class="visually-hidden">Rupees </span><span aria-hidden="true">Rs </span>2,500 <span class="price-mode">recorded</span></p>
+        <!-- [BUY NOW BUTTON] Stage 3: a link to the enrolment form with this course and mode already filled in, plus "Or enrol by email" beside it. -->
+      </div>
+      <div class="course-tabs" data-course-tabs>
+        <div class="tablist" role="tablist" aria-label="Course sections">
+          <button type="button" role="tab" id="tab-overview" aria-controls="panel-overview" aria-selected="true" tabindex="0">Overview</button>
+          <button type="button" role="tab" id="tab-content" aria-controls="panel-content" aria-selected="false" tabindex="-1">Content</button>
+          <button type="button" role="tab" id="tab-projects" aria-controls="panel-projects" aria-selected="false" tabindex="-1">Projects</button>
+          <button type="button" role="tab" id="tab-assignments" aria-controls="panel-assignments" aria-selected="false" tabindex="-1">Assignments</button>
+        </div>
+        <div class="tabpanel" role="tabpanel" id="panel-overview" aria-labelledby="tab-overview" tabindex="0">
+          <h2>Overview</h2>
+          <h3>About this course</h3>
+          <p>This course covers Outlook, for students, job seekers, employees, managers, entrepreneurs, office administrators, remote workers and people with disabilities, at beginner to advanced level. It runs in the eleven parts and thirty-five modules, in this order: Outlook and accounts, email from the first message to professional writing, inbox organisation, rules, signatures and automatic replies, the calendar from appointments to shared and online meetings, contacts and tasks, advanced management and delegation, customisation, Microsoft 365 integration and mobile, then accessibility with JAWS and NVDA, then security and troubleshooting, then the three blocks of ten assignments, the five projects and the final examination. Every module carries a practice line, and the whole course is keyboard-first with a screen reader.</p>
+          <h3>Course at a glance</h3>
 <ul class="syllabus-list">
-          <li>Course: Outlook Complete</li>
-          <li>Group: Microsoft Office</li>
-          <li>Level: Complete</li>
-          <li>Length: 3 months, 12 weeks</li>
-          <li>Total hours: about 195 hours of student work, of which 60 are live class hours</li>
-          <li>Classes: five one-hour classes a week, Monday to Friday, so 5 live hours a week</li>
-          <li>Weekend: Saturday and Sunday are for the week’s assignment. There are no classes at the weekend.</li>
-          <li>Class length: one hour</li>
-          <li>Modules: 36, three modules a week</li>
-          <li>Format: taught screen-reader first and keyboard only, and taken live, recorded, or one to one</li>
-          <li>Screen readers: NVDA 2024 or later on Windows 11, with the JAWS 2024 route given wherever the keys differ</li>
-          <li>Class size: 12 to 15 students</li>
-          <li>Teacher ratio: one teacher to 12 students, plus a teaching assistant above 12</li>
-          <li>Coursework: one piece of assessed work every week and five projects</li>
-          <li>Fee: Rs 3,000 live</li>
-          <li>Recorded: Rs 2,500</li>
-          <li>Self coaching, one to one: Rs 3,500</li>
-          <li>Status: Coming Soon</li>
-        </ul>
-        <h2>Three ways to take this course</h2>
+            <li>Course: Outlook Complete</li>
+            <li>Group: Microsoft Office</li>
+            <li>Level: Complete</li>
+            <li>Length: 3 months, 12 weeks</li>
+            <li>Total hours: about 195 hours of student work, of which 60 are live class hours</li>
+            <li>Classes: five one-hour classes a week, Monday to Friday, so 5 live hours a week</li>
+            <li>Weekend: Saturday and Sunday are for the week’s assignment. There are no classes at the weekend.</li>
+            <li>Class length: one hour</li>
+            <li>Modules: 36, three modules a week</li>
+            <li>Format: taught screen-reader first and keyboard only, and taken live, recorded, or one to one</li>
+            <li>Screen readers: NVDA 2024 or later on Windows 11, with the JAWS 2024 route given wherever the keys differ</li>
+            <li>Class size: 12 to 15 students</li>
+            <li>Teacher ratio: one teacher to 12 students, plus a teaching assistant above 12</li>
+            <li>Coursework: one piece of assessed work every week and five projects</li>
+            <li>Fee: Rs 3,000 live</li>
+            <li>Recorded: Rs 2,500</li>
+            <li>Self coaching, one to one: Rs 3,500</li>
+            <li>Status: Coming Soon</li>
+          </ul>
+          <h3>Three ways to take this course</h3>
 <ul class="syllabus-list">
-          <li>Recorded. The classes are watched at any time, to suit the student’s own schedule.</li>
-          <li>Live stream with other members. The class runs live with a group, and the timing is decided by what suits the majority of that group.</li>
-          <li>Self coaching, one to one. The student works at a time they choose, to their own schedule, with the teacher to themselves.</li>
-        </ul>
-        <p>The three fees are in Course at a glance.</p>
-        <h2>Course objectives</h2>
+            <li>Recorded. The classes are watched at any time, to suit the student’s own schedule.</li>
+            <li>Live stream with other members. The class runs live with a group, and the timing is decided by what suits the majority of that group.</li>
+            <li>Self coaching, one to one. The student works at a time they choose, to their own schedule, with the teacher to themselves.</li>
+          </ul>
+          <p>The three fees are in Course at a glance.</p>
+          <h3>Course objectives</h3>
 <ul class="syllabus-list">
-          <li>Understand Outlook completely.</li>
-          <li>Create and manage professional emails.</li>
-          <li>Organise inboxes and large mailboxes.</li>
-          <li>Manage contacts and contact groups.</li>
-          <li>Schedule appointments and meetings.</li>
-          <li>Manage calendars and tasks.</li>
-          <li>Use Outlook for business communication.</li>
-          <li>Understand Outlook automation and productivity.</li>
-          <li>Use Outlook with JAWS, NVDA and other accessibility tools.</li>
-        </ul>
-        <h2>How this course is taught</h2>
-        <p>The course is keyboard-first throughout. Every command is taught as keys named aloud in order, demonstrated with the screen reader speaking, and then repeated by the student. Outlook is used with NVDA by default, and the JAWS route is given wherever the keys or the announcements differ. The three accessibility modules carry that work, and every assignment is checked with a screen reader before it is handed in.</p>
-        <h2>The eleven parts</h2>
-        <p>Part 1, introduction to Outlook: modules 1 to 3. Part 2, email fundamentals: modules 4 to 8. Part 3, email organisation: modules 9 to 13. Part 4, the Outlook calendar: modules 14 to 18. Part 5, contacts and task management: modules 19 to 22. Part 6, advanced Outlook: modules 23 to 27. Part 7, accessibility and assistive technology: modules 28 to 30. Part 8, security and troubleshooting: modules 31 and 32. Part 9, the practical assignments in three blocks of ten: modules 33 to 35. Part 10, the five major projects: P1 to P5. Part 11, the final examination: module 36.</p>
-        <h2>The time this course takes</h2>
-        <h2>What you will be able to do</h2>
+            <li>Understand Outlook completely.</li>
+            <li>Create and manage professional emails.</li>
+            <li>Organise inboxes and large mailboxes.</li>
+            <li>Manage contacts and contact groups.</li>
+            <li>Schedule appointments and meetings.</li>
+            <li>Manage calendars and tasks.</li>
+            <li>Use Outlook for business communication.</li>
+            <li>Understand Outlook automation and productivity.</li>
+            <li>Use Outlook with JAWS, NVDA and other accessibility tools.</li>
+          </ul>
+          <h3>How this course is taught</h3>
+          <p>The course is keyboard-first throughout. Every command is taught as keys named aloud in order, demonstrated with the screen reader speaking, and then repeated by the student. Outlook is used with NVDA by default, and the JAWS route is given wherever the keys or the announcements differ. The three accessibility modules carry that work, and every assignment is checked with a screen reader before it is handed in.</p>
+          <h3>The eleven parts</h3>
+          <p>Part 1, introduction to Outlook: modules 1 to 3. Part 2, email fundamentals: modules 4 to 8. Part 3, email organisation: modules 9 to 13. Part 4, the Outlook calendar: modules 14 to 18. Part 5, contacts and task management: modules 19 to 22. Part 6, advanced Outlook: modules 23 to 27. Part 7, accessibility and assistive technology: modules 28 to 30. Part 8, security and troubleshooting: modules 31 and 32. Part 9, the practical assignments in three blocks of ten: modules 33 to 35. Part 10, the five major projects: P1 to P5. Part 11, the final examination: module 36.</p>
+          <h3>The time this course takes</h3>
+          <h3>What you will be able to do</h3>
 <ul class="syllabus-list">
-          <li>Use Outlook independently, for mail, calendar, contacts and tasks.</li>
-          <li>Send and manage professional emails, with attachments and signatures.</li>
-          <li>Organise a large inbox with folders, categories and rules.</li>
-          <li>Create and manage contacts and contact groups.</li>
-          <li>Schedule appointments and meetings, and handle invitations.</li>
-          <li>Share and manage calendars, including shared and online meetings.</li>
-          <li>Organise tasks, reminders and a working day.</li>
-          <li>Use Outlook for workplace and business communication.</li>
-          <li>Integrate Outlook with the other Microsoft 365 applications.</li>
-          <li>Apply email security practices and recognise phishing.</li>
-          <li>Use Outlook with JAWS, NVDA and other assistive technology.</li>
-        </ul>
-        <h2>Prerequisites</h2>
+            <li>Use Outlook independently, for mail, calendar, contacts and tasks.</li>
+            <li>Send and manage professional emails, with attachments and signatures.</li>
+            <li>Organise a large inbox with folders, categories and rules.</li>
+            <li>Create and manage contacts and contact groups.</li>
+            <li>Schedule appointments and meetings, and handle invitations.</li>
+            <li>Share and manage calendars, including shared and online meetings.</li>
+            <li>Organise tasks, reminders and a working day.</li>
+            <li>Use Outlook for workplace and business communication.</li>
+            <li>Integrate Outlook with the other Microsoft 365 applications.</li>
+            <li>Apply email security practices and recognise phishing.</li>
+            <li>Use Outlook with JAWS, NVDA and other assistive technology.</li>
+          </ul>
+          <h3>Prerequisites</h3>
 <ul class="syllabus-list">
-          <li>You can start Windows, sign in and manage files and folders, or you have passed Basic Computer.</li>
-          <li>You can type on a keyboard, or you are willing to practise.</li>
-          <li>You can start NVDA or JAWS and read a window, a dialogue box and a list with it.</li>
-          <li>You have an email account you are allowed to use for practice, and Microsoft 365 or a free Outlook.com account.</li>
-          <li>No previous experience of Outlook is needed.</li>
-        </ul>
-        <h2>How the course is taught</h2>
+            <li>You can start Windows, sign in and manage files and folders, or you have passed Basic Computer.</li>
+            <li>You can type on a keyboard, or you are willing to practise.</li>
+            <li>You can start NVDA or JAWS and read a window, a dialogue box and a list with it.</li>
+            <li>You have an email account you are allowed to use for practice, and Microsoft 365 or a free Outlook.com account.</li>
+            <li>No previous experience of Outlook is needed.</li>
+          </ul>
+          <h3>How the course is taught</h3>
 <ul class="syllabus-list">
-          <li>Every class is demonstrated live with the screen reader speaking, and the student follows along on their own machine.</li>
-          <li>Every task is taught from the keyboard, with the keys named aloud in order. Nothing depends on a mouse, on colour, or on seeing the screen.</li>
-          <li>NVDA is the default screen reader. Where JAWS needs a different key or a different setting, both routes are given.</li>
-          <li>Every module carries a practice task in the tool. The modules in a week give that week’s practice, and the week’s single piece of assessed work is set out separately below them.</li>
-          <li>Every week carries one piece of assessed work. It is marked within three days with spoken feedback that names one thing to keep and one thing to change.</li>
-          <li>A failed project may be resubmitted once, within a week, and the resubmission is marked rather than the first attempt.</li>
-          <li>The student receives every handout as a tagged PDF or a Word file with real headings, so it can be navigated by heading with a screen reader.</li>
-        </ul>
-        <h2>Course outline</h2>
-        <p>The course runs for 12 weeks, three modules a week, and 60 one-hour classes. Classes run Monday to Friday, and Saturday and Sunday are for the week’s assignment. Module 1 is the introduction and starts from zero; the last module is integration, where no new technique is taught and the hardest task is done end to end.</p>
-        <h3>Week 1</h3>
-        <h4>Module 1: Introduction to Microsoft Outlook</h4>
+            <li>Every class is demonstrated live with the screen reader speaking, and the student follows along on their own machine.</li>
+            <li>Every task is taught from the keyboard, with the keys named aloud in order. Nothing depends on a mouse, on colour, or on seeing the screen.</li>
+            <li>NVDA is the default screen reader. Where JAWS needs a different key or a different setting, both routes are given.</li>
+            <li>Every module carries a practice task in the tool. The modules in a week give that week’s practice, and the week’s single piece of assessed work is set out separately below them.</li>
+            <li>Every week carries one piece of assessed work. It is marked within three days with spoken feedback that names one thing to keep and one thing to change.</li>
+            <li>A failed project may be resubmitted once, within a week, and the resubmission is marked rather than the first attempt.</li>
+            <li>The student receives every handout as a tagged PDF or a Word file with real headings, so it can be navigated by heading with a screen reader.</li>
+          </ul>
+          <h3>Accessibility</h3>
 <ul class="syllabus-list">
-          <li>what Outlook is</li>
-          <li>email clients</li>
-          <li>the uses of Outlook in business</li>
-          <li>personal communication</li>
-          <li>professional communication</li>
-          <li>the desktop application</li>
-          <li>new Outlook for Windows</li>
-          <li>Outlook on the web</li>
-          <li>the mobile application</li>
-          <li>Microsoft 365</li>
-          <li>the differences between versions</li>
-          <li>accounts and services</li>
-        </ul>
-        <h4>Practice in the tool:</h4>
-        <p>open Outlook on the desktop and on the web, find the same mailbox in</p>
-        <p>both, and write down where the two differ</p>
-        <h4>Module 2: Installing and setting up Outlook</h4>
+            <li>The screen reader is on from the first minute of the first class. No lesson begins with “look at the screen”.</li>
+            <li>NVDA is the default; the JAWS route is given wherever the keys or the announcements differ.</li>
+            <li>Every task is keyboard only, taught as keys named aloud in order.</li>
+            <li>The student is taught to hear the context: the folder you are in, the sender and subject of the selected message, the message count, the view you are in, and the control that has focus</li>
+            <li>Every handout is a tagged PDF or a Word file with real headings. Every chart, image or diagram that carries meaning has alt text, and the course teaches the student to write it.</li>
+            <li>Versions are pinned: Windows 11, Microsoft 365 with Outlook (desktop, new Outlook for Windows and Outlook on the web), Microsoft Teams, To Do, Word, Excel, PowerPoint, OneDrive and SharePoint, NVDA 2024 or later, and JAWS 2024 or later.</li>
+            <li>Extra time of 25 percent is given in every assessment by default, and more on request.</li>
+            <li>The final practical is done in the tool itself, with the examiner hearing the screen reader output. No task needs a mouse, colour, drag and drop, or an image-only question.</li>
+            <li>Class recordings and a written summary of each class are provided.</li>
+          </ul>
+          <p>Accessible Study Hub exists to teach this subject to visually impaired people, low vision people and people with disabilities. Every class in this course is built so that a visually impaired or low vision student can follow it from the first minute without asking for an exception: the screen reader is on, the keyboard does the work, and the material is written to be heard.</p>
+          <h3>What comes next</h3>
+          <p>This is the whole of Outlook. A student who wants the rest of the office suite should take MS Office Complete, which adds Word, Excel and PowerPoint, or Microsoft Word Mastery or Microsoft Excel Advanced for depth in those applications. None of them repeats this content.</p>
+        </div>
+        <div class="tabpanel" role="tabpanel" id="panel-content" aria-labelledby="tab-content" tabindex="0">
+          <h2>Content</h2>
+          <h3>Course outline</h3>
+          <p>The course runs for 12 weeks, three modules a week, and 60 one-hour classes. Classes run Monday to Friday, and Saturday and Sunday are for the week’s assignment. Module 1 is the introduction and starts from zero; the last module is integration, where no new technique is taught and the hardest task is done end to end.</p>
+            <h4>Week 1</h4>
+            <h5>Module 1: Introduction to Microsoft Outlook</h5>
 <ul class="syllabus-list">
-          <li>installation</li>
-          <li>opening Outlook</li>
-          <li>signing in with a Microsoft account</li>
-          <li>adding an email account</li>
-          <li>Microsoft 365 accounts</li>
-          <li>setting up supported email accounts</li>
-          <li>IMAP and POP</li>
-          <li>Exchange accounts</li>
-          <li>account settings</li>
-          <li>multiple email accounts</li>
-          <li>removing an account</li>
-          <li>updating Outlook</li>
-        </ul>
-        <h4>Practice in the tool:</h4>
-        <p>add one account, check its settings, then add a second account and</p>
-        <p>switch between them by keyboard</p>
-        <h4>Module 3: Understanding the Outlook interface</h4>
+            <li>what Outlook is</li>
+            <li>email clients</li>
+            <li>the uses of Outlook in business</li>
+            <li>personal communication</li>
+            <li>professional communication</li>
+            <li>the desktop application</li>
+            <li>new Outlook for Windows</li>
+            <li>Outlook on the web</li>
+            <li>the mobile application</li>
+            <li>Microsoft 365</li>
+            <li>the differences between versions</li>
+            <li>accounts and services</li>
+          </ul>
+            <h5>Practice in the tool:</h5>
+          <p>open Outlook on the desktop and on the web, find the same mailbox in</p>
+          <p>both, and write down where the two differ</p>
+            <h5>Module 2: Installing and setting up Outlook</h5>
 <ul class="syllabus-list">
-          <li>the navigation pane</li>
-          <li>Mail</li>
-          <li>Calendar</li>
-          <li>People and Contacts</li>
-          <li>Tasks and To Do integration</li>
-          <li>Inbox</li>
-          <li>Sent Items</li>
-          <li>Drafts</li>
-          <li>Deleted Items</li>
-          <li>Junk Email</li>
-          <li>folders</li>
-          <li>the message list</li>
-          <li>the reading pane</li>
-          <li>the search box</li>
-          <li>the ribbon and toolbar</li>
-          <li>settings and preferences</li>
-        </ul>
-        <h4>Practice in the tool:</h4>
-        <p>walk every region of the window with the screen reader, then move</p>
-        <p>between Mail, Calendar, People and Tasks with the keyboard alone</p>
-        <h4>This week’s assessed work: P1, The professional email management system.</h4>
-        <p>The brief,</p>
-        <p>the deliverable and the marking criteria are set out in full under The five projects.</p>
-        <h3>Week 2</h3>
-        <h4>Module 4: Understanding email communication</h4>
+            <li>installation</li>
+            <li>opening Outlook</li>
+            <li>signing in with a Microsoft account</li>
+            <li>adding an email account</li>
+            <li>Microsoft 365 accounts</li>
+            <li>setting up supported email accounts</li>
+            <li>IMAP and POP</li>
+            <li>Exchange accounts</li>
+            <li>account settings</li>
+            <li>multiple email accounts</li>
+            <li>removing an account</li>
+            <li>updating Outlook</li>
+          </ul>
+            <h5>Practice in the tool:</h5>
+          <p>add one account, check its settings, then add a second account and</p>
+          <p>switch between them by keyboard</p>
+            <h5>Module 3: Understanding the Outlook interface</h5>
 <ul class="syllabus-list">
-          <li>what an email is</li>
-          <li>email addresses</li>
-          <li>address structure</li>
-          <li>To</li>
-          <li>CC</li>
-          <li>BCC</li>
-          <li>the subject line</li>
-          <li>the email body</li>
-          <li>attachments</li>
-          <li>signatures</li>
-          <li>professional email etiquette</li>
-          <li>formal and informal emails</li>
-        </ul>
-        <h4>Practice in the tool:</h4>
-        <p>write three short messages, one formal, one informal and one to a group</p>
-        <p>in BCC, and say which line each one puts people in</p>
-        <h4>Module 5: Composing and sending emails</h4>
+            <li>the navigation pane</li>
+            <li>Mail</li>
+            <li>Calendar</li>
+            <li>People and Contacts</li>
+            <li>Tasks and To Do integration</li>
+            <li>Inbox</li>
+            <li>Sent Items</li>
+            <li>Drafts</li>
+            <li>Deleted Items</li>
+            <li>Junk Email</li>
+            <li>folders</li>
+            <li>the message list</li>
+            <li>the reading pane</li>
+            <li>the search box</li>
+            <li>the ribbon and toolbar</li>
+            <li>settings and preferences</li>
+          </ul>
+            <h5>Practice in the tool:</h5>
+          <p>walk every region of the window with the screen reader, then move</p>
+          <p>between Mail, Calendar, People and Tasks with the keyboard alone</p>
+            <h5>This week’s assessed work: P1, The professional email management system.</h5>
+          <p>The brief,</p>
+          <p>the deliverable and the marking criteria are set out in full under The five projects.</p>
+            <h4>Week 2</h4>
+            <h5>Module 4: Understanding email communication</h5>
 <ul class="syllabus-list">
-          <li>creating a new email</li>
-          <li>adding recipients</li>
-          <li>subject lines</li>
-          <li>writing messages</li>
-          <li>formatting content</li>
-          <li>attachments</li>
-          <li>hyperlinks</li>
-          <li>sending</li>
-          <li>saving drafts</li>
-          <li>editing drafts</li>
-          <li>discarding drafts</li>
-          <li>delivery and sending errors</li>
-        </ul>
-        <h4>Practice in the tool:</h4>
-        <p>send one message with an attachment and a link, save one as a draft, edit</p>
-        <p>it, send it, and read what a failed delivery tells you</p>
-        <h4>Module 6: Reading and responding to emails</h4>
+            <li>what an email is</li>
+            <li>email addresses</li>
+            <li>address structure</li>
+            <li>To</li>
+            <li>CC</li>
+            <li>BCC</li>
+            <li>the subject line</li>
+            <li>the email body</li>
+            <li>attachments</li>
+            <li>signatures</li>
+            <li>professional email etiquette</li>
+            <li>formal and informal emails</li>
+          </ul>
+            <h5>Practice in the tool:</h5>
+          <p>write three short messages, one formal, one informal and one to a group</p>
+          <p>in BCC, and say which line each one puts people in</p>
+            <h5>Module 5: Composing and sending emails</h5>
 <ul class="syllabus-list">
-          <li>opening received emails</li>
-          <li>reading messages</li>
-          <li>replying</li>
-          <li>Reply All</li>
-          <li>forwarding</li>
-          <li>conversation threads</li>
-          <li>marking as read</li>
-          <li>marking as unread</li>
-          <li>flagging</li>
-          <li>printing</li>
-          <li>saving attachments</li>
-          <li>downloading attachments</li>
-        </ul>
-        <h4>Practice in the tool:</h4>
-        <p>work through a supplied thread: reply, reply to all, forward with a</p>
-        <p>comment, flag one, and save one attachment to a folder</p>
-        <h4>This week’s assessed work: Exercise, the ten beginner assignments.</h4>
-        <p>Complete the ten</p>
-        <p>beginner assignments from the module: configure the account, send a professional email, reply, forward, attach a Word document, create a signature, create folders, search for an old email, create a contact, and create a calendar appointment. Deliverable: The completed work and the note. Marked on: It is complete; it works with a screen reader; the note is honest.</p>
-        <h3>Week 3</h3>
-        <h4>Module 7: Professional email writing</h4>
+            <li>creating a new email</li>
+            <li>adding recipients</li>
+            <li>subject lines</li>
+            <li>writing messages</li>
+            <li>formatting content</li>
+            <li>attachments</li>
+            <li>hyperlinks</li>
+            <li>sending</li>
+            <li>saving drafts</li>
+            <li>editing drafts</li>
+            <li>discarding drafts</li>
+            <li>delivery and sending errors</li>
+          </ul>
+            <h5>Practice in the tool:</h5>
+          <p>send one message with an attachment and a link, save one as a draft, edit</p>
+          <p>it, send it, and read what a failed delivery tells you</p>
+            <h5>Module 6: Reading and responding to emails</h5>
 <ul class="syllabus-list">
-          <li>formal emails</li>
-          <li>informal emails</li>
-          <li>job application emails</li>
-          <li>follow-up emails</li>
-          <li>meeting requests</li>
-          <li>leave requests</li>
-          <li>business enquiries</li>
-          <li>customer support emails</li>
-          <li>complaint emails</li>
-          <li>thank-you emails</li>
-          <li>professional reminders</li>
-          <li>tone and etiquette</li>
-        </ul>
-        <h4>Practice in the tool:</h4>
-        <p>write six of the twelve kinds of email, each under a hundred words, and</p>
-        <p>cut every sentence that does not carry information</p>
-        <h4>Module 8: Email attachments and file management</h4>
+            <li>opening received emails</li>
+            <li>reading messages</li>
+            <li>replying</li>
+            <li>Reply All</li>
+            <li>forwarding</li>
+            <li>conversation threads</li>
+            <li>marking as read</li>
+            <li>marking as unread</li>
+            <li>flagging</li>
+            <li>printing</li>
+            <li>saving attachments</li>
+            <li>downloading attachments</li>
+          </ul>
+            <h5>Practice in the tool:</h5>
+          <p>work through a supplied thread: reply, reply to all, forward with a</p>
+          <p>comment, flag one, and save one attachment to a folder</p>
+            <h5>This week’s assessed work: Exercise, the ten beginner assignments.</h5>
+          <p>Complete the ten</p>
+          <p>beginner assignments from the module: configure the account, send a professional email, reply, forward, attach a Word document, create a signature, create folders, search for an old email, create a contact, and create a calendar appointment. Deliverable: The completed work and the note. Marked on: It is complete; it works with a screen reader; the note is honest.</p>
+            <h4>Week 3</h4>
+            <h5>Module 7: Professional email writing</h5>
 <ul class="syllabus-list">
-          <li>attaching documents</li>
-          <li>images</li>
-          <li>spreadsheets</li>
-          <li>presentations</li>
-          <li>downloading attachments</li>
-          <li>previewing attachments</li>
-          <li>saving to OneDrive</li>
-          <li>sharing cloud links</li>
-          <li>file size limits</li>
-          <li>safe attachments</li>
-          <li>identifying suspicious files</li>
-          <li>managing attachments</li>
-        </ul>
-        <h4>Practice in the tool:</h4>
-        <p>attach four file types, share one as a OneDrive link instead of an</p>
-        <p>attachment, and list the three things that make an attachment unsafe</p>
-        <h4>Module 9: Inbox management</h4>
+            <li>formal emails</li>
+            <li>informal emails</li>
+            <li>job application emails</li>
+            <li>follow-up emails</li>
+            <li>meeting requests</li>
+            <li>leave requests</li>
+            <li>business enquiries</li>
+            <li>customer support emails</li>
+            <li>complaint emails</li>
+            <li>thank-you emails</li>
+            <li>professional reminders</li>
+            <li>tone and etiquette</li>
+          </ul>
+            <h5>Practice in the tool:</h5>
+          <p>write six of the twelve kinds of email, each under a hundred words, and</p>
+          <p>cut every sentence that does not carry information</p>
+            <h5>Module 8: Email attachments and file management</h5>
 <ul class="syllabus-list">
-          <li>inbox organisation</li>
-          <li>managing incoming messages</li>
-          <li>moving messages</li>
-          <li>creating folders</li>
-          <li>renaming folders</li>
-          <li>deleting folders</li>
-          <li>subfolders</li>
-          <li>organising by subject</li>
-          <li>organising by sender</li>
-          <li>important emails</li>
-          <li>archiving</li>
-          <li>deleting unnecessary emails</li>
-          <li>mailbox storage</li>
-        </ul>
-        <h4>Practice in the tool:</h4>
-        <p>build a folder tree for a real mailbox, file forty messages into it, and leave</p>
-        <p>the inbox at zero</p>
-        <h4>This week’s assessed work: P2, The professional calendar management.</h4>
-        <p>The brief, the</p>
-        <p>deliverable and the marking criteria are set out in full under The five projects.</p>
-        <h3>Week 4</h3>
-        <h4>Module 10: Email categories and flags</h4>
+            <li>attaching documents</li>
+            <li>images</li>
+            <li>spreadsheets</li>
+            <li>presentations</li>
+            <li>downloading attachments</li>
+            <li>previewing attachments</li>
+            <li>saving to OneDrive</li>
+            <li>sharing cloud links</li>
+            <li>file size limits</li>
+            <li>safe attachments</li>
+            <li>identifying suspicious files</li>
+            <li>managing attachments</li>
+          </ul>
+            <h5>Practice in the tool:</h5>
+          <p>attach four file types, share one as a OneDrive link instead of an</p>
+          <p>attachment, and list the three things that make an attachment unsafe</p>
+            <h5>Module 9: Inbox management</h5>
 <ul class="syllabus-list">
-          <li>categories</li>
-          <li>creating categories</li>
-          <li>category colours</li>
-          <li>applying categories</li>
-          <li>flagged emails</li>
-          <li>follow-up reminders</li>
-          <li>marking important emails</li>
-          <li>personal organisation systems</li>
-          <li>categories for work management</li>
-        </ul>
-        <h4>Practice in the tool:</h4>
-        <p>set up five categories with a meaning for each, apply them across a week</p>
-        <p>of mail, and run the week from the flagged view</p>
-        <h4>Module 11: Searching and filtering emails</h4>
+            <li>inbox organisation</li>
+            <li>managing incoming messages</li>
+            <li>moving messages</li>
+            <li>creating folders</li>
+            <li>renaming folders</li>
+            <li>deleting folders</li>
+            <li>subfolders</li>
+            <li>organising by subject</li>
+            <li>organising by sender</li>
+            <li>important emails</li>
+            <li>archiving</li>
+            <li>deleting unnecessary emails</li>
+            <li>mailbox storage</li>
+          </ul>
+            <h5>Practice in the tool:</h5>
+          <p>build a folder tree for a real mailbox, file forty messages into it, and leave</p>
+          <p>the inbox at zero</p>
+            <h5>This week’s assessed work: P2, The professional calendar management.</h5>
+          <p>The brief, the</p>
+          <p>deliverable and the marking criteria are set out in full under The five projects.</p>
+            <h4>Week 4</h4>
+            <h5>Module 10: Email categories and flags</h5>
 <ul class="syllabus-list">
-          <li>searching</li>
-          <li>by sender</li>
-          <li>by subject</li>
-          <li>by date</li>
-          <li>for attachments</li>
-          <li>within message content</li>
-          <li>advanced search</li>
-          <li>filtering</li>
-          <li>sorting</li>
-          <li>search folders where supported</li>
-          <li>finding old emails</li>
-          <li>finding important messages quickly</li>
-        </ul>
-        <h4>Practice in the tool:</h4>
-        <p>find five specific messages by five different searches, including one</p>
-        <p>attachment and one by date, and write the search you would keep</p>
-        <h4>Module 12: Email rules and automation</h4>
+            <li>categories</li>
+            <li>creating categories</li>
+            <li>category colours</li>
+            <li>applying categories</li>
+            <li>flagged emails</li>
+            <li>follow-up reminders</li>
+            <li>marking important emails</li>
+            <li>personal organisation systems</li>
+            <li>categories for work management</li>
+          </ul>
+            <h5>Practice in the tool:</h5>
+          <p>set up five categories with a meaning for each, apply them across a week</p>
+          <p>of mail, and run the week from the flagged view</p>
+            <h5>Module 11: Searching and filtering emails</h5>
 <ul class="syllabus-list">
-          <li>understanding rules</li>
-          <li>creating inbox rules</li>
-          <li>automatically moving emails</li>
-          <li>organising by sender</li>
-          <li>organising by subject</li>
-          <li>flagging incoming messages</li>
-          <li>categorising automatically</li>
-          <li>forwarding using rules</li>
-          <li>managing existing rules</li>
-          <li>editing and deleting rules</li>
-          <li>automatic processing limitations</li>
-        </ul>
-        <h4>Practice in the tool:</h4>
-        <p>build three rules that file, flag and categorise automatically, then break one</p>
-        <p>on purpose and read the error</p>
-        <h4>This week’s assessed work: Exercise, the ten intermediate assignments.</h4>
-        <p>Complete the ten</p>
-        <p>intermediate assignments: a contact group, categories, automatic rules, automatic replies, scheduling a meeting, sharing a calendar, recurring appointments, tasks, managing invitations, and organising a professional inbox. Deliverable: The completed work and the note. Marked on: It is complete; it works with a screen reader; the note is honest.</p>
-        <h3>Week 5</h3>
-        <h4>Module 13: Signatures and automatic replies</h4>
+            <li>searching</li>
+            <li>by sender</li>
+            <li>by subject</li>
+            <li>by date</li>
+            <li>for attachments</li>
+            <li>within message content</li>
+            <li>advanced search</li>
+            <li>filtering</li>
+            <li>sorting</li>
+            <li>search folders where supported</li>
+            <li>finding old emails</li>
+            <li>finding important messages quickly</li>
+          </ul>
+            <h5>Practice in the tool:</h5>
+          <p>find five specific messages by five different searches, including one</p>
+          <p>attachment and one by date, and write the search you would keep</p>
+            <h5>Module 12: Email rules and automation</h5>
 <ul class="syllabus-list">
-          <li>creating signatures</li>
-          <li>editing</li>
-          <li>contact details</li>
-          <li>professional signatures</li>
-          <li>using different signatures</li>
-          <li>adding to new emails</li>
-          <li>adding to replies</li>
-          <li>automatic replies</li>
-          <li>out-of-office messages</li>
-          <li>scheduling automatic replies where supported</li>
-        </ul>
-        <h4>Practice in the tool:</h4>
-        <p>build two signatures, one for new mail and one for replies, and set an</p>
-        <p>automatic reply with a start and end</p>
-        <h4>Module 14: Introduction to calendar</h4>
+            <li>understanding rules</li>
+            <li>creating inbox rules</li>
+            <li>automatically moving emails</li>
+            <li>organising by sender</li>
+            <li>organising by subject</li>
+            <li>flagging incoming messages</li>
+            <li>categorising automatically</li>
+            <li>forwarding using rules</li>
+            <li>managing existing rules</li>
+            <li>editing and deleting rules</li>
+            <li>automatic processing limitations</li>
+          </ul>
+            <h5>Practice in the tool:</h5>
+          <p>build three rules that file, flag and categorise automatically, then break one</p>
+          <p>on purpose and read the error</p>
+            <h5>This week’s assessed work: Exercise, the ten intermediate assignments.</h5>
+          <p>Complete the ten</p>
+          <p>intermediate assignments: a contact group, categories, automatic rules, automatic replies, scheduling a meeting, sharing a calendar, recurring appointments, tasks, managing invitations, and organising a professional inbox. Deliverable: The completed work and the note. Marked on: It is complete; it works with a screen reader; the note is honest.</p>
+            <h4>Week 5</h4>
+            <h5>Module 13: Signatures and automatic replies</h5>
 <ul class="syllabus-list">
-          <li>Outlook Calendar</li>
-          <li>opening the calendar</li>
-          <li>calendar views</li>
-          <li>day</li>
-          <li>work week</li>
-          <li>week</li>
-          <li>month</li>
-          <li>navigating dates</li>
-          <li>time slots</li>
-          <li>calendar settings</li>
-          <li>multiple calendars</li>
-        </ul>
-        <h4>Practice in the tool:</h4>
-        <p>move through a month by keyboard alone in all four views and say what</p>
-        <p>each view is for</p>
-        <h4>Module 15: Appointments and events</h4>
+            <li>creating signatures</li>
+            <li>editing</li>
+            <li>contact details</li>
+            <li>professional signatures</li>
+            <li>using different signatures</li>
+            <li>adding to new emails</li>
+            <li>adding to replies</li>
+            <li>automatic replies</li>
+            <li>out-of-office messages</li>
+            <li>scheduling automatic replies where supported</li>
+          </ul>
+            <h5>Practice in the tool:</h5>
+          <p>build two signatures, one for new mail and one for replies, and set an</p>
+          <p>automatic reply with a start and end</p>
+            <h5>Module 14: Introduction to calendar</h5>
 <ul class="syllabus-list">
-          <li>creating appointments</li>
-          <li>titles</li>
-          <li>dates and times</li>
-          <li>locations</li>
-          <li>descriptions</li>
-          <li>reminders</li>
-          <li>recurring appointments</li>
-          <li>editing</li>
-          <li>cancelling</li>
-          <li>deleting</li>
-          <li>all-day events</li>
-        </ul>
-        <h4>Practice in the tool:</h4>
-        <p>create a recurring appointment with a reminder, change one occurrence</p>
-        <p>only, and cancel another</p>
-        <h4>This week’s assessed work: Exercise, the ten advanced assignments.</h4>
-        <p>Complete the ten</p>
-        <p>advanced assignments: multiple accounts, an advanced organisation system, automated rules, a shared calendar, a weekly work schedule, a shared mailbox where available, a meeting workflow, Teams integration, a large contact list, and one accessibility task in JAWS or NVDA. Deliverable: The completed work and the note. Marked on: It is complete; it works with a screen reader; the note is honest.</p>
-        <h3>Week 6</h3>
-        <h4>Module 16: Meetings and invitations</h4>
+            <li>Outlook Calendar</li>
+            <li>opening the calendar</li>
+            <li>calendar views</li>
+            <li>day</li>
+            <li>work week</li>
+            <li>week</li>
+            <li>month</li>
+            <li>navigating dates</li>
+            <li>time slots</li>
+            <li>calendar settings</li>
+            <li>multiple calendars</li>
+          </ul>
+            <h5>Practice in the tool:</h5>
+          <p>move through a month by keyboard alone in all four views and say what</p>
+          <p>each view is for</p>
+            <h5>Module 15: Appointments and events</h5>
 <ul class="syllabus-list">
-          <li>creating meetings</li>
-          <li>adding participants</li>
-          <li>sending invitations</li>
-          <li>checking availability</li>
-          <li>Scheduling Assistant where available</li>
-          <li>responding to invitations</li>
-          <li>accepting</li>
-          <li>tentative</li>
-          <li>declining</li>
-          <li>proposing a new time where supported</li>
-          <li>updating meetings</li>
-          <li>cancelling meetings</li>
-          <li>recurring meetings</li>
-        </ul>
-        <h4>Practice in the tool:</h4>
-        <p>book a meeting with two attendees using the Scheduling Assistant, accept</p>
-        <p>one invitation as tentative, and update a meeting you organised</p>
-        <h4>Module 17: Calendar sharing and management</h4>
+            <li>creating appointments</li>
+            <li>titles</li>
+            <li>dates and times</li>
+            <li>locations</li>
+            <li>descriptions</li>
+            <li>reminders</li>
+            <li>recurring appointments</li>
+            <li>editing</li>
+            <li>cancelling</li>
+            <li>deleting</li>
+            <li>all-day events</li>
+          </ul>
+            <h5>Practice in the tool:</h5>
+          <p>create a recurring appointment with a reminder, change one occurrence</p>
+          <p>only, and cancel another</p>
+            <h5>This week’s assessed work: Exercise, the ten advanced assignments.</h5>
+          <p>Complete the ten</p>
+          <p>advanced assignments: multiple accounts, an advanced organisation system, automated rules, a shared calendar, a weekly work schedule, a shared mailbox where available, a meeting workflow, Teams integration, a large contact list, and one accessibility task in JAWS or NVDA. Deliverable: The completed work and the note. Marked on: It is complete; it works with a screen reader; the note is honest.</p>
+            <h4>Week 6</h4>
+            <h5>Module 16: Meetings and invitations</h5>
 <ul class="syllabus-list">
-          <li>sharing calendars</li>
-          <li>permissions</li>
-          <li>viewing shared calendars</li>
-          <li>additional calendars</li>
-          <li>adding calendars from other sources</li>
-          <li>calendar groups</li>
-          <li>delegation</li>
-          <li>free and busy status</li>
-          <li>calendar access in teams</li>
-          <li>multiple schedules</li>
-        </ul>
-        <h4>Practice in the tool:</h4>
-        <p>share your calendar at two permission levels, open a colleague calendar</p>
-        <p>beside yours, and explain what each level lets them see</p>
-        <h4>Module 18: Outlook and Microsoft Teams meetings</h4>
+            <li>creating meetings</li>
+            <li>adding participants</li>
+            <li>sending invitations</li>
+            <li>checking availability</li>
+            <li>Scheduling Assistant where available</li>
+            <li>responding to invitations</li>
+            <li>accepting</li>
+            <li>tentative</li>
+            <li>declining</li>
+            <li>proposing a new time where supported</li>
+            <li>updating meetings</li>
+            <li>cancelling meetings</li>
+            <li>recurring meetings</li>
+          </ul>
+            <h5>Practice in the tool:</h5>
+          <p>book a meeting with two attendees using the Scheduling Assistant, accept</p>
+          <p>one invitation as tentative, and update a meeting you organised</p>
+            <h5>Module 17: Calendar sharing and management</h5>
 <ul class="syllabus-list">
-          <li>scheduling Teams meetings from Outlook</li>
-          <li>online meeting links</li>
-          <li>inviting participants</li>
-          <li>joining meetings</li>
-          <li>managing invitations</li>
-          <li>meeting reminders</li>
-          <li>updating meeting details</li>
-          <li>cancelling online meetings</li>
-          <li>Teams and Outlook integration</li>
-        </ul>
-        <h4>Practice in the tool:</h4>
-        <p>schedule an online meeting from Outlook, join it from the invitation, and</p>
-        <p>update its details after the first attempt</p>
-        <h4>This week’s assessed work: P3, The business communication system.</h4>
-        <p>The brief, the</p>
-        <p>deliverable and the marking criteria are set out in full under The five projects.</p>
-        <h3>Week 7</h3>
-        <h4>Module 19: Microsoft Outlook contacts</h4>
+            <li>sharing calendars</li>
+            <li>permissions</li>
+            <li>viewing shared calendars</li>
+            <li>additional calendars</li>
+            <li>adding calendars from other sources</li>
+            <li>calendar groups</li>
+            <li>delegation</li>
+            <li>free and busy status</li>
+            <li>calendar access in teams</li>
+            <li>multiple schedules</li>
+          </ul>
+            <h5>Practice in the tool:</h5>
+          <p>share your calendar at two permission levels, open a colleague calendar</p>
+          <p>beside yours, and explain what each level lets them see</p>
+            <h5>Module 18: Outlook and Microsoft Teams meetings</h5>
 <ul class="syllabus-list">
-          <li>Contacts</li>
-          <li>creating new contacts</li>
-          <li>editing details</li>
-          <li>phone numbers</li>
-          <li>email addresses</li>
-          <li>company information</li>
-          <li>contact notes</li>
-          <li>searching</li>
-          <li>deleting</li>
-          <li>importing</li>
-          <li>exporting</li>
-          <li>managing contact information</li>
-        </ul>
-        <h4>Practice in the tool:</h4>
-        <p>create ten contacts, import five more from a file, export the list, and find</p>
-        <p>one by search</p>
-        <h4>Module 20: Contact groups and address books</h4>
+            <li>scheduling Teams meetings from Outlook</li>
+            <li>online meeting links</li>
+            <li>inviting participants</li>
+            <li>joining meetings</li>
+            <li>managing invitations</li>
+            <li>meeting reminders</li>
+            <li>updating meeting details</li>
+            <li>cancelling online meetings</li>
+            <li>Teams and Outlook integration</li>
+          </ul>
+            <h5>Practice in the tool:</h5>
+          <p>schedule an online meeting from Outlook, join it from the invitation, and</p>
+          <p>update its details after the first attempt</p>
+            <h5>This week’s assessed work: P3, The business communication system.</h5>
+          <p>The brief, the</p>
+          <p>deliverable and the marking criteria are set out in full under The five projects.</p>
+            <h4>Week 7</h4>
+            <h5>Module 19: Microsoft Outlook contacts</h5>
 <ul class="syllabus-list">
-          <li>contact groups</li>
-          <li>creating groups</li>
-          <li>adding members</li>
-          <li>removing members</li>
-          <li>group emails</li>
-          <li>address books</li>
-          <li>global address lists in supported work accounts</li>
-          <li>organising professional contacts</li>
-          <li>maintaining contact databases</li>
-        </ul>
-        <h4>Practice in the tool:</h4>
-        <p>build three contact groups, mail one of them, and keep a contact list you</p>
-        <p>could hand to a colleague</p>
-        <h4>Module 21: Outlook tasks and Microsoft To Do</h4>
+            <li>Contacts</li>
+            <li>creating new contacts</li>
+            <li>editing details</li>
+            <li>phone numbers</li>
+            <li>email addresses</li>
+            <li>company information</li>
+            <li>contact notes</li>
+            <li>searching</li>
+            <li>deleting</li>
+            <li>importing</li>
+            <li>exporting</li>
+            <li>managing contact information</li>
+          </ul>
+            <h5>Practice in the tool:</h5>
+          <p>create ten contacts, import five more from a file, export the list, and find</p>
+          <p>one by search</p>
+            <h5>Module 20: Contact groups and address books</h5>
 <ul class="syllabus-list">
-          <li>Outlook tasks</li>
-          <li>creating tasks</li>
-          <li>descriptions</li>
-          <li>due dates</li>
-          <li>reminders</li>
-          <li>marking complete</li>
-          <li>updating status</li>
-          <li>task lists</li>
-          <li>recurring tasks</li>
-          <li>Microsoft To Do</li>
-          <li>flagged email integration</li>
-          <li>managing daily activities</li>
-        </ul>
-        <h4>Practice in the tool:</h4>
-        <p>run one week from tasks and To Do: create, date, complete and carry</p>
-        <p>over, and turn a flagged email into a task</p>
-        <h4>This week’s assessed work: Exercise, the keyboard-only week.</h4>
-        <p>Run one complete working</p>
-        <p>week in Outlook with no mouse: mail, calendar, contacts and tasks. Time yourself and write down every place you reached for the mouse and stopped yourself. Deliverable: The completed work and the note. Marked on: It is complete; it works with a screen reader; the note is honest.</p>
-        <h3>Week 8</h3>
-        <h4>Module 22: Notes and productivity tools</h4>
+            <li>contact groups</li>
+            <li>creating groups</li>
+            <li>adding members</li>
+            <li>removing members</li>
+            <li>group emails</li>
+            <li>address books</li>
+            <li>global address lists in supported work accounts</li>
+            <li>organising professional contacts</li>
+            <li>maintaining contact databases</li>
+          </ul>
+            <h5>Practice in the tool:</h5>
+          <p>build three contact groups, mail one of them, and keep a contact list you</p>
+          <p>could hand to a colleague</p>
+            <h5>Module 21: Outlook tasks and Microsoft To Do</h5>
 <ul class="syllabus-list">
-          <li>Outlook notes where available</li>
-          <li>creating notes</li>
-          <li>editing notes</li>
-          <li>reminders</li>
-          <li>categories</li>
-          <li>follow-up systems</li>
-          <li>personal tasks</li>
-          <li>planning daily activities</li>
-          <li>improving productivity</li>
-        </ul>
-        <h4>Practice in the tool:</h4>
-        <p>build a follow-up system that survives a week, and write the two rules it</p>
-        <p>runs on</p>
-        <h4>Module 23: Advanced email management</h4>
+            <li>Outlook tasks</li>
+            <li>creating tasks</li>
+            <li>descriptions</li>
+            <li>due dates</li>
+            <li>reminders</li>
+            <li>marking complete</li>
+            <li>updating status</li>
+            <li>task lists</li>
+            <li>recurring tasks</li>
+            <li>Microsoft To Do</li>
+            <li>flagged email integration</li>
+            <li>managing daily activities</li>
+          </ul>
+            <h5>Practice in the tool:</h5>
+          <p>run one week from tasks and To Do: create, date, complete and carry</p>
+          <p>over, and turn a flagged email into a task</p>
+            <h5>This week’s assessed work: Exercise, the keyboard-only week.</h5>
+          <p>Run one complete working</p>
+          <p>week in Outlook with no mouse: mail, calendar, contacts and tasks. Time yourself and write down every place you reached for the mouse and stopped yourself. Deliverable: The completed work and the note. Marked on: It is complete; it works with a screen reader; the note is honest.</p>
+            <h4>Week 8</h4>
+            <h5>Module 22: Notes and productivity tools</h5>
 <ul class="syllabus-list">
-          <li>large inboxes</li>
-          <li>advanced search</li>
-          <li>mailbox clean-up</li>
-          <li>archiving and retention concepts</li>
-          <li>conversation settings</li>
-          <li>message importance</li>
-          <li>sensitivity labels where available</li>
-          <li>shared mailboxes</li>
-          <li>mailbox permissions</li>
-          <li>delegating mailbox access</li>
-          <li>multiple accounts</li>
-          <li>email storage</li>
-        </ul>
-        <h4>Practice in the tool:</h4>
-        <p>clean a large mailbox to a written plan, set conversation view on and off,</p>
-        <p>and open a shared mailbox you have access to</p>
-        <h4>Module 24: Outlook collaboration and delegation</h4>
+            <li>Outlook notes where available</li>
+            <li>creating notes</li>
+            <li>editing notes</li>
+            <li>reminders</li>
+            <li>categories</li>
+            <li>follow-up systems</li>
+            <li>personal tasks</li>
+            <li>planning daily activities</li>
+            <li>improving productivity</li>
+          </ul>
+            <h5>Practice in the tool:</h5>
+          <p>build a follow-up system that survives a week, and write the two rules it</p>
+          <p>runs on</p>
+            <h5>Module 23: Advanced email management</h5>
 <ul class="syllabus-list">
-          <li>sharing calendars with colleagues</li>
-          <li>delegating calendar access</li>
-          <li>shared mailboxes</li>
-          <li>sending on behalf of others where authorised</li>
-          <li>permissions</li>
-          <li>workplace collaboration</li>
-          <li>Microsoft Teams</li>
-          <li>sharing information professionally</li>
-          <li>organisational policies</li>
-        </ul>
-        <h4>Practice in the tool:</h4>
-        <p>delegate calendar access, send one message on behalf of another</p>
-        <p>account where you are authorised, and write the policy line you would apply</p>
-        <h4>This week’s assessed work: Exercise, the accessibility sweep.</h4>
-        <p>Do the same five tasks in</p>
-        <p>JAWS and in NVDA, with magnification and high contrast on for one of them, and write the one-page comparison you would give a new colleague. Deliverable: The completed work and the note. Marked on: It is complete; it works with a screen reader; the note is honest.</p>
-        <h3>Week 9</h3>
-        <h4>Module 25: Outlook customisation</h4>
+            <li>large inboxes</li>
+            <li>advanced search</li>
+            <li>mailbox clean-up</li>
+            <li>archiving and retention concepts</li>
+            <li>conversation settings</li>
+            <li>message importance</li>
+            <li>sensitivity labels where available</li>
+            <li>shared mailboxes</li>
+            <li>mailbox permissions</li>
+            <li>delegating mailbox access</li>
+            <li>multiple accounts</li>
+            <li>email storage</li>
+          </ul>
+            <h5>Practice in the tool:</h5>
+          <p>clean a large mailbox to a written plan, set conversation view on and off,</p>
+          <p>and open a shared mailbox you have access to</p>
+            <h5>Module 24: Outlook collaboration and delegation</h5>
 <ul class="syllabus-list">
-          <li>customising the interface</li>
-          <li>reading pane settings</li>
-          <li>message views</li>
-          <li>message display</li>
-          <li>notifications</li>
-          <li>theme settings</li>
-          <li>toolbar where supported</li>
-          <li>email preferences</li>
-          <li>default fonts</li>
-          <li>account preferences</li>
-        </ul>
-        <h4>Practice in the tool:</h4>
-        <p>set the reading pane, a message view and the notification settings you</p>
-        <p>actually want, and explain each choice</p>
-        <h4>Module 26: Outlook integration with Microsoft 365</h4>
+            <li>sharing calendars with colleagues</li>
+            <li>delegating calendar access</li>
+            <li>shared mailboxes</li>
+            <li>sending on behalf of others where authorised</li>
+            <li>permissions</li>
+            <li>workplace collaboration</li>
+            <li>Microsoft Teams</li>
+            <li>sharing information professionally</li>
+            <li>organisational policies</li>
+          </ul>
+            <h5>Practice in the tool:</h5>
+          <p>delegate calendar access, send one message on behalf of another</p>
+          <p>account where you are authorised, and write the policy line you would apply</p>
+            <h5>This week’s assessed work: Exercise, the accessibility sweep.</h5>
+          <p>Do the same five tasks in</p>
+          <p>JAWS and in NVDA, with magnification and high contrast on for one of them, and write the one-page comparison you would give a new colleague. Deliverable: The completed work and the note. Marked on: It is complete; it works with a screen reader; the note is honest.</p>
+            <h4>Week 9</h4>
+            <h5>Module 25: Outlook customisation</h5>
 <ul class="syllabus-list">
-          <li>Word</li>
-          <li>Excel</li>
-          <li>PowerPoint</li>
-          <li>OneDrive</li>
-          <li>Teams</li>
-          <li>Microsoft To Do</li>
-          <li>SharePoint</li>
-          <li>cloud file links</li>
-          <li>meeting documents</li>
-          <li>workplace collaboration workflows</li>
-        </ul>
-        <h4>Practice in the tool:</h4>
-        <p>attach from OneDrive and SharePoint, send a meeting document, and run</p>
-        <p>one workflow that crosses three applications</p>
-        <h4>Module 27: Outlook on mobile devices</h4>
+            <li>customising the interface</li>
+            <li>reading pane settings</li>
+            <li>message views</li>
+            <li>message display</li>
+            <li>notifications</li>
+            <li>theme settings</li>
+            <li>toolbar where supported</li>
+            <li>email preferences</li>
+            <li>default fonts</li>
+            <li>account preferences</li>
+          </ul>
+            <h5>Practice in the tool:</h5>
+          <p>set the reading pane, a message view and the notification settings you</p>
+          <p>actually want, and explain each choice</p>
+            <h5>Module 26: Outlook integration with Microsoft 365</h5>
 <ul class="syllabus-list">
-          <li>Outlook on Android</li>
-          <li>adding email accounts</li>
-          <li>reading and composing</li>
-          <li>attachments</li>
-          <li>calendar access</li>
-          <li>contacts</li>
-          <li>notifications</li>
-          <li>mobile email settings</li>
-          <li>TalkBack</li>
-          <li>mobile accessibility</li>
-        </ul>
-        <h4>Practice in the tool:</h4>
-        <p>set up the mobile application with a screen reader, send one message,</p>
-        <p>and check the calendar and a contact</p>
-        <h4>This week’s assessed work: P4, The office administration workflow.</h4>
-        <p>The brief, the</p>
-        <p>deliverable and the marking criteria are set out in full under The five projects.</p>
-        <h3>Week 10</h3>
-        <h4>Module 28: Outlook accessibility fundamentals</h4>
+            <li>Word</li>
+            <li>Excel</li>
+            <li>PowerPoint</li>
+            <li>OneDrive</li>
+            <li>Teams</li>
+            <li>Microsoft To Do</li>
+            <li>SharePoint</li>
+            <li>cloud file links</li>
+            <li>meeting documents</li>
+            <li>workplace collaboration workflows</li>
+          </ul>
+            <h5>Practice in the tool:</h5>
+          <p>attach from OneDrive and SharePoint, send a meeting document, and run</p>
+          <p>one workflow that crosses three applications</p>
+            <h5>Module 27: Outlook on mobile devices</h5>
 <ul class="syllabus-list">
-          <li>accessible email communication</li>
-          <li>keyboard-only navigation</li>
-          <li>navigating the interface without a mouse</li>
-          <li>reading message lists</li>
-          <li>reading email content</li>
-          <li>managing folders by keyboard</li>
-          <li>accessible email messages</li>
-          <li>meaningful subject lines</li>
-          <li>accessible meeting invitations</li>
-          <li>accessible calendar descriptions</li>
-        </ul>
-        <h4>Practice in the tool:</h4>
-        <p>run one full working day in Outlook with no mouse, and write the five keys</p>
-        <p>you relied on most</p>
-        <h4>Module 29: Outlook with JAWS and NVDA</h4>
+            <li>Outlook on Android</li>
+            <li>adding email accounts</li>
+            <li>reading and composing</li>
+            <li>attachments</li>
+            <li>calendar access</li>
+            <li>contacts</li>
+            <li>notifications</li>
+            <li>mobile email settings</li>
+            <li>TalkBack</li>
+            <li>mobile accessibility</li>
+          </ul>
+            <h5>Practice in the tool:</h5>
+          <p>set up the mobile application with a screen reader, send one message,</p>
+          <p>and check the calendar and a contact</p>
+            <h5>This week’s assessed work: P4, The office administration workflow.</h5>
+          <p>The brief, the</p>
+          <p>deliverable and the marking criteria are set out in full under The five projects.</p>
+            <h4>Week 10</h4>
+            <h5>Module 28: Outlook accessibility fundamentals</h5>
 <ul class="syllabus-list">
-          <li>JAWS with Outlook</li>
-          <li>NVDA with Outlook</li>
-          <li>screen-reader focus</li>
-          <li>navigating the message list</li>
-          <li>opening and reading messages</li>
-          <li>composing emails</li>
-          <li>managing attachments</li>
-          <li>navigating folders</li>
-          <li>searching emails</li>
-          <li>calendar appointments</li>
-          <li>contacts</li>
-          <li>Outlook-specific keyboard commands</li>
-          <li>handling inaccessible controls</li>
-          <li>troubleshooting screen-reader navigation</li>
-        </ul>
-        <h4>Practice in the tool:</h4>
-        <p>do the same five tasks in JAWS and in NVDA and write where the two</p>
-        <p>announce differently</p>
-        <h4>Module 30: Accessibility for other disabilities</h4>
+            <li>accessible email communication</li>
+            <li>keyboard-only navigation</li>
+            <li>navigating the interface without a mouse</li>
+            <li>reading message lists</li>
+            <li>reading email content</li>
+            <li>managing folders by keyboard</li>
+            <li>accessible email messages</li>
+            <li>meaningful subject lines</li>
+            <li>accessible meeting invitations</li>
+            <li>accessible calendar descriptions</li>
+          </ul>
+            <h5>Practice in the tool:</h5>
+          <p>run one full working day in Outlook with no mouse, and write the five keys</p>
+          <p>you relied on most</p>
+            <h5>Module 29: Outlook with JAWS and NVDA</h5>
 <ul class="syllabus-list">
-          <li>high-contrast display settings</li>
-          <li>screen magnification</li>
-          <li>font and display adjustments</li>
-          <li>Windows voice access and dictation where supported</li>
-          <li>speech-to-text workflows</li>
-          <li>captions for online meetings</li>
-          <li>keyboard alternatives</li>
-          <li>accessible notifications</li>
-          <li>reducing visual distractions</li>
-          <li>inclusive communication practices</li>
-          <li>using Outlook across different assistive technologies</li>
-        </ul>
-        <h4>Practice in the tool:</h4>
-        <p>set up magnification, high contrast and dictation, use each for one task,</p>
-        <p>and write the combination you would recommend</p>
-        <h4>This week’s assessed work: Exercise, the security pass.</h4>
-        <p>Triage twenty supplied messages</p>
-        <p>as safe or not, write the sign that decided each, and set up the junk and blocking rules your own mailbox needs. Deliverable: The completed work and the note. Marked on: It is complete; it works with a screen reader; the note is honest.</p>
-        <h3>Week 11</h3>
-        <h4>Module 31: Email security and cybersecurity</h4>
+            <li>JAWS with Outlook</li>
+            <li>NVDA with Outlook</li>
+            <li>screen-reader focus</li>
+            <li>navigating the message list</li>
+            <li>opening and reading messages</li>
+            <li>composing emails</li>
+            <li>managing attachments</li>
+            <li>navigating folders</li>
+            <li>searching emails</li>
+            <li>calendar appointments</li>
+            <li>contacts</li>
+            <li>Outlook-specific keyboard commands</li>
+            <li>handling inaccessible controls</li>
+            <li>troubleshooting screen-reader navigation</li>
+          </ul>
+            <h5>Practice in the tool:</h5>
+          <p>do the same five tasks in JAWS and in NVDA and write where the two</p>
+          <p>announce differently</p>
+            <h5>Module 30: Accessibility for other disabilities</h5>
 <ul class="syllabus-list">
-          <li>email security</li>
-          <li>phishing emails</li>
-          <li>suspicious links</li>
-          <li>fraudulent attachments</li>
-          <li>spam</li>
-          <li>junk email</li>
-          <li>email spoofing</li>
-          <li>password security</li>
-          <li>multi-factor authentication</li>
-          <li>safe account recovery</li>
-          <li>protecting confidential information</li>
-          <li>organisational email policies</li>
-        </ul>
-        <h4>Practice in the tool:</h4>
-        <p>triage a supplied mailbox of twenty messages, marking each safe or not,</p>
-        <p>and name the one sign that decided each</p>
-        <h4>Module 32: Outlook troubleshooting</h4>
+            <li>high-contrast display settings</li>
+            <li>screen magnification</li>
+            <li>font and display adjustments</li>
+            <li>Windows voice access and dictation where supported</li>
+            <li>speech-to-text workflows</li>
+            <li>captions for online meetings</li>
+            <li>keyboard alternatives</li>
+            <li>accessible notifications</li>
+            <li>reducing visual distractions</li>
+            <li>inclusive communication practices</li>
+            <li>using Outlook across different assistive technologies</li>
+          </ul>
+            <h5>Practice in the tool:</h5>
+          <p>set up magnification, high contrast and dictation, use each for one task,</p>
+          <p>and write the combination you would recommend</p>
+            <h5>This week’s assessed work: Exercise, the security pass.</h5>
+          <p>Triage twenty supplied messages</p>
+          <p>as safe or not, write the sign that decided each, and set up the junk and blocking rules your own mailbox needs. Deliverable: The completed work and the note. Marked on: It is complete; it works with a screen reader; the note is honest.</p>
+            <h4>Week 11</h4>
+            <h5>Module 31: Email security and cybersecurity</h5>
 <ul class="syllabus-list">
-          <li>Outlook not opening</li>
-          <li>sending problems</li>
-          <li>receiving problems</li>
-          <li>attachment problems</li>
-          <li>calendar synchronisation problems</li>
-          <li>search problems</li>
-          <li>account configuration problems</li>
-          <li>notification problems</li>
-          <li>mailbox storage</li>
-          <li>offline mode</li>
-          <li>updating Outlook</li>
-          <li>basic support and troubleshooting procedures</li>
-        </ul>
-        <h4>Practice in the tool:</h4>
-        <p>work through five staged faults, write the first question you would ask for</p>
-        <p>each, and fix the two you can</p>
-        <h4>Module 33: Beginner assignments</h4>
+            <li>email security</li>
+            <li>phishing emails</li>
+            <li>suspicious links</li>
+            <li>fraudulent attachments</li>
+            <li>spam</li>
+            <li>junk email</li>
+            <li>email spoofing</li>
+            <li>password security</li>
+            <li>multi-factor authentication</li>
+            <li>safe account recovery</li>
+            <li>protecting confidential information</li>
+            <li>organisational email policies</li>
+          </ul>
+            <h5>Practice in the tool:</h5>
+          <p>triage a supplied mailbox of twenty messages, marking each safe or not,</p>
+          <p>and name the one sign that decided each</p>
+            <h5>Module 32: Outlook troubleshooting</h5>
 <ul class="syllabus-list">
-          <li>create and configure an Outlook account</li>
-          <li>send a professional email</li>
-          <li>reply to an email</li>
-          <li>forward an email</li>
-          <li>attach a Word document</li>
-          <li>create a professional signature</li>
-          <li>create email folders</li>
-          <li>search for an old email</li>
-          <li>create a contact</li>
-          <li>create a calendar appointment</li>
-        </ul>
-        <h4>Practice in the tool:</h4>
-        <p>complete the ten beginner assignments and hand them in as one note</p>
-        <p>with the evidence for each</p>
-        <h4>This week’s assessed work: Exercise, the rehearsal.</h4>
-        <p>Rehearse the final practical</p>
-        <p>examination end to end on an unseen mailbox, then write the three things you would still get wrong under time pressure. Deliverable: The completed work and the note. Marked on: It is complete; it works with a screen reader; the note is honest.</p>
-        <h3>Week 12</h3>
-        <h4>Module 34: Intermediate assignments</h4>
+            <li>Outlook not opening</li>
+            <li>sending problems</li>
+            <li>receiving problems</li>
+            <li>attachment problems</li>
+            <li>calendar synchronisation problems</li>
+            <li>search problems</li>
+            <li>account configuration problems</li>
+            <li>notification problems</li>
+            <li>mailbox storage</li>
+            <li>offline mode</li>
+            <li>updating Outlook</li>
+            <li>basic support and troubleshooting procedures</li>
+          </ul>
+            <h5>Practice in the tool:</h5>
+          <p>work through five staged faults, write the first question you would ask for</p>
+          <p>each, and fix the two you can</p>
+            <h5>Module 33: Beginner assignments</h5>
 <ul class="syllabus-list">
-          <li>create a contact group</li>
-          <li>organise emails using categories</li>
-          <li>create automatic email rules</li>
-          <li>configure automatic replies</li>
-          <li>schedule a meeting</li>
-          <li>share a calendar</li>
-          <li>create recurring appointments</li>
-          <li>create and manage tasks</li>
-          <li>manage meeting invitations</li>
-          <li>organise a professional inbox</li>
-        </ul>
-        <h4>Practice in the tool:</h4>
-        <p>complete the ten intermediate assignments and hand them in as one note</p>
-        <p>with the evidence for each</p>
-        <h4>Module 35: Advanced assignments</h4>
+            <li>create and configure an Outlook account</li>
+            <li>send a professional email</li>
+            <li>reply to an email</li>
+            <li>forward an email</li>
+            <li>attach a Word document</li>
+            <li>create a professional signature</li>
+            <li>create email folders</li>
+            <li>search for an old email</li>
+            <li>create a contact</li>
+            <li>create a calendar appointment</li>
+          </ul>
+            <h5>Practice in the tool:</h5>
+          <p>complete the ten beginner assignments and hand them in as one note</p>
+          <p>with the evidence for each</p>
+            <h5>This week’s assessed work: Exercise, the rehearsal.</h5>
+          <p>Rehearse the final practical</p>
+          <p>examination end to end on an unseen mailbox, then write the three things you would still get wrong under time pressure. Deliverable: The completed work and the note. Marked on: It is complete; it works with a screen reader; the note is honest.</p>
+            <h4>Week 12</h4>
+            <h5>Module 34: Intermediate assignments</h5>
 <ul class="syllabus-list">
-          <li>manage multiple email accounts</li>
-          <li>create an advanced email organisation system</li>
-          <li>set up automated email rules</li>
-          <li>manage a shared calendar</li>
-          <li>create a weekly work schedule</li>
-          <li>manage a shared mailbox where available</li>
-          <li>create a professional meeting workflow</li>
-          <li>integrate Outlook with Microsoft Teams</li>
-          <li>organise a large contact list</li>
-          <li>complete an accessibility-based Outlook task using JAWS or NVDA</li>
-        </ul>
-        <h4>Practice in the tool:</h4>
-        <p>complete the ten advanced assignments and hand in the organisation</p>
-        <p>system as a written plan</p>
-        <h4>Module 36: Integration: the final examination and the five projects</h4>
+            <li>create a contact group</li>
+            <li>organise emails using categories</li>
+            <li>create automatic email rules</li>
+            <li>configure automatic replies</li>
+            <li>schedule a meeting</li>
+            <li>share a calendar</li>
+            <li>create recurring appointments</li>
+            <li>create and manage tasks</li>
+            <li>manage meeting invitations</li>
+            <li>organise a professional inbox</li>
+          </ul>
+            <h5>Practice in the tool:</h5>
+          <p>complete the ten intermediate assignments and hand them in as one note</p>
+          <p>with the evidence for each</p>
+            <h5>Module 35: Advanced assignments</h5>
 <ul class="syllabus-list">
-          <li>no new technique</li>
-          <li>the theory paper</li>
-          <li>the practical examination</li>
-          <li>the final project evaluation</li>
-          <li>presenting the five projects</li>
-          <li>assembling the portfolio against the marked rubrics</li>
-        </ul>
-        <h4>Practice in the tool:</h4>
-        <p>sit the theory and practical examinations, present the five projects, and</p>
-        <p>hand over the portfolio with its one-page guide</p>
-        <h4>This week’s assessed work: P5, The accessible Outlook portfolio.</h4>
-        <p>The brief, the deliverable</p>
-        <p>and the marking criteria are set out in full under The five projects.</p>
-        <h2>The five projects</h2>
-        <p>The five projects are a ladder. Each one removes a support and adds a demand, and the five together become the portfolio an employer sees.</p>
-        <h3>P1: The professional email management system</h3>
-        <p>Set in week 1. Due at the end of week 3. Build a working mail system on a real account: configured accounts, a professional signature, a folder structure with subfolders, categories with a meaning for each, three inbox rules, follow-up flags in use, and search that finds any message in under a minute. Show it with the inbox at zero and a written key to the folders and categories.</p>
+            <li>manage multiple email accounts</li>
+            <li>create an advanced email organisation system</li>
+            <li>set up automated email rules</li>
+            <li>manage a shared calendar</li>
+            <li>create a weekly work schedule</li>
+            <li>manage a shared mailbox where available</li>
+            <li>create a professional meeting workflow</li>
+            <li>integrate Outlook with Microsoft Teams</li>
+            <li>organise a large contact list</li>
+            <li>complete an accessibility-based Outlook task using JAWS or NVDA</li>
+          </ul>
+            <h5>Practice in the tool:</h5>
+          <p>complete the ten advanced assignments and hand in the organisation</p>
+          <p>system as a written plan</p>
+            <h5>Module 36: Integration: the final examination and the five projects</h5>
 <ul class="syllabus-list">
-          <li>Deliverable: The live mailbox, the folder and category key, and the three rules.</li>
-          <li>Marked on: The system is used, not just built; the rules fire; the key is accurate.</li>
-          <li>Time: 10 hours.</li>
-        </ul>
-        <h3>P2: The professional calendar management</h3>
-        <p>Set in week 3. Due at the end of week 5. Run a real week from the calendar: work appointments, meetings with agendas, a study schedule, personal reminders, recurring events, and two shared calendar invitations. In three sentences, say what the calendar now prevents you from missing.</p>
+            <li>no new technique</li>
+            <li>the theory paper</li>
+            <li>the practical examination</li>
+            <li>the final project evaluation</li>
+            <li>presenting the five projects</li>
+            <li>assembling the portfolio against the marked rubrics</li>
+          </ul>
+            <h5>Practice in the tool:</h5>
+          <p>sit the theory and practical examinations, present the five projects, and</p>
+          <p>hand over the portfolio with its one-page guide</p>
+            <h5>This week’s assessed work: P5, The accessible Outlook portfolio.</h5>
+          <p>The brief, the deliverable</p>
+          <p>and the marking criteria are set out in full under The five projects.</p>
+        </div>
+        <div class="tabpanel" role="tabpanel" id="panel-projects" aria-labelledby="tab-projects" tabindex="0">
+          <h2>Projects</h2>
+          <h3>The five projects</h3>
+          <p>The five projects are a ladder. Each one removes a support and adds a demand, and the five together become the portfolio an employer sees.</p>
+            <h4>P1: The professional email management system</h4>
+          <p>Set in week 1. Due at the end of week 3. Build a working mail system on a real account: configured accounts, a professional signature, a folder structure with subfolders, categories with a meaning for each, three inbox rules, follow-up flags in use, and search that finds any message in under a minute. Show it with the inbox at zero and a written key to the folders and categories.</p>
 <ul class="syllabus-list">
-          <li>Deliverable: The calendar and the note.</li>
-          <li>Marked on: Everything is booked correctly; the recurring events behave; the note is specific.</li>
-          <li>Time: 8 hours.</li>
-        </ul>
-        <h3>P3: The business communication system</h3>
-        <p>Set in week 6. Due at the end of week 8. Build the customer communication side: sending customer emails, responding to enquiries, sending quotations as attachments, managing customer contacts in a group, scheduling meetings, and sending follow-up messages. Every message must be one you would be content to have read aloud.</p>
+            <li>Deliverable: The live mailbox, the folder and category key, and the three rules.</li>
+            <li>Marked on: The system is used, not just built; the rules fire; the key is accurate.</li>
+            <li>Time: 10 hours.</li>
+          </ul>
+            <h4>P2: The professional calendar management</h4>
+          <p>Set in week 3. Due at the end of week 5. Run a real week from the calendar: work appointments, meetings with agendas, a study schedule, personal reminders, recurring events, and two shared calendar invitations. In three sentences, say what the calendar now prevents you from missing.</p>
 <ul class="syllabus-list">
-          <li>Deliverable: The six parts and the contact group.</li>
-          <li>Marked on: The writing is professional; the contacts are organised; the follow-ups are scheduled.</li>
-          <li>Time: 10 hours.</li>
-        </ul>
-        <h3>P4: The office administration workflow</h3>
-        <p>Set in week 9. Due at the end of week 11. Run the administration of a meeting end to end: manage the incoming email, schedule the management meeting, share the invitations, create the tasks, manage the contacts, send the minutes, and file the documents. Then write the one-page procedure somebody else could follow.</p>
+            <li>Deliverable: The calendar and the note.</li>
+            <li>Marked on: Everything is booked correctly; the recurring events behave; the note is specific.</li>
+            <li>Time: 8 hours.</li>
+          </ul>
+            <h4>P3: The business communication system</h4>
+          <p>Set in week 6. Due at the end of week 8. Build the customer communication side: sending customer emails, responding to enquiries, sending quotations as attachments, managing customer contacts in a group, scheduling meetings, and sending follow-up messages. Every message must be one you would be content to have read aloud.</p>
 <ul class="syllabus-list">
-          <li>Deliverable: The workflow evidence and the one-page procedure.</li>
-          <li>Marked on: The workflow is complete; the minutes are usable; the procedure is followable.</li>
-          <li>Time: 10 hours.</li>
-        </ul>
-        <h3>P5: The accessible Outlook portfolio</h3>
-        <p>Set in week 12. Due two weeks after the course ends. Prove the whole thing works without sight: keyboard-only navigation, reading and composing with JAWS or NVDA, folder management, downloading attachments, scheduling appointments, managing contacts, and taking part in an accessible online meeting. Present it to somebody who has not seen the course.</p>
+            <li>Deliverable: The six parts and the contact group.</li>
+            <li>Marked on: The writing is professional; the contacts are organised; the follow-ups are scheduled.</li>
+            <li>Time: 10 hours.</li>
+          </ul>
+            <h4>P4: The office administration workflow</h4>
+          <p>Set in week 9. Due at the end of week 11. Run the administration of a meeting end to end: manage the incoming email, schedule the management meeting, share the invitations, create the tasks, manage the contacts, send the minutes, and file the documents. Then write the one-page procedure somebody else could follow.</p>
 <ul class="syllabus-list">
-          <li>Deliverable: The seven parts, the recording and the workflow page.</li>
-          <li>Marked on: Every part is usable with a screen reader; the meeting is taken part in unaided; the workflow is written down.</li>
-          <li>Time: 12 hours.</li>
-        </ul>
-        <h2>Assessment and certificate</h2>
-        <p>Weights:</p>
+            <li>Deliverable: The workflow evidence and the one-page procedure.</li>
+            <li>Marked on: The workflow is complete; the minutes are usable; the procedure is followable.</li>
+            <li>Time: 10 hours.</li>
+          </ul>
+            <h4>P5: The accessible Outlook portfolio</h4>
+          <p>Set in week 12. Due two weeks after the course ends. Prove the whole thing works without sight: keyboard-only navigation, reading and composing with JAWS or NVDA, folder management, downloading attachments, scheduling appointments, managing contacts, and taking part in an accessible online meeting. Present it to somebody who has not seen the course.</p>
 <ul class="syllabus-list">
-          <li>Coursework, meaning the five projects and the weekly work: 40 percent.</li>
-          <li>Final practical, a task done live or recorded with a time limit: 30 percent.</li>
-          <li>Spoken walkthrough and questions on one project: 20 percent.</li>
-          <li>Attendance and participation: 10 percent.</li>
-        </ul>
-        <p>The pass rule:</p>
+            <li>Deliverable: The seven parts, the recording and the workflow page.</li>
+            <li>Marked on: Every part is usable with a screen reader; the meeting is taken part in unaided; the workflow is written down.</li>
+            <li>Time: 12 hours.</li>
+          </ul>
+        </div>
+        <div class="tabpanel" role="tabpanel" id="panel-assignments" aria-labelledby="tab-assignments" tabindex="0">
+          <h2>Assignments</h2>
+          <h3>Assessment and certificate</h3>
+          <p>Weights:</p>
 <ul class="syllabus-list">
-          <li>40 percent or more overall, and</li>
-          <li>at least 40 percent on the final practical, and</li>
-          <li>all five projects submitted.</li>
-        </ul>
-        <p>Grades: Pass 40 to 54. Merit 55 to 69. Distinction 70 and above. The score is printed on the certificate, not only the grade. Feedback is spoken and comes within three days of each piece of work. The final practical is a timed task on an unseen mailbox: reply and forward, file with a rule, book and share a meeting, and add tasks, with the examiner hearing the screen reader output. The certificate states the course name and level, the length and total hours, the date of completion, the overall score and grade, the assessment method in one line, the five project titles, a certificate ID, and the address accessibleknowledgehub@gmail.com for an employer to verify it.</p>
-        <h2>Accessibility</h2>
+            <li>Coursework, meaning the five projects and the weekly work: 40 percent.</li>
+            <li>Final practical, a task done live or recorded with a time limit: 30 percent.</li>
+            <li>Spoken walkthrough and questions on one project: 20 percent.</li>
+            <li>Attendance and participation: 10 percent.</li>
+          </ul>
+          <p>The pass rule:</p>
 <ul class="syllabus-list">
-          <li>The screen reader is on from the first minute of the first class. No lesson begins with “look at the screen”.</li>
-          <li>NVDA is the default; the JAWS route is given wherever the keys or the announcements differ.</li>
-          <li>Every task is keyboard only, taught as keys named aloud in order.</li>
-          <li>The student is taught to hear the context: the folder you are in, the sender and subject of the selected message, the message count, the view you are in, and the control that has focus</li>
-          <li>Every handout is a tagged PDF or a Word file with real headings. Every chart, image or diagram that carries meaning has alt text, and the course teaches the student to write it.</li>
-          <li>Versions are pinned: Windows 11, Microsoft 365 with Outlook (desktop, new Outlook for Windows and Outlook on the web), Microsoft Teams, To Do, Word, Excel, PowerPoint, OneDrive and SharePoint, NVDA 2024 or later, and JAWS 2024 or later.</li>
-          <li>Extra time of 25 percent is given in every assessment by default, and more on request.</li>
-          <li>The final practical is done in the tool itself, with the examiner hearing the screen reader output. No task needs a mouse, colour, drag and drop, or an image-only question.</li>
-          <li>Class recordings and a written summary of each class are provided.</li>
-        </ul>
-        <p>Accessible Study Hub exists to teach this subject to visually impaired people, low vision people and people with disabilities. Every class in this course is built so that a visually impaired or low vision student can follow it from the first minute without asking for an exception: the screen reader is on, the keyboard does the work, and the material is written to be heard.</p>
-        <h2>What comes next</h2>
-        <p>This is the whole of Outlook. A student who wants the rest of the office suite should take MS Office Complete, which adds Word, Excel and PowerPoint, or Microsoft Word Mastery or Microsoft Excel Advanced for depth in those applications. None of them repeats this content.</p>
-        <h2>Disclaimer</h2>
-        <p>This course is for education. It is not advice, and nothing in it is a recommendation to act in any particular way. Every decision a student takes with what they learn here is their own.</p>
-        <h2>Final examination</h2>
-        <p>The theory paper covers Outlook fundamentals, email concepts, email management, calendar management, contacts and tasks, advanced Outlook, email security, and accessibility. The practical examination asks the student to compose and send a professional email, create folders and rules, manage attachments, create and share a calendar event, create a contact group, manage tasks, schedule an online meeting, and complete an accessible email workflow. The final project evaluation marks email writing quality, inbox organisation, calendar management, contact management, productivity, security awareness, accessibility, and independent use of Outlook.</p>
-        <h2>The thirty assignments</h2>
-        <p>Beginner: create and configure an Outlook account; send a professional email; reply to an email; forward an email; attach a Word document; create a professional signature; create email folders; search for an old email; create a contact; create a calendar appointment. Intermediate: create a contact group; organise emails using categories; create automatic email rules; configure automatic replies; schedule a meeting; share a calendar; create recurring appointments; create and manage tasks; manage meeting invitations; organise a professional inbox. Advanced: manage multiple email accounts; create an advanced email organisation system; set up automated email rules; manage a shared calendar; create a weekly work schedule; manage a shared mailbox where available; create a professional meeting workflow; integrate Outlook with Microsoft Teams; organise a large contact list; complete an accessibility-based Outlook task using JAWS or NVDA.</p>
-        <h2>Contact and credits</h2>
-        <p>Accessible Study Hub, Hyderabad, India Email: accessibleknowledgehub@gmail.com Prepared by Vishal Jain.</p>
+            <li>40 percent or more overall, and</li>
+            <li>at least 40 percent on the final practical, and</li>
+            <li>all five projects submitted.</li>
+          </ul>
+          <p>Grades: Pass 40 to 54. Merit 55 to 69. Distinction 70 and above. The score is printed on the certificate, not only the grade. Feedback is spoken and comes within three days of each piece of work. The final practical is a timed task on an unseen mailbox: reply and forward, file with a rule, book and share a meeting, and add tasks, with the examiner hearing the screen reader output. The certificate states the course name and level, the length and total hours, the date of completion, the overall score and grade, the assessment method in one line, the five project titles, a certificate ID, and the address accessibleknowledgehub@gmail.com for an employer to verify it.</p>
+          <h3>Final examination</h3>
+          <p>The theory paper covers Outlook fundamentals, email concepts, email management, calendar management, contacts and tasks, advanced Outlook, email security, and accessibility. The practical examination asks the student to compose and send a professional email, create folders and rules, manage attachments, create and share a calendar event, create a contact group, manage tasks, schedule an online meeting, and complete an accessible email workflow. The final project evaluation marks email writing quality, inbox organisation, calendar management, contact management, productivity, security awareness, accessibility, and independent use of Outlook.</p>
+          <h3>The thirty assignments</h3>
+          <p>Beginner: create and configure an Outlook account; send a professional email; reply to an email; forward an email; attach a Word document; create a professional signature; create email folders; search for an old email; create a contact; create a calendar appointment. Intermediate: create a contact group; organise emails using categories; create automatic email rules; configure automatic replies; schedule a meeting; share a calendar; create recurring appointments; create and manage tasks; manage meeting invitations; organise a professional inbox. Advanced: manage multiple email accounts; create an advanced email organisation system; set up automated email rules; manage a shared calendar; create a weekly work schedule; manage a shared mailbox where available; create a professional meeting workflow; integrate Outlook with Microsoft Teams; organise a large contact list; complete an accessibility-based Outlook task using JAWS or NVDA.</p>
+        </div>
+      </div>
+      <h2>Disclaimer</h2>
+          <p>This course is for education. It is not advice, and nothing in it is a recommendation to act in any particular way. Every decision a student takes with what they learn here is their own.</p>
+      <h2>Contact and credits</h2>
+          <p>Accessible Study Hub, Hyderabad, India Email: accessibleknowledgehub@gmail.com Prepared by Vishal Jain.</p>
       </div>
       <p><a href="courses.html">Back to all courses</a></p>  </div>
 </main>

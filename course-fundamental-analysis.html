@@ -11,6 +11,7 @@
 /* Applied before the page paints, so a saved choice never flashes the wrong
    colours first. The controls themselves live in site.js. */
 (function () {
+  document.documentElement.className += ' js-tabs';
   try {
     var t = window.localStorage.getItem('ash-theme');
     var s = window.localStorage.getItem('ash-text');
@@ -231,516 +232,541 @@
         <p class="lead" data-hi="अर्थव्यवस्था और कंपनी के हिसाब-किताब से लेकर इन्ट्रिन्सिक वैल्यू तक: पूरा फ़ंडामेंटल एनालिसिस कोर्स, उसी ढाँचे में।">From the economy and the company&#x27;s accounts to an intrinsic value: the complete fundamental analysis course, in the structure.</p>
       </div>
       <div class="syllabus">
-        <h2>About this course</h2>
-        <p>This is the complete fundamental analysis course, built to a fixed structure: the economy, the industry, the company, the three financial statements, ratio analysis, valuation, dividends, advanced and forensic analysis, practical research, the digital tools, portfolio construction and case studies. Every module is both taught and done: each week the student works in Screener, in Excel or on paper, and that artefact is the week’s assessed work. It is practical and theoretical, starts from zero, and ends with a research report the student presents and defends. It is educational only and is not investment advice. Technical Analysis is the other half and is sold separately or with this course as a bundle.</p>
-        <h2>Course at a glance</h2>
+      <div class="course-buy">
+        <p class="course-price"><span class="visually-hidden">Rupees </span><span aria-hidden="true">Rs </span>3,000 <span class="price-mode">live with a group</span></p>
+        <p class="course-price"><span class="visually-hidden">Rupees </span><span aria-hidden="true">Rs </span>2,500 <span class="price-mode">recorded</span></p>
+        <!-- [BUY NOW BUTTON] Stage 3: a link to the enrolment form with this course and mode already filled in, plus "Or enrol by email" beside it. -->
+      </div>
+      <div class="course-tabs" data-course-tabs>
+        <div class="tablist" role="tablist" aria-label="Course sections">
+          <button type="button" role="tab" id="tab-overview" aria-controls="panel-overview" aria-selected="true" tabindex="0">Overview</button>
+          <button type="button" role="tab" id="tab-content" aria-controls="panel-content" aria-selected="false" tabindex="-1">Content</button>
+          <button type="button" role="tab" id="tab-projects" aria-controls="panel-projects" aria-selected="false" tabindex="-1">Projects</button>
+          <button type="button" role="tab" id="tab-assignments" aria-controls="panel-assignments" aria-selected="false" tabindex="-1">Assignments</button>
+        </div>
+        <div class="tabpanel" role="tabpanel" id="panel-overview" aria-labelledby="tab-overview" tabindex="0">
+          <h2>Overview</h2>
+          <h3>About this course</h3>
+          <p>This is the complete fundamental analysis course, built to a fixed structure: the economy, the industry, the company, the three financial statements, ratio analysis, valuation, dividends, advanced and forensic analysis, practical research, the digital tools, portfolio construction and case studies. Every module is both taught and done: each week the student works in Screener, in Excel or on paper, and that artefact is the week’s assessed work. It is practical and theoretical, starts from zero, and ends with a research report the student presents and defends. It is educational only and is not investment advice. Technical Analysis is the other half and is sold separately or with this course as a bundle.</p>
+          <h3>Course at a glance</h3>
 <ul class="syllabus-list">
-          <li>Course: Fundamental Analysis</li>
-          <li>Group: Finance</li>
-          <li>Level: Foundation</li>
-          <li>Length: 2 months, 8 weeks</li>
-          <li>Total hours: about 135 hours of student work, of which 40 are live class hours</li>
-          <li>Classes: five one-hour classes a week, Monday to Friday, so 5 live hours a week</li>
-          <li>Weekend: Saturday and Sunday are for the week’s assignment. There are no classes at the weekend.</li>
-          <li>Class length: one hour</li>
-          <li>Modules: 16, two modules a week</li>
-          <li>Format: taught screen-reader first and keyboard only, and taken live, recorded, or one to one</li>
-          <li>Screen readers: NVDA 2024 or later on Windows 11, with the JAWS 2024 route given wherever the keys differ</li>
-          <li>Class size: 12 to 15 students</li>
-          <li>Teacher ratio: one teacher to 12 students, plus a teaching assistant above 12</li>
-          <li>Coursework: one piece of assessed work every week and six projects</li>
-          <li>Fee: Rs 3,000 live</li>
-          <li>Recorded: Rs 2,500</li>
-          <li>Self coaching, one to one: Rs 3,500</li>
-          <li>Bundle: Fundamental Analysis and Technical Analysis, bought together: Rs 5,000 live, Rs 4,500 recorded.</li>
-          <li>Status: Coming Soon</li>
-        </ul>
-        <h2>Three ways to take this course</h2>
+            <li>Course: Fundamental Analysis</li>
+            <li>Group: Finance</li>
+            <li>Level: Foundation</li>
+            <li>Length: 2 months, 8 weeks</li>
+            <li>Total hours: about 135 hours of student work, of which 40 are live class hours</li>
+            <li>Classes: five one-hour classes a week, Monday to Friday, so 5 live hours a week</li>
+            <li>Weekend: Saturday and Sunday are for the week’s assignment. There are no classes at the weekend.</li>
+            <li>Class length: one hour</li>
+            <li>Modules: 16, two modules a week</li>
+            <li>Format: taught screen-reader first and keyboard only, and taken live, recorded, or one to one</li>
+            <li>Screen readers: NVDA 2024 or later on Windows 11, with the JAWS 2024 route given wherever the keys differ</li>
+            <li>Class size: 12 to 15 students</li>
+            <li>Teacher ratio: one teacher to 12 students, plus a teaching assistant above 12</li>
+            <li>Coursework: one piece of assessed work every week and six projects</li>
+            <li>Fee: Rs 3,000 live</li>
+            <li>Recorded: Rs 2,500</li>
+            <li>Self coaching, one to one: Rs 3,500</li>
+            <li>Bundle: Fundamental Analysis and Technical Analysis, bought together: Rs 5,000 live, Rs 4,500 recorded.</li>
+            <li>Status: Coming Soon</li>
+          </ul>
+          <h3>Three ways to take this course</h3>
 <ul class="syllabus-list">
-          <li>Recorded. The classes are watched at any time, to suit the student’s own schedule.</li>
-          <li>Live stream with other members. The class runs live with a group, and the timing is decided by what suits the majority of that group.</li>
-          <li>Self coaching, one to one. The student works at a time they choose, to their own schedule, with the teacher to themselves.</li>
-        </ul>
-        <p>The three fees are in Course at a glance.</p>
-        <h2>What you will be able to do</h2>
+            <li>Recorded. The classes are watched at any time, to suit the student’s own schedule.</li>
+            <li>Live stream with other members. The class runs live with a group, and the timing is decided by what suits the majority of that group.</li>
+            <li>Self coaching, one to one. The student works at a time they choose, to their own schedule, with the teacher to themselves.</li>
+          </ul>
+          <p>The three fees are in Course at a glance.</p>
+          <h3>What you will be able to do</h3>
 <ul class="syllabus-list">
-          <li>Understand the economy, industries and businesses.</li>
-          <li>Read and interpret financial statements.</li>
-          <li>Calculate and interpret important financial ratios.</li>
-          <li>Evaluate company management and corporate governance.</li>
-          <li>Estimate the intrinsic value of a company.</li>
-          <li>Identify potential investment opportunities.</li>
-          <li>Recognise financial risks and warning signs.</li>
-          <li>Use financial websites, Excel and AI tools for research.</li>
-          <li>Prepare professional company research reports.</li>
-          <li>Make informed and independent investment decisions.</li>
-        </ul>
-        <h2>Prerequisites</h2>
+            <li>Understand the economy, industries and businesses.</li>
+            <li>Read and interpret financial statements.</li>
+            <li>Calculate and interpret important financial ratios.</li>
+            <li>Evaluate company management and corporate governance.</li>
+            <li>Estimate the intrinsic value of a company.</li>
+            <li>Identify potential investment opportunities.</li>
+            <li>Recognise financial risks and warning signs.</li>
+            <li>Use financial websites, Excel and AI tools for research.</li>
+            <li>Prepare professional company research reports.</li>
+            <li>Make informed and independent investment decisions.</li>
+          </ul>
+          <h3>Prerequisites</h3>
 <ul class="syllabus-list">
-          <li>You can use Windows with a screen reader, a browser and a spreadsheet by keyboard.</li>
-          <li>You can read a table of numbers and work out a percentage.</li>
-          <li>You know what a share is, or you have passed Basics of Stock Market.</li>
-          <li>You can open an annual report and find a section by heading.</li>
-          <li>You have a free Screener account, or you create one in the first class.</li>
-        </ul>
-        <h2>How the course is taught</h2>
+            <li>You can use Windows with a screen reader, a browser and a spreadsheet by keyboard.</li>
+            <li>You can read a table of numbers and work out a percentage.</li>
+            <li>You know what a share is, or you have passed Basics of Stock Market.</li>
+            <li>You can open an annual report and find a section by heading.</li>
+            <li>You have a free Screener account, or you create one in the first class.</li>
+          </ul>
+          <h3>How the course is taught</h3>
 <ul class="syllabus-list">
-          <li>Every class is demonstrated live with the screen reader speaking, and the student follows along on their own machine.</li>
-          <li>Every task is taught from the keyboard, with the keys named aloud in order. Nothing depends on a mouse, on colour, or on seeing the screen.</li>
-          <li>NVDA is the default screen reader. Where JAWS needs a different key or a different setting, both routes are given.</li>
-          <li>Every module carries a practice task in the tool. The modules in a week give that week’s practice, and the week’s single piece of assessed work is set out separately below them.</li>
-          <li>Every week carries one piece of assessed work. It is marked within three days with spoken feedback that names one thing to keep and one thing to change.</li>
-          <li>A failed project may be resubmitted once, within a week, and the resubmission is marked rather than the first attempt.</li>
-          <li>The student receives every handout as a tagged PDF or a Word file with real headings, so it can be navigated by heading with a screen reader.</li>
-        </ul>
-        <h2>Course outline</h2>
-        <p>The course runs for 8 weeks, two modules a week, and 40 one-hour classes. Classes run Monday to Friday, and Saturday and Sunday are for the week’s assignment. Module 1 is the introduction and starts from zero; the last module is integration, where no new technique is taught and the hardest task is done end to end.</p>
-        <h3>Week 1</h3>
-        <h4>Module 1: Introduction to Fundamental Analysis</h4>
+            <li>Every class is demonstrated live with the screen reader speaking, and the student follows along on their own machine.</li>
+            <li>Every task is taught from the keyboard, with the keys named aloud in order. Nothing depends on a mouse, on colour, or on seeing the screen.</li>
+            <li>NVDA is the default screen reader. Where JAWS needs a different key or a different setting, both routes are given.</li>
+            <li>Every module carries a practice task in the tool. The modules in a week give that week’s practice, and the week’s single piece of assessed work is set out separately below them.</li>
+            <li>Every week carries one piece of assessed work. It is marked within three days with spoken feedback that names one thing to keep and one thing to change.</li>
+            <li>A failed project may be resubmitted once, within a week, and the resubmission is marked rather than the first attempt.</li>
+            <li>The student receives every handout as a tagged PDF or a Word file with real headings, so it can be navigated by heading with a screen reader.</li>
+          </ul>
+          <h3>Accessibility</h3>
 <ul class="syllabus-list">
-          <li>meaning and definition</li>
-          <li>importance in the stock market</li>
-          <li>fundamental vs technical analysis</li>
-          <li>investing vs trading</li>
-          <li>long-term and short-term investing</li>
-          <li>top-down and bottom-up approach</li>
-          <li>qualitative and quantitative analysis</li>
-          <li>intrinsic value and market price</li>
-          <li>undervalued, overvalued and fairly valued stocks</li>
-          <li>types of investors and investment strategies</li>
-        </ul>
-        <h4>Practice in the tool:</h4>
-        <p>write a one-page note on the company you will follow all course, what it</p>
-        <p>sells, why you chose it, and whether you are looking at it as an investor or a trader</p>
-        <h4>Module 2: Understanding the Economy: Economic Analysis</h4>
+            <li>The screen reader is on from the first minute of the first class. No lesson begins with “look at the screen”.</li>
+            <li>NVDA is the default; the JAWS route is given wherever the keys or the announcements differ.</li>
+            <li>Every task is keyboard only, taught as keys named aloud in order.</li>
+            <li>The student is taught to hear the context: the section heading, the year column, the line item, the ratio value and the note number.</li>
+            <li>Every handout is a tagged PDF or a Word file with real headings. Every chart, image or diagram that carries meaning has alt text, and the course teaches the student to write it.</li>
+            <li>Versions are pinned: Windows 11, NVDA 2024 or later, a browser, a free Screener account, Microsoft Excel or a spreadsheet application.</li>
+            <li>Extra time of 25 percent is given in every assessment by default, and more on request.</li>
+            <li>The final practical is done in the tool itself, with the examiner hearing the screen reader output. No task needs a mouse, colour, drag and drop, or an image-only question.</li>
+            <li>Class recordings and a written summary of each class are provided.</li>
+          </ul>
+          <p>Accessible Study Hub exists to teach this subject to visually impaired people, low vision people and people with disabilities. Every class in this course is built so that a visually impaired or low vision student can follow it from the first minute without asking for an exception: the screen reader is on, the keyboard does the work, and the material is written to be heard.</p>
+          <h3>What comes next</h3>
+          <p>Technical Analysis is the other half of the work and is sold separately, or with this course as a bundle. Advanced Stock Market covers orders, position sizing and records. Basics of Stock Market covers the mechanics. Mutual Funds, REITs, InvITs and ETFs is the route for a basket. This course does not repeat any of them. Fundamental Analysis and Technical Analysis are also sold together as one bundle for Rs 5,000 live and Rs 4,500 recorded. Bought separately they come to Rs 6,000 live and Rs 5,000 recorded, so the bundle saves Rs 1,000 live and Rs 500 recorded. The bundle covers both courses in full, the certificate names both, and a student may take either course on its own instead.</p>
+          <h3>Final course outcome</h3>
+          <p>The student should be able to:</p>
 <ul class="syllabus-list">
-          <li>meaning of economic analysis</li>
-          <li>introduction to macroeconomics</li>
-          <li>GDP and GDP growth</li>
-          <li>inflation and its impact on the stock market</li>
-          <li>interest rates and RBI monetary policy</li>
-          <li>repo and reverse repo rate</li>
-          <li>fiscal and monetary policy</li>
-          <li>government budget and fiscal deficit</li>
-          <li>exchange rates and currency fluctuations</li>
-          <li>unemployment and economic growth</li>
-          <li>import and export analysis</li>
-          <li>economic cycles of expansion, peak, recession and recovery</li>
-          <li>impact of global economic events on Indian markets</li>
-        </ul>
-        <h4>Practice in the tool:</h4>
-        <p>pull five years of GDP growth, CPI inflation and the repo rate into a</p>
-        <p>spreadsheet and mark where the economy sat in the cycle in each year</p>
-        <h4>Module 3: Industry and Sectoral Analysis</h4>
+            <li>Understand the economy, industries and businesses.</li>
+            <li>Read and interpret financial statements.</li>
+            <li>Calculate and interpret important financial ratios.</li>
+            <li>Evaluate company management and corporate governance.</li>
+            <li>Estimate the intrinsic value of a company.</li>
+            <li>Identify potential investment opportunities.</li>
+            <li>Recognise financial risks and warning signs.</li>
+            <li>Use financial websites, Excel and AI tools for research.</li>
+            <li>Prepare professional company research reports.</li>
+            <li>Make informed and independent investment decisions.</li>
+          </ul>
+        </div>
+        <div class="tabpanel" role="tabpanel" id="panel-content" aria-labelledby="tab-content" tabindex="0">
+          <h2>Content</h2>
+          <h3>Course outline</h3>
+          <p>The course runs for 8 weeks, two modules a week, and 40 one-hour classes. Classes run Monday to Friday, and Saturday and Sunday are for the week’s assignment. Module 1 is the introduction and starts from zero; the last module is integration, where no new technique is taught and the hardest task is done end to end.</p>
+            <h4>Week 1</h4>
+            <h5>Module 1: Introduction to Fundamental Analysis</h5>
 <ul class="syllabus-list">
-          <li>meaning and importance</li>
-          <li>understanding different market sectors</li>
-          <li>banking and financial services</li>
-          <li>information technology</li>
-          <li>pharmaceuticals and healthcare</li>
-          <li>automobile</li>
-          <li>FMCG</li>
-          <li>infrastructure and capital goods</li>
-          <li>energy and power</li>
-          <li>real estate and REITs</li>
-          <li>industry life cycle</li>
-          <li>demand and supply analysis</li>
-          <li>market size and growth potential</li>
-          <li>competitive landscape</li>
-          <li>Porter’s Five Forces</li>
-          <li>SWOT analysis</li>
-          <li>government regulations and industry risks</li>
-        </ul>
-        <h4>Practice in the tool:</h4>
-        <p>run Porter’s Five Forces on the company’s industry and write a one-page</p>
-        <p>sector note with three named peers</p>
-        <h4>This week’s assessed work: P1, The economy note.</h4>
-        <p>The brief, the deliverable and the</p>
-        <p>marking criteria are set out in full under The six projects.</p>
-        <h3>Week 2</h3>
-        <h4>Module 4: Company Analysis</h4>
+            <li>meaning and definition</li>
+            <li>importance in the stock market</li>
+            <li>fundamental vs technical analysis</li>
+            <li>investing vs trading</li>
+            <li>long-term and short-term investing</li>
+            <li>top-down and bottom-up approach</li>
+            <li>qualitative and quantitative analysis</li>
+            <li>intrinsic value and market price</li>
+            <li>undervalued, overvalued and fairly valued stocks</li>
+            <li>types of investors and investment strategies</li>
+          </ul>
+            <h5>Practice in the tool:</h5>
+          <p>write a one-page note on the company you will follow all course, what it</p>
+          <p>sells, why you chose it, and whether you are looking at it as an investor or a trader</p>
+            <h5>Module 2: Understanding the Economy: Economic Analysis</h5>
 <ul class="syllabus-list">
-          <li>introduction to business models</li>
-          <li>how a company generates revenue</li>
-          <li>products and services analysis</li>
-          <li>revenue sources</li>
-          <li>customer base and market share</li>
-          <li>competitive advantages</li>
-          <li>economic moat</li>
-          <li>management quality</li>
-          <li>promoter background and track record</li>
-          <li>corporate governance</li>
-          <li>promoter shareholding</li>
-          <li>institutional shareholding</li>
-          <li>pledging of shares</li>
-          <li>subsidiaries and joint ventures</li>
-          <li>business expansion and future growth plans</li>
-          <li>company SWOT analysis</li>
-        </ul>
-        <h4>Practice in the tool:</h4>
-        <p>fill in the business model, revenue sources, moat, management and</p>
-        <p>shareholding on one page from the annual report, noting anything pledged</p>
-        <h4>Module 5: Financial Statements: Balance Sheet</h4>
+            <li>meaning of economic analysis</li>
+            <li>introduction to macroeconomics</li>
+            <li>GDP and GDP growth</li>
+            <li>inflation and its impact on the stock market</li>
+            <li>interest rates and RBI monetary policy</li>
+            <li>repo and reverse repo rate</li>
+            <li>fiscal and monetary policy</li>
+            <li>government budget and fiscal deficit</li>
+            <li>exchange rates and currency fluctuations</li>
+            <li>unemployment and economic growth</li>
+            <li>import and export analysis</li>
+            <li>economic cycles of expansion, peak, recession and recovery</li>
+            <li>impact of global economic events on Indian markets</li>
+          </ul>
+            <h5>Practice in the tool:</h5>
+          <p>pull five years of GDP growth, CPI inflation and the repo rate into a</p>
+          <p>spreadsheet and mark where the economy sat in the cycle in each year</p>
+            <h5>Module 3: Industry and Sectoral Analysis</h5>
 <ul class="syllabus-list">
-          <li>introduction to financial statements</li>
-          <li>meaning and importance of a balance sheet</li>
-          <li>assets and their classification</li>
-          <li>current and non-current assets</li>
-          <li>fixed assets</li>
-          <li>intangible assets</li>
-          <li>liabilities and their classification</li>
-          <li>current and non-current liabilities</li>
-          <li>shareholders’ equity</li>
-          <li>share capital</li>
-          <li>reserves and surplus</li>
-          <li>borrowings and debt</li>
-          <li>working capital</li>
-          <li>understanding the balance sheet of a listed company</li>
-          <li>practical balance sheet analysis</li>
-        </ul>
-        <h4>Practice in the tool:</h4>
-        <p>build the balance sheet for five years in Excel from Screener and the</p>
-        <p>annual report, and check that assets equal liabilities plus equity in every year</p>
-        <h4>Module 6: Financial Statements: Profit and Loss Statement</h4>
+            <li>meaning and importance</li>
+            <li>understanding different market sectors</li>
+            <li>banking and financial services</li>
+            <li>information technology</li>
+            <li>pharmaceuticals and healthcare</li>
+            <li>automobile</li>
+            <li>FMCG</li>
+            <li>infrastructure and capital goods</li>
+            <li>energy and power</li>
+            <li>real estate and REITs</li>
+            <li>industry life cycle</li>
+            <li>demand and supply analysis</li>
+            <li>market size and growth potential</li>
+            <li>competitive landscape</li>
+            <li>Porter’s Five Forces</li>
+            <li>SWOT analysis</li>
+            <li>government regulations and industry risks</li>
+          </ul>
+            <h5>Practice in the tool:</h5>
+          <p>run Porter’s Five Forces on the company’s industry and write a one-page</p>
+          <p>sector note with three named peers</p>
+            <h5>This week’s assessed work: P1, The economy note.</h5>
+          <p>The brief, the deliverable and the</p>
+          <p>marking criteria are set out in full under The six projects.</p>
+            <h4>Week 2</h4>
+            <h5>Module 4: Company Analysis</h5>
 <ul class="syllabus-list">
-          <li>meaning</li>
-          <li>revenue from operations</li>
-          <li>other income</li>
-          <li>total income</li>
-          <li>cost of materials consumed</li>
-          <li>employee expenses</li>
-          <li>finance costs</li>
-          <li>depreciation and amortisation</li>
-          <li>operating expenses</li>
-          <li>EBITDA</li>
-          <li>EBIT</li>
-          <li>profit before tax</li>
-          <li>tax expenses</li>
-          <li>profit after tax</li>
-          <li>earnings per share</li>
-          <li>understanding profitability</li>
-          <li>practical P&amp;L analysis</li>
-        </ul>
-        <h4>Practice in the tool:</h4>
-        <p>build the profit and loss statement for five years beside it, and reconcile</p>
-        <p>EBITDA to profit after tax by hand for one year</p>
-        <h4>This week’s assessed work: P2, The industry and company note.</h4>
-        <p>The brief, the deliverable</p>
-        <p>and the marking criteria are set out in full under The six projects.</p>
-        <h3>Week 3</h3>
-        <h4>Module 7: Cash Flow Statement</h4>
+            <li>introduction to business models</li>
+            <li>how a company generates revenue</li>
+            <li>products and services analysis</li>
+            <li>revenue sources</li>
+            <li>customer base and market share</li>
+            <li>competitive advantages</li>
+            <li>economic moat</li>
+            <li>management quality</li>
+            <li>promoter background and track record</li>
+            <li>corporate governance</li>
+            <li>promoter shareholding</li>
+            <li>institutional shareholding</li>
+            <li>pledging of shares</li>
+            <li>subsidiaries and joint ventures</li>
+            <li>business expansion and future growth plans</li>
+            <li>company SWOT analysis</li>
+          </ul>
+            <h5>Practice in the tool:</h5>
+          <p>fill in the business model, revenue sources, moat, management and</p>
+          <p>shareholding on one page from the annual report, noting anything pledged</p>
+            <h5>Module 5: Financial Statements: Balance Sheet</h5>
 <ul class="syllabus-list">
-          <li>meaning and importance</li>
-          <li>cash flow from operating activities</li>
-          <li>from investing activities</li>
-          <li>from financing activities</li>
-          <li>operating cash flow</li>
-          <li>free cash flow</li>
-          <li>capital expenditure</li>
-          <li>cash flow versus net profit</li>
-          <li>positive and negative cash flows</li>
-          <li>cash conversion cycle</li>
-          <li>cash flow quality analysis</li>
-          <li>practical cash flow analysis</li>
-        </ul>
-        <h4>Practice in the tool:</h4>
-        <p>add the cash flow statement, compute operating and free cash flow, and</p>
-        <p>mark every year where cash flow and profit disagreed</p>
-        <h4>Module 8: Financial Ratio Analysis</h4>
+            <li>introduction to financial statements</li>
+            <li>meaning and importance of a balance sheet</li>
+            <li>assets and their classification</li>
+            <li>current and non-current assets</li>
+            <li>fixed assets</li>
+            <li>intangible assets</li>
+            <li>liabilities and their classification</li>
+            <li>current and non-current liabilities</li>
+            <li>shareholders’ equity</li>
+            <li>share capital</li>
+            <li>reserves and surplus</li>
+            <li>borrowings and debt</li>
+            <li>working capital</li>
+            <li>understanding the balance sheet of a listed company</li>
+            <li>practical balance sheet analysis</li>
+          </ul>
+            <h5>Practice in the tool:</h5>
+          <p>build the balance sheet for five years in Excel from Screener and the</p>
+          <p>annual report, and check that assets equal liabilities plus equity in every year</p>
+            <h5>Module 6: Financial Statements: Profit and Loss Statement</h5>
 <ul class="syllabus-list">
-          <li>A. Profitability: gross profit margin</li>
-          <li>operating profit margin</li>
-          <li>EBITDA margin</li>
-          <li>net profit margin</li>
-          <li>return on equity</li>
-          <li>return on capital employed</li>
-          <li>return on assets</li>
-          <li>B. Liquidity: current ratio</li>
-          <li>quick ratio</li>
-          <li>cash ratio</li>
-          <li>C. Solvency: debt to equity</li>
-          <li>interest coverage</li>
-          <li>debt to assets</li>
-          <li>D. Valuation: price to earnings</li>
-          <li>price to book</li>
-          <li>price to sales</li>
-          <li>EV/EBITDA</li>
-          <li>PEG</li>
-          <li>dividend yield</li>
-          <li>earnings yield</li>
-          <li>E. Efficiency: inventory turnover</li>
-          <li>receivables turnover</li>
-          <li>asset turnover</li>
-          <li>working capital turnover</li>
-          <li>F. Per-share metrics: earnings per share</li>
-          <li>book value per share</li>
-          <li>cash flow per share</li>
-          <li>dividend per share</li>
-        </ul>
-        <h4>Practice in the tool:</h4>
-        <p>calculate every ratio in the list in one Excel workbook with a dashboard</p>
-        <p>sheet, and write one line on the five that matter most for this company</p>
-        <h4>Module 9: Valuation of Companies</h4>
+            <li>meaning</li>
+            <li>revenue from operations</li>
+            <li>other income</li>
+            <li>total income</li>
+            <li>cost of materials consumed</li>
+            <li>employee expenses</li>
+            <li>finance costs</li>
+            <li>depreciation and amortisation</li>
+            <li>operating expenses</li>
+            <li>EBITDA</li>
+            <li>EBIT</li>
+            <li>profit before tax</li>
+            <li>tax expenses</li>
+            <li>profit after tax</li>
+            <li>earnings per share</li>
+            <li>understanding profitability</li>
+            <li>practical P&amp;L analysis</li>
+          </ul>
+            <h5>Practice in the tool:</h5>
+          <p>build the profit and loss statement for five years beside it, and reconcile</p>
+          <p>EBITDA to profit after tax by hand for one year</p>
+            <h5>This week’s assessed work: P2, The industry and company note.</h5>
+          <p>The brief, the deliverable</p>
+          <p>and the marking criteria are set out in full under The six projects.</p>
+            <h4>Week 3</h4>
+            <h5>Module 7: Cash Flow Statement</h5>
 <ul class="syllabus-list">
-          <li>meaning of company valuation</li>
-          <li>intrinsic value calculation</li>
-          <li>market capitalisation</li>
-          <li>enterprise value</li>
-          <li>discounted cash flow</li>
-          <li>discount rate and cost of capital</li>
-          <li>weighted average cost of capital</li>
-          <li>terminal value</li>
-          <li>relative valuation</li>
-          <li>comparable company analysis</li>
-          <li>price to earnings valuation</li>
-          <li>price to book valuation</li>
-          <li>dividend discount model</li>
-          <li>margin of safety</li>
-          <li>fair value versus market value</li>
-          <li>identifying undervalued and overvalued stocks</li>
-        </ul>
-        <h4>Practice in the tool:</h4>
-        <p>build a DCF with an explicit discount rate and terminal value plus a relative</p>
-        <p>valuation on three peers, and produce a fair-value range</p>
-        <h4>This week’s assessed work: P3, The balance sheet and the profit and loss statement.</h4>
-        <p>The</p>
-        <p>brief, the deliverable and the marking criteria are set out in full under The six projects.</p>
-        <h3>Week 4</h3>
-        <h4>Module 10: Dividends and Shareholder Returns</h4>
+            <li>meaning and importance</li>
+            <li>cash flow from operating activities</li>
+            <li>from investing activities</li>
+            <li>from financing activities</li>
+            <li>operating cash flow</li>
+            <li>free cash flow</li>
+            <li>capital expenditure</li>
+            <li>cash flow versus net profit</li>
+            <li>positive and negative cash flows</li>
+            <li>cash conversion cycle</li>
+            <li>cash flow quality analysis</li>
+            <li>practical cash flow analysis</li>
+          </ul>
+            <h5>Practice in the tool:</h5>
+          <p>add the cash flow statement, compute operating and free cash flow, and</p>
+          <p>mark every year where cash flow and profit disagreed</p>
+            <h5>Module 8: Financial Ratio Analysis</h5>
 <ul class="syllabus-list">
-          <li>meaning of dividends</li>
-          <li>types of dividends</li>
-          <li>dividend yield</li>
-          <li>dividend payout ratio</li>
-          <li>dividend coverage ratio</li>
-          <li>dividend history</li>
-          <li>bonus shares</li>
-          <li>stock splits</li>
-          <li>rights issues</li>
-          <li>buybacks</li>
-          <li>total shareholder return</li>
-          <li>sustainable dividend investing</li>
-        </ul>
-        <h4>Practice in the tool:</h4>
-        <p>pull ten years of dividends, bonus issues, splits, rights issues and</p>
-        <p>buybacks, and compute the payout ratio and five-year total shareholder return</p>
-        <h4>Module 11: Advanced Financial Analysis</h4>
+            <li>A. Profitability: gross profit margin</li>
+            <li>operating profit margin</li>
+            <li>EBITDA margin</li>
+            <li>net profit margin</li>
+            <li>return on equity</li>
+            <li>return on capital employed</li>
+            <li>return on assets</li>
+            <li>B. Liquidity: current ratio</li>
+            <li>quick ratio</li>
+            <li>cash ratio</li>
+            <li>C. Solvency: debt to equity</li>
+            <li>interest coverage</li>
+            <li>debt to assets</li>
+            <li>D. Valuation: price to earnings</li>
+            <li>price to book</li>
+            <li>price to sales</li>
+            <li>EV/EBITDA</li>
+            <li>PEG</li>
+            <li>dividend yield</li>
+            <li>earnings yield</li>
+            <li>E. Efficiency: inventory turnover</li>
+            <li>receivables turnover</li>
+            <li>asset turnover</li>
+            <li>working capital turnover</li>
+            <li>F. Per-share metrics: earnings per share</li>
+            <li>book value per share</li>
+            <li>cash flow per share</li>
+            <li>dividend per share</li>
+          </ul>
+            <h5>Practice in the tool:</h5>
+          <p>calculate every ratio in the list in one Excel workbook with a dashboard</p>
+          <p>sheet, and write one line on the five that matter most for this company</p>
+            <h5>Module 9: Valuation of Companies</h5>
 <ul class="syllabus-list">
-          <li>financial statement manipulation</li>
-          <li>understanding earnings quality</li>
-          <li>related party transactions</li>
-          <li>auditor reports</li>
-          <li>contingent liabilities</li>
-          <li>off-balance-sheet items</li>
-          <li>working capital manipulation</li>
-          <li>promoter pledging analysis</li>
-          <li>forensic accounting</li>
-          <li>Beneish M-Score</li>
-          <li>Piotroski F-Score</li>
-          <li>Altman Z-Score</li>
-          <li>identifying financial red flags</li>
-          <li>detecting corporate governance risks</li>
-        </ul>
-        <h4>Practice in the tool:</h4>
-        <p>run the Beneish M-Score, the Piotroski F-Score and the Altman Z-Score</p>
-        <p>on the company and open a red-flag register</p>
-        <h4>Module 12: Practical Stock Research and Analysis</h4>
+            <li>meaning of company valuation</li>
+            <li>intrinsic value calculation</li>
+            <li>market capitalisation</li>
+            <li>enterprise value</li>
+            <li>discounted cash flow</li>
+            <li>discount rate and cost of capital</li>
+            <li>weighted average cost of capital</li>
+            <li>terminal value</li>
+            <li>relative valuation</li>
+            <li>comparable company analysis</li>
+            <li>price to earnings valuation</li>
+            <li>price to book valuation</li>
+            <li>dividend discount model</li>
+            <li>margin of safety</li>
+            <li>fair value versus market value</li>
+            <li>identifying undervalued and overvalued stocks</li>
+          </ul>
+            <h5>Practice in the tool:</h5>
+          <p>build a DCF with an explicit discount rate and terminal value plus a relative</p>
+          <p>valuation on three peers, and produce a fair-value range</p>
+            <h5>This week’s assessed work: P3, The balance sheet and the profit and loss statement.</h5>
+          <p>The</p>
+          <p>brief, the deliverable and the marking criteria are set out in full under The six projects.</p>
+            <h4>Week 4</h4>
+            <h5>Module 10: Dividends and Shareholder Returns</h5>
 <ul class="syllabus-list">
-          <li>how to select a company for analysis</li>
-          <li>reading annual reports</li>
-          <li>understanding quarterly results</li>
-          <li>analysing investor presentations</li>
-          <li>analysing concall transcripts</li>
-          <li>comparing competitor companies</li>
-          <li>analysing five-year financial performance</li>
-          <li>analysing ten-year business performance</li>
-          <li>understanding shareholding patterns</li>
-          <li>tracking institutional investors</li>
-          <li>analysing management commentary</li>
-          <li>preparing a company research report</li>
-          <li>creating a stock watchlist</li>
-          <li>developing an investment thesis</li>
-        </ul>
-        <h4>Practice in the tool:</h4>
-        <p>read the last four quarterly results, the latest investor presentation and one</p>
-        <p>concall transcript, and write a two-page research note with an investment thesis</p>
-        <h4>This week’s assessed work: P4, The cash flow and ratio workbook.</h4>
-        <p>The brief, the</p>
-        <p>deliverable and the marking criteria are set out in full under The six projects.</p>
-        <h3>Week 5</h3>
-        <h4>Module 13: Fundamental Analysis Using Digital Tools</h4>
+            <li>meaning of dividends</li>
+            <li>types of dividends</li>
+            <li>dividend yield</li>
+            <li>dividend payout ratio</li>
+            <li>dividend coverage ratio</li>
+            <li>dividend history</li>
+            <li>bonus shares</li>
+            <li>stock splits</li>
+            <li>rights issues</li>
+            <li>buybacks</li>
+            <li>total shareholder return</li>
+            <li>sustainable dividend investing</li>
+          </ul>
+            <h5>Practice in the tool:</h5>
+          <p>pull ten years of dividends, bonus issues, splits, rights issues and</p>
+          <p>buybacks, and compute the payout ratio and five-year total shareholder return</p>
+            <h5>Module 11: Advanced Financial Analysis</h5>
 <ul class="syllabus-list">
-          <li>introduction to stock research platforms</li>
-          <li>using Screener.in</li>
-          <li>using Moneycontrol</li>
-          <li>using Trendlyne</li>
-          <li>using Tijori Finance</li>
-          <li>using NSE and BSE websites</li>
-          <li>finding company annual reports</li>
-          <li>extracting financial data</li>
-          <li>fundamental analysis using Microsoft Excel</li>
-          <li>creating financial ratio dashboards</li>
-          <li>comparing multiple companies using Excel</li>
-          <li>using AI tools for financial research</li>
-          <li>verifying AI-generated financial information</li>
-        </ul>
-        <h4>Practice in the tool:</h4>
-        <p>look the same company up on Screener, Moneycontrol, Trendlyne, Tijori</p>
-        <p>and the NSE and BSE sites, record where the figures disagree, then build the Excel dashboard and verify one AI-generated fact against the filing</p>
-        <h4>Module 14: Portfolio Construction and Risk Management</h4>
+            <li>financial statement manipulation</li>
+            <li>understanding earnings quality</li>
+            <li>related party transactions</li>
+            <li>auditor reports</li>
+            <li>contingent liabilities</li>
+            <li>off-balance-sheet items</li>
+            <li>working capital manipulation</li>
+            <li>promoter pledging analysis</li>
+            <li>forensic accounting</li>
+            <li>Beneish M-Score</li>
+            <li>Piotroski F-Score</li>
+            <li>Altman Z-Score</li>
+            <li>identifying financial red flags</li>
+            <li>detecting corporate governance risks</li>
+          </ul>
+            <h5>Practice in the tool:</h5>
+          <p>run the Beneish M-Score, the Piotroski F-Score and the Altman Z-Score</p>
+          <p>on the company and open a red-flag register</p>
+            <h5>Module 12: Practical Stock Research and Analysis</h5>
 <ul class="syllabus-list">
-          <li>meaning of portfolio management</li>
-          <li>asset allocation</li>
-          <li>diversification</li>
-          <li>sector allocation</li>
-          <li>risk and return</li>
-          <li>systematic and unsystematic risk</li>
-          <li>concentration risk</li>
-          <li>fundamental reasons to sell a stock</li>
-          <li>portfolio rebalancing</li>
-          <li>long-term wealth creation</li>
-          <li>investment psychology</li>
-          <li>common investing mistakes</li>
-        </ul>
-        <h4>Practice in the tool:</h4>
-        <p>build a five-stock sample portfolio with sector weights and a written reason</p>
-        <p>for each, then write the three fundamental reasons you would sell each one</p>
-        <h4>Module 15: Live Projects and Case Studies</h4>
+            <li>how to select a company for analysis</li>
+            <li>reading annual reports</li>
+            <li>understanding quarterly results</li>
+            <li>analysing investor presentations</li>
+            <li>analysing concall transcripts</li>
+            <li>comparing competitor companies</li>
+            <li>analysing five-year financial performance</li>
+            <li>analysing ten-year business performance</li>
+            <li>understanding shareholding patterns</li>
+            <li>tracking institutional investors</li>
+            <li>analysing management commentary</li>
+            <li>preparing a company research report</li>
+            <li>creating a stock watchlist</li>
+            <li>developing an investment thesis</li>
+          </ul>
+            <h5>Practice in the tool:</h5>
+          <p>read the last four quarterly results, the latest investor presentation and one</p>
+          <p>concall transcript, and write a two-page research note with an investment thesis</p>
+            <h5>This week’s assessed work: P4, The cash flow and ratio workbook.</h5>
+          <p>The brief, the</p>
+          <p>deliverable and the marking criteria are set out in full under The six projects.</p>
+            <h4>Week 5</h4>
+            <h5>Module 13: Fundamental Analysis Using Digital Tools</h5>
 <ul class="syllabus-list">
-          <li>complete fundamental analysis of a large-cap company</li>
-          <li>of a bank</li>
-          <li>of an IT services company</li>
-          <li>of an FMCG company</li>
-          <li>of a company with high debt</li>
-          <li>of a high-growth company</li>
-          <li>comparing two companies from the same industry</li>
-          <li>identifying an undervalued company</li>
-          <li>analysing the stock of a company in distress</li>
-          <li>preparing a complete equity research report</li>
-          <li>creating a sample investment portfolio</li>
-          <li>presenting and defending an investment thesis</li>
-        </ul>
-        <h4>Practice in the tool:</h4>
-        <p>work two case studies of different company types end to end and present</p>
-        <p>one thesis to the class for challenge</p>
-        <h4>This week’s assessed work: P5, The valuation and dividend note.</h4>
-        <p>The brief, the deliverable</p>
-        <p>and the marking criteria are set out in full under The six projects.</p>
-        <h3>Week 6</h3>
-        <h4>Module 16: Integration: the research report handed over</h4>
+            <li>introduction to stock research platforms</li>
+            <li>using Screener.in</li>
+            <li>using Moneycontrol</li>
+            <li>using Trendlyne</li>
+            <li>using Tijori Finance</li>
+            <li>using NSE and BSE websites</li>
+            <li>finding company annual reports</li>
+            <li>extracting financial data</li>
+            <li>fundamental analysis using Microsoft Excel</li>
+            <li>creating financial ratio dashboards</li>
+            <li>comparing multiple companies using Excel</li>
+            <li>using AI tools for financial research</li>
+            <li>verifying AI-generated financial information</li>
+          </ul>
+            <h5>Practice in the tool:</h5>
+          <p>look the same company up on Screener, Moneycontrol, Trendlyne, Tijori</p>
+          <p>and the NSE and BSE sites, record where the figures disagree, then build the Excel dashboard and verify one AI-generated fact against the filing</p>
+            <h5>Module 14: Portfolio Construction and Risk Management</h5>
 <ul class="syllabus-list">
-          <li>No new technique. The student finishes the equity research report on the company followed all course, runs every block against it, states the limits in writing, and presents and defends the thesis to someone who has not seen the course, answering two questions. Then the portfolio is assembled with the marked rubrics and a five-minute walkthrough is recorded</li>
-        </ul>
-        <h4>Practice in the tool:</h4>
-        <p>finish the research report, run the full review against every block, and</p>
-        <p>present and defend it</p>
-        <h4>This week’s assessed work: P6, The forensic review and research report.</h4>
-        <p>The brief, the</p>
-        <p>deliverable and the marking criteria are set out in full under The six projects.</p>
-        <h3>Week 7</h3>
-        <h4>This week’s assessed work: Exercise, the tools comparison.</h4>
-        <p>Look the same company up</p>
-        <p>on Screener, Moneycontrol, Trendlyne, Tijori and the NSE and BSE sites. Record which figure each gives for revenue, profit and debt, where they disagree and why, then build the ratio dashboard in Excel and verify one AI-generated fact against the filing. Deliverable: A six-source comparison, an Excel dashboard and one verified fact. Marked on: Every source is used; the disagreements are explained; the AI claim is checked at source.</p>
-        <h3>Week 8</h3>
-        <h4>This week’s assessed work: Exercise, the portfolio and the case study defence.</h4>
-        <p>Build a</p>
-        <p>five-stock sample portfolio with sector weights and a written reason for each, then work two case studies of different company types end to end and defend one thesis in front of the class. Write the two questions you could not answer and the answers you found. Deliverable: A sample portfolio, two case studies and two answered questions. Marked on: The reasons are fundamental; both case studies are complete; the answers are sourced.</p>
-        <h2>The six projects</h2>
-        <p>The six projects are a ladder. Each one removes a support and adds a demand, and the six together become the portfolio an employer sees.</p>
-        <h3>P1: The economy note</h3>
-        <p>Set in week 1. Due at the end of week 1. For one listed company you will follow all course, write the economy note: where GDP growth, inflation, the repo rate and the currency have been for five years, where the cycle sits now, and how each of those moves the company’s revenue and costs. Name your source for every figure. Hand in two pages. In three sentences, say which economic variable matters most to this company and why.</p>
+            <li>meaning of portfolio management</li>
+            <li>asset allocation</li>
+            <li>diversification</li>
+            <li>sector allocation</li>
+            <li>risk and return</li>
+            <li>systematic and unsystematic risk</li>
+            <li>concentration risk</li>
+            <li>fundamental reasons to sell a stock</li>
+            <li>portfolio rebalancing</li>
+            <li>long-term wealth creation</li>
+            <li>investment psychology</li>
+            <li>common investing mistakes</li>
+          </ul>
+            <h5>Practice in the tool:</h5>
+          <p>build a five-stock sample portfolio with sector weights and a written reason</p>
+          <p>for each, then write the three fundamental reasons you would sell each one</p>
+            <h5>Module 15: Live Projects and Case Studies</h5>
 <ul class="syllabus-list">
-          <li>Deliverable: A two-page economy note with sources.</li>
-          <li>Marked on: Figures are sourced; the transmission to the company is specific; the priority is argued.</li>
-          <li>Time: 3 hours.</li>
-        </ul>
-        <h3>P2: The industry and company note</h3>
-        <p>Set in week 2. Due at the end of week 2. Write the industry and company note: the sector and its life cycle, Porter’s Five Forces, three named peers, then the company’s business model, revenue sources, customer base, moat, management and shareholding, with anything pledged. Hand in three pages. In three sentences, say what the industry tells you that the company’s own results do not.</p>
+            <li>complete fundamental analysis of a large-cap company</li>
+            <li>of a bank</li>
+            <li>of an IT services company</li>
+            <li>of an FMCG company</li>
+            <li>of a company with high debt</li>
+            <li>of a high-growth company</li>
+            <li>comparing two companies from the same industry</li>
+            <li>identifying an undervalued company</li>
+            <li>analysing the stock of a company in distress</li>
+            <li>preparing a complete equity research report</li>
+            <li>creating a sample investment portfolio</li>
+            <li>presenting and defending an investment thesis</li>
+          </ul>
+            <h5>Practice in the tool:</h5>
+          <p>work two case studies of different company types end to end and present</p>
+          <p>one thesis to the class for challenge</p>
+            <h5>This week’s assessed work: P5, The valuation and dividend note.</h5>
+          <p>The brief, the deliverable</p>
+          <p>and the marking criteria are set out in full under The six projects.</p>
+            <h4>Week 6</h4>
+            <h5>Module 16: Integration: the research report handed over</h5>
 <ul class="syllabus-list">
-          <li>Deliverable: A three-page industry and company note.</li>
-          <li>Marked on: The forces are applied, not listed; the moat is argued with evidence; the shareholding is checked.</li>
-          <li>Time: 3.5 hours.</li>
-        </ul>
-        <h3>P3: The balance sheet and the profit and loss statement</h3>
-        <p>Set in week 3. Due at the end of week 3. Build the balance sheet and the profit and loss statement for five years in one workbook from Screener and the annual report. Check that assets equal liabilities plus equity every year, reconcile EBITDA to profit after tax by hand for one year, and write half a page on the line that moved most. Hand in the workbook and the note.</p>
+            <li>No new technique. The student finishes the equity research report on the company followed all course, runs every block against it, states the limits in writing, and presents and defends the thesis to someone who has not seen the course, answering two questions. Then the portfolio is assembled with the marked rubrics and a five-minute walkthrough is recorded</li>
+          </ul>
+            <h5>Practice in the tool:</h5>
+          <p>finish the research report, run the full review against every block, and</p>
+          <p>present and defend it</p>
+            <h5>This week’s assessed work: P6, The forensic review and research report.</h5>
+          <p>The brief, the</p>
+          <p>deliverable and the marking criteria are set out in full under The six projects.</p>
+            <h4>Week 7</h4>
+            <h5>This week’s assessed work: Exercise, the tools comparison.</h5>
+          <p>Look the same company up</p>
+          <p>on Screener, Moneycontrol, Trendlyne, Tijori and the NSE and BSE sites. Record which figure each gives for revenue, profit and debt, where they disagree and why, then build the ratio dashboard in Excel and verify one AI-generated fact against the filing. Deliverable: A six-source comparison, an Excel dashboard and one verified fact. Marked on: Every source is used; the disagreements are explained; the AI claim is checked at source.</p>
+            <h4>Week 8</h4>
+            <h5>This week’s assessed work: Exercise, the portfolio and the case study defence.</h5>
+          <p>Build a</p>
+          <p>five-stock sample portfolio with sector weights and a written reason for each, then work two case studies of different company types end to end and defend one thesis in front of the class. Write the two questions you could not answer and the answers you found. Deliverable: A sample portfolio, two case studies and two answered questions. Marked on: The reasons are fundamental; both case studies are complete; the answers are sourced.</p>
+        </div>
+        <div class="tabpanel" role="tabpanel" id="panel-projects" aria-labelledby="tab-projects" tabindex="0">
+          <h2>Projects</h2>
+          <h3>The six projects</h3>
+          <p>The six projects are a ladder. Each one removes a support and adds a demand, and the six together become the portfolio an employer sees.</p>
+            <h4>P1: The economy note</h4>
+          <p>Set in week 1. Due at the end of week 1. For one listed company you will follow all course, write the economy note: where GDP growth, inflation, the repo rate and the currency have been for five years, where the cycle sits now, and how each of those moves the company’s revenue and costs. Name your source for every figure. Hand in two pages. In three sentences, say which economic variable matters most to this company and why.</p>
 <ul class="syllabus-list">
-          <li>Deliverable: A five-year workbook and half a page of commentary.</li>
-          <li>Marked on: The statements balance; the reconciliation works; the commentary is specific.</li>
-          <li>Time: 4 hours.</li>
-        </ul>
-        <h3>P4: The cash flow and ratio workbook</h3>
-        <p>Set in week 4. Due at the end of week 4. Add the cash flow statement, compute operating and free cash flow, mark the years where cash flow and profit disagreed, then calculate every ratio in the course list in one workbook with a dashboard sheet. Write one page on the five ratios that decide this company’s case and the two that are misleading in its industry. Hand in the workbook and the page.</p>
+            <li>Deliverable: A two-page economy note with sources.</li>
+            <li>Marked on: Figures are sourced; the transmission to the company is specific; the priority is argued.</li>
+            <li>Time: 3 hours.</li>
+          </ul>
+            <h4>P2: The industry and company note</h4>
+          <p>Set in week 2. Due at the end of week 2. Write the industry and company note: the sector and its life cycle, Porter’s Five Forces, three named peers, then the company’s business model, revenue sources, customer base, moat, management and shareholding, with anything pledged. Hand in three pages. In three sentences, say what the industry tells you that the company’s own results do not.</p>
 <ul class="syllabus-list">
-          <li>Deliverable: A workbook with cash flow, a ratio dashboard and a one-page reading.</li>
-          <li>Marked on: The cash flow reconciles; every ratio is calculated; the five are argued with evidence.</li>
-          <li>Time: 4 hours.</li>
-        </ul>
-        <h3>P5: The valuation and dividend note</h3>
-        <p>Set in week 5. Due at the end of week 5. Value the company two ways, a discounted cash flow with an explicit discount rate, growth and terminal value, and a relative valuation against three peers on P/E, P/B and EV/EBITDA. Then pull ten years of dividends, bonus issues, splits, rights issues and buybacks and compute the payout ratio and five-year total shareholder return. Produce a fair-value range with a margin of safety. Hand in the workbook and two pages.</p>
+            <li>Deliverable: A three-page industry and company note.</li>
+            <li>Marked on: The forces are applied, not listed; the moat is argued with evidence; the shareholding is checked.</li>
+            <li>Time: 3.5 hours.</li>
+          </ul>
+            <h4>P3: The balance sheet and the profit and loss statement</h4>
+          <p>Set in week 3. Due at the end of week 3. Build the balance sheet and the profit and loss statement for five years in one workbook from Screener and the annual report. Check that assets equal liabilities plus equity every year, reconcile EBITDA to profit after tax by hand for one year, and write half a page on the line that moved most. Hand in the workbook and the note.</p>
 <ul class="syllabus-list">
-          <li>Deliverable: A valuation workbook, a dividend history and a two-page note.</li>
-          <li>Marked on: Every assumption is stated; the range is defensible; the dividend record is complete.</li>
-          <li>Time: 4 hours.</li>
-        </ul>
-        <h3>P6: The forensic review and research report</h3>
-        <p>Set in week 6. Due at the end of week 6. Run the Beneish M-Score, the Piotroski F-Score and the Altman Z-Score on your company and open a red-flag register with what each flag would mean. Then write the equity research report: the economy, the industry, the company, the three statements, the ratios, the valuation, the dividend record, the red flags and an investment thesis with what would prove it wrong. Hand in the register, the report and the workbook. In three sentences, say what would make you sell.</p>
+            <li>Deliverable: A five-year workbook and half a page of commentary.</li>
+            <li>Marked on: The statements balance; the reconciliation works; the commentary is specific.</li>
+            <li>Time: 4 hours.</li>
+          </ul>
+            <h4>P4: The cash flow and ratio workbook</h4>
+          <p>Set in week 4. Due at the end of week 4. Add the cash flow statement, compute operating and free cash flow, mark the years where cash flow and profit disagreed, then calculate every ratio in the course list in one workbook with a dashboard sheet. Write one page on the five ratios that decide this company’s case and the two that are misleading in its industry. Hand in the workbook and the page.</p>
 <ul class="syllabus-list">
-          <li>Deliverable: A red-flag register, a research report and a workbook.</li>
-          <li>Marked on: The scores are computed correctly; every number traces to a source; the thesis is falsifiable.</li>
-          <li>Time: 6 hours.</li>
-        </ul>
-        <h2>Assessment and certificate</h2>
-        <p>Weights:</p>
+            <li>Deliverable: A workbook with cash flow, a ratio dashboard and a one-page reading.</li>
+            <li>Marked on: The cash flow reconciles; every ratio is calculated; the five are argued with evidence.</li>
+            <li>Time: 4 hours.</li>
+          </ul>
+            <h4>P5: The valuation and dividend note</h4>
+          <p>Set in week 5. Due at the end of week 5. Value the company two ways, a discounted cash flow with an explicit discount rate, growth and terminal value, and a relative valuation against three peers on P/E, P/B and EV/EBITDA. Then pull ten years of dividends, bonus issues, splits, rights issues and buybacks and compute the payout ratio and five-year total shareholder return. Produce a fair-value range with a margin of safety. Hand in the workbook and two pages.</p>
 <ul class="syllabus-list">
-          <li>Coursework, meaning the six projects and the weekly work: 40 percent.</li>
-          <li>Final practical, a task done live or recorded with a time limit: 30 percent.</li>
-          <li>Spoken walkthrough and questions on one project: 20 percent.</li>
-          <li>Attendance and participation: 10 percent.</li>
-        </ul>
-        <p>The pass rule:</p>
+            <li>Deliverable: A valuation workbook, a dividend history and a two-page note.</li>
+            <li>Marked on: Every assumption is stated; the range is defensible; the dividend record is complete.</li>
+            <li>Time: 4 hours.</li>
+          </ul>
+            <h4>P6: The forensic review and research report</h4>
+          <p>Set in week 6. Due at the end of week 6. Run the Beneish M-Score, the Piotroski F-Score and the Altman Z-Score on your company and open a red-flag register with what each flag would mean. Then write the equity research report: the economy, the industry, the company, the three statements, the ratios, the valuation, the dividend record, the red flags and an investment thesis with what would prove it wrong. Hand in the register, the report and the workbook. In three sentences, say what would make you sell.</p>
 <ul class="syllabus-list">
-          <li>40 percent or more overall, and</li>
-          <li>at least 40 percent on the final practical, and</li>
-          <li>all six projects submitted.</li>
-        </ul>
-        <p>Grades: Pass 40 to 54. Merit 55 to 69. Distinction 70 and above. The score is printed on the certificate, not only the grade. Feedback is spoken and comes within three days of each piece of work. The final practical is a 60-minute unseen task: given one company’s Screener page and three pages of its annual report, name the industry, compute four ratios, state one red flag and write the first paragraph of a research report. The certificate states the course name and level, the length and total hours, the date of completion, the overall score and grade, the assessment method in one line, the six project titles, a certificate ID, and the address accessibleknowledgehub@gmail.com for an employer to verify it.</p>
-        <h2>Accessibility</h2>
+            <li>Deliverable: A red-flag register, a research report and a workbook.</li>
+            <li>Marked on: The scores are computed correctly; every number traces to a source; the thesis is falsifiable.</li>
+            <li>Time: 6 hours.</li>
+          </ul>
+        </div>
+        <div class="tabpanel" role="tabpanel" id="panel-assignments" aria-labelledby="tab-assignments" tabindex="0">
+          <h2>Assignments</h2>
+          <h3>Assessment and certificate</h3>
+          <p>Weights:</p>
 <ul class="syllabus-list">
-          <li>The screen reader is on from the first minute of the first class. No lesson begins with “look at the screen”.</li>
-          <li>NVDA is the default; the JAWS route is given wherever the keys or the announcements differ.</li>
-          <li>Every task is keyboard only, taught as keys named aloud in order.</li>
-          <li>The student is taught to hear the context: the section heading, the year column, the line item, the ratio value and the note number.</li>
-          <li>Every handout is a tagged PDF or a Word file with real headings. Every chart, image or diagram that carries meaning has alt text, and the course teaches the student to write it.</li>
-          <li>Versions are pinned: Windows 11, NVDA 2024 or later, a browser, a free Screener account, Microsoft Excel or a spreadsheet application.</li>
-          <li>Extra time of 25 percent is given in every assessment by default, and more on request.</li>
-          <li>The final practical is done in the tool itself, with the examiner hearing the screen reader output. No task needs a mouse, colour, drag and drop, or an image-only question.</li>
-          <li>Class recordings and a written summary of each class are provided.</li>
-        </ul>
-        <p>Accessible Study Hub exists to teach this subject to visually impaired people, low vision people and people with disabilities. Every class in this course is built so that a visually impaired or low vision student can follow it from the first minute without asking for an exception: the screen reader is on, the keyboard does the work, and the material is written to be heard.</p>
-        <h2>What comes next</h2>
-        <p>Technical Analysis is the other half of the work and is sold separately, or with this course as a bundle. Advanced Stock Market covers orders, position sizing and records. Basics of Stock Market covers the mechanics. Mutual Funds, REITs, InvITs and ETFs is the route for a basket. This course does not repeat any of them. Fundamental Analysis and Technical Analysis are also sold together as one bundle for Rs 5,000 live and Rs 4,500 recorded. Bought separately they come to Rs 6,000 live and Rs 5,000 recorded, so the bundle saves Rs 1,000 live and Rs 500 recorded. The bundle covers both courses in full, the certificate names both, and a student may take either course on its own instead.</p>
-        <h2>Disclaimer</h2>
-        <p>This course is for education. It is not advice, and nothing in it is a recommendation to act in any particular way. Every decision a student takes with what they learn here is their own. This course is not investment advice and nothing in it is a recommendation to buy, hold or sell any security. No company is named as a suggestion. Markets carry risk, including the loss of the money invested.</p>
-        <h2>Final course outcome</h2>
-        <p>The student should be able to:</p>
+            <li>Coursework, meaning the six projects and the weekly work: 40 percent.</li>
+            <li>Final practical, a task done live or recorded with a time limit: 30 percent.</li>
+            <li>Spoken walkthrough and questions on one project: 20 percent.</li>
+            <li>Attendance and participation: 10 percent.</li>
+          </ul>
+          <p>The pass rule:</p>
 <ul class="syllabus-list">
-          <li>Understand the economy, industries and businesses.</li>
-          <li>Read and interpret financial statements.</li>
-          <li>Calculate and interpret important financial ratios.</li>
-          <li>Evaluate company management and corporate governance.</li>
-          <li>Estimate the intrinsic value of a company.</li>
-          <li>Identify potential investment opportunities.</li>
-          <li>Recognise financial risks and warning signs.</li>
-          <li>Use financial websites, Excel and AI tools for research.</li>
-          <li>Prepare professional company research reports.</li>
-          <li>Make informed and independent investment decisions.</li>
-        </ul>
-        <h2>Final assessment</h2>
-        <p>The final assessment is an MCQ test, a financial statement analysis task, a company valuation task and a live stock research project. Each part is marked separately and the four together carry the weight set out above.</p>
-        <h2>Disclaimer</h2>
-        <p>Accessible Study Hub exists to teach these ideas to visually impaired people and people with disabilities. The aim of this course is to make the stock market understandable and reachable for people who have too often been kept out of it, and to give them the knowledge to take part on their own terms. Nothing in this course forces anyone to invest. It is educational only. It is not investment advice, and nothing in it is a recommendation to buy, hold or sell any security. No company is named as a suggestion, and no case study is an endorsement of any business. Markets carry risk, including the loss of the money invested, and every decision a student takes is their own. Our goal is to make the stock market accessible for people with disabilities and visually impaired people.</p>
-        <h2>Contact and credits</h2>
-        <p>Accessible Study Hub, Hyderabad, India Email: accessibleknowledgehub@gmail.com Prepared by Vishal Jain.</p>
+            <li>40 percent or more overall, and</li>
+            <li>at least 40 percent on the final practical, and</li>
+            <li>all six projects submitted.</li>
+          </ul>
+          <p>Grades: Pass 40 to 54. Merit 55 to 69. Distinction 70 and above. The score is printed on the certificate, not only the grade. Feedback is spoken and comes within three days of each piece of work. The final practical is a 60-minute unseen task: given one company’s Screener page and three pages of its annual report, name the industry, compute four ratios, state one red flag and write the first paragraph of a research report. The certificate states the course name and level, the length and total hours, the date of completion, the overall score and grade, the assessment method in one line, the six project titles, a certificate ID, and the address accessibleknowledgehub@gmail.com for an employer to verify it.</p>
+          <h3>Final assessment</h3>
+          <p>The final assessment is an MCQ test, a financial statement analysis task, a company valuation task and a live stock research project. Each part is marked separately and the four together carry the weight set out above.</p>
+        </div>
+      </div>
+      <h2>Disclaimer</h2>
+          <p>This course is for education. It is not advice, and nothing in it is a recommendation to act in any particular way. Every decision a student takes with what they learn here is their own. This course is not investment advice and nothing in it is a recommendation to buy, hold or sell any security. No company is named as a suggestion. Markets carry risk, including the loss of the money invested.</p>
+      <h2>Disclaimer</h2>
+          <p>Accessible Study Hub exists to teach these ideas to visually impaired people and people with disabilities. The aim of this course is to make the stock market understandable and reachable for people who have too often been kept out of it, and to give them the knowledge to take part on their own terms. Nothing in this course forces anyone to invest. It is educational only. It is not investment advice, and nothing in it is a recommendation to buy, hold or sell any security. No company is named as a suggestion, and no case study is an endorsement of any business. Markets carry risk, including the loss of the money invested, and every decision a student takes is their own. Our goal is to make the stock market accessible for people with disabilities and visually impaired people.</p>
+      <h2>Contact and credits</h2>
+          <p>Accessible Study Hub, Hyderabad, India Email: accessibleknowledgehub@gmail.com Prepared by Vishal Jain.</p>
       </div>
       <h2>Sold as a bundle as well</h2>
       <p>Fundamental Analysis and Technical Analysis are also sold together: Rs 5,000 live or Rs 4,500 recorded for both.</p>

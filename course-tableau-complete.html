@@ -11,6 +11,7 @@
 /* Applied before the page paints, so a saved choice never flashes the wrong
    colours first. The controls themselves live in site.js. */
 (function () {
+  document.documentElement.className += ' js-tabs';
   try {
     var t = window.localStorage.getItem('ash-theme');
     var s = window.localStorage.getItem('ash-text');
@@ -231,459 +232,484 @@
         <p class="lead">The whole Tableau route in one programme, from a first chart to a published dashboard a business uses.</p>
       </div>
       <div class="syllabus">
-        <h2>About this course</h2>
-        <p>This is the full Tableau programme: twelve weeks from connecting to a spreadsheet to publishing a dashboard with security, refresh and a written handover. It covers connections and joins, calculations, table calculations, level of detail expressions, parameters, dashboard design, storytelling, publishing and governance. It assumes no prior Tableau. Students who already build dashboards should take a shorter route through the later modules. The six projects build one dashboard set for a small business, from a first chart to a handover that someone else can maintain.</p>
-        <h2>Course at a glance</h2>
+      <div class="course-buy">
+        <p class="course-price"><span class="visually-hidden">Rupees </span><span aria-hidden="true">Rs </span>5,000 <span class="price-mode">live with a group</span></p>
+        <p class="course-price"><span class="visually-hidden">Rupees </span><span aria-hidden="true">Rs </span>4,000 <span class="price-mode">recorded</span></p>
+        <!-- [BUY NOW BUTTON] Stage 3: a link to the enrolment form with this course and mode already filled in, plus "Or enrol by email" beside it. -->
+      </div>
+      <div class="course-tabs" data-course-tabs>
+        <div class="tablist" role="tablist" aria-label="Course sections">
+          <button type="button" role="tab" id="tab-overview" aria-controls="panel-overview" aria-selected="true" tabindex="0">Overview</button>
+          <button type="button" role="tab" id="tab-content" aria-controls="panel-content" aria-selected="false" tabindex="-1">Content</button>
+          <button type="button" role="tab" id="tab-projects" aria-controls="panel-projects" aria-selected="false" tabindex="-1">Projects</button>
+          <button type="button" role="tab" id="tab-assignments" aria-controls="panel-assignments" aria-selected="false" tabindex="-1">Assignments</button>
+        </div>
+        <div class="tabpanel" role="tabpanel" id="panel-overview" aria-labelledby="tab-overview" tabindex="0">
+          <h2>Overview</h2>
+          <h3>About this course</h3>
+          <p>This is the full Tableau programme: twelve weeks from connecting to a spreadsheet to publishing a dashboard with security, refresh and a written handover. It covers connections and joins, calculations, table calculations, level of detail expressions, parameters, dashboard design, storytelling, publishing and governance. It assumes no prior Tableau. Students who already build dashboards should take a shorter route through the later modules. The six projects build one dashboard set for a small business, from a first chart to a handover that someone else can maintain.</p>
+          <h3>Course at a glance</h3>
 <ul class="syllabus-list">
-          <li>Course: Tableau Complete</li>
-          <li>Group: Data and Programming</li>
-          <li>Level: Complete</li>
-          <li>Length: 3 months, 12 weeks</li>
-          <li>Total hours: about 195 hours of student work, of which 60 are live class hours</li>
-          <li>Classes: five one-hour classes a week, Monday to Friday, so 5 live hours a week</li>
-          <li>Weekend: Saturday and Sunday are for the week’s assignment. There are no classes at the weekend.</li>
-          <li>Class length: one hour</li>
-          <li>Modules: 24, two modules a week</li>
-          <li>Format: taught screen-reader first and keyboard only, and taken live, recorded, or one to one</li>
-          <li>Screen readers: NVDA 2024 or later on Windows 11, with the JAWS 2024 route given wherever the keys differ</li>
-          <li>Class size: 12 to 15 students</li>
-          <li>Teacher ratio: one teacher to 12 students, plus a teaching assistant above 12</li>
-          <li>Coursework: one piece of assessed work every week and six projects</li>
-          <li>Fee: Rs 5,000 live</li>
-          <li>Recorded: Rs 4,000</li>
-          <li>Self coaching, one to one: Rs 6,000</li>
-          <li>Status: Coming Soon</li>
-        </ul>
-        <h2>Three ways to take this course</h2>
+            <li>Course: Tableau Complete</li>
+            <li>Group: Data and Programming</li>
+            <li>Level: Complete</li>
+            <li>Length: 3 months, 12 weeks</li>
+            <li>Total hours: about 195 hours of student work, of which 60 are live class hours</li>
+            <li>Classes: five one-hour classes a week, Monday to Friday, so 5 live hours a week</li>
+            <li>Weekend: Saturday and Sunday are for the week’s assignment. There are no classes at the weekend.</li>
+            <li>Class length: one hour</li>
+            <li>Modules: 24, two modules a week</li>
+            <li>Format: taught screen-reader first and keyboard only, and taken live, recorded, or one to one</li>
+            <li>Screen readers: NVDA 2024 or later on Windows 11, with the JAWS 2024 route given wherever the keys differ</li>
+            <li>Class size: 12 to 15 students</li>
+            <li>Teacher ratio: one teacher to 12 students, plus a teaching assistant above 12</li>
+            <li>Coursework: one piece of assessed work every week and six projects</li>
+            <li>Fee: Rs 5,000 live</li>
+            <li>Recorded: Rs 4,000</li>
+            <li>Self coaching, one to one: Rs 6,000</li>
+            <li>Status: Coming Soon</li>
+          </ul>
+          <h3>Three ways to take this course</h3>
 <ul class="syllabus-list">
-          <li>Recorded. The classes are watched at any time, to suit the student’s own schedule.</li>
-          <li>Live stream with other members. The class runs live with a group, and the timing is decided by what suits the majority of that group.</li>
-          <li>Self coaching, one to one. The student works at a time they choose, to their own schedule, with the teacher to themselves.</li>
-        </ul>
-        <p>The three fees are in Course at a glance.</p>
-        <h2>What you will be able to do</h2>
+            <li>Recorded. The classes are watched at any time, to suit the student’s own schedule.</li>
+            <li>Live stream with other members. The class runs live with a group, and the timing is decided by what suits the majority of that group.</li>
+            <li>Self coaching, one to one. The student works at a time they choose, to their own schedule, with the teacher to themselves.</li>
+          </ul>
+          <p>The three fees are in Course at a glance.</p>
+          <h3>What you will be able to do</h3>
 <ul class="syllabus-list">
-          <li>Connect to a file, a folder and a database, and shape data before analysis.</li>
-          <li>Use joins, unions and relationships correctly and know which one a question needs.</li>
-          <li>Write calculated fields, table calculations and level of detail expressions.</li>
-          <li>Use parameters and filters so one dashboard answers several questions.</li>
-          <li>Build dashboards that read well with a screen reader, with titles that state findings.</li>
-          <li>Publish to Tableau Public or Server and share it safely.</li>
-          <li>Set up extract refresh, permissions and a data source that others can reuse.</li>
-          <li>Document a workbook so the next person can maintain it.</li>
-        </ul>
-        <h2>Prerequisites</h2>
+            <li>Connect to a file, a folder and a database, and shape data before analysis.</li>
+            <li>Use joins, unions and relationships correctly and know which one a question needs.</li>
+            <li>Write calculated fields, table calculations and level of detail expressions.</li>
+            <li>Use parameters and filters so one dashboard answers several questions.</li>
+            <li>Build dashboards that read well with a screen reader, with titles that state findings.</li>
+            <li>Publish to Tableau Public or Server and share it safely.</li>
+            <li>Set up extract refresh, permissions and a data source that others can reuse.</li>
+            <li>Document a workbook so the next person can maintain it.</li>
+          </ul>
+          <h3>Prerequisites</h3>
 <ul class="syllabus-list">
-          <li>You can use Windows with a screen reader and manage files.</li>
-          <li>You can read a spreadsheet: rows, columns, headers and a total.</li>
-          <li>You know what a database table is, or you are willing to learn it in week 1.</li>
-          <li>You have Tableau Desktop, Public Edition or a Creator licence, and Windows 11.</li>
-          <li>No programming experience is needed.</li>
-        </ul>
-        <h2>How the course is taught</h2>
+            <li>You can use Windows with a screen reader and manage files.</li>
+            <li>You can read a spreadsheet: rows, columns, headers and a total.</li>
+            <li>You know what a database table is, or you are willing to learn it in week 1.</li>
+            <li>You have Tableau Desktop, Public Edition or a Creator licence, and Windows 11.</li>
+            <li>No programming experience is needed.</li>
+          </ul>
+          <h3>How the course is taught</h3>
 <ul class="syllabus-list">
-          <li>Every class is demonstrated live with the screen reader speaking, and the student follows along on their own machine.</li>
-          <li>Every task is taught from the keyboard, with the keys named aloud in order. Nothing depends on a mouse, on colour, or on seeing the screen.</li>
-          <li>NVDA is the default screen reader. Where JAWS needs a different key or a different setting, both routes are given.</li>
-          <li>Every module carries a practice task in the tool. The modules in a week give that week’s practice, and the week’s single piece of assessed work is set out separately below them.</li>
-          <li>Every week carries one piece of assessed work. It is marked within three days with spoken feedback that names one thing to keep and one thing to change.</li>
-          <li>A failed project may be resubmitted once, within a week, and the resubmission is marked rather than the first attempt.</li>
-          <li>The student receives every handout as a tagged PDF or a Word file with real headings, so it can be navigated by heading with a screen reader.</li>
-        </ul>
-        <h2>Course outline</h2>
-        <p>The course runs for 12 weeks, two modules a week, and 60 one-hour classes. Classes run Monday to Friday, and Saturday and Sunday are for the week’s assignment. Module 1 is the introduction and starts from zero; the last module is integration, where no new technique is taught and the hardest task is done end to end.</p>
-        <h3>Week 1</h3>
-        <h4>Module 1: Introduction: what a dashboard is for, what Tableau is not, and what this</h4>
-        <h4>course will make you able to do</h4>
+            <li>Every class is demonstrated live with the screen reader speaking, and the student follows along on their own machine.</li>
+            <li>Every task is taught from the keyboard, with the keys named aloud in order. Nothing depends on a mouse, on colour, or on seeing the screen.</li>
+            <li>NVDA is the default screen reader. Where JAWS needs a different key or a different setting, both routes are given.</li>
+            <li>Every module carries a practice task in the tool. The modules in a week give that week’s practice, and the week’s single piece of assessed work is set out separately below them.</li>
+            <li>Every week carries one piece of assessed work. It is marked within three days with spoken feedback that names one thing to keep and one thing to change.</li>
+            <li>A failed project may be resubmitted once, within a week, and the resubmission is marked rather than the first attempt.</li>
+            <li>The student receives every handout as a tagged PDF or a Word file with real headings, so it can be navigated by heading with a screen reader.</li>
+          </ul>
+          <h3>Accessibility</h3>
 <ul class="syllabus-list">
-          <li>what a dashboard is for: one question answered for one reader, with the detail a reader can drill into if they need it</li>
-          <li>why it matters: a chart that is right at the top and wrong when filtered is worse than no chart, and a dashboard a team opens every week is how a small business actually sees itself</li>
-          <li>how this course goes about it: every class is done in Tableau Desktop by keyboard with a screen reader, with the data pane read in order and every chart described aloud as well as drawn</li>
-          <li>how Tableau differs from the thing it is usually confused with: it is not Power BI under another name, though both answer the same kind of question. Tableau builds a view from fields you place on shelves and computes at the level of detail you name, where Power BI builds a model first and writes measures in DAX, so a student who knows one relearns how the calculation is expressed. Nor is it a spreadsheet chart: the workbook holds a connection and a definition, not a copy of the numbers</li>
-          <li>the tools used, named: Tableau Desktop or Tableau Public, Tableau Prep for shaping, the data pane and shelves, calculated fields, level of detail expressions, parameters, the accessibility view, and NVDA 2024</li>
-          <li>two pieces of work this course makes possible: a sales dashboard a shop owner opens on a phone, and a published workbook a team uses to run a weekly review</li>
-          <li>what you must already be able to do, and what this course assumes from nothing</li>
-          <li>the vocabulary of the course defined once: data source, extract, dimension, measure, shelf, sheet, dashboard, story, calculation, parameter, filter</li>
-          <li>what this course will and will not make you able to do</li>
-          <li>the first task: connect to a supplied spreadsheet and put one measure on a view</li>
-        </ul>
-        <h4>Practice in the tool:</h4>
-        <p>connect to a supplied spreadsheet and put one measure on a view</p>
-        <h4>Module 2: Connecting to data</h4>
+            <li>The screen reader is on from the first minute of the first class. No lesson begins with “look at the screen”.</li>
+            <li>NVDA is the default; the JAWS route is given wherever the keys or the announcements differ.</li>
+            <li>Every task is keyboard only, taught as keys named aloud in order.</li>
+            <li>The student is taught to hear the context: the sheet name, the shelf a field sits on, the calculation name and the value shown.</li>
+            <li>Every handout is a tagged PDF or a Word file with real headings. Every chart, image or diagram that carries meaning has alt text, and the course teaches the student to write it.</li>
+            <li>Versions are pinned: Tableau Desktop (current release, Public or Creator licence), Windows 11, NVDA 2024 or later.</li>
+            <li>Extra time of 25 percent is given in every assessment by default, and more on request.</li>
+            <li>The final practical is done in the tool itself, with the examiner hearing the screen reader output. No task needs a mouse, colour, drag and drop, or an image-only question.</li>
+            <li>Class recordings and a written summary of each class are provided.</li>
+          </ul>
+          <p>Accessible Study Hub exists to teach this subject to visually impaired people, low vision people and people with disabilities. Every class in this course is built so that a visually impaired or low vision student can follow it from the first minute without asking for an exception: the screen reader is on, the keyboard does the work, and the material is written to be heard.</p>
+          <h3>What comes next</h3>
+          <p>Power BI Complete covers the same ground in Microsoft’s tool, and SQL Complete is the natural next step for anyone who wants to fix problems before they reach the dashboard. This is the complete Tableau programme.</p>
+        </div>
+        <div class="tabpanel" role="tabpanel" id="panel-content" aria-labelledby="tab-content" tabindex="0">
+          <h2>Content</h2>
+          <h3>Course outline</h3>
+          <p>The course runs for 12 weeks, two modules a week, and 60 one-hour classes. Classes run Monday to Friday, and Saturday and Sunday are for the week’s assignment. Module 1 is the introduction and starts from zero; the last module is integration, where no new technique is taught and the hardest task is done end to end.</p>
+            <h4>Week 1</h4>
+            <h5>Module 1: Introduction: what a dashboard is for, what Tableau is not, and what this</h5>
+            <h5>course will make you able to do</h5>
 <ul class="syllabus-list">
-          <li>Excel, CSV and text files</li>
-          <li>a folder of monthly files</li>
-          <li>a database with a server and credentials</li>
-          <li>live against extract and what each costs</li>
-          <li>saving a data source for reuse</li>
-        </ul>
-        <h4>Practice in the tool:</h4>
-        <p>connect to a file, a folder of monthly files and a database, and say what</p>
-        <p>each connection costs in freshness and speed</p>
-        <h4>Module 3: Shaping data before analysis</h4>
+            <li>what a dashboard is for: one question answered for one reader, with the detail a reader can drill into if they need it</li>
+            <li>why it matters: a chart that is right at the top and wrong when filtered is worse than no chart, and a dashboard a team opens every week is how a small business actually sees itself</li>
+            <li>how this course goes about it: every class is done in Tableau Desktop by keyboard with a screen reader, with the data pane read in order and every chart described aloud as well as drawn</li>
+            <li>how Tableau differs from the thing it is usually confused with: it is not Power BI under another name, though both answer the same kind of question. Tableau builds a view from fields you place on shelves and computes at the level of detail you name, where Power BI builds a model first and writes measures in DAX, so a student who knows one relearns how the calculation is expressed. Nor is it a spreadsheet chart: the workbook holds a connection and a definition, not a copy of the numbers</li>
+            <li>the tools used, named: Tableau Desktop or Tableau Public, Tableau Prep for shaping, the data pane and shelves, calculated fields, level of detail expressions, parameters, the accessibility view, and NVDA 2024</li>
+            <li>two pieces of work this course makes possible: a sales dashboard a shop owner opens on a phone, and a published workbook a team uses to run a weekly review</li>
+            <li>what you must already be able to do, and what this course assumes from nothing</li>
+            <li>the vocabulary of the course defined once: data source, extract, dimension, measure, shelf, sheet, dashboard, story, calculation, parameter, filter</li>
+            <li>what this course will and will not make you able to do</li>
+            <li>the first task: connect to a supplied spreadsheet and put one measure on a view</li>
+          </ul>
+            <h5>Practice in the tool:</h5>
+          <p>connect to a supplied spreadsheet and put one measure on a view</p>
+            <h5>Module 2: Connecting to data</h5>
 <ul class="syllabus-list">
-          <li>The data interpreter for a messy sheet</li>
-          <li>pivot from wide to long</li>
-          <li>split and merge</li>
-          <li>changing a data type</li>
-          <li>hiding fields a reader should not see</li>
-          <li>naming fields so they read well</li>
-        </ul>
-        <h4>Practice in the tool:</h4>
-        <p>run the data interpreter on a messy sheet, pivot it from wide to long, fix the</p>
-        <p>types, and hide what a reader should not see</p>
-        <h4>This week’s assessed work: P1, The first view.</h4>
-        <p>The brief, the deliverable and the marking</p>
-        <p>criteria are set out in full under The six projects.</p>
-        <h3>Week 2</h3>
-        <h4>Module 4: Dimensions, measures and the view</h4>
+            <li>Excel, CSV and text files</li>
+            <li>a folder of monthly files</li>
+            <li>a database with a server and credentials</li>
+            <li>live against extract and what each costs</li>
+            <li>saving a data source for reuse</li>
+          </ul>
+            <h5>Practice in the tool:</h5>
+          <p>connect to a file, a folder of monthly files and a database, and say what</p>
+          <p>each connection costs in freshness and speed</p>
+            <h5>Module 3: Shaping data before analysis</h5>
 <ul class="syllabus-list">
-          <li>Blue and green fields</li>
-          <li>discrete against continuous</li>
-          <li>rows and columns</li>
-          <li>the marks card</li>
-          <li>a bar, a line and a text table</li>
-          <li>sorting and top N</li>
-          <li>formatting a number</li>
-        </ul>
-        <h4>Practice in the tool:</h4>
-        <p>build a bar, a line and a text table from the same measure, and say which</p>
-        <p>one answers the question</p>
-        <h4>Module 5: Aggregation and disaggregation</h4>
+            <li>The data interpreter for a messy sheet</li>
+            <li>pivot from wide to long</li>
+            <li>split and merge</li>
+            <li>changing a data type</li>
+            <li>hiding fields a reader should not see</li>
+            <li>naming fields so they read well</li>
+          </ul>
+            <h5>Practice in the tool:</h5>
+          <p>run the data interpreter on a messy sheet, pivot it from wide to long, fix the</p>
+          <p>types, and hide what a reader should not see</p>
+            <h5>This week’s assessed work: P1, The first view.</h5>
+          <p>The brief, the deliverable and the marking</p>
+          <p>criteria are set out in full under The six projects.</p>
+            <h4>Week 2</h4>
+            <h5>Module 4: Dimensions, measures and the view</h5>
 <ul class="syllabus-list">
-          <li>Sum, average, count and count distinct</li>
-          <li>what the default aggregation does to a total</li>
-          <li>disaggregating to row level</li>
-          <li>why an average of averages is wrong</li>
-        </ul>
-        <h4>Practice in the tool:</h4>
-        <p>show the same number at three levels of aggregation, and prove where</p>
-        <p>the average of averages goes wrong</p>
-        <h4>Module 6: Joins, unions and relationships</h4>
+            <li>Blue and green fields</li>
+            <li>discrete against continuous</li>
+            <li>rows and columns</li>
+            <li>the marks card</li>
+            <li>a bar, a line and a text table</li>
+            <li>sorting and top N</li>
+            <li>formatting a number</li>
+          </ul>
+            <h5>Practice in the tool:</h5>
+          <p>build a bar, a line and a text table from the same measure, and say which</p>
+          <p>one answers the question</p>
+            <h5>Module 5: Aggregation and disaggregation</h5>
 <ul class="syllabus-list">
-          <li>Inner, left and full joins and when each is right</li>
-          <li>a union for monthly files</li>
-          <li>relationships between tables in the new model</li>
-          <li>a duplicate key and what it does to a total</li>
-        </ul>
-        <h4>Practice in the tool:</h4>
-        <p>join two supplied tables, union the monthly files, and show what a</p>
-        <p>duplicate key does to a total</p>
-        <h4>This week’s assessed work: Exercise, the clean source.</h4>
-        <p>A supplier’s sheet has a merged</p>
-        <p>header, a text date and a currency symbol in the amount. Clean it in the data source and write down each change. Hand in the workbook and the list. Deliverable: A cleaned data source and a change list. Marked on: Each change is justified; types are right; nothing is edited by hand.</p>
-        <h3>Week 3</h3>
-        <h4>Module 7: Calculated fields</h4>
+            <li>Sum, average, count and count distinct</li>
+            <li>what the default aggregation does to a total</li>
+            <li>disaggregating to row level</li>
+            <li>why an average of averages is wrong</li>
+          </ul>
+            <h5>Practice in the tool:</h5>
+          <p>show the same number at three levels of aggregation, and prove where</p>
+          <p>the average of averages goes wrong</p>
+            <h5>Module 6: Joins, unions and relationships</h5>
 <ul class="syllabus-list">
-          <li>Row-level calculations</li>
-          <li>string and date functions</li>
-          <li>IF and CASE</li>
-          <li>a boolean flag</li>
-          <li>a ratio with a zero guard</li>
-          <li>naming and describing a calculation for the next person</li>
-        </ul>
-        <h4>Practice in the tool:</h4>
-        <p>write a ratio with a zero guard, a CASE label and a date calculation, each</p>
-        <p>with a description for the next person</p>
-        <h4>Module 8: Table calculations</h4>
+            <li>Inner, left and full joins and when each is right</li>
+            <li>a union for monthly files</li>
+            <li>relationships between tables in the new model</li>
+            <li>a duplicate key and what it does to a total</li>
+          </ul>
+            <h5>Practice in the tool:</h5>
+          <p>join two supplied tables, union the monthly files, and show what a</p>
+          <p>duplicate key does to a total</p>
+            <h5>This week’s assessed work: Exercise, the clean source.</h5>
+          <p>A supplier’s sheet has a merged</p>
+          <p>header, a text date and a currency symbol in the amount. Clean it in the data source and write down each change. Hand in the workbook and the list. Deliverable: A cleaned data source and a change list. Marked on: Each change is justified; types are right; nothing is edited by hand.</p>
+            <h4>Week 3</h4>
+            <h5>Module 7: Calculated fields</h5>
 <ul class="syllabus-list">
-          <li>What a table calculation runs over</li>
-          <li>running total, percent of total, difference and moving average</li>
-          <li>compute using and the direction it changes</li>
-          <li>the classic mistake of a table calculation in a filter</li>
-        </ul>
-        <h4>Practice in the tool:</h4>
-        <p>build a running total, a percent of total and a moving average, then change</p>
-        <p>the compute-using direction to show what breaks</p>
-        <h4>Module 9: Level of detail expressions</h4>
+            <li>Row-level calculations</li>
+            <li>string and date functions</li>
+            <li>IF and CASE</li>
+            <li>a boolean flag</li>
+            <li>a ratio with a zero guard</li>
+            <li>naming and describing a calculation for the next person</li>
+          </ul>
+            <h5>Practice in the tool:</h5>
+          <p>write a ratio with a zero guard, a CASE label and a date calculation, each</p>
+          <p>with a description for the next person</p>
+            <h5>Module 8: Table calculations</h5>
 <ul class="syllabus-list">
-          <li>FIXED, INCLUDE and EXCLUDE</li>
-          <li>a customer-level total shown at order level</li>
-          <li>a cohort count</li>
-          <li>when a LOD beats a table calculation</li>
-          <li>performance and where to put the calculation</li>
-        </ul>
-        <h4>Practice in the tool:</h4>
-        <p>build a customer-level total shown at order level with FIXED and one with</p>
-        <p>EXCLUDE, and say which you needed</p>
-        <h4>This week’s assessed work: P2, The joined model.</h4>
-        <p>The brief, the deliverable and the</p>
-        <p>marking criteria are set out in full under The six projects.</p>
-        <h3>Week 4</h3>
-        <h4>Module 10: Parameters and dynamic views</h4>
+            <li>What a table calculation runs over</li>
+            <li>running total, percent of total, difference and moving average</li>
+            <li>compute using and the direction it changes</li>
+            <li>the classic mistake of a table calculation in a filter</li>
+          </ul>
+            <h5>Practice in the tool:</h5>
+          <p>build a running total, a percent of total and a moving average, then change</p>
+          <p>the compute-using direction to show what breaks</p>
+            <h5>Module 9: Level of detail expressions</h5>
 <ul class="syllabus-list">
-          <li>A parameter for a top-N</li>
-          <li>a parameter to switch a measure</li>
-          <li>a parameter for a date range</li>
-          <li>filter actions</li>
-          <li>what a reader can change and what they should not</li>
-        </ul>
-        <h4>Practice in the tool:</h4>
-        <p>build a top-N parameter and a measure switcher, and set what a reader</p>
-        <p>may change</p>
-        <h4>Module 11: Dashboard design</h4>
+            <li>FIXED, INCLUDE and EXCLUDE</li>
+            <li>a customer-level total shown at order level</li>
+            <li>a cohort count</li>
+            <li>when a LOD beats a table calculation</li>
+            <li>performance and where to put the calculation</li>
+          </ul>
+            <h5>Practice in the tool:</h5>
+          <p>build a customer-level total shown at order level with FIXED and one with</p>
+          <p>EXCLUDE, and say which you needed</p>
+            <h5>This week’s assessed work: P2, The joined model.</h5>
+          <p>The brief, the deliverable and the</p>
+          <p>marking criteria are set out in full under The six projects.</p>
+            <h4>Week 4</h4>
+            <h5>Module 10: Parameters and dynamic views</h5>
 <ul class="syllabus-list">
-          <li>One question per dashboard</li>
-          <li>layout containers</li>
-          <li>sizing for a phone and a projector</li>
-          <li>a title that states the finding</li>
-          <li>colour with a reason</li>
-          <li>the accessibility view</li>
-          <li>alt text and tab order</li>
-          <li>what a reader sees in the first ten seconds</li>
-        </ul>
-        <h4>Practice in the tool:</h4>
-        <p>build one dashboard to the one-question rule, size it for a phone, add alt</p>
-        <p>text and check the tab order</p>
-        <h4>Module 12: Actions, tooltips and drill paths</h4>
+            <li>A parameter for a top-N</li>
+            <li>a parameter to switch a measure</li>
+            <li>a parameter for a date range</li>
+            <li>filter actions</li>
+            <li>what a reader can change and what they should not</li>
+          </ul>
+            <h5>Practice in the tool:</h5>
+          <p>build a top-N parameter and a measure switcher, and set what a reader</p>
+          <p>may change</p>
+            <h5>Module 11: Dashboard design</h5>
 <ul class="syllabus-list">
-          <li>Filter and highlight actions</li>
-          <li>a tooltip that adds a number rather than repeating one</li>
-          <li>a drill path through region to city</li>
-          <li>a parameter action</li>
-          <li>what makes an interaction discoverable with a screen reader</li>
-        </ul>
-        <h4>Practice in the tool:</h4>
-        <p>add a filter action, a tooltip that adds a number, and a drill path through</p>
-        <p>region to city</p>
-        <h4>This week’s assessed work: Exercise, the calculation set.</h4>
-        <p>The owner asks for revenue,</p>
-        <p>order count and average order value. Build all three as calculated fields and check each against a hand count on ten rows. Deliverable: Three calculated fields and a ten-row check. Marked on: Aggregation is explicit; the average handles a blank; the check matches.</p>
-        <h3>Week 5</h3>
-        <h4>Module 13: Publishing and permissions</h4>
+            <li>One question per dashboard</li>
+            <li>layout containers</li>
+            <li>sizing for a phone and a projector</li>
+            <li>a title that states the finding</li>
+            <li>colour with a reason</li>
+            <li>the accessibility view</li>
+            <li>alt text and tab order</li>
+            <li>what a reader sees in the first ten seconds</li>
+          </ul>
+            <h5>Practice in the tool:</h5>
+          <p>build one dashboard to the one-question rule, size it for a phone, add alt</p>
+          <p>text and check the tab order</p>
+            <h5>Module 12: Actions, tooltips and drill paths</h5>
 <ul class="syllabus-list">
-          <li>Tableau Public against Server or Cloud</li>
-          <li>what Public means for confidential data</li>
-          <li>projects and permissions</li>
-          <li>a subscription</li>
-          <li>embedding</li>
-          <li>who can download the underlying data</li>
-        </ul>
-        <h4>Practice in the tool:</h4>
-        <p>publish the workbook with permissions, and write what Tableau Public</p>
-        <p>would have exposed instead</p>
-        <h4>Module 14: Extracts, refresh and performance</h4>
+            <li>Filter and highlight actions</li>
+            <li>a tooltip that adds a number rather than repeating one</li>
+            <li>a drill path through region to city</li>
+            <li>a parameter action</li>
+            <li>what makes an interaction discoverable with a screen reader</li>
+          </ul>
+            <h5>Practice in the tool:</h5>
+          <p>add a filter action, a tooltip that adds a number, and a drill path through</p>
+          <p>region to city</p>
+            <h5>This week’s assessed work: Exercise, the calculation set.</h5>
+          <p>The owner asks for revenue,</p>
+          <p>order count and average order value. Build all three as calculated fields and check each against a hand count on ten rows. Deliverable: Three calculated fields and a ten-row check. Marked on: Aggregation is explicit; the average handles a blank; the check matches.</p>
+            <h4>Week 5</h4>
+            <h5>Module 13: Publishing and permissions</h5>
 <ul class="syllabus-list">
-          <li>Extract against live</li>
-          <li>a refresh schedule</li>
-          <li>extract filters</li>
-          <li>finding a slow view with the performance recorder</li>
-          <li>reducing marks</li>
-          <li>a workbook that opens in seconds</li>
-        </ul>
-        <h4>Practice in the tool:</h4>
-        <p>create an extract with a filter, schedule the refresh, and record the</p>
-        <p>performance recorder’s slowest view</p>
-        <h4>Module 15: Governance and documentation</h4>
+            <li>Tableau Public against Server or Cloud</li>
+            <li>what Public means for confidential data</li>
+            <li>projects and permissions</li>
+            <li>a subscription</li>
+            <li>embedding</li>
+            <li>who can download the underlying data</li>
+          </ul>
+            <h5>Practice in the tool:</h5>
+          <p>publish the workbook with permissions, and write what Tableau Public</p>
+          <p>would have exposed instead</p>
+            <h5>Module 14: Extracts, refresh and performance</h5>
 <ul class="syllabus-list">
-          <li>A published data source others reuse</li>
-          <li>naming and descriptions</li>
-          <li>certified data sources</li>
-          <li>a workbook guide</li>
-          <li>a data dictionary</li>
-          <li>who owns the refresh</li>
-        </ul>
-        <h4>Practice in the tool:</h4>
-        <p>build a published data source others reuse, and write the workbook guide</p>
-        <p>and the data dictionary</p>
-        <h4>This week’s assessed work: Exercise, the chart audit.</h4>
-        <p>Audit three charts from a supplied</p>
-        <p>annual report for a truncated axis, a missing denominator and a misleading average. Write one plain paragraph per chart. Deliverable: Three short audits. Marked on: Each fault is identified; each paragraph is plain.</p>
-        <h3>Week 6</h3>
-        <h4>Module 16: Project week: the small business dashboard</h4>
+            <li>Extract against live</li>
+            <li>a refresh schedule</li>
+            <li>extract filters</li>
+            <li>finding a slow view with the performance recorder</li>
+            <li>reducing marks</li>
+            <li>a workbook that opens in seconds</li>
+          </ul>
+            <h5>Practice in the tool:</h5>
+          <p>create an extract with a filter, schedule the refresh, and record the</p>
+          <p>performance recorder’s slowest view</p>
+            <h5>Module 15: Governance and documentation</h5>
 <ul class="syllabus-list">
-          <li>No new technique. The student takes the supplied shop data from a first chart to a published, permissioned dashboard, then reconciles it and writes the guide</li>
-        </ul>
-        <h4>Practice in the tool:</h4>
-        <p>take the supplied shop data from a first chart to a published, permissioned</p>
-        <p>dashboard, reconcile it and write the guide</p>
-        <h4>Module 17: Working with a real spreadsheet mess</h4>
+            <li>A published data source others reuse</li>
+            <li>naming and descriptions</li>
+            <li>certified data sources</li>
+            <li>a workbook guide</li>
+            <li>a data dictionary</li>
+            <li>who owns the refresh</li>
+          </ul>
+            <h5>Practice in the tool:</h5>
+          <p>build a published data source others reuse, and write the workbook guide</p>
+          <p>and the data dictionary</p>
+            <h5>This week’s assessed work: Exercise, the chart audit.</h5>
+          <p>Audit three charts from a supplied</p>
+          <p>annual report for a truncated axis, a missing denominator and a misleading average. Write one plain paragraph per chart. Deliverable: Three short audits. Marked on: Each fault is identified; each paragraph is plain.</p>
+            <h4>Week 6</h4>
+            <h5>Module 16: Project week: the small business dashboard</h5>
 <ul class="syllabus-list">
-          <li>Three months of exports with different headers, a merged cell, a text date and a currency symbol</li>
-          <li>a repeatable routine in Tableau Prep or in the data source</li>
-          <li>what to fix at source</li>
-        </ul>
-        <h4>Practice in the tool:</h4>
-        <p>clean three months of exports with different headers, a merged cell, a text</p>
-        <p>date and a currency symbol, and say what you would fix at source</p>
-        <h4>Module 18: Asking better questions of data</h4>
+            <li>No new technique. The student takes the supplied shop data from a first chart to a published, permissioned dashboard, then reconciles it and writes the guide</li>
+          </ul>
+            <h5>Practice in the tool:</h5>
+          <p>take the supplied shop data from a first chart to a published, permissioned</p>
+          <p>dashboard, reconcile it and write the guide</p>
+            <h5>Module 17: Working with a real spreadsheet mess</h5>
 <ul class="syllabus-list">
-          <li>Turning a vague request into a question a dashboard can answer</li>
-          <li>agreeing a definition before building</li>
-          <li>two departments, two definitions of revenue</li>
-          <li>the one-page definition sheet</li>
-        </ul>
-        <h4>Practice in the tool:</h4>
-        <p>turn one vague request into a question the dashboard can answer, and</p>
-        <p>write the one-page definition sheet</p>
-        <h4>This week’s assessed work: P3, The published dashboard.</h4>
-        <p>The brief, the deliverable and</p>
-        <p>the marking criteria are set out in full under The six projects.</p>
-        <h3>Week 7</h3>
-        <h4>Module 19: Reading a chart honestly</h4>
+            <li>Three months of exports with different headers, a merged cell, a text date and a currency symbol</li>
+            <li>a repeatable routine in Tableau Prep or in the data source</li>
+            <li>what to fix at source</li>
+          </ul>
+            <h5>Practice in the tool:</h5>
+          <p>clean three months of exports with different headers, a merged cell, a text</p>
+          <p>date and a currency symbol, and say what you would fix at source</p>
+            <h5>Module 18: Asking better questions of data</h5>
 <ul class="syllabus-list">
-          <li>A truncated axis</li>
-          <li>a missing denominator</li>
-          <li>an average that hides a distribution</li>
-          <li>a percentage of a small number</li>
-          <li>a comparison across unequal groups</li>
-          <li>checking a chart someone sends you</li>
-        </ul>
-        <h4>Practice in the tool:</h4>
-        <p>take five supplied charts and write what each one hides</p>
-        <h4>Module 20: Data protection in dashboards</h4>
+            <li>Turning a vague request into a question a dashboard can answer</li>
+            <li>agreeing a definition before building</li>
+            <li>two departments, two definitions of revenue</li>
+            <li>the one-page definition sheet</li>
+          </ul>
+            <h5>Practice in the tool:</h5>
+          <p>turn one vague request into a question the dashboard can answer, and</p>
+          <p>write the one-page definition sheet</p>
+            <h5>This week’s assessed work: P3, The published dashboard.</h5>
+          <p>The brief, the deliverable and</p>
+          <p>the marking criteria are set out in full under The six projects.</p>
+            <h4>Week 7</h4>
+            <h5>Module 19: Reading a chart honestly</h5>
 <ul class="syllabus-list">
-          <li>Personal data on a view</li>
-          <li>what a screenshot reveals</li>
-          <li>user filters as a control</li>
-          <li>sharing outside the organisation</li>
-          <li>what to check before publishing</li>
-        </ul>
-        <h4>Practice in the tool:</h4>
-        <p>audit your own dashboard for personal data, and write what a screenshot</p>
-        <p>of it would reveal</p>
-        <h4>Module 21: Working with a database</h4>
+            <li>A truncated axis</li>
+            <li>a missing denominator</li>
+            <li>an average that hides a distribution</li>
+            <li>a percentage of a small number</li>
+            <li>a comparison across unequal groups</li>
+            <li>checking a chart someone sends you</li>
+          </ul>
+            <h5>Practice in the tool:</h5>
+          <p>take five supplied charts and write what each one hides</p>
+            <h5>Module 20: Data protection in dashboards</h5>
 <ul class="syllabus-list">
-          <li>Tables, views and a custom SQL query</li>
-          <li>connecting read-only</li>
-          <li>why a view is often better</li>
-          <li>asking the administrator for what you need</li>
-          <li>describing a slow query</li>
-        </ul>
-        <h4>Practice in the tool:</h4>
-        <p>connect read-only, use a view rather than a table, and write the request</p>
-        <p>you would send the administrator</p>
-        <h4>This week’s assessed work: Exercise, the table calculation check.</h4>
-        <p>Build a running total and</p>
-        <p>a percent of total, then break each by changing the compute-using direction and record what happens. Hand in the workbook and the record. Deliverable: A workbook with two table calculations and a record of the direction test. Marked on: Both calculations are correct in the intended direction; the record shows the effect.</p>
-        <h3>Week 8</h3>
-        <h4>Module 22: Errors, blanks and reconciliation</h4>
+            <li>Personal data on a view</li>
+            <li>what a screenshot reveals</li>
+            <li>user filters as a control</li>
+            <li>sharing outside the organisation</li>
+            <li>what to check before publishing</li>
+          </ul>
+            <h5>Practice in the tool:</h5>
+          <p>audit your own dashboard for personal data, and write what a screenshot</p>
+          <p>of it would reveal</p>
+            <h5>Module 21: Working with a database</h5>
 <ul class="syllabus-list">
-          <li>Null against zero</li>
-          <li>a divide-by-zero</li>
-          <li>a text value in a number field</li>
-          <li>a duplicate</li>
-          <li>a reconciliation sheet that catches each</li>
-          <li>what to do when the numbers do not match</li>
-        </ul>
-        <h4>Practice in the tool:</h4>
-        <p>find the null, the divide-by-zero and the duplicate in a supplied workbook,</p>
-        <p>and build the reconciliation sheet</p>
-        <h4>Module 23: Building a portfolio of dashboards</h4>
+            <li>Tables, views and a custom SQL query</li>
+            <li>connecting read-only</li>
+            <li>why a view is often better</li>
+            <li>asking the administrator for what you need</li>
+            <li>describing a slow query</li>
+          </ul>
+            <h5>Practice in the tool:</h5>
+          <p>connect read-only, use a view rather than a table, and write the request</p>
+          <p>you would send the administrator</p>
+            <h5>This week’s assessed work: Exercise, the table calculation check.</h5>
+          <p>Build a running total and</p>
+          <p>a percent of total, then break each by changing the compute-using direction and record what happens. Hand in the workbook and the record. Deliverable: A workbook with two table calculations and a record of the direction test. Marked on: Both calculations are correct in the intended direction; the record shows the effect.</p>
+            <h4>Week 8</h4>
+            <h5>Module 22: Errors, blanks and reconciliation</h5>
 <ul class="syllabus-list">
-          <li>Three dashboards that show different skills</li>
-          <li>what to write about each</li>
-          <li>screenshots a screen reader can describe</li>
-          <li>a one-page index</li>
-          <li>describing a dashboard in an interview</li>
-        </ul>
-        <h4>Practice in the tool:</h4>
-        <p>put three dashboards together with a one-page index and a note on what</p>
-        <p>each one proves</p>
-        <h4>Module 24: Integration: the workbook handed over</h4>
+            <li>Null against zero</li>
+            <li>a divide-by-zero</li>
+            <li>a text value in a number field</li>
+            <li>a duplicate</li>
+            <li>a reconciliation sheet that catches each</li>
+            <li>what to do when the numbers do not match</li>
+          </ul>
+            <h5>Practice in the tool:</h5>
+          <p>find the null, the divide-by-zero and the duplicate in a supplied workbook,</p>
+          <p>and build the reconciliation sheet</p>
+            <h5>Module 23: Building a portfolio of dashboards</h5>
 <ul class="syllabus-list">
-          <li>No new technique. The student finishes the shop dashboard set, publishes it with permissions, reconciles every key number, writes the guide and demonstrates it to someone who has not seen it. Then the portfolio is assembled with the marked rubrics and a five-minute walkthrough is recorded</li>
-        </ul>
-        <h4>Practice in the tool:</h4>
-        <p>finish the shop dashboard set, publish it with permissions, reconcile every</p>
-        <p>key number, write the guide and demonstrate it</p>
-        <h4>This week’s assessed work: Exercise, the LOD question.</h4>
-        <p>Show each customer’s lifetime</p>
-        <p>value on every one of their orders without changing the row count. Use a level of detail expression and prove the count is unchanged. Deliverable: A view with the LOD field and the row count before and after. Marked on: The LOD is correct; the row count is unchanged; the explanation is right.</p>
-        <h3>Week 9</h3>
-        <h4>This week’s assessed work: P4, The parameterised view.</h4>
-        <p>The brief, the deliverable and the</p>
-        <p>marking criteria are set out in full under The six projects.</p>
-        <h3>Week 10</h3>
-        <h4>This week’s assessed work: Exercise, the ten-second dashboard.</h4>
-        <p>Watch someone open</p>
-        <p>your dashboard and time how long one question takes. If it is over ten seconds, change one thing and time it again. Deliverable: Two timings and the change made. Marked on: The timing is real; the change addresses the delay; the second timing improves.</p>
-        <h3>Week 11</h3>
-        <h4>This week’s assessed work: P5, The tuned workbook.</h4>
-        <p>The brief, the deliverable and the</p>
-        <p>marking criteria are set out in full under The six projects.</p>
-        <h3>Week 12</h3>
-        <h4>This week’s assessed work: P6, The handover.</h4>
-        <p>The brief, the deliverable and the marking</p>
-        <p>criteria are set out in full under The six projects.</p>
-        <h2>The six projects</h2>
-        <p>The six projects are a ladder. Each one removes a support and adds a demand, and the six together become the portfolio an employer sees.</p>
-        <h3>P1: The first view</h3>
-        <p>Set in week 1. Due at the end of week 1. A small shop sends three months of sales in a spreadsheet. Load it, clean the obvious faults, and build one view that answers one question: which product sold most each month. Give the view a title that states the finding. Hand in the workbook. In three sentences, say what the spreadsheet could not tell the owner.</p>
+            <li>Three dashboards that show different skills</li>
+            <li>what to write about each</li>
+            <li>screenshots a screen reader can describe</li>
+            <li>a one-page index</li>
+            <li>describing a dashboard in an interview</li>
+          </ul>
+            <h5>Practice in the tool:</h5>
+          <p>put three dashboards together with a one-page index and a note on what</p>
+          <p>each one proves</p>
+            <h5>Module 24: Integration: the workbook handed over</h5>
 <ul class="syllabus-list">
-          <li>Deliverable: A Tableau workbook with one view and a finding as its title.</li>
-          <li>Marked on: The data loads cleanly; one question answered; the title is a finding.</li>
-          <li>Time: 2 hours.</li>
-        </ul>
-        <h3>P2: The joined model</h3>
-        <p>Set in week 3. Due at the end of week 3. Join the sales table to the product and customer tables, and decide whether each join should be inner or left. Prove the row count and the revenue total are unchanged after joining, or explain the difference. Hand in the workbook and the check. In three sentences, say what a wrong join would have done to the revenue figure.</p>
+            <li>No new technique. The student finishes the shop dashboard set, publishes it with permissions, reconciles every key number, writes the guide and demonstrates it to someone who has not seen it. Then the portfolio is assembled with the marked rubrics and a five-minute walkthrough is recorded</li>
+          </ul>
+            <h5>Practice in the tool:</h5>
+          <p>finish the shop dashboard set, publish it with permissions, reconcile every</p>
+          <p>key number, write the guide and demonstrate it</p>
+            <h5>This week’s assessed work: Exercise, the LOD question.</h5>
+          <p>Show each customer’s lifetime</p>
+          <p>value on every one of their orders without changing the row count. Use a level of detail expression and prove the count is unchanged. Deliverable: A view with the LOD field and the row count before and after. Marked on: The LOD is correct; the row count is unchanged; the explanation is right.</p>
+            <h4>Week 9</h4>
+            <h5>This week’s assessed work: P4, The parameterised view.</h5>
+          <p>The brief, the deliverable and the</p>
+          <p>marking criteria are set out in full under The six projects.</p>
+            <h4>Week 10</h4>
+            <h5>This week’s assessed work: Exercise, the ten-second dashboard.</h5>
+          <p>Watch someone open</p>
+          <p>your dashboard and time how long one question takes. If it is over ten seconds, change one thing and time it again. Deliverable: Two timings and the change made. Marked on: The timing is real; the change addresses the delay; the second timing improves.</p>
+            <h4>Week 11</h4>
+            <h5>This week’s assessed work: P5, The tuned workbook.</h5>
+          <p>The brief, the deliverable and the</p>
+          <p>marking criteria are set out in full under The six projects.</p>
+            <h4>Week 12</h4>
+            <h5>This week’s assessed work: P6, The handover.</h5>
+          <p>The brief, the deliverable and the marking</p>
+          <p>criteria are set out in full under The six projects.</p>
+        </div>
+        <div class="tabpanel" role="tabpanel" id="panel-projects" aria-labelledby="tab-projects" tabindex="0">
+          <h2>Projects</h2>
+          <h3>The six projects</h3>
+          <p>The six projects are a ladder. Each one removes a support and adds a demand, and the six together become the portfolio an employer sees.</p>
+            <h4>P1: The first view</h4>
+          <p>Set in week 1. Due at the end of week 1. A small shop sends three months of sales in a spreadsheet. Load it, clean the obvious faults, and build one view that answers one question: which product sold most each month. Give the view a title that states the finding. Hand in the workbook. In three sentences, say what the spreadsheet could not tell the owner.</p>
 <ul class="syllabus-list">
-          <li>Deliverable: A joined data source and a row-count and revenue check.</li>
-          <li>Marked on: Joins are correct; totals are checked; the explanation is right.</li>
-          <li>Time: 3 hours.</li>
-        </ul>
-        <h3>P3: The published dashboard</h3>
-        <p>Set in week 6. Due at the end of week 6. Publish a three-view dashboard to Tableau Public or Server, with a phone layout, alt text on every view and tab order set. Share it with one other person and record what they looked at first. Hand in the link and the note.</p>
+            <li>Deliverable: A Tableau workbook with one view and a finding as its title.</li>
+            <li>Marked on: The data loads cleanly; one question answered; the title is a finding.</li>
+            <li>Time: 2 hours.</li>
+          </ul>
+            <h4>P2: The joined model</h4>
+          <p>Set in week 3. Due at the end of week 3. Join the sales table to the product and customer tables, and decide whether each join should be inner or left. Prove the row count and the revenue total are unchanged after joining, or explain the difference. Hand in the workbook and the check. In three sentences, say what a wrong join would have done to the revenue figure.</p>
 <ul class="syllabus-list">
-          <li>Deliverable: A published dashboard and a note on the first thing the reader looked at.</li>
-          <li>Marked on: The link works for the other person; alt text is meaningful; tab order is set.</li>
-          <li>Time: 3 hours.</li>
-        </ul>
-        <h3>P4: The parameterised view</h3>
-        <p>Set in week 9. Due at the end of week 9. Build a dashboard where a reader can choose top 5, 10 or 20 products, and switch between revenue and margin, without editing anything. Then test it as a reader would. Hand in the workbook and a short test record. In three sentences, say what you chose not to make changeable and why.</p>
+            <li>Deliverable: A joined data source and a row-count and revenue check.</li>
+            <li>Marked on: Joins are correct; totals are checked; the explanation is right.</li>
+            <li>Time: 3 hours.</li>
+          </ul>
+            <h4>P3: The published dashboard</h4>
+          <p>Set in week 6. Due at the end of week 6. Publish a three-view dashboard to Tableau Public or Server, with a phone layout, alt text on every view and tab order set. Share it with one other person and record what they looked at first. Hand in the link and the note.</p>
 <ul class="syllabus-list">
-          <li>Deliverable: A parameterised dashboard and a test record.</li>
-          <li>Marked on: Both parameters work; the view stays correct when switched; the judgement is sound.</li>
-          <li>Time: 3 hours.</li>
-        </ul>
-        <h3>P5: The tuned workbook</h3>
-        <p>Set in week 11. Due at the end of week 11. A dashboard takes ten seconds to open. Use the performance recorder to find the slowest views, fix at least two, and record before and after. Hand in the workbook and the timings.</p>
+            <li>Deliverable: A published dashboard and a note on the first thing the reader looked at.</li>
+            <li>Marked on: The link works for the other person; alt text is meaningful; tab order is set.</li>
+            <li>Time: 3 hours.</li>
+          </ul>
+            <h4>P4: The parameterised view</h4>
+          <p>Set in week 9. Due at the end of week 9. Build a dashboard where a reader can choose top 5, 10 or 20 products, and switch between revenue and margin, without editing anything. Then test it as a reader would. Hand in the workbook and a short test record. In three sentences, say what you chose not to make changeable and why.</p>
 <ul class="syllabus-list">
-          <li>Deliverable: A tuned workbook and a timing record.</li>
-          <li>Marked on: Timings measured; two fixes land; the record includes what failed.</li>
-          <li>Time: 3 hours.</li>
-        </ul>
-        <h3>P6: The handover</h3>
-        <p>Set in week 12. Set in the last module, due within ten days of the course ending. Hand the dashboard set to someone who will maintain it. It must be published with permissions, have a refresh schedule, a data dictionary, a reconciliation sheet and a one-page guide, and come with a five-minute recording for the new maintainer. Hand in the link, the documents and the recording. In three sentences, say what will break first.</p>
+            <li>Deliverable: A parameterised dashboard and a test record.</li>
+            <li>Marked on: Both parameters work; the view stays correct when switched; the judgement is sound.</li>
+            <li>Time: 3 hours.</li>
+          </ul>
+            <h4>P5: The tuned workbook</h4>
+          <p>Set in week 11. Due at the end of week 11. A dashboard takes ten seconds to open. Use the performance recorder to find the slowest views, fix at least two, and record before and after. Hand in the workbook and the timings.</p>
 <ul class="syllabus-list">
-          <li>Deliverable: A published dashboard set, three documents and a five-minute recording.</li>
-          <li>Marked on: A non-author could maintain it; reconciliation covers key numbers; the recording names the fragile part.</li>
-          <li>Time: 4 to 6 hours.</li>
-        </ul>
-        <h2>Assessment and certificate</h2>
-        <p>Weights:</p>
+            <li>Deliverable: A tuned workbook and a timing record.</li>
+            <li>Marked on: Timings measured; two fixes land; the record includes what failed.</li>
+            <li>Time: 3 hours.</li>
+          </ul>
+            <h4>P6: The handover</h4>
+          <p>Set in week 12. Set in the last module, due within ten days of the course ending. Hand the dashboard set to someone who will maintain it. It must be published with permissions, have a refresh schedule, a data dictionary, a reconciliation sheet and a one-page guide, and come with a five-minute recording for the new maintainer. Hand in the link, the documents and the recording. In three sentences, say what will break first.</p>
 <ul class="syllabus-list">
-          <li>Coursework, meaning the six projects and the weekly work: 40 percent.</li>
-          <li>Final practical, a task done live or recorded with a time limit: 30 percent.</li>
-          <li>Spoken walkthrough and questions on one project: 20 percent.</li>
-          <li>Attendance and participation: 10 percent.</li>
-        </ul>
-        <p>The pass rule:</p>
+            <li>Deliverable: A published dashboard set, three documents and a five-minute recording.</li>
+            <li>Marked on: A non-author could maintain it; reconciliation covers key numbers; the recording names the fragile part.</li>
+            <li>Time: 4 to 6 hours.</li>
+          </ul>
+        </div>
+        <div class="tabpanel" role="tabpanel" id="panel-assignments" aria-labelledby="tab-assignments" tabindex="0">
+          <h2>Assignments</h2>
+          <h3>Assessment and certificate</h3>
+          <p>Weights:</p>
 <ul class="syllabus-list">
-          <li>40 percent or more overall, and</li>
-          <li>at least 40 percent on the final practical, and</li>
-          <li>all six projects submitted.</li>
-        </ul>
-        <p>Grades: Pass 40 to 54. Merit 55 to 69. Distinction 70 and above. The score is printed on the certificate, not only the grade. Feedback is spoken and comes within three days of each piece of work. The final practical is a 60-minute unseen task: given a supplied file and a one-line request, build one cleaned source and one view that answers it, with alt text and a finding as the title. The certificate states the course name and level, the length and total hours, the date of completion, the overall score and grade, the assessment method in one line, the six project titles, a certificate ID, and the address accessibleknowledgehub@gmail.com for an employer to verify it.</p>
-        <h2>Accessibility</h2>
+            <li>Coursework, meaning the six projects and the weekly work: 40 percent.</li>
+            <li>Final practical, a task done live or recorded with a time limit: 30 percent.</li>
+            <li>Spoken walkthrough and questions on one project: 20 percent.</li>
+            <li>Attendance and participation: 10 percent.</li>
+          </ul>
+          <p>The pass rule:</p>
 <ul class="syllabus-list">
-          <li>The screen reader is on from the first minute of the first class. No lesson begins with “look at the screen”.</li>
-          <li>NVDA is the default; the JAWS route is given wherever the keys or the announcements differ.</li>
-          <li>Every task is keyboard only, taught as keys named aloud in order.</li>
-          <li>The student is taught to hear the context: the sheet name, the shelf a field sits on, the calculation name and the value shown.</li>
-          <li>Every handout is a tagged PDF or a Word file with real headings. Every chart, image or diagram that carries meaning has alt text, and the course teaches the student to write it.</li>
-          <li>Versions are pinned: Tableau Desktop (current release, Public or Creator licence), Windows 11, NVDA 2024 or later.</li>
-          <li>Extra time of 25 percent is given in every assessment by default, and more on request.</li>
-          <li>The final practical is done in the tool itself, with the examiner hearing the screen reader output. No task needs a mouse, colour, drag and drop, or an image-only question.</li>
-          <li>Class recordings and a written summary of each class are provided.</li>
-        </ul>
-        <p>Accessible Study Hub exists to teach this subject to visually impaired people, low vision people and people with disabilities. Every class in this course is built so that a visually impaired or low vision student can follow it from the first minute without asking for an exception: the screen reader is on, the keyboard does the work, and the material is written to be heard.</p>
-        <h2>What comes next</h2>
-        <p>Power BI Complete covers the same ground in Microsoft’s tool, and SQL Complete is the natural next step for anyone who wants to fix problems before they reach the dashboard. This is the complete Tableau programme.</p>
-        <h2>Disclaimer</h2>
-        <p>This course is for education. It is not advice, and nothing in it is a recommendation to act in any particular way. Every decision a student takes with what they learn here is their own.</p>
-        <h2>Contact and credits</h2>
-        <p>Accessible Study Hub, Hyderabad, India Email: accessibleknowledgehub@gmail.com Prepared by Vishal Jain.</p>
+            <li>40 percent or more overall, and</li>
+            <li>at least 40 percent on the final practical, and</li>
+            <li>all six projects submitted.</li>
+          </ul>
+          <p>Grades: Pass 40 to 54. Merit 55 to 69. Distinction 70 and above. The score is printed on the certificate, not only the grade. Feedback is spoken and comes within three days of each piece of work. The final practical is a 60-minute unseen task: given a supplied file and a one-line request, build one cleaned source and one view that answers it, with alt text and a finding as the title. The certificate states the course name and level, the length and total hours, the date of completion, the overall score and grade, the assessment method in one line, the six project titles, a certificate ID, and the address accessibleknowledgehub@gmail.com for an employer to verify it.</p>
+        </div>
+      </div>
+      <h2>Disclaimer</h2>
+          <p>This course is for education. It is not advice, and nothing in it is a recommendation to act in any particular way. Every decision a student takes with what they learn here is their own.</p>
+      <h2>Contact and credits</h2>
+          <p>Accessible Study Hub, Hyderabad, India Email: accessibleknowledgehub@gmail.com Prepared by Vishal Jain.</p>
       </div>
       <p><a href="courses.html">Back to all courses</a></p>  </div>
 </main>

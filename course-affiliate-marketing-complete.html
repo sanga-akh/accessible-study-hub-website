@@ -11,6 +11,7 @@
 /* Applied before the page paints, so a saved choice never flashes the wrong
    colours first. The controls themselves live in site.js. */
 (function () {
+  document.documentElement.className += ' js-tabs';
   try {
     var t = window.localStorage.getItem('ash-theme');
     var s = window.localStorage.getItem('ash-text');
@@ -231,914 +232,939 @@
         <p class="lead">Building an affiliate marketing business from the first product review to the first commission, written for persons with disabilities and taught entirely from the keyboard.</p>
       </div>
       <div class="syllabus">
-        <h2>About this course</h2>
-        <p>This course covers Affiliate Marketing, titled Affiliate Marketing, a complete professional course specially designed for persons with disabilities. It runs in the 22 modules in this order: what affiliate marketing is, the opportunity for persons with disabilities, the business models, choosing a niche, finding programmes, building an online presence, content and copywriting, search engine optimisation, social media, email marketing, accessible tools, analytics, business strategy, ethics and compliance, accessibility products, the twelve practical projects, the thirty-day action plan, the business plan and income projections, the advanced work, the final assessment, career opportunities, and the final learning outcomes. It closes with the message to persons with disabilities. The approach is 70 percent practical and 30 percent theory, the language is simple English, and the whole course is keyboard-first with a screen reader.</p>
-        <h2>Course at a glance</h2>
+      <div class="course-buy">
+        <p class="course-price"><span class="visually-hidden">Rupees </span><span aria-hidden="true">Rs </span>3,000 <span class="price-mode">live with a group</span></p>
+        <p class="course-price"><span class="visually-hidden">Rupees </span><span aria-hidden="true">Rs </span>2,500 <span class="price-mode">recorded</span></p>
+        <!-- [BUY NOW BUTTON] Stage 3: a link to the enrolment form with this course and mode already filled in, plus "Or enrol by email" beside it. -->
+      </div>
+      <div class="course-tabs" data-course-tabs>
+        <div class="tablist" role="tablist" aria-label="Course sections">
+          <button type="button" role="tab" id="tab-overview" aria-controls="panel-overview" aria-selected="true" tabindex="0">Overview</button>
+          <button type="button" role="tab" id="tab-content" aria-controls="panel-content" aria-selected="false" tabindex="-1">Content</button>
+          <button type="button" role="tab" id="tab-projects" aria-controls="panel-projects" aria-selected="false" tabindex="-1">Projects</button>
+          <button type="button" role="tab" id="tab-assignments" aria-controls="panel-assignments" aria-selected="false" tabindex="-1">Assignments</button>
+        </div>
+        <div class="tabpanel" role="tabpanel" id="panel-overview" aria-labelledby="tab-overview" tabindex="0">
+          <h2>Overview</h2>
+          <h3>About this course</h3>
+          <p>This course covers Affiliate Marketing, titled Affiliate Marketing, a complete professional course specially designed for persons with disabilities. It runs in the 22 modules in this order: what affiliate marketing is, the opportunity for persons with disabilities, the business models, choosing a niche, finding programmes, building an online presence, content and copywriting, search engine optimisation, social media, email marketing, accessible tools, analytics, business strategy, ethics and compliance, accessibility products, the twelve practical projects, the thirty-day action plan, the business plan and income projections, the advanced work, the final assessment, career opportunities, and the final learning outcomes. It closes with the message to persons with disabilities. The approach is 70 percent practical and 30 percent theory, the language is simple English, and the whole course is keyboard-first with a screen reader.</p>
+          <h3>Course at a glance</h3>
 <ul class="syllabus-list">
-          <li>Course: Affiliate Marketing Complete</li>
-          <li>Group: Digital Marketing</li>
-          <li>Provider: Accessible Study Hub</li>
-          <li>Level: Complete</li>
-          <li>Length: 2 months, 8 weeks</li>
-          <li>Total hours: about 135 hours of student work, of which 40 are live class hours</li>
-          <li>Classes: five one-hour classes a week, Monday to Friday, so 5 live hours a week</li>
-          <li>Weekend: Saturday and Sunday are for the week’s assignment. There are no classes at the weekend.</li>
-          <li>Class length: one hour</li>
-          <li>Modules: 22, plus the integration module, about three a week across eight weeks</li>
-          <li>Format: taught screen-reader first and keyboard only, and taken live, recorded, or one to one</li>
-          <li>Screen readers: NVDA 2024 or later on Windows 11, with the JAWS 2024 route given wherever the keys differ</li>
-          <li>Class size: 12 to 15 students</li>
-          <li>Teacher ratio: one teacher to 12 students, plus a teaching assistant above 12</li>
-          <li>Coursework: one piece of assessed work every week and twelve practical projects</li>
-          <li>Fee: Rs 3,000 live</li>
-          <li>Recorded: Rs 2,500</li>
-          <li>Self coaching, one to one: Rs 3,500</li>
-          <li>Status: Coming Soon</li>
-        </ul>
-        <h2>Three ways to take this course</h2>
+            <li>Course: Affiliate Marketing Complete</li>
+            <li>Group: Digital Marketing</li>
+            <li>Provider: Accessible Study Hub</li>
+            <li>Level: Complete</li>
+            <li>Length: 2 months, 8 weeks</li>
+            <li>Total hours: about 135 hours of student work, of which 40 are live class hours</li>
+            <li>Classes: five one-hour classes a week, Monday to Friday, so 5 live hours a week</li>
+            <li>Weekend: Saturday and Sunday are for the week’s assignment. There are no classes at the weekend.</li>
+            <li>Class length: one hour</li>
+            <li>Modules: 22, plus the integration module, about three a week across eight weeks</li>
+            <li>Format: taught screen-reader first and keyboard only, and taken live, recorded, or one to one</li>
+            <li>Screen readers: NVDA 2024 or later on Windows 11, with the JAWS 2024 route given wherever the keys differ</li>
+            <li>Class size: 12 to 15 students</li>
+            <li>Teacher ratio: one teacher to 12 students, plus a teaching assistant above 12</li>
+            <li>Coursework: one piece of assessed work every week and twelve practical projects</li>
+            <li>Fee: Rs 3,000 live</li>
+            <li>Recorded: Rs 2,500</li>
+            <li>Self coaching, one to one: Rs 3,500</li>
+            <li>Status: Coming Soon</li>
+          </ul>
+          <h3>Three ways to take this course</h3>
 <ul class="syllabus-list">
-          <li>Recorded. The classes are watched at any time, to suit the student’s own schedule.</li>
-          <li>Live stream with other members. The class runs live with a group, and the timing is decided by what suits the majority of that group.</li>
-          <li>Self coaching, one to one. The student works at a time they choose, to their own schedule, with the teacher to themselves.</li>
-        </ul>
-        <p>The three fees are in Course at a glance.</p>
-        <h2>Course introduction</h2>
-        <p>Affiliate marketing is a way of earning a commission by recommending products or services to people who buy through your link. This course teaches it as a business, from choosing a niche to reading your own dashboard, in simple English, with 70 percent of the work done in the tools and 30 percent studied as theory. It is written specifically for persons with disabilities, and every module is taught keyboard-first with a screen reader.</p>
-        <h2>How this course is taught</h2>
-        <p>Seventy percent of the course is practical and thirty percent is theory. Every module names the tools it uses and the activity that proves it, and the twelve practical projects are the spine of the course. The thirty-day action plan in module 17 turns the whole thing into one month of daily work. Nothing in this course depends on a mouse, on colour, or on sight.</p>
-        <h2>A note on the platforms named in this course</h2>
-        <p>This course names real platforms by name only, because a student has to know which ones to look up: Amazon Associates India, EarnKaro, Cuelinks, vCommission, Impact, CJ Affiliate, Awin and PartnerStack for programmes; WordPress, Blogger and Wix for a site; Mailchimp, Brevo and MailerLite for email. They are examples, not endorsements, and no address is printed here because the name is enough to find them. Not every platform accepts every applicant, and eligibility, commission rates, cookie windows and terms change: each must be checked on the platform itself before a student relies on it.</p>
-        <h2>The time this course takes</h2>
-        <p>In total the course is about 135 hours of student work, of which 40 are live class hours.</p>
-        <h2>What you will be able to do</h2>
+            <li>Recorded. The classes are watched at any time, to suit the student’s own schedule.</li>
+            <li>Live stream with other members. The class runs live with a group, and the timing is decided by what suits the majority of that group.</li>
+            <li>Self coaching, one to one. The student works at a time they choose, to their own schedule, with the teacher to themselves.</li>
+          </ul>
+          <p>The three fees are in Course at a glance.</p>
+          <h3>Course introduction</h3>
+          <p>Affiliate marketing is a way of earning a commission by recommending products or services to people who buy through your link. This course teaches it as a business, from choosing a niche to reading your own dashboard, in simple English, with 70 percent of the work done in the tools and 30 percent studied as theory. It is written specifically for persons with disabilities, and every module is taught keyboard-first with a screen reader.</p>
+          <h3>How this course is taught</h3>
+          <p>Seventy percent of the course is practical and thirty percent is theory. Every module names the tools it uses and the activity that proves it, and the twelve practical projects are the spine of the course. The thirty-day action plan in module 17 turns the whole thing into one month of daily work. Nothing in this course depends on a mouse, on colour, or on sight.</p>
+          <h3>A note on the platforms named in this course</h3>
+          <p>This course names real platforms by name only, because a student has to know which ones to look up: Amazon Associates India, EarnKaro, Cuelinks, vCommission, Impact, CJ Affiliate, Awin and PartnerStack for programmes; WordPress, Blogger and Wix for a site; Mailchimp, Brevo and MailerLite for email. They are examples, not endorsements, and no address is printed here because the name is enough to find them. Not every platform accepts every applicant, and eligibility, commission rates, cookie windows and terms change: each must be checked on the platform itself before a student relies on it.</p>
+          <h3>The time this course takes</h3>
+          <p>In total the course is about 135 hours of student work, of which 40 are live class hours.</p>
+          <h3>What you will be able to do</h3>
 <ul class="syllabus-list">
-          <li>Understand affiliate marketing concepts.</li>
-          <li>Identify suitable affiliate niches.</li>
-          <li>Research affiliate programmes.</li>
-          <li>Understand affiliate commissions.</li>
-          <li>Create product reviews.</li>
-          <li>Develop social media marketing strategies.</li>
-          <li>Create educational videos and articles.</li>
-          <li>Understand basic SEO.</li>
-          <li>Use email marketing.</li>
-          <li>Manage affiliate links.</li>
-          <li>Analyse affiliate performance.</li>
-          <li>Use Excel for business reporting.</li>
-          <li>Apply AI tools for content development.</li>
-          <li>Follow ethical promotional practices.</li>
-          <li>Develop an accessible affiliate marketing business.</li>
-          <li>Prepare a professional business plan.</li>
-        </ul>
-        <h2>Prerequisites</h2>
+            <li>Understand affiliate marketing concepts.</li>
+            <li>Identify suitable affiliate niches.</li>
+            <li>Research affiliate programmes.</li>
+            <li>Understand affiliate commissions.</li>
+            <li>Create product reviews.</li>
+            <li>Develop social media marketing strategies.</li>
+            <li>Create educational videos and articles.</li>
+            <li>Understand basic SEO.</li>
+            <li>Use email marketing.</li>
+            <li>Manage affiliate links.</li>
+            <li>Analyse affiliate performance.</li>
+            <li>Use Excel for business reporting.</li>
+            <li>Apply AI tools for content development.</li>
+            <li>Follow ethical promotional practices.</li>
+            <li>Develop an accessible affiliate marketing business.</li>
+            <li>Prepare a professional business plan.</li>
+          </ul>
+          <h3>Prerequisites</h3>
 <ul class="syllabus-list">
-          <li>You can start Windows, sign in and use a browser, or you have passed Basic Computer.</li>
-          <li>You can type on a keyboard, or you are willing to practise.</li>
-          <li>You can start NVDA or JAWS and read a window, a web page and a table with it.</li>
-          <li>You have Excel, or the free web version, for the performance tracker.</li>
-          <li>You have an email address, and you can create a free account on one platform when a module needs it.</li>
-          <li>No previous experience of marketing, writing for the web or selling is needed.</li>
-        </ul>
-        <h2>How the course is taught</h2>
+            <li>You can start Windows, sign in and use a browser, or you have passed Basic Computer.</li>
+            <li>You can type on a keyboard, or you are willing to practise.</li>
+            <li>You can start NVDA or JAWS and read a window, a web page and a table with it.</li>
+            <li>You have Excel, or the free web version, for the performance tracker.</li>
+            <li>You have an email address, and you can create a free account on one platform when a module needs it.</li>
+            <li>No previous experience of marketing, writing for the web or selling is needed.</li>
+          </ul>
+          <h3>How the course is taught</h3>
 <ul class="syllabus-list">
-          <li>Every class is demonstrated live with the screen reader speaking, and the student follows along on their own machine.</li>
-          <li>Every task is taught from the keyboard, with the keys named aloud in order. Nothing depends on a mouse, on colour, or on seeing the screen.</li>
-          <li>NVDA is the default screen reader. Where JAWS needs a different key or a different setting, both routes are given.</li>
-          <li>Every module carries a practice task in the tool. The modules in a week give that week’s practice, and the week’s single piece of assessed work is set out separately below them.</li>
-          <li>Every week carries one piece of assessed work. It is marked within three days with spoken feedback that names one thing to keep and one thing to change.</li>
-          <li>A failed project may be resubmitted once, within a week, and the resubmission is marked rather than the first attempt.</li>
-          <li>The student receives every handout as a tagged PDF or a Word file with real headings, so it can be navigated by heading with a screen reader.</li>
-        </ul>
-        <h2>Course outline</h2>
-        <p>The course runs for 8 weeks and 40 one-hour classes, and the 23 modules run three modules a week, so the outline below shows the week each module starts. Classes run Monday to Friday, and Saturday and Sunday are for the week’s assignment. Module 1 is the introduction and starts from zero; the last module is integration, where no new technique is taught and the hardest task is done end to end.</p>
-        <h3>Week 1</h3>
-        <h4>Module 1: Introduction to affiliate marketing</h4>
+            <li>Every class is demonstrated live with the screen reader speaking, and the student follows along on their own machine.</li>
+            <li>Every task is taught from the keyboard, with the keys named aloud in order. Nothing depends on a mouse, on colour, or on seeing the screen.</li>
+            <li>NVDA is the default screen reader. Where JAWS needs a different key or a different setting, both routes are given.</li>
+            <li>Every module carries a practice task in the tool. The modules in a week give that week’s practice, and the week’s single piece of assessed work is set out separately below them.</li>
+            <li>Every week carries one piece of assessed work. It is marked within three days with spoken feedback that names one thing to keep and one thing to change.</li>
+            <li>A failed project may be resubmitted once, within a week, and the resubmission is marked rather than the first attempt.</li>
+            <li>The student receives every handout as a tagged PDF or a Word file with real headings, so it can be navigated by heading with a screen reader.</li>
+          </ul>
+          <h3>Accessibility</h3>
 <ul class="syllabus-list">
-          <li>what affiliate marketing is</li>
-          <li>the seven-step laptop example: a reader finds a review, clicks the affiliate link, buys the Rs 50,000 laptop, the merchant records the sale, the network tracks it, the commission is calculated at 4 percent, and Rs 2,000 is paid, with the note that the rate is illustrative and not a guaranteed rate</li>
-          <li>the four participants: merchant</li>
-          <li>affiliate</li>
-          <li>customer</li>
-          <li>affiliate network</li>
-          <li>the twelve terms: affiliate</li>
-          <li>merchant</li>
-          <li>affiliate link</li>
-          <li>commission</li>
-          <li>conversion</li>
-          <li>click-through rate</li>
-          <li>cookie duration</li>
-          <li>lead</li>
-          <li>landing page</li>
-          <li>conversion rate</li>
-          <li>affiliate dashboard</li>
-          <li>payout threshold</li>
-          <li>the three types: unattached</li>
-          <li>related</li>
-          <li>involved</li>
-        </ul>
-        <h4>Benefits</h4>
+            <li>The screen reader is on from the first minute of the first class. No lesson begins with “look at the screen”.</li>
+            <li>NVDA is the default; the JAWS route is given wherever the keys or the announcements differ.</li>
+            <li>Every task is keyboard only, taught as keys named aloud in order.</li>
+            <li>The student is taught to hear the context: the platform, the page, the field, the table column and the figure that has focus</li>
+            <li>Every handout is a tagged PDF or a Word file with real headings. Every chart, image or diagram that carries meaning has alt text, and the course teaches the student to write it.</li>
+            <li>Versions are pinned: Windows 11, a browser, Microsoft Excel, a free site on WordPress, Blogger or Wix, a free email account with Mailchimp, Brevo or MailerLite, NVDA 2024 or later, and JAWS 2024 or later.</li>
+            <li>Extra time of 25 percent is given in every assessment by default, and more on request.</li>
+            <li>The final practical is done in the tool itself, with the examiner hearing the screen reader output. No task needs a mouse, colour, drag and drop, or an image-only question.</li>
+            <li>Class recordings and a written summary of each class are provided.</li>
+          </ul>
+          <p>Accessible Study Hub exists to teach this subject to visually impaired people, low vision people and people with disabilities. Every class in this course is built so that a visually impaired or low vision student can follow it from the first minute without asking for an exception: the screen reader is on, the keyboard does the work, and the material is written to be heard.</p>
+          <h3>What comes next</h3>
+          <p>Digital Marketing Basics and Digital Marketing Advanced cover the wider marketing work, and WordPress Complete covers the site building in more depth. Nothing in this course repeats them.</p>
+          <h3>A message for persons with disabilities</h3>
+          <p>This course was written for you. Disability does not automatically determine what a person can do professionally. A person with a visual disability can write reviews, record audio reviews and run an accessible website. A person with a hearing disability can write comparison articles, run a blog and manage campaigns in text. A person with a physical disability can build a site, run email marketing and review products from a keyboard. What matters is identifying your own skills, your accessibility requirements and the working methods that suit you, and then building the business around them. Disability does not have to define your professional ambitions.</p>
+          <h3>Important note on income</h3>
+          <p>Nothing in this course guarantees an income. Every figure used as an example, including the laptop, the product commission, the conversion rate, the earnings per click, the average order value and the monthly projection, is arithmetic and illustration, not a promise. Results vary with the niche, the platform, the content, the traffic and the terms of each programme, and many affiliates earn nothing in their first months.</p>
+        </div>
+        <div class="tabpanel" role="tabpanel" id="panel-content" aria-labelledby="tab-content" tabindex="0">
+          <h2>Content</h2>
+          <h3>Course outline</h3>
+          <p>The course runs for 8 weeks and 40 one-hour classes, and the 23 modules run three modules a week, so the outline below shows the week each module starts. Classes run Monday to Friday, and Saturday and Sunday are for the week’s assignment. Module 1 is the introduction and starts from zero; the last module is integration, where no new technique is taught and the hardest task is done end to end.</p>
+            <h4>Week 1</h4>
+            <h5>Module 1: Introduction to affiliate marketing</h5>
 <ul class="syllabus-list">
-          <li>low initial investment</li>
-          <li>no requirement to manufacture products</li>
-          <li>no need to maintain physical inventory</li>
-          <li>opportunity to work from home</li>
-          <li>flexible working hours</li>
-          <li>international audience opportunities</li>
-          <li>ability to work independently</li>
-          <li>opportunity to develop a digital business</li>
-        </ul>
-        <h4>Limitations</h4>
+            <li>what affiliate marketing is</li>
+            <li>the seven-step laptop example: a reader finds a review, clicks the affiliate link, buys the Rs 50,000 laptop, the merchant records the sale, the network tracks it, the commission is calculated at 4 percent, and Rs 2,000 is paid, with the note that the rate is illustrative and not a guaranteed rate</li>
+            <li>the four participants: merchant</li>
+            <li>affiliate</li>
+            <li>customer</li>
+            <li>affiliate network</li>
+            <li>the twelve terms: affiliate</li>
+            <li>merchant</li>
+            <li>affiliate link</li>
+            <li>commission</li>
+            <li>conversion</li>
+            <li>click-through rate</li>
+            <li>cookie duration</li>
+            <li>lead</li>
+            <li>landing page</li>
+            <li>conversion rate</li>
+            <li>affiliate dashboard</li>
+            <li>payout threshold</li>
+            <li>the three types: unattached</li>
+            <li>related</li>
+            <li>involved</li>
+          </ul>
+            <h5>Benefits</h5>
 <ul class="syllabus-list">
-          <li>income is not guaranteed</li>
-          <li>competition can be high</li>
-          <li>building an audience takes time</li>
-          <li>affiliate programmes can change their commission rates</li>
-          <li>some programmes have strict eligibility conditions</li>
-          <li>links may stop working</li>
-          <li>payments may be delayed or rejected if programme conditions are not met</li>
-        </ul>
-        <h4>Practice in the tool:</h4>
-        <p>find one affiliate link in the wild, follow it without buying, and write down</p>
-        <p>who the four participants are in that case</p>
-        <h4>Module 2: Affiliate marketing for persons with disabilities</h4>
+            <li>low initial investment</li>
+            <li>no requirement to manufacture products</li>
+            <li>no need to maintain physical inventory</li>
+            <li>opportunity to work from home</li>
+            <li>flexible working hours</li>
+            <li>international audience opportunities</li>
+            <li>ability to work independently</li>
+            <li>opportunity to develop a digital business</li>
+          </ul>
+            <h5>Limitations</h5>
 <ul class="syllabus-list">
-          <li>why affiliate marketing can be a career opportunity</li>
-          <li>opportunities for blind and visually impaired people: writing reviews</li>
-          <li>educational articles</li>
-          <li>audio reviews</li>
-          <li>podcasts</li>
-          <li>managing affiliate links</li>
-          <li>accessible websites</li>
-          <li>digital products</li>
-          <li>teaching technology</li>
-          <li>with JAWS</li>
-          <li>NVDA</li>
-          <li>TalkBack</li>
-          <li>Word</li>
-          <li>Excel</li>
-          <li>and an AI assistant</li>
-          <li>opportunities for people with low vision: comparison articles</li>
-          <li>YouTube</li>
-          <li>social media</li>
-          <li>electronics reviews</li>
-          <li>accessible templates</li>
-          <li>with magnification</li>
-          <li>high contrast</li>
-          <li>large text</li>
-          <li>browser zoom</li>
-          <li>voice assistance</li>
-          <li>opportunities for people with hearing impairment: blogs</li>
-          <li>comparison websites</li>
-          <li>social pages</li>
-          <li>captioned videos</li>
-          <li>visual tutorials</li>
-          <li>campaign management</li>
-          <li>with automatic captions</li>
-          <li>subtitles</li>
-          <li>text communication</li>
-          <li>caption-capable editing</li>
-          <li>opportunities for people with physical disabilities: blogging</li>
-          <li>affiliate site management</li>
-          <li>email marketing</li>
-          <li>social media</li>
-          <li>product reviews</li>
-          <li>campaign management</li>
-          <li>with voice typing</li>
-          <li>speech recognition</li>
-          <li>keyboard shortcuts</li>
-          <li>adaptive keyboards</li>
-          <li>alternative input</li>
-          <li>opportunities for neurodivergent learners: product research</li>
-          <li>content writing</li>
-          <li>data analysis</li>
-          <li>comparisons</li>
-          <li>niche research</li>
-          <li>with task management</li>
-          <li>clear workflows</li>
-          <li>smaller activities</li>
-          <li>reusable templates</li>
-          <li>flexible schedules</li>
-          <li>the principle that disability does not automatically determine a person professional ability, and that the work is to identify individual skills, accessibility requirements and suitable working methods</li>
-        </ul>
-        <h4>Practice in the tool:</h4>
-        <p>write the two activities you could start this month, and the two tools you</p>
-        <p>already have that make them possible</p>
-        <h4>Module 3: Understanding affiliate marketing business models</h4>
+            <li>income is not guaranteed</li>
+            <li>competition can be high</li>
+            <li>building an audience takes time</li>
+            <li>affiliate programmes can change their commission rates</li>
+            <li>some programmes have strict eligibility conditions</li>
+            <li>links may stop working</li>
+            <li>payments may be delayed or rejected if programme conditions are not met</li>
+          </ul>
+            <h5>Practice in the tool:</h5>
+          <p>find one affiliate link in the wild, follow it without buying, and write down</p>
+          <p>who the four participants are in that case</p>
+            <h5>Module 2: Affiliate marketing for persons with disabilities</h5>
 <ul class="syllabus-list">
-          <li>pay per sale, with the example of a Rs 2,000 product at 5 percent paying Rs 100</li>
-          <li>pay per lead, with four examples of what counts as a lead</li>
-          <li>pay per click, with the warning that many programmes do not pay for clicks alone</li>
-          <li>recurring commission, with the example of Rs 1,000 a month at 10 percent paying Rs 100 every month the customer stays</li>
-          <li>one-time commission</li>
-        </ul>
-        <h4>Practice in the tool:</h4>
-        <p>write which model suits a review site, a comparison site and a newsletter,</p>
-        <p>and why</p>
-        <h4>This week’s assessed work: P1, Niche selection with twenty products, and P2, Affiliate</h4>
-        <h4>programme research.</h4>
-        <p>The brief, the deliverable and the marking criteria are set out in full</p>
-        <p>under The twelve projects.</p>
-        <h3>Week 2</h3>
-        <h4>Module 4: Selecting a profitable niche</h4>
+            <li>why affiliate marketing can be a career opportunity</li>
+            <li>opportunities for blind and visually impaired people: writing reviews</li>
+            <li>educational articles</li>
+            <li>audio reviews</li>
+            <li>podcasts</li>
+            <li>managing affiliate links</li>
+            <li>accessible websites</li>
+            <li>digital products</li>
+            <li>teaching technology</li>
+            <li>with JAWS</li>
+            <li>NVDA</li>
+            <li>TalkBack</li>
+            <li>Word</li>
+            <li>Excel</li>
+            <li>and an AI assistant</li>
+            <li>opportunities for people with low vision: comparison articles</li>
+            <li>YouTube</li>
+            <li>social media</li>
+            <li>electronics reviews</li>
+            <li>accessible templates</li>
+            <li>with magnification</li>
+            <li>high contrast</li>
+            <li>large text</li>
+            <li>browser zoom</li>
+            <li>voice assistance</li>
+            <li>opportunities for people with hearing impairment: blogs</li>
+            <li>comparison websites</li>
+            <li>social pages</li>
+            <li>captioned videos</li>
+            <li>visual tutorials</li>
+            <li>campaign management</li>
+            <li>with automatic captions</li>
+            <li>subtitles</li>
+            <li>text communication</li>
+            <li>caption-capable editing</li>
+            <li>opportunities for people with physical disabilities: blogging</li>
+            <li>affiliate site management</li>
+            <li>email marketing</li>
+            <li>social media</li>
+            <li>product reviews</li>
+            <li>campaign management</li>
+            <li>with voice typing</li>
+            <li>speech recognition</li>
+            <li>keyboard shortcuts</li>
+            <li>adaptive keyboards</li>
+            <li>alternative input</li>
+            <li>opportunities for neurodivergent learners: product research</li>
+            <li>content writing</li>
+            <li>data analysis</li>
+            <li>comparisons</li>
+            <li>niche research</li>
+            <li>with task management</li>
+            <li>clear workflows</li>
+            <li>smaller activities</li>
+            <li>reusable templates</li>
+            <li>flexible schedules</li>
+            <li>the principle that disability does not automatically determine a person professional ability, and that the work is to identify individual skills, accessibility requirements and suitable working methods</li>
+          </ul>
+            <h5>Practice in the tool:</h5>
+          <p>write the two activities you could start this month, and the two tools you</p>
+          <p>already have that make them possible</p>
+            <h5>Module 3: Understanding affiliate marketing business models</h5>
 <ul class="syllabus-list">
-          <li>what a niche is</li>
-          <li>the fourteen popular niches: technology and gadgets</li>
-          <li>computers and laptops</li>
-          <li>mobile phones and accessories</li>
-          <li>education and online courses</li>
-          <li>personal finance education</li>
-          <li>books and educational materials</li>
-          <li>software and productivity tools</li>
-          <li>artificial intelligence tools</li>
-          <li>home and kitchen products</li>
-          <li>health and fitness products</li>
-          <li>travel accessories</li>
-          <li>professional development</li>
-          <li>accessibility technology</li>
-          <li>digital business tools</li>
-          <li>the five selection factors: personal interest</li>
-          <li>existing knowledge</li>
-          <li>audience demand</li>
-          <li>product availability</li>
-          <li>commission structure</li>
-          <li>three worked examples: technology</li>
-          <li>education</li>
-          <li>accessibility technology</li>
-          <li>with the audience and the product list for each</li>
-          <li>the practical activity of choosing one niche and listing twenty products</li>
-        </ul>
-        <h4>Practice in the tool:</h4>
-        <p>choose one niche and list twenty products in it, with the price and the</p>
-        <p>commission you would expect</p>
-        <h4>Module 5: Finding affiliate programmes</h4>
+            <li>pay per sale, with the example of a Rs 2,000 product at 5 percent paying Rs 100</li>
+            <li>pay per lead, with four examples of what counts as a lead</li>
+            <li>pay per click, with the warning that many programmes do not pay for clicks alone</li>
+            <li>recurring commission, with the example of Rs 1,000 a month at 10 percent paying Rs 100 every month the customer stays</li>
+            <li>one-time commission</li>
+          </ul>
+            <h5>Practice in the tool:</h5>
+          <p>write which model suits a review site, a comparison site and a newsletter,</p>
+          <p>and why</p>
+            <h5>This week’s assessed work: P1, Niche selection with twenty products, and P2, Affiliate</h5>
+            <h5>programme research.</h5>
+          <p>The brief, the deliverable and the marking criteria are set out in full</p>
+          <p>under The twelve projects.</p>
+            <h4>Week 2</h4>
+            <h5>Module 4: Selecting a profitable niche</h5>
 <ul class="syllabus-list">
-          <li>what an affiliate programme is</li>
-          <li>the eight platforms, by name: Amazon Associates India</li>
-          <li>EarnKaro</li>
-          <li>Cuelinks</li>
-          <li>vCommission</li>
-          <li>Impact</li>
-          <li>CJ Affiliate</li>
-          <li>Awin</li>
-          <li>PartnerStack</li>
-          <li>the note that these are examples and not a guarantee of acceptance</li>
-          <li>the eleven evaluation criteria: commission percentage</li>
-          <li>cookie duration</li>
-          <li>payment methods</li>
-          <li>minimum payout</li>
-          <li>payment schedule</li>
-          <li>refund policy</li>
-          <li>eligible countries</li>
-          <li>marketing restrictions</li>
-          <li>product quality</li>
-          <li>customer support</li>
-          <li>affiliate agreement</li>
-          <li>the ten-step registration process: visit the official affiliate programme website</li>
-          <li>select the registration option</li>
-          <li>enter your name and contact information</li>
-          <li>provide your website, social media page or other required promotional channel</li>
-          <li>describe your marketing strategy</li>
-          <li>submit the application</li>
-          <li>complete verification if required</li>
-          <li>read and accept the programme terms</li>
-          <li>wait for approval</li>
-          <li>access your affiliate dashboard</li>
-          <li>the warning never to provide false information</li>
-        </ul>
-        <h4>Practice in the tool:</h4>
-        <p>compare five programmes on the eleven criteria, and write which one you</p>
-        <p>would apply to first</p>
-        <h4>Module 6: Building your online presence</h4>
+            <li>what a niche is</li>
+            <li>the fourteen popular niches: technology and gadgets</li>
+            <li>computers and laptops</li>
+            <li>mobile phones and accessories</li>
+            <li>education and online courses</li>
+            <li>personal finance education</li>
+            <li>books and educational materials</li>
+            <li>software and productivity tools</li>
+            <li>artificial intelligence tools</li>
+            <li>home and kitchen products</li>
+            <li>health and fitness products</li>
+            <li>travel accessories</li>
+            <li>professional development</li>
+            <li>accessibility technology</li>
+            <li>digital business tools</li>
+            <li>the five selection factors: personal interest</li>
+            <li>existing knowledge</li>
+            <li>audience demand</li>
+            <li>product availability</li>
+            <li>commission structure</li>
+            <li>three worked examples: technology</li>
+            <li>education</li>
+            <li>accessibility technology</li>
+            <li>with the audience and the product list for each</li>
+            <li>the practical activity of choosing one niche and listing twenty products</li>
+          </ul>
+            <h5>Practice in the tool:</h5>
+          <p>choose one niche and list twenty products in it, with the price and the</p>
+          <p>commission you would expect</p>
+            <h5>Module 5: Finding affiliate programmes</h5>
 <ul class="syllabus-list">
-          <li>what an online presence is</li>
-          <li>YouTube: the six uses, five example video topics, and six accessibility practices</li>
-          <li>blogging and websites: four example articles, and the three platforms, by name: WordPress</li>
-          <li>Blogger</li>
-          <li>Wix</li>
-          <li>Instagram: five uses and five accessibility practices</li>
-          <li>WhatsApp marketing: five activities, and the warning against unwanted messages</li>
-          <li>LinkedIn: five audiences and four content examples</li>
-        </ul>
-        <h4>Practice in the tool:</h4>
-        <p>choose the one channel you will start with and write the first three pieces</p>
-        <p>you will publish there</p>
-        <h4>This week’s assessed work: P3, Affiliate registration, and P4, A 500-word product review.</h4>
-        <p>The brief, the deliverable and the marking criteria are set out in full under The twelve projects.</p>
-        <h3>Week 3</h3>
-        <h4>Module 7: Content creation and copywriting</h4>
+            <li>what an affiliate programme is</li>
+            <li>the eight platforms, by name: Amazon Associates India</li>
+            <li>EarnKaro</li>
+            <li>Cuelinks</li>
+            <li>vCommission</li>
+            <li>Impact</li>
+            <li>CJ Affiliate</li>
+            <li>Awin</li>
+            <li>PartnerStack</li>
+            <li>the note that these are examples and not a guarantee of acceptance</li>
+            <li>the eleven evaluation criteria: commission percentage</li>
+            <li>cookie duration</li>
+            <li>payment methods</li>
+            <li>minimum payout</li>
+            <li>payment schedule</li>
+            <li>refund policy</li>
+            <li>eligible countries</li>
+            <li>marketing restrictions</li>
+            <li>product quality</li>
+            <li>customer support</li>
+            <li>affiliate agreement</li>
+            <li>the ten-step registration process: visit the official affiliate programme website</li>
+            <li>select the registration option</li>
+            <li>enter your name and contact information</li>
+            <li>provide your website, social media page or other required promotional channel</li>
+            <li>describe your marketing strategy</li>
+            <li>submit the application</li>
+            <li>complete verification if required</li>
+            <li>read and accept the programme terms</li>
+            <li>wait for approval</li>
+            <li>access your affiliate dashboard</li>
+            <li>the warning never to provide false information</li>
+          </ul>
+            <h5>Practice in the tool:</h5>
+          <p>compare five programmes on the eleven criteria, and write which one you</p>
+          <p>would apply to first</p>
+            <h5>Module 6: Building your online presence</h5>
 <ul class="syllabus-list">
-          <li>what content marketing is, and the line that the objective is to help people decide rather than to repeatedly ask them to buy</li>
-          <li>the eight content types: product reviews</li>
-          <li>product comparisons</li>
-          <li>buying guides</li>
-          <li>tutorials</li>
-          <li>educational articles</li>
-          <li>demonstration videos</li>
-          <li>frequently asked questions</li>
-          <li>problem-solving articles</li>
-          <li>the ten-part product review structure: product introduction</li>
-          <li>intended audience</li>
-          <li>main features</li>
-          <li>advantages</li>
-          <li>disadvantages</li>
-          <li>pricing information</li>
-          <li>comparison with alternatives</li>
-          <li>personal experience if applicable</li>
-          <li>recommendation</li>
-          <li>affiliate disclosure</li>
-          <li>the full worked review of a wireless keyboard, with features, advantages, disadvantages and recommendation</li>
-          <li>the three frameworks: AIDA</li>
-          <li>PAS</li>
-          <li>FAB</li>
-          <li>four headline examples</li>
-        </ul>
-        <h4>Practice in the tool:</h4>
-        <p>write the worked keyboard review again in your own words for a reader</p>
-        <p>who will use a screen reader</p>
-        <h4>Module 8: Search engine optimisation</h4>
+            <li>what an online presence is</li>
+            <li>YouTube: the six uses, five example video topics, and six accessibility practices</li>
+            <li>blogging and websites: four example articles, and the three platforms, by name: WordPress</li>
+            <li>Blogger</li>
+            <li>Wix</li>
+            <li>Instagram: five uses and five accessibility practices</li>
+            <li>WhatsApp marketing: five activities, and the warning against unwanted messages</li>
+            <li>LinkedIn: five audiences and four content examples</li>
+          </ul>
+            <h5>Practice in the tool:</h5>
+          <p>choose the one channel you will start with and write the first three pieces</p>
+          <p>you will publish there</p>
+            <h5>This week’s assessed work: P3, Affiliate registration, and P4, A 500-word product review.</h5>
+          <p>The brief, the deliverable and the marking criteria are set out in full under The twelve projects.</p>
+            <h4>Week 3</h4>
+            <h5>Module 7: Content creation and copywriting</h5>
 <ul class="syllabus-list">
-          <li>what search engine optimisation is</li>
-          <li>the four types</li>
-          <li>keyword research with five examples</li>
-          <li>the ten important elements: page title</li>
-          <li>meta description</li>
-          <li>headings</li>
-          <li>keywords</li>
-          <li>internal links</li>
-          <li>external links</li>
-          <li>image alternative text</li>
-          <li>page loading speed</li>
-          <li>mobile compatibility</li>
-          <li>useful and original content</li>
-          <li>the practical activity of writing an article titled Best Productivity Software for College Students, with one main keyword, five related keywords, an introduction, comparisons, advantages and disadvantages, an affiliate disclosure and a conclusion</li>
-        </ul>
-        <h4>Practice in the tool:</h4>
-        <p>write that article, with the disclosure in the first screen and headings that</p>
-        <p>make it navigable</p>
-        <h4>Module 9: Social media affiliate marketing</h4>
+            <li>what content marketing is, and the line that the objective is to help people decide rather than to repeatedly ask them to buy</li>
+            <li>the eight content types: product reviews</li>
+            <li>product comparisons</li>
+            <li>buying guides</li>
+            <li>tutorials</li>
+            <li>educational articles</li>
+            <li>demonstration videos</li>
+            <li>frequently asked questions</li>
+            <li>problem-solving articles</li>
+            <li>the ten-part product review structure: product introduction</li>
+            <li>intended audience</li>
+            <li>main features</li>
+            <li>advantages</li>
+            <li>disadvantages</li>
+            <li>pricing information</li>
+            <li>comparison with alternatives</li>
+            <li>personal experience if applicable</li>
+            <li>recommendation</li>
+            <li>affiliate disclosure</li>
+            <li>the full worked review of a wireless keyboard, with features, advantages, disadvantages and recommendation</li>
+            <li>the three frameworks: AIDA</li>
+            <li>PAS</li>
+            <li>FAB</li>
+            <li>four headline examples</li>
+          </ul>
+            <h5>Practice in the tool:</h5>
+          <p>write the worked keyboard review again in your own words for a reader</p>
+          <p>who will use a screen reader</p>
+            <h5>Module 8: Search engine optimisation</h5>
 <ul class="syllabus-list">
-          <li>what social media marketing is</li>
-          <li>the platform strategy: YouTube for detailed reviews and tutorials</li>
-          <li>Instagram for short videos, educational posts and recommendations</li>
-          <li>Facebook for communities and educational content</li>
-          <li>LinkedIn for professional tools and business solutions</li>
-          <li>Pinterest for visual buying guides and product collections</li>
-          <li>WhatsApp for permission-based community engagement</li>
-          <li>the seven-day content calendar</li>
-          <li>the seven trust-building rules: recommend relevant products</li>
-          <li>explain disadvantages</li>
-          <li>avoid fake reviews</li>
-          <li>respond honestly to questions</li>
-          <li>avoid misleading discounts</li>
-          <li>do not promise guaranteed results</li>
-          <li>disclose affiliate relationships</li>
-        </ul>
-        <h4>Practice in the tool:</h4>
-        <p>build your own seven-day calendar and publish one day of it</p>
-        <h4>This week’s assessed work: P5, A three-minute YouTube review script, and P6, Seven</h4>
-        <h4>days of social content.</h4>
-        <p>The brief, the deliverable and the marking criteria are set out in full</p>
-        <p>under The twelve projects.</p>
-        <h3>Week 4</h3>
-        <h4>Module 10: Email marketing</h4>
+            <li>what search engine optimisation is</li>
+            <li>the four types</li>
+            <li>keyword research with five examples</li>
+            <li>the ten important elements: page title</li>
+            <li>meta description</li>
+            <li>headings</li>
+            <li>keywords</li>
+            <li>internal links</li>
+            <li>external links</li>
+            <li>image alternative text</li>
+            <li>page loading speed</li>
+            <li>mobile compatibility</li>
+            <li>useful and original content</li>
+            <li>the practical activity of writing an article titled Best Productivity Software for College Students, with one main keyword, five related keywords, an introduction, comparisons, advantages and disadvantages, an affiliate disclosure and a conclusion</li>
+          </ul>
+            <h5>Practice in the tool:</h5>
+          <p>write that article, with the disclosure in the first screen and headings that</p>
+          <p>make it navigable</p>
+            <h5>Module 9: Social media affiliate marketing</h5>
 <ul class="syllabus-list">
-          <li>what email marketing is</li>
-          <li>building a list, with the five subscription types: weekly newsletters</li>
-          <li>product comparison guides</li>
-          <li>technology updates</li>
-          <li>educational resources</li>
-          <li>buying guides</li>
-          <li>the consent and unsubscribe requirement</li>
-          <li>the three tools, by name: Mailchimp</li>
-          <li>Brevo</li>
-          <li>MailerLite, with the note to check current free plans, accessibility and terms</li>
-          <li>the full example affiliate email, with its subject line and its disclosure</li>
-        </ul>
-        <h4>Practice in the tool:</h4>
-        <p>set up a list on one free plan, write the welcome email, and check that</p>
-        <p>both the sign-up and the unsubscribe work from the keyboard</p>
-        <h4>Module 11: Accessible affiliate marketing tools</h4>
+            <li>what social media marketing is</li>
+            <li>the platform strategy: YouTube for detailed reviews and tutorials</li>
+            <li>Instagram for short videos, educational posts and recommendations</li>
+            <li>Facebook for communities and educational content</li>
+            <li>LinkedIn for professional tools and business solutions</li>
+            <li>Pinterest for visual buying guides and product collections</li>
+            <li>WhatsApp for permission-based community engagement</li>
+            <li>the seven-day content calendar</li>
+            <li>the seven trust-building rules: recommend relevant products</li>
+            <li>explain disadvantages</li>
+            <li>avoid fake reviews</li>
+            <li>respond honestly to questions</li>
+            <li>avoid misleading discounts</li>
+            <li>do not promise guaranteed results</li>
+            <li>disclose affiliate relationships</li>
+          </ul>
+            <h5>Practice in the tool:</h5>
+          <p>build your own seven-day calendar and publish one day of it</p>
+            <h5>This week’s assessed work: P5, A three-minute YouTube review script, and P6, Seven</h5>
+            <h5>days of social content.</h5>
+          <p>The brief, the deliverable and the marking criteria are set out in full</p>
+          <p>under The twelve projects.</p>
+            <h4>Week 4</h4>
+            <h5>Module 10: Email marketing</h5>
 <ul class="syllabus-list">
-          <li>for blind and visually impaired learners: screen readers JAWS, NVDA and TalkBack</li>
-          <li>writing and productivity tools Microsoft Word, Microsoft Excel, Google Docs and Microsoft Outlook</li>
-          <li>AI assistance ChatGPT, Google Gemini and Microsoft Copilot</li>
-          <li>content creation tools, being accessible video editing software, audio recording applications, captioning tools and accessible blogging platforms</li>
-          <li>for low vision: Windows Magnifier</li>
-          <li>screen zoom</li>
-          <li>high contrast</li>
-          <li>large text</li>
-          <li>browser magnification</li>
-          <li>screen readers</li>
-          <li>for hearing impairment: automatic transcription</li>
-          <li>speech-to-text</li>
-          <li>video subtitles</li>
-          <li>caption editing software</li>
-          <li>visual notification tools</li>
-          <li>for physical disabilities: Windows Voice Access</li>
-          <li>speech recognition</li>
-          <li>keyboard navigation</li>
-          <li>switch access</li>
-          <li>adaptive input devices</li>
-          <li>using AI for affiliate marketing: the ten uses, and the warning to verify specifications, pricing, availability and claims, and never to publish AI-generated fake reviews or invented experiences</li>
-        </ul>
-        <h4>Practice in the tool:</h4>
-        <p>set up the tool chain for your own two weakest tasks and time yourself</p>
-        <p>doing one of them with it</p>
-        <h4>This week’s assessed work: P7, A basic website, and P8, Ten keywords for search</h4>
-        <h4>engine optimisation.</h4>
-        <p>The brief, the deliverable and the marking criteria are set out in full under</p>
-        <p>The twelve projects.</p>
-        <h3>Week 5</h3>
-        <h4>Module 12: Understanding affiliate analytics</h4>
+            <li>what email marketing is</li>
+            <li>building a list, with the five subscription types: weekly newsletters</li>
+            <li>product comparison guides</li>
+            <li>technology updates</li>
+            <li>educational resources</li>
+            <li>buying guides</li>
+            <li>the consent and unsubscribe requirement</li>
+            <li>the three tools, by name: Mailchimp</li>
+            <li>Brevo</li>
+            <li>MailerLite, with the note to check current free plans, accessibility and terms</li>
+            <li>the full example affiliate email, with its subject line and its disclosure</li>
+          </ul>
+            <h5>Practice in the tool:</h5>
+          <p>set up a list on one free plan, write the welcome email, and check that</p>
+          <p>both the sign-up and the unsubscribe work from the keyboard</p>
+            <h5>Module 11: Accessible affiliate marketing tools</h5>
 <ul class="syllabus-list">
-          <li>what affiliate analytics is</li>
-          <li>the metrics and their formulas: clicks</li>
-          <li>conversions</li>
-          <li>conversion rate as conversions divided by clicks times 100, with the example of 1,000 clicks and 30 conversions giving 3 percent</li>
-          <li>earnings per click, with the example of Rs 3,000 over 1,000 clicks giving Rs 3</li>
-          <li>average order value</li>
-          <li>the ten dashboard items: total clicks</li>
-          <li>unique clicks</li>
-          <li>orders</li>
-          <li>approved sales</li>
-          <li>rejected sales</li>
-          <li>commission earned</li>
-          <li>pending commission</li>
-          <li>paid commission</li>
-          <li>conversion rate</li>
-          <li>refunds and cancellations</li>
-          <li>the Excel spreadsheet with its ten columns: date</li>
-          <li>product name</li>
-          <li>affiliate platform</li>
-          <li>product price</li>
-          <li>commission percentage</li>
-          <li>clicks</li>
-          <li>conversions</li>
-          <li>total earnings</li>
-          <li>conversion rate</li>
-          <li>payment status</li>
-          <li>and its three formulas: D2*E2</li>
-          <li>IFERROR(H2/F2,0)</li>
-          <li>SUM(H2:H100)</li>
-          <li>and the note on formatting</li>
-        </ul>
-        <h4>Practice in the tool:</h4>
-        <p>build the tracker and enter two weeks of imaginary data, then read the</p>
-        <p>three numbers back</p>
-        <h4>Module 13: Affiliate marketing business strategy</h4>
+            <li>for blind and visually impaired learners: screen readers JAWS, NVDA and TalkBack</li>
+            <li>writing and productivity tools Microsoft Word, Microsoft Excel, Google Docs and Microsoft Outlook</li>
+            <li>AI assistance ChatGPT, Google Gemini and Microsoft Copilot</li>
+            <li>content creation tools, being accessible video editing software, audio recording applications, captioning tools and accessible blogging platforms</li>
+            <li>for low vision: Windows Magnifier</li>
+            <li>screen zoom</li>
+            <li>high contrast</li>
+            <li>large text</li>
+            <li>browser magnification</li>
+            <li>screen readers</li>
+            <li>for hearing impairment: automatic transcription</li>
+            <li>speech-to-text</li>
+            <li>video subtitles</li>
+            <li>caption editing software</li>
+            <li>visual notification tools</li>
+            <li>for physical disabilities: Windows Voice Access</li>
+            <li>speech recognition</li>
+            <li>keyboard navigation</li>
+            <li>switch access</li>
+            <li>adaptive input devices</li>
+            <li>using AI for affiliate marketing: the ten uses, and the warning to verify specifications, pricing, availability and claims, and never to publish AI-generated fake reviews or invented experiences</li>
+          </ul>
+            <h5>Practice in the tool:</h5>
+          <p>set up the tool chain for your own two weakest tasks and time yourself</p>
+          <p>doing one of them with it</p>
+            <h5>This week’s assessed work: P7, A basic website, and P8, Ten keywords for search</h5>
+            <h5>engine optimisation.</h5>
+          <p>The brief, the deliverable and the marking criteria are set out in full under</p>
+          <p>The twelve projects.</p>
+            <h4>Week 5</h4>
+            <h5>Module 12: Understanding affiliate analytics</h5>
 <ul class="syllabus-list">
-          <li>building a personal brand, with the six elements: a clear business name</li>
-          <li>a professional profile</li>
-          <li>a specific niche</li>
-          <li>a consistent content strategy</li>
-          <li>an audience-focused approach</li>
-          <li>a transparent promotional policy</li>
-          <li>building a website, with the nine required pages: home page</li>
-          <li>about page</li>
-          <li>product reviews</li>
-          <li>comparison articles</li>
-          <li>educational blog</li>
-          <li>contact page</li>
-          <li>privacy policy</li>
-          <li>affiliate disclosure</li>
-          <li>terms and conditions</li>
-          <li>the six-stage sales funnel: awareness</li>
-          <li>interest</li>
-          <li>consideration</li>
-          <li>decision</li>
-          <li>conversion</li>
-          <li>retention, with what happens at each stage</li>
-          <li>scaling, with the seven moves: expand into related products</li>
-          <li>create more educational content</li>
-          <li>improve existing articles</li>
-          <li>build an email newsletter</li>
-          <li>develop additional traffic sources</li>
-          <li>automate permitted repetitive tasks</li>
-          <li>collaborate with relevant creators</li>
-        </ul>
-        <h4>Practice in the tool:</h4>
-        <p>draw your own funnel for your niche and write what content sits at each</p>
-        <p>stage</p>
-        <h4>Module 14: Ethics, legal compliance and financial management</h4>
+            <li>what affiliate analytics is</li>
+            <li>the metrics and their formulas: clicks</li>
+            <li>conversions</li>
+            <li>conversion rate as conversions divided by clicks times 100, with the example of 1,000 clicks and 30 conversions giving 3 percent</li>
+            <li>earnings per click, with the example of Rs 3,000 over 1,000 clicks giving Rs 3</li>
+            <li>average order value</li>
+            <li>the ten dashboard items: total clicks</li>
+            <li>unique clicks</li>
+            <li>orders</li>
+            <li>approved sales</li>
+            <li>rejected sales</li>
+            <li>commission earned</li>
+            <li>pending commission</li>
+            <li>paid commission</li>
+            <li>conversion rate</li>
+            <li>refunds and cancellations</li>
+            <li>the Excel spreadsheet with its ten columns: date</li>
+            <li>product name</li>
+            <li>affiliate platform</li>
+            <li>product price</li>
+            <li>commission percentage</li>
+            <li>clicks</li>
+            <li>conversions</li>
+            <li>total earnings</li>
+            <li>conversion rate</li>
+            <li>payment status</li>
+            <li>and its three formulas: D2*E2</li>
+            <li>IFERROR(H2/F2,0)</li>
+            <li>SUM(H2:H100)</li>
+            <li>and the note on formatting</li>
+          </ul>
+            <h5>Practice in the tool:</h5>
+          <p>build the tracker and enter two weeks of imaginary data, then read the</p>
+          <p>three numbers back</p>
+            <h5>Module 13: Affiliate marketing business strategy</h5>
 <ul class="syllabus-list">
-          <li>affiliate disclosure, with the reference to the Advertising Standards Council of India influencer guidelines and the example disclosure wording, and the requirement that it be prominent and understandable</li>
-          <li>the eight things never to do: publish fake reviews</li>
-          <li>make false income claims</li>
-          <li>promote fraudulent products</li>
-          <li>hide affiliate relationships</li>
-          <li>use unauthorised advertising methods</li>
-          <li>purchase fake clicks</li>
-          <li>spam people with affiliate links</li>
-          <li>make unsupported product claims</li>
-          <li>understanding taxes, with the seven topics: income classification</li>
-          <li>record keeping</li>
-          <li>invoices</li>
-          <li>business expenses</li>
-          <li>applicable tax deductions</li>
-          <li>GST applicability</li>
-          <li>income tax return filing, and the note that treatment depends on individual circumstances and current law and that a qualified professional should be consulted</li>
-          <li>financial management, with the seven records to keep: total affiliate earnings</li>
-          <li>marketing expenses</li>
-          <li>website expenses</li>
-          <li>software subscriptions</li>
-          <li>advertising costs</li>
-          <li>payment receipts</li>
-          <li>tax-related documents</li>
-        </ul>
-        <h4>Practice in the tool:</h4>
-        <p>write your disclosure in your own words, put it where a reader will see it</p>
-        <p>before the first link, and list the records you will keep</p>
-        <h4>This week’s assessed work: P9, A professional recommendation email, and P10, An</h4>
-        <h4>Excel performance tracker.</h4>
-        <p>The brief, the deliverable and the marking criteria are set out in full</p>
-        <p>under The twelve projects.</p>
-        <h3>Week 6</h3>
-        <h4>Module 15: Affiliate marketing for accessibility products</h4>
+            <li>building a personal brand, with the six elements: a clear business name</li>
+            <li>a professional profile</li>
+            <li>a specific niche</li>
+            <li>a consistent content strategy</li>
+            <li>an audience-focused approach</li>
+            <li>a transparent promotional policy</li>
+            <li>building a website, with the nine required pages: home page</li>
+            <li>about page</li>
+            <li>product reviews</li>
+            <li>comparison articles</li>
+            <li>educational blog</li>
+            <li>contact page</li>
+            <li>privacy policy</li>
+            <li>affiliate disclosure</li>
+            <li>terms and conditions</li>
+            <li>the six-stage sales funnel: awareness</li>
+            <li>interest</li>
+            <li>consideration</li>
+            <li>decision</li>
+            <li>conversion</li>
+            <li>retention, with what happens at each stage</li>
+            <li>scaling, with the seven moves: expand into related products</li>
+            <li>create more educational content</li>
+            <li>improve existing articles</li>
+            <li>build an email newsletter</li>
+            <li>develop additional traffic sources</li>
+            <li>automate permitted repetitive tasks</li>
+            <li>collaborate with relevant creators</li>
+          </ul>
+            <h5>Practice in the tool:</h5>
+          <p>draw your own funnel for your niche and write what content sits at each</p>
+          <p>stage</p>
+            <h5>Module 14: Ethics, legal compliance and financial management</h5>
 <ul class="syllabus-list">
-          <li>understanding the accessibility market, with ten product examples: screen readers</li>
-          <li>screen magnification software</li>
-          <li>accessible smartphones</li>
-          <li>Braille displays</li>
-          <li>refreshable Braille devices</li>
-          <li>accessible keyboards</li>
-          <li>speech recognition tools</li>
-          <li>mobility accessories</li>
-          <li>hearing assistance technology</li>
-          <li>captioning software</li>
-          <li>the six questions to identify customer problems: what problem does the customer face</li>
-          <li>what features are necessary</li>
-          <li>is the product compatible with assistive technology</li>
-          <li>is technical support available</li>
-          <li>is the product affordable</li>
-          <li>are there suitable alternatives</li>
-          <li>creating accessibility product reviews, with the example article title and six comparison points, and the rule to test products before claiming accessibility and to label untested information as research rather than personal experience</li>
-          <li>building an inclusive affiliate business, with the six focus areas: accessible technology education</li>
-          <li>product demonstrations</li>
-          <li>assistive technology guides</li>
-          <li>digital skill development</li>
-          <li>accessible software recommendations</li>
-          <li>disability-focused learning resources</li>
-        </ul>
-        <h4>Practice in the tool:</h4>
-        <p>take one accessibility product you own and write the six comparison points</p>
-        <p>honestly, marking what you tested and what you did not</p>
-        <h4>Module 16: Practical projects</h4>
+            <li>affiliate disclosure, with the reference to the Advertising Standards Council of India influencer guidelines and the example disclosure wording, and the requirement that it be prominent and understandable</li>
+            <li>the eight things never to do: publish fake reviews</li>
+            <li>make false income claims</li>
+            <li>promote fraudulent products</li>
+            <li>hide affiliate relationships</li>
+            <li>use unauthorised advertising methods</li>
+            <li>purchase fake clicks</li>
+            <li>spam people with affiliate links</li>
+            <li>make unsupported product claims</li>
+            <li>understanding taxes, with the seven topics: income classification</li>
+            <li>record keeping</li>
+            <li>invoices</li>
+            <li>business expenses</li>
+            <li>applicable tax deductions</li>
+            <li>GST applicability</li>
+            <li>income tax return filing, and the note that treatment depends on individual circumstances and current law and that a qualified professional should be consulted</li>
+            <li>financial management, with the seven records to keep: total affiliate earnings</li>
+            <li>marketing expenses</li>
+            <li>website expenses</li>
+            <li>software subscriptions</li>
+            <li>advertising costs</li>
+            <li>payment receipts</li>
+            <li>tax-related documents</li>
+          </ul>
+            <h5>Practice in the tool:</h5>
+          <p>write your disclosure in your own words, put it where a reader will see it</p>
+          <p>before the first link, and list the records you will keep</p>
+            <h5>This week’s assessed work: P9, A professional recommendation email, and P10, An</h5>
+            <h5>Excel performance tracker.</h5>
+          <p>The brief, the deliverable and the marking criteria are set out in full</p>
+          <p>under The twelve projects.</p>
+            <h4>Week 6</h4>
+            <h5>Module 15: Affiliate marketing for accessibility products</h5>
 <ul class="syllabus-list">
-          <li>niche selection with twenty products</li>
-          <li>affiliate programme research comparing five</li>
-          <li>affiliate registration with one programme subject to eligibility and approval</li>
-          <li>a 500-word product review</li>
-          <li>a three-minute YouTube review script</li>
-          <li>seven days of social content</li>
-          <li>a basic website with home, about and review sections</li>
-          <li>ten keywords for search engine optimisation</li>
-          <li>a professional recommendation email</li>
-          <li>an Excel performance tracker</li>
-          <li>an accessibility audit using keyboard navigation, screen readers or other assistive technology</li>
-          <li>a complete affiliate marketing business plan</li>
-        </ul>
-        <h4>Practice in the tool:</h4>
-        <p>complete the twelve projects and hand them in as one portfolio with a one-</p>
-        <p>page index</p>
-        <h4>Module 17: 30-day affiliate marketing action plan</h4>
+            <li>understanding the accessibility market, with ten product examples: screen readers</li>
+            <li>screen magnification software</li>
+            <li>accessible smartphones</li>
+            <li>Braille displays</li>
+            <li>refreshable Braille devices</li>
+            <li>accessible keyboards</li>
+            <li>speech recognition tools</li>
+            <li>mobility accessories</li>
+            <li>hearing assistance technology</li>
+            <li>captioning software</li>
+            <li>the six questions to identify customer problems: what problem does the customer face</li>
+            <li>what features are necessary</li>
+            <li>is the product compatible with assistive technology</li>
+            <li>is technical support available</li>
+            <li>is the product affordable</li>
+            <li>are there suitable alternatives</li>
+            <li>creating accessibility product reviews, with the example article title and six comparison points, and the rule to test products before claiming accessibility and to label untested information as research rather than personal experience</li>
+            <li>building an inclusive affiliate business, with the six focus areas: accessible technology education</li>
+            <li>product demonstrations</li>
+            <li>assistive technology guides</li>
+            <li>digital skill development</li>
+            <li>accessible software recommendations</li>
+            <li>disability-focused learning resources</li>
+          </ul>
+            <h5>Practice in the tool:</h5>
+          <p>take one accessibility product you own and write the six comparison points</p>
+          <p>honestly, marking what you tested and what you did not</p>
+            <h5>Module 16: Practical projects</h5>
 <ul class="syllabus-list">
-          <li>week 1, foundation: day 1, understand affiliate marketing</li>
-          <li>day 2, business models</li>
-          <li>day 3, commissions and conversions</li>
-          <li>day 4, skills and interests</li>
-          <li>day 5, select a niche</li>
-          <li>day 6, research products</li>
-          <li>day 7, business plan</li>
-          <li>week 2, platform development: day 8, research programmes</li>
-          <li>day 9, select programmes</li>
-          <li>day 10, apply</li>
-          <li>day 11, create a profile</li>
-          <li>day 12, professional introduction</li>
-          <li>day 13, research the audience</li>
-          <li>day 14, content calendar</li>
-          <li>week 3, content development: day 15, first article</li>
-          <li>day 16, first product review</li>
-          <li>day 17, product comparison</li>
-          <li>day 18, video script</li>
-          <li>day 19, publish educational content</li>
-          <li>day 20, basic search engine optimisation</li>
-          <li>day 21, review content accessibility</li>
-          <li>week 4, marketing and analysis: day 22, affiliate link management</li>
-          <li>day 23, publish a product guide</li>
-          <li>day 24, social media campaign</li>
-          <li>day 25, email newsletter</li>
-          <li>day 26, Excel tracking sheet</li>
-          <li>day 27, study analytics</li>
-          <li>day 28, audience feedback</li>
-          <li>day 29, improve the strategy</li>
-          <li>day 30, next 60-day growth plan</li>
-        </ul>
-        <h4>Practice in the tool:</h4>
-        <p>start the plan on a Monday and keep the daily log for all thirty days</p>
-        <h4>This week’s assessed work: P11, An accessibility audit of your own work.</h4>
-        <p>The brief, the</p>
-        <p>deliverable and the marking criteria are set out in full under The twelve projects.</p>
-        <h3>Week 7</h3>
-        <h4>Module 18: Business plan and income projections</h4>
+            <li>niche selection with twenty products</li>
+            <li>affiliate programme research comparing five</li>
+            <li>affiliate registration with one programme subject to eligibility and approval</li>
+            <li>a 500-word product review</li>
+            <li>a three-minute YouTube review script</li>
+            <li>seven days of social content</li>
+            <li>a basic website with home, about and review sections</li>
+            <li>ten keywords for search engine optimisation</li>
+            <li>a professional recommendation email</li>
+            <li>an Excel performance tracker</li>
+            <li>an accessibility audit using keyboard navigation, screen readers or other assistive technology</li>
+            <li>a complete affiliate marketing business plan</li>
+          </ul>
+            <h5>Practice in the tool:</h5>
+          <p>complete the twelve projects and hand them in as one portfolio with a one-</p>
+          <p>page index</p>
+            <h5>Module 17: 30-day affiliate marketing action plan</h5>
 <ul class="syllabus-list">
-          <li>the example business model: Accessible Technology Guide, with its target audience, niche, five content channels and five revenue sources</li>
-          <li>the illustrative income calculation: 2,000 clicks, 2 percent conversion, 40 conversions, Rs 100 average commission, Rs 4,000 a month, with the note that it is mathematical only and that there is no guarantee of income</li>
-          <li>starting with a low budget, with the six things you can begin with, and the warning against heavy spending before the idea is validated</li>
-        </ul>
-        <h4>Practice in the tool:</h4>
-        <p>write your own projection with the same method and state which of the</p>
-        <p>four numbers you are least sure of</p>
-        <h4>Module 19: Advanced affiliate marketing</h4>
+            <li>week 1, foundation: day 1, understand affiliate marketing</li>
+            <li>day 2, business models</li>
+            <li>day 3, commissions and conversions</li>
+            <li>day 4, skills and interests</li>
+            <li>day 5, select a niche</li>
+            <li>day 6, research products</li>
+            <li>day 7, business plan</li>
+            <li>week 2, platform development: day 8, research programmes</li>
+            <li>day 9, select programmes</li>
+            <li>day 10, apply</li>
+            <li>day 11, create a profile</li>
+            <li>day 12, professional introduction</li>
+            <li>day 13, research the audience</li>
+            <li>day 14, content calendar</li>
+            <li>week 3, content development: day 15, first article</li>
+            <li>day 16, first product review</li>
+            <li>day 17, product comparison</li>
+            <li>day 18, video script</li>
+            <li>day 19, publish educational content</li>
+            <li>day 20, basic search engine optimisation</li>
+            <li>day 21, review content accessibility</li>
+            <li>week 4, marketing and analysis: day 22, affiliate link management</li>
+            <li>day 23, publish a product guide</li>
+            <li>day 24, social media campaign</li>
+            <li>day 25, email newsletter</li>
+            <li>day 26, Excel tracking sheet</li>
+            <li>day 27, study analytics</li>
+            <li>day 28, audience feedback</li>
+            <li>day 29, improve the strategy</li>
+            <li>day 30, next 60-day growth plan</li>
+          </ul>
+            <h5>Practice in the tool:</h5>
+          <p>start the plan on a Monday and keep the daily log for all thirty days</p>
+            <h5>This week’s assessed work: P11, An accessibility audit of your own work.</h5>
+          <p>The brief, the</p>
+          <p>deliverable and the marking criteria are set out in full under The twelve projects.</p>
+            <h4>Week 7</h4>
+            <h5>Module 18: Business plan and income projections</h5>
 <ul class="syllabus-list">
-          <li>the fifteen advanced topics: advanced SEO strategies</li>
-          <li>affiliate conversion optimisation</li>
-          <li>landing page development</li>
-          <li>marketing automation</li>
-          <li>audience segmentation</li>
-          <li>email campaign optimisation</li>
-          <li>A/B testing</li>
-          <li>competitor analysis</li>
-          <li>content distribution strategy</li>
-          <li>affiliate programme negotiation</li>
-          <li>international affiliate marketing</li>
-          <li>performance reporting</li>
-          <li>business expansion</li>
-          <li>affiliate marketing team management</li>
-          <li>building multiple revenue streams</li>
-        </ul>
-        <h4>Practice in the tool:</h4>
-        <p>choose the three advanced moves you will use in the next ninety days and</p>
-        <p>write why each one suits your niche</p>
-        <h4>Module 20: Final assessment</h4>
-        <h4>Section A, eight multiple-choice questions</h4>
+            <li>the example business model: Accessible Technology Guide, with its target audience, niche, five content channels and five revenue sources</li>
+            <li>the illustrative income calculation: 2,000 clicks, 2 percent conversion, 40 conversions, Rs 100 average commission, Rs 4,000 a month, with the note that it is mathematical only and that there is no guarantee of income</li>
+            <li>starting with a low budget, with the six things you can begin with, and the warning against heavy spending before the idea is validated</li>
+          </ul>
+            <h5>Practice in the tool:</h5>
+          <p>write your own projection with the same method and state which of the</p>
+          <p>four numbers you are least sure of</p>
+            <h5>Module 19: Advanced affiliate marketing</h5>
 <ul class="syllabus-list">
-          <li>question 1, what is affiliate marketing? A, selling your own manufactured products only</li>
-          <li>B, promoting another company products for eligible commissions</li>
-          <li>C, providing government services</li>
-          <li>D, working only in a physical shop</li>
-          <li>answer B</li>
-          <li>question 2, what is an affiliate link? A, a normal email address</li>
-          <li>B, a unique tracking link</li>
-          <li>C, a bank account</li>
-          <li>D, a password</li>
-          <li>answer B</li>
-          <li>question 3, what is a commission? A, a marketing expense</li>
-          <li>B, money earned from qualifying referrals</li>
-          <li>C, a website address</li>
-          <li>D, a product description</li>
-          <li>answer B</li>
-          <li>question 4, what does SEO stand for? A, Search Engine Optimisation</li>
-          <li>B, Social Email Operation</li>
-          <li>C, Search Earnings Organisation</li>
-          <li>D, Sales Engagement Office</li>
-          <li>answer A</li>
-          <li>question 5, which tool can help track affiliate earnings? A, Microsoft Excel</li>
-          <li>B, Paint</li>
-          <li>C, Calculator only</li>
-          <li>D, Notepad only</li>
-          <li>answer A</li>
-          <li>question 6, what is a conversion? A, a completed qualifying action</li>
-          <li>B, a website colour</li>
-          <li>C, a password</li>
-          <li>D, a social media profile</li>
-          <li>answer A</li>
-          <li>question 7, which of the following is an affiliate disclosure? A, Advertisement</li>
-          <li>B, Secret</li>
-          <li>C, Private</li>
-          <li>D, Hidden</li>
-          <li>answer A</li>
-          <li>question 8, what should you do before recommending an accessibility product? A, make unsupported claims</li>
-          <li>B, check its relevant accessibility features</li>
-          <li>C, copy another review</li>
-          <li>D, hide its limitations</li>
-          <li>answer B</li>
-        </ul>
-        <h4>Section B, ten short-answer questions</h4>
+            <li>the fifteen advanced topics: advanced SEO strategies</li>
+            <li>affiliate conversion optimisation</li>
+            <li>landing page development</li>
+            <li>marketing automation</li>
+            <li>audience segmentation</li>
+            <li>email campaign optimisation</li>
+            <li>A/B testing</li>
+            <li>competitor analysis</li>
+            <li>content distribution strategy</li>
+            <li>affiliate programme negotiation</li>
+            <li>international affiliate marketing</li>
+            <li>performance reporting</li>
+            <li>business expansion</li>
+            <li>affiliate marketing team management</li>
+            <li>building multiple revenue streams</li>
+          </ul>
+            <h5>Practice in the tool:</h5>
+          <p>choose the three advanced moves you will use in the next ninety days and</p>
+          <p>write why each one suits your niche</p>
+            <h5>Module 20: Final assessment</h5>
+            <h5>Section A, eight multiple-choice questions</h5>
 <ul class="syllabus-list">
-          <li>define affiliate marketing</li>
-          <li>explain the working process of affiliate marketing</li>
-          <li>what is an affiliate programme</li>
-          <li>explain the meaning of commission</li>
-          <li>what is a niche</li>
-          <li>explain the importance of SEO</li>
-          <li>what is content marketing</li>
-          <li>explain the role of social media</li>
-          <li>what is affiliate analytics</li>
-          <li>why is affiliate disclosure important</li>
-        </ul>
-        <h4>Section C, ten long-answer questions</h4>
+            <li>question 1, what is affiliate marketing? A, selling your own manufactured products only</li>
+            <li>B, promoting another company products for eligible commissions</li>
+            <li>C, providing government services</li>
+            <li>D, working only in a physical shop</li>
+            <li>answer B</li>
+            <li>question 2, what is an affiliate link? A, a normal email address</li>
+            <li>B, a unique tracking link</li>
+            <li>C, a bank account</li>
+            <li>D, a password</li>
+            <li>answer B</li>
+            <li>question 3, what is a commission? A, a marketing expense</li>
+            <li>B, money earned from qualifying referrals</li>
+            <li>C, a website address</li>
+            <li>D, a product description</li>
+            <li>answer B</li>
+            <li>question 4, what does SEO stand for? A, Search Engine Optimisation</li>
+            <li>B, Social Email Operation</li>
+            <li>C, Search Earnings Organisation</li>
+            <li>D, Sales Engagement Office</li>
+            <li>answer A</li>
+            <li>question 5, which tool can help track affiliate earnings? A, Microsoft Excel</li>
+            <li>B, Paint</li>
+            <li>C, Calculator only</li>
+            <li>D, Notepad only</li>
+            <li>answer A</li>
+            <li>question 6, what is a conversion? A, a completed qualifying action</li>
+            <li>B, a website colour</li>
+            <li>C, a password</li>
+            <li>D, a social media profile</li>
+            <li>answer A</li>
+            <li>question 7, which of the following is an affiliate disclosure? A, Advertisement</li>
+            <li>B, Secret</li>
+            <li>C, Private</li>
+            <li>D, Hidden</li>
+            <li>answer A</li>
+            <li>question 8, what should you do before recommending an accessibility product? A, make unsupported claims</li>
+            <li>B, check its relevant accessibility features</li>
+            <li>C, copy another review</li>
+            <li>D, hide its limitations</li>
+            <li>answer B</li>
+          </ul>
+            <h5>Section B, ten short-answer questions</h5>
 <ul class="syllabus-list">
-          <li>explain affiliate marketing in detail with suitable examples</li>
-          <li>discuss different affiliate marketing business models</li>
-          <li>explain the process of selecting a profitable niche</li>
-          <li>describe different methods of promoting affiliate products</li>
-          <li>discuss the role of SEO in affiliate marketing</li>
-          <li>explain how persons with disabilities can establish an affiliate marketing business</li>
-          <li>discuss the importance of content creation and social media marketing</li>
-          <li>explain affiliate marketing analytics and performance measurement</li>
-          <li>discuss ethical practices and legal compliance in affiliate marketing</li>
-          <li>prepare a complete affiliate marketing business plan</li>
-        </ul>
-        <h4>Practice in the tool:</h4>
-        <p>sit sections A, B and C under time, and mark section A against the answer</p>
-        <p>key</p>
-        <h4>This week’s assessed work: P12, A complete affiliate marketing business plan.</h4>
-        <p>The brief,</p>
-        <p>the deliverable and the marking criteria are set out in full under The twelve projects.</p>
-        <h3>Week 8</h3>
-        <h4>Module 21: Career opportunities after completing the course</h4>
+            <li>define affiliate marketing</li>
+            <li>explain the working process of affiliate marketing</li>
+            <li>what is an affiliate programme</li>
+            <li>explain the meaning of commission</li>
+            <li>what is a niche</li>
+            <li>explain the importance of SEO</li>
+            <li>what is content marketing</li>
+            <li>explain the role of social media</li>
+            <li>what is affiliate analytics</li>
+            <li>why is affiliate disclosure important</li>
+          </ul>
+            <h5>Section C, ten long-answer questions</h5>
 <ul class="syllabus-list">
-          <li>the roles the course opens: affiliate marketer</li>
-          <li>affiliate content writer</li>
-          <li>product review specialist</li>
-          <li>affiliate manager</li>
-          <li>affiliate programme coordinator</li>
-          <li>email marketing assistant</li>
-          <li>search engine optimisation assistant</li>
-          <li>social media affiliate manager</li>
-          <li>affiliate analyst</li>
-          <li>digital marketing executive</li>
-          <li>accessibility content consultant</li>
-          <li>freelance affiliate consultant</li>
-          <li>with the note that these are potential career paths and not guaranteed employment</li>
-        </ul>
-        <h4>Practice in the tool:</h4>
-        <p>take three of the roles and write the one portfolio piece that would get you</p>
-        <p>an interview for each</p>
-        <h4>Module 22: Final learning outcomes</h4>
+            <li>explain affiliate marketing in detail with suitable examples</li>
+            <li>discuss different affiliate marketing business models</li>
+            <li>explain the process of selecting a profitable niche</li>
+            <li>describe different methods of promoting affiliate products</li>
+            <li>discuss the role of SEO in affiliate marketing</li>
+            <li>explain how persons with disabilities can establish an affiliate marketing business</li>
+            <li>discuss the importance of content creation and social media marketing</li>
+            <li>explain affiliate marketing analytics and performance measurement</li>
+            <li>discuss ethical practices and legal compliance in affiliate marketing</li>
+            <li>prepare a complete affiliate marketing business plan</li>
+          </ul>
+            <h5>Practice in the tool:</h5>
+          <p>sit sections A, B and C under time, and mark section A against the answer</p>
+          <p>key</p>
+            <h5>This week’s assessed work: P12, A complete affiliate marketing business plan.</h5>
+          <p>The brief,</p>
+          <p>the deliverable and the marking criteria are set out in full under The twelve projects.</p>
+            <h4>Week 8</h4>
+            <h5>Module 21: Career opportunities after completing the course</h5>
 <ul class="syllabus-list">
-          <li>understand affiliate marketing concepts</li>
-          <li>identify suitable affiliate niches</li>
-          <li>research affiliate programmes</li>
-          <li>understand affiliate commissions</li>
-          <li>create product reviews</li>
-          <li>develop social media marketing strategies</li>
-          <li>create educational videos and articles</li>
-          <li>understand basic SEO</li>
-          <li>use email marketing</li>
-          <li>manage affiliate links</li>
-          <li>analyse affiliate performance</li>
-          <li>use Excel for business reporting</li>
-          <li>apply AI tools for content development</li>
-          <li>follow ethical promotional practices</li>
-          <li>develop an accessible affiliate marketing business</li>
-          <li>prepare a professional business plan</li>
-        </ul>
-        <h4>Practice in the tool:</h4>
-        <p>write your own list of what you can now do that you could not at the start,</p>
-        <p>and the one thing you still need to learn</p>
-        <h4>Module 23: Integration: the business defended</h4>
+            <li>the roles the course opens: affiliate marketer</li>
+            <li>affiliate content writer</li>
+            <li>product review specialist</li>
+            <li>affiliate manager</li>
+            <li>affiliate programme coordinator</li>
+            <li>email marketing assistant</li>
+            <li>search engine optimisation assistant</li>
+            <li>social media affiliate manager</li>
+            <li>affiliate analyst</li>
+            <li>digital marketing executive</li>
+            <li>accessibility content consultant</li>
+            <li>freelance affiliate consultant</li>
+            <li>with the note that these are potential career paths and not guaranteed employment</li>
+          </ul>
+            <h5>Practice in the tool:</h5>
+          <p>take three of the roles and write the one portfolio piece that would get you</p>
+          <p>an interview for each</p>
+            <h5>Module 22: Final learning outcomes</h5>
 <ul class="syllabus-list">
-          <li>no new technique</li>
-          <li>the twelve projects are presented as one business</li>
-          <li>the niche, the programmes, the content, the disclosure and the numbers are each defended with evidence</li>
-          <li>the thirty-day log is reconciled against the plan</li>
-          <li>the income projection is defended as arithmetic rather than forecast</li>
-        </ul>
-        <h4>Practice in the tool:</h4>
-        <p>present the business, defend three decisions, and hand over the portfolio</p>
-        <p>with its one-page guide</p>
-        <h4>This week’s assessed work: Exercise, the thirty-day plan reviewed.</h4>
-        <p>Walk your own thirty-</p>
-        <p>day log against the plan: which days you completed, which you moved, and what the misses tell you about the schedule you can actually keep. Deliverable: The reviewed log and the note. Marked on: The log is honest; the misses are explained; the schedule is realistic.</p>
-        <h2>The twelve projects</h2>
-        <p>The twelve projects are a ladder. Each one removes a support and adds a demand, and the twelve together become the portfolio an employer sees.</p>
-        <h3>P1: Niche selection with twenty products</h3>
-        <p>Set in week 1. Due at the end of week 1. Choose one niche and justify it against the five selection factors. Then list twenty products in it, with the price, where they are sold and the commission you would expect. Say which five you would write about first and why.</p>
+            <li>understand affiliate marketing concepts</li>
+            <li>identify suitable affiliate niches</li>
+            <li>research affiliate programmes</li>
+            <li>understand affiliate commissions</li>
+            <li>create product reviews</li>
+            <li>develop social media marketing strategies</li>
+            <li>create educational videos and articles</li>
+            <li>understand basic SEO</li>
+            <li>use email marketing</li>
+            <li>manage affiliate links</li>
+            <li>analyse affiliate performance</li>
+            <li>use Excel for business reporting</li>
+            <li>apply AI tools for content development</li>
+            <li>follow ethical promotional practices</li>
+            <li>develop an accessible affiliate marketing business</li>
+            <li>prepare a professional business plan</li>
+          </ul>
+            <h5>Practice in the tool:</h5>
+          <p>write your own list of what you can now do that you could not at the start,</p>
+          <p>and the one thing you still need to learn</p>
+            <h5>Module 23: Integration: the business defended</h5>
 <ul class="syllabus-list">
-          <li>Deliverable: The niche note and the twenty-product list.</li>
-          <li>Marked on: The niche passes the five factors; the twenty products are real; the first five are chosen with reasons.</li>
-          <li>Time: 6 hours.</li>
-        </ul>
-        <h3>P2: Affiliate programme research, five compared</h3>
-        <p>Set in week week 1. Due at the end of week 1. Compare five programmes on the eleven evaluation criteria: commission, cookie window, payout threshold, payment terms, eligibility, approval process, product range, support, tracking, accessibility of the dashboard, and terms. Every figure dated and sourced to the programme page.</p>
+            <li>no new technique</li>
+            <li>the twelve projects are presented as one business</li>
+            <li>the niche, the programmes, the content, the disclosure and the numbers are each defended with evidence</li>
+            <li>the thirty-day log is reconciled against the plan</li>
+            <li>the income projection is defended as arithmetic rather than forecast</li>
+          </ul>
+            <h5>Practice in the tool:</h5>
+          <p>present the business, defend three decisions, and hand over the portfolio</p>
+          <p>with its one-page guide</p>
+            <h5>This week’s assessed work: Exercise, the thirty-day plan reviewed.</h5>
+          <p>Walk your own thirty-</p>
+          <p>day log against the plan: which days you completed, which you moved, and what the misses tell you about the schedule you can actually keep. Deliverable: The reviewed log and the note. Marked on: The log is honest; the misses are explained; the schedule is realistic.</p>
+        </div>
+        <div class="tabpanel" role="tabpanel" id="panel-projects" aria-labelledby="tab-projects" tabindex="0">
+          <h2>Projects</h2>
+          <h3>The twelve projects</h3>
+          <p>The twelve projects are a ladder. Each one removes a support and adds a demand, and the twelve together become the portfolio an employer sees.</p>
+            <h4>P1: Niche selection with twenty products</h4>
+          <p>Set in week 1. Due at the end of week 1. Choose one niche and justify it against the five selection factors. Then list twenty products in it, with the price, where they are sold and the commission you would expect. Say which five you would write about first and why.</p>
 <ul class="syllabus-list">
-          <li>Deliverable: The comparison table and the recommendation.</li>
-          <li>Marked on: Five real programmes; every figure dated; the recommendation follows the criteria.</li>
-          <li>Time: 8 hours.</li>
-        </ul>
-        <h3>P3: Affiliate registration with one programme</h3>
-        <p>Set in week week 2. Due at the end of week 2. Apply to one programme, subject to eligibility and approval, with true information throughout. Write what you submitted, what you were asked, and what the outcome was, including a refusal if that is the outcome and what it tells you.</p>
+            <li>Deliverable: The niche note and the twenty-product list.</li>
+            <li>Marked on: The niche passes the five factors; the twenty products are real; the first five are chosen with reasons.</li>
+            <li>Time: 6 hours.</li>
+          </ul>
+            <h4>P2: Affiliate programme research, five compared</h4>
+          <p>Set in week week 1. Due at the end of week 1. Compare five programmes on the eleven evaluation criteria: commission, cookie window, payout threshold, payment terms, eligibility, approval process, product range, support, tracking, accessibility of the dashboard, and terms. Every figure dated and sourced to the programme page.</p>
 <ul class="syllabus-list">
-          <li>Deliverable: The application record and the note.</li>
-          <li>Marked on: Nothing is exaggerated; the outcome is recorded honestly; the note draws a lesson.</li>
-          <li>Time: 4 hours.</li>
-        </ul>
-        <h3>P4: A 500-word product review</h3>
-        <p>Set in week week 2. Due at the end of week 2. Write the review on the ten-part structure, about a product you actually own: what it is for, who it suits, the features that matter, the advantages, the disadvantages, what you tested and what you did not, and a recommendation with the alternative you would consider. Disclosure before the first link.</p>
+            <li>Deliverable: The comparison table and the recommendation.</li>
+            <li>Marked on: Five real programmes; every figure dated; the recommendation follows the criteria.</li>
+            <li>Time: 8 hours.</li>
+          </ul>
+            <h4>P3: Affiliate registration with one programme</h4>
+          <p>Set in week week 2. Due at the end of week 2. Apply to one programme, subject to eligibility and approval, with true information throughout. Write what you submitted, what you were asked, and what the outcome was, including a refusal if that is the outcome and what it tells you.</p>
 <ul class="syllabus-list">
-          <li>Deliverable: The review, published or ready to publish.</li>
-          <li>Marked on: It helps a reader decide; the disclosure is prominent; the disadvantages are real.</li>
-          <li>Time: 6 hours.</li>
-        </ul>
-        <h3>P5: A three-minute YouTube review script</h3>
-        <p>Set in week week 3. Due at the end of week 3. Write the script for a three-minute video review: the hook, the product, the three things that matter, the one thing that does not, the recommendation and the disclosure. Mark where captions and on-screen text carry the same information.</p>
+            <li>Deliverable: The application record and the note.</li>
+            <li>Marked on: Nothing is exaggerated; the outcome is recorded honestly; the note draws a lesson.</li>
+            <li>Time: 4 hours.</li>
+          </ul>
+            <h4>P4: A 500-word product review</h4>
+          <p>Set in week week 2. Due at the end of week 2. Write the review on the ten-part structure, about a product you actually own: what it is for, who it suits, the features that matter, the advantages, the disadvantages, what you tested and what you did not, and a recommendation with the alternative you would consider. Disclosure before the first link.</p>
 <ul class="syllabus-list">
-          <li>Deliverable: The script with the caption cues.</li>
-          <li>Marked on: It fits three minutes; the captions carry the meaning; the disclosure is spoken and shown.</li>
-          <li>Time: 6 hours.</li>
-        </ul>
-        <h3>P6: Seven days of social content</h3>
-        <p>Set in week week 3. Due at the end of week 3. Write and publish seven days of content on one platform, following the seven-day calendar and the seven trust-building rules. Every post needs alt text where it carries an image, and the affiliate disclosure where it carries a link.</p>
+            <li>Deliverable: The review, published or ready to publish.</li>
+            <li>Marked on: It helps a reader decide; the disclosure is prominent; the disadvantages are real.</li>
+            <li>Time: 6 hours.</li>
+          </ul>
+            <h4>P5: A three-minute YouTube review script</h4>
+          <p>Set in week week 3. Due at the end of week 3. Write the script for a three-minute video review: the hook, the product, the three things that matter, the one thing that does not, the recommendation and the disclosure. Mark where captions and on-screen text carry the same information.</p>
 <ul class="syllabus-list">
-          <li>Deliverable: The calendar and the seven published posts.</li>
-          <li>Marked on: Seven days are complete; alt text and disclosure are present; the trust rules are followed.</li>
-          <li>Time: 6 hours.</li>
-        </ul>
-        <h3>P7: A basic website</h3>
-        <p>Set in week week 4. Due at the end of week 4. Build a site on WordPress, Blogger or Wix with a home page, an about page and a review page. It must be keyboard navigable, have real headings, a readable colour contrast, alt text on every image, and the affiliate disclosure on every page that carries a link.</p>
+            <li>Deliverable: The script with the caption cues.</li>
+            <li>Marked on: It fits three minutes; the captions carry the meaning; the disclosure is spoken and shown.</li>
+            <li>Time: 6 hours.</li>
+          </ul>
+            <h4>P6: Seven days of social content</h4>
+          <p>Set in week week 3. Due at the end of week 3. Write and publish seven days of content on one platform, following the seven-day calendar and the seven trust-building rules. Every post needs alt text where it carries an image, and the affiliate disclosure where it carries a link.</p>
 <ul class="syllabus-list">
-          <li>Deliverable: The live address and a one-page accessibility note.</li>
-          <li>Marked on: Every page works from the keyboard; headings are real; the disclosure is on the right pages.</li>
-          <li>Time: 10 hours.</li>
-        </ul>
-        <h3>P8: Ten keywords for search engine optimisation</h3>
-        <p>Set in week week 4. Due at the end of week 4. Research ten keywords for your niche: the phrase, the intent, the competition you can see, and the page you would write for it. Then write the article from module 8 with the disclosure in the first screen.</p>
+            <li>Deliverable: The calendar and the seven published posts.</li>
+            <li>Marked on: Seven days are complete; alt text and disclosure are present; the trust rules are followed.</li>
+            <li>Time: 6 hours.</li>
+          </ul>
+            <h4>P7: A basic website</h4>
+          <p>Set in week week 4. Due at the end of week 4. Build a site on WordPress, Blogger or Wix with a home page, an about page and a review page. It must be keyboard navigable, have real headings, a readable colour contrast, alt text on every image, and the affiliate disclosure on every page that carries a link.</p>
 <ul class="syllabus-list">
-          <li>Deliverable: The keyword table and the article.</li>
-          <li>Marked on: The intent is right for each phrase; the article answers it; the disclosure is early.</li>
-          <li>Time: 5 hours.</li>
-        </ul>
-        <h3>P9: A professional recommendation email</h3>
-        <p>Set in week week 5. Due at the end of week 5. Write the affiliate email: the subject line, the reason for writing, the product, who it suits, who it does not, the link and the disclosure. Then set it up in Mailchimp, Brevo or MailerLite and check that the sign-up and the unsubscribe both work from the keyboard.</p>
+            <li>Deliverable: The live address and a one-page accessibility note.</li>
+            <li>Marked on: Every page works from the keyboard; headings are real; the disclosure is on the right pages.</li>
+            <li>Time: 10 hours.</li>
+          </ul>
+            <h4>P8: Ten keywords for search engine optimisation</h4>
+          <p>Set in week week 4. Due at the end of week 4. Research ten keywords for your niche: the phrase, the intent, the competition you can see, and the page you would write for it. Then write the article from module 8 with the disclosure in the first screen.</p>
 <ul class="syllabus-list">
-          <li>Deliverable: The email, the sent copy and the accessibility check.</li>
-          <li>Marked on: It reads as help, not pressure; the unsubscribe works; the disclosure is visible.</li>
-          <li>Time: 5 hours.</li>
-        </ul>
-        <h3>P10: An Excel performance tracker</h3>
-        <p>Set in week week 5. Due at the end of week 5. Build the tracker with the ten columns and the three formulas from module 12, enter two weeks of data, and compute conversion rate, earnings per click and average order value. Then say what the three numbers tell you to change.</p>
+            <li>Deliverable: The keyword table and the article.</li>
+            <li>Marked on: The intent is right for each phrase; the article answers it; the disclosure is early.</li>
+            <li>Time: 5 hours.</li>
+          </ul>
+            <h4>P9: A professional recommendation email</h4>
+          <p>Set in week week 5. Due at the end of week 5. Write the affiliate email: the subject line, the reason for writing, the product, who it suits, who it does not, the link and the disclosure. Then set it up in Mailchimp, Brevo or MailerLite and check that the sign-up and the unsubscribe both work from the keyboard.</p>
 <ul class="syllabus-list">
-          <li>Deliverable: The workbook and the three-number note.</li>
-          <li>Marked on: The formulas are right; the numbers are read correctly; the change is specific.</li>
-          <li>Time: 6 hours.</li>
-        </ul>
-        <h3>P11: An accessibility audit of your own work</h3>
-        <p>Set in week week 6. Due at the end of week 6. Audit your own site and content with keyboard navigation, a screen reader and any other assistive technology you use: headings, alt text, contrast, focus order, form labels, captions and the disclosure. Fix what you can and list what you cannot with the reason.</p>
+            <li>Deliverable: The email, the sent copy and the accessibility check.</li>
+            <li>Marked on: It reads as help, not pressure; the unsubscribe works; the disclosure is visible.</li>
+            <li>Time: 5 hours.</li>
+          </ul>
+            <h4>P10: An Excel performance tracker</h4>
+          <p>Set in week week 5. Due at the end of week 5. Build the tracker with the ten columns and the three formulas from module 12, enter two weeks of data, and compute conversion rate, earnings per click and average order value. Then say what the three numbers tell you to change.</p>
 <ul class="syllabus-list">
-          <li>Deliverable: The audit sheet, the fixes and the open list.</li>
-          <li>Marked on: The audit is real; the fixes are made; the open items are honest.</li>
-          <li>Time: 6 hours.</li>
-        </ul>
-        <h3>P12: A complete affiliate marketing business plan</h3>
-        <p>Set in week week 7. Due at the end of week 7. Write the business plan: the niche and the audience, the programmes and their terms, the content plan, the channels, the accessibility approach, the disclosure and compliance line, the costs, the projection with its four numbers, the risks, and the ninety-day plan. The projection must be labelled as arithmetic and not a forecast.</p>
+            <li>Deliverable: The workbook and the three-number note.</li>
+            <li>Marked on: The formulas are right; the numbers are read correctly; the change is specific.</li>
+            <li>Time: 6 hours.</li>
+          </ul>
+            <h4>P11: An accessibility audit of your own work</h4>
+          <p>Set in week week 6. Due at the end of week 6. Audit your own site and content with keyboard navigation, a screen reader and any other assistive technology you use: headings, alt text, contrast, focus order, form labels, captions and the disclosure. Fix what you can and list what you cannot with the reason.</p>
 <ul class="syllabus-list">
-          <li>Deliverable: The plan, tagged as a PDF.</li>
-          <li>Marked on: Every section is specific; the projection is honest; the plan could be followed by somebody else.</li>
-          <li>Time: 12 hours.</li>
-        </ul>
-        <h2>Assessment and certificate</h2>
-        <p>Weights:</p>
+            <li>Deliverable: The audit sheet, the fixes and the open list.</li>
+            <li>Marked on: The audit is real; the fixes are made; the open items are honest.</li>
+            <li>Time: 6 hours.</li>
+          </ul>
+            <h4>P12: A complete affiliate marketing business plan</h4>
+          <p>Set in week week 7. Due at the end of week 7. Write the business plan: the niche and the audience, the programmes and their terms, the content plan, the channels, the accessibility approach, the disclosure and compliance line, the costs, the projection with its four numbers, the risks, and the ninety-day plan. The projection must be labelled as arithmetic and not a forecast.</p>
 <ul class="syllabus-list">
-          <li>Coursework, meaning the twelve practical projects and the weekly work: 40 percent.</li>
-          <li>Final assessment, sections A, B and C: 30 percent.</li>
-          <li>Spoken walkthrough and questions on one project: 20 percent.</li>
-          <li>Attendance and participation: 10 percent.</li>
-        </ul>
-        <p>The pass rule:</p>
+            <li>Deliverable: The plan, tagged as a PDF.</li>
+            <li>Marked on: Every section is specific; the projection is honest; the plan could be followed by somebody else.</li>
+            <li>Time: 12 hours.</li>
+          </ul>
+          <h3>The twelve practical projects</h3>
 <ul class="syllabus-list">
-          <li>40 percent or more overall, and</li>
-          <li>at least 40 percent on the final assessment, and</li>
-          <li>all twelve practical projects submitted.</li>
-        </ul>
-        <p>Grades: Pass 40 to 54. Merit 55 to 69. Distinction 70 and above. The score is printed on the certificate, not only the grade. Feedback is spoken and comes within three days of each piece of work. The final practical is a complete affiliate marketing business plan and the portfolio of twelve projects, presented and defended, with the examiner hearing the screen reader output. The certificate states the course name and level, the length and total hours, the date of completion, the overall score and grade, the assessment method in one line, the twelve practical project titles, a certificate ID, and the address accessibleknowledgehub@gmail.com for an employer to verify it.</p>
-        <h2>Accessibility</h2>
+            <li>Niche selection, with twenty products listed.</li>
+            <li>Affiliate programme research, comparing five programmes.</li>
+            <li>Affiliate registration with one programme, subject to eligibility and approval.</li>
+            <li>A 500-word product review.</li>
+            <li>A three-minute YouTube review script.</li>
+            <li>Seven days of social content.</li>
+            <li>A basic website with a home, an about and a review section.</li>
+            <li>Ten keywords for search engine optimisation.</li>
+            <li>A professional recommendation email.</li>
+            <li>An Excel performance tracker.</li>
+            <li>An accessibility audit of your own site or content, using keyboard navigation, screen readers or other assistive technology.</li>
+            <li>A complete affiliate marketing business plan.</li>
+          </ul>
+        </div>
+        <div class="tabpanel" role="tabpanel" id="panel-assignments" aria-labelledby="tab-assignments" tabindex="0">
+          <h2>Assignments</h2>
+          <h3>Assessment and certificate</h3>
+          <p>Weights:</p>
 <ul class="syllabus-list">
-          <li>The screen reader is on from the first minute of the first class. No lesson begins with “look at the screen”.</li>
-          <li>NVDA is the default; the JAWS route is given wherever the keys or the announcements differ.</li>
-          <li>Every task is keyboard only, taught as keys named aloud in order.</li>
-          <li>The student is taught to hear the context: the platform, the page, the field, the table column and the figure that has focus</li>
-          <li>Every handout is a tagged PDF or a Word file with real headings. Every chart, image or diagram that carries meaning has alt text, and the course teaches the student to write it.</li>
-          <li>Versions are pinned: Windows 11, a browser, Microsoft Excel, a free site on WordPress, Blogger or Wix, a free email account with Mailchimp, Brevo or MailerLite, NVDA 2024 or later, and JAWS 2024 or later.</li>
-          <li>Extra time of 25 percent is given in every assessment by default, and more on request.</li>
-          <li>The final practical is done in the tool itself, with the examiner hearing the screen reader output. No task needs a mouse, colour, drag and drop, or an image-only question.</li>
-          <li>Class recordings and a written summary of each class are provided.</li>
-        </ul>
-        <p>Accessible Study Hub exists to teach this subject to visually impaired people, low vision people and people with disabilities. Every class in this course is built so that a visually impaired or low vision student can follow it from the first minute without asking for an exception: the screen reader is on, the keyboard does the work, and the material is written to be heard.</p>
-        <h2>What comes next</h2>
-        <p>Digital Marketing Basics and Digital Marketing Advanced cover the wider marketing work, and WordPress Complete covers the site building in more depth. Nothing in this course repeats them.</p>
-        <h2>Disclaimer</h2>
-        <p>This course is for education. It is not advice, and nothing in it is a recommendation to act in any particular way. Every decision a student takes with what they learn here is their own. This course is not investment advice and nothing in it is a recommendation to buy, hold or sell any security. No company is named as a suggestion. Markets carry risk, including the loss of the money invested. This course is for education and business training. It does not guarantee income, commissions, traffic or results of any kind. Every worked example is arithmetic, not a forecast, and the figures used are illustrations rather than rates anybody is offered. Affiliate marketing is regulated by the platforms and by the advertising rules that apply where the audience is. Every affiliate relationship must be disclosed clearly, and the terms of each programme and the current guidelines of the Advertising Standards Council of India must be checked and followed. Tax treatment depends on the individual and on current law, and a qualified professional should be consulted.</p>
-        <h2>A message for persons with disabilities</h2>
-        <p>This course was written for you. Disability does not automatically determine what a person can do professionally. A person with a visual disability can write reviews, record audio reviews and run an accessible website. A person with a hearing disability can write comparison articles, run a blog and manage campaigns in text. A person with a physical disability can build a site, run email marketing and review products from a keyboard. What matters is identifying your own skills, your accessibility requirements and the working methods that suit you, and then building the business around them. Disability does not have to define your professional ambitions.</p>
-        <h2>The twelve practical projects</h2>
+            <li>Coursework, meaning the twelve practical projects and the weekly work: 40 percent.</li>
+            <li>Final assessment, sections A, B and C: 30 percent.</li>
+            <li>Spoken walkthrough and questions on one project: 20 percent.</li>
+            <li>Attendance and participation: 10 percent.</li>
+          </ul>
+          <p>The pass rule:</p>
 <ul class="syllabus-list">
-          <li>Niche selection, with twenty products listed.</li>
-          <li>Affiliate programme research, comparing five programmes.</li>
-          <li>Affiliate registration with one programme, subject to eligibility and approval.</li>
-          <li>A 500-word product review.</li>
-          <li>A three-minute YouTube review script.</li>
-          <li>Seven days of social content.</li>
-          <li>A basic website with a home, an about and a review section.</li>
-          <li>Ten keywords for search engine optimisation.</li>
-          <li>A professional recommendation email.</li>
-          <li>An Excel performance tracker.</li>
-          <li>An accessibility audit of your own site or content, using keyboard navigation, screen readers or other assistive technology.</li>
-          <li>A complete affiliate marketing business plan.</li>
-        </ul>
-        <h2>Important note on income</h2>
-        <p>Nothing in this course guarantees an income. Every figure used as an example, including the laptop, the product commission, the conversion rate, the earnings per click, the average order value and the monthly projection, is arithmetic and illustration, not a promise. Results vary with the niche, the platform, the content, the traffic and the terms of each programme, and many affiliates earn nothing in their first months.</p>
-        <h2>Contact and credits</h2>
-        <p>Accessible Study Hub, Hyderabad, India Email: accessibleknowledgehub@gmail.com Prepared by Vishal Jain.</p>
+            <li>40 percent or more overall, and</li>
+            <li>at least 40 percent on the final assessment, and</li>
+            <li>all twelve practical projects submitted.</li>
+          </ul>
+          <p>Grades: Pass 40 to 54. Merit 55 to 69. Distinction 70 and above. The score is printed on the certificate, not only the grade. Feedback is spoken and comes within three days of each piece of work. The final practical is a complete affiliate marketing business plan and the portfolio of twelve projects, presented and defended, with the examiner hearing the screen reader output. The certificate states the course name and level, the length and total hours, the date of completion, the overall score and grade, the assessment method in one line, the twelve practical project titles, a certificate ID, and the address accessibleknowledgehub@gmail.com for an employer to verify it.</p>
+        </div>
+      </div>
+      <h2>Disclaimer</h2>
+          <p>This course is for education. It is not advice, and nothing in it is a recommendation to act in any particular way. Every decision a student takes with what they learn here is their own. This course is not investment advice and nothing in it is a recommendation to buy, hold or sell any security. No company is named as a suggestion. Markets carry risk, including the loss of the money invested. This course is for education and business training. It does not guarantee income, commissions, traffic or results of any kind. Every worked example is arithmetic, not a forecast, and the figures used are illustrations rather than rates anybody is offered. Affiliate marketing is regulated by the platforms and by the advertising rules that apply where the audience is. Every affiliate relationship must be disclosed clearly, and the terms of each programme and the current guidelines of the Advertising Standards Council of India must be checked and followed. Tax treatment depends on the individual and on current law, and a qualified professional should be consulted.</p>
+      <h2>Contact and credits</h2>
+          <p>Accessible Study Hub, Hyderabad, India Email: accessibleknowledgehub@gmail.com Prepared by Vishal Jain.</p>
       </div>
       <p><a href="courses.html">Back to all courses</a></p>  </div>
 </main>

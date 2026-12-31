@@ -11,6 +11,7 @@
 /* Applied before the page paints, so a saved choice never flashes the wrong
    colours first. The controls themselves live in site.js. */
 (function () {
+  document.documentElement.className += ' js-tabs';
   try {
     var t = window.localStorage.getItem('ash-theme');
     var s = window.localStorage.getItem('ash-text');
@@ -231,265 +232,290 @@
         <p class="lead">A resume that survives a screen reader, an applicant tracking system and six seconds of a stranger’s attention.</p>
       </div>
       <div class="syllabus">
-        <h2>About this course</h2>
-        <p>This course rebuilds a resume and a LinkedIn profile from the reader’s side of the desk. It covers what a recruiter does in the first six seconds, the structure and order that works, how to write achievements with evidence instead of duties, how to tailor to one advertisement, how to format a document that both a screen reader and an applicant tracking system can read, and how the LinkedIn profile and the resume work together. It assumes you have some work, study or volunteer experience to describe. It is the first half of the Career Pack; Interview Preparation and Business Communication is the second.</p>
-        <h2>Course at a glance</h2>
+      <div class="course-buy">
+        <p class="course-price"><span class="visually-hidden">Rupees </span><span aria-hidden="true">Rs </span>2,000 <span class="price-mode">live with a group</span></p>
+        <p class="course-price"><span class="visually-hidden">Rupees </span><span aria-hidden="true">Rs </span>1,500 <span class="price-mode">recorded</span></p>
+        <!-- [BUY NOW BUTTON] Stage 3: a link to the enrolment form with this course and mode already filled in, plus "Or enrol by email" beside it. -->
+      </div>
+      <div class="course-tabs" data-course-tabs>
+        <div class="tablist" role="tablist" aria-label="Course sections">
+          <button type="button" role="tab" id="tab-overview" aria-controls="panel-overview" aria-selected="true" tabindex="0">Overview</button>
+          <button type="button" role="tab" id="tab-content" aria-controls="panel-content" aria-selected="false" tabindex="-1">Content</button>
+          <button type="button" role="tab" id="tab-projects" aria-controls="panel-projects" aria-selected="false" tabindex="-1">Projects</button>
+          <button type="button" role="tab" id="tab-assignments" aria-controls="panel-assignments" aria-selected="false" tabindex="-1">Assignments</button>
+        </div>
+        <div class="tabpanel" role="tabpanel" id="panel-overview" aria-labelledby="tab-overview" tabindex="0">
+          <h2>Overview</h2>
+          <h3>About this course</h3>
+          <p>This course rebuilds a resume and a LinkedIn profile from the reader’s side of the desk. It covers what a recruiter does in the first six seconds, the structure and order that works, how to write achievements with evidence instead of duties, how to tailor to one advertisement, how to format a document that both a screen reader and an applicant tracking system can read, and how the LinkedIn profile and the resume work together. It assumes you have some work, study or volunteer experience to describe. It is the first half of the Career Pack; Interview Preparation and Business Communication is the second.</p>
+          <h3>Course at a glance</h3>
 <ul class="syllabus-list">
-          <li>Course: Resume, CV and LinkedIn Optimisation</li>
-          <li>Group: Career</li>
-          <li>Level: Career Pack</li>
-          <li>Length: 1 month, 4 weeks</li>
-          <li>Total hours: about 75 hours of student work, of which 20 are live class hours</li>
-          <li>Classes: five one-hour classes a week, Monday to Friday, so 5 live hours a week</li>
-          <li>Weekend: Saturday and Sunday are for the week’s assignment. There are no classes at the weekend.</li>
-          <li>Class length: one hour</li>
-          <li>Modules: 8, two modules a week</li>
-          <li>Format: taught screen-reader first and keyboard only, and taken live, recorded, or one to one</li>
-          <li>Screen readers: NVDA 2024 or later on Windows 11, with the JAWS 2024 route given wherever the keys differ</li>
-          <li>Class size: 12 to 15 students</li>
-          <li>Teacher ratio: one teacher to 12 students, plus a teaching assistant above 12</li>
-          <li>Coursework: one piece of assessed work every week and six projects</li>
-          <li>Fee: Rs 2,000 live</li>
-          <li>Recorded: Rs 1,500</li>
-          <li>Self coaching, one to one: Rs 3,000</li>
-          <li>Status: Coming Soon</li>
-        </ul>
-        <h2>Three ways to take this course</h2>
+            <li>Course: Resume, CV and LinkedIn Optimisation</li>
+            <li>Group: Career</li>
+            <li>Level: Career Pack</li>
+            <li>Length: 1 month, 4 weeks</li>
+            <li>Total hours: about 75 hours of student work, of which 20 are live class hours</li>
+            <li>Classes: five one-hour classes a week, Monday to Friday, so 5 live hours a week</li>
+            <li>Weekend: Saturday and Sunday are for the week’s assignment. There are no classes at the weekend.</li>
+            <li>Class length: one hour</li>
+            <li>Modules: 8, two modules a week</li>
+            <li>Format: taught screen-reader first and keyboard only, and taken live, recorded, or one to one</li>
+            <li>Screen readers: NVDA 2024 or later on Windows 11, with the JAWS 2024 route given wherever the keys differ</li>
+            <li>Class size: 12 to 15 students</li>
+            <li>Teacher ratio: one teacher to 12 students, plus a teaching assistant above 12</li>
+            <li>Coursework: one piece of assessed work every week and six projects</li>
+            <li>Fee: Rs 2,000 live</li>
+            <li>Recorded: Rs 1,500</li>
+            <li>Self coaching, one to one: Rs 3,000</li>
+            <li>Status: Coming Soon</li>
+          </ul>
+          <h3>Three ways to take this course</h3>
 <ul class="syllabus-list">
-          <li>Recorded. The classes are watched at any time, to suit the student’s own schedule.</li>
-          <li>Live stream with other members. The class runs live with a group, and the timing is decided by what suits the majority of that group.</li>
-          <li>Self coaching, one to one. The student works at a time they choose, to their own schedule, with the teacher to themselves.</li>
-        </ul>
-        <p>The three fees are in Course at a glance.</p>
-        <h2>What you will be able to do</h2>
+            <li>Recorded. The classes are watched at any time, to suit the student’s own schedule.</li>
+            <li>Live stream with other members. The class runs live with a group, and the timing is decided by what suits the majority of that group.</li>
+            <li>Self coaching, one to one. The student works at a time they choose, to their own schedule, with the teacher to themselves.</li>
+          </ul>
+          <p>The three fees are in Course at a glance.</p>
+          <h3>What you will be able to do</h3>
 <ul class="syllabus-list">
-          <li>Describe what a recruiter reads first and what they never reach.</li>
-          <li>Write achievements with a number, a method and a result.</li>
-          <li>Structure a resume so a screen reader reads it in the right order.</li>
-          <li>Format a document an applicant tracking system can parse.</li>
-          <li>Tailor one resume to one advertisement in under an hour.</li>
-          <li>Build a LinkedIn profile that matches the resume and is found in search.</li>
-          <li>Write a short message to a person, not a form.</li>
-          <li>Keep the whole pack updated in fifteen minutes a month.</li>
-        </ul>
-        <h2>Prerequisites</h2>
+            <li>Describe what a recruiter reads first and what they never reach.</li>
+            <li>Write achievements with a number, a method and a result.</li>
+            <li>Structure a resume so a screen reader reads it in the right order.</li>
+            <li>Format a document an applicant tracking system can parse.</li>
+            <li>Tailor one resume to one advertisement in under an hour.</li>
+            <li>Build a LinkedIn profile that matches the resume and is found in search.</li>
+            <li>Write a short message to a person, not a form.</li>
+            <li>Keep the whole pack updated in fifteen minutes a month.</li>
+          </ul>
+          <h3>Prerequisites</h3>
 <ul class="syllabus-list">
-          <li>You can use Windows with a screen reader and a word processor by keyboard.</li>
-          <li>You have some work, study, volunteer or project experience to describe.</li>
-          <li>You can read a job advertisement and follow a set of instructions.</li>
-          <li>You have an email address and can create a LinkedIn account.</li>
-          <li>No writing or design experience is needed.</li>
-        </ul>
-        <h2>How the course is taught</h2>
+            <li>You can use Windows with a screen reader and a word processor by keyboard.</li>
+            <li>You have some work, study, volunteer or project experience to describe.</li>
+            <li>You can read a job advertisement and follow a set of instructions.</li>
+            <li>You have an email address and can create a LinkedIn account.</li>
+            <li>No writing or design experience is needed.</li>
+          </ul>
+          <h3>How the course is taught</h3>
 <ul class="syllabus-list">
-          <li>Every class is demonstrated live with the screen reader speaking, and the student follows along on their own machine.</li>
-          <li>Every task is taught from the keyboard, with the keys named aloud in order. Nothing depends on a mouse, on colour, or on seeing the screen.</li>
-          <li>NVDA is the default screen reader. Where JAWS needs a different key or a different setting, both routes are given.</li>
-          <li>Every module carries a practice task in the tool. The modules in a week give that week’s practice, and the week’s single piece of assessed work is set out separately below them.</li>
-          <li>Every week carries one piece of assessed work. It is marked within three days with spoken feedback that names one thing to keep and one thing to change.</li>
-          <li>A failed project may be resubmitted once, within a week, and the resubmission is marked rather than the first attempt.</li>
-          <li>The student receives every handout as a tagged PDF or a Word file with real headings, so it can be navigated by heading with a screen reader.</li>
-        </ul>
-        <h2>Course outline</h2>
-        <p>The course runs for 4 weeks, two modules a week, and 20 one-hour classes. Classes run Monday to Friday, and Saturday and Sunday are for the week’s assignment. Module 1 is the introduction and starts from zero; the last module is integration, where no new technique is taught and the hardest task is done end to end.</p>
-        <h3>Week 1</h3>
-        <h4>Module 1: Introduction: what a resume is for, what it is not, and what this course will</h4>
-        <h4>make you able to do</h4>
+            <li>Every class is demonstrated live with the screen reader speaking, and the student follows along on their own machine.</li>
+            <li>Every task is taught from the keyboard, with the keys named aloud in order. Nothing depends on a mouse, on colour, or on seeing the screen.</li>
+            <li>NVDA is the default screen reader. Where JAWS needs a different key or a different setting, both routes are given.</li>
+            <li>Every module carries a practice task in the tool. The modules in a week give that week’s practice, and the week’s single piece of assessed work is set out separately below them.</li>
+            <li>Every week carries one piece of assessed work. It is marked within three days with spoken feedback that names one thing to keep and one thing to change.</li>
+            <li>A failed project may be resubmitted once, within a week, and the resubmission is marked rather than the first attempt.</li>
+            <li>The student receives every handout as a tagged PDF or a Word file with real headings, so it can be navigated by heading with a screen reader.</li>
+          </ul>
+          <h3>Accessibility</h3>
 <ul class="syllabus-list">
-          <li>what a resume is for: it is not a history of your life, it is an argument that you can do a specific job, made to a stranger in six seconds</li>
-          <li>why it matters: the same experience written as duties gets no reply and written as evidence gets an interview, and a document a screen reader or an applicant tracking system cannot read never reaches a person at all</li>
-          <li>how this course goes about it: you rebuild your own resume and your own LinkedIn profile from the reader’s side of the desk, and every version is tested by reading it with a screen reader and by pasting it into a plain text box</li>
-          <li>how it differs from the thing it is usually confused with: it is not an academic CV, and it is not a form you fill in once. A CV lists everything you have done for a panel who will read all of it</li>
-          <li>a resume selects and argues for one job, and it is rewritten for each advertisement</li>
-          <li>the tools used, named: a word processor, a PDF export that keeps its tags, a PDF reader, LinkedIn in a browser, a plain text box for the paste test, and NVDA 2024 or TalkBack 14</li>
-          <li>two pieces of work this course makes possible: a resume a recruiter can skim and an applicant tracking system can parse, and a LinkedIn profile that produces a real conversation</li>
-          <li>what you must already be able to do, and what this course assumes</li>
-          <li>the vocabulary of the course defined once: resume, CV, applicant tracking system, achievement, keyword, profile, headline, open-to-work, tailoring</li>
-          <li>what this course will and will not make you able to do</li>
-          <li>the first task: collect five real achievements with a number in each</li>
-        </ul>
-        <h4>Practice in the tool:</h4>
-        <p>collect five real achievements with a number in each, and check every</p>
-        <p>number against something you can actually show</p>
-        <h4>Module 2: The reader and the six seconds</h4>
+            <li>The screen reader is on from the first minute of the first class. No lesson begins with “look at the screen”.</li>
+            <li>NVDA is the default; the JAWS route is given wherever the keys or the announcements differ.</li>
+            <li>Every task is keyboard only, taught as keys named aloud in order.</li>
+            <li>The student is taught to hear the context: the heading level, the list item, the field label and the character count.</li>
+            <li>Every handout is a tagged PDF or a Word file with real headings. Every chart, image or diagram that carries meaning has alt text, and the course teaches the student to write it.</li>
+            <li>Versions are pinned: Windows 11, NVDA 2024 or later, a word processor, a PDF reader, a LinkedIn account.</li>
+            <li>Extra time of 25 percent is given in every assessment by default, and more on request.</li>
+            <li>The final practical is done in the tool itself, with the examiner hearing the screen reader output. No task needs a mouse, colour, drag and drop, or an image-only question.</li>
+            <li>Class recordings and a written summary of each class are provided.</li>
+          </ul>
+          <p>Accessible Study Hub exists to teach this subject to visually impaired people, low vision people and people with disabilities. Every class in this course is built so that a visually impaired or low vision student can follow it from the first minute without asking for an exception: the screen reader is on, the keyboard does the work, and the material is written to be heard.</p>
+          <h3>What comes next</h3>
+          <p>Interview Preparation and Business Communication is the second half of the Career Pack and assumes this course. Freelancing Complete is the route if you would rather sell your own work than apply for a role. This course does not repeat either.</p>
+        </div>
+        <div class="tabpanel" role="tabpanel" id="panel-content" aria-labelledby="tab-content" tabindex="0">
+          <h2>Content</h2>
+          <h3>Course outline</h3>
+          <p>The course runs for 4 weeks, two modules a week, and 20 one-hour classes. Classes run Monday to Friday, and Saturday and Sunday are for the week’s assignment. Module 1 is the introduction and starts from zero; the last module is integration, where no new technique is taught and the hardest task is done end to end.</p>
+            <h4>Week 1</h4>
+            <h5>Module 1: Introduction: what a resume is for, what it is not, and what this course will</h5>
+            <h5>make you able to do</h5>
 <ul class="syllabus-list">
-          <li>Who reads a resume and what they are looking for</li>
-          <li>the skim: name, current role, most recent employer, dates, one achievement</li>
-          <li>what makes a reader stop</li>
-          <li>the second reader and the automated one</li>
-          <li>why a summary at the top earns its space and when it does not</li>
-        </ul>
-        <h4>Practice in the tool:</h4>
-        <p>give your current resume to somebody for six seconds, ask what they</p>
-        <p>remember, and write down what they missed</p>
-        <h4>Module 3: Structure and order</h4>
+            <li>what a resume is for: it is not a history of your life, it is an argument that you can do a specific job, made to a stranger in six seconds</li>
+            <li>why it matters: the same experience written as duties gets no reply and written as evidence gets an interview, and a document a screen reader or an applicant tracking system cannot read never reaches a person at all</li>
+            <li>how this course goes about it: you rebuild your own resume and your own LinkedIn profile from the reader’s side of the desk, and every version is tested by reading it with a screen reader and by pasting it into a plain text box</li>
+            <li>how it differs from the thing it is usually confused with: it is not an academic CV, and it is not a form you fill in once. A CV lists everything you have done for a panel who will read all of it</li>
+            <li>a resume selects and argues for one job, and it is rewritten for each advertisement</li>
+            <li>the tools used, named: a word processor, a PDF export that keeps its tags, a PDF reader, LinkedIn in a browser, a plain text box for the paste test, and NVDA 2024 or TalkBack 14</li>
+            <li>two pieces of work this course makes possible: a resume a recruiter can skim and an applicant tracking system can parse, and a LinkedIn profile that produces a real conversation</li>
+            <li>what you must already be able to do, and what this course assumes</li>
+            <li>the vocabulary of the course defined once: resume, CV, applicant tracking system, achievement, keyword, profile, headline, open-to-work, tailoring</li>
+            <li>what this course will and will not make you able to do</li>
+            <li>the first task: collect five real achievements with a number in each</li>
+          </ul>
+            <h5>Practice in the tool:</h5>
+          <p>collect five real achievements with a number in each, and check every</p>
+          <p>number against something you can actually show</p>
+            <h5>Module 2: The reader and the six seconds</h5>
 <ul class="syllabus-list">
-          <li>Contact details that work</li>
-          <li>a headline that says the role</li>
-          <li>the summary in two lines</li>
-          <li>experience in reverse order with dates</li>
-          <li>education</li>
-          <li>skills</li>
-          <li>certificates</li>
-          <li>what to put first when you are changing field</li>
-          <li>one page against two</li>
-          <li>what to leave off entirely</li>
-        </ul>
-        <h4>Practice in the tool:</h4>
-        <p>rebuild the resume in the order this course teaches, and cut everything</p>
-        <p>that does not argue for the job</p>
-        <h4>This week’s assessed work: P1, The achievements.</h4>
-        <p>The brief, the deliverable and the</p>
-        <p>marking criteria are set out in full under The six projects.</p>
-        <h3>Week 2</h3>
-        <h4>Module 4: Achievements with evidence</h4>
+            <li>Who reads a resume and what they are looking for</li>
+            <li>the skim: name, current role, most recent employer, dates, one achievement</li>
+            <li>what makes a reader stop</li>
+            <li>the second reader and the automated one</li>
+            <li>why a summary at the top earns its space and when it does not</li>
+          </ul>
+            <h5>Practice in the tool:</h5>
+          <p>give your current resume to somebody for six seconds, ask what they</p>
+          <p>remember, and write down what they missed</p>
+            <h5>Module 3: Structure and order</h5>
 <ul class="syllabus-list">
-          <li>Duty against achievement</li>
-          <li>the pattern: what you did, with what, and what changed</li>
-          <li>numbers you can defend</li>
-          <li>where to find them</li>
-          <li>the verb that starts the line</li>
-          <li>three lines per role at most</li>
-          <li>what to do when the work was confidential</li>
-        </ul>
-        <h4>Practice in the tool:</h4>
-        <p>rewrite five duty lines as achievement lines, each with a number and a</p>
-        <p>result</p>
-        <h4>Module 5: Tailoring to one advertisement</h4>
+            <li>Contact details that work</li>
+            <li>a headline that says the role</li>
+            <li>the summary in two lines</li>
+            <li>experience in reverse order with dates</li>
+            <li>education</li>
+            <li>skills</li>
+            <li>certificates</li>
+            <li>what to put first when you are changing field</li>
+            <li>one page against two</li>
+            <li>what to leave off entirely</li>
+          </ul>
+            <h5>Practice in the tool:</h5>
+          <p>rebuild the resume in the order this course teaches, and cut everything</p>
+          <p>that does not argue for the job</p>
+            <h5>This week’s assessed work: P1, The achievements.</h5>
+          <p>The brief, the deliverable and the</p>
+          <p>marking criteria are set out in full under The six projects.</p>
+            <h4>Week 2</h4>
+            <h5>Module 4: Achievements with evidence</h5>
 <ul class="syllabus-list">
-          <li>Reading the advertisement for the words they use</li>
-          <li>the ten keywords that decide the screen</li>
-          <li>mirroring the language without lying</li>
-          <li>reordering for this job</li>
-          <li>the one-hour routine</li>
-          <li>keeping the master version intact</li>
-        </ul>
-        <h4>Practice in the tool:</h4>
-        <p>tailor the master resume to one real advertisement in under an hour, and</p>
-        <p>list the ten keywords you mirrored</p>
-        <h4>Module 6: Formatting that survives both readers</h4>
+            <li>Duty against achievement</li>
+            <li>the pattern: what you did, with what, and what changed</li>
+            <li>numbers you can defend</li>
+            <li>where to find them</li>
+            <li>the verb that starts the line</li>
+            <li>three lines per role at most</li>
+            <li>what to do when the work was confidential</li>
+          </ul>
+            <h5>Practice in the tool:</h5>
+          <p>rewrite five duty lines as achievement lines, each with a number and a</p>
+          <p>result</p>
+            <h5>Module 5: Tailoring to one advertisement</h5>
 <ul class="syllabus-list">
-          <li>Real headings rather than bold text</li>
-          <li>no tables, text boxes or columns</li>
-          <li>a simple list</li>
-          <li>a font that reads</li>
-          <li>a PDF exported with tags</li>
-          <li>a file name that says who you are</li>
-          <li>testing by reading it with a screen reader and by pasting it into a plain text box</li>
-        </ul>
-        <h4>Practice in the tool:</h4>
-        <p>export the resume as a tagged PDF, read it with a screen reader, and</p>
-        <p>paste it into a plain text box to see what survives</p>
-        <h4>This week’s assessed work: P2, The master resume.</h4>
-        <p>The brief, the deliverable and the</p>
-        <p>marking criteria are set out in full under The six projects.</p>
-        <h3>Week 3</h3>
-        <h4>Module 7: The LinkedIn profile</h4>
+            <li>Reading the advertisement for the words they use</li>
+            <li>the ten keywords that decide the screen</li>
+            <li>mirroring the language without lying</li>
+            <li>reordering for this job</li>
+            <li>the one-hour routine</li>
+            <li>keeping the master version intact</li>
+          </ul>
+            <h5>Practice in the tool:</h5>
+          <p>tailor the master resume to one real advertisement in under an hour, and</p>
+          <p>list the ten keywords you mirrored</p>
+            <h5>Module 6: Formatting that survives both readers</h5>
 <ul class="syllabus-list">
-          <li>The headline and the photo</li>
-          <li>the about section in first person</li>
-          <li>experience entries that match the resume and add a sentence</li>
-          <li>skills and endorsements</li>
-          <li>open-to-work settings and who sees them</li>
-          <li>being found in a search</li>
-          <li>a short message to a real person</li>
-          <li>what not to post while job hunting</li>
-        </ul>
-        <h4>Practice in the tool:</h4>
-        <p>rewrite the headline, the about section and the three most recent</p>
-        <p>experience entries, and send one short message to a real person</p>
-        <h4>Module 8: Integration: the pack handed over</h4>
+            <li>Real headings rather than bold text</li>
+            <li>no tables, text boxes or columns</li>
+            <li>a simple list</li>
+            <li>a font that reads</li>
+            <li>a PDF exported with tags</li>
+            <li>a file name that says who you are</li>
+            <li>testing by reading it with a screen reader and by pasting it into a plain text box</li>
+          </ul>
+            <h5>Practice in the tool:</h5>
+          <p>export the resume as a tagged PDF, read it with a screen reader, and</p>
+          <p>paste it into a plain text box to see what survives</p>
+            <h5>This week’s assessed work: P2, The master resume.</h5>
+          <p>The brief, the deliverable and the</p>
+          <p>marking criteria are set out in full under The six projects.</p>
+            <h4>Week 3</h4>
+            <h5>Module 7: The LinkedIn profile</h5>
 <ul class="syllabus-list">
-          <li>No new technique. The student finishes the master resume, one tailored version, the LinkedIn profile and the fifteen-minute monthly update routine, has one stranger read the resume and report what they understood, and presents the pack. Then the portfolio is assembled with the marked rubrics and a five-minute walkthrough is recorded</li>
-        </ul>
-        <h4>Practice in the tool:</h4>
-        <p>finish the master resume, one tailored version, the profile and the monthly</p>
-        <p>routine, and have a stranger read the resume and report what they understood</p>
-        <h4>This week’s assessed work: P3, The tailored application.</h4>
-        <p>The brief, the deliverable and the</p>
-        <p>marking criteria are set out in full under The six projects.</p>
-        <h3>Week 4</h3>
-        <h4>This week’s assessed work: P4, The LinkedIn profile.</h4>
-        <p>The brief, the deliverable and the</p>
-        <p>marking criteria are set out in full under The six projects.</p>
-        <h2>The six projects</h2>
-        <p>The six projects are a ladder. Each one removes a support and adds a demand, and the six together become the portfolio an employer sees.</p>
-        <h3>P1: The achievements</h3>
-        <p>Set in week 1. Due at the end of week 1. Write ten achievements from your own work, study or volunteering, each with a number, what you did and what changed. Hand in the ten lines. In three sentences, say which one you would put first for the job you want, and why.</p>
+            <li>The headline and the photo</li>
+            <li>the about section in first person</li>
+            <li>experience entries that match the resume and add a sentence</li>
+            <li>skills and endorsements</li>
+            <li>open-to-work settings and who sees them</li>
+            <li>being found in a search</li>
+            <li>a short message to a real person</li>
+            <li>what not to post while job hunting</li>
+          </ul>
+            <h5>Practice in the tool:</h5>
+          <p>rewrite the headline, the about section and the three most recent</p>
+          <p>experience entries, and send one short message to a real person</p>
+            <h5>Module 8: Integration: the pack handed over</h5>
 <ul class="syllabus-list">
-          <li>Deliverable: Ten achievement lines with numbers.</li>
-          <li>Marked on: Each has a number and a result; the verbs are specific; the first choice is argued.</li>
-          <li>Time: 2 hours.</li>
-        </ul>
-        <h3>P2: The master resume</h3>
-        <p>Set in week 2. Due at the end of week 2. Build the master resume: real headings, one column, no tables, a tagged PDF, a file name with your name. Then read it with a screen reader and paste it into a plain text box to see what survives. Hand in the PDF and the plain text output. In three sentences, say what the plain text lost.</p>
+            <li>No new technique. The student finishes the master resume, one tailored version, the LinkedIn profile and the fifteen-minute monthly update routine, has one stranger read the resume and report what they understood, and presents the pack. Then the portfolio is assembled with the marked rubrics and a five-minute walkthrough is recorded</li>
+          </ul>
+            <h5>Practice in the tool:</h5>
+          <p>finish the master resume, one tailored version, the profile and the monthly</p>
+          <p>routine, and have a stranger read the resume and report what they understood</p>
+            <h5>This week’s assessed work: P3, The tailored application.</h5>
+          <p>The brief, the deliverable and the</p>
+          <p>marking criteria are set out in full under The six projects.</p>
+            <h4>Week 4</h4>
+            <h5>This week’s assessed work: P4, The LinkedIn profile.</h5>
+          <p>The brief, the deliverable and the</p>
+          <p>marking criteria are set out in full under The six projects.</p>
+        </div>
+        <div class="tabpanel" role="tabpanel" id="panel-projects" aria-labelledby="tab-projects" tabindex="0">
+          <h2>Projects</h2>
+          <h3>The six projects</h3>
+          <p>The six projects are a ladder. Each one removes a support and adds a demand, and the six together become the portfolio an employer sees.</p>
+            <h4>P1: The achievements</h4>
+          <p>Set in week 1. Due at the end of week 1. Write ten achievements from your own work, study or volunteering, each with a number, what you did and what changed. Hand in the ten lines. In three sentences, say which one you would put first for the job you want, and why.</p>
 <ul class="syllabus-list">
-          <li>Deliverable: A master resume as a tagged PDF and its plain text output.</li>
-          <li>Marked on: Headings are real; the PDF is tagged; the plain text is still readable.</li>
-          <li>Time: 3 hours.</li>
-        </ul>
-        <h3>P3: The tailored application</h3>
-        <p>Set in week 3. Due at the end of week 3. Take one real advertisement and tailor the resume to it in under an hour: the keywords, the order, the summary. Keep the master intact. Hand in the advertisement, the tailored resume and a note of what you changed and what you refused to change.</p>
+            <li>Deliverable: Ten achievement lines with numbers.</li>
+            <li>Marked on: Each has a number and a result; the verbs are specific; the first choice is argued.</li>
+            <li>Time: 2 hours.</li>
+          </ul>
+            <h4>P2: The master resume</h4>
+          <p>Set in week 2. Due at the end of week 2. Build the master resume: real headings, one column, no tables, a tagged PDF, a file name with your name. Then read it with a screen reader and paste it into a plain text box to see what survives. Hand in the PDF and the plain text output. In three sentences, say what the plain text lost.</p>
 <ul class="syllabus-list">
-          <li>Deliverable: An advertisement, a tailored resume and a change note.</li>
-          <li>Marked on: The keywords are matched honestly; the master is untouched; the refusal is explained.</li>
-          <li>Time: 2.5 hours.</li>
-        </ul>
-        <h3>P4: The LinkedIn profile</h3>
-        <p>Set in week 4. Due at the end of week 4. Build the LinkedIn profile to match the resume: headline, about, experience, skills and settings. Then send one short message to a real person in the field and record what happened. Hand in the profile link and the message. In three sentences, say what a recruiter would see first.</p>
+            <li>Deliverable: A master resume as a tagged PDF and its plain text output.</li>
+            <li>Marked on: Headings are real; the PDF is tagged; the plain text is still readable.</li>
+            <li>Time: 3 hours.</li>
+          </ul>
+            <h4>P3: The tailored application</h4>
+          <p>Set in week 3. Due at the end of week 3. Take one real advertisement and tailor the resume to it in under an hour: the keywords, the order, the summary. Keep the master intact. Hand in the advertisement, the tailored resume and a note of what you changed and what you refused to change.</p>
 <ul class="syllabus-list">
-          <li>Deliverable: A live profile and one message that was actually sent.</li>
-          <li>Marked on: Profile and resume agree; the message is personal; the first impression is described accurately.</li>
-          <li>Time: 3 hours.</li>
-        </ul>
-        <h3>P5: The reader test</h3>
-        <p>Set in week 4. Set in the last class, due within seven days of the course ending. Give the resume to two people who do not know your work and ask each to tell you, in writing, what job you are applying for and what you are good at. Record what they said and fix what they got wrong.</p>
+            <li>Deliverable: An advertisement, a tailored resume and a change note.</li>
+            <li>Marked on: The keywords are matched honestly; the master is untouched; the refusal is explained.</li>
+            <li>Time: 2.5 hours.</li>
+          </ul>
+            <h4>P4: The LinkedIn profile</h4>
+          <p>Set in week 4. Due at the end of week 4. Build the LinkedIn profile to match the resume: headline, about, experience, skills and settings. Then send one short message to a real person in the field and record what happened. Hand in the profile link and the message. In three sentences, say what a recruiter would see first.</p>
 <ul class="syllabus-list">
-          <li>Deliverable: Two written reader reports and the fixes made.</li>
-          <li>Marked on: The reports are from real readers; the fixes address what they misunderstood.</li>
-          <li>Time: 2.5 hours.</li>
-        </ul>
-        <h3>P6: The application pack</h3>
-        <p>Set in week 4. Set in the last class, due within ten days of the course ending. Assemble the pack you will actually use: the master resume, two tailored versions for two real advertisements, the LinkedIn profile, a short message template, a tracker of applications and a fifteen-minute monthly update routine. Record a five-minute walkthrough of the pack. Hand in the pack and the recording.</p>
+            <li>Deliverable: A live profile and one message that was actually sent.</li>
+            <li>Marked on: Profile and resume agree; the message is personal; the first impression is described accurately.</li>
+            <li>Time: 3 hours.</li>
+          </ul>
+            <h4>P5: The reader test</h4>
+          <p>Set in week 4. Set in the last class, due within seven days of the course ending. Give the resume to two people who do not know your work and ask each to tell you, in writing, what job you are applying for and what you are good at. Record what they said and fix what they got wrong.</p>
 <ul class="syllabus-list">
-          <li>Deliverable: An application pack, a tracker and a five-minute recording.</li>
-          <li>Marked on: The pack is usable as it stands; the tracker works; the routine fits in fifteen minutes.</li>
-          <li>Time: 4 to 5 hours.</li>
-        </ul>
-        <h2>Assessment and certificate</h2>
-        <p>Weights:</p>
+            <li>Deliverable: Two written reader reports and the fixes made.</li>
+            <li>Marked on: The reports are from real readers; the fixes address what they misunderstood.</li>
+            <li>Time: 2.5 hours.</li>
+          </ul>
+            <h4>P6: The application pack</h4>
+          <p>Set in week 4. Set in the last class, due within ten days of the course ending. Assemble the pack you will actually use: the master resume, two tailored versions for two real advertisements, the LinkedIn profile, a short message template, a tracker of applications and a fifteen-minute monthly update routine. Record a five-minute walkthrough of the pack. Hand in the pack and the recording.</p>
 <ul class="syllabus-list">
-          <li>Coursework, meaning the six projects and the weekly work: 40 percent.</li>
-          <li>Final practical, a task done live or recorded with a time limit: 30 percent.</li>
-          <li>Spoken walkthrough and questions on one project: 20 percent.</li>
-          <li>Attendance and participation: 10 percent.</li>
-        </ul>
-        <p>The pass rule:</p>
+            <li>Deliverable: An application pack, a tracker and a five-minute recording.</li>
+            <li>Marked on: The pack is usable as it stands; the tracker works; the routine fits in fifteen minutes.</li>
+            <li>Time: 4 to 5 hours.</li>
+          </ul>
+        </div>
+        <div class="tabpanel" role="tabpanel" id="panel-assignments" aria-labelledby="tab-assignments" tabindex="0">
+          <h2>Assignments</h2>
+          <h3>Assessment and certificate</h3>
+          <p>Weights:</p>
 <ul class="syllabus-list">
-          <li>40 percent or more overall, and</li>
-          <li>at least 40 percent on the final practical, and</li>
-          <li>all six projects submitted.</li>
-        </ul>
-        <p>Grades: Pass 40 to 54. Merit 55 to 69. Distinction 70 and above. The score is printed on the certificate, not only the grade. Feedback is spoken and comes within three days of each piece of work. The final practical is a 60-minute unseen task: given one advertisement, write the three achievement lines and the summary you would put at the top, and say which keyword you would not use. The certificate states the course name and level, the length and total hours, the date of completion, the overall score and grade, the assessment method in one line, the six project titles, a certificate ID, and the address accessibleknowledgehub@gmail.com for an employer to verify it.</p>
-        <h2>Accessibility</h2>
+            <li>Coursework, meaning the six projects and the weekly work: 40 percent.</li>
+            <li>Final practical, a task done live or recorded with a time limit: 30 percent.</li>
+            <li>Spoken walkthrough and questions on one project: 20 percent.</li>
+            <li>Attendance and participation: 10 percent.</li>
+          </ul>
+          <p>The pass rule:</p>
 <ul class="syllabus-list">
-          <li>The screen reader is on from the first minute of the first class. No lesson begins with “look at the screen”.</li>
-          <li>NVDA is the default; the JAWS route is given wherever the keys or the announcements differ.</li>
-          <li>Every task is keyboard only, taught as keys named aloud in order.</li>
-          <li>The student is taught to hear the context: the heading level, the list item, the field label and the character count.</li>
-          <li>Every handout is a tagged PDF or a Word file with real headings. Every chart, image or diagram that carries meaning has alt text, and the course teaches the student to write it.</li>
-          <li>Versions are pinned: Windows 11, NVDA 2024 or later, a word processor, a PDF reader, a LinkedIn account.</li>
-          <li>Extra time of 25 percent is given in every assessment by default, and more on request.</li>
-          <li>The final practical is done in the tool itself, with the examiner hearing the screen reader output. No task needs a mouse, colour, drag and drop, or an image-only question.</li>
-          <li>Class recordings and a written summary of each class are provided.</li>
-        </ul>
-        <p>Accessible Study Hub exists to teach this subject to visually impaired people, low vision people and people with disabilities. Every class in this course is built so that a visually impaired or low vision student can follow it from the first minute without asking for an exception: the screen reader is on, the keyboard does the work, and the material is written to be heard.</p>
-        <h2>What comes next</h2>
-        <p>Interview Preparation and Business Communication is the second half of the Career Pack and assumes this course. Freelancing Complete is the route if you would rather sell your own work than apply for a role. This course does not repeat either.</p>
-        <h2>Disclaimer</h2>
-        <p>This course is for education. It is not advice, and nothing in it is a recommendation to act in any particular way. Every decision a student takes with what they learn here is their own.</p>
-        <h2>Contact and credits</h2>
-        <p>Accessible Study Hub, Hyderabad, India Email: accessibleknowledgehub@gmail.com Prepared by Vishal Jain.</p>
+            <li>40 percent or more overall, and</li>
+            <li>at least 40 percent on the final practical, and</li>
+            <li>all six projects submitted.</li>
+          </ul>
+          <p>Grades: Pass 40 to 54. Merit 55 to 69. Distinction 70 and above. The score is printed on the certificate, not only the grade. Feedback is spoken and comes within three days of each piece of work. The final practical is a 60-minute unseen task: given one advertisement, write the three achievement lines and the summary you would put at the top, and say which keyword you would not use. The certificate states the course name and level, the length and total hours, the date of completion, the overall score and grade, the assessment method in one line, the six project titles, a certificate ID, and the address accessibleknowledgehub@gmail.com for an employer to verify it.</p>
+        </div>
+      </div>
+      <h2>Disclaimer</h2>
+          <p>This course is for education. It is not advice, and nothing in it is a recommendation to act in any particular way. Every decision a student takes with what they learn here is their own.</p>
+      <h2>Contact and credits</h2>
+          <p>Accessible Study Hub, Hyderabad, India Email: accessibleknowledgehub@gmail.com Prepared by Vishal Jain.</p>
       </div>
       <p><a href="courses.html">Back to all courses</a></p>  </div>
 </main>

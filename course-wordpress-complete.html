@@ -11,6 +11,7 @@
 /* Applied before the page paints, so a saved choice never flashes the wrong
    colours first. The controls themselves live in site.js. */
 (function () {
+  document.documentElement.className += ' js-tabs';
   try {
     var t = window.localStorage.getItem('ash-theme');
     var s = window.localStorage.getItem('ash-text');
@@ -231,476 +232,501 @@
         <p class="lead">Build, run and look after a WordPress site that loads fast, reads well and does not get hacked.</p>
       </div>
       <div class="syllabus">
-        <h2>About this course</h2>
-        <p>This course covers WordPress end to end: hosting and a domain, installing the site, the dashboard, pages and posts, themes and menus, media with alt text, plugins chosen with care, forms, contact, search basics, security, backups, speed, accessibility and a shop in outline. It assumes no web experience. It teaches the site a small business or a college society actually needs, and it teaches the maintenance that keeps it alive. The six projects build one real site, from a blank host to a handover with a backup and a maintenance routine.</p>
-        <h2>Course at a glance</h2>
+      <div class="course-buy">
+        <p class="course-price"><span class="visually-hidden">Rupees </span><span aria-hidden="true">Rs </span>4,000 <span class="price-mode">live with a group</span></p>
+        <p class="course-price"><span class="visually-hidden">Rupees </span><span aria-hidden="true">Rs </span>3,500 <span class="price-mode">recorded</span></p>
+        <!-- [BUY NOW BUTTON] Stage 3: a link to the enrolment form with this course and mode already filled in, plus "Or enrol by email" beside it. -->
+      </div>
+      <div class="course-tabs" data-course-tabs>
+        <div class="tablist" role="tablist" aria-label="Course sections">
+          <button type="button" role="tab" id="tab-overview" aria-controls="panel-overview" aria-selected="true" tabindex="0">Overview</button>
+          <button type="button" role="tab" id="tab-content" aria-controls="panel-content" aria-selected="false" tabindex="-1">Content</button>
+          <button type="button" role="tab" id="tab-projects" aria-controls="panel-projects" aria-selected="false" tabindex="-1">Projects</button>
+          <button type="button" role="tab" id="tab-assignments" aria-controls="panel-assignments" aria-selected="false" tabindex="-1">Assignments</button>
+        </div>
+        <div class="tabpanel" role="tabpanel" id="panel-overview" aria-labelledby="tab-overview" tabindex="0">
+          <h2>Overview</h2>
+          <h3>About this course</h3>
+          <p>This course covers WordPress end to end: hosting and a domain, installing the site, the dashboard, pages and posts, themes and menus, media with alt text, plugins chosen with care, forms, contact, search basics, security, backups, speed, accessibility and a shop in outline. It assumes no web experience. It teaches the site a small business or a college society actually needs, and it teaches the maintenance that keeps it alive. The six projects build one real site, from a blank host to a handover with a backup and a maintenance routine.</p>
+          <h3>Course at a glance</h3>
 <ul class="syllabus-list">
-          <li>Course: WordPress Complete</li>
-          <li>Group: Digital Marketing</li>
-          <li>Level: Complete</li>
-          <li>Length: 3 months, 12 weeks</li>
-          <li>Total hours: about 195 hours of student work, of which 60 are live class hours</li>
-          <li>Classes: five one-hour classes a week, Monday to Friday, so 5 live hours a week</li>
-          <li>Weekend: Saturday and Sunday are for the week’s assignment. There are no classes at the weekend.</li>
-          <li>Class length: one hour</li>
-          <li>Modules: 24, two modules a week</li>
-          <li>Format: taught screen-reader first and keyboard only, and taken live, recorded, or one to one</li>
-          <li>Screen readers: NVDA 2024 or later on Windows 11, with the JAWS 2024 route given wherever the keys differ</li>
-          <li>Class size: 12 to 15 students</li>
-          <li>Teacher ratio: one teacher to 12 students, plus a teaching assistant above 12</li>
-          <li>Coursework: one piece of assessed work every week and six projects</li>
-          <li>Fee: Rs 4,000 live</li>
-          <li>Recorded: Rs 3,500</li>
-          <li>Self coaching, one to one: Rs 5,000</li>
-          <li>Status: Coming Soon</li>
-        </ul>
-        <h2>Three ways to take this course</h2>
+            <li>Course: WordPress Complete</li>
+            <li>Group: Digital Marketing</li>
+            <li>Level: Complete</li>
+            <li>Length: 3 months, 12 weeks</li>
+            <li>Total hours: about 195 hours of student work, of which 60 are live class hours</li>
+            <li>Classes: five one-hour classes a week, Monday to Friday, so 5 live hours a week</li>
+            <li>Weekend: Saturday and Sunday are for the week’s assignment. There are no classes at the weekend.</li>
+            <li>Class length: one hour</li>
+            <li>Modules: 24, two modules a week</li>
+            <li>Format: taught screen-reader first and keyboard only, and taken live, recorded, or one to one</li>
+            <li>Screen readers: NVDA 2024 or later on Windows 11, with the JAWS 2024 route given wherever the keys differ</li>
+            <li>Class size: 12 to 15 students</li>
+            <li>Teacher ratio: one teacher to 12 students, plus a teaching assistant above 12</li>
+            <li>Coursework: one piece of assessed work every week and six projects</li>
+            <li>Fee: Rs 4,000 live</li>
+            <li>Recorded: Rs 3,500</li>
+            <li>Self coaching, one to one: Rs 5,000</li>
+            <li>Status: Coming Soon</li>
+          </ul>
+          <h3>Three ways to take this course</h3>
 <ul class="syllabus-list">
-          <li>Recorded. The classes are watched at any time, to suit the student’s own schedule.</li>
-          <li>Live stream with other members. The class runs live with a group, and the timing is decided by what suits the majority of that group.</li>
-          <li>Self coaching, one to one. The student works at a time they choose, to their own schedule, with the teacher to themselves.</li>
-        </ul>
-        <p>The three fees are in Course at a glance.</p>
-        <h2>What you will be able to do</h2>
+            <li>Recorded. The classes are watched at any time, to suit the student’s own schedule.</li>
+            <li>Live stream with other members. The class runs live with a group, and the timing is decided by what suits the majority of that group.</li>
+            <li>Self coaching, one to one. The student works at a time they choose, to their own schedule, with the teacher to themselves.</li>
+          </ul>
+          <p>The three fees are in Course at a glance.</p>
+          <h3>What you will be able to do</h3>
 <ul class="syllabus-list">
-          <li>Choose hosting and a domain and install WordPress.</li>
-          <li>Use the dashboard, the block editor and the media library by keyboard.</li>
-          <li>Plan pages and posts so a visitor can find things.</li>
-          <li>Choose and set up a theme and menus without breaking accessibility.</li>
-          <li>Add alt text and structure so a screen reader user can use the site.</li>
-          <li>Choose plugins with care, including forms and backups.</li>
-          <li>Set up security basics and a backup routine you have restored once.</li>
-          <li>Make the site fast and know what made it slow.</li>
-          <li>Write the handover a client needs to run the site themselves.</li>
-        </ul>
-        <h2>Prerequisites</h2>
+            <li>Choose hosting and a domain and install WordPress.</li>
+            <li>Use the dashboard, the block editor and the media library by keyboard.</li>
+            <li>Plan pages and posts so a visitor can find things.</li>
+            <li>Choose and set up a theme and menus without breaking accessibility.</li>
+            <li>Add alt text and structure so a screen reader user can use the site.</li>
+            <li>Choose plugins with care, including forms and backups.</li>
+            <li>Set up security basics and a backup routine you have restored once.</li>
+            <li>Make the site fast and know what made it slow.</li>
+            <li>Write the handover a client needs to run the site themselves.</li>
+          </ul>
+          <h3>Prerequisites</h3>
 <ul class="syllabus-list">
-          <li>You can use Windows with a screen reader and a browser by keyboard.</li>
-          <li>You can write a short piece of text and organise files and folders.</li>
-          <li>You can create an account and follow a setup wizard.</li>
-          <li>You have a hosting account or can create a free one.</li>
-          <li>No web or coding experience is needed.</li>
-        </ul>
-        <h2>How the course is taught</h2>
+            <li>You can use Windows with a screen reader and a browser by keyboard.</li>
+            <li>You can write a short piece of text and organise files and folders.</li>
+            <li>You can create an account and follow a setup wizard.</li>
+            <li>You have a hosting account or can create a free one.</li>
+            <li>No web or coding experience is needed.</li>
+          </ul>
+          <h3>How the course is taught</h3>
 <ul class="syllabus-list">
-          <li>Every class is demonstrated live with the screen reader speaking, and the student follows along on their own machine.</li>
-          <li>Every task is taught from the keyboard, with the keys named aloud in order. Nothing depends on a mouse, on colour, or on seeing the screen.</li>
-          <li>NVDA is the default screen reader. Where JAWS needs a different key or a different setting, both routes are given.</li>
-          <li>Every module carries a practice task in the tool. The modules in a week give that week’s practice, and the week’s single piece of assessed work is set out separately below them.</li>
-          <li>Every week carries one piece of assessed work. It is marked within three days with spoken feedback that names one thing to keep and one thing to change.</li>
-          <li>A failed project may be resubmitted once, within a week, and the resubmission is marked rather than the first attempt.</li>
-          <li>The student receives every handout as a tagged PDF or a Word file with real headings, so it can be navigated by heading with a screen reader.</li>
-        </ul>
-        <h2>Course outline</h2>
-        <p>The course runs for 12 weeks, two modules a week, and 60 one-hour classes. Classes run Monday to Friday, and Saturday and Sunday are for the week’s assignment. Module 1 is the introduction and starts from zero; the last module is integration, where no new technique is taught and the hardest task is done end to end.</p>
-        <h3>Week 1</h3>
-        <h4>Module 1: Introduction: what a website is for, what WordPress is not, and what this</h4>
-        <h4>course will make you able to do</h4>
+            <li>Every class is demonstrated live with the screen reader speaking, and the student follows along on their own machine.</li>
+            <li>Every task is taught from the keyboard, with the keys named aloud in order. Nothing depends on a mouse, on colour, or on seeing the screen.</li>
+            <li>NVDA is the default screen reader. Where JAWS needs a different key or a different setting, both routes are given.</li>
+            <li>Every module carries a practice task in the tool. The modules in a week give that week’s practice, and the week’s single piece of assessed work is set out separately below them.</li>
+            <li>Every week carries one piece of assessed work. It is marked within three days with spoken feedback that names one thing to keep and one thing to change.</li>
+            <li>A failed project may be resubmitted once, within a week, and the resubmission is marked rather than the first attempt.</li>
+            <li>The student receives every handout as a tagged PDF or a Word file with real headings, so it can be navigated by heading with a screen reader.</li>
+          </ul>
+          <h3>Accessibility</h3>
 <ul class="syllabus-list">
-          <li>what a website is for: a place a stranger can check you exist, understand what you offer and contact you, at any hour, without you present</li>
-          <li>why it matters: for a small business or a college society the site is what answers the question before the phone is picked up, and a site nobody maintains is worse than no site, because it is out of date and quietly broken</li>
-          <li>how this course goes about it: every class is done on a real site on a real host, with the dashboard, the block editor and the published page all driven by keyboard with a screen reader, and every module ends with something live</li>
-          <li>how it differs from the thing it is usually confused with: WordPress is not a website builder you rent by the month from one company, and it is not a coding course. It is software you install on a host you choose, which is why the course covers hosting, backups, security and updates, and why the site you leave behind is yours and can be moved</li>
-          <li>the tools used, named: a hosting account with one-click WordPress, a domain, the WordPress dashboard, the block editor, a block theme, four plugins chosen for a small site, a backup plugin, an analytics plugin, WooCommerce in outline, and NVDA 2024 or TalkBack 14</li>
-          <li>two pieces of work this course makes possible: a five-page site for a real business that loads in under three seconds, and a handover pack a client can run without calling you</li>
-          <li>what you must already be able to do, and what this course assumes from nothing</li>
-          <li>the vocabulary of the course defined once: host, domain, install, dashboard, page, post, theme, menu, plugin, media library, permalink, backup</li>
-          <li>what this course will and will not make you able to do</li>
-          <li>the first task: create a hosting account, install WordPress and log in</li>
-        </ul>
-        <h4>Practice in the tool:</h4>
-        <p>create the hosting account, install WordPress, log in, and write down the</p>
-        <p>four details you must not lose</p>
-        <h4>Module 2: Hosting, domain and the install</h4>
+            <li>The screen reader is on from the first minute of the first class. No lesson begins with “look at the screen”.</li>
+            <li>NVDA is the default; the JAWS route is given wherever the keys or the announcements differ.</li>
+            <li>Every task is keyboard only, taught as keys named aloud in order.</li>
+            <li>The student is taught to hear the context: the block name, the panel heading, the field label and the saved or published state.</li>
+            <li>Every handout is a tagged PDF or a Word file with real headings. Every chart, image or diagram that carries meaning has alt text, and the course teaches the student to write it.</li>
+            <li>Versions are pinned: Windows 11, NVDA 2024 or later, a browser, a hosting account with WordPress (a free tier is enough), a text editor.</li>
+            <li>Extra time of 25 percent is given in every assessment by default, and more on request.</li>
+            <li>The final practical is done in the tool itself, with the examiner hearing the screen reader output. No task needs a mouse, colour, drag and drop, or an image-only question.</li>
+            <li>Class recordings and a written summary of each class are provided.</li>
+          </ul>
+          <p>Accessible Study Hub exists to teach this subject to visually impaired people, low vision people and people with disabilities. Every class in this course is built so that a visually impaired or low vision student can follow it from the first minute without asking for an exception: the screen reader is on, the keyboard does the work, and the material is written to be heard.</p>
+          <h3>What comes next</h3>
+          <p>Digital Marketing Basics and Digital Marketing Advanced cover getting people to the site once it exists. This course does not repeat either.</p>
+        </div>
+        <div class="tabpanel" role="tabpanel" id="panel-content" aria-labelledby="tab-content" tabindex="0">
+          <h2>Content</h2>
+          <h3>Course outline</h3>
+          <p>The course runs for 12 weeks, two modules a week, and 60 one-hour classes. Classes run Monday to Friday, and Saturday and Sunday are for the week’s assignment. Module 1 is the introduction and starts from zero; the last module is integration, where no new technique is taught and the hardest task is done end to end.</p>
+            <h4>Week 1</h4>
+            <h5>Module 1: Introduction: what a website is for, what WordPress is not, and what this</h5>
+            <h5>course will make you able to do</h5>
 <ul class="syllabus-list">
-          <li>What a host provides and what a domain is</li>
-          <li>choosing a plan for a small site</li>
-          <li>nameservers in outline</li>
-          <li>the one-click install</li>
-          <li>the admin address and a strong password</li>
-          <li>the difference between the WordPress.org software and a hosted account</li>
-          <li>what to write down and where</li>
-        </ul>
-        <h4>Practice in the tool:</h4>
-        <p>set up the domain, the install and a strong admin password, and record</p>
-        <p>where each detail is kept</p>
-        <h4>Module 3: The dashboard and the block editor</h4>
+            <li>what a website is for: a place a stranger can check you exist, understand what you offer and contact you, at any hour, without you present</li>
+            <li>why it matters: for a small business or a college society the site is what answers the question before the phone is picked up, and a site nobody maintains is worse than no site, because it is out of date and quietly broken</li>
+            <li>how this course goes about it: every class is done on a real site on a real host, with the dashboard, the block editor and the published page all driven by keyboard with a screen reader, and every module ends with something live</li>
+            <li>how it differs from the thing it is usually confused with: WordPress is not a website builder you rent by the month from one company, and it is not a coding course. It is software you install on a host you choose, which is why the course covers hosting, backups, security and updates, and why the site you leave behind is yours and can be moved</li>
+            <li>the tools used, named: a hosting account with one-click WordPress, a domain, the WordPress dashboard, the block editor, a block theme, four plugins chosen for a small site, a backup plugin, an analytics plugin, WooCommerce in outline, and NVDA 2024 or TalkBack 14</li>
+            <li>two pieces of work this course makes possible: a five-page site for a real business that loads in under three seconds, and a handover pack a client can run without calling you</li>
+            <li>what you must already be able to do, and what this course assumes from nothing</li>
+            <li>the vocabulary of the course defined once: host, domain, install, dashboard, page, post, theme, menu, plugin, media library, permalink, backup</li>
+            <li>what this course will and will not make you able to do</li>
+            <li>the first task: create a hosting account, install WordPress and log in</li>
+          </ul>
+            <h5>Practice in the tool:</h5>
+          <p>create the hosting account, install WordPress, log in, and write down the</p>
+          <p>four details you must not lose</p>
+            <h5>Module 2: Hosting, domain and the install</h5>
 <ul class="syllabus-list">
-          <li>Settings, users, tools and updates</li>
-          <li>the difference between pages and posts</li>
-          <li>writing a page with headings, lists and links</li>
-          <li>the block list and the keyboard route through it</li>
-          <li>previewing, saving and publishing</li>
-          <li>revisions</li>
-        </ul>
-        <h4>Practice in the tool:</h4>
-        <p>write and publish one page with three heading levels, a list and a link,</p>
-        <p>using the keyboard alone</p>
-        <h4>This week’s assessed work: P1, The installed site.</h4>
-        <p>The brief, the deliverable and the marking</p>
-        <p>criteria are set out in full under The six projects.</p>
-        <h3>Week 2</h3>
-        <h4>Module 4: Planning the site</h4>
+            <li>What a host provides and what a domain is</li>
+            <li>choosing a plan for a small site</li>
+            <li>nameservers in outline</li>
+            <li>the one-click install</li>
+            <li>the admin address and a strong password</li>
+            <li>the difference between the WordPress.org software and a hosted account</li>
+            <li>what to write down and where</li>
+          </ul>
+            <h5>Practice in the tool:</h5>
+          <p>set up the domain, the install and a strong admin password, and record</p>
+          <p>where each detail is kept</p>
+            <h5>Module 3: The dashboard and the block editor</h5>
 <ul class="syllabus-list">
-          <li>Who the site is for and what they came to do</li>
-          <li>the five pages almost every small site needs</li>
-          <li>a sitemap on one page</li>
-          <li>what goes on the home page</li>
-          <li>the one action on each page</li>
-          <li>writing the words before choosing the design</li>
-        </ul>
-        <h4>Practice in the tool:</h4>
-        <p>write the five-page plan and the one action each page asks for, before</p>
-        <p>choosing any design</p>
-        <h4>Module 5: Themes, menus and the front end</h4>
+            <li>Settings, users, tools and updates</li>
+            <li>the difference between pages and posts</li>
+            <li>writing a page with headings, lists and links</li>
+            <li>the block list and the keyboard route through it</li>
+            <li>previewing, saving and publishing</li>
+            <li>revisions</li>
+          </ul>
+            <h5>Practice in the tool:</h5>
+          <p>write and publish one page with three heading levels, a list and a link,</p>
+          <p>using the keyboard alone</p>
+            <h5>This week’s assessed work: P1, The installed site.</h5>
+          <p>The brief, the deliverable and the marking</p>
+          <p>criteria are set out in full under The six projects.</p>
+            <h4>Week 2</h4>
+            <h5>Module 4: Planning the site</h5>
 <ul class="syllabus-list">
-          <li>Choosing a theme for readability and speed rather than looks</li>
-          <li>the customiser and the site editor</li>
-          <li>a primary menu and a footer menu</li>
-          <li>a logo and a favicon</li>
-          <li>testing the site on a phone</li>
-          <li>what a theme change breaks</li>
-        </ul>
-        <h4>Practice in the tool:</h4>
-        <p>choose the theme, build the two menus, and check the site on a phone</p>
-        <h4>Module 6: Media, alt text and structure</h4>
+            <li>Who the site is for and what they came to do</li>
+            <li>the five pages almost every small site needs</li>
+            <li>a sitemap on one page</li>
+            <li>what goes on the home page</li>
+            <li>the one action on each page</li>
+            <li>writing the words before choosing the design</li>
+          </ul>
+            <h5>Practice in the tool:</h5>
+          <p>write the five-page plan and the one action each page asks for, before</p>
+          <p>choosing any design</p>
+            <h5>Module 5: Themes, menus and the front end</h5>
 <ul class="syllabus-list">
-          <li>Uploading and sizing an image before upload</li>
-          <li>alt text that describes the purpose, not the file</li>
-          <li>decorative images</li>
-          <li>captions</li>
-          <li>a heading order that makes sense read aloud</li>
-          <li>a table only when it is a table</li>
-          <li>a link text that says where it goes</li>
-        </ul>
-        <h4>Practice in the tool:</h4>
-        <p>upload five images sized before upload, write alt text for each, and fix the</p>
-        <p>heading order on one page</p>
-        <h4>This week’s assessed work: Exercise, the second pass at speed.</h4>
-        <p>Take the slowest page on</p>
-        <p>your site and make it load in under three seconds on a phone. Record the before and after, and the three changes that did the most. Deliverable: Two speed measurements and a change list. Marked on: Measurements are real; the target is met; the changes are the ones that mattered.</p>
-        <h3>Week 3</h3>
-        <h4>Module 7: Plugins chosen with care</h4>
+            <li>Choosing a theme for readability and speed rather than looks</li>
+            <li>the customiser and the site editor</li>
+            <li>a primary menu and a footer menu</li>
+            <li>a logo and a favicon</li>
+            <li>testing the site on a phone</li>
+            <li>what a theme change breaks</li>
+          </ul>
+            <h5>Practice in the tool:</h5>
+          <p>choose the theme, build the two menus, and check the site on a phone</p>
+            <h5>Module 6: Media, alt text and structure</h5>
 <ul class="syllabus-list">
-          <li>What a plugin adds and what it costs in speed and risk</li>
-          <li>judging a plugin by its updates, reviews and support</li>
-          <li>the four a small site actually needs</li>
-          <li>a form plugin and where the entries go</li>
-          <li>deleting a plugin properly</li>
-          <li>what not to install</li>
-        </ul>
-        <h4>Practice in the tool:</h4>
-        <p>install the four plugins the site needs, and write one line for each on what</p>
-        <p>it adds and what it costs</p>
-        <h4>Module 8: Search basics for a WordPress site</h4>
+            <li>Uploading and sizing an image before upload</li>
+            <li>alt text that describes the purpose, not the file</li>
+            <li>decorative images</li>
+            <li>captions</li>
+            <li>a heading order that makes sense read aloud</li>
+            <li>a table only when it is a table</li>
+            <li>a link text that says where it goes</li>
+          </ul>
+            <h5>Practice in the tool:</h5>
+          <p>upload five images sized before upload, write alt text for each, and fix the</p>
+          <p>heading order on one page</p>
+            <h5>This week’s assessed work: Exercise, the second pass at speed.</h5>
+          <p>Take the slowest page on</p>
+          <p>your site and make it load in under three seconds on a phone. Record the before and after, and the three changes that did the most. Deliverable: Two speed measurements and a change list. Marked on: Measurements are real; the target is met; the changes are the ones that mattered.</p>
+            <h4>Week 3</h4>
+            <h5>Module 7: Plugins chosen with care</h5>
 <ul class="syllabus-list">
-          <li>A permalink structure that reads</li>
-          <li>a page title and a description a person would click</li>
-          <li>one page per question someone asks</li>
-          <li>internal links</li>
-          <li>a sitemap submitted</li>
-          <li>what a plugin can and cannot do for ranking</li>
-        </ul>
-        <h4>Practice in the tool:</h4>
-        <p>set the permalink structure, write a title and a description for every page,</p>
-        <p>and submit the sitemap</p>
-        <h4>Module 9: Security basics</h4>
+            <li>What a plugin adds and what it costs in speed and risk</li>
+            <li>judging a plugin by its updates, reviews and support</li>
+            <li>the four a small site actually needs</li>
+            <li>a form plugin and where the entries go</li>
+            <li>deleting a plugin properly</li>
+            <li>what not to install</li>
+          </ul>
+            <h5>Practice in the tool:</h5>
+          <p>install the four plugins the site needs, and write one line for each on what</p>
+          <p>it adds and what it costs</p>
+            <h5>Module 8: Search basics for a WordPress site</h5>
 <ul class="syllabus-list">
-          <li>Updates and why they matter more than any plugin</li>
-          <li>strong passwords and two-factor</li>
-          <li>limiting login attempts</li>
-          <li>file permissions in outline</li>
-          <li>what a hacked site looks like from the outside</li>
-          <li>the one setting that stops most automated attacks</li>
-        </ul>
-        <h4>Practice in the tool:</h4>
-        <p>apply the security checklist, turn on two-factor and limit login attempts,</p>
-        <p>then record what you changed</p>
-        <h4>This week’s assessed work: P2, The five pages.</h4>
-        <p>The brief, the deliverable and the marking</p>
-        <p>criteria are set out in full under The six projects.</p>
-        <h3>Week 4</h3>
-        <h4>Module 10: Backups and restore</h4>
+            <li>A permalink structure that reads</li>
+            <li>a page title and a description a person would click</li>
+            <li>one page per question someone asks</li>
+            <li>internal links</li>
+            <li>a sitemap submitted</li>
+            <li>what a plugin can and cannot do for ranking</li>
+          </ul>
+            <h5>Practice in the tool:</h5>
+          <p>set the permalink structure, write a title and a description for every page,</p>
+          <p>and submit the sitemap</p>
+            <h5>Module 9: Security basics</h5>
 <ul class="syllabus-list">
-          <li>What a backup must contain: files, database and configuration</li>
-          <li>where it is stored and how often</li>
-          <li>a plugin that schedules it</li>
-          <li>restoring once on purpose so you know it works</li>
-          <li>what to do when the host has its own backup</li>
-        </ul>
-        <h4>Practice in the tool:</h4>
-        <p>schedule the backup, then restore it once on purpose and prove the site</p>
-        <p>came back</p>
-        <h4>Module 11: Speed and performance</h4>
+            <li>Updates and why they matter more than any plugin</li>
+            <li>strong passwords and two-factor</li>
+            <li>limiting login attempts</li>
+            <li>file permissions in outline</li>
+            <li>what a hacked site looks like from the outside</li>
+            <li>the one setting that stops most automated attacks</li>
+          </ul>
+            <h5>Practice in the tool:</h5>
+          <p>apply the security checklist, turn on two-factor and limit login attempts,</p>
+          <p>then record what you changed</p>
+            <h5>This week’s assessed work: P2, The five pages.</h5>
+          <p>The brief, the deliverable and the marking</p>
+          <p>criteria are set out in full under The six projects.</p>
+            <h4>Week 4</h4>
+            <h5>Module 10: Backups and restore</h5>
 <ul class="syllabus-list">
-          <li>What makes a WordPress site slow: a heavy theme, too many plugins, large images, no caching</li>
-          <li>measuring with a page speed tool</li>
-          <li>the three fixes that give the most for the least risk</li>
-          <li>what a host can do for you</li>
-        </ul>
-        <h4>Practice in the tool:</h4>
-        <p>measure the site, apply the three fixes, and measure again with both</p>
-        <p>numbers written down</p>
-        <h4>Module 12: Accessibility review</h4>
+            <li>What a backup must contain: files, database and configuration</li>
+            <li>where it is stored and how often</li>
+            <li>a plugin that schedules it</li>
+            <li>restoring once on purpose so you know it works</li>
+            <li>what to do when the host has its own backup</li>
+          </ul>
+            <h5>Practice in the tool:</h5>
+          <p>schedule the backup, then restore it once on purpose and prove the site</p>
+          <p>came back</p>
+            <h5>Module 11: Speed and performance</h5>
 <ul class="syllabus-list">
-          <li>Reading the site with a screen reader</li>
-          <li>keyboard-only navigation through the menu and forms</li>
-          <li>colour contrast</li>
-          <li>a focus outline that is visible</li>
-          <li>a skip link</li>
-          <li>the accessibility checklist a client can keep</li>
-          <li>what to fix first</li>
-        </ul>
-        <h4>Practice in the tool:</h4>
-        <p>run the accessibility review with a screen reader and the keyboard, list</p>
-        <p>what you found, and fix the three worst</p>
-        <h4>This week’s assessed work: Exercise, the reading pass.</h4>
-        <p>Read the two chapters in the</p>
-        <p>course reading list on running a small site and write one page on the maintenance routine you would actually keep, and the one thing you would pay someone to do instead. Deliverable: A one-page reading response. Marked on: The routine is realistic; the handover decision is argued.</p>
-        <h3>Week 5</h3>
-        <h4>Module 13: Contact, forms and enquiries</h4>
+            <li>What makes a WordPress site slow: a heavy theme, too many plugins, large images, no caching</li>
+            <li>measuring with a page speed tool</li>
+            <li>the three fixes that give the most for the least risk</li>
+            <li>what a host can do for you</li>
+          </ul>
+            <h5>Practice in the tool:</h5>
+          <p>measure the site, apply the three fixes, and measure again with both</p>
+          <p>numbers written down</p>
+            <h5>Module 12: Accessibility review</h5>
 <ul class="syllabus-list">
-          <li>A form that asks for the least it needs</li>
-          <li>where entries go and who reads them</li>
-          <li>a confirmation message</li>
-          <li>spam without a captcha that locks people out</li>
-          <li>what to do with personal data collected</li>
-          <li>a privacy page in plain words</li>
-        </ul>
-        <h4>Practice in the tool:</h4>
-        <p>build the contact form, test it, and write the privacy page in plain words</p>
-        <h4>Module 14: A shop in outline</h4>
+            <li>Reading the site with a screen reader</li>
+            <li>keyboard-only navigation through the menu and forms</li>
+            <li>colour contrast</li>
+            <li>a focus outline that is visible</li>
+            <li>a skip link</li>
+            <li>the accessibility checklist a client can keep</li>
+            <li>what to fix first</li>
+          </ul>
+            <h5>Practice in the tool:</h5>
+          <p>run the accessibility review with a screen reader and the keyboard, list</p>
+          <p>what you found, and fix the three worst</p>
+            <h5>This week’s assessed work: Exercise, the reading pass.</h5>
+          <p>Read the two chapters in the</p>
+          <p>course reading list on running a small site and write one page on the maintenance routine you would actually keep, and the one thing you would pay someone to do instead. Deliverable: A one-page reading response. Marked on: The routine is realistic; the handover decision is argued.</p>
+            <h4>Week 5</h4>
+            <h5>Module 13: Contact, forms and enquiries</h5>
 <ul class="syllabus-list">
-          <li>When WooCommerce is the right answer and when it is not</li>
-          <li>products, variations and stock in outline</li>
-          <li>payments and the fee that comes with them</li>
-          <li>delivery options</li>
-          <li>the checkout a screen reader user can complete</li>
-          <li>what to hand to an accountant</li>
-        </ul>
-        <h4>Practice in the tool:</h4>
-        <p>set up three products, one payment method and one delivery zone, and</p>
-        <p>complete a test checkout</p>
-        <h4>Module 15: Maintenance and handover</h4>
+            <li>A form that asks for the least it needs</li>
+            <li>where entries go and who reads them</li>
+            <li>a confirmation message</li>
+            <li>spam without a captcha that locks people out</li>
+            <li>what to do with personal data collected</li>
+            <li>a privacy page in plain words</li>
+          </ul>
+            <h5>Practice in the tool:</h5>
+          <p>build the contact form, test it, and write the privacy page in plain words</p>
+            <h5>Module 14: A shop in outline</h5>
 <ul class="syllabus-list">
-          <li>A monthly routine: updates, backup check, a look at the forms, a broken link check</li>
-          <li>what to record</li>
-          <li>a handover pack: logins kept safely, a one-page guide, a maintenance calendar, what is covered and what is not</li>
-          <li>how to price the maintenance</li>
-        </ul>
-        <h4>Practice in the tool:</h4>
-        <p>write the monthly routine and the handover pack, with what is covered and</p>
-        <p>what is not</p>
-        <h4>This week’s assessed work: Exercise, the roles test.</h4>
-        <p>Create an editor account for a client</p>
-        <p>and prove it cannot change the theme or install a plugin. Record what it could and could not do. Deliverable: A role test record. Marked on: The test is done as the role; the limits are correct.</p>
-        <h3>Week 6</h3>
-        <h4>Module 16: Users, roles and who may do what</h4>
+            <li>When WooCommerce is the right answer and when it is not</li>
+            <li>products, variations and stock in outline</li>
+            <li>payments and the fee that comes with them</li>
+            <li>delivery options</li>
+            <li>the checkout a screen reader user can complete</li>
+            <li>what to hand to an accountant</li>
+          </ul>
+            <h5>Practice in the tool:</h5>
+          <p>set up three products, one payment method and one delivery zone, and</p>
+          <p>complete a test checkout</p>
+            <h5>Module 15: Maintenance and handover</h5>
 <ul class="syllabus-list">
-          <li>Administrator, editor, author, contributor and subscriber</li>
-          <li>least privilege</li>
-          <li>a client account that cannot break the site</li>
-          <li>changing a password safely</li>
-          <li>removing a user without losing their posts</li>
-        </ul>
-        <h4>Practice in the tool:</h4>
-        <p>create the client account at the right role, test what it can and cannot do,</p>
-        <p>and record it</p>
-        <h4>Module 17: The site editor and reusable blocks</h4>
+            <li>A monthly routine: updates, backup check, a look at the forms, a broken link check</li>
+            <li>what to record</li>
+            <li>a handover pack: logins kept safely, a one-page guide, a maintenance calendar, what is covered and what is not</li>
+            <li>how to price the maintenance</li>
+          </ul>
+            <h5>Practice in the tool:</h5>
+          <p>write the monthly routine and the handover pack, with what is covered and</p>
+          <p>what is not</p>
+            <h5>This week’s assessed work: Exercise, the roles test.</h5>
+          <p>Create an editor account for a client</p>
+          <p>and prove it cannot change the theme or install a plugin. Record what it could and could not do. Deliverable: A role test record. Marked on: The test is done as the role; the limits are correct.</p>
+            <h4>Week 6</h4>
+            <h5>Module 16: Users, roles and who may do what</h5>
 <ul class="syllabus-list">
-          <li>A block theme against a classic theme</li>
-          <li>templates and template parts</li>
-          <li>reusable blocks and patterns</li>
-          <li>a header and footer a client can edit without breaking</li>
-          <li>when to lock a block</li>
-        </ul>
-        <h4>Practice in the tool:</h4>
-        <p>build a header and footer the client can edit without breaking, and lock one</p>
-        <p>block deliberately</p>
-        <h4>Module 18: Writing a post that reads well aloud</h4>
+            <li>Administrator, editor, author, contributor and subscriber</li>
+            <li>least privilege</li>
+            <li>a client account that cannot break the site</li>
+            <li>changing a password safely</li>
+            <li>removing a user without losing their posts</li>
+          </ul>
+            <h5>Practice in the tool:</h5>
+          <p>create the client account at the right role, test what it can and cannot do,</p>
+          <p>and record it</p>
+            <h5>Module 17: The site editor and reusable blocks</h5>
 <ul class="syllabus-list">
-          <li>A heading that states the point</li>
-          <li>short paragraphs</li>
-          <li>lists for steps</li>
-          <li>a summary at the top</li>
-          <li>reading level</li>
-          <li>a table only when the content is data</li>
-          <li>a post a screen reader user can follow in order</li>
-        </ul>
-        <h4>Practice in the tool:</h4>
-        <p>write one post to the checklist and check it by listening to it from the top</p>
-        <h4>This week’s assessed work: P3, The accessible theme.</h4>
-        <p>The brief, the deliverable and the</p>
-        <p>marking criteria are set out in full under The six projects.</p>
-        <h3>Week 7</h3>
-        <h4>Module 19: Images, video and media weight</h4>
+            <li>A block theme against a classic theme</li>
+            <li>templates and template parts</li>
+            <li>reusable blocks and patterns</li>
+            <li>a header and footer a client can edit without breaking</li>
+            <li>when to lock a block</li>
+          </ul>
+            <h5>Practice in the tool:</h5>
+          <p>build a header and footer the client can edit without breaking, and lock one</p>
+          <p>block deliberately</p>
+            <h5>Module 18: Writing a post that reads well aloud</h5>
 <ul class="syllabus-list">
-          <li>Formats and sizes before upload</li>
-          <li>compressing without losing quality</li>
-          <li>lazy loading</li>
-          <li>captions</li>
-          <li>transcripts for video</li>
-          <li>a poster image with alt text</li>
-          <li>what a large video does to a phone visitor</li>
-        </ul>
-        <h4>Practice in the tool:</h4>
-        <p>compress and size five images, add a transcript for one video, and</p>
-        <p>measure the page before and after</p>
-        <h4>Module 20: Forms, bookings and enquiries in depth</h4>
+            <li>A heading that states the point</li>
+            <li>short paragraphs</li>
+            <li>lists for steps</li>
+            <li>a summary at the top</li>
+            <li>reading level</li>
+            <li>a table only when the content is data</li>
+            <li>a post a screen reader user can follow in order</li>
+          </ul>
+            <h5>Practice in the tool:</h5>
+          <p>write one post to the checklist and check it by listening to it from the top</p>
+            <h5>This week’s assessed work: P3, The accessible theme.</h5>
+          <p>The brief, the deliverable and the</p>
+          <p>marking criteria are set out in full under The six projects.</p>
+            <h4>Week 7</h4>
+            <h5>Module 19: Images, video and media weight</h5>
 <ul class="syllabus-list">
-          <li>Conditional fields</li>
-          <li>where entries are stored and who may read them</li>
-          <li>spam without locking people out</li>
-          <li>a confirmation email</li>
-          <li>a booking form with a calendar</li>
-          <li>consent wording for personal data</li>
-        </ul>
-        <h4>Practice in the tool:</h4>
-        <p>build the booking form with conditional fields and a confirmation email, and</p>
-        <p>test the consent wording</p>
-        <h4>Module 21: WooCommerce: products, payments and delivery</h4>
+            <li>Formats and sizes before upload</li>
+            <li>compressing without losing quality</li>
+            <li>lazy loading</li>
+            <li>captions</li>
+            <li>transcripts for video</li>
+            <li>a poster image with alt text</li>
+            <li>what a large video does to a phone visitor</li>
+          </ul>
+            <h5>Practice in the tool:</h5>
+          <p>compress and size five images, add a transcript for one video, and</p>
+          <p>measure the page before and after</p>
+            <h5>Module 20: Forms, bookings and enquiries in depth</h5>
 <ul class="syllabus-list">
-          <li>Products, variations and stock</li>
-          <li>tax settings in outline</li>
-          <li>payment gateways and their fees</li>
-          <li>delivery zones and charges</li>
-          <li>order emails a customer understands</li>
-          <li>refunds and cancellations</li>
-        </ul>
-        <h4>Practice in the tool:</h4>
-        <p>complete a test order from the product page to the confirmation email,</p>
-        <p>then refund it</p>
-        <h4>This week’s assessed work: Exercise, the media weight check.</h4>
-        <p>Take the three heaviest</p>
-        <p>images on your site, compress them without visible loss, and record the size before and after and the effect on load time. Deliverable: A before-and-after table. Marked on: All three are smaller; quality holds; the timing is measured.</p>
-        <h3>Week 8</h3>
-        <h4>Module 22: Analytics and consent</h4>
+            <li>Conditional fields</li>
+            <li>where entries are stored and who may read them</li>
+            <li>spam without locking people out</li>
+            <li>a confirmation email</li>
+            <li>a booking form with a calendar</li>
+            <li>consent wording for personal data</li>
+          </ul>
+            <h5>Practice in the tool:</h5>
+          <p>build the booking form with conditional fields and a confirmation email, and</p>
+          <p>test the consent wording</p>
+            <h5>Module 21: WooCommerce: products, payments and delivery</h5>
 <ul class="syllabus-list">
-          <li>Installing analytics with a plugin rather than editing theme files</li>
-          <li>what to measure on a small site</li>
-          <li>a cookie notice that is honest</li>
-          <li>a privacy page in plain words</li>
-          <li>what to do when a client asks for a heatmap</li>
-        </ul>
-        <h4>Practice in the tool:</h4>
-        <p>install analytics by plugin, mark one conversion, and write the cookie</p>
-        <p>notice honestly</p>
-        <h4>Module 23: Troubleshooting a broken site</h4>
+            <li>Products, variations and stock</li>
+            <li>tax settings in outline</li>
+            <li>payment gateways and their fees</li>
+            <li>delivery zones and charges</li>
+            <li>order emails a customer understands</li>
+            <li>refunds and cancellations</li>
+          </ul>
+            <h5>Practice in the tool:</h5>
+          <p>complete a test order from the product page to the confirmation email,</p>
+          <p>then refund it</p>
+            <h5>This week’s assessed work: Exercise, the media weight check.</h5>
+          <p>Take the three heaviest</p>
+          <p>images on your site, compress them without visible loss, and record the size before and after and the effect on load time. Deliverable: A before-and-after table. Marked on: All three are smaller; quality holds; the timing is measured.</p>
+            <h4>Week 8</h4>
+            <h5>Module 22: Analytics and consent</h5>
 <ul class="syllabus-list">
-          <li>The white screen and what it usually means</li>
-          <li>disabling plugins by renaming a folder</li>
-          <li>switching theme by database flag</li>
-          <li>restoring from backup</li>
-          <li>what to send the host when you need help</li>
-          <li>keeping a log of what you changed</li>
-        </ul>
-        <h4>Practice in the tool:</h4>
-        <p>break the site on purpose, fix it by renaming the plugin folder, and write</p>
-        <p>the log entry for what you did</p>
-        <h4>Module 24: Integration: the site handed over</h4>
+            <li>Installing analytics with a plugin rather than editing theme files</li>
+            <li>what to measure on a small site</li>
+            <li>a cookie notice that is honest</li>
+            <li>a privacy page in plain words</li>
+            <li>what to do when a client asks for a heatmap</li>
+          </ul>
+            <h5>Practice in the tool:</h5>
+          <p>install analytics by plugin, mark one conversion, and write the cookie</p>
+          <p>notice honestly</p>
+            <h5>Module 23: Troubleshooting a broken site</h5>
 <ul class="syllabus-list">
-          <li>No new technique. The student finishes the real site, runs the accessibility review, restores a backup on purpose, writes the handover pack and demonstrates the site to its owner. Then the portfolio is assembled with the marked rubrics and a five-minute walkthrough is recorded</li>
-        </ul>
-        <h4>Practice in the tool:</h4>
-        <p>finish the site, run the accessibility review, restore a backup, write the</p>
-        <p>handover pack and demonstrate the site to its owner</p>
-        <h4>This week’s assessed work: Exercise, the form test.</h4>
-        <p>Submit your contact form with a real</p>
-        <p>enquiry, a blank required field and an invalid email. Record what the sender sees each time and what the site owner receives. Deliverable: A three-case test record. Marked on: All three cases are tested; the messages are clear; the owner’s copy is right.</p>
-        <h3>Week 9</h3>
-        <h4>This week’s assessed work: P4, The secure site.</h4>
-        <p>The brief, the deliverable and the marking</p>
-        <p>criteria are set out in full under The six projects.</p>
-        <h3>Week 10</h3>
-        <h4>This week’s assessed work: Exercise, the troubleshooting log.</h4>
-        <p>Break your own site on</p>
-        <p>purpose in a safe way (deactivate a plugin, switch theme), then fix it and log each step with the time it took. Deliverable: A troubleshooting log with times. Marked on: The site is restored; the steps are accurate; the log would help next time.</p>
-        <h3>Week 11</h3>
-        <h4>This week’s assessed work: P5, The fast site.</h4>
-        <p>The brief, the deliverable and the marking</p>
-        <p>criteria are set out in full under The six projects.</p>
-        <h3>Week 12</h3>
-        <h4>This week’s assessed work: P6, The handover pack.</h4>
-        <p>The brief, the deliverable and the</p>
-        <p>marking criteria are set out in full under The six projects.</p>
-        <h2>The six projects</h2>
-        <p>The six projects are a ladder. Each one removes a support and adds a demand, and the six together become the portfolio an employer sees.</p>
-        <h3>P1: The installed site</h3>
-        <p>Set in week 1. Due at the end of week 1. Install WordPress on a host for a real small business or society, set the site title and tagline, create the admin account with a strong password, and publish one page that says who the organisation is and how to contact it. Hand in the address and a note of what you wrote down and where. In three sentences, say what would have gone wrong if you had not recorded it.</p>
+            <li>The white screen and what it usually means</li>
+            <li>disabling plugins by renaming a folder</li>
+            <li>switching theme by database flag</li>
+            <li>restoring from backup</li>
+            <li>what to send the host when you need help</li>
+            <li>keeping a log of what you changed</li>
+          </ul>
+            <h5>Practice in the tool:</h5>
+          <p>break the site on purpose, fix it by renaming the plugin folder, and write</p>
+          <p>the log entry for what you did</p>
+            <h5>Module 24: Integration: the site handed over</h5>
 <ul class="syllabus-list">
-          <li>Deliverable: A live WordPress site with one page and a credentials note kept safely.</li>
-          <li>Marked on: The site loads; the page is readable on a phone; the setup is recorded safely.</li>
-          <li>Time: 2.5 hours.</li>
-        </ul>
-        <h3>P2: The five pages</h3>
-        <p>Set in week 3. Due at the end of week 2. Plan and build the five pages the organisation needs: home, what we offer, who we are, contact, and one more you justify. Write the words first, then build. Each page must have one action. Hand in the sitemap page and the live site. In three sentences, say which page you nearly left out and why it stayed.</p>
+            <li>No new technique. The student finishes the real site, runs the accessibility review, restores a backup on purpose, writes the handover pack and demonstrates the site to its owner. Then the portfolio is assembled with the marked rubrics and a five-minute walkthrough is recorded</li>
+          </ul>
+            <h5>Practice in the tool:</h5>
+          <p>finish the site, run the accessibility review, restore a backup, write the</p>
+          <p>handover pack and demonstrate the site to its owner</p>
+            <h5>This week’s assessed work: Exercise, the form test.</h5>
+          <p>Submit your contact form with a real</p>
+          <p>enquiry, a blank required field and an invalid email. Record what the sender sees each time and what the site owner receives. Deliverable: A three-case test record. Marked on: All three cases are tested; the messages are clear; the owner’s copy is right.</p>
+            <h4>Week 9</h4>
+            <h5>This week’s assessed work: P4, The secure site.</h5>
+          <p>The brief, the deliverable and the marking</p>
+          <p>criteria are set out in full under The six projects.</p>
+            <h4>Week 10</h4>
+            <h5>This week’s assessed work: Exercise, the troubleshooting log.</h5>
+          <p>Break your own site on</p>
+          <p>purpose in a safe way (deactivate a plugin, switch theme), then fix it and log each step with the time it took. Deliverable: A troubleshooting log with times. Marked on: The site is restored; the steps are accurate; the log would help next time.</p>
+            <h4>Week 11</h4>
+            <h5>This week’s assessed work: P5, The fast site.</h5>
+          <p>The brief, the deliverable and the marking</p>
+          <p>criteria are set out in full under The six projects.</p>
+            <h4>Week 12</h4>
+            <h5>This week’s assessed work: P6, The handover pack.</h5>
+          <p>The brief, the deliverable and the</p>
+          <p>marking criteria are set out in full under The six projects.</p>
+        </div>
+        <div class="tabpanel" role="tabpanel" id="panel-projects" aria-labelledby="tab-projects" tabindex="0">
+          <h2>Projects</h2>
+          <h3>The six projects</h3>
+          <p>The six projects are a ladder. Each one removes a support and adds a demand, and the six together become the portfolio an employer sees.</p>
+            <h4>P1: The installed site</h4>
+          <p>Set in week 1. Due at the end of week 1. Install WordPress on a host for a real small business or society, set the site title and tagline, create the admin account with a strong password, and publish one page that says who the organisation is and how to contact it. Hand in the address and a note of what you wrote down and where. In three sentences, say what would have gone wrong if you had not recorded it.</p>
 <ul class="syllabus-list">
-          <li>Deliverable: A five-page site and a one-page sitemap.</li>
-          <li>Marked on: Each page has one action; the words are clear; the structure is navigable.</li>
-          <li>Time: 3 hours.</li>
-        </ul>
-        <h3>P3: The accessible theme</h3>
-        <p>Set in week 6. Due at the end of week 3. Set up a theme, a primary menu and a footer, then run an accessibility pass with a screen reader and the keyboard only: headings, alt text, focus, contrast, a skip link. Record every problem and fix at least five. Hand in the site and the record. In three sentences, say which fix mattered most for a screen reader user.</p>
+            <li>Deliverable: A live WordPress site with one page and a credentials note kept safely.</li>
+            <li>Marked on: The site loads; the page is readable on a phone; the setup is recorded safely.</li>
+            <li>Time: 2.5 hours.</li>
+          </ul>
+            <h4>P2: The five pages</h4>
+          <p>Set in week 3. Due at the end of week 2. Plan and build the five pages the organisation needs: home, what we offer, who we are, contact, and one more you justify. Write the words first, then build. Each page must have one action. Hand in the sitemap page and the live site. In three sentences, say which page you nearly left out and why it stayed.</p>
 <ul class="syllabus-list">
-          <li>Deliverable: A themed site and an accessibility record with five fixes.</li>
-          <li>Marked on: Keyboard use works throughout; alt text is meaningful; the record is honest.</li>
-          <li>Time: 3 hours.</li>
-        </ul>
-        <h3>P4: The secure site</h3>
-        <p>Set in week 9. Due at the end of week 4. Harden the site: updates, two-factor for the admin account, login limits, and a scheduled backup that includes the database. Then restore the backup on purpose and prove the site comes back. Hand in the settings record and the restore evidence. In three sentences, say what you would have lost without the backup.</p>
+            <li>Deliverable: A five-page site and a one-page sitemap.</li>
+            <li>Marked on: Each page has one action; the words are clear; the structure is navigable.</li>
+            <li>Time: 3 hours.</li>
+          </ul>
+            <h4>P3: The accessible theme</h4>
+          <p>Set in week 6. Due at the end of week 3. Set up a theme, a primary menu and a footer, then run an accessibility pass with a screen reader and the keyboard only: headings, alt text, focus, contrast, a skip link. Record every problem and fix at least five. Hand in the site and the record. In three sentences, say which fix mattered most for a screen reader user.</p>
 <ul class="syllabus-list">
-          <li>Deliverable: A hardened site and a restore you have performed.</li>
-          <li>Marked on: The backup includes the database; the restore is proved; the settings are recorded.</li>
-          <li>Time: 3 hours.</li>
-        </ul>
-        <h3>P5: The fast site</h3>
-        <p>Set in week 11. Due at the end of week 5. Measure the home page on a phone, then get it under three seconds without breaking anything. Record each change, its effect and anything you reverted. Hand in the timings and the log. In three sentences, say which plugin you removed and what it cost to lose.</p>
+            <li>Deliverable: A themed site and an accessibility record with five fixes.</li>
+            <li>Marked on: Keyboard use works throughout; alt text is meaningful; the record is honest.</li>
+            <li>Time: 3 hours.</li>
+          </ul>
+            <h4>P4: The secure site</h4>
+          <p>Set in week 9. Due at the end of week 4. Harden the site: updates, two-factor for the admin account, login limits, and a scheduled backup that includes the database. Then restore the backup on purpose and prove the site comes back. Hand in the settings record and the restore evidence. In three sentences, say what you would have lost without the backup.</p>
 <ul class="syllabus-list">
-          <li>Deliverable: Timings before and after and a change log.</li>
-          <li>Marked on: The target is met; nothing is broken; the log records the reverts.</li>
-          <li>Time: 3 hours.</li>
-        </ul>
-        <h3>P6: The handover pack</h3>
-        <p>Set in week 12. Set in the last module, due within ten days of the course ending. Hand the site to its owner: a one-page guide to adding a page and a photo, a maintenance calendar, where the logins live, what is covered and what is not, and a five-minute recording of you walking through the dashboard. Get one sentence from the owner on whether they could add a page alone. Hand in the pack, the recording and the sentence.</p>
+            <li>Deliverable: A hardened site and a restore you have performed.</li>
+            <li>Marked on: The backup includes the database; the restore is proved; the settings are recorded.</li>
+            <li>Time: 3 hours.</li>
+          </ul>
+            <h4>P5: The fast site</h4>
+          <p>Set in week 11. Due at the end of week 5. Measure the home page on a phone, then get it under three seconds without breaking anything. Record each change, its effect and anything you reverted. Hand in the timings and the log. In three sentences, say which plugin you removed and what it cost to lose.</p>
 <ul class="syllabus-list">
-          <li>Deliverable: A handover pack, a five-minute recording and one sentence from the owner.</li>
-          <li>Marked on: The owner could add a page; the calendar is realistic; the recording covers the dashboard.</li>
-          <li>Time: 4 to 6 hours.</li>
-        </ul>
-        <h2>Assessment and certificate</h2>
-        <p>Weights:</p>
+            <li>Deliverable: Timings before and after and a change log.</li>
+            <li>Marked on: The target is met; nothing is broken; the log records the reverts.</li>
+            <li>Time: 3 hours.</li>
+          </ul>
+            <h4>P6: The handover pack</h4>
+          <p>Set in week 12. Set in the last module, due within ten days of the course ending. Hand the site to its owner: a one-page guide to adding a page and a photo, a maintenance calendar, where the logins live, what is covered and what is not, and a five-minute recording of you walking through the dashboard. Get one sentence from the owner on whether they could add a page alone. Hand in the pack, the recording and the sentence.</p>
 <ul class="syllabus-list">
-          <li>Coursework, meaning the six projects and the weekly work: 40 percent.</li>
-          <li>Final practical, a task done live or recorded with a time limit: 30 percent.</li>
-          <li>Spoken walkthrough and questions on one project: 20 percent.</li>
-          <li>Attendance and participation: 10 percent.</li>
-        </ul>
-        <p>The pass rule:</p>
+            <li>Deliverable: A handover pack, a five-minute recording and one sentence from the owner.</li>
+            <li>Marked on: The owner could add a page; the calendar is realistic; the recording covers the dashboard.</li>
+            <li>Time: 4 to 6 hours.</li>
+          </ul>
+        </div>
+        <div class="tabpanel" role="tabpanel" id="panel-assignments" aria-labelledby="tab-assignments" tabindex="0">
+          <h2>Assignments</h2>
+          <h3>Assessment and certificate</h3>
+          <p>Weights:</p>
 <ul class="syllabus-list">
-          <li>40 percent or more overall, and</li>
-          <li>at least 40 percent on the final practical, and</li>
-          <li>all six projects submitted.</li>
-        </ul>
-        <p>Grades: Pass 40 to 54. Merit 55 to 69. Distinction 70 and above. The score is printed on the certificate, not only the grade. Feedback is spoken and comes within three days of each piece of work. The final practical is a 60-minute unseen task: given a broken WordPress page, fix its heading order, alt text and menu, and record what you changed. The certificate states the course name and level, the length and total hours, the date of completion, the overall score and grade, the assessment method in one line, the six project titles, a certificate ID, and the address accessibleknowledgehub@gmail.com for an employer to verify it.</p>
-        <h2>Accessibility</h2>
+            <li>Coursework, meaning the six projects and the weekly work: 40 percent.</li>
+            <li>Final practical, a task done live or recorded with a time limit: 30 percent.</li>
+            <li>Spoken walkthrough and questions on one project: 20 percent.</li>
+            <li>Attendance and participation: 10 percent.</li>
+          </ul>
+          <p>The pass rule:</p>
 <ul class="syllabus-list">
-          <li>The screen reader is on from the first minute of the first class. No lesson begins with “look at the screen”.</li>
-          <li>NVDA is the default; the JAWS route is given wherever the keys or the announcements differ.</li>
-          <li>Every task is keyboard only, taught as keys named aloud in order.</li>
-          <li>The student is taught to hear the context: the block name, the panel heading, the field label and the saved or published state.</li>
-          <li>Every handout is a tagged PDF or a Word file with real headings. Every chart, image or diagram that carries meaning has alt text, and the course teaches the student to write it.</li>
-          <li>Versions are pinned: Windows 11, NVDA 2024 or later, a browser, a hosting account with WordPress (a free tier is enough), a text editor.</li>
-          <li>Extra time of 25 percent is given in every assessment by default, and more on request.</li>
-          <li>The final practical is done in the tool itself, with the examiner hearing the screen reader output. No task needs a mouse, colour, drag and drop, or an image-only question.</li>
-          <li>Class recordings and a written summary of each class are provided.</li>
-        </ul>
-        <p>Accessible Study Hub exists to teach this subject to visually impaired people, low vision people and people with disabilities. Every class in this course is built so that a visually impaired or low vision student can follow it from the first minute without asking for an exception: the screen reader is on, the keyboard does the work, and the material is written to be heard.</p>
-        <h2>What comes next</h2>
-        <p>Digital Marketing Basics and Digital Marketing Advanced cover getting people to the site once it exists. This course does not repeat either.</p>
-        <h2>Disclaimer</h2>
-        <p>This course is for education. It is not advice, and nothing in it is a recommendation to act in any particular way. Every decision a student takes with what they learn here is their own.</p>
-        <h2>Contact and credits</h2>
-        <p>Accessible Study Hub, Hyderabad, India Email: accessibleknowledgehub@gmail.com Prepared by Vishal Jain.</p>
+            <li>40 percent or more overall, and</li>
+            <li>at least 40 percent on the final practical, and</li>
+            <li>all six projects submitted.</li>
+          </ul>
+          <p>Grades: Pass 40 to 54. Merit 55 to 69. Distinction 70 and above. The score is printed on the certificate, not only the grade. Feedback is spoken and comes within three days of each piece of work. The final practical is a 60-minute unseen task: given a broken WordPress page, fix its heading order, alt text and menu, and record what you changed. The certificate states the course name and level, the length and total hours, the date of completion, the overall score and grade, the assessment method in one line, the six project titles, a certificate ID, and the address accessibleknowledgehub@gmail.com for an employer to verify it.</p>
+        </div>
+      </div>
+      <h2>Disclaimer</h2>
+          <p>This course is for education. It is not advice, and nothing in it is a recommendation to act in any particular way. Every decision a student takes with what they learn here is their own.</p>
+      <h2>Contact and credits</h2>
+          <p>Accessible Study Hub, Hyderabad, India Email: accessibleknowledgehub@gmail.com Prepared by Vishal Jain.</p>
       </div>
       <p><a href="courses.html">Back to all courses</a></p>  </div>
 </main>

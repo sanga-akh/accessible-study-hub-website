@@ -11,6 +11,7 @@
 /* Applied before the page paints, so a saved choice never flashes the wrong
    colours first. The controls themselves live in site.js. */
 (function () {
+  document.documentElement.className += ' js-tabs';
   try {
     var t = window.localStorage.getItem('ash-theme');
     var s = window.localStorage.getItem('ash-text');
@@ -231,511 +232,536 @@
         <p class="lead">Microsoft PowerPoint from a blank slide to a professional, accessible, delivered presentation: design, data, media, masters, delivery and the room.</p>
       </div>
       <div class="syllabus">
-        <h2>About this course</h2>
-        <p>This course covers Microsoft PowerPoint Mastery, for students, teachers, trainers, entrepreneurs, professionals and people with disabilities, at beginner to advanced level. It runs in the nineteen modules in this order: the interface, slides and layouts, text, design, images, tables and charts, audio and video, transitions and animation, the slide master, presenting, notes and handouts, the advanced features, accessibility and assistive technology, AI assistance, presentation skills and business and educational applications. The practical assignments, the four major projects and the final assessment close the course. Every module carries a practice line, and every deck is checked for accessibility before it is delivered.</p>
-        <h2>Course at a glance</h2>
+      <div class="course-buy">
+        <p class="course-price"><span class="visually-hidden">Rupees </span><span aria-hidden="true">Rs </span>3,000 <span class="price-mode">live with a group</span></p>
+        <p class="course-price"><span class="visually-hidden">Rupees </span><span aria-hidden="true">Rs </span>2,500 <span class="price-mode">recorded</span></p>
+        <!-- [BUY NOW BUTTON] Stage 3: a link to the enrolment form with this course and mode already filled in, plus "Or enrol by email" beside it. -->
+      </div>
+      <div class="course-tabs" data-course-tabs>
+        <div class="tablist" role="tablist" aria-label="Course sections">
+          <button type="button" role="tab" id="tab-overview" aria-controls="panel-overview" aria-selected="true" tabindex="0">Overview</button>
+          <button type="button" role="tab" id="tab-content" aria-controls="panel-content" aria-selected="false" tabindex="-1">Content</button>
+          <button type="button" role="tab" id="tab-projects" aria-controls="panel-projects" aria-selected="false" tabindex="-1">Projects</button>
+          <button type="button" role="tab" id="tab-assignments" aria-controls="panel-assignments" aria-selected="false" tabindex="-1">Assignments</button>
+        </div>
+        <div class="tabpanel" role="tabpanel" id="panel-overview" aria-labelledby="tab-overview" tabindex="0">
+          <h2>Overview</h2>
+          <h3>About this course</h3>
+          <p>This course covers Microsoft PowerPoint Mastery, for students, teachers, trainers, entrepreneurs, professionals and people with disabilities, at beginner to advanced level. It runs in the nineteen modules in this order: the interface, slides and layouts, text, design, images, tables and charts, audio and video, transitions and animation, the slide master, presenting, notes and handouts, the advanced features, accessibility and assistive technology, AI assistance, presentation skills and business and educational applications. The practical assignments, the four major projects and the final assessment close the course. Every module carries a practice line, and every deck is checked for accessibility before it is delivered.</p>
+          <h3>Course at a glance</h3>
 <ul class="syllabus-list">
-          <li>Course: Microsoft PowerPoint Mastery</li>
-          <li>Group: Microsoft Office</li>
-          <li>Level: Mastery</li>
-          <li>Length: 2 months, 8 weeks</li>
-          <li>Total hours: about 135 hours of student work, of which 40 are live class hours</li>
-          <li>Classes: five one-hour classes a week, Monday to Friday, so 5 live hours a week</li>
-          <li>Weekend: Saturday and Sunday are for the week’s assignment. There are no classes at the weekend.</li>
-          <li>Class length: one hour</li>
-          <li>Modules: 24, three modules a week</li>
-          <li>Format: taught screen-reader first and keyboard only, and taken live, recorded, or one to one</li>
-          <li>Screen readers: NVDA 2024 or later on Windows 11, with the JAWS 2024 route given wherever the keys differ</li>
-          <li>Class size: 12 to 15 students</li>
-          <li>Teacher ratio: one teacher to 12 students, plus a teaching assistant above 12</li>
-          <li>Coursework: one piece of assessed work every week and six projects</li>
-          <li>Fee: Rs 3,000 live</li>
-          <li>Recorded: Rs 2,500</li>
-          <li>Self coaching, one to one: Rs 3,500</li>
-          <li>Status: Coming Soon</li>
-        </ul>
-        <h2>Three ways to take this course</h2>
+            <li>Course: Microsoft PowerPoint Mastery</li>
+            <li>Group: Microsoft Office</li>
+            <li>Level: Mastery</li>
+            <li>Length: 2 months, 8 weeks</li>
+            <li>Total hours: about 135 hours of student work, of which 40 are live class hours</li>
+            <li>Classes: five one-hour classes a week, Monday to Friday, so 5 live hours a week</li>
+            <li>Weekend: Saturday and Sunday are for the week’s assignment. There are no classes at the weekend.</li>
+            <li>Class length: one hour</li>
+            <li>Modules: 24, three modules a week</li>
+            <li>Format: taught screen-reader first and keyboard only, and taken live, recorded, or one to one</li>
+            <li>Screen readers: NVDA 2024 or later on Windows 11, with the JAWS 2024 route given wherever the keys differ</li>
+            <li>Class size: 12 to 15 students</li>
+            <li>Teacher ratio: one teacher to 12 students, plus a teaching assistant above 12</li>
+            <li>Coursework: one piece of assessed work every week and six projects</li>
+            <li>Fee: Rs 3,000 live</li>
+            <li>Recorded: Rs 2,500</li>
+            <li>Self coaching, one to one: Rs 3,500</li>
+            <li>Status: Coming Soon</li>
+          </ul>
+          <h3>Three ways to take this course</h3>
 <ul class="syllabus-list">
-          <li>Recorded. The classes are watched at any time, to suit the student’s own schedule.</li>
-          <li>Live stream with other members. The class runs live with a group, and the timing is decided by what suits the majority of that group.</li>
-          <li>Self coaching, one to one. The student works at a time they choose, to their own schedule, with the teacher to themselves.</li>
-        </ul>
-        <p>The three fees are in Course at a glance.</p>
-        <h2>How this course is taught</h2>
-        <p>The course is keyboard-first and practical throughout. Every command is taught as keys named aloud in order, demonstrated with the screen reader speaking, and then repeated by the student on their own machine. PowerPoint is used with NVDA by default, and the JAWS route is given wherever the keys or the announcements differ. Design and accessibility are taught as one job rather than two, so no deck is built and then repaired.</p>
-        <h2>The time this course takes</h2>
-        <h2>What you will be able to do</h2>
+            <li>Recorded. The classes are watched at any time, to suit the student’s own schedule.</li>
+            <li>Live stream with other members. The class runs live with a group, and the timing is decided by what suits the majority of that group.</li>
+            <li>Self coaching, one to one. The student works at a time they choose, to their own schedule, with the teacher to themselves.</li>
+          </ul>
+          <p>The three fees are in Course at a glance.</p>
+          <h3>How this course is taught</h3>
+          <p>The course is keyboard-first and practical throughout. Every command is taught as keys named aloud in order, demonstrated with the screen reader speaking, and then repeated by the student on their own machine. PowerPoint is used with NVDA by default, and the JAWS route is given wherever the keys or the announcements differ. Design and accessibility are taught as one job rather than two, so no deck is built and then repaired.</p>
+          <h3>The time this course takes</h3>
+          <h3>What you will be able to do</h3>
 <ul class="syllabus-list">
-          <li>Learners will create professional, educational, interactive and accessible presentations, use advanced PowerPoint tools, visualise data, and deliver presentations in classrooms and workplaces.</li>
-        </ul>
-        <h2>Prerequisites</h2>
+            <li>Learners will create professional, educational, interactive and accessible presentations, use advanced PowerPoint tools, visualise data, and deliver presentations in classrooms and workplaces.</li>
+          </ul>
+          <h3>Prerequisites</h3>
 <ul class="syllabus-list">
-          <li>You can start Windows, sign in and manage files and folders, or you have passed Basic Computer.</li>
-          <li>You can type without looking at the keyboard, or you are willing to practise.</li>
-          <li>You can start NVDA or JAWS and read a window and a dialogue box with it.</li>
-          <li>You have Microsoft PowerPoint on a Windows machine, or you are willing to use the free web version.</li>
-          <li>No previous experience of PowerPoint is needed.</li>
-        </ul>
-        <h2>How the course is taught</h2>
+            <li>You can start Windows, sign in and manage files and folders, or you have passed Basic Computer.</li>
+            <li>You can type without looking at the keyboard, or you are willing to practise.</li>
+            <li>You can start NVDA or JAWS and read a window and a dialogue box with it.</li>
+            <li>You have Microsoft PowerPoint on a Windows machine, or you are willing to use the free web version.</li>
+            <li>No previous experience of PowerPoint is needed.</li>
+          </ul>
+          <h3>How the course is taught</h3>
 <ul class="syllabus-list">
-          <li>Every class is demonstrated live with the screen reader speaking, and the student follows along on their own machine.</li>
-          <li>Every task is taught from the keyboard, with the keys named aloud in order. Nothing depends on a mouse, on colour, or on seeing the screen.</li>
-          <li>NVDA is the default screen reader. Where JAWS needs a different key or a different setting, both routes are given.</li>
-          <li>Every module carries a practice task in the tool. The modules in a week give that week’s practice, and the week’s single piece of assessed work is set out separately below them.</li>
-          <li>Every week carries one piece of assessed work. It is marked within three days with spoken feedback that names one thing to keep and one thing to change.</li>
-          <li>A failed project may be resubmitted once, within a week, and the resubmission is marked rather than the first attempt.</li>
-          <li>The student receives every handout as a tagged PDF or a Word file with real headings, so it can be navigated by heading with a screen reader.</li>
-        </ul>
-        <h2>Course outline</h2>
-        <p>The course runs for 8 weeks, three modules a week, and 40 one-hour classes. Classes run Monday to Friday, and Saturday and Sunday are for the week’s assignment. Module 1 is the introduction and starts from zero; the last module is integration, where no new technique is taught and the hardest task is done end to end.</p>
-        <h3>Week 1</h3>
-        <h4>Module 1: Introduction to Microsoft PowerPoint</h4>
+            <li>Every class is demonstrated live with the screen reader speaking, and the student follows along on their own machine.</li>
+            <li>Every task is taught from the keyboard, with the keys named aloud in order. Nothing depends on a mouse, on colour, or on seeing the screen.</li>
+            <li>NVDA is the default screen reader. Where JAWS needs a different key or a different setting, both routes are given.</li>
+            <li>Every module carries a practice task in the tool. The modules in a week give that week’s practice, and the week’s single piece of assessed work is set out separately below them.</li>
+            <li>Every week carries one piece of assessed work. It is marked within three days with spoken feedback that names one thing to keep and one thing to change.</li>
+            <li>A failed project may be resubmitted once, within a week, and the resubmission is marked rather than the first attempt.</li>
+            <li>The student receives every handout as a tagged PDF or a Word file with real headings, so it can be navigated by heading with a screen reader.</li>
+          </ul>
+          <h3>Accessibility</h3>
 <ul class="syllabus-list">
-          <li>what PowerPoint is</li>
-          <li>the uses of presentations</li>
-          <li>applications in education and business</li>
-          <li>the PowerPoint versions</li>
-          <li>opening and closing</li>
-          <li>the interface</li>
-          <li>the ribbon, tabs and groups</li>
-          <li>the slides pane and the notes pane</li>
-          <li>creating a new presentation</li>
-          <li>opening and saving</li>
-        </ul>
-        <h4>Practice in the tool:</h4>
-        <p>open PowerPoint, find the ribbon and the panes by keyboard, create a</p>
-        <p>presentation, add one slide with a title and save it</p>
-        <h4>Module 2: Presentation and slide fundamentals</h4>
+            <li>The screen reader is on from the first minute of the first class. No lesson begins with “look at the screen”.</li>
+            <li>NVDA is the default; the JAWS route is given wherever the keys or the announcements differ.</li>
+            <li>Every task is keyboard only, taught as keys named aloud in order.</li>
+            <li>The student is taught to hear the context: the slide number, the layout, the reading order position of the object, and whether you are in the slide pane, the notes pane or the show</li>
+            <li>Every handout is a tagged PDF or a Word file with real headings. Every chart, image or diagram that carries meaning has alt text, and the course teaches the student to write it.</li>
+            <li>Versions are pinned: Windows 11, Microsoft PowerPoint (Microsoft 365 current channel or PowerPoint 2021), NVDA 2024 or later, JAWS 2024 or later, and a PDF reader.</li>
+            <li>Extra time of 25 percent is given in every assessment by default, and more on request.</li>
+            <li>The final practical is done in the tool itself, with the examiner hearing the screen reader output. No task needs a mouse, colour, drag and drop, or an image-only question.</li>
+            <li>Class recordings and a written summary of each class are provided.</li>
+          </ul>
+          <p>Accessible Study Hub exists to teach this subject to visually impaired people, low vision people and people with disabilities. Every class in this course is built so that a visually impaired or low vision student can follow it from the first minute without asking for an exception: the screen reader is on, the keyboard does the work, and the material is written to be heard.</p>
+          <h3>What comes next</h3>
+          <p>This course carries PowerPoint as far as the syllabus goes. What comes next is the rest of the office: Microsoft Word Mastery and Microsoft Excel Advanced, or MS Office Complete, which teaches Word, Excel, PowerPoint and Outlook as one job.</p>
+        </div>
+        <div class="tabpanel" role="tabpanel" id="panel-content" aria-labelledby="tab-content" tabindex="0">
+          <h2>Content</h2>
+          <h3>Course outline</h3>
+          <p>The course runs for 8 weeks, three modules a week, and 40 one-hour classes. Classes run Monday to Friday, and Saturday and Sunday are for the week’s assignment. Module 1 is the introduction and starts from zero; the last module is integration, where no new technique is taught and the hardest task is done end to end.</p>
+            <h4>Week 1</h4>
+            <h5>Module 1: Introduction to Microsoft PowerPoint</h5>
 <ul class="syllabus-list">
-          <li>what a presentation is</li>
-          <li>understanding slides</li>
-          <li>creating new slides</li>
-          <li>deleting</li>
-          <li>duplicating</li>
-          <li>rearranging</li>
-          <li>slide layouts</li>
-          <li>placeholders</li>
-          <li>applying themes</li>
-          <li>saving</li>
-        </ul>
-        <h4>Practice in the tool:</h4>
-        <p>build a six-slide deck from three different layouts, duplicate one slide,</p>
-        <p>move it to the front and delete another</p>
-        <h4>Module 3: Text and text formatting</h4>
+            <li>what PowerPoint is</li>
+            <li>the uses of presentations</li>
+            <li>applications in education and business</li>
+            <li>the PowerPoint versions</li>
+            <li>opening and closing</li>
+            <li>the interface</li>
+            <li>the ribbon, tabs and groups</li>
+            <li>the slides pane and the notes pane</li>
+            <li>creating a new presentation</li>
+            <li>opening and saving</li>
+          </ul>
+            <h5>Practice in the tool:</h5>
+          <p>open PowerPoint, find the ribbon and the panes by keyboard, create a</p>
+          <p>presentation, add one slide with a title and save it</p>
+            <h5>Module 2: Presentation and slide fundamentals</h5>
 <ul class="syllabus-list">
-          <li>inserting text</li>
-          <li>editing</li>
-          <li>selecting and formatting</li>
-          <li>font styles and sizes</li>
-          <li>font colours</li>
-          <li>paragraph alignment</li>
-          <li>line spacing</li>
-          <li>bullets and numbering</li>
-          <li>text boxes</li>
-          <li>WordArt and text effects</li>
-        </ul>
-        <h4>Practice in the tool:</h4>
-        <p>format a supplied slide to a written specification: a title, two levels of</p>
-        <p>bullets, a text box and one WordArt heading</p>
-        <h4>This week’s assessed work: P1, The personal portfolio presentation.</h4>
-        <p>The brief, the</p>
-        <p>deliverable and the marking criteria are set out in full under The six projects.</p>
-        <h3>Week 2</h3>
-        <h4>Module 4: Slide design and layout</h4>
+            <li>what a presentation is</li>
+            <li>understanding slides</li>
+            <li>creating new slides</li>
+            <li>deleting</li>
+            <li>duplicating</li>
+            <li>rearranging</li>
+            <li>slide layouts</li>
+            <li>placeholders</li>
+            <li>applying themes</li>
+            <li>saving</li>
+          </ul>
+            <h5>Practice in the tool:</h5>
+          <p>build a six-slide deck from three different layouts, duplicate one slide,</p>
+          <p>move it to the front and delete another</p>
+            <h5>Module 3: Text and text formatting</h5>
 <ul class="syllabus-list">
-          <li>understanding slide design</li>
-          <li>choosing suitable layouts</li>
-          <li>applying themes</li>
-          <li>customising themes</li>
-          <li>background colours</li>
-          <li>background pictures</li>
-          <li>slide size and orientation</li>
-          <li>consistent design</li>
-          <li>using white space</li>
-          <li>avoiding overcrowded slides</li>
-        </ul>
-        <h4>Practice in the tool:</h4>
-        <p>take a supplied overcrowded deck and rebuild three slides to one idea per</p>
-        <p>slide, then set the slide size and one custom background</p>
-        <h4>Module 5: Images and visual elements</h4>
+            <li>inserting text</li>
+            <li>editing</li>
+            <li>selecting and formatting</li>
+            <li>font styles and sizes</li>
+            <li>font colours</li>
+            <li>paragraph alignment</li>
+            <li>line spacing</li>
+            <li>bullets and numbering</li>
+            <li>text boxes</li>
+            <li>WordArt and text effects</li>
+          </ul>
+            <h5>Practice in the tool:</h5>
+          <p>format a supplied slide to a written specification: a title, two levels of</p>
+          <p>bullets, a text box and one WordArt heading</p>
+            <h5>This week’s assessed work: P1, The personal portfolio presentation.</h5>
+          <p>The brief, the</p>
+          <p>deliverable and the marking criteria are set out in full under The six projects.</p>
+            <h4>Week 2</h4>
+            <h5>Module 4: Slide design and layout</h5>
 <ul class="syllabus-list">
-          <li>inserting pictures</li>
-          <li>resizing and cropping</li>
-          <li>picture styles</li>
-          <li>shapes and icons</li>
-          <li>SmartArt</li>
-          <li>screenshots</li>
-          <li>captions</li>
-          <li>alternative text</li>
-          <li>grouping and arranging</li>
-          <li>visually clear slides</li>
-        </ul>
-        <h4>Practice in the tool:</h4>
-        <p>place three pictures with alt text and one SmartArt diagram, group two</p>
-        <p>objects, set the reading order and add a caption to each image</p>
-        <h4>Module 6: Tables, charts and data visualisation: the table</h4>
+            <li>understanding slide design</li>
+            <li>choosing suitable layouts</li>
+            <li>applying themes</li>
+            <li>customising themes</li>
+            <li>background colours</li>
+            <li>background pictures</li>
+            <li>slide size and orientation</li>
+            <li>consistent design</li>
+            <li>using white space</li>
+            <li>avoiding overcrowded slides</li>
+          </ul>
+            <h5>Practice in the tool:</h5>
+          <p>take a supplied overcrowded deck and rebuild three slides to one idea per</p>
+          <p>slide, then set the slide size and one custom background</p>
+            <h5>Module 5: Images and visual elements</h5>
 <ul class="syllabus-list">
-          <li>inserting tables</li>
-          <li>formatting tables</li>
-          <li>a table that reads aloud</li>
-          <li>header rows and what a screen reader does with them</li>
-          <li>merging and splitting</li>
-          <li>when a table beats a chart</li>
-        </ul>
-        <h4>Practice in the tool:</h4>
-        <p>build a six-column table from supplied numbers, mark the header row, and</p>
-        <p>read it cell by cell with the screen reader</p>
-        <h4>This week’s assessed work: P2, The business presentation.</h4>
-        <p>The brief, the deliverable and</p>
-        <p>the marking criteria are set out in full under The six projects.</p>
-        <h3>Week 3</h3>
-        <h4>Module 7: Tables, charts and data visualisation: the chart</h4>
+            <li>inserting pictures</li>
+            <li>resizing and cropping</li>
+            <li>picture styles</li>
+            <li>shapes and icons</li>
+            <li>SmartArt</li>
+            <li>screenshots</li>
+            <li>captions</li>
+            <li>alternative text</li>
+            <li>grouping and arranging</li>
+            <li>visually clear slides</li>
+          </ul>
+            <h5>Practice in the tool:</h5>
+          <p>place three pictures with alt text and one SmartArt diagram, group two</p>
+          <p>objects, set the reading order and add a caption to each image</p>
+            <h5>Module 6: Tables, charts and data visualisation: the table</h5>
 <ul class="syllabus-list">
-          <li>creating charts</li>
-          <li>column, bar, line and pie charts</li>
-          <li>editing chart data</li>
-          <li>using Excel data in PowerPoint</li>
-          <li>choosing the appropriate chart</li>
-          <li>explaining data through presentations</li>
-        </ul>
-        <h4>Practice in the tool:</h4>
-        <p>build three charts from supplied Excel data, choose the right one for each</p>
-        <p>question, and write the one sentence each chart is making</p>
-        <h4>Module 8: Audio and narration</h4>
+            <li>inserting tables</li>
+            <li>formatting tables</li>
+            <li>a table that reads aloud</li>
+            <li>header rows and what a screen reader does with them</li>
+            <li>merging and splitting</li>
+            <li>when a table beats a chart</li>
+          </ul>
+            <h5>Practice in the tool:</h5>
+          <p>build a six-column table from supplied numbers, mark the header row, and</p>
+          <p>read it cell by cell with the screen reader</p>
+            <h5>This week’s assessed work: P2, The business presentation.</h5>
+          <p>The brief, the deliverable and</p>
+          <p>the marking criteria are set out in full under The six projects.</p>
+            <h4>Week 3</h4>
+            <h5>Module 7: Tables, charts and data visualisation: the chart</h5>
 <ul class="syllabus-list">
-          <li>inserting audio</li>
-          <li>recording narration</li>
-          <li>playback settings</li>
-          <li>editing a narration</li>
-          <li>what a recorded narration is for</li>
-        </ul>
-        <h4>Practice in the tool:</h4>
-        <p>record a narration for three slides, set it to play automatically, and check it</p>
-        <p>plays on another machine</p>
-        <h4>Module 9: Video and captions</h4>
+            <li>creating charts</li>
+            <li>column, bar, line and pie charts</li>
+            <li>editing chart data</li>
+            <li>using Excel data in PowerPoint</li>
+            <li>choosing the appropriate chart</li>
+            <li>explaining data through presentations</li>
+          </ul>
+            <h5>Practice in the tool:</h5>
+          <p>build three charts from supplied Excel data, choose the right one for each</p>
+          <p>question, and write the one sentence each chart is making</p>
+            <h5>Module 8: Audio and narration</h5>
 <ul class="syllabus-list">
-          <li>inserting videos</li>
-          <li>video playback settings</li>
-          <li>captions and subtitles</li>
-          <li>embedding media</li>
-          <li>media compatibility</li>
-          <li>transcripts</li>
-          <li>multimedia presentations</li>
-        </ul>
-        <h4>Practice in the tool:</h4>
-        <p>add a supplied video with captions and a transcript, and check the deck</p>
-        <p>still opens and plays on a second machine</p>
-        <h4>This week’s assessed work: P3, The data analysis presentation.</h4>
-        <p>The brief, the deliverable</p>
-        <p>and the marking criteria are set out in full under The six projects.</p>
-        <h3>Week 4</h3>
-        <h4>Module 10: Transitions and animations</h4>
+            <li>inserting audio</li>
+            <li>recording narration</li>
+            <li>playback settings</li>
+            <li>editing a narration</li>
+            <li>what a recorded narration is for</li>
+          </ul>
+            <h5>Practice in the tool:</h5>
+          <p>record a narration for three slides, set it to play automatically, and check it</p>
+          <p>plays on another machine</p>
+            <h5>Module 9: Video and captions</h5>
 <ul class="syllabus-list">
-          <li>understanding transitions</li>
-          <li>applying transitions</li>
-          <li>transition effects</li>
-          <li>duration and timing</li>
-          <li>animations</li>
-          <li>entrance, emphasis and exit</li>
-          <li>motion paths</li>
-          <li>animation order</li>
-          <li>the animation pane</li>
-          <li>trigger-based animations</li>
-          <li>using animation appropriately</li>
-        </ul>
-        <h4>Practice in the tool:</h4>
-        <p>add one transition to the whole deck, one entrance animation that helps</p>
-        <p>understanding, and remove three animations that do not</p>
-        <h4>Module 11: Slide master and advanced design: the master</h4>
+            <li>inserting videos</li>
+            <li>video playback settings</li>
+            <li>captions and subtitles</li>
+            <li>embedding media</li>
+            <li>media compatibility</li>
+            <li>transcripts</li>
+            <li>multimedia presentations</li>
+          </ul>
+            <h5>Practice in the tool:</h5>
+          <p>add a supplied video with captions and a transcript, and check the deck</p>
+          <p>still opens and plays on a second machine</p>
+            <h5>This week’s assessed work: P3, The data analysis presentation.</h5>
+          <p>The brief, the deliverable</p>
+          <p>and the marking criteria are set out in full under The six projects.</p>
+            <h4>Week 4</h4>
+            <h5>Module 10: Transitions and animations</h5>
 <ul class="syllabus-list">
-          <li>the Slide Master</li>
-          <li>creating a custom master</li>
-          <li>editing master layouts</li>
-          <li>logos and branding</li>
-          <li>customising fonts and colours</li>
-          <li>reusable layouts</li>
-        </ul>
-        <h4>Practice in the tool:</h4>
-        <p>build a custom master with two layouts, a logo placeholder and the house</p>
-        <p>fonts, and show that every new slide follows it</p>
-        <h4>Module 12: Slide master and advanced design: themes and templates</h4>
+            <li>understanding transitions</li>
+            <li>applying transitions</li>
+            <li>transition effects</li>
+            <li>duration and timing</li>
+            <li>animations</li>
+            <li>entrance, emphasis and exit</li>
+            <li>motion paths</li>
+            <li>animation order</li>
+            <li>the animation pane</li>
+            <li>trigger-based animations</li>
+            <li>using animation appropriately</li>
+          </ul>
+            <h5>Practice in the tool:</h5>
+          <p>add one transition to the whole deck, one entrance animation that helps</p>
+          <p>understanding, and remove three animations that do not</p>
+            <h5>Module 11: Slide master and advanced design: the master</h5>
 <ul class="syllabus-list">
-          <li>managing themes</li>
-          <li>a corporate template</li>
-          <li>the theme colours and fonts in one place</li>
-          <li>what a template change breaks</li>
-          <li>handing a template to a colleague</li>
-        </ul>
-        <h4>Practice in the tool:</h4>
-        <p>produce a reusable template with the master, the two layouts and a</p>
-        <p>checklist slide, and build a five-slide deck from it in under ten minutes</p>
-        <h4>This week’s assessed work: P4, The accessible educational presentation.</h4>
-        <p>The brief, the</p>
-        <p>deliverable and the marking criteria are set out in full under The six projects.</p>
-        <h3>Week 5</h3>
-        <h4>Module 13: Presenting and slide show tools</h4>
+            <li>the Slide Master</li>
+            <li>creating a custom master</li>
+            <li>editing master layouts</li>
+            <li>logos and branding</li>
+            <li>customising fonts and colours</li>
+            <li>reusable layouts</li>
+          </ul>
+            <h5>Practice in the tool:</h5>
+          <p>build a custom master with two layouts, a logo placeholder and the house</p>
+          <p>fonts, and show that every new slide follows it</p>
+            <h5>Module 12: Slide master and advanced design: themes and templates</h5>
 <ul class="syllabus-list">
-          <li>starting a slide show</li>
-          <li>Presenter View</li>
-          <li>presenter notes</li>
-          <li>navigating during a presentation</li>
-          <li>the laser pointer</li>
-          <li>drawing and highlighting</li>
-          <li>rehearsing timings</li>
-          <li>recording presentations</li>
-          <li>exporting as video</li>
-          <li>presenting confidently</li>
-        </ul>
-        <h4>Practice in the tool:</h4>
-        <p>deliver the deck with the screen reader on and Presenter View, use the</p>
-        <p>notes, rehearse the timings and record the narration</p>
-        <h4>Module 14: Notes, handouts and printing</h4>
+            <li>managing themes</li>
+            <li>a corporate template</li>
+            <li>the theme colours and fonts in one place</li>
+            <li>what a template change breaks</li>
+            <li>handing a template to a colleague</li>
+          </ul>
+            <h5>Practice in the tool:</h5>
+          <p>produce a reusable template with the master, the two layouts and a</p>
+          <p>checklist slide, and build a five-slide deck from it in under ten minutes</p>
+            <h5>This week’s assessed work: P4, The accessible educational presentation.</h5>
+          <p>The brief, the</p>
+          <p>deliverable and the marking criteria are set out in full under The six projects.</p>
+            <h4>Week 5</h4>
+            <h5>Module 13: Presenting and slide show tools</h5>
 <ul class="syllabus-list">
-          <li>speaker notes</li>
-          <li>editing notes</li>
-          <li>printing slides</li>
-          <li>handouts</li>
-          <li>notes pages</li>
-          <li>handout layouts</li>
-          <li>exporting to PDF</li>
-          <li>preparing for distribution</li>
-        </ul>
-        <h4>Practice in the tool:</h4>
-        <p>write speaker notes on every slide, produce a three-per-page handout and</p>
-        <p>a notes page, and export the deck to a tagged PDF</p>
-        <h4>Module 15: Advanced PowerPoint features</h4>
+            <li>starting a slide show</li>
+            <li>Presenter View</li>
+            <li>presenter notes</li>
+            <li>navigating during a presentation</li>
+            <li>the laser pointer</li>
+            <li>drawing and highlighting</li>
+            <li>rehearsing timings</li>
+            <li>recording presentations</li>
+            <li>exporting as video</li>
+            <li>presenting confidently</li>
+          </ul>
+            <h5>Practice in the tool:</h5>
+          <p>deliver the deck with the screen reader on and Presenter View, use the</p>
+          <p>notes, rehearse the timings and record the narration</p>
+            <h5>Module 14: Notes, handouts and printing</h5>
 <ul class="syllabus-list">
-          <li>hyperlinks</li>
-          <li>action buttons</li>
-          <li>interactive navigation</li>
-          <li>custom slide shows</li>
-          <li>sections</li>
-          <li>zoom features</li>
-          <li>embedded Excel worksheets</li>
-          <li>object linking and embedding</li>
-          <li>reusing slides</li>
-          <li>managing presentation files</li>
-        </ul>
-        <h4>Practice in the tool:</h4>
-        <p>build an interactive menu slide with action buttons, organise the deck into</p>
-        <p>sections, and embed one Excel worksheet that updates</p>
-        <h4>This week’s assessed work: P5, The accessibility assessment.</h4>
-        <p>The brief, the deliverable</p>
-        <p>and the marking criteria are set out in full under The six projects.</p>
-        <h3>Week 6</h3>
-        <h4>Module 16: Accessibility and assistive technology: the deck</h4>
+            <li>speaker notes</li>
+            <li>editing notes</li>
+            <li>printing slides</li>
+            <li>handouts</li>
+            <li>notes pages</li>
+            <li>handout layouts</li>
+            <li>exporting to PDF</li>
+            <li>preparing for distribution</li>
+          </ul>
+            <h5>Practice in the tool:</h5>
+          <p>write speaker notes on every slide, produce a three-per-page handout and</p>
+          <p>a notes page, and export the deck to a tagged PDF</p>
+            <h5>Module 15: Advanced PowerPoint features</h5>
 <ul class="syllabus-list">
-          <li>the principles of accessible presentations</li>
-          <li>accessible layouts</li>
-          <li>logical reading order</li>
-          <li>alternative text</li>
-          <li>accessible charts and tables</li>
-          <li>colour contrast</li>
-          <li>readable fonts</li>
-          <li>captions and subtitles</li>
-          <li>the Accessibility Checker</li>
-        </ul>
-        <h4>Practice in the tool:</h4>
-        <p>take a supplied deck that fails the Accessibility Checker and fix every</p>
-        <p>error, then write what each fix changed for a reader</p>
-        <h4>Module 17: Accessibility and assistive technology: the tools and the room</h4>
+            <li>hyperlinks</li>
+            <li>action buttons</li>
+            <li>interactive navigation</li>
+            <li>custom slide shows</li>
+            <li>sections</li>
+            <li>zoom features</li>
+            <li>embedded Excel worksheets</li>
+            <li>object linking and embedding</li>
+            <li>reusing slides</li>
+            <li>managing presentation files</li>
+          </ul>
+            <h5>Practice in the tool:</h5>
+          <p>build an interactive menu slide with action buttons, organise the deck into</p>
+          <p>sections, and embed one Excel worksheet that updates</p>
+            <h5>This week’s assessed work: P5, The accessibility assessment.</h5>
+          <p>The brief, the deliverable</p>
+          <p>and the marking criteria are set out in full under The six projects.</p>
+            <h4>Week 6</h4>
+            <h5>Module 16: Accessibility and assistive technology: the deck</h5>
 <ul class="syllabus-list">
-          <li>keyboard navigation</li>
-          <li>JAWS and NVDA navigation of a deck</li>
-          <li>screen-reader-friendly speaker notes</li>
-          <li>low-vision display adjustments</li>
-          <li>inclusive design</li>
-          <li>presenting to a room that includes disabled people</li>
-        </ul>
-        <h4>Practice in the tool:</h4>
-        <p>deliver the deck to a partner with the screen reader running, and adjust</p>
-        <p>the display for a low-vision viewer without breaking the design</p>
-        <h4>Module 18: AI and PowerPoint</h4>
+            <li>the principles of accessible presentations</li>
+            <li>accessible layouts</li>
+            <li>logical reading order</li>
+            <li>alternative text</li>
+            <li>accessible charts and tables</li>
+            <li>colour contrast</li>
+            <li>readable fonts</li>
+            <li>captions and subtitles</li>
+            <li>the Accessibility Checker</li>
+          </ul>
+            <h5>Practice in the tool:</h5>
+          <p>take a supplied deck that fails the Accessibility Checker and fix every</p>
+          <p>error, then write what each fix changed for a reader</p>
+            <h5>Module 17: Accessibility and assistive technology: the tools and the room</h5>
 <ul class="syllabus-list">
-          <li>AI presentation tools</li>
-          <li>Copilot where available</li>
-          <li>presentation outlines with AI</li>
-          <li>generating slide content</li>
-          <li>improving slide titles</li>
-          <li>summarising information</li>
-          <li>creating speaker notes</li>
-          <li>reviewing AI-generated information</li>
-          <li>responsible AI use</li>
-        </ul>
-        <h4>Practice in the tool:</h4>
-        <p>draft an outline and a set of speaker notes with an assistant, check every</p>
-        <p>fact against the source, and record the three things it got wrong</p>
-        <h4>This week’s assessed work: P6, The final project and its delivery.</h4>
-        <p>The brief, the deliverable</p>
-        <p>and the marking criteria are set out in full under The six projects.</p>
-        <h3>Week 7</h3>
-        <h4>Module 19: Professional presentation skills</h4>
+            <li>keyboard navigation</li>
+            <li>JAWS and NVDA navigation of a deck</li>
+            <li>screen-reader-friendly speaker notes</li>
+            <li>low-vision display adjustments</li>
+            <li>inclusive design</li>
+            <li>presenting to a room that includes disabled people</li>
+          </ul>
+            <h5>Practice in the tool:</h5>
+          <p>deliver the deck to a partner with the screen reader running, and adjust</p>
+          <p>the display for a low-vision viewer without breaking the design</p>
+            <h5>Module 18: AI and PowerPoint</h5>
 <ul class="syllabus-list">
-          <li>understanding the audience</li>
-          <li>planning</li>
-          <li>structuring an introduction</li>
-          <li>main content</li>
-          <li>conclusions</li>
-          <li>storytelling</li>
-          <li>explaining charts and statistics</li>
-          <li>public speaking</li>
-          <li>handling questions</li>
-          <li>online presentations</li>
-        </ul>
-        <h4>Practice in the tool:</h4>
-        <p>plan and deliver a five-minute talk to a named audience, then write what</p>
-        <p>the questions told you about the plan</p>
-        <h4>Module 20: Business and educational applications</h4>
+            <li>AI presentation tools</li>
+            <li>Copilot where available</li>
+            <li>presentation outlines with AI</li>
+            <li>generating slide content</li>
+            <li>improving slide titles</li>
+            <li>summarising information</li>
+            <li>creating speaker notes</li>
+            <li>reviewing AI-generated information</li>
+            <li>responsible AI use</li>
+          </ul>
+            <h5>Practice in the tool:</h5>
+          <p>draft an outline and a set of speaker notes with an assistant, check every</p>
+          <p>fact against the source, and record the three things it got wrong</p>
+            <h5>This week’s assessed work: P6, The final project and its delivery.</h5>
+          <p>The brief, the deliverable</p>
+          <p>and the marking criteria are set out in full under The six projects.</p>
+            <h4>Week 7</h4>
+            <h5>Module 19: Professional presentation skills</h5>
 <ul class="syllabus-list">
-          <li>classroom presentations</li>
-          <li>training presentations</li>
-          <li>business proposals</li>
-          <li>marketing presentations</li>
-          <li>financial presentations</li>
-          <li>project reports</li>
-          <li>company introduction</li>
-          <li>product demonstrations</li>
-          <li>investor presentations</li>
-          <li>workshop presentations</li>
-        </ul>
-        <h4>Practice in the tool:</h4>
-        <p>build the skeleton of two of these for a real organisation, and say which</p>
-        <p>one you would not present without more data</p>
-        <h4>Module 21: Practical assignments</h4>
+            <li>understanding the audience</li>
+            <li>planning</li>
+            <li>structuring an introduction</li>
+            <li>main content</li>
+            <li>conclusions</li>
+            <li>storytelling</li>
+            <li>explaining charts and statistics</li>
+            <li>public speaking</li>
+            <li>handling questions</li>
+            <li>online presentations</li>
+          </ul>
+            <h5>Practice in the tool:</h5>
+          <p>plan and deliver a five-minute talk to a named audience, then write what</p>
+          <p>the questions told you about the plan</p>
+            <h5>Module 20: Business and educational applications</h5>
 <ul class="syllabus-list">
-          <li>the five-slide self-introduction</li>
-          <li>the ten-slide educational presentation</li>
-          <li>the company introduction</li>
-          <li>images and shapes</li>
-          <li>the chart-based presentation</li>
-          <li>animations and transitions</li>
-          <li>the presentation using the Slide Master</li>
-          <li>speaker notes</li>
-          <li>the recorded presentation</li>
-          <li>the accessible presentation</li>
-        </ul>
-        <h4>Practice in the tool:</h4>
-        <p>complete the ten practical assignments and hand them in as one folder</p>
-        <p>with a one-line note on each</p>
-        <h4>This week’s assessed work: Exercise, the ten practical assignments, part one.</h4>
-        <p>Complete</p>
-        <p>the first five practical assignments: the five-slide self-introduction, the ten-slide educational presentation, the company introduction, images and shapes, and the chart-based presentation. Hand them in as one folder with a one-line note on each. Deliverable: Five decks and five notes. Marked on: Each is to the standard described; each note says what was hard.</p>
-        <h3>Week 8</h3>
-        <h4>Module 22: Major projects</h4>
+            <li>classroom presentations</li>
+            <li>training presentations</li>
+            <li>business proposals</li>
+            <li>marketing presentations</li>
+            <li>financial presentations</li>
+            <li>project reports</li>
+            <li>company introduction</li>
+            <li>product demonstrations</li>
+            <li>investor presentations</li>
+            <li>workshop presentations</li>
+          </ul>
+            <h5>Practice in the tool:</h5>
+          <p>build the skeleton of two of these for a real organisation, and say which</p>
+          <p>one you would not present without more data</p>
+            <h5>Module 21: Practical assignments</h5>
 <ul class="syllabus-list">
-          <li>the personal portfolio presentation</li>
-          <li>the business presentation</li>
-          <li>the data analysis presentation</li>
-          <li>the accessible educational presentation</li>
-        </ul>
-        <h4>Practice in the tool:</h4>
-        <p>start the four major projects and agree the audience and the deadline for</p>
-        <p>each with your teacher</p>
-        <h4>Module 23: Final assessment</h4>
+            <li>the five-slide self-introduction</li>
+            <li>the ten-slide educational presentation</li>
+            <li>the company introduction</li>
+            <li>images and shapes</li>
+            <li>the chart-based presentation</li>
+            <li>animations and transitions</li>
+            <li>the presentation using the Slide Master</li>
+            <li>speaker notes</li>
+            <li>the recorded presentation</li>
+            <li>the accessible presentation</li>
+          </ul>
+            <h5>Practice in the tool:</h5>
+          <p>complete the ten practical assignments and hand them in as one folder</p>
+          <p>with a one-line note on each</p>
+            <h5>This week’s assessed work: Exercise, the ten practical assignments, part one.</h5>
+          <p>Complete</p>
+          <p>the first five practical assignments: the five-slide self-introduction, the ten-slide educational presentation, the company introduction, images and shapes, and the chart-based presentation. Hand them in as one folder with a one-line note on each. Deliverable: Five decks and five notes. Marked on: Each is to the standard described; each note says what was hard.</p>
+            <h4>Week 8</h4>
+            <h5>Module 22: Major projects</h5>
 <ul class="syllabus-list">
-          <li>the theory examination</li>
-          <li>the slide creation test</li>
-          <li>the design and formatting test</li>
-          <li>the animation and transition test</li>
-          <li>the presentation delivery</li>
-          <li>the accessibility assessment</li>
-          <li>the final project evaluation</li>
-        </ul>
-        <h4>Practice in the tool:</h4>
-        <p>sit the theory examination and the slide creation test, and rehearse the</p>
-        <p>delivery of your final project</p>
-        <h4>Module 24: Integration: the presentation handed over</h4>
+            <li>the personal portfolio presentation</li>
+            <li>the business presentation</li>
+            <li>the data analysis presentation</li>
+            <li>the accessible educational presentation</li>
+          </ul>
+            <h5>Practice in the tool:</h5>
+          <p>start the four major projects and agree the audience and the deadline for</p>
+          <p>each with your teacher</p>
+            <h5>Module 23: Final assessment</h5>
 <ul class="syllabus-list">
-          <li>No new technique. The student finishes the four major projects, runs the accessibility assessment on their own work, delivers the presentation to a real audience and evaluates the final project. Then the portfolio is assembled against the marked rubrics and a ten-minute recording is made</li>
-        </ul>
-        <h4>Practice in the tool:</h4>
-        <p>finish the four major projects, deliver the presentation to a real audience,</p>
-        <p>run the accessibility assessment on your own deck and present the final project</p>
-        <h4>This week’s assessed work: Exercise, the ten practical assignments, part two.</h4>
-        <p>Complete</p>
-        <p>the remaining five practical assignments: animations and transitions, the presentation using the Slide Master, speaker notes, the recorded presentation, and the accessible presentation. Hand them in as one folder. Deliverable: Five decks, the recording and the accessibility report. Marked on: The master holds; the recording plays; the checker passes.</p>
-        <h2>The six projects</h2>
-        <p>The six projects are a ladder. Each one removes a support and adds a demand, and the six together become the portfolio an employer sees.</p>
-        <h3>P1: The personal portfolio presentation</h3>
-        <p>Set in week 1. Due at the end of week 2. Build a ten-slide presentation about yourself for a real purpose: a job interview, a college admission or a client pitch. Use a master you build yourself, alt text on every image, speaker notes on every slide and a tagged PDF export. In three sentences, say what you cut and why.</p>
+            <li>the theory examination</li>
+            <li>the slide creation test</li>
+            <li>the design and formatting test</li>
+            <li>the animation and transition test</li>
+            <li>the presentation delivery</li>
+            <li>the accessibility assessment</li>
+            <li>the final project evaluation</li>
+          </ul>
+            <h5>Practice in the tool:</h5>
+          <p>sit the theory examination and the slide creation test, and rehearse the</p>
+          <p>delivery of your final project</p>
+            <h5>Module 24: Integration: the presentation handed over</h5>
 <ul class="syllabus-list">
-          <li>Deliverable: The deck, the PDF and the note.</li>
-          <li>Marked on: The master holds; alt text throughout; the note names a real cut.</li>
-          <li>Time: 3 hours.</li>
-        </ul>
-        <h3>P2: The business presentation</h3>
-        <p>Set in week 2. Due at the end of week 3. Build a fifteen-slide business proposal for a real organisation: the problem, the offer, the evidence, the numbers, the ask. Charts from Excel, one table, speaker notes and an accessible reading order throughout. In three sentences, say what the decision-maker would ask first.</p>
+            <li>No new technique. The student finishes the four major projects, runs the accessibility assessment on their own work, delivers the presentation to a real audience and evaluates the final project. Then the portfolio is assembled against the marked rubrics and a ten-minute recording is made</li>
+          </ul>
+            <h5>Practice in the tool:</h5>
+          <p>finish the four major projects, deliver the presentation to a real audience,</p>
+          <p>run the accessibility assessment on your own deck and present the final project</p>
+            <h5>This week’s assessed work: Exercise, the ten practical assignments, part two.</h5>
+          <p>Complete</p>
+          <p>the remaining five practical assignments: animations and transitions, the presentation using the Slide Master, speaker notes, the recorded presentation, and the accessible presentation. Hand them in as one folder. Deliverable: Five decks, the recording and the accessibility report. Marked on: The master holds; the recording plays; the checker passes.</p>
+        </div>
+        <div class="tabpanel" role="tabpanel" id="panel-projects" aria-labelledby="tab-projects" tabindex="0">
+          <h2>Projects</h2>
+          <h3>The six projects</h3>
+          <p>The six projects are a ladder. Each one removes a support and adds a demand, and the six together become the portfolio an employer sees.</p>
+            <h4>P1: The personal portfolio presentation</h4>
+          <p>Set in week 1. Due at the end of week 2. Build a ten-slide presentation about yourself for a real purpose: a job interview, a college admission or a client pitch. Use a master you build yourself, alt text on every image, speaker notes on every slide and a tagged PDF export. In three sentences, say what you cut and why.</p>
 <ul class="syllabus-list">
-          <li>Deliverable: The deck, the source spreadsheet and the note.</li>
-          <li>Marked on: The argument holds; the charts are readable; the reading order is right.</li>
-          <li>Time: 5 hours.</li>
-        </ul>
-        <h3>P3: The data analysis presentation</h3>
-        <p>Set in week 3. Due at the end of week 4. Take a supplied dataset and present it: three findings, each on its own slide with the right chart, the working behind it in the appendix and one sentence stating what it means. Every number must be traceable. In three sentences, say what the data cannot tell you.</p>
+            <li>Deliverable: The deck, the PDF and the note.</li>
+            <li>Marked on: The master holds; alt text throughout; the note names a real cut.</li>
+            <li>Time: 3 hours.</li>
+          </ul>
+            <h4>P2: The business presentation</h4>
+          <p>Set in week 2. Due at the end of week 3. Build a fifteen-slide business proposal for a real organisation: the problem, the offer, the evidence, the numbers, the ask. Charts from Excel, one table, speaker notes and an accessible reading order throughout. In three sentences, say what the decision-maker would ask first.</p>
 <ul class="syllabus-list">
-          <li>Deliverable: The deck, the appendix and the note.</li>
-          <li>Marked on: The charts are the right kind; the numbers reconcile; the limits are honest.</li>
-          <li>Time: 5 hours.</li>
-        </ul>
-        <h3>P4: The accessible educational presentation</h3>
-        <p>Set in week 4. Due at the end of week 5. Build a teaching deck of twenty slides for a real class or training session: one idea per slide, captions on the video, alt text throughout, a handout and a transcript. Run the Accessibility Checker to zero and have somebody learn from it with a screen reader. In three sentences, say what they could not follow.</p>
+            <li>Deliverable: The deck, the source spreadsheet and the note.</li>
+            <li>Marked on: The argument holds; the charts are readable; the reading order is right.</li>
+            <li>Time: 5 hours.</li>
+          </ul>
+            <h4>P3: The data analysis presentation</h4>
+          <p>Set in week 3. Due at the end of week 4. Take a supplied dataset and present it: three findings, each on its own slide with the right chart, the working behind it in the appendix and one sentence stating what it means. Every number must be traceable. In three sentences, say what the data cannot tell you.</p>
 <ul class="syllabus-list">
-          <li>Deliverable: The deck, the handout, the transcript and the note.</li>
-          <li>Marked on: Zero checker errors; the material teaches; the gap is named.</li>
-          <li>Time: 6 hours.</li>
-        </ul>
-        <h3>P5: The accessibility assessment</h3>
-        <p>Set in week 5. Due at the end of week 6. Take a supplied deck that is badly built and assess it: run the Accessibility Checker, read it with a screen reader slide by slide, and write six findings with what is wrong, why it matters and the exact fix. Then fix three and prove the fix.</p>
+            <li>Deliverable: The deck, the appendix and the note.</li>
+            <li>Marked on: The charts are the right kind; the numbers reconcile; the limits are honest.</li>
+            <li>Time: 5 hours.</li>
+          </ul>
+            <h4>P4: The accessible educational presentation</h4>
+          <p>Set in week 4. Due at the end of week 5. Build a teaching deck of twenty slides for a real class or training session: one idea per slide, captions on the video, alt text throughout, a handout and a transcript. Run the Accessibility Checker to zero and have somebody learn from it with a screen reader. In three sentences, say what they could not follow.</p>
 <ul class="syllabus-list">
-          <li>Deliverable: A six-finding report and three proven fixes.</li>
-          <li>Marked on: Each finding reproduces; each fix is proven; the wording is usable.</li>
-          <li>Time: 3 hours.</li>
-        </ul>
-        <h3>P6: The final project and its delivery</h3>
-        <p>Set in week 6. Due two weeks after the course ends. Finish the four major projects as one portfolio, then deliver one of them live to a real audience of at least three people, with the screen reader running. Record it, answer the questions, and write the handover: what each deck is for, who reads it and what would break it.</p>
+            <li>Deliverable: The deck, the handout, the transcript and the note.</li>
+            <li>Marked on: Zero checker errors; the material teaches; the gap is named.</li>
+            <li>Time: 6 hours.</li>
+          </ul>
+            <h4>P5: The accessibility assessment</h4>
+          <p>Set in week 5. Due at the end of week 6. Take a supplied deck that is badly built and assess it: run the Accessibility Checker, read it with a screen reader slide by slide, and write six findings with what is wrong, why it matters and the exact fix. Then fix three and prove the fix.</p>
 <ul class="syllabus-list">
-          <li>Deliverable: The portfolio, the recording and the handover page.</li>
-          <li>Marked on: The portfolio is complete; the delivery is unaided; the handover is honest.</li>
-          <li>Time: 8 hours.</li>
-        </ul>
-        <h2>Assessment and certificate</h2>
-        <p>Weights:</p>
+            <li>Deliverable: A six-finding report and three proven fixes.</li>
+            <li>Marked on: Each finding reproduces; each fix is proven; the wording is usable.</li>
+            <li>Time: 3 hours.</li>
+          </ul>
+            <h4>P6: The final project and its delivery</h4>
+          <p>Set in week 6. Due two weeks after the course ends. Finish the four major projects as one portfolio, then deliver one of them live to a real audience of at least three people, with the screen reader running. Record it, answer the questions, and write the handover: what each deck is for, who reads it and what would break it.</p>
 <ul class="syllabus-list">
-          <li>Coursework, meaning the six projects and the weekly work: 40 percent.</li>
-          <li>Final practical, a task done live or recorded with a time limit: 30 percent.</li>
-          <li>Spoken walkthrough and questions on one project: 20 percent.</li>
-          <li>Attendance and participation: 10 percent.</li>
-        </ul>
-        <p>The pass rule:</p>
+            <li>Deliverable: The portfolio, the recording and the handover page.</li>
+            <li>Marked on: The portfolio is complete; the delivery is unaided; the handover is honest.</li>
+            <li>Time: 8 hours.</li>
+          </ul>
+        </div>
+        <div class="tabpanel" role="tabpanel" id="panel-assignments" aria-labelledby="tab-assignments" tabindex="0">
+          <h2>Assignments</h2>
+          <h3>Assessment and certificate</h3>
+          <p>Weights:</p>
 <ul class="syllabus-list">
-          <li>40 percent or more overall, and</li>
-          <li>at least 40 percent on the final practical, and</li>
-          <li>all six projects submitted.</li>
-        </ul>
-        <p>Grades: Pass 40 to 54. Merit 55 to 69. Distinction 70 and above. The score is printed on the certificate, not only the grade. Feedback is spoken and comes within three days of each piece of work. The final practical is a timed deck built and delivered in PowerPoint itself, with the examiner hearing the screen reader output. The certificate states the course name and level, the length and total hours, the date of completion, the overall score and grade, the assessment method in one line, the six project titles, a certificate ID, and the address accessibleknowledgehub@gmail.com for an employer to verify it.</p>
-        <h2>Accessibility</h2>
+            <li>Coursework, meaning the six projects and the weekly work: 40 percent.</li>
+            <li>Final practical, a task done live or recorded with a time limit: 30 percent.</li>
+            <li>Spoken walkthrough and questions on one project: 20 percent.</li>
+            <li>Attendance and participation: 10 percent.</li>
+          </ul>
+          <p>The pass rule:</p>
 <ul class="syllabus-list">
-          <li>The screen reader is on from the first minute of the first class. No lesson begins with “look at the screen”.</li>
-          <li>NVDA is the default; the JAWS route is given wherever the keys or the announcements differ.</li>
-          <li>Every task is keyboard only, taught as keys named aloud in order.</li>
-          <li>The student is taught to hear the context: the slide number, the layout, the reading order position of the object, and whether you are in the slide pane, the notes pane or the show</li>
-          <li>Every handout is a tagged PDF or a Word file with real headings. Every chart, image or diagram that carries meaning has alt text, and the course teaches the student to write it.</li>
-          <li>Versions are pinned: Windows 11, Microsoft PowerPoint (Microsoft 365 current channel or PowerPoint 2021), NVDA 2024 or later, JAWS 2024 or later, and a PDF reader.</li>
-          <li>Extra time of 25 percent is given in every assessment by default, and more on request.</li>
-          <li>The final practical is done in the tool itself, with the examiner hearing the screen reader output. No task needs a mouse, colour, drag and drop, or an image-only question.</li>
-          <li>Class recordings and a written summary of each class are provided.</li>
-        </ul>
-        <p>Accessible Study Hub exists to teach this subject to visually impaired people, low vision people and people with disabilities. Every class in this course is built so that a visually impaired or low vision student can follow it from the first minute without asking for an exception: the screen reader is on, the keyboard does the work, and the material is written to be heard.</p>
-        <h2>What comes next</h2>
-        <p>This course carries PowerPoint as far as the syllabus goes. What comes next is the rest of the office: Microsoft Word Mastery and Microsoft Excel Advanced, or MS Office Complete, which teaches Word, Excel, PowerPoint and Outlook as one job.</p>
-        <h2>Disclaimer</h2>
-        <p>This course is for education. It is not advice, and nothing in it is a recommendation to act in any particular way. Every decision a student takes with what they learn here is their own.</p>
-        <h2>Final assessment</h2>
-        <p>The course ends with seven assessments: a theory examination; a slide creation test; a design and formatting test; an animation and transition test; a presentation delivery; an accessibility assessment; and the final project evaluation.</p>
-        <h2>The practical assignments</h2>
-        <p>Ten assignments run through the course and each one is marked: a five-slide self-introduction; a ten-slide educational presentation; a company introduction; images and shapes; a chart-based presentation; animations and transitions; a presentation built on the slide master; speaker notes; a recorded presentation; and an accessible presentation.</p>
-        <h2>Contact and credits</h2>
-        <p>Accessible Study Hub, Hyderabad, India Email: accessibleknowledgehub@gmail.com Prepared by Vishal Jain.</p>
+            <li>40 percent or more overall, and</li>
+            <li>at least 40 percent on the final practical, and</li>
+            <li>all six projects submitted.</li>
+          </ul>
+          <p>Grades: Pass 40 to 54. Merit 55 to 69. Distinction 70 and above. The score is printed on the certificate, not only the grade. Feedback is spoken and comes within three days of each piece of work. The final practical is a timed deck built and delivered in PowerPoint itself, with the examiner hearing the screen reader output. The certificate states the course name and level, the length and total hours, the date of completion, the overall score and grade, the assessment method in one line, the six project titles, a certificate ID, and the address accessibleknowledgehub@gmail.com for an employer to verify it.</p>
+          <h3>Final assessment</h3>
+          <p>The course ends with seven assessments: a theory examination; a slide creation test; a design and formatting test; an animation and transition test; a presentation delivery; an accessibility assessment; and the final project evaluation.</p>
+          <h3>The practical assignments</h3>
+          <p>Ten assignments run through the course and each one is marked: a five-slide self-introduction; a ten-slide educational presentation; a company introduction; images and shapes; a chart-based presentation; animations and transitions; a presentation built on the slide master; speaker notes; a recorded presentation; and an accessible presentation.</p>
+        </div>
+      </div>
+      <h2>Disclaimer</h2>
+          <p>This course is for education. It is not advice, and nothing in it is a recommendation to act in any particular way. Every decision a student takes with what they learn here is their own.</p>
+      <h2>Contact and credits</h2>
+          <p>Accessible Study Hub, Hyderabad, India Email: accessibleknowledgehub@gmail.com Prepared by Vishal Jain.</p>
       </div>
       <p><a href="courses.html">Back to all courses</a></p>  </div>
 </main>

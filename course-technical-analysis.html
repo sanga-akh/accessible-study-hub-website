@@ -11,6 +11,7 @@
 /* Applied before the page paints, so a saved choice never flashes the wrong
    colours first. The controls themselves live in site.js. */
 (function () {
+  document.documentElement.className += ' js-tabs';
   try {
     var t = window.localStorage.getItem('ash-theme');
     var s = window.localStorage.getItem('ash-text');
@@ -231,557 +232,583 @@
         <p class="lead" data-hi="कीमत, वॉल्यूम और स्ट्रक्चर से बाज़ार पढ़ना: चार्ट, कैंडलस्टिक, इंडिकेटर, रणनीतियाँ और जोखिम, भारतीय बाज़ारों में, कीबोर्ड से।">Reading the market from price, volume and structure: charts, candlesticks, indicators, strategies and risk, on Indian markets, from the keyboard.</p>
       </div>
       <div class="syllabus">
-        <h2>About this course</h2>
-        <p>This course covers Technical Analysis, at beginner to advanced level, in online and practical training. It runs in the 22 modules in this order: what technical analysis is, the market structure of NSE and BSE, the chart types, candlesticks, trends and market structure, support and resistance, trendlines and chart patterns, moving averages, momentum, volume and volatility, Fibonacci, advanced price action, intraday, swing and positional trading, futures and options, strategies, risk and money management, platforms, backtesting, technical analysis with Excel, and the advanced technical analysis project. The standalone accessibility module sits outside the numbered modules, the eight practical assignments run as one piece of assessed work a week, and the five assessments make up the final marks. The whole course is keyboard-first with a screen reader.</p>
-        <h2>Course at a glance</h2>
+      <div class="course-buy">
+        <p class="course-price"><span class="visually-hidden">Rupees </span><span aria-hidden="true">Rs </span>3,000 <span class="price-mode">live with a group</span></p>
+        <p class="course-price"><span class="visually-hidden">Rupees </span><span aria-hidden="true">Rs </span>2,500 <span class="price-mode">recorded</span></p>
+        <!-- [BUY NOW BUTTON] Stage 3: a link to the enrolment form with this course and mode already filled in, plus "Or enrol by email" beside it. -->
+      </div>
+      <div class="course-tabs" data-course-tabs>
+        <div class="tablist" role="tablist" aria-label="Course sections">
+          <button type="button" role="tab" id="tab-overview" aria-controls="panel-overview" aria-selected="true" tabindex="0">Overview</button>
+          <button type="button" role="tab" id="tab-content" aria-controls="panel-content" aria-selected="false" tabindex="-1">Content</button>
+          <button type="button" role="tab" id="tab-projects" aria-controls="panel-projects" aria-selected="false" tabindex="-1">Projects</button>
+          <button type="button" role="tab" id="tab-assignments" aria-controls="panel-assignments" aria-selected="false" tabindex="-1">Assignments</button>
+        </div>
+        <div class="tabpanel" role="tabpanel" id="panel-overview" aria-labelledby="tab-overview" tabindex="0">
+          <h2>Overview</h2>
+          <h3>About this course</h3>
+          <p>This course covers Technical Analysis, at beginner to advanced level, in online and practical training. It runs in the 22 modules in this order: what technical analysis is, the market structure of NSE and BSE, the chart types, candlesticks, trends and market structure, support and resistance, trendlines and chart patterns, moving averages, momentum, volume and volatility, Fibonacci, advanced price action, intraday, swing and positional trading, futures and options, strategies, risk and money management, platforms, backtesting, technical analysis with Excel, and the advanced technical analysis project. The standalone accessibility module sits outside the numbered modules, the eight practical assignments run as one piece of assessed work a week, and the five assessments make up the final marks. The whole course is keyboard-first with a screen reader.</p>
+          <h3>Course at a glance</h3>
 <ul class="syllabus-list">
-          <li>Course: Technical Analysis</li>
-          <li>Group: Stock Market</li>
-          <li>Provider: Accessible Study Hub</li>
-          <li>Level: Advanced</li>
-          <li>Length: 2 months, 8 weeks</li>
-          <li>Total hours: about 135 hours of student work, of which 40 are live class hours</li>
-          <li>Classes: five one-hour classes a week, Monday to Friday, so 5 live hours a week</li>
-          <li>Weekend: Saturday and Sunday are for the week’s assignment. There are no classes at the weekend.</li>
-          <li>Class length: one hour</li>
-          <li>Mode: online, with practical training</li>
-          <li>Modules: 22 numbered, plus the standalone accessibility module and the integration module, three a week</li>
-          <li>Format: taught screen-reader first and keyboard only, and taken live, recorded, or one to one</li>
-          <li>Screen readers: NVDA 2024 or later on Windows 11, with the JAWS 2024 route given wherever the keys differ</li>
-          <li>Class size: 12 to 15 students</li>
-          <li>Teacher ratio: one teacher to 12 students, plus a teaching assistant above 12</li>
-          <li>Coursework: one piece of assessed work every week and eight practical assignments</li>
-          <li>Fee: Rs 3,000 live</li>
-          <li>Recorded: Rs 2,500</li>
-          <li>Self coaching, one to one: Rs 3,500</li>
-          <li>Status: Coming Soon</li>
-        </ul>
-        <h2>Three ways to take this course</h2>
+            <li>Course: Technical Analysis</li>
+            <li>Group: Stock Market</li>
+            <li>Provider: Accessible Study Hub</li>
+            <li>Level: Advanced</li>
+            <li>Length: 2 months, 8 weeks</li>
+            <li>Total hours: about 135 hours of student work, of which 40 are live class hours</li>
+            <li>Classes: five one-hour classes a week, Monday to Friday, so 5 live hours a week</li>
+            <li>Weekend: Saturday and Sunday are for the week’s assignment. There are no classes at the weekend.</li>
+            <li>Class length: one hour</li>
+            <li>Mode: online, with practical training</li>
+            <li>Modules: 22 numbered, plus the standalone accessibility module and the integration module, three a week</li>
+            <li>Format: taught screen-reader first and keyboard only, and taken live, recorded, or one to one</li>
+            <li>Screen readers: NVDA 2024 or later on Windows 11, with the JAWS 2024 route given wherever the keys differ</li>
+            <li>Class size: 12 to 15 students</li>
+            <li>Teacher ratio: one teacher to 12 students, plus a teaching assistant above 12</li>
+            <li>Coursework: one piece of assessed work every week and eight practical assignments</li>
+            <li>Fee: Rs 3,000 live</li>
+            <li>Recorded: Rs 2,500</li>
+            <li>Self coaching, one to one: Rs 3,500</li>
+            <li>Status: Coming Soon</li>
+          </ul>
+          <h3>Three ways to take this course</h3>
 <ul class="syllabus-list">
-          <li>Recorded. The classes are watched at any time, to suit the student’s own schedule.</li>
-          <li>Live stream with other members. The class runs live with a group, and the timing is decided by what suits the majority of that group.</li>
-          <li>Self coaching, one to one. The student works at a time they choose, to their own schedule, with the teacher to themselves.</li>
-        </ul>
-        <p>The three fees are in Course at a glance.</p>
-        <h2>Course introduction</h2>
-        <p>Technical analysis is the study of price movements, volume, trends and historical data to understand market behaviour and identify possible trading opportunities. The course teaches how to analyse stocks, indices, futures and other instruments using charts, indicators, price action and risk management, with a focus on Indian markets including NSE, BSE, NIFTY 50, BANK NIFTY and individual stocks.</p>
-        <h2>Course objectives</h2>
+            <li>Recorded. The classes are watched at any time, to suit the student’s own schedule.</li>
+            <li>Live stream with other members. The class runs live with a group, and the timing is decided by what suits the majority of that group.</li>
+            <li>Self coaching, one to one. The student works at a time they choose, to their own schedule, with the teacher to themselves.</li>
+          </ul>
+          <p>The three fees are in Course at a glance.</p>
+          <h3>Course introduction</h3>
+          <p>Technical analysis is the study of price movements, volume, trends and historical data to understand market behaviour and identify possible trading opportunities. The course teaches how to analyse stocks, indices, futures and other instruments using charts, indicators, price action and risk management, with a focus on Indian markets including NSE, BSE, NIFTY 50, BANK NIFTY and individual stocks.</p>
+          <h3>Course objectives</h3>
 <ul class="syllabus-list">
-          <li>Understand the fundamentals of technical analysis.</li>
-          <li>Read and interpret price charts.</li>
-          <li>Identify market trends and market structure.</li>
-          <li>Understand candlestick patterns.</li>
-          <li>Identify support and resistance.</li>
-          <li>Use technical indicators.</li>
-          <li>Analyse volume and price action.</li>
-          <li>Understand breakout and breakdown strategies.</li>
-          <li>Develop trading strategies.</li>
-          <li>Backtest trading systems.</li>
-          <li>Apply risk and money management.</li>
-          <li>Understand futures and options charts.</li>
-          <li>Prepare a complete technical analysis report.</li>
-        </ul>
-        <h2>The accessibility module</h2>
-        <p>The accessibility module stands outside the numbered modules and is taught as its own week. It is the module that makes the rest of the course usable without sight: keyboard navigation of a charting platform, chart data read through accessible tables and written summaries, JAWS and NVDA with the Windows applications, magnification and contrast, indicators calculated in an accessible Excel sheet, the limits of a purely visual chart pattern, and the accessible technical report.</p>
-        <h2>The time this course takes</h2>
-        <h2>What you will be able to do</h2>
+            <li>Understand the fundamentals of technical analysis.</li>
+            <li>Read and interpret price charts.</li>
+            <li>Identify market trends and market structure.</li>
+            <li>Understand candlestick patterns.</li>
+            <li>Identify support and resistance.</li>
+            <li>Use technical indicators.</li>
+            <li>Analyse volume and price action.</li>
+            <li>Understand breakout and breakdown strategies.</li>
+            <li>Develop trading strategies.</li>
+            <li>Backtest trading systems.</li>
+            <li>Apply risk and money management.</li>
+            <li>Understand futures and options charts.</li>
+            <li>Prepare a complete technical analysis report.</li>
+          </ul>
+          <h3>The time this course takes</h3>
+          <h3>What you will be able to do</h3>
 <ul class="syllabus-list">
-          <li>Independently analyse market trends.</li>
-          <li>Read technical indicators and say what they do and do not show.</li>
-          <li>Identify chart patterns and candlestick formations in context.</li>
-          <li>Develop rule-based trading strategies with written entry and exit conditions.</li>
-          <li>Evaluate trading performance with win rate, profit factor and drawdown.</li>
-          <li>Manage risk and position size to a written plan.</li>
-        </ul>
-        <h2>Prerequisites</h2>
+            <li>Independently analyse market trends.</li>
+            <li>Read technical indicators and say what they do and do not show.</li>
+            <li>Identify chart patterns and candlestick formations in context.</li>
+            <li>Develop rule-based trading strategies with written entry and exit conditions.</li>
+            <li>Evaluate trading performance with win rate, profit factor and drawdown.</li>
+            <li>Manage risk and position size to a written plan.</li>
+          </ul>
+          <h3>Prerequisites</h3>
 <ul class="syllabus-list">
-          <li>You can start Windows, sign in and use a browser, or you have passed Basic Computer.</li>
-          <li>You can type on a keyboard, or you are willing to practise.</li>
-          <li>You can start NVDA or JAWS and read a window, a table and a web page with it.</li>
-          <li>You have an account on a charting platform, or you will create the free one in Module 19.</li>
-          <li>No previous experience of the markets is needed, and no money is risked anywhere in this course.</li>
-        </ul>
-        <h2>How the course is taught</h2>
+            <li>You can start Windows, sign in and use a browser, or you have passed Basic Computer.</li>
+            <li>You can type on a keyboard, or you are willing to practise.</li>
+            <li>You can start NVDA or JAWS and read a window, a table and a web page with it.</li>
+            <li>You have an account on a charting platform, or you will create the free one in Module 19.</li>
+            <li>No previous experience of the markets is needed, and no money is risked anywhere in this course.</li>
+          </ul>
+          <h3>How the course is taught</h3>
 <ul class="syllabus-list">
-          <li>Every class is demonstrated live with the screen reader speaking, and the student follows along on their own machine.</li>
-          <li>Every task is taught from the keyboard, with the keys named aloud in order. Nothing depends on a mouse, on colour, or on seeing the screen.</li>
-          <li>NVDA is the default screen reader. Where JAWS needs a different key or a different setting, both routes are given.</li>
-          <li>Where a module carries a practice task, it is done in the tool with the keys named aloud and the screen reader running. The weeks without one are given to the practical assignments, which are where the technique is actually learned.</li>
-          <li>Every week carries one piece of assessed work. It is marked within three days with spoken feedback that names one thing to keep and one thing to change.</li>
-          <li>A failed project may be resubmitted once, within a week, and the resubmission is marked rather than the first attempt.</li>
-          <li>The student receives every handout as a tagged PDF or a Word file with real headings, so it can be navigated by heading with a screen reader.</li>
-        </ul>
-        <h2>Course outline</h2>
-        <p>The course runs for 8 weeks, three modules a week, and 40 one-hour classes. Classes run Monday to Friday, and Saturday and Sunday are for the week’s assignment. Module 1 is the introduction and starts from zero; the last module is integration, where no new technique is taught and the hardest task is done end to end.</p>
-        <h3>Week 1</h3>
-        <h4>Module 1: Introduction to technical analysis</h4>
+            <li>Every class is demonstrated live with the screen reader speaking, and the student follows along on their own machine.</li>
+            <li>Every task is taught from the keyboard, with the keys named aloud in order. Nothing depends on a mouse, on colour, or on seeing the screen.</li>
+            <li>NVDA is the default screen reader. Where JAWS needs a different key or a different setting, both routes are given.</li>
+            <li>Where a module carries a practice task, it is done in the tool with the keys named aloud and the screen reader running. The weeks without one are given to the practical assignments, which are where the technique is actually learned.</li>
+            <li>Every week carries one piece of assessed work. It is marked within three days with spoken feedback that names one thing to keep and one thing to change.</li>
+            <li>A failed project may be resubmitted once, within a week, and the resubmission is marked rather than the first attempt.</li>
+            <li>The student receives every handout as a tagged PDF or a Word file with real headings, so it can be navigated by heading with a screen reader.</li>
+          </ul>
+          <h3>Accessibility</h3>
 <ul class="syllabus-list">
-          <li>meaning</li>
-          <li>history and development</li>
-          <li>the difference from fundamental analysis</li>
-          <li>the importance of price, volume and time</li>
-          <li>Dow Theory introduction</li>
-          <li>the three basic assumptions</li>
-          <li>market psychology</li>
-          <li>the role in investing and trading</li>
-          <li>advantages and limitations</li>
-          <li>common mistakes</li>
-        </ul>
-        <h4>Practice in the tool:</h4>
-        <p>compare the price charts of two listed companies</p>
-        <h4>Module 2: Understanding the stock market structure</h4>
+            <li>The screen reader is on from the first minute of the first class. No lesson begins with “look at the screen”.</li>
+            <li>NVDA is the default; the JAWS route is given wherever the keys or the announcements differ.</li>
+            <li>Every task is keyboard only, taught as keys named aloud in order.</li>
+            <li>The student is taught to hear the context: the instrument, the timeframe, the chart type, the indicator pane, and the value under the cursor</li>
+            <li>Every handout is a tagged PDF or a Word file with real headings. Every chart, image or diagram that carries meaning has alt text, and the course teaches the student to write it.</li>
+            <li>Versions are pinned: Windows 11, TradingView and a broker trading terminal in the browser, Microsoft Excel, NVDA 2024 or later, and JAWS 2024 or later.</li>
+            <li>Extra time of 25 percent is given in every assessment by default, and more on request.</li>
+            <li>The final practical is done in the tool itself, with the examiner hearing the screen reader output. No task needs a mouse, colour, drag and drop, or an image-only question.</li>
+            <li>Class recordings and a written summary of each class are provided.</li>
+          </ul>
+          <p>Accessible Study Hub exists to teach this subject to visually impaired people, low vision people and people with disabilities. Every class in this course is built so that a visually impaired or low vision student can follow it from the first minute without asking for an exception: the screen reader is on, the keyboard does the work, and the material is written to be heard.</p>
+          <h3>What comes next</h3>
+          <p>Technical Analysis is one half of the market pair. Fundamental Analysis is the other, and the two together are the Fundamental and Technical Analysis bundle. A student who wants the wider market picture should take Basics of Stock Market first or alongside.</p>
+          <h3>Important note</h3>
+          <p>Technical analysis does not guarantee profits. All strategies must be tested, and learners should practise using historical data and paper trading before risking real money.</p>
+        </div>
+        <div class="tabpanel" role="tabpanel" id="panel-content" aria-labelledby="tab-content" tabindex="0">
+          <h2>Content</h2>
+          <h3>The accessibility module</h3>
+          <p>The accessibility module stands outside the numbered modules and is taught as its own week. It is the module that makes the rest of the course usable without sight: keyboard navigation of a charting platform, chart data read through accessible tables and written summaries, JAWS and NVDA with the Windows applications, magnification and contrast, indicators calculated in an accessible Excel sheet, the limits of a purely visual chart pattern, and the accessible technical report.</p>
+          <h3>Course outline</h3>
+          <p>The course runs for 8 weeks, three modules a week, and 40 one-hour classes. Classes run Monday to Friday, and Saturday and Sunday are for the week’s assignment. Module 1 is the introduction and starts from zero; the last module is integration, where no new technique is taught and the hardest task is done end to end.</p>
+            <h4>Week 1</h4>
+            <h5>Module 1: Introduction to technical analysis</h5>
 <ul class="syllabus-list">
-          <li>NSE and BSE</li>
-          <li>equity market structure</li>
-          <li>market participants</li>
-          <li>buyers and sellers</li>
-          <li>bid and ask price</li>
-          <li>last traded price</li>
-          <li>volume and turnover</li>
-          <li>market capitalisation</li>
-          <li>liquidity</li>
-          <li>volatility</li>
-          <li>trading sessions</li>
-          <li>pre-open and regular sessions</li>
-          <li>circuit limits</li>
-          <li>upper and lower circuits</li>
-        </ul>
-        <h4>Practice in the tool:</h4>
-        <p>read live market data and identify price, volume, bid and ask</p>
-        <h4>Module 3: Types of charts</h4>
+            <li>meaning</li>
+            <li>history and development</li>
+            <li>the difference from fundamental analysis</li>
+            <li>the importance of price, volume and time</li>
+            <li>Dow Theory introduction</li>
+            <li>the three basic assumptions</li>
+            <li>market psychology</li>
+            <li>the role in investing and trading</li>
+            <li>advantages and limitations</li>
+            <li>common mistakes</li>
+          </ul>
+            <h5>Practice in the tool:</h5>
+          <p>compare the price charts of two listed companies</p>
+            <h5>Module 2: Understanding the stock market structure</h5>
 <ul class="syllabus-list">
-          <li>line</li>
-          <li>bar</li>
-          <li>candlestick</li>
-          <li>Heikin-Ashi</li>
-          <li>Renko</li>
-          <li>Point and Figure</li>
-          <li>logarithmic</li>
-          <li>linear</li>
-          <li>intraday</li>
-          <li>daily, weekly and monthly</li>
-          <li>time-based and non-time-based</li>
-        </ul>
-        <h4>Practice in the tool:</h4>
-        <p>compare chart types on the same stock</p>
-        <h4>This week’s assessed work: Practical assignment, identify twenty candlestick patterns.</h4>
-        <p>Find twenty named patterns in historical charts, mark each, and say what confirmed or invalidated it. Deliverable: The finished analysis and a one-line note on what it taught you. Marked on: It is complete; the reasoning is written down; the note is honest.</p>
-        <h3>Week 2</h3>
-        <h4>Module 4: Candlestick analysis</h4>
+            <li>NSE and BSE</li>
+            <li>equity market structure</li>
+            <li>market participants</li>
+            <li>buyers and sellers</li>
+            <li>bid and ask price</li>
+            <li>last traded price</li>
+            <li>volume and turnover</li>
+            <li>market capitalisation</li>
+            <li>liquidity</li>
+            <li>volatility</li>
+            <li>trading sessions</li>
+            <li>pre-open and regular sessions</li>
+            <li>circuit limits</li>
+            <li>upper and lower circuits</li>
+          </ul>
+            <h5>Practice in the tool:</h5>
+          <p>read live market data and identify price, volume, bid and ask</p>
+            <h5>Module 3: Types of charts</h5>
 <ul class="syllabus-list">
-          <li>Japanese candlesticks</li>
-          <li>bullish and bearish candles</li>
-          <li>OHLC</li>
-          <li>body and shadows</li>
-          <li>candle size and sentiment</li>
-        </ul>
-        <h4>Single patterns</h4>
+            <li>line</li>
+            <li>bar</li>
+            <li>candlestick</li>
+            <li>Heikin-Ashi</li>
+            <li>Renko</li>
+            <li>Point and Figure</li>
+            <li>logarithmic</li>
+            <li>linear</li>
+            <li>intraday</li>
+            <li>daily, weekly and monthly</li>
+            <li>time-based and non-time-based</li>
+          </ul>
+            <h5>Practice in the tool:</h5>
+          <p>compare chart types on the same stock</p>
+            <h5>This week’s assessed work: Practical assignment, identify twenty candlestick patterns.</h5>
+          <p>Find twenty named patterns in historical charts, mark each, and say what confirmed or invalidated it. Deliverable: The finished analysis and a one-line note on what it taught you. Marked on: It is complete; the reasoning is written down; the note is honest.</p>
+            <h4>Week 2</h4>
+            <h5>Module 4: Candlestick analysis</h5>
 <ul class="syllabus-list">
-          <li>doji</li>
-          <li>hammer</li>
-          <li>hanging man</li>
-          <li>shooting star</li>
-          <li>inverted hammer</li>
-          <li>marubozu</li>
-        </ul>
-        <h4>Multiple patterns</h4>
+            <li>Japanese candlesticks</li>
+            <li>bullish and bearish candles</li>
+            <li>OHLC</li>
+            <li>body and shadows</li>
+            <li>candle size and sentiment</li>
+          </ul>
+            <h5>Single patterns</h5>
 <ul class="syllabus-list">
-          <li>bullish engulfing</li>
-          <li>bearish engulfing</li>
-          <li>morning star</li>
-          <li>evening star</li>
-          <li>piercing pattern</li>
-          <li>dark cloud cover</li>
-          <li>three white soldiers</li>
-          <li>three black crows</li>
-          <li>harami</li>
-        </ul>
-        <h4>In context</h4>
+            <li>doji</li>
+            <li>hammer</li>
+            <li>hanging man</li>
+            <li>shooting star</li>
+            <li>inverted hammer</li>
+            <li>marubozu</li>
+          </ul>
+            <h5>Multiple patterns</h5>
 <ul class="syllabus-list">
-          <li>patterns in different market conditions</li>
-          <li>confirmation and invalidation</li>
-          <li>common mistakes</li>
-        </ul>
-        <h4>Practice in the tool:</h4>
-        <p>identify twenty candlestick patterns from historical charts</p>
-        <h4>Module 5: Market trends and market structure</h4>
+            <li>bullish engulfing</li>
+            <li>bearish engulfing</li>
+            <li>morning star</li>
+            <li>evening star</li>
+            <li>piercing pattern</li>
+            <li>dark cloud cover</li>
+            <li>three white soldiers</li>
+            <li>three black crows</li>
+            <li>harami</li>
+          </ul>
+            <h5>In context</h5>
 <ul class="syllabus-list">
-          <li>the meaning of a trend</li>
-          <li>uptrend</li>
-          <li>downtrend</li>
-          <li>sideways market</li>
-          <li>higher highs and higher lows</li>
-          <li>lower highs and lower lows</li>
-          <li>Change of Character</li>
-          <li>Break of Structure</li>
-          <li>trend continuation</li>
-          <li>trend reversal</li>
-          <li>primary, secondary and minor trends</li>
-          <li>multiple timeframe analysis</li>
-        </ul>
-        <h4>Practice in the tool:</h4>
-        <p>identify the current market structure of selected stocks</p>
-        <h4>Module 6: Support and resistance</h4>
+            <li>patterns in different market conditions</li>
+            <li>confirmation and invalidation</li>
+            <li>common mistakes</li>
+          </ul>
+            <h5>Practice in the tool:</h5>
+          <p>identify twenty candlestick patterns from historical charts</p>
+            <h5>Module 5: Market trends and market structure</h5>
 <ul class="syllabus-list">
-          <li>the meaning of support</li>
-          <li>the meaning of resistance</li>
-          <li>horizontal support and resistance</li>
-          <li>dynamic support and resistance</li>
-          <li>role reversal</li>
-          <li>psychological price levels</li>
-          <li>previous day high and low</li>
-          <li>previous week high and low</li>
-          <li>previous month high and low</li>
-          <li>supply and demand zones</li>
-          <li>zones versus exact prices</li>
-          <li>false breakouts</li>
-        </ul>
-        <h4>Practice in the tool:</h4>
-        <p>mark five support and resistance zones</p>
-        <h4>This week’s assessed work: Practical assignment, analyse five stocks using moving</h4>
-        <h4>averages.</h4>
-        <p>Take five stocks and write what the 20, 50 and 200 EMA say about each, including</p>
-        <p>the one where they disagree. Deliverable: The finished analysis and a one-line note on what it taught you. Marked on: It is complete; the reasoning is written down; the note is honest.</p>
-        <h3>Week 3</h3>
-        <h4>Module 7: Trendlines and chart patterns</h4>
+            <li>the meaning of a trend</li>
+            <li>uptrend</li>
+            <li>downtrend</li>
+            <li>sideways market</li>
+            <li>higher highs and higher lows</li>
+            <li>lower highs and lower lows</li>
+            <li>Change of Character</li>
+            <li>Break of Structure</li>
+            <li>trend continuation</li>
+            <li>trend reversal</li>
+            <li>primary, secondary and minor trends</li>
+            <li>multiple timeframe analysis</li>
+          </ul>
+            <h5>Practice in the tool:</h5>
+          <p>identify the current market structure of selected stocks</p>
+            <h5>Module 6: Support and resistance</h5>
 <ul class="syllabus-list">
-          <li>drawing trendlines</li>
-          <li>uptrend and downtrend lines</li>
-          <li>channels</li>
-          <li>parallel channels</li>
-          <li>ascending triangle</li>
-          <li>descending triangle</li>
-          <li>symmetrical triangle</li>
-          <li>head and shoulders</li>
-          <li>inverse head and shoulders</li>
-          <li>double top</li>
-          <li>double bottom</li>
-          <li>triple top and triple bottom</li>
-          <li>flag and pennant</li>
-          <li>wedges</li>
-          <li>cup and handle</li>
-          <li>pattern confirmation and failure</li>
-        </ul>
-        <h4>Practice in the tool:</h4>
-        <p>identify chart patterns in historical data</p>
-        <h4>Module 8: Moving averages</h4>
+            <li>the meaning of support</li>
+            <li>the meaning of resistance</li>
+            <li>horizontal support and resistance</li>
+            <li>dynamic support and resistance</li>
+            <li>role reversal</li>
+            <li>psychological price levels</li>
+            <li>previous day high and low</li>
+            <li>previous week high and low</li>
+            <li>previous month high and low</li>
+            <li>supply and demand zones</li>
+            <li>zones versus exact prices</li>
+            <li>false breakouts</li>
+          </ul>
+            <h5>Practice in the tool:</h5>
+          <p>mark five support and resistance zones</p>
+            <h5>This week’s assessed work: Practical assignment, analyse five stocks using moving</h5>
+            <h5>averages.</h5>
+          <p>Take five stocks and write what the 20, 50 and 200 EMA say about each, including</p>
+          <p>the one where they disagree. Deliverable: The finished analysis and a one-line note on what it taught you. Marked on: It is complete; the reasoning is written down; the note is honest.</p>
+            <h4>Week 3</h4>
+            <h5>Module 7: Trendlines and chart patterns</h5>
 <ul class="syllabus-list">
-          <li>SMA</li>
-          <li>EMA</li>
-          <li>weighted moving average</li>
-          <li>the 5, 9, 20, 50, 100 and 200 period averages</li>
-          <li>golden cross</li>
-          <li>death cross</li>
-          <li>moving average crossover</li>
-          <li>dynamic support and resistance</li>
-          <li>averages in trending markets</li>
-          <li>limitations</li>
-        </ul>
-        <h4>Practice in the tool:</h4>
-        <p>apply the 20, 50 and 200 EMA to a stock chart</p>
-        <h4>Module 9: Momentum indicators</h4>
+            <li>drawing trendlines</li>
+            <li>uptrend and downtrend lines</li>
+            <li>channels</li>
+            <li>parallel channels</li>
+            <li>ascending triangle</li>
+            <li>descending triangle</li>
+            <li>symmetrical triangle</li>
+            <li>head and shoulders</li>
+            <li>inverse head and shoulders</li>
+            <li>double top</li>
+            <li>double bottom</li>
+            <li>triple top and triple bottom</li>
+            <li>flag and pennant</li>
+            <li>wedges</li>
+            <li>cup and handle</li>
+            <li>pattern confirmation and failure</li>
+          </ul>
+            <h5>Practice in the tool:</h5>
+          <p>identify chart patterns in historical data</p>
+            <h5>Module 8: Moving averages</h5>
 <ul class="syllabus-list">
-          <li>RSI</li>
-          <li>RSI calculation and interpretation</li>
-          <li>overbought and oversold</li>
-          <li>RSI divergence</li>
-          <li>MACD</li>
-          <li>the MACD line and signal line</li>
-          <li>the MACD histogram</li>
-          <li>stochastic oscillator</li>
-          <li>CCI</li>
-          <li>rate of change</li>
-          <li>limitations</li>
-        </ul>
-        <h4>Practice in the tool:</h4>
-        <p>analyse RSI and MACD signals across multiple timeframes</p>
-        <h4>This week’s assessed work: Practical assignment, identify support and resistance in</h4>
-        <h4>nifty 50.</h4>
-        <p>Mark five zones on the index, and say which ones price has already broken and why.</p>
-        <p>Deliverable: The finished analysis and a one-line note on what it taught you. Marked on: It is complete; the reasoning is written down; the note is honest.</p>
-        <h3>Week 4</h3>
-        <h4>Module 10: Volume analysis</h4>
+            <li>SMA</li>
+            <li>EMA</li>
+            <li>weighted moving average</li>
+            <li>the 5, 9, 20, 50, 100 and 200 period averages</li>
+            <li>golden cross</li>
+            <li>death cross</li>
+            <li>moving average crossover</li>
+            <li>dynamic support and resistance</li>
+            <li>averages in trending markets</li>
+            <li>limitations</li>
+          </ul>
+            <h5>Practice in the tool:</h5>
+          <p>apply the 20, 50 and 200 EMA to a stock chart</p>
+            <h5>Module 9: Momentum indicators</h5>
 <ul class="syllabus-list">
-          <li>the meaning of volume</li>
-          <li>volume bars</li>
-          <li>average volume</li>
-          <li>the price-volume relationship</li>
-          <li>volume breakout</li>
-          <li>volume confirmation</li>
-          <li>volume divergence</li>
-          <li>On Balance Volume</li>
-          <li>VWAP</li>
-          <li>accumulation and distribution</li>
-          <li>delivery volume</li>
-          <li>volume analysis mistakes</li>
-        </ul>
-        <h4>Practice in the tool:</h4>
-        <p>compare price movements with volume data</p>
-        <h4>Module 11: Volatility indicators</h4>
+            <li>RSI</li>
+            <li>RSI calculation and interpretation</li>
+            <li>overbought and oversold</li>
+            <li>RSI divergence</li>
+            <li>MACD</li>
+            <li>the MACD line and signal line</li>
+            <li>the MACD histogram</li>
+            <li>stochastic oscillator</li>
+            <li>CCI</li>
+            <li>rate of change</li>
+            <li>limitations</li>
+          </ul>
+            <h5>Practice in the tool:</h5>
+          <p>analyse RSI and MACD signals across multiple timeframes</p>
+            <h5>This week’s assessed work: Practical assignment, identify support and resistance in</h5>
+            <h5>nifty 50.</h5>
+          <p>Mark five zones on the index, and say which ones price has already broken and why.</p>
+          <p>Deliverable: The finished analysis and a one-line note on what it taught you. Marked on: It is complete; the reasoning is written down; the note is honest.</p>
+            <h4>Week 4</h4>
+            <h5>Module 10: Volume analysis</h5>
 <ul class="syllabus-list">
-          <li>Average True Range</li>
-          <li>Bollinger Bands</li>
-          <li>Keltner Channels</li>
-          <li>standard deviation</li>
-          <li>historical volatility</li>
-          <li>implied volatility introduction</li>
-          <li>volatility contraction</li>
-          <li>volatility expansion</li>
-          <li>volatility-based stop-loss methods</li>
-        </ul>
-        <h4>Module 12: Fibonacci analysis</h4>
+            <li>the meaning of volume</li>
+            <li>volume bars</li>
+            <li>average volume</li>
+            <li>the price-volume relationship</li>
+            <li>volume breakout</li>
+            <li>volume confirmation</li>
+            <li>volume divergence</li>
+            <li>On Balance Volume</li>
+            <li>VWAP</li>
+            <li>accumulation and distribution</li>
+            <li>delivery volume</li>
+            <li>volume analysis mistakes</li>
+          </ul>
+            <h5>Practice in the tool:</h5>
+          <p>compare price movements with volume data</p>
+            <h5>Module 11: Volatility indicators</h5>
 <ul class="syllabus-list">
-          <li>the Fibonacci sequence</li>
-          <li>retracement</li>
-          <li>extension</li>
-          <li>the important retracement levels</li>
-          <li>Fibonacci support and resistance</li>
-          <li>time zones introduction</li>
-          <li>combining Fibonacci with price action</li>
-          <li>common mistakes</li>
-        </ul>
-        <h4>This week’s assessed work: Practical assignment, compare rsi and macd signals.</h4>
-        <p>Run</p>
-        <p>both indicators over the same period on three instruments and write where they agreed and where one was early. Deliverable: The finished analysis and a one-line note on what it taught you. Marked on: It is complete; the reasoning is written down; the note is honest.</p>
-        <h3>Week 5</h3>
-        <h4>Module 13: Advanced price action</h4>
+            <li>Average True Range</li>
+            <li>Bollinger Bands</li>
+            <li>Keltner Channels</li>
+            <li>standard deviation</li>
+            <li>historical volatility</li>
+            <li>implied volatility introduction</li>
+            <li>volatility contraction</li>
+            <li>volatility expansion</li>
+            <li>volatility-based stop-loss methods</li>
+          </ul>
+            <h5>Module 12: Fibonacci analysis</h5>
 <ul class="syllabus-list">
-          <li>price action fundamentals</li>
-          <li>candlestick context</li>
-          <li>market structure</li>
-          <li>breakout and retest</li>
-          <li>rejection candles</li>
-          <li>liquidity concepts</li>
-          <li>equal highs and equal lows</li>
-          <li>stop-loss liquidity</li>
-          <li>Fair Value Gap</li>
-          <li>order blocks</li>
-          <li>supply and demand</li>
-          <li>institutional trading concepts</li>
-          <li>limitations of smart-money concepts</li>
-        </ul>
-        <h4>Module 14: Intraday trading analysis</h4>
+            <li>the Fibonacci sequence</li>
+            <li>retracement</li>
+            <li>extension</li>
+            <li>the important retracement levels</li>
+            <li>Fibonacci support and resistance</li>
+            <li>time zones introduction</li>
+            <li>combining Fibonacci with price action</li>
+            <li>common mistakes</li>
+          </ul>
+            <h5>This week’s assessed work: Practical assignment, compare rsi and macd signals.</h5>
+          <p>Run</p>
+          <p>both indicators over the same period on three instruments and write where they agreed and where one was early. Deliverable: The finished analysis and a one-line note on what it taught you. Marked on: It is complete; the reasoning is written down; the note is honest.</p>
+            <h4>Week 5</h4>
+            <h5>Module 13: Advanced price action</h5>
 <ul class="syllabus-list">
-          <li>intraday fundamentals</li>
-          <li>selecting stocks</li>
-          <li>liquidity and volatility</li>
-          <li>the opening range</li>
-          <li>previous day high and low</li>
-          <li>VWAP strategies</li>
-          <li>gap-up and gap-down</li>
-          <li>breakout trading</li>
-          <li>pullback trading</li>
-          <li>intraday trend analysis</li>
-          <li>timeframe selection</li>
-          <li>avoiding overtrading</li>
-        </ul>
-        <h4>Module 15: Swing and positional trading</h4>
+            <li>price action fundamentals</li>
+            <li>candlestick context</li>
+            <li>market structure</li>
+            <li>breakout and retest</li>
+            <li>rejection candles</li>
+            <li>liquidity concepts</li>
+            <li>equal highs and equal lows</li>
+            <li>stop-loss liquidity</li>
+            <li>Fair Value Gap</li>
+            <li>order blocks</li>
+            <li>supply and demand</li>
+            <li>institutional trading concepts</li>
+            <li>limitations of smart-money concepts</li>
+          </ul>
+            <h5>Module 14: Intraday trading analysis</h5>
 <ul class="syllabus-list">
-          <li>the meaning of swing trading</li>
-          <li>positional trading</li>
-          <li>identifying swing highs and lows</li>
-          <li>trend continuation setups</li>
-          <li>breakout setups</li>
-          <li>pullback setups</li>
-          <li>stop-loss placement</li>
-          <li>target calculation</li>
-          <li>holding-period analysis</li>
-          <li>overnight and event risks</li>
-        </ul>
-        <h4>This week’s assessed work: Practical assignment, prepare a breakout analysis.</h4>
-        <p>Take one</p>
-        <p>breakout and one false breakout, and write what separated them before the fact. Deliverable: The finished analysis and a one-line note on what it taught you. Marked on: It is complete; the reasoning is written down; the note is honest.</p>
-        <h3>Week 6</h3>
-        <h4>Module 16: Futures and options technical analysis</h4>
+            <li>intraday fundamentals</li>
+            <li>selecting stocks</li>
+            <li>liquidity and volatility</li>
+            <li>the opening range</li>
+            <li>previous day high and low</li>
+            <li>VWAP strategies</li>
+            <li>gap-up and gap-down</li>
+            <li>breakout trading</li>
+            <li>pullback trading</li>
+            <li>intraday trend analysis</li>
+            <li>timeframe selection</li>
+            <li>avoiding overtrading</li>
+          </ul>
+            <h5>Module 15: Swing and positional trading</h5>
 <ul class="syllabus-list">
-          <li>derivatives charts</li>
-          <li>futures price and spot price</li>
-          <li>premium and discount</li>
-          <li>open interest</li>
-          <li>price and open-interest interpretation</li>
-          <li>call and put options</li>
-          <li>option premium</li>
-          <li>option chain introduction</li>
-          <li>volume and open interest in options</li>
-          <li>implied volatility</li>
-          <li>delta, gamma, theta and vega</li>
-          <li>limitations in options</li>
-          <li>risk management in derivatives</li>
-        </ul>
-        <h4>Module 17: Trading strategies</h4>
+            <li>the meaning of swing trading</li>
+            <li>positional trading</li>
+            <li>identifying swing highs and lows</li>
+            <li>trend continuation setups</li>
+            <li>breakout setups</li>
+            <li>pullback setups</li>
+            <li>stop-loss placement</li>
+            <li>target calculation</li>
+            <li>holding-period analysis</li>
+            <li>overnight and event risks</li>
+          </ul>
+            <h5>This week’s assessed work: Practical assignment, prepare a breakout analysis.</h5>
+          <p>Take one</p>
+          <p>breakout and one false breakout, and write what separated them before the fact. Deliverable: The finished analysis and a one-line note on what it taught you. Marked on: It is complete; the reasoning is written down; the note is honest.</p>
+            <h4>Week 6</h4>
+            <h5>Module 16: Futures and options technical analysis</h5>
 <ul class="syllabus-list">
-          <li>moving average crossover strategy</li>
-          <li>RSI-based strategy</li>
-          <li>MACD-based strategy</li>
-          <li>support and resistance strategy</li>
-          <li>breakout strategy</li>
-          <li>pullback strategy</li>
-          <li>VWAP-based intraday strategy</li>
-          <li>trendline breakout strategy</li>
-          <li>multi-indicator confirmation</li>
-          <li>strategy rules and entry conditions</li>
-          <li>exit conditions</li>
-          <li>strategy invalidation</li>
-        </ul>
-        <h4>Module 18: Risk and money management</h4>
+            <li>derivatives charts</li>
+            <li>futures price and spot price</li>
+            <li>premium and discount</li>
+            <li>open interest</li>
+            <li>price and open-interest interpretation</li>
+            <li>call and put options</li>
+            <li>option premium</li>
+            <li>option chain introduction</li>
+            <li>volume and open interest in options</li>
+            <li>implied volatility</li>
+            <li>delta, gamma, theta and vega</li>
+            <li>limitations in options</li>
+            <li>risk management in derivatives</li>
+          </ul>
+            <h5>Module 17: Trading strategies</h5>
 <ul class="syllabus-list">
-          <li>capital allocation</li>
-          <li>risk per trade</li>
-          <li>risk-reward ratio</li>
-          <li>position sizing</li>
-          <li>stop-loss</li>
-          <li>trailing stop-loss</li>
-          <li>maximum daily loss</li>
-          <li>maximum drawdown</li>
-          <li>risk of ruin</li>
-          <li>trading psychology</li>
-          <li>emotional discipline</li>
-          <li>trading journal</li>
-        </ul>
-        <h4>This week’s assessed work: Practical assignment, build an excel technical dashboard.</h4>
-        <p>Build the dashboard from module 21: prices in, moving averages, RSI, average volume and volatility calculated, and one chart. Deliverable: The finished analysis and a one-line note on what it taught you. Marked on: It is complete; the reasoning is written down; the note is honest.</p>
-        <h3>Week 7</h3>
-        <h4>Module 19: Trading platforms and charting tools</h4>
+            <li>moving average crossover strategy</li>
+            <li>RSI-based strategy</li>
+            <li>MACD-based strategy</li>
+            <li>support and resistance strategy</li>
+            <li>breakout strategy</li>
+            <li>pullback strategy</li>
+            <li>VWAP-based intraday strategy</li>
+            <li>trendline breakout strategy</li>
+            <li>multi-indicator confirmation</li>
+            <li>strategy rules and entry conditions</li>
+            <li>exit conditions</li>
+            <li>strategy invalidation</li>
+          </ul>
+            <h5>Module 18: Risk and money management</h5>
 <ul class="syllabus-list">
-          <li>TradingView</li>
-          <li>chart navigation</li>
-          <li>timeframe selection</li>
-          <li>adding indicators</li>
-          <li>drawing tools</li>
-          <li>alerts</li>
-          <li>watchlists</li>
-          <li>layouts</li>
-          <li>paper trading</li>
-          <li>chart export and analysis</li>
-          <li>broker trading terminals</li>
-          <li>data accuracy and delayed data</li>
-        </ul>
-        <h4>Module 20: Backtesting and strategy development</h4>
+            <li>capital allocation</li>
+            <li>risk per trade</li>
+            <li>risk-reward ratio</li>
+            <li>position sizing</li>
+            <li>stop-loss</li>
+            <li>trailing stop-loss</li>
+            <li>maximum daily loss</li>
+            <li>maximum drawdown</li>
+            <li>risk of ruin</li>
+            <li>trading psychology</li>
+            <li>emotional discipline</li>
+            <li>trading journal</li>
+          </ul>
+            <h5>This week’s assessed work: Practical assignment, build an excel technical dashboard.</h5>
+          <p>Build the dashboard from module 21: prices in, moving averages, RSI, average volume and volatility calculated, and one chart. Deliverable: The finished analysis and a one-line note on what it taught you. Marked on: It is complete; the reasoning is written down; the note is honest.</p>
+            <h4>Week 7</h4>
+            <h5>Module 19: Trading platforms and charting tools</h5>
 <ul class="syllabus-list">
-          <li>the meaning of backtesting</li>
-          <li>historical data</li>
-          <li>defining trading rules</li>
-          <li>entry and exit rules</li>
-          <li>win rate</li>
-          <li>profit factor</li>
-          <li>average risk-reward</li>
-          <li>maximum drawdown</li>
-          <li>expectancy</li>
-          <li>transaction costs and slippage</li>
-          <li>overfitting</li>
-          <li>forward testing</li>
-          <li>paper trading</li>
-          <li>strategy improvement</li>
-        </ul>
-        <h4>Module 21: Technical analysis with Excel</h4>
+            <li>TradingView</li>
+            <li>chart navigation</li>
+            <li>timeframe selection</li>
+            <li>adding indicators</li>
+            <li>drawing tools</li>
+            <li>alerts</li>
+            <li>watchlists</li>
+            <li>layouts</li>
+            <li>paper trading</li>
+            <li>chart export and analysis</li>
+            <li>broker trading terminals</li>
+            <li>data accuracy and delayed data</li>
+          </ul>
+            <h5>Module 20: Backtesting and strategy development</h5>
 <ul class="syllabus-list">
-          <li>importing historical stock prices</li>
-          <li>OHLC data</li>
-          <li>calculating daily returns</li>
-          <li>calculating moving averages</li>
-          <li>calculating RSI</li>
-          <li>calculating average volume</li>
-          <li>calculating volatility</li>
-          <li>creating price charts</li>
-          <li>conditional formatting</li>
-          <li>building a technical analysis dashboard</li>
-        </ul>
-        <h4>This week’s assessed work: Practical assignment, backtest one trading strategy.</h4>
-        <p>Write</p>
-        <p>the rules down before you test, then report win rate, profit factor, average risk-reward and maximum drawdown. Deliverable: The finished analysis and a one-line note on what it taught you. Marked on: It is complete; the reasoning is written down; the note is honest.</p>
-        <h3>Week 8</h3>
-        <h4>Module 22: Advanced technical analysis project</h4>
+            <li>the meaning of backtesting</li>
+            <li>historical data</li>
+            <li>defining trading rules</li>
+            <li>entry and exit rules</li>
+            <li>win rate</li>
+            <li>profit factor</li>
+            <li>average risk-reward</li>
+            <li>maximum drawdown</li>
+            <li>expectancy</li>
+            <li>transaction costs and slippage</li>
+            <li>overfitting</li>
+            <li>forward testing</li>
+            <li>paper trading</li>
+            <li>strategy improvement</li>
+          </ul>
+            <h5>Module 21: Technical analysis with Excel</h5>
 <ul class="syllabus-list">
-          <li>a complete technical report on one NSE-listed company covering: price trend</li>
-          <li>market structure</li>
-          <li>support and resistance</li>
-          <li>candlestick patterns</li>
-          <li>moving averages</li>
-          <li>RSI and MACD</li>
-          <li>volume analysis</li>
-          <li>entry and exit conditions</li>
-          <li>stop-loss and risk-reward</li>
-          <li>backtesting results</li>
-          <li>final conclusion</li>
-        </ul>
-        <h4>Accessibility module</h4>
+            <li>importing historical stock prices</li>
+            <li>OHLC data</li>
+            <li>calculating daily returns</li>
+            <li>calculating moving averages</li>
+            <li>calculating RSI</li>
+            <li>calculating average volume</li>
+            <li>calculating volatility</li>
+            <li>creating price charts</li>
+            <li>conditional formatting</li>
+            <li>building a technical analysis dashboard</li>
+          </ul>
+            <h5>This week’s assessed work: Practical assignment, backtest one trading strategy.</h5>
+          <p>Write</p>
+          <p>the rules down before you test, then report win rate, profit factor, average risk-reward and maximum drawdown. Deliverable: The finished analysis and a one-line note on what it taught you. Marked on: It is complete; the reasoning is written down; the note is honest.</p>
+            <h4>Week 8</h4>
+            <h5>Module 22: Advanced technical analysis project</h5>
 <ul class="syllabus-list">
-          <li>navigate charting platforms using a keyboard</li>
-          <li>understand chart data through accessible tables and textual summaries</li>
-          <li>use JAWS and NVDA with Windows applications</li>
-          <li>use TalkBack where supported</li>
-          <li>configure magnification, contrast and display settings</li>
-          <li>use accessible Excel datasets to calculate indicators</li>
-          <li>understand the limitations of visual-only chart patterns</li>
-          <li>convert chart observations into structured written analysis</li>
-          <li>use alternative chart descriptions and data tables</li>
-          <li>create accessible technical analysis reports</li>
-        </ul>
-        <h4>Module 23: Integration: the technical report defended</h4>
+            <li>a complete technical report on one NSE-listed company covering: price trend</li>
+            <li>market structure</li>
+            <li>support and resistance</li>
+            <li>candlestick patterns</li>
+            <li>moving averages</li>
+            <li>RSI and MACD</li>
+            <li>volume analysis</li>
+            <li>entry and exit conditions</li>
+            <li>stop-loss and risk-reward</li>
+            <li>backtesting results</li>
+            <li>final conclusion</li>
+          </ul>
+            <h5>Accessibility module</h5>
 <ul class="syllabus-list">
-          <li>no new technique</li>
-          <li>the report from module 22 is presented and defended</li>
-          <li>every call is stated with the evidence behind it and the level that would have proved it wrong</li>
-          <li>the risk plan is walked through</li>
-          <li>the paper-trading journal is reconciled against the rules</li>
-        </ul>
-        <h4>Practice in the tool:</h4>
-        <p>present the report, defend three calls, and hand over the journal with its</p>
-        <p>one-page summary</p>
-        <h4>This week’s assessed work: Practical assignment, maintain a thirty-day paper-trading</h4>
-        <h4>journal.</h4>
-        <p>Keep the journal for thirty days with no real money: entry, exit, reason, result, and what</p>
-        <p>you would do differently. Deliverable: The finished analysis and a one-line note on what it taught you. Marked on: It is complete; the reasoning is written down; the note is honest.</p>
-        <h2>Assessment and certificate</h2>
-        <p>Weights:</p>
+            <li>navigate charting platforms using a keyboard</li>
+            <li>understand chart data through accessible tables and textual summaries</li>
+            <li>use JAWS and NVDA with Windows applications</li>
+            <li>use TalkBack where supported</li>
+            <li>configure magnification, contrast and display settings</li>
+            <li>use accessible Excel datasets to calculate indicators</li>
+            <li>understand the limitations of visual-only chart patterns</li>
+            <li>convert chart observations into structured written analysis</li>
+            <li>use alternative chart descriptions and data tables</li>
+            <li>create accessible technical analysis reports</li>
+          </ul>
+            <h5>Module 23: Integration: the technical report defended</h5>
 <ul class="syllabus-list">
-          <li>Theory examination: 30 marks.</li>
-          <li>Chart-reading examination: 20 marks.</li>
-          <li>Indicator practical: 20 marks.</li>
-          <li>Trading strategy project: 20 marks.</li>
-          <li>Trading journal: 10 marks.</li>
-        </ul>
-        <p>The pass rule:</p>
+            <li>no new technique</li>
+            <li>the report from module 22 is presented and defended</li>
+            <li>every call is stated with the evidence behind it and the level that would have proved it wrong</li>
+            <li>the risk plan is walked through</li>
+            <li>the paper-trading journal is reconciled against the rules</li>
+          </ul>
+            <h5>Practice in the tool:</h5>
+          <p>present the report, defend three calls, and hand over the journal with its</p>
+          <p>one-page summary</p>
+            <h5>This week’s assessed work: Practical assignment, maintain a thirty-day paper-trading</h5>
+            <h5>journal.</h5>
+          <p>Keep the journal for thirty days with no real money: entry, exit, reason, result, and what</p>
+          <p>you would do differently. Deliverable: The finished analysis and a one-line note on what it taught you. Marked on: It is complete; the reasoning is written down; the note is honest.</p>
+        </div>
+        <div class="tabpanel" role="tabpanel" id="panel-projects" aria-labelledby="tab-projects" tabindex="0">
+          <h2>Projects</h2>
+          <p>Nothing is listed under this heading for this course yet.</p>
+        </div>
+        <div class="tabpanel" role="tabpanel" id="panel-assignments" aria-labelledby="tab-assignments" tabindex="0">
+          <h2>Assignments</h2>
+          <h3>Assessment and certificate</h3>
+          <p>Weights:</p>
 <ul class="syllabus-list">
-          <li>40 percent or more overall, and</li>
-          <li>at least 40 percent on the chart-reading examination and the indicator practical, and</li>
-          <li>all eight practical assignments submitted.</li>
-        </ul>
-        <p>Grades: Pass 40 to 54. Merit 55 to 69. Distinction 70 and above. The score is printed on the certificate, not only the grade. Feedback is spoken and comes within three days of each piece of work. The final practical is a chart-reading examination and an indicator practical on an unseen set of charts, with the examiner hearing the screen reader output. The certificate states the course name and level, the length and total hours, the date of completion, the overall score and grade, the assessment method in one line, the five assessment marks, a certificate ID, and the address accessibleknowledgehub@gmail.com for an employer to verify it.</p>
-        <h2>Accessibility</h2>
+            <li>Theory examination: 30 marks.</li>
+            <li>Chart-reading examination: 20 marks.</li>
+            <li>Indicator practical: 20 marks.</li>
+            <li>Trading strategy project: 20 marks.</li>
+            <li>Trading journal: 10 marks.</li>
+          </ul>
+          <p>The pass rule:</p>
 <ul class="syllabus-list">
-          <li>The screen reader is on from the first minute of the first class. No lesson begins with “look at the screen”.</li>
-          <li>NVDA is the default; the JAWS route is given wherever the keys or the announcements differ.</li>
-          <li>Every task is keyboard only, taught as keys named aloud in order.</li>
-          <li>The student is taught to hear the context: the instrument, the timeframe, the chart type, the indicator pane, and the value under the cursor</li>
-          <li>Every handout is a tagged PDF or a Word file with real headings. Every chart, image or diagram that carries meaning has alt text, and the course teaches the student to write it.</li>
-          <li>Versions are pinned: Windows 11, TradingView and a broker trading terminal in the browser, Microsoft Excel, NVDA 2024 or later, and JAWS 2024 or later.</li>
-          <li>Extra time of 25 percent is given in every assessment by default, and more on request.</li>
-          <li>The final practical is done in the tool itself, with the examiner hearing the screen reader output. No task needs a mouse, colour, drag and drop, or an image-only question.</li>
-          <li>Class recordings and a written summary of each class are provided.</li>
-        </ul>
-        <p>Accessible Study Hub exists to teach this subject to visually impaired people, low vision people and people with disabilities. Every class in this course is built so that a visually impaired or low vision student can follow it from the first minute without asking for an exception: the screen reader is on, the keyboard does the work, and the material is written to be heard.</p>
-        <h2>What comes next</h2>
-        <p>Technical Analysis is one half of the market pair. Fundamental Analysis is the other, and the two together are the Fundamental and Technical Analysis bundle. A student who wants the wider market picture should take Basics of Stock Market first or alongside.</p>
-        <h2>Disclaimer</h2>
-        <p>This course is for education. It is not advice, and nothing in it is a recommendation to act in any particular way. Every decision a student takes with what they learn here is their own. This course is not investment advice and nothing in it is a recommendation to buy, hold or sell any security. No company is named as a suggestion. Markets carry risk, including the loss of the money invested. Technical analysis does not guarantee profits. A pattern that has worked before can fail, an indicator can be early or late, and a backtest is a record of the past and not a forecast. Every strategy taught here must be tested before it is used, on historical data and in paper trading, with no real money at risk, until the results are understood and repeatable. Nothing in this course is investment advice for any particular instrument. Derivatives carry risk beyond the amount paid for them. Nothing in this course promises an income. No example, class demonstration or backtest result is a prediction of what any student will achieve, and no student should trade money they cannot afford to lose.</p>
-        <h2>The eight practical assignments</h2>
+            <li>40 percent or more overall, and</li>
+            <li>at least 40 percent on the chart-reading examination and the indicator practical, and</li>
+            <li>all eight practical assignments submitted.</li>
+          </ul>
+          <p>Grades: Pass 40 to 54. Merit 55 to 69. Distinction 70 and above. The score is printed on the certificate, not only the grade. Feedback is spoken and comes within three days of each piece of work. The final practical is a chart-reading examination and an indicator practical on an unseen set of charts, with the examiner hearing the screen reader output. The certificate states the course name and level, the length and total hours, the date of completion, the overall score and grade, the assessment method in one line, the five assessment marks, a certificate ID, and the address accessibleknowledgehub@gmail.com for an employer to verify it.</p>
+          <h3>The eight practical assignments</h3>
 <ul class="syllabus-list">
-          <li>Identify twenty candlestick patterns.</li>
-          <li>Analyse five stocks using moving averages.</li>
-          <li>Identify support and resistance in NIFTY 50.</li>
-          <li>Compare RSI and MACD signals.</li>
-          <li>Prepare a breakout analysis.</li>
-          <li>Build an Excel technical dashboard.</li>
-          <li>Backtest one trading strategy.</li>
-          <li>Maintain a thirty-day paper-trading journal.</li>
-        </ul>
-        <h2>Final assessment</h2>
-        <p>The course ends with five assessments, marked out of a hundred: a theory examination of 30 marks, a chart-reading examination of 20 marks, an indicator practical of 20 marks, a trading strategy project of 20 marks, and a trading journal of 10 marks.</p>
-        <h2>Important note</h2>
-        <p>Technical analysis does not guarantee profits. All strategies must be tested, and learners should practise using historical data and paper trading before risking real money.</p>
-        <h2>Contact and credits</h2>
-        <p>Accessible Study Hub, Hyderabad, India Email: accessibleknowledgehub@gmail.com Prepared by Vishal Jain.</p>
+            <li>Identify twenty candlestick patterns.</li>
+            <li>Analyse five stocks using moving averages.</li>
+            <li>Identify support and resistance in NIFTY 50.</li>
+            <li>Compare RSI and MACD signals.</li>
+            <li>Prepare a breakout analysis.</li>
+            <li>Build an Excel technical dashboard.</li>
+            <li>Backtest one trading strategy.</li>
+            <li>Maintain a thirty-day paper-trading journal.</li>
+          </ul>
+          <h3>Final assessment</h3>
+          <p>The course ends with five assessments, marked out of a hundred: a theory examination of 30 marks, a chart-reading examination of 20 marks, an indicator practical of 20 marks, a trading strategy project of 20 marks, and a trading journal of 10 marks.</p>
+        </div>
+      </div>
+      <h2>Disclaimer</h2>
+          <p>This course is for education. It is not advice, and nothing in it is a recommendation to act in any particular way. Every decision a student takes with what they learn here is their own. This course is not investment advice and nothing in it is a recommendation to buy, hold or sell any security. No company is named as a suggestion. Markets carry risk, including the loss of the money invested. Technical analysis does not guarantee profits. A pattern that has worked before can fail, an indicator can be early or late, and a backtest is a record of the past and not a forecast. Every strategy taught here must be tested before it is used, on historical data and in paper trading, with no real money at risk, until the results are understood and repeatable. Nothing in this course is investment advice for any particular instrument. Derivatives carry risk beyond the amount paid for them. Nothing in this course promises an income. No example, class demonstration or backtest result is a prediction of what any student will achieve, and no student should trade money they cannot afford to lose.</p>
+      <h2>Contact and credits</h2>
+          <p>Accessible Study Hub, Hyderabad, India Email: accessibleknowledgehub@gmail.com Prepared by Vishal Jain.</p>
       </div>
       <h2>Sold as a bundle as well</h2>
       <p>Fundamental Analysis and Technical Analysis are also sold together: Rs 5,000 live or Rs 4,500 recorded for both.</p>

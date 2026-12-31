@@ -11,6 +11,7 @@
 /* Applied before the page paints, so a saved choice never flashes the wrong
    colours first. The controls themselves live in site.js. */
 (function () {
+  document.documentElement.className += ' js-tabs';
   try {
     var t = window.localStorage.getItem('ash-theme');
     var s = window.localStorage.getItem('ash-text');
@@ -230,257 +231,282 @@
         <h1>Interview Preparation and Business Communication</h1>
       </div>
       <div class="syllabus">
-        <p>Communication The interview and the writing around it: what to say, how to say it, and what to do when it goes wrong. Course syllabus. Accessible Study Hub, Hyderabad.</p>
-        <h2>About this course</h2>
-        <p>This course prepares someone for the conversations a job is made of: the interview itself, the emails before and after it, the call, the awkward question, and the rejection. It covers research that is actually used, the six answers every interview contains, the questions to ask, business writing that gets a reply, speaking clearly on a call or on video, handling a gap or a disability, and negotiating an offer. It is the second half of the Career Pack and assumes Resume, CV and LinkedIn Optimisation. The six projects build a rehearsed interview, a written follow-up and an offer conversation.</p>
-        <h2>Course at a glance</h2>
+      <div class="course-buy">
+        <p class="course-price"><span class="visually-hidden">Rupees </span><span aria-hidden="true">Rs </span>2,000 <span class="price-mode">live with a group</span></p>
+        <p class="course-price"><span class="visually-hidden">Rupees </span><span aria-hidden="true">Rs </span>1,500 <span class="price-mode">recorded</span></p>
+        <!-- [BUY NOW BUTTON] Stage 3: a link to the enrolment form with this course and mode already filled in, plus "Or enrol by email" beside it. -->
+      </div>
+      <div class="course-tabs" data-course-tabs>
+        <div class="tablist" role="tablist" aria-label="Course sections">
+          <button type="button" role="tab" id="tab-overview" aria-controls="panel-overview" aria-selected="true" tabindex="0">Overview</button>
+          <button type="button" role="tab" id="tab-content" aria-controls="panel-content" aria-selected="false" tabindex="-1">Content</button>
+          <button type="button" role="tab" id="tab-projects" aria-controls="panel-projects" aria-selected="false" tabindex="-1">Projects</button>
+          <button type="button" role="tab" id="tab-assignments" aria-controls="panel-assignments" aria-selected="false" tabindex="-1">Assignments</button>
+        </div>
+        <div class="tabpanel" role="tabpanel" id="panel-overview" aria-labelledby="tab-overview" tabindex="0">
+          <h2>Overview</h2>
+          <p>Communication The interview and the writing around it: what to say, how to say it, and what to do when it goes wrong. Course syllabus. Accessible Study Hub, Hyderabad.</p>
+          <h3>About this course</h3>
+          <p>This course prepares someone for the conversations a job is made of: the interview itself, the emails before and after it, the call, the awkward question, and the rejection. It covers research that is actually used, the six answers every interview contains, the questions to ask, business writing that gets a reply, speaking clearly on a call or on video, handling a gap or a disability, and negotiating an offer. It is the second half of the Career Pack and assumes Resume, CV and LinkedIn Optimisation. The six projects build a rehearsed interview, a written follow-up and an offer conversation.</p>
+          <h3>Course at a glance</h3>
 <ul class="syllabus-list">
-          <li>Course: Interview Preparation and Business Communication</li>
-          <li>Group: Career</li>
-          <li>Level: Career Pack</li>
-          <li>Length: 1 month, 4 weeks</li>
-          <li>Total hours: about 75 hours of student work, of which 20 are live class hours</li>
-          <li>Classes: five one-hour classes a week, Monday to Friday, so 5 live hours a week</li>
-          <li>Weekend: Saturday and Sunday are for the week’s assignment. There are no classes at the weekend.</li>
-          <li>Class length: one hour</li>
-          <li>Modules: 8, two modules a week</li>
-          <li>Format: taught screen-reader first and keyboard only, and taken live, recorded, or one to one</li>
-          <li>Screen readers: NVDA 2024 or later on Windows 11, with the JAWS 2024 route given wherever the keys differ</li>
-          <li>Class size: 12 to 15 students</li>
-          <li>Teacher ratio: one teacher to 12 students, plus a teaching assistant above 12</li>
-          <li>Coursework: one piece of assessed work every week and six projects</li>
-          <li>Fee: Rs 2,000 live</li>
-          <li>Recorded: Rs 1,500</li>
-          <li>Self coaching, one to one: Rs 3,000</li>
-          <li>Status: Coming Soon</li>
-        </ul>
-        <h2>Three ways to take this course</h2>
+            <li>Course: Interview Preparation and Business Communication</li>
+            <li>Group: Career</li>
+            <li>Level: Career Pack</li>
+            <li>Length: 1 month, 4 weeks</li>
+            <li>Total hours: about 75 hours of student work, of which 20 are live class hours</li>
+            <li>Classes: five one-hour classes a week, Monday to Friday, so 5 live hours a week</li>
+            <li>Weekend: Saturday and Sunday are for the week’s assignment. There are no classes at the weekend.</li>
+            <li>Class length: one hour</li>
+            <li>Modules: 8, two modules a week</li>
+            <li>Format: taught screen-reader first and keyboard only, and taken live, recorded, or one to one</li>
+            <li>Screen readers: NVDA 2024 or later on Windows 11, with the JAWS 2024 route given wherever the keys differ</li>
+            <li>Class size: 12 to 15 students</li>
+            <li>Teacher ratio: one teacher to 12 students, plus a teaching assistant above 12</li>
+            <li>Coursework: one piece of assessed work every week and six projects</li>
+            <li>Fee: Rs 2,000 live</li>
+            <li>Recorded: Rs 1,500</li>
+            <li>Self coaching, one to one: Rs 3,000</li>
+            <li>Status: Coming Soon</li>
+          </ul>
+          <h3>Three ways to take this course</h3>
 <ul class="syllabus-list">
-          <li>Recorded. The classes are watched at any time, to suit the student’s own schedule.</li>
-          <li>Live stream with other members. The class runs live with a group, and the timing is decided by what suits the majority of that group.</li>
-          <li>Self coaching, one to one. The student works at a time they choose, to their own schedule, with the teacher to themselves.</li>
-        </ul>
-        <p>The three fees are in Course at a glance.</p>
-        <h2>What you will be able to do</h2>
+            <li>Recorded. The classes are watched at any time, to suit the student’s own schedule.</li>
+            <li>Live stream with other members. The class runs live with a group, and the timing is decided by what suits the majority of that group.</li>
+            <li>Self coaching, one to one. The student works at a time they choose, to their own schedule, with the teacher to themselves.</li>
+          </ul>
+          <p>The three fees are in Course at a glance.</p>
+          <h3>What you will be able to do</h3>
 <ul class="syllabus-list">
-          <li>Research an employer in thirty minutes and use what you find.</li>
-          <li>Answer the six standard questions with evidence.</li>
-          <li>Use a structured answer without sounding rehearsed.</li>
-          <li>Ask three questions that make an interviewer think.</li>
-          <li>Write an email that gets a reply.</li>
-          <li>Speak clearly on a call and on video, with a screen reader running.</li>
-          <li>Handle a gap, a disability or a salary question without losing the room.</li>
-          <li>Take rejection and ask for what you need to improve.</li>
-        </ul>
-        <h2>Prerequisites</h2>
+            <li>Research an employer in thirty minutes and use what you find.</li>
+            <li>Answer the six standard questions with evidence.</li>
+            <li>Use a structured answer without sounding rehearsed.</li>
+            <li>Ask three questions that make an interviewer think.</li>
+            <li>Write an email that gets a reply.</li>
+            <li>Speak clearly on a call and on video, with a screen reader running.</li>
+            <li>Handle a gap, a disability or a salary question without losing the room.</li>
+            <li>Take rejection and ask for what you need to improve.</li>
+          </ul>
+          <h3>Prerequisites</h3>
 <ul class="syllabus-list">
-          <li>You can use Windows with a screen reader, email and a document editor by keyboard.</li>
-          <li>You have a resume, or you are taking Resume, CV and LinkedIn Optimisation alongside this course.</li>
-          <li>You can speak for two minutes on a topic you know.</li>
-          <li>You have an email account and can join a video call.</li>
-          <li>No interview experience is needed.</li>
-        </ul>
-        <h2>How the course is taught</h2>
+            <li>You can use Windows with a screen reader, email and a document editor by keyboard.</li>
+            <li>You have a resume, or you are taking Resume, CV and LinkedIn Optimisation alongside this course.</li>
+            <li>You can speak for two minutes on a topic you know.</li>
+            <li>You have an email account and can join a video call.</li>
+            <li>No interview experience is needed.</li>
+          </ul>
+          <h3>How the course is taught</h3>
 <ul class="syllabus-list">
-          <li>Every class is demonstrated live with the screen reader speaking, and the student follows along on their own machine.</li>
-          <li>Every task is taught from the keyboard, with the keys named aloud in order. Nothing depends on a mouse, on colour, or on seeing the screen.</li>
-          <li>NVDA is the default screen reader. Where JAWS needs a different key or a different setting, both routes are given.</li>
-          <li>Every module carries a practice task in the tool. The modules in a week give that week’s practice, and the week’s single piece of assessed work is set out separately below them.</li>
-          <li>Every week carries one piece of assessed work. It is marked within three days with spoken feedback that names one thing to keep and one thing to change.</li>
-          <li>A failed project may be resubmitted once, within a week, and the resubmission is marked rather than the first attempt.</li>
-          <li>The student receives every handout as a tagged PDF or a Word file with real headings, so it can be navigated by heading with a screen reader.</li>
-        </ul>
-        <h2>Course outline</h2>
-        <p>The course runs for 4 weeks, two modules a week, and 20 one-hour classes. Classes run Monday to Friday, and Saturday and Sunday are for the week’s assignment. Module 1 is the introduction and starts from zero; the last module is integration, where no new technique is taught and the hardest task is done end to end.</p>
-        <h3>Week 1</h3>
-        <h4>Module 1: Introduction: what an interview is, what it is not, and what this course will</h4>
-        <h4>make you able to do</h4>
+            <li>Every class is demonstrated live with the screen reader speaking, and the student follows along on their own machine.</li>
+            <li>Every task is taught from the keyboard, with the keys named aloud in order. Nothing depends on a mouse, on colour, or on seeing the screen.</li>
+            <li>NVDA is the default screen reader. Where JAWS needs a different key or a different setting, both routes are given.</li>
+            <li>Every module carries a practice task in the tool. The modules in a week give that week’s practice, and the week’s single piece of assessed work is set out separately below them.</li>
+            <li>Every week carries one piece of assessed work. It is marked within three days with spoken feedback that names one thing to keep and one thing to change.</li>
+            <li>A failed project may be resubmitted once, within a week, and the resubmission is marked rather than the first attempt.</li>
+            <li>The student receives every handout as a tagged PDF or a Word file with real headings, so it can be navigated by heading with a screen reader.</li>
+          </ul>
+          <h3>Accessibility</h3>
 <ul class="syllabus-list">
-          <li>what an interview is: not an exam but a conversation to find out whether you can do the job and whether the room can work with you</li>
-          <li>why it matters: the answers can be prepared and most people do not prepare them, so the difference between an answer that lists duties and one that gives a situation, an action and a result is usually the job</li>
-          <li>how this course goes about it: every class produces something you would actually send or say, rehearsed out loud with the screen reader running, and the course ends with a full mock interview with a real person</li>
-          <li>how it differs from the thing it is usually confused with: it is not a course in confidence, and it is not the resume course again. It is the conversation and the writing around it, being the six answers, the questions you ask, the email after, the call and the offer, and it assumes the resume is already done</li>
-          <li>the tools used, named: email, a document editor, a video call tool with a chat pane, a headset, a phone, a plain text answer bank, and NVDA 2024 or TalkBack 14</li>
-          <li>two pieces of work this course makes possible: a rehearsed interview you could sit tomorrow, and an email after it that a hiring manager answers</li>
-          <li>what you must already be able to do, and what this course assumes from the first half of the Career Pack</li>
-          <li>the vocabulary of the course defined once: competency, structured answer, panel, follow-up, offer, notice period, reasonable adjustment</li>
-          <li>what this course will and will not make you able to do</li>
-          <li>the first task: write down the one job you are preparing for and the three things the employer most needs</li>
-        </ul>
-        <h4>Practice in the tool:</h4>
-        <p>write down the one job you are preparing for and the three things the</p>
-        <p>employer most needs</p>
-        <h4>Module 2: Research that gets used</h4>
+            <li>The screen reader is on from the first minute of the first class. No lesson begins with “look at the screen”.</li>
+            <li>NVDA is the default; the JAWS route is given wherever the keys or the announcements differ.</li>
+            <li>Every task is keyboard only, taught as keys named aloud in order.</li>
+            <li>The student is taught to hear the context: the question asked, the time allowed, the subject line and the sentence you are about to send.</li>
+            <li>Every handout is a tagged PDF or a Word file with real headings. Every chart, image or diagram that carries meaning has alt text, and the course teaches the student to write it.</li>
+            <li>Versions are pinned: Windows 11, NVDA 2024 or later, an email account, a document editor, a video call account.</li>
+            <li>Extra time of 25 percent is given in every assessment by default, and more on request.</li>
+            <li>The final practical is done in the tool itself, with the examiner hearing the screen reader output. No task needs a mouse, colour, drag and drop, or an image-only question.</li>
+            <li>Class recordings and a written summary of each class are provided.</li>
+          </ul>
+          <p>Accessible Study Hub exists to teach this subject to visually impaired people, low vision people and people with disabilities. Every class in this course is built so that a visually impaired or low vision student can follow it from the first minute without asking for an exception: the screen reader is on, the keyboard does the work, and the material is written to be heard.</p>
+          <h3>What comes next</h3>
+          <p>Resume, CV and LinkedIn Optimisation is the first half of the Career Pack and the natural step before this course. Management Skills covers the conversations after you get the job. This course does not repeat either.</p>
+        </div>
+        <div class="tabpanel" role="tabpanel" id="panel-content" aria-labelledby="tab-content" tabindex="0">
+          <h2>Content</h2>
+          <h3>Course outline</h3>
+          <p>The course runs for 4 weeks, two modules a week, and 20 one-hour classes. Classes run Monday to Friday, and Saturday and Sunday are for the week’s assignment. Module 1 is the introduction and starts from zero; the last module is integration, where no new technique is taught and the hardest task is done end to end.</p>
+            <h4>Week 1</h4>
+            <h5>Module 1: Introduction: what an interview is, what it is not, and what this course will</h5>
+            <h5>make you able to do</h5>
 <ul class="syllabus-list">
-          <li>The advertisement read twice: what they ask for and what they imply</li>
-          <li>the employer’s own site and its last year of news</li>
-          <li>the interviewer’s public work</li>
-          <li>the two questions your research answers</li>
-          <li>what to do when there is almost nothing to find</li>
-        </ul>
-        <h4>Practice in the tool:</h4>
-        <p>research one real employer and one real interviewer, and write the two</p>
-        <p>questions your research now answers</p>
-        <h4>Module 3: The six answers</h4>
+            <li>what an interview is: not an exam but a conversation to find out whether you can do the job and whether the room can work with you</li>
+            <li>why it matters: the answers can be prepared and most people do not prepare them, so the difference between an answer that lists duties and one that gives a situation, an action and a result is usually the job</li>
+            <li>how this course goes about it: every class produces something you would actually send or say, rehearsed out loud with the screen reader running, and the course ends with a full mock interview with a real person</li>
+            <li>how it differs from the thing it is usually confused with: it is not a course in confidence, and it is not the resume course again. It is the conversation and the writing around it, being the six answers, the questions you ask, the email after, the call and the offer, and it assumes the resume is already done</li>
+            <li>the tools used, named: email, a document editor, a video call tool with a chat pane, a headset, a phone, a plain text answer bank, and NVDA 2024 or TalkBack 14</li>
+            <li>two pieces of work this course makes possible: a rehearsed interview you could sit tomorrow, and an email after it that a hiring manager answers</li>
+            <li>what you must already be able to do, and what this course assumes from the first half of the Career Pack</li>
+            <li>the vocabulary of the course defined once: competency, structured answer, panel, follow-up, offer, notice period, reasonable adjustment</li>
+            <li>what this course will and will not make you able to do</li>
+            <li>the first task: write down the one job you are preparing for and the three things the employer most needs</li>
+          </ul>
+            <h5>Practice in the tool:</h5>
+          <p>write down the one job you are preparing for and the three things the</p>
+          <p>employer most needs</p>
+            <h5>Module 2: Research that gets used</h5>
 <ul class="syllabus-list">
-          <li>Tell me about yourself, in ninety seconds</li>
-          <li>why this role</li>
-          <li>why this employer</li>
-          <li>your strengths with evidence</li>
-          <li>a weakness with what you did about it</li>
-          <li>a time you handled something difficult</li>
-          <li>the structure that keeps each answer short and specific</li>
-        </ul>
-        <h4>Practice in the tool:</h4>
-        <p>write all six answers, keep each under ninety seconds when read aloud,</p>
-        <p>and record yourself once</p>
-        <h4>This week’s assessed work: P1, The research page.</h4>
-        <p>The brief, the deliverable and the</p>
-        <p>marking criteria are set out in full under The six projects.</p>
-        <h3>Week 2</h3>
-        <h4>Module 4: Structured answers without sounding rehearsed</h4>
+            <li>The advertisement read twice: what they ask for and what they imply</li>
+            <li>the employer’s own site and its last year of news</li>
+            <li>the interviewer’s public work</li>
+            <li>the two questions your research answers</li>
+            <li>what to do when there is almost nothing to find</li>
+          </ul>
+            <h5>Practice in the tool:</h5>
+          <p>research one real employer and one real interviewer, and write the two</p>
+          <p>questions your research now answers</p>
+            <h5>Module 3: The six answers</h5>
 <ul class="syllabus-list">
-          <li>Situation, action, result in four sentences</li>
-          <li>the number that makes it real</li>
-          <li>what you would do differently</li>
-          <li>rehearsing aloud rather than in your head</li>
-          <li>the two phrases to avoid</li>
-          <li>answering a question you did not prepare for</li>
-        </ul>
-        <h4>Practice in the tool:</h4>
-        <p>turn three of the six into situation, action and result, and cut each one to</p>
-        <p>four sentences</p>
-        <h4>Module 5: The questions you ask</h4>
+            <li>Tell me about yourself, in ninety seconds</li>
+            <li>why this role</li>
+            <li>why this employer</li>
+            <li>your strengths with evidence</li>
+            <li>a weakness with what you did about it</li>
+            <li>a time you handled something difficult</li>
+            <li>the structure that keeps each answer short and specific</li>
+          </ul>
+            <h5>Practice in the tool:</h5>
+          <p>write all six answers, keep each under ninety seconds when read aloud,</p>
+          <p>and record yourself once</p>
+            <h5>This week’s assessed work: P1, The research page.</h5>
+          <p>The brief, the deliverable and the</p>
+          <p>marking criteria are set out in full under The six projects.</p>
+            <h4>Week 2</h4>
+            <h5>Module 4: Structured answers without sounding rehearsed</h5>
 <ul class="syllabus-list">
-          <li>Three questions that show you have thought: what success looks like in six months, what the team is stuck on, what the last person found hard</li>
-          <li>what not to ask first</li>
-          <li>the question about adjustments, and how to ask it plainly</li>
-        </ul>
-        <h4>Practice in the tool:</h4>
-        <p>write the three questions you will ask, and the one about adjustments in</p>
-        <p>the words you would actually use</p>
-        <h4>Module 6: Writing that gets a reply</h4>
+            <li>Situation, action, result in four sentences</li>
+            <li>the number that makes it real</li>
+            <li>what you would do differently</li>
+            <li>rehearsing aloud rather than in your head</li>
+            <li>the two phrases to avoid</li>
+            <li>answering a question you did not prepare for</li>
+          </ul>
+            <h5>Practice in the tool:</h5>
+          <p>turn three of the six into situation, action and result, and cut each one to</p>
+          <p>four sentences</p>
+            <h5>Module 5: The questions you ask</h5>
 <ul class="syllabus-list">
-          <li>A subject line that says what the email is</li>
-          <li>the first sentence carrying the request</li>
-          <li>short paragraphs</li>
-          <li>one ask per email</li>
-          <li>a follow-up after seven days</li>
-          <li>the thank-you note that adds something</li>
-          <li>what to do with a message written in anger</li>
-        </ul>
-        <h4>Practice in the tool:</h4>
-        <p>write the pre-interview email and the seven-day follow-up, and read both</p>
-        <p>aloud before sending</p>
-        <h4>This week’s assessed work: P2, The answer bank.</h4>
-        <p>The brief, the deliverable and the marking</p>
-        <p>criteria are set out in full under The six projects.</p>
-        <h3>Week 3</h3>
-        <h4>Module 7: Speaking clearly, on a call and on video</h4>
+            <li>Three questions that show you have thought: what success looks like in six months, what the team is stuck on, what the last person found hard</li>
+            <li>what not to ask first</li>
+            <li>the question about adjustments, and how to ask it plainly</li>
+          </ul>
+            <h5>Practice in the tool:</h5>
+          <p>write the three questions you will ask, and the one about adjustments in</p>
+          <p>the words you would actually use</p>
+            <h5>Module 6: Writing that gets a reply</h5>
 <ul class="syllabus-list">
-          <li>Preparing the room and the connection</li>
-          <li>a screen reader running while you speak</li>
-          <li>the chat pane</li>
-          <li>a headset and what it fixes</li>
-          <li>pace, pauses and the sentence you repeat when you lose the thread</li>
-          <li>answering a panel</li>
-          <li>what to do when you cannot hear the question</li>
-        </ul>
-        <h4>Practice in the tool:</h4>
-        <p>record one answer on video with the screen reader running, and fix the</p>
-        <p>two things you hear</p>
-        <h4>Module 8: Integration: the rehearsal handed over</h4>
+            <li>A subject line that says what the email is</li>
+            <li>the first sentence carrying the request</li>
+            <li>short paragraphs</li>
+            <li>one ask per email</li>
+            <li>a follow-up after seven days</li>
+            <li>the thank-you note that adds something</li>
+            <li>what to do with a message written in anger</li>
+          </ul>
+            <h5>Practice in the tool:</h5>
+          <p>write the pre-interview email and the seven-day follow-up, and read both</p>
+          <p>aloud before sending</p>
+            <h5>This week’s assessed work: P2, The answer bank.</h5>
+          <p>The brief, the deliverable and the marking</p>
+          <p>criteria are set out in full under The six projects.</p>
+            <h4>Week 3</h4>
+            <h5>Module 7: Speaking clearly, on a call and on video</h5>
 <ul class="syllabus-list">
-          <li>No new technique. The student finishes the research page, the answer bank, the question list and the written follow-up, sits one full mock interview with a real person, and presents what changed after it. Then the portfolio is assembled with the marked rubrics and a five-minute walkthrough is recorded</li>
-        </ul>
-        <h4>Practice in the tool:</h4>
-        <p>finish the research page, the answer bank, the question list and the follow-</p>
-        <p>up, sit one full mock interview with a real person, and present what changed</p>
-        <h4>This week’s assessed work: P3, The written follow-up.</h4>
-        <p>The brief, the deliverable and the</p>
-        <p>marking criteria are set out in full under The six projects.</p>
-        <h3>Week 4</h3>
-        <h4>This week’s assessed work: P4, The mock interview.</h4>
-        <p>The brief, the deliverable and the</p>
-        <p>marking criteria are set out in full under The six projects.</p>
-        <h2>The six projects</h2>
-        <p>The six projects are a ladder. Each one removes a support and adds a demand, and the six together become the portfolio an employer sees.</p>
-        <h3>P1: The research page</h3>
-        <p>Set in week 1. Due at the end of week 1. Take one real job advertisement and write the research page: what the employer does, what it says it needs, the three things you would be judged on, two questions you would ask from the research, and your source for each fact. Hand it in. In three sentences, say which fact changed how you would answer.</p>
+            <li>Preparing the room and the connection</li>
+            <li>a screen reader running while you speak</li>
+            <li>the chat pane</li>
+            <li>a headset and what it fixes</li>
+            <li>pace, pauses and the sentence you repeat when you lose the thread</li>
+            <li>answering a panel</li>
+            <li>what to do when you cannot hear the question</li>
+          </ul>
+            <h5>Practice in the tool:</h5>
+          <p>record one answer on video with the screen reader running, and fix the</p>
+          <p>two things you hear</p>
+            <h5>Module 8: Integration: the rehearsal handed over</h5>
 <ul class="syllabus-list">
-          <li>Deliverable: A one-page research brief with sources.</li>
-          <li>Marked on: Every fact has a source; the three criteria are inferred correctly; the change is specific.</li>
-          <li>Time: 2 hours.</li>
-        </ul>
-        <h3>P2: The answer bank</h3>
-        <p>Set in week 2. Due at the end of week 2. Write all six answers for that role, each under two minutes spoken, each with a number and a result. Record yourself answering two of them and note where you lost the thread. Hand in the written answers and the note.</p>
+            <li>No new technique. The student finishes the research page, the answer bank, the question list and the written follow-up, sits one full mock interview with a real person, and presents what changed after it. Then the portfolio is assembled with the marked rubrics and a five-minute walkthrough is recorded</li>
+          </ul>
+            <h5>Practice in the tool:</h5>
+          <p>finish the research page, the answer bank, the question list and the follow-</p>
+          <p>up, sit one full mock interview with a real person, and present what changed</p>
+            <h5>This week’s assessed work: P3, The written follow-up.</h5>
+          <p>The brief, the deliverable and the</p>
+          <p>marking criteria are set out in full under The six projects.</p>
+            <h4>Week 4</h4>
+            <h5>This week’s assessed work: P4, The mock interview.</h5>
+          <p>The brief, the deliverable and the</p>
+          <p>marking criteria are set out in full under The six projects.</p>
+        </div>
+        <div class="tabpanel" role="tabpanel" id="panel-projects" aria-labelledby="tab-projects" tabindex="0">
+          <h2>Projects</h2>
+          <h3>The six projects</h3>
+          <p>The six projects are a ladder. Each one removes a support and adds a demand, and the six together become the portfolio an employer sees.</p>
+            <h4>P1: The research page</h4>
+          <p>Set in week 1. Due at the end of week 1. Take one real job advertisement and write the research page: what the employer does, what it says it needs, the three things you would be judged on, two questions you would ask from the research, and your source for each fact. Hand it in. In three sentences, say which fact changed how you would answer.</p>
 <ul class="syllabus-list">
-          <li>Deliverable: Six written answers and a recording note.</li>
-          <li>Marked on: Every answer has evidence; the length holds; the note is honest about the weak one.</li>
-          <li>Time: 3 hours.</li>
-        </ul>
-        <h3>P3: The written follow-up</h3>
-        <p>Set in week 3. Due at the end of week 3. Write the three emails of an application: the covering message, the follow-up after seven days with no reply, and the thank-you note after an interview that adds one thing you did not say. Send the first to a real employer. Hand in all three and what happened.</p>
+            <li>Deliverable: A one-page research brief with sources.</li>
+            <li>Marked on: Every fact has a source; the three criteria are inferred correctly; the change is specific.</li>
+            <li>Time: 2 hours.</li>
+          </ul>
+            <h4>P2: The answer bank</h4>
+          <p>Set in week 2. Due at the end of week 2. Write all six answers for that role, each under two minutes spoken, each with a number and a result. Record yourself answering two of them and note where you lost the thread. Hand in the written answers and the note.</p>
 <ul class="syllabus-list">
-          <li>Deliverable: Three emails and the outcome of one that was sent.</li>
-          <li>Marked on: Each has one ask; the follow-up is not a nag; the thank-you adds something.</li>
-          <li>Time: 2.5 hours.</li>
-        </ul>
-        <h3>P4: The mock interview</h3>
-        <p>Set in week 4. Due at the end of week 4. Sit a full thirty-minute mock interview with a real person playing the panel: the six answers, two unprepared questions and your three questions. Record it or have them take notes. Write what changed between your first and last answer. Hand in the notes and the reflection.</p>
+            <li>Deliverable: Six written answers and a recording note.</li>
+            <li>Marked on: Every answer has evidence; the length holds; the note is honest about the weak one.</li>
+            <li>Time: 3 hours.</li>
+          </ul>
+            <h4>P3: The written follow-up</h4>
+          <p>Set in week 3. Due at the end of week 3. Write the three emails of an application: the covering message, the follow-up after seven days with no reply, and the thank-you note after an interview that adds one thing you did not say. Send the first to a real employer. Hand in all three and what happened.</p>
 <ul class="syllabus-list">
-          <li>Deliverable: Mock interview notes and a written reflection.</li>
-          <li>Marked on: The mock was full length; the panel asked something unprepared; the reflection is specific.</li>
-          <li>Time: 3 hours.</li>
-        </ul>
-        <h3>P5: The awkward conversation</h3>
-        <p>Set in week 4. Set in the last class, due within seven days of the course ending. Write and rehearse the two conversations people avoid: the gap or the disability, and the salary expectation. Write the words you would actually say, in three sentences each, and the answer to the follow-up question. Rehearse both aloud with someone. Hand in the scripts and a note on what was hard to say.</p>
+            <li>Deliverable: Three emails and the outcome of one that was sent.</li>
+            <li>Marked on: Each has one ask; the follow-up is not a nag; the thank-you adds something.</li>
+            <li>Time: 2.5 hours.</li>
+          </ul>
+            <h4>P4: The mock interview</h4>
+          <p>Set in week 4. Due at the end of week 4. Sit a full thirty-minute mock interview with a real person playing the panel: the six answers, two unprepared questions and your three questions. Record it or have them take notes. Write what changed between your first and last answer. Hand in the notes and the reflection.</p>
 <ul class="syllabus-list">
-          <li>Deliverable: Two scripts and a note from the rehearsal.</li>
-          <li>Marked on: Both are short and plain; the follow-ups are answered; the note is honest.</li>
-          <li>Time: 3 hours.</li>
-        </ul>
-        <h3>P6: The interview pack</h3>
-        <p>Set in week 4. Set in the last class, due within ten days of the course ending. Assemble the pack you would take into any interview: the research page for a real role, the six answers, the three questions, the three emails, the two awkward scripts and a page on what you would do differently after a rejection. Record a five-minute walkthrough of how you prepare. Hand in the pack and the recording.</p>
+            <li>Deliverable: Mock interview notes and a written reflection.</li>
+            <li>Marked on: The mock was full length; the panel asked something unprepared; the reflection is specific.</li>
+            <li>Time: 3 hours.</li>
+          </ul>
+            <h4>P5: The awkward conversation</h4>
+          <p>Set in week 4. Set in the last class, due within seven days of the course ending. Write and rehearse the two conversations people avoid: the gap or the disability, and the salary expectation. Write the words you would actually say, in three sentences each, and the answer to the follow-up question. Rehearse both aloud with someone. Hand in the scripts and a note on what was hard to say.</p>
 <ul class="syllabus-list">
-          <li>Deliverable: An interview pack, a rejection plan and a five-minute recording.</li>
-          <li>Marked on: Every piece is usable as it stands; the rejection plan is practical; the recording shows the routine.</li>
-          <li>Time: 4 to 5 hours.</li>
-        </ul>
-        <h2>Assessment and certificate</h2>
-        <p>Weights:</p>
+            <li>Deliverable: Two scripts and a note from the rehearsal.</li>
+            <li>Marked on: Both are short and plain; the follow-ups are answered; the note is honest.</li>
+            <li>Time: 3 hours.</li>
+          </ul>
+            <h4>P6: The interview pack</h4>
+          <p>Set in week 4. Set in the last class, due within ten days of the course ending. Assemble the pack you would take into any interview: the research page for a real role, the six answers, the three questions, the three emails, the two awkward scripts and a page on what you would do differently after a rejection. Record a five-minute walkthrough of how you prepare. Hand in the pack and the recording.</p>
 <ul class="syllabus-list">
-          <li>Coursework, meaning the six projects and the weekly work: 40 percent.</li>
-          <li>Final practical, a task done live or recorded with a time limit: 30 percent.</li>
-          <li>Spoken walkthrough and questions on one project: 20 percent.</li>
-          <li>Attendance and participation: 10 percent.</li>
-        </ul>
-        <p>The pass rule:</p>
+            <li>Deliverable: An interview pack, a rejection plan and a five-minute recording.</li>
+            <li>Marked on: Every piece is usable as it stands; the rejection plan is practical; the recording shows the routine.</li>
+            <li>Time: 4 to 5 hours.</li>
+          </ul>
+        </div>
+        <div class="tabpanel" role="tabpanel" id="panel-assignments" aria-labelledby="tab-assignments" tabindex="0">
+          <h2>Assignments</h2>
+          <h3>Assessment and certificate</h3>
+          <p>Weights:</p>
 <ul class="syllabus-list">
-          <li>40 percent or more overall, and</li>
-          <li>at least 40 percent on the final practical, and</li>
-          <li>all six projects submitted.</li>
-        </ul>
-        <p>Grades: Pass 40 to 54. Merit 55 to 69. Distinction 70 and above. The score is printed on the certificate, not only the grade. Feedback is spoken and comes within three days of each piece of work. The final practical is a 60-minute unseen task: given a job advertisement, write the ninety-second answer to tell me about yourself and the three questions you would ask. The certificate states the course name and level, the length and total hours, the date of completion, the overall score and grade, the assessment method in one line, the six project titles, a certificate ID, and the address accessibleknowledgehub@gmail.com for an employer to verify it.</p>
-        <h2>Accessibility</h2>
+            <li>Coursework, meaning the six projects and the weekly work: 40 percent.</li>
+            <li>Final practical, a task done live or recorded with a time limit: 30 percent.</li>
+            <li>Spoken walkthrough and questions on one project: 20 percent.</li>
+            <li>Attendance and participation: 10 percent.</li>
+          </ul>
+          <p>The pass rule:</p>
 <ul class="syllabus-list">
-          <li>The screen reader is on from the first minute of the first class. No lesson begins with “look at the screen”.</li>
-          <li>NVDA is the default; the JAWS route is given wherever the keys or the announcements differ.</li>
-          <li>Every task is keyboard only, taught as keys named aloud in order.</li>
-          <li>The student is taught to hear the context: the question asked, the time allowed, the subject line and the sentence you are about to send.</li>
-          <li>Every handout is a tagged PDF or a Word file with real headings. Every chart, image or diagram that carries meaning has alt text, and the course teaches the student to write it.</li>
-          <li>Versions are pinned: Windows 11, NVDA 2024 or later, an email account, a document editor, a video call account.</li>
-          <li>Extra time of 25 percent is given in every assessment by default, and more on request.</li>
-          <li>The final practical is done in the tool itself, with the examiner hearing the screen reader output. No task needs a mouse, colour, drag and drop, or an image-only question.</li>
-          <li>Class recordings and a written summary of each class are provided.</li>
-        </ul>
-        <p>Accessible Study Hub exists to teach this subject to visually impaired people, low vision people and people with disabilities. Every class in this course is built so that a visually impaired or low vision student can follow it from the first minute without asking for an exception: the screen reader is on, the keyboard does the work, and the material is written to be heard.</p>
-        <h2>What comes next</h2>
-        <p>Resume, CV and LinkedIn Optimisation is the first half of the Career Pack and the natural step before this course. Management Skills covers the conversations after you get the job. This course does not repeat either.</p>
-        <h2>Disclaimer</h2>
-        <p>This course is for education. It is not advice, and nothing in it is a recommendation to act in any particular way. Every decision a student takes with what they learn here is their own.</p>
-        <h2>Contact and credits</h2>
-        <p>Accessible Study Hub, Hyderabad, India Email: accessibleknowledgehub@gmail.com Prepared by Vishal Jain.</p>
+            <li>40 percent or more overall, and</li>
+            <li>at least 40 percent on the final practical, and</li>
+            <li>all six projects submitted.</li>
+          </ul>
+          <p>Grades: Pass 40 to 54. Merit 55 to 69. Distinction 70 and above. The score is printed on the certificate, not only the grade. Feedback is spoken and comes within three days of each piece of work. The final practical is a 60-minute unseen task: given a job advertisement, write the ninety-second answer to tell me about yourself and the three questions you would ask. The certificate states the course name and level, the length and total hours, the date of completion, the overall score and grade, the assessment method in one line, the six project titles, a certificate ID, and the address accessibleknowledgehub@gmail.com for an employer to verify it.</p>
+        </div>
+      </div>
+      <h2>Disclaimer</h2>
+          <p>This course is for education. It is not advice, and nothing in it is a recommendation to act in any particular way. Every decision a student takes with what they learn here is their own.</p>
+      <h2>Contact and credits</h2>
+          <p>Accessible Study Hub, Hyderabad, India Email: accessibleknowledgehub@gmail.com Prepared by Vishal Jain.</p>
       </div>
       <p><a href="courses.html">Back to all courses</a></p>  </div>
 </main>

@@ -11,6 +11,7 @@
 /* Applied before the page paints, so a saved choice never flashes the wrong
    colours first. The controls themselves live in site.js. */
 (function () {
+  document.documentElement.className += ' js-tabs';
   try {
     var t = window.localStorage.getItem('ash-theme');
     var s = window.localStorage.getItem('ash-text');
@@ -231,1131 +232,1156 @@
         <p class="lead">Data analytics and business intelligence in Power BI from zero, keyboard-first and screen- reader first, in the twenty-one modules, ending in an accessible business report.</p>
       </div>
       <div class="syllabus">
-        <h2>About this course</h2>
-        <p>This course covers Microsoft Power BI Basic, the beginner-level course for people with disabilities and visually impaired learners. It runs in the twenty-one modules in this order, from data analytics and business intelligence through Power BI itself, accessibility, data sources, Power Query, data modelling, DAX, visualisation, reports, dashboards, the Power BI Service, the five projects, the final assessment, the schedule, the tools, the twenty learning outcomes, the teaching methodology and the accessibility note. Module 5, accessibility in Power BI, is a core module of the programme, and the whole course is taught keyboard-first with a screen reader.</p>
-        <h2>Course at a glance</h2>
-<ul class="syllabus-list">
-          <li>Course: Power BI Basic</li>
-          <li>Group: Data and Programming</li>
-          <li>Provider: Accessible Study Hub</li>
-          <li>Level: Basic</li>
-          <li>Length: 2 months, 8 weeks</li>
-          <li>Total hours: about 135 hours of student work, of which 40 are live class hours</li>
-          <li>Classes: five one-hour classes a week, Monday to Friday, so 5 live hours a week</li>
-          <li>Weekend: Saturday and Sunday are for the week’s assignment. There are no classes at the weekend.</li>
-          <li>Class length: one hour</li>
-          <li>Modules: 21, with the integration inside the final assessment module, three a week across seven weeks and the last week for the projects and the final assessment</li>
-          <li>Format: taught screen-reader first and keyboard only, and taken live, recorded, or one to one</li>
-          <li>Screen readers: NVDA 2024 or later on Windows 11, with the JAWS 2024 route given wherever the keys differ</li>
-          <li>Class size: 12 to 15 students</li>
-          <li>Teacher ratio: one teacher to 12 students, plus a teaching assistant above 12</li>
-          <li>Coursework: one piece of assessed work every week, taken from the practical exercise attached to that week’s modules, and five projects of which the student completes at least one</li>
-          <li>Fee: Rs 3,000 live</li>
-          <li>Recorded: Rs 2,000</li>
-          <li>Self coaching, one to one: Rs 4,000</li>
-          <li>Status: Coming Soon</li>
-        </ul>
-        <h2>Three ways to take this course</h2>
-<ul class="syllabus-list">
-          <li>Recorded. The classes are watched at any time, to suit the student’s own schedule.</li>
-          <li>Live stream with other members. The class runs live with a group, and the timing is decided by what suits the majority of that group.</li>
-          <li>Self coaching, one to one. The student works at a time they choose, to their own schedule, with the teacher to themselves.</li>
-        </ul>
-        <p>The three fees are in Course at a glance.</p>
-        <h2>Course introduction</h2>
-        <p>Data analytics is the work of turning raw records into answers a business can act on. Business intelligence is the system that delivers those answers to the people who decide: the sales figure for the month, the product that is not selling, the branch that is over budget. Power BI is Microsoft’s tool for that work. Data comes in from Excel, a CSV file or a database, is cleaned in Power Query, is given a shape in the data model, is measured in DAX, and is then shown as a report and a dashboard. This course takes a beginner through that whole path on Windows, keyboard-first, with a screen reader. It is honest about the limits: Power BI is a visual tool, and some of its visual work remains hard or impossible with a screen reader. The course teaches what is accessible, teaches the alternatives, and asks the student to record what could not be reached.</p>
-        <h2>What you will be able to do</h2>
-<ul class="syllabus-list">
-          <li>Explain the fundamentals of data analytics.</li>
-          <li>Understand business intelligence.</li>
-          <li>Identify Power BI components.</li>
-          <li>Install and open Power BI Desktop.</li>
-          <li>Navigate the application using supported keyboard commands.</li>
-          <li>Connect Excel and CSV data.</li>
-          <li>Understand rows, columns and data types.</li>
-          <li>Clean and transform data using Power Query.</li>
-          <li>Understand basic data modelling.</li>
-          <li>Create simple relationships.</li>
-          <li>Understand basic DAX formulas.</li>
-          <li>Create measures and calculated columns.</li>
-          <li>Understand common visualisations.</li>
-          <li>Create basic reports.</li>
-          <li>Use filters and slicers.</li>
-          <li>Understand dashboards.</li>
-          <li>Publish reports where permitted.</li>
-          <li>Apply accessibility principles.</li>
-          <li>Complete beginner-level data analysis projects.</li>
-          <li>Build a foundation for advanced Power BI training.</li>
-        </ul>
-        <h2>Prerequisites</h2>
-<ul class="syllabus-list">
-          <li>You can use a computer and a keyboard, or you have passed Basic Computer.</li>
-          <li>You can open and edit a spreadsheet in Microsoft Excel.</li>
-          <li>You have Windows 11 and permission to install Power BI Desktop.</li>
-          <li>You have NVDA, JAWS or Windows Narrator installed, and you can move around Windows with it.</li>
-          <li>No previous data or programming experience is needed.</li>
-        </ul>
-        <h2>How the course is taught</h2>
-<ul class="syllabus-list">
-          <li>Every class is demonstrated live with the screen reader speaking, and the student follows along on their own machine.</li>
-          <li>Every task is taught from the keyboard, with the keys named aloud in order. Nothing depends on a mouse, on colour, or on seeing the screen.</li>
-          <li>NVDA is the default screen reader. Where JAWS needs a different key or a different setting, both routes are given.</li>
-          <li>Every module carries a practice task in the tool. The modules in a week give that week’s practice, and the week’s single piece of assessed work is set out separately below them.</li>
-          <li>Every week carries one piece of assessed work. It is marked within three days with spoken feedback that names one thing to keep and one thing to change.</li>
-          <li>A failed project may be resubmitted once, within a week, and the resubmission is marked rather than the first attempt.</li>
-          <li>The student receives every handout as a tagged PDF or a Word file with real headings, so it can be navigated by heading with a screen reader.</li>
-        </ul>
-        <h2>Course outline</h2>
-        <p>The course runs for 8 weeks and 40 one-hour classes, and the 21 modules run three a week across seven weeks, with the last week for the projects and the final assessment, so the outline below shows the week each module starts. Classes run Monday to Friday, and Saturday and Sunday are for the week’s assignment. Module 1 is the introduction and starts from zero; the last module is integration, where no new technique is taught and the hardest task is done end to end.</p>
-        <h3>Week 1</h3>
-        <h4>Module 1: Introduction to data analytics</h4>
-        <h4>1.1 Understanding data</h4>
-<ul class="syllabus-list">
-          <li>meaning of data</li>
-          <li>definition of data</li>
-          <li>importance of data in business</li>
-          <li>types of data: structured, unstructured and semi-structured</li>
-          <li>quantitative data</li>
-          <li>qualitative data</li>
-          <li>primary data</li>
-          <li>secondary data</li>
-        </ul>
-        <h4>1.2 Understanding information</h4>
-<ul class="syllabus-list">
-          <li>meaning of information</li>
-          <li>the difference between data and information</li>
-          <li>the characteristics of useful information: accuracy, relevance, completeness, timeliness and reliability</li>
-        </ul>
-        <h4>1.3 Introduction to data analytics</h4>
-<ul class="syllabus-list">
-          <li>meaning of data analytics</li>
-          <li>definition of data analytics</li>
-          <li>importance of data analytics</li>
-          <li>the role of data analytics in business</li>
-          <li>data-driven decision-making</li>
-          <li>business problem-solving through data</li>
-        </ul>
-        <h4>1.4 Types of data analytics</h4>
-<ul class="syllabus-list">
-          <li>descriptive analytics, what happened</li>
-          <li>diagnostic analytics, why it happened</li>
-          <li>predictive analytics, what may happen</li>
-          <li>prescriptive analytics, what should we do</li>
-        </ul>
-        <h4>1.5 Applications of data analytics</h4>
-<ul class="syllabus-list">
-          <li>banking</li>
-          <li>finance</li>
-          <li>healthcare</li>
-          <li>education</li>
-          <li>retail</li>
-          <li>human resources</li>
-          <li>marketing</li>
-          <li>manufacturing</li>
-          <li>e-commerce</li>
-          <li>stock market research</li>
-        </ul>
-        <h4>Practice in the tool:</h4>
-        <p>take a sample sales dataset and identify total sales, the number of</p>
-        <p>customers, the highest-selling product, the lowest-selling product and monthly sales</p>
-        <h4>Module 2: Introduction to business intelligence</h4>
-        <h4>2.1 Meaning of business intelligence</h4>
-        <p>Business Intelligence (BI) refers to the processes, technologies and tools used to collect, organise, analyse and present business information to support better decision-making.</p>
-        <h4>2.2 Importance of business intelligence</h4>
-<ul class="syllabus-list">
-          <li>it helps businesses understand performance</li>
-          <li>identifies business trends</li>
-          <li>improves decision-making</li>
-          <li>tracks revenue and expenses</li>
-          <li>identifies customer behaviour</li>
-          <li>measures employee performance</li>
-          <li>supports business planning</li>
-        </ul>
-        <h4>2.3 The business intelligence process</h4>
-<ul class="syllabus-list">
-          <li>data collection</li>
-          <li>data cleaning</li>
-          <li>data transformation</li>
-          <li>data modelling</li>
-          <li>data analysis</li>
-          <li>data visualisation</li>
-          <li>report preparation</li>
-          <li>decision-making</li>
-        </ul>
-        <h4>2.4 Introduction to business intelligence tools, and the purpose of each</h4>
-<ul class="syllabus-list">
-          <li>Microsoft Power BI</li>
-          <li>Microsoft Excel</li>
-          <li>Tableau</li>
-          <li>Looker Studio</li>
-          <li>Qlik</li>
-        </ul>
-        <h4>2.5 The difference between Excel and Power BI</h4>
-<ul class="syllabus-list">
-          <li>data handling</li>
-          <li>data volume</li>
-          <li>data transformation</li>
-          <li>data modelling</li>
-          <li>visualisation</li>
-          <li>reporting</li>
-          <li>dashboard creation</li>
-          <li>automation and sharing</li>
-        </ul>
-        <h4>Practice in the tool:</h4>
-        <p>identify five business problems that can be solved using business</p>
-        <p>intelligence</p>
-        <h4>Module 3: Introduction to Microsoft Power BI</h4>
-        <h4>3.1 What Microsoft Power BI is</h4>
-        <p>Microsoft Power BI is a business intelligence and data visualisation platform used to connect to data, transform it, analyse it and create interactive reports and dashboards.</p>
-        <h4>3.2 Why learn Power BI</h4>
-<ul class="syllabus-list">
-          <li>business data analysis</li>
-          <li>financial reporting</li>
-          <li>sales analysis</li>
-          <li>HR analytics</li>
-          <li>marketing analytics</li>
-          <li>inventory management</li>
-          <li>customer analysis</li>
-          <li>management reporting</li>
-        </ul>
-        <h4>3.3 Components of Power BI</h4>
-<ul class="syllabus-list">
-          <li>Power BI Desktop, a Windows application used to connect to data, transform information, create data models and build reports</li>
-          <li>Power BI Service, an online platform used to publish, share, manage and collaborate on Power BI content</li>
-          <li>Power BI Mobile, the mobile applications used to access reports and dashboards on supported devices</li>
-          <li>Power BI Report Builder, a tool for creating paginated reports</li>
-          <li>Power BI Gateway, a service that can securely connect supported on-premises data sources to Power BI cloud services</li>
-        </ul>
-        <h4>3.4 The Power BI workflow</h4>
-<ul class="syllabus-list">
-          <li>connect to data</li>
-          <li>import or connect to a data source</li>
-          <li>clean the data</li>
-          <li>transform the data</li>
-          <li>create relationships</li>
-          <li>write calculations</li>
-          <li>create reports</li>
-          <li>publish and share reports where permitted</li>
-        </ul>
-        <h4>Practice in the tool:</h4>
-        <p>draw or explain the complete Power BI workflow using a simple business</p>
-        <p>example</p>
-        <h4>This week’s assessed work: Practical exercises one to three.</h4>
-        <p>Take the sample sales</p>
-        <p>dataset and identify total sales, the number of customers, the highest-selling product, the lowest-selling product and monthly sales. Identify five business problems that can be solved using business intelligence. Draw or explain the complete Power BI workflow on a simple business example. Deliverable: The finished work and a one-line note on what it taught you. Marked on: It is complete; it works with a screen reader; the note is honest.</p>
-        <h3>Week 2</h3>
-        <h4>Module 4: Installation and the Power BI environment</h4>
-        <h4>4.1 System requirements</h4>
-<ul class="syllabus-list">
-          <li>a supported Windows operating system</li>
-          <li>a compatible processor</li>
-          <li>sufficient RAM</li>
-          <li>available storage</li>
-          <li>an internet connection for downloading and for online services</li>
-          <li>an appropriate Microsoft account where one is required</li>
-          <li>check the current official Microsoft requirements before installing</li>
-        </ul>
-        <h4>4.2 Installing Power BI Desktop</h4>
-<ul class="syllabus-list">
-          <li>understanding the official download page</li>
-          <li>downloading Power BI Desktop</li>
-          <li>installing the application</li>
-          <li>opening Power BI Desktop</li>
-          <li>understanding the welcome screen</li>
-          <li>checking for application updates</li>
-        </ul>
-        <h4>4.3 Understanding the Power BI interface</h4>
-<ul class="syllabus-list">
-          <li>the Home ribbon</li>
-          <li>the Insert ribbon</li>
-          <li>the Modelling ribbon</li>
-          <li>the View ribbon</li>
-          <li>the Help ribbon</li>
-          <li>report view</li>
-          <li>table view</li>
-          <li>model view</li>
-          <li>the Data pane</li>
-          <li>the Visualisations pane</li>
-          <li>the Filters pane</li>
-          <li>the formula bar</li>
-          <li>the status bar</li>
-        </ul>
-        <h4>4.4 Power BI file formats</h4>
-<ul class="syllabus-list">
-          <li>PBIX, the Power BI Desktop report file</li>
-          <li>PBIT, the Power BI Desktop template file</li>
-          <li>CSV, comma-separated values</li>
-          <li>XLSX, an Excel workbook</li>
-          <li>JSON, JavaScript Object Notation</li>
-          <li>TXT, a text file</li>
-        </ul>
-        <h4>Practice in the tool:</h4>
-        <p>open Power BI Desktop and identify the major interface components</p>
-        <h4>Module 5: Accessibility in Power BI</h4>
-        <h4>5.0 A core module of the programme. A caution</h4>
-        <p>Power BI is primarily a visual analytics environment. Some tasks, especially creating and arranging visualisations, may remain difficult or inaccessible to screen-reader users. Accessibility depends on the version, report design, visual type, browser and assistive technology. The course will teach accessible workflows and help students identify both accessible features and limitations.</p>
-        <h4>5.1 Understanding digital accessibility</h4>
-<ul class="syllabus-list">
-          <li>meaning of accessibility</li>
-          <li>the importance of accessible technology</li>
-          <li>inclusive education</li>
-          <li>digital inclusion</li>
-          <li>accessibility in data analytics</li>
-          <li>the barriers faced by people with disabilities</li>
-        </ul>
-        <h4>5.2 Understanding visual impairment</h4>
-<ul class="syllabus-list">
-          <li>blindness</li>
-          <li>low vision</li>
-          <li>screen magnification needs</li>
-          <li>screen-reader requirements</li>
-          <li>high-contrast preferences</li>
-          <li>keyboard-only interaction</li>
-        </ul>
-        <h4>5.3 Screen readers</h4>
-<ul class="syllabus-list">
-          <li>an introduction to JAWS</li>
-          <li>NVDA</li>
-          <li>Windows Narrator</li>
-          <li>and what to learn in each: screen-reader activation</li>
-          <li>reading commands</li>
-          <li>navigation commands</li>
-          <li>heading navigation</li>
-          <li>table navigation</li>
-          <li>form navigation</li>
-          <li>dialogue navigation</li>
-          <li>reading labels and descriptions</li>
-        </ul>
-        <h4>5.4 Keyboard accessibility</h4>
-<ul class="syllabus-list">
-          <li>navigating Power BI without a mouse</li>
-          <li>using Tab and Shift and Tab</li>
-          <li>using Enter and Space</li>
-          <li>using the arrow keys</li>
-          <li>navigating ribbon commands</li>
-          <li>accessing menus</li>
-          <li>moving between panes</li>
-          <li>understanding keyboard focus</li>
-          <li>recognising inaccessible controls, using the built-in keyboard shortcuts and accessibility documentation as the reference, and knowing that shortcuts differ across application versions</li>
-        </ul>
-        <h4>5.5 Accessible Power BI reports</h4>
-<ul class="syllabus-list">
-          <li>adding meaningful report titles</li>
-          <li>using descriptive page names</li>
-          <li>writing meaningful visual titles</li>
-          <li>adding alternative text to the visuals that support it</li>
-          <li>providing sufficient colour contrast</li>
-          <li>avoiding colour-only communication</li>
-          <li>using clear labels</li>
-          <li>providing data tables where they are useful</li>
-          <li>avoiding unnecessary visual clutter</li>
-          <li>maintaining a logical reading order</li>
-        </ul>
-        <h4>5.6 Accessibility for low-vision users</h4>
-<ul class="syllabus-list">
-          <li>increasing Windows display scaling</li>
-          <li>using screen magnification</li>
-          <li>adjusting display resolution</li>
-          <li>using high-contrast themes</li>
-          <li>selecting readable font sizes</li>
-          <li>avoiding small labels</li>
-          <li>using clear visual distinctions</li>
-          <li>testing reports at different zoom levels</li>
-        </ul>
-        <h4>5.7 Accessibility for blind users</h4>
-<ul class="syllabus-list">
-          <li>understanding screen-reader announcements</li>
-          <li>accessing the available data tables</li>
-          <li>reading accessible visual information</li>
-          <li>understanding visual descriptions</li>
-          <li>using keyboard navigation</li>
-          <li>working with the underlying structured data</li>
-          <li>using Excel and Power BI together</li>
-          <li>identifying when a visual cannot be accessed effectively</li>
-        </ul>
-        <h4>5.8 Creating inclusive reports</h4>
-<ul class="syllabus-list">
-          <li>colour contrast</li>
-          <li>meaningful headings</li>
-          <li>logical reading order</li>
-          <li>descriptive alternative text</li>
-          <li>accessible tables</li>
-          <li>clear data labels</li>
-          <li>consistent layouts</li>
-          <li>avoiding excessive decoration</li>
-        </ul>
-        <h4>5.9 Accessibility testing</h4>
-<ul class="syllabus-list">
-          <li>test reports with keyboard-only navigation</li>
-          <li>JAWS</li>
-          <li>NVDA</li>
-          <li>Windows Narrator</li>
-          <li>Windows Magnifier</li>
-          <li>high-contrast settings</li>
-        </ul>
-        <h4>Practice in the tool:</h4>
-        <p>open a sample Power BI report and identify at least five accessibility</p>
-        <p>improvements</p>
-        <h4>Module 6: Connecting data sources</h4>
-        <h4>6.1 Introduction to data sources</h4>
-        <p>A data source is the location from which Power BI obtains information.</p>
-        <h4>6.2 Common data sources</h4>
-<ul class="syllabus-list">
-          <li>Microsoft Excel</li>
-          <li>CSV files</li>
-          <li>text files</li>
-          <li>SQL Server</li>
-          <li>web sources</li>
-          <li>SharePoint</li>
-          <li>OneDrive</li>
-          <li>folder connections</li>
-          <li>other supported databases</li>
-        </ul>
-        <h4>6.3 Importing Excel data</h4>
-<ul class="syllabus-list">
-          <li>opening Power BI Desktop</li>
-          <li>selecting Get Data</li>
-          <li>selecting Excel workbook</li>
-          <li>browsing for a workbook</li>
-          <li>selecting the required sheet or table</li>
-          <li>previewing the data</li>
-          <li>loading the data</li>
-          <li>opening the Power Query Editor</li>
-        </ul>
-        <h4>6.4 Importing CSV data</h4>
-<ul class="syllabus-list">
-          <li>understanding CSV files</li>
-          <li>opening CSV files in Power BI</li>
-          <li>understanding delimiters</li>
-          <li>handling headers</li>
-          <li>checking column names</li>
-          <li>loading the data</li>
-        </ul>
-        <h4>6.5 Import and DirectQuery</h4>
-<ul class="syllabus-list">
-          <li>import mode, where the data is loaded into the Power BI model</li>
-          <li>DirectQuery mode, where Power BI queries the underlying supported data source when users interact with reports</li>
-          <li>the differences between the two modes</li>
-          <li>performance considerations</li>
-          <li>data freshness</li>
-          <li>limitations</li>
-          <li>when each mode may be appropriate</li>
-        </ul>
-        <h4>6.6 Live connections</h4>
-<ul class="syllabus-list">
-          <li>the meaning of live connections</li>
-          <li>connecting to supported semantic models</li>
-          <li>understanding the connection limitations</li>
-        </ul>
-        <h4>Practice in the tool:</h4>
-        <p>import an Excel sales workbook and a CSV customer file into Power BI</p>
-        <h4>This week’s assessed work: Practical exercises four and five.</h4>
-        <p>Open Power BI Desktop and</p>
-        <p>identify the major interface components. Then open a sample Power BI report and identify at least five accessibility improvements. Deliverable: The finished work and a one-line note on what it taught you. Marked on: It is complete; it works with a screen reader; the note is honest.</p>
-        <h3>Week 3</h3>
-        <h4>Module 7: Understanding data structure</h4>
-        <h4>7.1 Rows and columns</h4>
-<ul class="syllabus-list">
-          <li>the meaning of rows</li>
-          <li>the meaning of columns</li>
-          <li>the meaning of records</li>
-          <li>the meaning of fields</li>
-          <li>column headers</li>
-          <li>data values</li>
-        </ul>
-        <h4>7.2 Data types</h4>
-<ul class="syllabus-list">
-          <li>text</li>
-          <li>whole number</li>
-          <li>decimal number</li>
-          <li>fixed decimal number</li>
-          <li>date</li>
-          <li>date and time</li>
-          <li>time</li>
-          <li>boolean</li>
-          <li>currency-related numeric formats</li>
-        </ul>
-        <h4>7.3 Understanding tables</h4>
-<ul class="syllabus-list">
-          <li>the meaning of tables</li>
-          <li>table names</li>
-          <li>column names</li>
-          <li>primary keys</li>
-          <li>foreign keys</li>
-          <li>unique values</li>
-          <li>duplicate records</li>
-          <li>missing values</li>
-        </ul>
-        <h4>7.4 Understanding dataset quality</h4>
-<ul class="syllabus-list">
-          <li>accuracy</li>
-          <li>consistency</li>
-          <li>completeness</li>
-          <li>validity</li>
-          <li>uniqueness</li>
-          <li>timeliness</li>
-        </ul>
-        <h4>Practice in the tool:</h4>
-        <p>examine a sales dataset and identify its rows, columns, data types and</p>
-        <p>missing values</p>
-        <h4>Module 8: Power Query: data cleaning and transformation</h4>
-        <h4>8.1 Introduction to Power Query</h4>
-        <p>Power Query is the data preparation and transformation tool used in Power BI and other Microsoft products.</p>
-        <h4>8.2 The Power Query Editor</h4>
-<ul class="syllabus-list">
-          <li>the query list</li>
-          <li>the data preview</li>
-          <li>Applied Steps</li>
-          <li>the formula bar</li>
-          <li>query settings</li>
-          <li>the Home tab</li>
-          <li>the Transform tab</li>
-          <li>the Add Column tab</li>
-          <li>the View tab</li>
-        </ul>
-        <h4>8.3 Basic data cleaning</h4>
-<ul class="syllabus-list">
-          <li>removing blank rows</li>
-          <li>removing duplicate rows</li>
-          <li>replacing values</li>
-          <li>renaming columns</li>
-          <li>removing unnecessary columns</li>
-          <li>filtering rows</li>
-          <li>sorting records</li>
-          <li>promoting headers</li>
-          <li>changing data types</li>
-        </ul>
-        <h4>8.4 Text transformation</h4>
-<ul class="syllabus-list">
-          <li>uppercase</li>
-          <li>lowercase</li>
-          <li>capitalise each word</li>
-          <li>trim spaces</li>
-          <li>clean text</li>
-          <li>replace text</li>
-          <li>extract text</li>
-          <li>split columns</li>
-          <li>merge columns</li>
-        </ul>
-        <h4>8.5 Number transformation</h4>
-<ul class="syllabus-list">
-          <li>rounding</li>
-          <li>absolute values</li>
-          <li>addition</li>
-          <li>subtraction</li>
-          <li>multiplication</li>
-          <li>division</li>
-          <li>percentage calculations</li>
-        </ul>
-        <h4>8.6 Date transformation</h4>
-<ul class="syllabus-list">
-          <li>extracting the year</li>
-          <li>extracting the month</li>
-          <li>extracting the day</li>
-          <li>the month name</li>
-          <li>the day name</li>
-          <li>date differences</li>
-          <li>creating date-related columns</li>
-        </ul>
-        <h4>8.7 Adding columns</h4>
-<ul class="syllabus-list">
-          <li>custom columns</li>
-          <li>conditional columns</li>
-          <li>index columns</li>
-          <li>duplicate columns</li>
-          <li>calculated columns in Power Query</li>
-        </ul>
-        <h4>8.8 Combining data</h4>
-<ul class="syllabus-list">
-          <li>merge queries</li>
-          <li>append queries</li>
-          <li>understanding join types</li>
-          <li>combining multiple files</li>
-          <li>expanding related columns</li>
-        </ul>
-        <h4>8.9 Applied steps</h4>
-<ul class="syllabus-list">
-          <li>the meaning of applied steps</li>
-          <li>understanding the transformation history</li>
-          <li>editing steps</li>
-          <li>removing steps</li>
-          <li>reordering steps where supported</li>
-          <li>refreshing queries</li>
-        </ul>
-        <h4>8.10 Introduction to the M language</h4>
-<ul class="syllabus-list">
-          <li>the meaning of M</li>
-          <li>the Power Query formula language</li>
-          <li>understanding expressions</li>
-          <li>understanding steps</li>
-          <li>basic M syntax</li>
-          <li>reading simple formulas</li>
-        </ul>
-        <h4>Practice in the tool:</h4>
-        <p>clean a sales dataset: remove duplicate records, remove blank rows,</p>
-        <p>correct the data types, rename columns, remove unnecessary columns and create a month column</p>
-        <h4>Module 9: Introduction to data modelling</h4>
-        <h4>9.1 Meaning of data modelling</h4>
-        <p>Data modelling is the process of organising tables and defining relationships so that information can be analysed correctly.</p>
-        <h4>9.2 Understanding tables in a model</h4>
-<ul class="syllabus-list">
-          <li>fact tables</li>
-          <li>dimension tables</li>
-          <li>the sales table</li>
-          <li>the customer table</li>
-          <li>the product table</li>
-          <li>the date table</li>
-          <li>the employee table</li>
-        </ul>
-        <h4>9.3 Relationships</h4>
-<ul class="syllabus-list">
-          <li>one-to-one</li>
-          <li>one-to-many</li>
-          <li>many-to-one</li>
-          <li>many-to-many</li>
-        </ul>
-        <h4>9.4 Relationship concepts</h4>
-<ul class="syllabus-list">
-          <li>primary keys</li>
-          <li>foreign keys</li>
-          <li>unique identifiers</li>
-          <li>cardinality</li>
-          <li>cross-filter direction</li>
-          <li>active relationships</li>
-          <li>inactive relationships</li>
-        </ul>
-        <h4>9.5 The star schema</h4>
-<ul class="syllabus-list">
-          <li>the meaning of a star schema</li>
-          <li>the fact table</li>
-          <li>the dimension tables</li>
-          <li>the benefits of a star schema</li>
-          <li>simple business examples</li>
-        </ul>
-        <h4>9.6 Understanding model view</h4>
-<ul class="syllabus-list">
-          <li>viewing tables</li>
-          <li>creating relationships</li>
-          <li>editing relationships</li>
-          <li>understanding the relationship lines</li>
-          <li>checking the data model structure</li>
-        </ul>
-        <h4>Practice in the tool:</h4>
-        <p>create a simple sales data model using the sales table, the product table,</p>
-        <p>the customer table and the date table</p>
-        <h4>This week’s assessed work: Practical exercises six to eight.</h4>
-        <p>Import an Excel sales</p>
-        <p>workbook and a CSV customer file. Examine a sales dataset and identify its rows, columns, data types and missing values. Then clean the dataset: remove duplicates, remove blank rows, correct the data types, rename columns, remove unnecessary columns and create a month column. Deliverable: The finished work and a one-line note on what it taught you. Marked on: It is complete; it works with a screen reader; the note is honest.</p>
-        <h3>Week 4</h3>
-        <h4>Module 10: Introduction to DAX</h4>
-        <h4>10.1 What DAX is</h4>
-        <p>Data Analysis Expressions (DAX) is the formula language used in Power BI to create calculations and analyse data.</p>
-        <h4>10.2 Understanding DAX</h4>
-<ul class="syllabus-list">
-          <li>DAX syntax</li>
-          <li>functions</li>
-          <li>operators</li>
-          <li>expressions</li>
-          <li>tables</li>
-          <li>columns</li>
-          <li>measures</li>
-          <li>calculated columns</li>
-        </ul>
-        <h4>10.3 Calculated columns</h4>
-<ul class="syllabus-list">
-          <li>the meaning of calculated columns</li>
-          <li>how they are created</li>
-          <li>row-by-row calculations</li>
-          <li>the example: Total Amount = Sales[Quantity] * Sales[Unit Price]</li>
-        </ul>
-        <h4>10.4 Measures</h4>
-<ul class="syllabus-list">
-          <li>the meaning of measures</li>
-          <li>dynamic calculations</li>
-          <li>aggregations</li>
-          <li>using measures in reports</li>
-        </ul>
-        <h4>10.5 Basic DAX functions, each with an example</h4>
-<ul class="syllabus-list">
-          <li>SUM, which calculates the total of a numeric column, with Total Sales = SUM(Sales[Amount])</li>
-          <li>AVERAGE, which calculates the average of a numeric column, with Average Sales = AVERAGE(Sales[Amount])</li>
-          <li>COUNT, which counts numeric values</li>
-          <li>COUNTA, which counts non-blank values</li>
-          <li>COUNTROWS, which counts the rows in a table, with Total Orders = COUNTROWS(Sales)</li>
-          <li>DISTINCTCOUNT, which counts unique values, with Unique Customers = DISTINCTCOUNT(Sales[CustomerID])</li>
-          <li>MIN, which finds the smallest value</li>
-          <li>MAX, which finds the largest value</li>
-          <li>DIVIDE, which divides one value by another while allowing an alternative result for division by zero, with Profit Margin = DIVIDE([Total Profit], [Total Sales], 0)</li>
-        </ul>
-        <h4>10.6 Basic logical functions</h4>
-<ul class="syllabus-list">
-          <li>IF</li>
-          <li>AND</li>
-          <li>OR</li>
-          <li>SWITCH</li>
-          <li>NOT</li>
-          <li>and the example: Sales Category = IF(Sales[Amount] &gt;= 10000, “High”, “Low”)</li>
-        </ul>
-        <h4>10.7 Basic filter functions</h4>
-<ul class="syllabus-list">
-          <li>an introduction to CALCULATE</li>
-          <li>FILTER</li>
-          <li>ALL</li>
-          <li>VALUES</li>
-        </ul>
-        <h4>10.8 Understanding context</h4>
-<ul class="syllabus-list">
-          <li>row context</li>
-          <li>filter context</li>
-          <li>how report filters affect measures</li>
-          <li>an introduction to context transition</li>
-        </ul>
-        <h4>Practice in the tool:</h4>
-        <p>create five measures: Total Sales, Average Sales, Total Orders, Unique</p>
-        <p>Customers and Total Profit</p>
-        <h4>Module 11: Data visualisation fundamentals</h4>
-        <h4>11.1 Meaning of data visualisation</h4>
-        <p>Data visualisation is the presentation of information through visual elements such as charts, graphs, tables and maps.</p>
-        <h4>11.2 Importance of visualisation</h4>
-<ul class="syllabus-list">
-          <li>it simplifies complex information</li>
-          <li>identifies patterns</li>
-          <li>shows comparisons</li>
-          <li>highlights trends</li>
-          <li>supports decision-making</li>
-          <li>communicates business performance</li>
-        </ul>
-        <h4>11.3 Types of visualisations</h4>
-<ul class="syllabus-list">
-          <li>bar chart, used to compare categories</li>
-          <li>column chart, used to compare values across categories</li>
-          <li>line chart, used to show trends over time</li>
-          <li>pie chart, used to show parts of a whole when there are a small number of categories</li>
-          <li>donut chart, another circular representation of proportions</li>
-          <li>table, which displays data in rows and columns</li>
-          <li>matrix, which displays summarised data with row and column groupings</li>
-          <li>card, which displays an important single value</li>
-          <li>KPI visual, which shows performance against a target</li>
-          <li>slicer, which lets users filter report data interactively</li>
-        </ul>
-        <h4>11.4 Selecting the right visual</h4>
-<ul class="syllabus-list">
-          <li>comparing categories</li>
-          <li>analysing trends</li>
-          <li>understanding proportions</li>
-          <li>showing detailed information</li>
-          <li>comparing actual and target values</li>
-          <li>presenting key performance indicators</li>
-        </ul>
-        <h4>11.5 Accessible data visualisation</h4>
-<ul class="syllabus-list">
-          <li>avoiding colour-only distinctions</li>
-          <li>providing descriptive titles</li>
-          <li>using clear labels</li>
-          <li>maintaining sufficient contrast</li>
-          <li>avoiding overly complex charts</li>
-          <li>providing accessible alternatives</li>
-          <li>including useful data tables</li>
-        </ul>
-        <h4>Practice in the tool:</h4>
-        <p>identify the appropriate visualisation for monthly sales, a product</p>
-        <p>comparison, revenue contribution, customer count and profit against target</p>
-        <h4>Module 12: Creating reports in Power BI</h4>
-        <h4>12.1 Introduction to reports</h4>
-<ul class="syllabus-list">
-          <li>the meaning of Power BI reports</li>
-          <li>report pages</li>
-          <li>report layouts</li>
-          <li>report navigation</li>
-          <li>interactive reporting</li>
-        </ul>
-        <h4>12.2 Creating a basic report</h4>
-<ul class="syllabus-list">
-          <li>opening report view</li>
-          <li>selecting fields</li>
-          <li>creating a visual</li>
-          <li>adding categories</li>
-          <li>adding numerical values</li>
-          <li>selecting a visualisation type</li>
-          <li>changing titles</li>
-          <li>formatting visuals</li>
-        </ul>
-        <h4>12.3 Report formatting</h4>
-<ul class="syllabus-list">
-          <li>page size</li>
-          <li>background</li>
-          <li>titles</li>
-          <li>fonts</li>
-          <li>borders</li>
-          <li>labels</li>
-          <li>number formatting</li>
-          <li>display units</li>
-        </ul>
-        <h4>12.4 Filters</h4>
-<ul class="syllabus-list">
-          <li>visual-level filters</li>
-          <li>page-level filters</li>
-          <li>report-level filters</li>
-          <li>basic filtering</li>
-          <li>advanced filtering</li>
-          <li>date filtering</li>
-        </ul>
-        <h4>12.5 Slicers</h4>
-<ul class="syllabus-list">
-          <li>the meaning of slicers</li>
-          <li>date slicers</li>
-          <li>category slicers</li>
-          <li>product slicers</li>
-          <li>region slicers</li>
-          <li>single selection</li>
-          <li>multiple selection</li>
-        </ul>
-        <h4>12.6 Interactivity</h4>
-<ul class="syllabus-list">
-          <li>cross-filtering</li>
-          <li>cross-highlighting</li>
-          <li>drill-down</li>
-          <li>drill-up</li>
-          <li>drill-through</li>
-          <li>tooltips</li>
-          <li>bookmarks</li>
-          <li>buttons and navigation</li>
-        </ul>
-        <h4>12.7 Report accessibility</h4>
-<ul class="syllabus-list">
-          <li>report page naming</li>
-          <li>visual titles</li>
-          <li>alternative text</li>
-          <li>reading order</li>
-          <li>accessible data tables</li>
-          <li>logical navigation</li>
-          <li>testing keyboard access</li>
-        </ul>
-        <h4>Practice in the tool:</h4>
-        <p>create a basic sales report with total sales, total profit, the number of</p>
-        <p>orders, the monthly sales trend, a product category comparison and region-wise sales</p>
-        <h4>This week’s assessed work: Practical exercises nine and ten.</h4>
-        <p>Create a simple sales data</p>
-        <p>model from the sales, product, customer and date tables. Then create five measures: Total Sales, Average Sales, Total Orders, Unique Customers and Total Profit. Deliverable: The finished work and a one-line note on what it taught you. Marked on: It is complete; it works with a screen reader; the note is honest.</p>
-        <h3>Week 5</h3>
-        <h4>Module 13: Creating a basic business dashboard</h4>
-        <h4>13.1 What a dashboard is</h4>
-        <p>A dashboard is a consolidated view of important business information and performance indicators. In Power BI, dashboards are created in the Power BI Service, while Power BI Desktop is primarily used to create reports.</p>
-        <h4>13.2 Dashboard components</h4>
-<ul class="syllabus-list">
-          <li>key performance indicators</li>
-          <li>charts</li>
-          <li>tables</li>
-          <li>business summaries</li>
-          <li>performance comparisons</li>
-          <li>important metrics</li>
-        </ul>
-        <h4>13.3 Dashboard design</h4>
-<ul class="syllabus-list">
-          <li>selecting business metrics</li>
-          <li>understanding the audience</li>
-          <li>organising information</li>
-          <li>prioritising key indicators</li>
-          <li>choosing suitable visuals</li>
-          <li>maintaining consistency</li>
-          <li>avoiding unnecessary information</li>
-        </ul>
-        <h4>13.4 Accessible dashboard design</h4>
-<ul class="syllabus-list">
-          <li>clear dashboard titles</li>
-          <li>descriptive tile names</li>
-          <li>sufficient contrast</li>
-          <li>meaningful labels</li>
-          <li>logical organisation</li>
-          <li>accessible report alternatives</li>
-          <li>avoiding reliance on colour alone</li>
-        </ul>
-        <h4>Practice in the tool:</h4>
-        <p>create a sample sales performance report and learn how a published</p>
-        <p>report can be pinned to a Power BI Service dashboard, subject to the available licence and workspace permissions</p>
-        <h4>Module 14: Power BI Service and report sharing</h4>
-        <h4>14.1 Introduction to the Power BI Service</h4>
-<ul class="syllabus-list">
-          <li>the meaning of the Power BI Service</li>
-          <li>accessing the online platform</li>
-          <li>understanding workspaces</li>
-          <li>understanding reports</li>
-          <li>understanding dashboards</li>
-          <li>understanding semantic models</li>
-        </ul>
-        <h4>14.2 Publishing reports</h4>
-<ul class="syllabus-list">
-          <li>signing in</li>
-          <li>selecting a workspace</li>
-          <li>publishing from Power BI Desktop</li>
-          <li>checking report availability</li>
-          <li>understanding refresh options</li>
-        </ul>
-        <h4>14.3 Workspaces</h4>
-<ul class="syllabus-list">
-          <li>the meaning of workspaces</li>
-          <li>the personal workspace</li>
-          <li>shared workspaces</li>
-          <li>workspace permissions</li>
-          <li>roles and access</li>
-        </ul>
-        <h4>14.4 Sharing reports</h4>
-<ul class="syllabus-list">
-          <li>sharing reports</li>
-          <li>sharing permissions</li>
-          <li>understanding access control</li>
-          <li>sharing with colleagues</li>
-          <li>collaboration</li>
-        </ul>
-        <h4>14.5 Power BI licensing</h4>
-<ul class="syllabus-list">
-          <li>the difference between Power BI Desktop</li>
-          <li>Power BI Free</li>
-          <li>Power BI Pro</li>
-          <li>Power BI Premium Per User</li>
-          <li>capacity-based licensing</li>
-          <li>and the note that licensing and sharing requirements can change, so current Microsoft licensing documentation must be verified before planning a deployment</li>
-        </ul>
-        <h4>Practice in the tool:</h4>
-        <p>publish a sample report to a permitted workspace and explore the</p>
-        <p>available sharing options without exposing confidential data</p>
-        <h4>Module 15: Real-world Power BI projects</h4>
-        <h4>15.0 The five beginner-level projects on real business scenarios, each with the dataset</h4>
-        <h4>fields and the numbered tasks set out in full under The five projects: Project 1, sales</h4>
-        <h4>analysis</h4>
-<ul class="syllabus-list">
-          <li>Project 2, HR analytics</li>
-          <li>Project 3, student performance analysis</li>
-          <li>Project 4, personal finance analysis</li>
-          <li>Project 5, accessible business report</li>
-        </ul>
-        <h4>15.1 The requirement on every project: the student documents any visualisation that</h4>
-        <h4>could not be accessed effectively and provides alternative ways to communicate the</h4>
-        <h4>same information</h4>
-        <h4>Practice in the tool:</h4>
-        <p>complete at least one of the five projects end to end, and write the</p>
-        <p>accessibility note that goes with it</p>
-        <h4>This week’s assessed work: Practical exercises eleven to thirteen.</h4>
-        <p>Identify the appropriate</p>
-        <p>visualisation for monthly sales, a product comparison, revenue contribution, customer count and profit against target. Then create a basic sales report, and see how a published report can be pinned to a dashboard subject to the licence and permissions available. Deliverable: The finished work and a one-line note on what it taught you. Marked on: It is complete; it works with a screen reader; the note is honest.</p>
-        <h3>Week 6</h3>
-        <h4>Module 16: Final assessment and integration</h4>
-        <h4>16.1 Part A, theory, the twelve questions</h4>
-<ul class="syllabus-list">
-          <li>define data analytics</li>
-          <li>what is business intelligence</li>
-          <li>define Microsoft Power BI</li>
-          <li>explain the Power BI components</li>
-          <li>differentiate Excel and Power BI</li>
-          <li>what is Power Query</li>
-          <li>define data modelling</li>
-          <li>what is DAX</li>
-          <li>explain calculated columns and measures</li>
-          <li>what is a dashboard</li>
-          <li>what is a slicer</li>
-          <li>explain the importance of accessibility in Power BI</li>
-        </ul>
-        <h4>16.2 Part B, practical, the twelve demonstrations</h4>
-<ul class="syllabus-list">
-          <li>importing an Excel file</li>
-          <li>importing a CSV file</li>
-          <li>identifying data types</li>
-          <li>removing duplicate records</li>
-          <li>cleaning blank rows</li>
-          <li>creating calculated columns</li>
-          <li>creating basic DAX measures</li>
-          <li>creating charts and tables</li>
-          <li>applying filters</li>
-          <li>creating a basic business report</li>
-          <li>testing keyboard accessibility</li>
-          <li>explaining the accessibility improvements made</li>
-        </ul>
-        <h4>16.3 Integration</h4>
-<ul class="syllabus-list">
-          <li>no new technique is taught in this module. The data, the model, the measures, the report and the accessibility work are brought together and defended end to end, with the examiner hearing the screen reader output.</li>
-        </ul>
-        <h4>Module 17: Suggested course schedule</h4>
-        <h4>17.1 The twelve-week plan, presented as the suggested study plan and not as the length</h4>
-        <h4>of the course: week 1, data analytics and business intelligence</h4>
-<ul class="syllabus-list">
-          <li>week 2, Power BI introduction and installation</li>
-          <li>week 3, accessibility and keyboard navigation</li>
-          <li>week 4, data sources and importing data</li>
-          <li>week 5, data structure and Power Query</li>
-          <li>week 6, data cleaning and transformation</li>
-          <li>week 7, data modelling and relationships</li>
-          <li>week 8, DAX fundamentals</li>
-          <li>week 9, data visualisation</li>
-          <li>week 10, reports, filters and slicers</li>
-          <li>week 11, dashboards and the Power BI Service</li>
-          <li>week 12, projects, revision and the final assessment</li>
-        </ul>
-        <h4>Module 18: Tools required</h4>
-        <h4>18.1 Essential software</h4>
-<ul class="syllabus-list">
-          <li>Microsoft Power BI Desktop</li>
-          <li>Microsoft Excel</li>
-          <li>a Windows operating system</li>
-          <li>JAWS, NVDA or Windows Narrator</li>
-          <li>Windows Magnifier where it is required</li>
-          <li>an internet connection</li>
-        </ul>
-        <h4>18.2 Optional software</h4>
-<ul class="syllabus-list">
-          <li>the Microsoft Power BI Service</li>
-          <li>Microsoft 365</li>
-          <li>PowerPoint</li>
-          <li>Microsoft Teams</li>
-          <li>Power Query</li>
-          <li>accessible dataset resources</li>
-        </ul>
-        <h4>This week’s assessed work: P1, Sales analysis.</h4>
-        <p>The brief, the deliverable and the marking</p>
-        <p>criteria are set out in full under The five projects.</p>
-        <h3>Week 7</h3>
-        <h4>Module 19: Learning outcomes</h4>
-        <h4>19.1 The twenty learning outcomes are printed in full under What you will be able to do at</h4>
-        <h4>the front of this syllabus, in the order given. They are not repeated here.</h4>
-        <h4>Module 20: Teaching methodology</h4>
-        <h4>20.1 For blind students</h4>
-<ul class="syllabus-list">
-          <li>explain every interface element verbally</li>
-          <li>provide keyboard commands before practical exercises</li>
-          <li>share structured datasets in accessible Excel and CSV formats</li>
-          <li>provide written instructions in accessible Word documents</li>
-          <li>explain the purpose of each chart and visual</li>
-          <li>demonstrate accessible tables and the underlying data</li>
-          <li>allow additional practice time</li>
-          <li>provide screen-reader-friendly assessments</li>
-          <li>avoid making mouse-based visual tasks compulsory when an accessible alternative is possible</li>
-        </ul>
-        <h4>20.2 For low-vision students</h4>
-<ul class="syllabus-list">
-          <li>provide enlarged text where possible</li>
-          <li>use high-contrast report themes</li>
-          <li>explain visual elements verbally</li>
-          <li>allow display magnification</li>
-          <li>use readable fonts</li>
-          <li>avoid small labels</li>
-          <li>provide accessible written notes</li>
-          <li>share datasets that can be inspected using Excel</li>
-        </ul>
-        <h4>20.3 For students with other disabilities</h4>
-<ul class="syllabus-list">
-          <li>provide flexible learning methods</li>
-          <li>share recordings and written notes</li>
-          <li>use clear and structured instructions</li>
-          <li>allow additional time where appropriate</li>
-          <li>provide keyboard-accessible materials</li>
-          <li>use captions for instructional videos</li>
-          <li>offer alternative methods for project submission</li>
-        </ul>
-        <h4>Module 21: Important note on Power BI accessibility</h4>
-        <h4>21.1 The opening statement</h4>
-        <p>Power BI Desktop does not provide a fully equivalent screen-reader experience for every report-authoring operation. Some visualisation configuration, layout editing, dragging and dropping, and chart interpretation may require sighted assistance or alternative workflows.</p>
-        <h4>21.2 The seven-point inclusive teaching approach</h4>
-<ul class="syllabus-list">
-          <li>teach the underlying data concepts to all students</li>
-          <li>teach keyboard and screen-reader navigation wherever it is supported</li>
-          <li>use Excel and Power Query for accessible data preparation</li>
-          <li>provide structured data and formula-based exercises</li>
-          <li>use accessible tables and text-based reporting alternatives</li>
-          <li>evaluate students on data analysis and business understanding, not simply their ability to arrange visual objects</li>
-          <li>test the latest Power BI version with the student’s actual screen reader before promising that a particular operation is accessible</li>
-        </ul>
-        <h4>21.3 The closing line</h4>
-        <p>The goal is to ensure that visually impaired learners can develop meaningful data analytics skills without hiding the limitations of the software.</p>
-        <h4>This week’s assessed work: P2, HR analytics and P3, Student performance analysis.</h4>
-        <p>The</p>
-        <p>brief, the deliverable and the marking criteria are set out in full under The five projects.</p>
-        <h3>Week 8</h3>
-        <h4>This week’s assessed work: P4, Personal finance analysis and P5, Accessible business</h4>
-        <h4>report.</h4>
-        <p>The brief, the deliverable and the marking criteria are set out in full under The five</p>
-        <p>projects.</p>
-        <h2>The five projects</h2>
-        <p>The five projects are a ladder. Each one removes a support and adds a demand, and the five together become the portfolio an employer sees.</p>
-        <h3>P1: Sales analysis</h3>
-        <p>Set in week 5. Due at the end of week 6. The dataset fields: Order ID, Order Date, Customer ID, Product, Category, Quantity, Unit Price, Sales Amount, Profit, Region. The numbered tasks: 1, import the sales dataset; 2, clean the data; 3, identify missing values; 4, create basic measures; 5, calculate total sales; 6, calculate total profit; 7, analyse monthly performance; 8, compare product categories; 9, prepare a sales report.</p>
-<ul class="syllabus-list">
-          <li>Deliverable: The cleaned model, the report, and the accessibility note.</li>
-          <li>Marked on: The figures are right; the report opens keyboard-only; the note is honest.</li>
-          <li>Time: 12 hours.</li>
-        </ul>
-        <h3>P2: HR analytics</h3>
-        <p>Set in week 6. Due at the end of week 7. The dataset fields: Employee ID, Employee Name, Department, Designation, Joining Date, Salary, Gender, Employment Status. The numbered tasks: 1, import employee data; 2, clean employee records; 3, calculate total employees; 4, analyse department-wise employees; 5, calculate average salary; 6, analyse employee joining trends; 7, create an HR report.</p>
-<ul class="syllabus-list">
-          <li>Deliverable: The cleaned model, the report, and the accessibility note.</li>
-          <li>Marked on: The figures are right; the report opens keyboard-only; the note is honest.</li>
-          <li>Time: 12 hours.</li>
-        </ul>
-        <h3>P3: Student performance analysis</h3>
-        <p>Set in week 6. Due at the end of week 7. The dataset fields: Student ID, Student Name, Course, Subject, Marks, Attendance, Grade. The numbered tasks: 1, import student data; 2, clean the dataset; 3, calculate average marks; 4, identify the highest and lowest marks; 5, analyse subject-wise performance; 6, analyse attendance; 7, prepare a student performance report.</p>
-<ul class="syllabus-list">
-          <li>Deliverable: The cleaned model, the report, and the accessibility note.</li>
-          <li>Marked on: The figures are right; the report opens keyboard-only; the note is honest.</li>
-          <li>Time: 12 hours.</li>
-        </ul>
-        <h3>P4: Personal finance analysis</h3>
-        <p>Set in week 7. Due at the end of week 8. The dataset fields: Transaction ID, Date, Category, Income, Expense, Payment Method, Description. The numbered tasks: 1, import the financial records; 2, separate income and expenses; 3, calculate total income; 4, calculate total expenses; 5, calculate net savings; 6, analyse monthly expenses; 7, compare expense categories; 8, prepare a financial report.</p>
-<ul class="syllabus-list">
-          <li>Deliverable: The cleaned model, the report, and the accessibility note.</li>
-          <li>Marked on: The figures are right; the report opens keyboard-only; the note is honest.</li>
-          <li>Time: 12 hours.</li>
-        </ul>
-        <h3>P5: Accessible business report</h3>
-        <p>Set in week 7. Due at the end of week 8. The fifth project, the one the course is built around. The report must consider screen-reader users, keyboard-only users, low-vision users, users who need high contrast and users who benefit from accessible tables. Students must document any visualisations that could not be accessed effectively and provide alternative ways to communicate the same information.</p>
-<ul class="syllabus-list">
-          <li>Deliverable: The published report, the data tables behind each visual, and the accessibility note.</li>
-          <li>Marked on: Every figure is right; the report is usable keyboard-only; the alternatives are usable; the note names the limitations honestly.</li>
-          <li>Time: 15 hours.</li>
-        </ul>
-        <h2>Assessment and certificate</h2>
-        <p>Weights:</p>
-<ul class="syllabus-list">
-          <li>Coursework, meaning the weekly practical work and the projects: 40 percent.</li>
-          <li>Final practical, a task done live or recorded with a time limit: 30 percent.</li>
-          <li>Spoken walkthrough and questions on one project: 20 percent.</li>
-          <li>Attendance and participation: 10 percent.</li>
-          <li>Total: 100 percent.</li>
-        </ul>
-        <p>The pass rule:</p>
-<ul class="syllabus-list">
-          <li>40 percent or more overall, and</li>
-          <li>at least 40 percent on the final practical, and</li>
-          <li>at least one of the five projects completed and presented.</li>
-        </ul>
-        <p>Grades: Pass 40 to 54. Merit 55 to 69. Distinction 70 and above. The score is printed on the certificate, not only the grade. Feedback is spoken and comes within three days of each piece of work. The final practical is a timed task on an unseen sales workbook: import, clean, model, three measures, one accessible report page and a keyboard-only walkthrough, with the examiner hearing the screen reader output. The certificate states the course name and level, the length and total hours, the date of completion, the overall score and grade, the assessment method in one line, the five project titles, a certificate ID, and the address accessibleknowledgehub@gmail.com for an employer to verify it.</p>
-        <h2>Accessibility</h2>
-<ul class="syllabus-list">
-          <li>The screen reader is on from the first minute of the first class. No lesson begins with “look at the screen”.</li>
-          <li>NVDA is the default; the JAWS route is given wherever the keys or the announcements differ.</li>
-          <li>Every task is keyboard only, taught as keys named aloud in order.</li>
-          <li>The student is taught to hear the context: the pane you are in, the table, column and field names the screen reader announces, the visual or tile that has focus, and the value in the field you are editing</li>
-          <li>Every handout is a tagged PDF or a Word file with real headings. Every chart, image or diagram that carries meaning has alt text, and the course teaches the student to write it.</li>
-          <li>Versions are pinned: Windows 11, Microsoft Power BI Desktop from the official Microsoft download page, Microsoft Excel, NVDA 2024 or later, JAWS 2024 or later, Windows Narrator and Windows Magnifier, and a Microsoft 365 account where the course reaches the Power BI Service.</li>
-          <li>Extra time of 25 percent is given in every assessment by default, and more on request.</li>
-          <li>The final practical is done in the tool itself, with the examiner hearing the screen reader output. No task needs a mouse, colour, drag and drop, or an image-only question.</li>
-          <li>Class recordings and a written summary of each class are provided.</li>
-        </ul>
-        <p>Accessible Study Hub exists to teach this subject to visually impaired people, low vision people and people with disabilities. Every class in this course is built so that a visually impaired or low vision student can follow it from the first minute without asking for an exception: the screen reader is on, the keyboard does the work, and the material is written to be heard.</p>
-        <h2>What comes next</h2>
-        <p>Power BI Advanced and Power BI Complete take the same model into larger datasets, publishing and security. Excel Advanced covers the spreadsheet side, and SQL Complete covers fixing the data before it reaches a workbook.</p>
-        <h2>Disclaimer</h2>
-        <p>This course is for education. It is not advice, and nothing in it is a recommendation to act in any particular way. Every decision a student takes with what they learn here is their own.</p>
-        <h2>The course completion block</h2>
-        <p>The block, with the provider line corrected to Accessible Study Hub as it is throughout this syllabus, and the twelve weeks shown as the suggested study plan rather than as the length of the course:</p>
-<ul class="syllabus-list">
-          <li>Course name: Microsoft Power BI Basic.</li>
-          <li>Provider: Accessible Study Hub.</li>
-          <li>Suggested study plan: twelve weeks.</li>
-          <li>Level: beginner.</li>
-          <li>Final project: sales, HR, student performance or personal finance analysis.</li>
-          <li>Certificate criteria: completion of the training modules; submission of practical assignments; completion of the final project; successful completion of the assessment.</li>
-          <li>The final course objective: to introduce people with disabilities, especially blind and visually impaired learners, to Microsoft Power BI and business intelligence, enabling them to develop foundational data analysis skills, understand business reports and prepare for further learning in data analytics.</li>
-        </ul>
-        <h2>Contact and credits</h2>
-        <p>Accessible Study Hub, Hyderabad, India Email: accessibleknowledgehub@gmail.com Prepared by Vishal Jain.</p>
+      <div class="course-buy">
+        <p class="course-price"><span class="visually-hidden">Rupees </span><span aria-hidden="true">Rs </span>3,000 <span class="price-mode">live with a group</span></p>
+        <p class="course-price"><span class="visually-hidden">Rupees </span><span aria-hidden="true">Rs </span>2,000 <span class="price-mode">recorded</span></p>
+        <!-- [BUY NOW BUTTON] Stage 3: a link to the enrolment form with this course and mode already filled in, plus "Or enrol by email" beside it. -->
+      </div>
+      <div class="course-tabs" data-course-tabs>
+        <div class="tablist" role="tablist" aria-label="Course sections">
+          <button type="button" role="tab" id="tab-overview" aria-controls="panel-overview" aria-selected="true" tabindex="0">Overview</button>
+          <button type="button" role="tab" id="tab-content" aria-controls="panel-content" aria-selected="false" tabindex="-1">Content</button>
+          <button type="button" role="tab" id="tab-projects" aria-controls="panel-projects" aria-selected="false" tabindex="-1">Projects</button>
+          <button type="button" role="tab" id="tab-assignments" aria-controls="panel-assignments" aria-selected="false" tabindex="-1">Assignments</button>
+        </div>
+        <div class="tabpanel" role="tabpanel" id="panel-overview" aria-labelledby="tab-overview" tabindex="0">
+          <h2>Overview</h2>
+          <h3>About this course</h3>
+          <p>This course covers Microsoft Power BI Basic, the beginner-level course for people with disabilities and visually impaired learners. It runs in the twenty-one modules in this order, from data analytics and business intelligence through Power BI itself, accessibility, data sources, Power Query, data modelling, DAX, visualisation, reports, dashboards, the Power BI Service, the five projects, the final assessment, the schedule, the tools, the twenty learning outcomes, the teaching methodology and the accessibility note. Module 5, accessibility in Power BI, is a core module of the programme, and the whole course is taught keyboard-first with a screen reader.</p>
+          <h3>Course at a glance</h3>
+<ul class="syllabus-list">
+            <li>Course: Power BI Basic</li>
+            <li>Group: Data and Programming</li>
+            <li>Provider: Accessible Study Hub</li>
+            <li>Level: Basic</li>
+            <li>Length: 2 months, 8 weeks</li>
+            <li>Total hours: about 135 hours of student work, of which 40 are live class hours</li>
+            <li>Classes: five one-hour classes a week, Monday to Friday, so 5 live hours a week</li>
+            <li>Weekend: Saturday and Sunday are for the week’s assignment. There are no classes at the weekend.</li>
+            <li>Class length: one hour</li>
+            <li>Modules: 21, with the integration inside the final assessment module, three a week across seven weeks and the last week for the projects and the final assessment</li>
+            <li>Format: taught screen-reader first and keyboard only, and taken live, recorded, or one to one</li>
+            <li>Screen readers: NVDA 2024 or later on Windows 11, with the JAWS 2024 route given wherever the keys differ</li>
+            <li>Class size: 12 to 15 students</li>
+            <li>Teacher ratio: one teacher to 12 students, plus a teaching assistant above 12</li>
+            <li>Coursework: one piece of assessed work every week, taken from the practical exercise attached to that week’s modules, and five projects of which the student completes at least one</li>
+            <li>Fee: Rs 3,000 live</li>
+            <li>Recorded: Rs 2,000</li>
+            <li>Self coaching, one to one: Rs 4,000</li>
+            <li>Status: Coming Soon</li>
+          </ul>
+          <h3>Three ways to take this course</h3>
+<ul class="syllabus-list">
+            <li>Recorded. The classes are watched at any time, to suit the student’s own schedule.</li>
+            <li>Live stream with other members. The class runs live with a group, and the timing is decided by what suits the majority of that group.</li>
+            <li>Self coaching, one to one. The student works at a time they choose, to their own schedule, with the teacher to themselves.</li>
+          </ul>
+          <p>The three fees are in Course at a glance.</p>
+          <h3>Course introduction</h3>
+          <p>Data analytics is the work of turning raw records into answers a business can act on. Business intelligence is the system that delivers those answers to the people who decide: the sales figure for the month, the product that is not selling, the branch that is over budget. Power BI is Microsoft’s tool for that work. Data comes in from Excel, a CSV file or a database, is cleaned in Power Query, is given a shape in the data model, is measured in DAX, and is then shown as a report and a dashboard. This course takes a beginner through that whole path on Windows, keyboard-first, with a screen reader. It is honest about the limits: Power BI is a visual tool, and some of its visual work remains hard or impossible with a screen reader. The course teaches what is accessible, teaches the alternatives, and asks the student to record what could not be reached.</p>
+          <h3>What you will be able to do</h3>
+<ul class="syllabus-list">
+            <li>Explain the fundamentals of data analytics.</li>
+            <li>Understand business intelligence.</li>
+            <li>Identify Power BI components.</li>
+            <li>Install and open Power BI Desktop.</li>
+            <li>Navigate the application using supported keyboard commands.</li>
+            <li>Connect Excel and CSV data.</li>
+            <li>Understand rows, columns and data types.</li>
+            <li>Clean and transform data using Power Query.</li>
+            <li>Understand basic data modelling.</li>
+            <li>Create simple relationships.</li>
+            <li>Understand basic DAX formulas.</li>
+            <li>Create measures and calculated columns.</li>
+            <li>Understand common visualisations.</li>
+            <li>Create basic reports.</li>
+            <li>Use filters and slicers.</li>
+            <li>Understand dashboards.</li>
+            <li>Publish reports where permitted.</li>
+            <li>Apply accessibility principles.</li>
+            <li>Complete beginner-level data analysis projects.</li>
+            <li>Build a foundation for advanced Power BI training.</li>
+          </ul>
+          <h3>Prerequisites</h3>
+<ul class="syllabus-list">
+            <li>You can use a computer and a keyboard, or you have passed Basic Computer.</li>
+            <li>You can open and edit a spreadsheet in Microsoft Excel.</li>
+            <li>You have Windows 11 and permission to install Power BI Desktop.</li>
+            <li>You have NVDA, JAWS or Windows Narrator installed, and you can move around Windows with it.</li>
+            <li>No previous data or programming experience is needed.</li>
+          </ul>
+          <h3>How the course is taught</h3>
+<ul class="syllabus-list">
+            <li>Every class is demonstrated live with the screen reader speaking, and the student follows along on their own machine.</li>
+            <li>Every task is taught from the keyboard, with the keys named aloud in order. Nothing depends on a mouse, on colour, or on seeing the screen.</li>
+            <li>NVDA is the default screen reader. Where JAWS needs a different key or a different setting, both routes are given.</li>
+            <li>Every module carries a practice task in the tool. The modules in a week give that week’s practice, and the week’s single piece of assessed work is set out separately below them.</li>
+            <li>Every week carries one piece of assessed work. It is marked within three days with spoken feedback that names one thing to keep and one thing to change.</li>
+            <li>A failed project may be resubmitted once, within a week, and the resubmission is marked rather than the first attempt.</li>
+            <li>The student receives every handout as a tagged PDF or a Word file with real headings, so it can be navigated by heading with a screen reader.</li>
+          </ul>
+          <h3>Accessibility</h3>
+<ul class="syllabus-list">
+            <li>The screen reader is on from the first minute of the first class. No lesson begins with “look at the screen”.</li>
+            <li>NVDA is the default; the JAWS route is given wherever the keys or the announcements differ.</li>
+            <li>Every task is keyboard only, taught as keys named aloud in order.</li>
+            <li>The student is taught to hear the context: the pane you are in, the table, column and field names the screen reader announces, the visual or tile that has focus, and the value in the field you are editing</li>
+            <li>Every handout is a tagged PDF or a Word file with real headings. Every chart, image or diagram that carries meaning has alt text, and the course teaches the student to write it.</li>
+            <li>Versions are pinned: Windows 11, Microsoft Power BI Desktop from the official Microsoft download page, Microsoft Excel, NVDA 2024 or later, JAWS 2024 or later, Windows Narrator and Windows Magnifier, and a Microsoft 365 account where the course reaches the Power BI Service.</li>
+            <li>Extra time of 25 percent is given in every assessment by default, and more on request.</li>
+            <li>The final practical is done in the tool itself, with the examiner hearing the screen reader output. No task needs a mouse, colour, drag and drop, or an image-only question.</li>
+            <li>Class recordings and a written summary of each class are provided.</li>
+          </ul>
+          <p>Accessible Study Hub exists to teach this subject to visually impaired people, low vision people and people with disabilities. Every class in this course is built so that a visually impaired or low vision student can follow it from the first minute without asking for an exception: the screen reader is on, the keyboard does the work, and the material is written to be heard.</p>
+          <h3>What comes next</h3>
+          <p>Power BI Advanced and Power BI Complete take the same model into larger datasets, publishing and security. Excel Advanced covers the spreadsheet side, and SQL Complete covers fixing the data before it reaches a workbook.</p>
+          <h3>The course completion block</h3>
+          <p>The block, with the provider line corrected to Accessible Study Hub as it is throughout this syllabus, and the twelve weeks shown as the suggested study plan rather than as the length of the course:</p>
+<ul class="syllabus-list">
+            <li>Course name: Microsoft Power BI Basic.</li>
+            <li>Provider: Accessible Study Hub.</li>
+            <li>Suggested study plan: twelve weeks.</li>
+            <li>Level: beginner.</li>
+            <li>Final project: sales, HR, student performance or personal finance analysis.</li>
+            <li>Certificate criteria: completion of the training modules; submission of practical assignments; completion of the final project; successful completion of the assessment.</li>
+            <li>The final course objective: to introduce people with disabilities, especially blind and visually impaired learners, to Microsoft Power BI and business intelligence, enabling them to develop foundational data analysis skills, understand business reports and prepare for further learning in data analytics.</li>
+          </ul>
+        </div>
+        <div class="tabpanel" role="tabpanel" id="panel-content" aria-labelledby="tab-content" tabindex="0">
+          <h2>Content</h2>
+          <h3>Course outline</h3>
+          <p>The course runs for 8 weeks and 40 one-hour classes, and the 21 modules run three a week across seven weeks, with the last week for the projects and the final assessment, so the outline below shows the week each module starts. Classes run Monday to Friday, and Saturday and Sunday are for the week’s assignment. Module 1 is the introduction and starts from zero; the last module is integration, where no new technique is taught and the hardest task is done end to end.</p>
+            <h4>Week 1</h4>
+            <h5>Module 1: Introduction to data analytics</h5>
+            <h5>1.1 Understanding data</h5>
+<ul class="syllabus-list">
+            <li>meaning of data</li>
+            <li>definition of data</li>
+            <li>importance of data in business</li>
+            <li>types of data: structured, unstructured and semi-structured</li>
+            <li>quantitative data</li>
+            <li>qualitative data</li>
+            <li>primary data</li>
+            <li>secondary data</li>
+          </ul>
+            <h5>1.2 Understanding information</h5>
+<ul class="syllabus-list">
+            <li>meaning of information</li>
+            <li>the difference between data and information</li>
+            <li>the characteristics of useful information: accuracy, relevance, completeness, timeliness and reliability</li>
+          </ul>
+            <h5>1.3 Introduction to data analytics</h5>
+<ul class="syllabus-list">
+            <li>meaning of data analytics</li>
+            <li>definition of data analytics</li>
+            <li>importance of data analytics</li>
+            <li>the role of data analytics in business</li>
+            <li>data-driven decision-making</li>
+            <li>business problem-solving through data</li>
+          </ul>
+            <h5>1.4 Types of data analytics</h5>
+<ul class="syllabus-list">
+            <li>descriptive analytics, what happened</li>
+            <li>diagnostic analytics, why it happened</li>
+            <li>predictive analytics, what may happen</li>
+            <li>prescriptive analytics, what should we do</li>
+          </ul>
+            <h5>1.5 Applications of data analytics</h5>
+<ul class="syllabus-list">
+            <li>banking</li>
+            <li>finance</li>
+            <li>healthcare</li>
+            <li>education</li>
+            <li>retail</li>
+            <li>human resources</li>
+            <li>marketing</li>
+            <li>manufacturing</li>
+            <li>e-commerce</li>
+            <li>stock market research</li>
+          </ul>
+            <h5>Practice in the tool:</h5>
+          <p>take a sample sales dataset and identify total sales, the number of</p>
+          <p>customers, the highest-selling product, the lowest-selling product and monthly sales</p>
+            <h5>Module 2: Introduction to business intelligence</h5>
+            <h5>2.1 Meaning of business intelligence</h5>
+          <p>Business Intelligence (BI) refers to the processes, technologies and tools used to collect, organise, analyse and present business information to support better decision-making.</p>
+            <h5>2.2 Importance of business intelligence</h5>
+<ul class="syllabus-list">
+            <li>it helps businesses understand performance</li>
+            <li>identifies business trends</li>
+            <li>improves decision-making</li>
+            <li>tracks revenue and expenses</li>
+            <li>identifies customer behaviour</li>
+            <li>measures employee performance</li>
+            <li>supports business planning</li>
+          </ul>
+            <h5>2.3 The business intelligence process</h5>
+<ul class="syllabus-list">
+            <li>data collection</li>
+            <li>data cleaning</li>
+            <li>data transformation</li>
+            <li>data modelling</li>
+            <li>data analysis</li>
+            <li>data visualisation</li>
+            <li>report preparation</li>
+            <li>decision-making</li>
+          </ul>
+            <h5>2.4 Introduction to business intelligence tools, and the purpose of each</h5>
+<ul class="syllabus-list">
+            <li>Microsoft Power BI</li>
+            <li>Microsoft Excel</li>
+            <li>Tableau</li>
+            <li>Looker Studio</li>
+            <li>Qlik</li>
+          </ul>
+            <h5>2.5 The difference between Excel and Power BI</h5>
+<ul class="syllabus-list">
+            <li>data handling</li>
+            <li>data volume</li>
+            <li>data transformation</li>
+            <li>data modelling</li>
+            <li>visualisation</li>
+            <li>reporting</li>
+            <li>dashboard creation</li>
+            <li>automation and sharing</li>
+          </ul>
+            <h5>Practice in the tool:</h5>
+          <p>identify five business problems that can be solved using business</p>
+          <p>intelligence</p>
+            <h5>Module 3: Introduction to Microsoft Power BI</h5>
+            <h5>3.1 What Microsoft Power BI is</h5>
+          <p>Microsoft Power BI is a business intelligence and data visualisation platform used to connect to data, transform it, analyse it and create interactive reports and dashboards.</p>
+            <h5>3.2 Why learn Power BI</h5>
+<ul class="syllabus-list">
+            <li>business data analysis</li>
+            <li>financial reporting</li>
+            <li>sales analysis</li>
+            <li>HR analytics</li>
+            <li>marketing analytics</li>
+            <li>inventory management</li>
+            <li>customer analysis</li>
+            <li>management reporting</li>
+          </ul>
+            <h5>3.3 Components of Power BI</h5>
+<ul class="syllabus-list">
+            <li>Power BI Desktop, a Windows application used to connect to data, transform information, create data models and build reports</li>
+            <li>Power BI Service, an online platform used to publish, share, manage and collaborate on Power BI content</li>
+            <li>Power BI Mobile, the mobile applications used to access reports and dashboards on supported devices</li>
+            <li>Power BI Report Builder, a tool for creating paginated reports</li>
+            <li>Power BI Gateway, a service that can securely connect supported on-premises data sources to Power BI cloud services</li>
+          </ul>
+            <h5>3.4 The Power BI workflow</h5>
+<ul class="syllabus-list">
+            <li>connect to data</li>
+            <li>import or connect to a data source</li>
+            <li>clean the data</li>
+            <li>transform the data</li>
+            <li>create relationships</li>
+            <li>write calculations</li>
+            <li>create reports</li>
+            <li>publish and share reports where permitted</li>
+          </ul>
+            <h5>Practice in the tool:</h5>
+          <p>draw or explain the complete Power BI workflow using a simple business</p>
+          <p>example</p>
+            <h5>This week’s assessed work: Practical exercises one to three.</h5>
+          <p>Take the sample sales</p>
+          <p>dataset and identify total sales, the number of customers, the highest-selling product, the lowest-selling product and monthly sales. Identify five business problems that can be solved using business intelligence. Draw or explain the complete Power BI workflow on a simple business example. Deliverable: The finished work and a one-line note on what it taught you. Marked on: It is complete; it works with a screen reader; the note is honest.</p>
+            <h4>Week 2</h4>
+            <h5>Module 4: Installation and the Power BI environment</h5>
+            <h5>4.1 System requirements</h5>
+<ul class="syllabus-list">
+            <li>a supported Windows operating system</li>
+            <li>a compatible processor</li>
+            <li>sufficient RAM</li>
+            <li>available storage</li>
+            <li>an internet connection for downloading and for online services</li>
+            <li>an appropriate Microsoft account where one is required</li>
+            <li>check the current official Microsoft requirements before installing</li>
+          </ul>
+            <h5>4.2 Installing Power BI Desktop</h5>
+<ul class="syllabus-list">
+            <li>understanding the official download page</li>
+            <li>downloading Power BI Desktop</li>
+            <li>installing the application</li>
+            <li>opening Power BI Desktop</li>
+            <li>understanding the welcome screen</li>
+            <li>checking for application updates</li>
+          </ul>
+            <h5>4.3 Understanding the Power BI interface</h5>
+<ul class="syllabus-list">
+            <li>the Home ribbon</li>
+            <li>the Insert ribbon</li>
+            <li>the Modelling ribbon</li>
+            <li>the View ribbon</li>
+            <li>the Help ribbon</li>
+            <li>report view</li>
+            <li>table view</li>
+            <li>model view</li>
+            <li>the Data pane</li>
+            <li>the Visualisations pane</li>
+            <li>the Filters pane</li>
+            <li>the formula bar</li>
+            <li>the status bar</li>
+          </ul>
+            <h5>4.4 Power BI file formats</h5>
+<ul class="syllabus-list">
+            <li>PBIX, the Power BI Desktop report file</li>
+            <li>PBIT, the Power BI Desktop template file</li>
+            <li>CSV, comma-separated values</li>
+            <li>XLSX, an Excel workbook</li>
+            <li>JSON, JavaScript Object Notation</li>
+            <li>TXT, a text file</li>
+          </ul>
+            <h5>Practice in the tool:</h5>
+          <p>open Power BI Desktop and identify the major interface components</p>
+            <h5>Module 5: Accessibility in Power BI</h5>
+            <h5>5.0 A core module of the programme. A caution</h5>
+          <p>Power BI is primarily a visual analytics environment. Some tasks, especially creating and arranging visualisations, may remain difficult or inaccessible to screen-reader users. Accessibility depends on the version, report design, visual type, browser and assistive technology. The course will teach accessible workflows and help students identify both accessible features and limitations.</p>
+            <h5>5.1 Understanding digital accessibility</h5>
+<ul class="syllabus-list">
+            <li>meaning of accessibility</li>
+            <li>the importance of accessible technology</li>
+            <li>inclusive education</li>
+            <li>digital inclusion</li>
+            <li>accessibility in data analytics</li>
+            <li>the barriers faced by people with disabilities</li>
+          </ul>
+            <h5>5.2 Understanding visual impairment</h5>
+<ul class="syllabus-list">
+            <li>blindness</li>
+            <li>low vision</li>
+            <li>screen magnification needs</li>
+            <li>screen-reader requirements</li>
+            <li>high-contrast preferences</li>
+            <li>keyboard-only interaction</li>
+          </ul>
+            <h5>5.3 Screen readers</h5>
+<ul class="syllabus-list">
+            <li>an introduction to JAWS</li>
+            <li>NVDA</li>
+            <li>Windows Narrator</li>
+            <li>and what to learn in each: screen-reader activation</li>
+            <li>reading commands</li>
+            <li>navigation commands</li>
+            <li>heading navigation</li>
+            <li>table navigation</li>
+            <li>form navigation</li>
+            <li>dialogue navigation</li>
+            <li>reading labels and descriptions</li>
+          </ul>
+            <h5>5.4 Keyboard accessibility</h5>
+<ul class="syllabus-list">
+            <li>navigating Power BI without a mouse</li>
+            <li>using Tab and Shift and Tab</li>
+            <li>using Enter and Space</li>
+            <li>using the arrow keys</li>
+            <li>navigating ribbon commands</li>
+            <li>accessing menus</li>
+            <li>moving between panes</li>
+            <li>understanding keyboard focus</li>
+            <li>recognising inaccessible controls, using the built-in keyboard shortcuts and accessibility documentation as the reference, and knowing that shortcuts differ across application versions</li>
+          </ul>
+            <h5>5.5 Accessible Power BI reports</h5>
+<ul class="syllabus-list">
+            <li>adding meaningful report titles</li>
+            <li>using descriptive page names</li>
+            <li>writing meaningful visual titles</li>
+            <li>adding alternative text to the visuals that support it</li>
+            <li>providing sufficient colour contrast</li>
+            <li>avoiding colour-only communication</li>
+            <li>using clear labels</li>
+            <li>providing data tables where they are useful</li>
+            <li>avoiding unnecessary visual clutter</li>
+            <li>maintaining a logical reading order</li>
+          </ul>
+            <h5>5.6 Accessibility for low-vision users</h5>
+<ul class="syllabus-list">
+            <li>increasing Windows display scaling</li>
+            <li>using screen magnification</li>
+            <li>adjusting display resolution</li>
+            <li>using high-contrast themes</li>
+            <li>selecting readable font sizes</li>
+            <li>avoiding small labels</li>
+            <li>using clear visual distinctions</li>
+            <li>testing reports at different zoom levels</li>
+          </ul>
+            <h5>5.7 Accessibility for blind users</h5>
+<ul class="syllabus-list">
+            <li>understanding screen-reader announcements</li>
+            <li>accessing the available data tables</li>
+            <li>reading accessible visual information</li>
+            <li>understanding visual descriptions</li>
+            <li>using keyboard navigation</li>
+            <li>working with the underlying structured data</li>
+            <li>using Excel and Power BI together</li>
+            <li>identifying when a visual cannot be accessed effectively</li>
+          </ul>
+            <h5>5.8 Creating inclusive reports</h5>
+<ul class="syllabus-list">
+            <li>colour contrast</li>
+            <li>meaningful headings</li>
+            <li>logical reading order</li>
+            <li>descriptive alternative text</li>
+            <li>accessible tables</li>
+            <li>clear data labels</li>
+            <li>consistent layouts</li>
+            <li>avoiding excessive decoration</li>
+          </ul>
+            <h5>5.9 Accessibility testing</h5>
+<ul class="syllabus-list">
+            <li>test reports with keyboard-only navigation</li>
+            <li>JAWS</li>
+            <li>NVDA</li>
+            <li>Windows Narrator</li>
+            <li>Windows Magnifier</li>
+            <li>high-contrast settings</li>
+          </ul>
+            <h5>Practice in the tool:</h5>
+          <p>open a sample Power BI report and identify at least five accessibility</p>
+          <p>improvements</p>
+            <h5>Module 6: Connecting data sources</h5>
+            <h5>6.1 Introduction to data sources</h5>
+          <p>A data source is the location from which Power BI obtains information.</p>
+            <h5>6.2 Common data sources</h5>
+<ul class="syllabus-list">
+            <li>Microsoft Excel</li>
+            <li>CSV files</li>
+            <li>text files</li>
+            <li>SQL Server</li>
+            <li>web sources</li>
+            <li>SharePoint</li>
+            <li>OneDrive</li>
+            <li>folder connections</li>
+            <li>other supported databases</li>
+          </ul>
+            <h5>6.3 Importing Excel data</h5>
+<ul class="syllabus-list">
+            <li>opening Power BI Desktop</li>
+            <li>selecting Get Data</li>
+            <li>selecting Excel workbook</li>
+            <li>browsing for a workbook</li>
+            <li>selecting the required sheet or table</li>
+            <li>previewing the data</li>
+            <li>loading the data</li>
+            <li>opening the Power Query Editor</li>
+          </ul>
+            <h5>6.4 Importing CSV data</h5>
+<ul class="syllabus-list">
+            <li>understanding CSV files</li>
+            <li>opening CSV files in Power BI</li>
+            <li>understanding delimiters</li>
+            <li>handling headers</li>
+            <li>checking column names</li>
+            <li>loading the data</li>
+          </ul>
+            <h5>6.5 Import and DirectQuery</h5>
+<ul class="syllabus-list">
+            <li>import mode, where the data is loaded into the Power BI model</li>
+            <li>DirectQuery mode, where Power BI queries the underlying supported data source when users interact with reports</li>
+            <li>the differences between the two modes</li>
+            <li>performance considerations</li>
+            <li>data freshness</li>
+            <li>limitations</li>
+            <li>when each mode may be appropriate</li>
+          </ul>
+            <h5>6.6 Live connections</h5>
+<ul class="syllabus-list">
+            <li>the meaning of live connections</li>
+            <li>connecting to supported semantic models</li>
+            <li>understanding the connection limitations</li>
+          </ul>
+            <h5>Practice in the tool:</h5>
+          <p>import an Excel sales workbook and a CSV customer file into Power BI</p>
+            <h5>This week’s assessed work: Practical exercises four and five.</h5>
+          <p>Open Power BI Desktop and</p>
+          <p>identify the major interface components. Then open a sample Power BI report and identify at least five accessibility improvements. Deliverable: The finished work and a one-line note on what it taught you. Marked on: It is complete; it works with a screen reader; the note is honest.</p>
+            <h4>Week 3</h4>
+            <h5>Module 7: Understanding data structure</h5>
+            <h5>7.1 Rows and columns</h5>
+<ul class="syllabus-list">
+            <li>the meaning of rows</li>
+            <li>the meaning of columns</li>
+            <li>the meaning of records</li>
+            <li>the meaning of fields</li>
+            <li>column headers</li>
+            <li>data values</li>
+          </ul>
+            <h5>7.2 Data types</h5>
+<ul class="syllabus-list">
+            <li>text</li>
+            <li>whole number</li>
+            <li>decimal number</li>
+            <li>fixed decimal number</li>
+            <li>date</li>
+            <li>date and time</li>
+            <li>time</li>
+            <li>boolean</li>
+            <li>currency-related numeric formats</li>
+          </ul>
+            <h5>7.3 Understanding tables</h5>
+<ul class="syllabus-list">
+            <li>the meaning of tables</li>
+            <li>table names</li>
+            <li>column names</li>
+            <li>primary keys</li>
+            <li>foreign keys</li>
+            <li>unique values</li>
+            <li>duplicate records</li>
+            <li>missing values</li>
+          </ul>
+            <h5>7.4 Understanding dataset quality</h5>
+<ul class="syllabus-list">
+            <li>accuracy</li>
+            <li>consistency</li>
+            <li>completeness</li>
+            <li>validity</li>
+            <li>uniqueness</li>
+            <li>timeliness</li>
+          </ul>
+            <h5>Practice in the tool:</h5>
+          <p>examine a sales dataset and identify its rows, columns, data types and</p>
+          <p>missing values</p>
+            <h5>Module 8: Power Query: data cleaning and transformation</h5>
+            <h5>8.1 Introduction to Power Query</h5>
+          <p>Power Query is the data preparation and transformation tool used in Power BI and other Microsoft products.</p>
+            <h5>8.2 The Power Query Editor</h5>
+<ul class="syllabus-list">
+            <li>the query list</li>
+            <li>the data preview</li>
+            <li>Applied Steps</li>
+            <li>the formula bar</li>
+            <li>query settings</li>
+            <li>the Home tab</li>
+            <li>the Transform tab</li>
+            <li>the Add Column tab</li>
+            <li>the View tab</li>
+          </ul>
+            <h5>8.3 Basic data cleaning</h5>
+<ul class="syllabus-list">
+            <li>removing blank rows</li>
+            <li>removing duplicate rows</li>
+            <li>replacing values</li>
+            <li>renaming columns</li>
+            <li>removing unnecessary columns</li>
+            <li>filtering rows</li>
+            <li>sorting records</li>
+            <li>promoting headers</li>
+            <li>changing data types</li>
+          </ul>
+            <h5>8.4 Text transformation</h5>
+<ul class="syllabus-list">
+            <li>uppercase</li>
+            <li>lowercase</li>
+            <li>capitalise each word</li>
+            <li>trim spaces</li>
+            <li>clean text</li>
+            <li>replace text</li>
+            <li>extract text</li>
+            <li>split columns</li>
+            <li>merge columns</li>
+          </ul>
+            <h5>8.5 Number transformation</h5>
+<ul class="syllabus-list">
+            <li>rounding</li>
+            <li>absolute values</li>
+            <li>addition</li>
+            <li>subtraction</li>
+            <li>multiplication</li>
+            <li>division</li>
+            <li>percentage calculations</li>
+          </ul>
+            <h5>8.6 Date transformation</h5>
+<ul class="syllabus-list">
+            <li>extracting the year</li>
+            <li>extracting the month</li>
+            <li>extracting the day</li>
+            <li>the month name</li>
+            <li>the day name</li>
+            <li>date differences</li>
+            <li>creating date-related columns</li>
+          </ul>
+            <h5>8.7 Adding columns</h5>
+<ul class="syllabus-list">
+            <li>custom columns</li>
+            <li>conditional columns</li>
+            <li>index columns</li>
+            <li>duplicate columns</li>
+            <li>calculated columns in Power Query</li>
+          </ul>
+            <h5>8.8 Combining data</h5>
+<ul class="syllabus-list">
+            <li>merge queries</li>
+            <li>append queries</li>
+            <li>understanding join types</li>
+            <li>combining multiple files</li>
+            <li>expanding related columns</li>
+          </ul>
+            <h5>8.9 Applied steps</h5>
+<ul class="syllabus-list">
+            <li>the meaning of applied steps</li>
+            <li>understanding the transformation history</li>
+            <li>editing steps</li>
+            <li>removing steps</li>
+            <li>reordering steps where supported</li>
+            <li>refreshing queries</li>
+          </ul>
+            <h5>8.10 Introduction to the M language</h5>
+<ul class="syllabus-list">
+            <li>the meaning of M</li>
+            <li>the Power Query formula language</li>
+            <li>understanding expressions</li>
+            <li>understanding steps</li>
+            <li>basic M syntax</li>
+            <li>reading simple formulas</li>
+          </ul>
+            <h5>Practice in the tool:</h5>
+          <p>clean a sales dataset: remove duplicate records, remove blank rows,</p>
+          <p>correct the data types, rename columns, remove unnecessary columns and create a month column</p>
+            <h5>Module 9: Introduction to data modelling</h5>
+            <h5>9.1 Meaning of data modelling</h5>
+          <p>Data modelling is the process of organising tables and defining relationships so that information can be analysed correctly.</p>
+            <h5>9.2 Understanding tables in a model</h5>
+<ul class="syllabus-list">
+            <li>fact tables</li>
+            <li>dimension tables</li>
+            <li>the sales table</li>
+            <li>the customer table</li>
+            <li>the product table</li>
+            <li>the date table</li>
+            <li>the employee table</li>
+          </ul>
+            <h5>9.3 Relationships</h5>
+<ul class="syllabus-list">
+            <li>one-to-one</li>
+            <li>one-to-many</li>
+            <li>many-to-one</li>
+            <li>many-to-many</li>
+          </ul>
+            <h5>9.4 Relationship concepts</h5>
+<ul class="syllabus-list">
+            <li>primary keys</li>
+            <li>foreign keys</li>
+            <li>unique identifiers</li>
+            <li>cardinality</li>
+            <li>cross-filter direction</li>
+            <li>active relationships</li>
+            <li>inactive relationships</li>
+          </ul>
+            <h5>9.5 The star schema</h5>
+<ul class="syllabus-list">
+            <li>the meaning of a star schema</li>
+            <li>the fact table</li>
+            <li>the dimension tables</li>
+            <li>the benefits of a star schema</li>
+            <li>simple business examples</li>
+          </ul>
+            <h5>9.6 Understanding model view</h5>
+<ul class="syllabus-list">
+            <li>viewing tables</li>
+            <li>creating relationships</li>
+            <li>editing relationships</li>
+            <li>understanding the relationship lines</li>
+            <li>checking the data model structure</li>
+          </ul>
+            <h5>Practice in the tool:</h5>
+          <p>create a simple sales data model using the sales table, the product table,</p>
+          <p>the customer table and the date table</p>
+            <h5>This week’s assessed work: Practical exercises six to eight.</h5>
+          <p>Import an Excel sales</p>
+          <p>workbook and a CSV customer file. Examine a sales dataset and identify its rows, columns, data types and missing values. Then clean the dataset: remove duplicates, remove blank rows, correct the data types, rename columns, remove unnecessary columns and create a month column. Deliverable: The finished work and a one-line note on what it taught you. Marked on: It is complete; it works with a screen reader; the note is honest.</p>
+            <h4>Week 4</h4>
+            <h5>Module 10: Introduction to DAX</h5>
+            <h5>10.1 What DAX is</h5>
+          <p>Data Analysis Expressions (DAX) is the formula language used in Power BI to create calculations and analyse data.</p>
+            <h5>10.2 Understanding DAX</h5>
+<ul class="syllabus-list">
+            <li>DAX syntax</li>
+            <li>functions</li>
+            <li>operators</li>
+            <li>expressions</li>
+            <li>tables</li>
+            <li>columns</li>
+            <li>measures</li>
+            <li>calculated columns</li>
+          </ul>
+            <h5>10.3 Calculated columns</h5>
+<ul class="syllabus-list">
+            <li>the meaning of calculated columns</li>
+            <li>how they are created</li>
+            <li>row-by-row calculations</li>
+            <li>the example: Total Amount = Sales[Quantity] * Sales[Unit Price]</li>
+          </ul>
+            <h5>10.4 Measures</h5>
+<ul class="syllabus-list">
+            <li>the meaning of measures</li>
+            <li>dynamic calculations</li>
+            <li>aggregations</li>
+            <li>using measures in reports</li>
+          </ul>
+            <h5>10.5 Basic DAX functions, each with an example</h5>
+<ul class="syllabus-list">
+            <li>SUM, which calculates the total of a numeric column, with Total Sales = SUM(Sales[Amount])</li>
+            <li>AVERAGE, which calculates the average of a numeric column, with Average Sales = AVERAGE(Sales[Amount])</li>
+            <li>COUNT, which counts numeric values</li>
+            <li>COUNTA, which counts non-blank values</li>
+            <li>COUNTROWS, which counts the rows in a table, with Total Orders = COUNTROWS(Sales)</li>
+            <li>DISTINCTCOUNT, which counts unique values, with Unique Customers = DISTINCTCOUNT(Sales[CustomerID])</li>
+            <li>MIN, which finds the smallest value</li>
+            <li>MAX, which finds the largest value</li>
+            <li>DIVIDE, which divides one value by another while allowing an alternative result for division by zero, with Profit Margin = DIVIDE([Total Profit], [Total Sales], 0)</li>
+          </ul>
+            <h5>10.6 Basic logical functions</h5>
+<ul class="syllabus-list">
+            <li>IF</li>
+            <li>AND</li>
+            <li>OR</li>
+            <li>SWITCH</li>
+            <li>NOT</li>
+            <li>and the example: Sales Category = IF(Sales[Amount] &gt;= 10000, “High”, “Low”)</li>
+          </ul>
+            <h5>10.7 Basic filter functions</h5>
+<ul class="syllabus-list">
+            <li>an introduction to CALCULATE</li>
+            <li>FILTER</li>
+            <li>ALL</li>
+            <li>VALUES</li>
+          </ul>
+            <h5>10.8 Understanding context</h5>
+<ul class="syllabus-list">
+            <li>row context</li>
+            <li>filter context</li>
+            <li>how report filters affect measures</li>
+            <li>an introduction to context transition</li>
+          </ul>
+            <h5>Practice in the tool:</h5>
+          <p>create five measures: Total Sales, Average Sales, Total Orders, Unique</p>
+          <p>Customers and Total Profit</p>
+            <h5>Module 11: Data visualisation fundamentals</h5>
+            <h5>11.1 Meaning of data visualisation</h5>
+          <p>Data visualisation is the presentation of information through visual elements such as charts, graphs, tables and maps.</p>
+            <h5>11.2 Importance of visualisation</h5>
+<ul class="syllabus-list">
+            <li>it simplifies complex information</li>
+            <li>identifies patterns</li>
+            <li>shows comparisons</li>
+            <li>highlights trends</li>
+            <li>supports decision-making</li>
+            <li>communicates business performance</li>
+          </ul>
+            <h5>11.3 Types of visualisations</h5>
+<ul class="syllabus-list">
+            <li>bar chart, used to compare categories</li>
+            <li>column chart, used to compare values across categories</li>
+            <li>line chart, used to show trends over time</li>
+            <li>pie chart, used to show parts of a whole when there are a small number of categories</li>
+            <li>donut chart, another circular representation of proportions</li>
+            <li>table, which displays data in rows and columns</li>
+            <li>matrix, which displays summarised data with row and column groupings</li>
+            <li>card, which displays an important single value</li>
+            <li>KPI visual, which shows performance against a target</li>
+            <li>slicer, which lets users filter report data interactively</li>
+          </ul>
+            <h5>11.4 Selecting the right visual</h5>
+<ul class="syllabus-list">
+            <li>comparing categories</li>
+            <li>analysing trends</li>
+            <li>understanding proportions</li>
+            <li>showing detailed information</li>
+            <li>comparing actual and target values</li>
+            <li>presenting key performance indicators</li>
+          </ul>
+            <h5>11.5 Accessible data visualisation</h5>
+<ul class="syllabus-list">
+            <li>avoiding colour-only distinctions</li>
+            <li>providing descriptive titles</li>
+            <li>using clear labels</li>
+            <li>maintaining sufficient contrast</li>
+            <li>avoiding overly complex charts</li>
+            <li>providing accessible alternatives</li>
+            <li>including useful data tables</li>
+          </ul>
+            <h5>Practice in the tool:</h5>
+          <p>identify the appropriate visualisation for monthly sales, a product</p>
+          <p>comparison, revenue contribution, customer count and profit against target</p>
+            <h5>Module 12: Creating reports in Power BI</h5>
+            <h5>12.1 Introduction to reports</h5>
+<ul class="syllabus-list">
+            <li>the meaning of Power BI reports</li>
+            <li>report pages</li>
+            <li>report layouts</li>
+            <li>report navigation</li>
+            <li>interactive reporting</li>
+          </ul>
+            <h5>12.2 Creating a basic report</h5>
+<ul class="syllabus-list">
+            <li>opening report view</li>
+            <li>selecting fields</li>
+            <li>creating a visual</li>
+            <li>adding categories</li>
+            <li>adding numerical values</li>
+            <li>selecting a visualisation type</li>
+            <li>changing titles</li>
+            <li>formatting visuals</li>
+          </ul>
+            <h5>12.3 Report formatting</h5>
+<ul class="syllabus-list">
+            <li>page size</li>
+            <li>background</li>
+            <li>titles</li>
+            <li>fonts</li>
+            <li>borders</li>
+            <li>labels</li>
+            <li>number formatting</li>
+            <li>display units</li>
+          </ul>
+            <h5>12.4 Filters</h5>
+<ul class="syllabus-list">
+            <li>visual-level filters</li>
+            <li>page-level filters</li>
+            <li>report-level filters</li>
+            <li>basic filtering</li>
+            <li>advanced filtering</li>
+            <li>date filtering</li>
+          </ul>
+            <h5>12.5 Slicers</h5>
+<ul class="syllabus-list">
+            <li>the meaning of slicers</li>
+            <li>date slicers</li>
+            <li>category slicers</li>
+            <li>product slicers</li>
+            <li>region slicers</li>
+            <li>single selection</li>
+            <li>multiple selection</li>
+          </ul>
+            <h5>12.6 Interactivity</h5>
+<ul class="syllabus-list">
+            <li>cross-filtering</li>
+            <li>cross-highlighting</li>
+            <li>drill-down</li>
+            <li>drill-up</li>
+            <li>drill-through</li>
+            <li>tooltips</li>
+            <li>bookmarks</li>
+            <li>buttons and navigation</li>
+          </ul>
+            <h5>12.7 Report accessibility</h5>
+<ul class="syllabus-list">
+            <li>report page naming</li>
+            <li>visual titles</li>
+            <li>alternative text</li>
+            <li>reading order</li>
+            <li>accessible data tables</li>
+            <li>logical navigation</li>
+            <li>testing keyboard access</li>
+          </ul>
+            <h5>Practice in the tool:</h5>
+          <p>create a basic sales report with total sales, total profit, the number of</p>
+          <p>orders, the monthly sales trend, a product category comparison and region-wise sales</p>
+            <h5>This week’s assessed work: Practical exercises nine and ten.</h5>
+          <p>Create a simple sales data</p>
+          <p>model from the sales, product, customer and date tables. Then create five measures: Total Sales, Average Sales, Total Orders, Unique Customers and Total Profit. Deliverable: The finished work and a one-line note on what it taught you. Marked on: It is complete; it works with a screen reader; the note is honest.</p>
+            <h4>Week 5</h4>
+            <h5>Module 13: Creating a basic business dashboard</h5>
+            <h5>13.1 What a dashboard is</h5>
+          <p>A dashboard is a consolidated view of important business information and performance indicators. In Power BI, dashboards are created in the Power BI Service, while Power BI Desktop is primarily used to create reports.</p>
+            <h5>13.2 Dashboard components</h5>
+<ul class="syllabus-list">
+            <li>key performance indicators</li>
+            <li>charts</li>
+            <li>tables</li>
+            <li>business summaries</li>
+            <li>performance comparisons</li>
+            <li>important metrics</li>
+          </ul>
+            <h5>13.3 Dashboard design</h5>
+<ul class="syllabus-list">
+            <li>selecting business metrics</li>
+            <li>understanding the audience</li>
+            <li>organising information</li>
+            <li>prioritising key indicators</li>
+            <li>choosing suitable visuals</li>
+            <li>maintaining consistency</li>
+            <li>avoiding unnecessary information</li>
+          </ul>
+            <h5>13.4 Accessible dashboard design</h5>
+<ul class="syllabus-list">
+            <li>clear dashboard titles</li>
+            <li>descriptive tile names</li>
+            <li>sufficient contrast</li>
+            <li>meaningful labels</li>
+            <li>logical organisation</li>
+            <li>accessible report alternatives</li>
+            <li>avoiding reliance on colour alone</li>
+          </ul>
+            <h5>Practice in the tool:</h5>
+          <p>create a sample sales performance report and learn how a published</p>
+          <p>report can be pinned to a Power BI Service dashboard, subject to the available licence and workspace permissions</p>
+            <h5>Module 14: Power BI Service and report sharing</h5>
+            <h5>14.1 Introduction to the Power BI Service</h5>
+<ul class="syllabus-list">
+            <li>the meaning of the Power BI Service</li>
+            <li>accessing the online platform</li>
+            <li>understanding workspaces</li>
+            <li>understanding reports</li>
+            <li>understanding dashboards</li>
+            <li>understanding semantic models</li>
+          </ul>
+            <h5>14.2 Publishing reports</h5>
+<ul class="syllabus-list">
+            <li>signing in</li>
+            <li>selecting a workspace</li>
+            <li>publishing from Power BI Desktop</li>
+            <li>checking report availability</li>
+            <li>understanding refresh options</li>
+          </ul>
+            <h5>14.3 Workspaces</h5>
+<ul class="syllabus-list">
+            <li>the meaning of workspaces</li>
+            <li>the personal workspace</li>
+            <li>shared workspaces</li>
+            <li>workspace permissions</li>
+            <li>roles and access</li>
+          </ul>
+            <h5>14.4 Sharing reports</h5>
+<ul class="syllabus-list">
+            <li>sharing reports</li>
+            <li>sharing permissions</li>
+            <li>understanding access control</li>
+            <li>sharing with colleagues</li>
+            <li>collaboration</li>
+          </ul>
+            <h5>14.5 Power BI licensing</h5>
+<ul class="syllabus-list">
+            <li>the difference between Power BI Desktop</li>
+            <li>Power BI Free</li>
+            <li>Power BI Pro</li>
+            <li>Power BI Premium Per User</li>
+            <li>capacity-based licensing</li>
+            <li>and the note that licensing and sharing requirements can change, so current Microsoft licensing documentation must be verified before planning a deployment</li>
+          </ul>
+            <h5>Practice in the tool:</h5>
+          <p>publish a sample report to a permitted workspace and explore the</p>
+          <p>available sharing options without exposing confidential data</p>
+            <h5>Module 15: Real-world Power BI projects</h5>
+            <h5>15.0 The five beginner-level projects on real business scenarios, each with the dataset</h5>
+            <h5>fields and the numbered tasks set out in full under The five projects: Project 1, sales</h5>
+            <h5>analysis</h5>
+<ul class="syllabus-list">
+            <li>Project 2, HR analytics</li>
+            <li>Project 3, student performance analysis</li>
+            <li>Project 4, personal finance analysis</li>
+            <li>Project 5, accessible business report</li>
+          </ul>
+            <h5>15.1 The requirement on every project: the student documents any visualisation that</h5>
+            <h5>could not be accessed effectively and provides alternative ways to communicate the</h5>
+            <h5>same information</h5>
+            <h5>Practice in the tool:</h5>
+          <p>complete at least one of the five projects end to end, and write the</p>
+          <p>accessibility note that goes with it</p>
+            <h5>This week’s assessed work: Practical exercises eleven to thirteen.</h5>
+          <p>Identify the appropriate</p>
+          <p>visualisation for monthly sales, a product comparison, revenue contribution, customer count and profit against target. Then create a basic sales report, and see how a published report can be pinned to a dashboard subject to the licence and permissions available. Deliverable: The finished work and a one-line note on what it taught you. Marked on: It is complete; it works with a screen reader; the note is honest.</p>
+            <h4>Week 6</h4>
+            <h5>Module 16: Final assessment and integration</h5>
+            <h5>16.1 Part A, theory, the twelve questions</h5>
+<ul class="syllabus-list">
+            <li>define data analytics</li>
+            <li>what is business intelligence</li>
+            <li>define Microsoft Power BI</li>
+            <li>explain the Power BI components</li>
+            <li>differentiate Excel and Power BI</li>
+            <li>what is Power Query</li>
+            <li>define data modelling</li>
+            <li>what is DAX</li>
+            <li>explain calculated columns and measures</li>
+            <li>what is a dashboard</li>
+            <li>what is a slicer</li>
+            <li>explain the importance of accessibility in Power BI</li>
+          </ul>
+            <h5>16.2 Part B, practical, the twelve demonstrations</h5>
+<ul class="syllabus-list">
+            <li>importing an Excel file</li>
+            <li>importing a CSV file</li>
+            <li>identifying data types</li>
+            <li>removing duplicate records</li>
+            <li>cleaning blank rows</li>
+            <li>creating calculated columns</li>
+            <li>creating basic DAX measures</li>
+            <li>creating charts and tables</li>
+            <li>applying filters</li>
+            <li>creating a basic business report</li>
+            <li>testing keyboard accessibility</li>
+            <li>explaining the accessibility improvements made</li>
+          </ul>
+            <h5>16.3 Integration</h5>
+<ul class="syllabus-list">
+            <li>no new technique is taught in this module. The data, the model, the measures, the report and the accessibility work are brought together and defended end to end, with the examiner hearing the screen reader output.</li>
+          </ul>
+            <h5>Module 17: Suggested course schedule</h5>
+            <h5>17.1 The twelve-week plan, presented as the suggested study plan and not as the length</h5>
+            <h5>of the course: week 1, data analytics and business intelligence</h5>
+<ul class="syllabus-list">
+            <li>week 2, Power BI introduction and installation</li>
+            <li>week 3, accessibility and keyboard navigation</li>
+            <li>week 4, data sources and importing data</li>
+            <li>week 5, data structure and Power Query</li>
+            <li>week 6, data cleaning and transformation</li>
+            <li>week 7, data modelling and relationships</li>
+            <li>week 8, DAX fundamentals</li>
+            <li>week 9, data visualisation</li>
+            <li>week 10, reports, filters and slicers</li>
+            <li>week 11, dashboards and the Power BI Service</li>
+            <li>week 12, projects, revision and the final assessment</li>
+          </ul>
+            <h5>Module 18: Tools required</h5>
+            <h5>18.1 Essential software</h5>
+<ul class="syllabus-list">
+            <li>Microsoft Power BI Desktop</li>
+            <li>Microsoft Excel</li>
+            <li>a Windows operating system</li>
+            <li>JAWS, NVDA or Windows Narrator</li>
+            <li>Windows Magnifier where it is required</li>
+            <li>an internet connection</li>
+          </ul>
+            <h5>18.2 Optional software</h5>
+<ul class="syllabus-list">
+            <li>the Microsoft Power BI Service</li>
+            <li>Microsoft 365</li>
+            <li>PowerPoint</li>
+            <li>Microsoft Teams</li>
+            <li>Power Query</li>
+            <li>accessible dataset resources</li>
+          </ul>
+            <h5>This week’s assessed work: P1, Sales analysis.</h5>
+          <p>The brief, the deliverable and the marking</p>
+          <p>criteria are set out in full under The five projects.</p>
+            <h4>Week 7</h4>
+            <h5>Module 19: Learning outcomes</h5>
+            <h5>19.1 The twenty learning outcomes are printed in full under What you will be able to do at</h5>
+            <h5>the front of this syllabus, in the order given. They are not repeated here.</h5>
+            <h5>Module 20: Teaching methodology</h5>
+            <h5>20.1 For blind students</h5>
+<ul class="syllabus-list">
+            <li>explain every interface element verbally</li>
+            <li>provide keyboard commands before practical exercises</li>
+            <li>share structured datasets in accessible Excel and CSV formats</li>
+            <li>provide written instructions in accessible Word documents</li>
+            <li>explain the purpose of each chart and visual</li>
+            <li>demonstrate accessible tables and the underlying data</li>
+            <li>allow additional practice time</li>
+            <li>provide screen-reader-friendly assessments</li>
+            <li>avoid making mouse-based visual tasks compulsory when an accessible alternative is possible</li>
+          </ul>
+            <h5>20.2 For low-vision students</h5>
+<ul class="syllabus-list">
+            <li>provide enlarged text where possible</li>
+            <li>use high-contrast report themes</li>
+            <li>explain visual elements verbally</li>
+            <li>allow display magnification</li>
+            <li>use readable fonts</li>
+            <li>avoid small labels</li>
+            <li>provide accessible written notes</li>
+            <li>share datasets that can be inspected using Excel</li>
+          </ul>
+            <h5>20.3 For students with other disabilities</h5>
+<ul class="syllabus-list">
+            <li>provide flexible learning methods</li>
+            <li>share recordings and written notes</li>
+            <li>use clear and structured instructions</li>
+            <li>allow additional time where appropriate</li>
+            <li>provide keyboard-accessible materials</li>
+            <li>use captions for instructional videos</li>
+            <li>offer alternative methods for project submission</li>
+          </ul>
+            <h5>Module 21: Important note on Power BI accessibility</h5>
+            <h5>21.1 The opening statement</h5>
+          <p>Power BI Desktop does not provide a fully equivalent screen-reader experience for every report-authoring operation. Some visualisation configuration, layout editing, dragging and dropping, and chart interpretation may require sighted assistance or alternative workflows.</p>
+            <h5>21.2 The seven-point inclusive teaching approach</h5>
+<ul class="syllabus-list">
+            <li>teach the underlying data concepts to all students</li>
+            <li>teach keyboard and screen-reader navigation wherever it is supported</li>
+            <li>use Excel and Power Query for accessible data preparation</li>
+            <li>provide structured data and formula-based exercises</li>
+            <li>use accessible tables and text-based reporting alternatives</li>
+            <li>evaluate students on data analysis and business understanding, not simply their ability to arrange visual objects</li>
+            <li>test the latest Power BI version with the student’s actual screen reader before promising that a particular operation is accessible</li>
+          </ul>
+            <h5>21.3 The closing line</h5>
+          <p>The goal is to ensure that visually impaired learners can develop meaningful data analytics skills without hiding the limitations of the software.</p>
+            <h5>This week’s assessed work: P2, HR analytics and P3, Student performance analysis.</h5>
+          <p>The</p>
+          <p>brief, the deliverable and the marking criteria are set out in full under The five projects.</p>
+            <h4>Week 8</h4>
+            <h5>This week’s assessed work: P4, Personal finance analysis and P5, Accessible business</h5>
+            <h5>report.</h5>
+          <p>The brief, the deliverable and the marking criteria are set out in full under The five</p>
+          <p>projects.</p>
+        </div>
+        <div class="tabpanel" role="tabpanel" id="panel-projects" aria-labelledby="tab-projects" tabindex="0">
+          <h2>Projects</h2>
+          <h3>The five projects</h3>
+          <p>The five projects are a ladder. Each one removes a support and adds a demand, and the five together become the portfolio an employer sees.</p>
+            <h4>P1: Sales analysis</h4>
+          <p>Set in week 5. Due at the end of week 6. The dataset fields: Order ID, Order Date, Customer ID, Product, Category, Quantity, Unit Price, Sales Amount, Profit, Region. The numbered tasks: 1, import the sales dataset; 2, clean the data; 3, identify missing values; 4, create basic measures; 5, calculate total sales; 6, calculate total profit; 7, analyse monthly performance; 8, compare product categories; 9, prepare a sales report.</p>
+<ul class="syllabus-list">
+            <li>Deliverable: The cleaned model, the report, and the accessibility note.</li>
+            <li>Marked on: The figures are right; the report opens keyboard-only; the note is honest.</li>
+            <li>Time: 12 hours.</li>
+          </ul>
+            <h4>P2: HR analytics</h4>
+          <p>Set in week 6. Due at the end of week 7. The dataset fields: Employee ID, Employee Name, Department, Designation, Joining Date, Salary, Gender, Employment Status. The numbered tasks: 1, import employee data; 2, clean employee records; 3, calculate total employees; 4, analyse department-wise employees; 5, calculate average salary; 6, analyse employee joining trends; 7, create an HR report.</p>
+<ul class="syllabus-list">
+            <li>Deliverable: The cleaned model, the report, and the accessibility note.</li>
+            <li>Marked on: The figures are right; the report opens keyboard-only; the note is honest.</li>
+            <li>Time: 12 hours.</li>
+          </ul>
+            <h4>P3: Student performance analysis</h4>
+          <p>Set in week 6. Due at the end of week 7. The dataset fields: Student ID, Student Name, Course, Subject, Marks, Attendance, Grade. The numbered tasks: 1, import student data; 2, clean the dataset; 3, calculate average marks; 4, identify the highest and lowest marks; 5, analyse subject-wise performance; 6, analyse attendance; 7, prepare a student performance report.</p>
+<ul class="syllabus-list">
+            <li>Deliverable: The cleaned model, the report, and the accessibility note.</li>
+            <li>Marked on: The figures are right; the report opens keyboard-only; the note is honest.</li>
+            <li>Time: 12 hours.</li>
+          </ul>
+            <h4>P4: Personal finance analysis</h4>
+          <p>Set in week 7. Due at the end of week 8. The dataset fields: Transaction ID, Date, Category, Income, Expense, Payment Method, Description. The numbered tasks: 1, import the financial records; 2, separate income and expenses; 3, calculate total income; 4, calculate total expenses; 5, calculate net savings; 6, analyse monthly expenses; 7, compare expense categories; 8, prepare a financial report.</p>
+<ul class="syllabus-list">
+            <li>Deliverable: The cleaned model, the report, and the accessibility note.</li>
+            <li>Marked on: The figures are right; the report opens keyboard-only; the note is honest.</li>
+            <li>Time: 12 hours.</li>
+          </ul>
+            <h4>P5: Accessible business report</h4>
+          <p>Set in week 7. Due at the end of week 8. The fifth project, the one the course is built around. The report must consider screen-reader users, keyboard-only users, low-vision users, users who need high contrast and users who benefit from accessible tables. Students must document any visualisations that could not be accessed effectively and provide alternative ways to communicate the same information.</p>
+<ul class="syllabus-list">
+            <li>Deliverable: The published report, the data tables behind each visual, and the accessibility note.</li>
+            <li>Marked on: Every figure is right; the report is usable keyboard-only; the alternatives are usable; the note names the limitations honestly.</li>
+            <li>Time: 15 hours.</li>
+          </ul>
+        </div>
+        <div class="tabpanel" role="tabpanel" id="panel-assignments" aria-labelledby="tab-assignments" tabindex="0">
+          <h2>Assignments</h2>
+          <h3>Assessment and certificate</h3>
+          <p>Weights:</p>
+<ul class="syllabus-list">
+            <li>Coursework, meaning the weekly practical work and the projects: 40 percent.</li>
+            <li>Final practical, a task done live or recorded with a time limit: 30 percent.</li>
+            <li>Spoken walkthrough and questions on one project: 20 percent.</li>
+            <li>Attendance and participation: 10 percent.</li>
+            <li>Total: 100 percent.</li>
+          </ul>
+          <p>The pass rule:</p>
+<ul class="syllabus-list">
+            <li>40 percent or more overall, and</li>
+            <li>at least 40 percent on the final practical, and</li>
+            <li>at least one of the five projects completed and presented.</li>
+          </ul>
+          <p>Grades: Pass 40 to 54. Merit 55 to 69. Distinction 70 and above. The score is printed on the certificate, not only the grade. Feedback is spoken and comes within three days of each piece of work. The final practical is a timed task on an unseen sales workbook: import, clean, model, three measures, one accessible report page and a keyboard-only walkthrough, with the examiner hearing the screen reader output. The certificate states the course name and level, the length and total hours, the date of completion, the overall score and grade, the assessment method in one line, the five project titles, a certificate ID, and the address accessibleknowledgehub@gmail.com for an employer to verify it.</p>
+        </div>
+      </div>
+      <h2>Disclaimer</h2>
+          <p>This course is for education. It is not advice, and nothing in it is a recommendation to act in any particular way. Every decision a student takes with what they learn here is their own.</p>
+      <h2>Contact and credits</h2>
+          <p>Accessible Study Hub, Hyderabad, India Email: accessibleknowledgehub@gmail.com Prepared by Vishal Jain.</p>
       </div>
       <p><a href="courses.html">Back to all courses</a></p>  </div>
 </main>

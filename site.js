@@ -784,4 +784,54 @@
       window.location.href = href;
     });
   });
+
+  /* ---------- Course page tabs: the WAI-ARIA tabs pattern, automatic ----------
+     Arrow keys move and select, Home and End jump to the ends, Tab leaves the
+     tab list for the open panel. The hash follows the tab without moving focus
+     and without scrolling. With JavaScript off none of this runs, the tab list
+     stays hidden, and every panel is simply in the page. */
+
+  Array.prototype.forEach.call(document.querySelectorAll('[data-course-tabs]'), function (wrapper) {
+    var tabs = Array.prototype.slice.call(wrapper.querySelectorAll('[role="tab"]'));
+    var panels = Array.prototype.slice.call(wrapper.querySelectorAll('[role="tabpanel"]'));
+    if (!tabs.length || tabs.length !== panels.length) { return; }
+
+    var select = function (index, moveFocus, updateHash) {
+      tabs.forEach(function (tab, i) {
+        var chosen = i === index;
+        tab.setAttribute('aria-selected', chosen ? 'true' : 'false');
+        tab.setAttribute('tabindex', chosen ? '0' : '-1');
+        panels[i].setAttribute('data-active', chosen ? 'true' : 'false');
+      });
+      if (moveFocus) { tabs[index].focus(); }
+      if (updateHash) {
+        var name = tabs[index].id.replace('tab-', '');
+        try { window.history.replaceState(null, '', '#' + name); } catch (error) { /* file: or old browser */ }
+      }
+    };
+
+    tabs.forEach(function (tab, index) {
+      tab.addEventListener('click', function () { select(index, false, true); });
+      tab.addEventListener('keydown', function (event) {
+        var next = null;
+        if (event.key === 'ArrowRight') { next = (index + 1) % tabs.length; }
+        else if (event.key === 'ArrowLeft') { next = (index - 1 + tabs.length) % tabs.length; }
+        else if (event.key === 'Home') { next = 0; }
+        else if (event.key === 'End') { next = tabs.length - 1; }
+        if (next === null) { return; }
+        event.preventDefault();
+        select(next, true, true);
+      });
+    });
+
+    var fromHash = function () {
+      var name = (window.location.hash || '').replace('#', '');
+      var found = -1;
+      tabs.forEach(function (tab, i) { if (tab.id === 'tab-' + name) { found = i; } });
+      return found;
+    };
+    var start = fromHash();
+    select(start >= 0 ? start : 0, false, false);
+  });
+
 }());

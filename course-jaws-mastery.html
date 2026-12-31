@@ -11,6 +11,7 @@
 /* Applied before the page paints, so a saved choice never flashes the wrong
    colours first. The controls themselves live in site.js. */
 (function () {
+  document.documentElement.className += ' js-tabs';
   try {
     var t = window.localStorage.getItem('ash-theme');
     var s = window.localStorage.getItem('ash-text');
@@ -231,422 +232,446 @@
         <p class="lead">JAWS from the first command to independent work: Windows, Office, the web, email, braille, AI tools and the workplace.</p>
       </div>
       <div class="syllabus">
-        <h2>About this course</h2>
-        <p>This course covers JAWS Mastery, for visually impaired, low vision and disabled learners. It is keyboard-first, practical, accessible and step by step, and it runs in the eighteen modules in this order: what a screen reader is and how JAWS turns text into speech and braille, the Windows fundamentals, the complete keyboard command set, reading features, files and folders, Word, Excel, PowerPoint, the web, email, PDFs, the Settings Centre and scripts, braille displays, online learning, AI tools, troubleshooting and the workplace. The practical projects module closes the course. Every module carries a practice line, and the course ends with the six projects, the final practical examination and the independent computer-use assessment.</p>
-        <h2>Course at a glance</h2>
+      <div class="course-buy">
+        <p class="course-price"><span class="visually-hidden">Rupees </span><span aria-hidden="true">Rs </span>1,000 <span class="price-mode">live with a group</span></p>
+        <p class="course-price"><span class="visually-hidden">Rupees </span><span aria-hidden="true">Rs </span>500 <span class="price-mode">recorded</span></p>
+        <!-- [BUY NOW BUTTON] Stage 3: a link to the enrolment form with this course and mode already filled in, plus "Or enrol by email" beside it. -->
+      </div>
+      <div class="course-tabs" data-course-tabs>
+        <div class="tablist" role="tablist" aria-label="Course sections">
+          <button type="button" role="tab" id="tab-overview" aria-controls="panel-overview" aria-selected="true" tabindex="0">Overview</button>
+          <button type="button" role="tab" id="tab-content" aria-controls="panel-content" aria-selected="false" tabindex="-1">Content</button>
+          <button type="button" role="tab" id="tab-projects" aria-controls="panel-projects" aria-selected="false" tabindex="-1">Projects</button>
+          <button type="button" role="tab" id="tab-assignments" aria-controls="panel-assignments" aria-selected="false" tabindex="-1">Assignments</button>
+        </div>
+        <div class="tabpanel" role="tabpanel" id="panel-overview" aria-labelledby="tab-overview" tabindex="0">
+          <h2>Overview</h2>
+          <h3>About this course</h3>
+          <p>This course covers JAWS Mastery, for visually impaired, low vision and disabled learners. It is keyboard-first, practical, accessible and step by step, and it runs in the eighteen modules in this order: what a screen reader is and how JAWS turns text into speech and braille, the Windows fundamentals, the complete keyboard command set, reading features, files and folders, Word, Excel, PowerPoint, the web, email, PDFs, the Settings Centre and scripts, braille displays, online learning, AI tools, troubleshooting and the workplace. The practical projects module closes the course. Every module carries a practice line, and the course ends with the six projects, the final practical examination and the independent computer-use assessment.</p>
+          <h3>Course at a glance</h3>
 <ul class="syllabus-list">
-          <li>Course: JAWS Mastery</li>
-          <li>Group: Screen Readers and Accessibility</li>
-          <li>Level: Mastery</li>
-          <li>Length: 1.5 months, 6 weeks</li>
-          <li>Total hours: about 105 hours of student work, of which 30 are live class hours</li>
-          <li>Classes: five one-hour classes a week, Monday to Friday, so 5 live hours a week</li>
-          <li>Weekend: Saturday and Sunday are for the week’s assignment. There are no classes at the weekend.</li>
-          <li>Class length: one hour</li>
-          <li>Modules: 18, three modules a week</li>
-          <li>Format: taught screen-reader first and keyboard only, and taken live, recorded, or one to one</li>
-          <li>Screen readers: JAWS 2024 or later on Windows 11; NVDA 2024 is used only for comparison where the two differ</li>
-          <li>Class size: 12 to 15 students</li>
-          <li>Teacher ratio: one teacher to 12 students, plus a teaching assistant above 12</li>
-          <li>Coursework: one piece of assessed work every week and six projects</li>
-          <li>Fee: Rs 1,000 live</li>
-          <li>Recorded: Rs 500</li>
-          <li>Self coaching, one to one: Rs 2,000</li>
-          <li>Status: Available Now</li>
-        </ul>
-        <h2>Three ways to take this course</h2>
+            <li>Course: JAWS Mastery</li>
+            <li>Group: Screen Readers and Accessibility</li>
+            <li>Level: Mastery</li>
+            <li>Length: 1.5 months, 6 weeks</li>
+            <li>Total hours: about 105 hours of student work, of which 30 are live class hours</li>
+            <li>Classes: five one-hour classes a week, Monday to Friday, so 5 live hours a week</li>
+            <li>Weekend: Saturday and Sunday are for the week’s assignment. There are no classes at the weekend.</li>
+            <li>Class length: one hour</li>
+            <li>Modules: 18, three modules a week</li>
+            <li>Format: taught screen-reader first and keyboard only, and taken live, recorded, or one to one</li>
+            <li>Screen readers: JAWS 2024 or later on Windows 11; NVDA 2024 is used only for comparison where the two differ</li>
+            <li>Class size: 12 to 15 students</li>
+            <li>Teacher ratio: one teacher to 12 students, plus a teaching assistant above 12</li>
+            <li>Coursework: one piece of assessed work every week and six projects</li>
+            <li>Fee: Rs 1,000 live</li>
+            <li>Recorded: Rs 500</li>
+            <li>Self coaching, one to one: Rs 2,000</li>
+            <li>Status: Available Now</li>
+          </ul>
+          <h3>Three ways to take this course</h3>
 <ul class="syllabus-list">
-          <li>Recorded. The classes are watched at any time, to suit the student’s own schedule.</li>
-          <li>Live stream with other members. The class runs live with a group, and the timing is decided by what suits the majority of that group.</li>
-          <li>Self coaching, one to one. The student works at a time they choose, to their own schedule, with the teacher to themselves.</li>
-        </ul>
-        <p>The three fees are in Course at a glance.</p>
-        <h2>How this course is taught</h2>
-        <p>The course is keyboard-first, practical, accessible and step by step. The software is Job Access With Speech, JAWS, for Windows. Every command is taught as keys named aloud in order, demonstrated with JAWS speaking, and then repeated by the student on their own machine. Nothing depends on a mouse, on colour or on seeing the screen, and every handout is a tagged PDF or a Word file with real headings.</p>
-        <h2>What you will be able to do</h2>
+            <li>Recorded. The classes are watched at any time, to suit the student’s own schedule.</li>
+            <li>Live stream with other members. The class runs live with a group, and the timing is decided by what suits the majority of that group.</li>
+            <li>Self coaching, one to one. The student works at a time they choose, to their own schedule, with the teacher to themselves.</li>
+          </ul>
+          <p>The three fees are in Course at a glance.</p>
+          <h3>How this course is taught</h3>
+          <p>The course is keyboard-first, practical, accessible and step by step. The software is Job Access With Speech, JAWS, for Windows. Every command is taught as keys named aloud in order, demonstrated with JAWS speaking, and then repeated by the student on their own machine. Nothing depends on a mouse, on colour or on seeing the screen, and every handout is a tagged PDF or a Word file with real headings.</p>
+          <h3>What you will be able to do</h3>
 <ul class="syllabus-list">
-          <li>Operate Windows independently with JAWS.</li>
-          <li>Use Microsoft Office.</li>
-          <li>Browse the internet.</li>
-          <li>Communicate professionally.</li>
-          <li>Work with AI tools.</li>
-          <li>Perform common workplace computer tasks.</li>
-        </ul>
-        <h2>Prerequisites</h2>
+            <li>Operate Windows independently with JAWS.</li>
+            <li>Use Microsoft Office.</li>
+            <li>Browse the internet.</li>
+            <li>Communicate professionally.</li>
+            <li>Work with AI tools.</li>
+            <li>Perform common workplace computer tasks.</li>
+          </ul>
+          <h3>Prerequisites</h3>
 <ul class="syllabus-list">
-          <li>You can start a Windows computer, sign in and shut it down.</li>
-          <li>You can type without looking at the keyboard, or you are willing to practise.</li>
-          <li>You can hear speech output through headphones or speakers.</li>
-          <li>You have a Windows 11 machine you can install software on, or you have passed Basic Computer.</li>
-          <li>No previous experience of JAWS is needed.</li>
-        </ul>
-        <h2>How the course is taught</h2>
+            <li>You can start a Windows computer, sign in and shut it down.</li>
+            <li>You can type without looking at the keyboard, or you are willing to practise.</li>
+            <li>You can hear speech output through headphones or speakers.</li>
+            <li>You have a Windows 11 machine you can install software on, or you have passed Basic Computer.</li>
+            <li>No previous experience of JAWS is needed.</li>
+          </ul>
+          <h3>How the course is taught</h3>
 <ul class="syllabus-list">
-          <li>Every class is demonstrated live with the screen reader speaking, and the student follows along on their own machine.</li>
-          <li>Every task is taught from the keyboard, with the keys named aloud in order. Nothing depends on a mouse, on colour, or on seeing the screen.</li>
-          <li>NVDA is the default screen reader. Where JAWS needs a different key or a different setting, both routes are given.</li>
-          <li>Every module carries a practice task in the tool. The modules in a week give that week’s practice, and the week’s single piece of assessed work is set out separately below them.</li>
-          <li>Every week carries one piece of assessed work. It is marked within three days with spoken feedback that names one thing to keep and one thing to change.</li>
-          <li>A failed project may be resubmitted once, within a week, and the resubmission is marked rather than the first attempt.</li>
-          <li>The student receives every handout as a tagged PDF or a Word file with real headings, so it can be navigated by heading with a screen reader.</li>
-        </ul>
-        <h2>Course outline</h2>
-        <p>The course runs for 6 weeks, three modules a week, and 30 one-hour classes. Classes run Monday to Friday, and Saturday and Sunday are for the week’s assignment. Module 1 is the introduction and starts from zero; the last module is integration, where no new technique is taught and the hardest task is done end to end.</p>
-        <h3>Week 1</h3>
-        <h4>Module 1: Introduction to JAWS</h4>
+            <li>Every class is demonstrated live with the screen reader speaking, and the student follows along on their own machine.</li>
+            <li>Every task is taught from the keyboard, with the keys named aloud in order. Nothing depends on a mouse, on colour, or on seeing the screen.</li>
+            <li>NVDA is the default screen reader. Where JAWS needs a different key or a different setting, both routes are given.</li>
+            <li>Every module carries a practice task in the tool. The modules in a week give that week’s practice, and the week’s single piece of assessed work is set out separately below them.</li>
+            <li>Every week carries one piece of assessed work. It is marked within three days with spoken feedback that names one thing to keep and one thing to change.</li>
+            <li>A failed project may be resubmitted once, within a week, and the resubmission is marked rather than the first attempt.</li>
+            <li>The student receives every handout as a tagged PDF or a Word file with real headings, so it can be navigated by heading with a screen reader.</li>
+          </ul>
+          <h3>Accessibility</h3>
 <ul class="syllabus-list">
-          <li>what a screen reader is</li>
-          <li>an introduction to JAWS and why it matters</li>
-          <li>how JAWS converts text into speech and into braille</li>
-          <li>installation and initial setup</li>
-          <li>starting and closing JAWS</li>
-          <li>the JAWS interface</li>
-          <li>speech settings and voice configuration</li>
-          <li>basic keyboard navigation</li>
-        </ul>
-        <h4>Practice in the tool:</h4>
-        <p>install JAWS, start it, set the voice and the rate to what you can work at,</p>
-        <p>and navigate the desktop by keyboard alone</p>
-        <h4>Module 2: Computer fundamentals with JAWS</h4>
+            <li>The screen reader is on from the first minute of the first class. No lesson begins with “look at the screen”.</li>
+            <li>NVDA is the default; the JAWS route is given wherever the keys or the announcements differ.</li>
+            <li>Every task is keyboard only, taught as keys named aloud in order.</li>
+            <li>The student is taught to hear the context: the control that has focus, its role and state, the heading level or list you are in, and whether you are in browse or forms mode.</li>
+            <li>Every handout is a tagged PDF or a Word file with real headings. Every chart, image or diagram that carries meaning has alt text, and the course teaches the student to write it.</li>
+            <li>Versions are pinned: Windows 11, JAWS 2024 or later, Microsoft 365 (Word, Excel, Outlook), Chrome or Edge current version.</li>
+            <li>Extra time of 25 percent is given in every assessment by default, and more on request.</li>
+            <li>The final practical is done in the tool itself, with the examiner hearing the screen reader output. No task needs a mouse, colour, drag and drop, or an image-only question.</li>
+            <li>Class recordings and a written summary of each class are provided.</li>
+          </ul>
+          <p>Accessible Study Hub exists to teach this subject to visually impaired people, low vision people and people with disabilities. Every class in this course is built so that a visually impaired or low vision student can follow it from the first minute without asking for an exception: the screen reader is on, the keyboard does the work, and the material is written to be heard.</p>
+          <h3>What comes next</h3>
+          <p>NVDA Mastery is the natural next course, because most workplaces have both and NVDA is free to install anywhere. This course does not repeat the ground of NVDA Mastery; the two are taught side by side, and a student who has done one learns the other in half the time.</p>
+        </div>
+        <div class="tabpanel" role="tabpanel" id="panel-content" aria-labelledby="tab-content" tabindex="0">
+          <h2>Content</h2>
+          <h3>Course outline</h3>
+          <p>The course runs for 6 weeks, three modules a week, and 30 one-hour classes. Classes run Monday to Friday, and Saturday and Sunday are for the week’s assignment. Module 1 is the introduction and starts from zero; the last module is integration, where no new technique is taught and the hardest task is done end to end.</p>
+            <h4>Week 1</h4>
+            <h5>Module 1: Introduction to JAWS</h5>
 <ul class="syllabus-list">
-          <li>the Windows desktop</li>
-          <li>the Start menu</li>
-          <li>the taskbar and the system tray</li>
-          <li>the desktop icons</li>
-          <li>opening and closing applications</li>
-          <li>switching between applications</li>
-          <li>the Windows keyboard shortcuts</li>
-          <li>dialog boxes and notifications</li>
-        </ul>
-        <h4>Practice in the tool:</h4>
-        <p>open three applications, switch between them with the keyboard, answer</p>
-        <p>one dialog box and read one notification, all with JAWS speaking</p>
-        <h4>Module 3: Complete JAWS keyboard commands</h4>
+            <li>what a screen reader is</li>
+            <li>an introduction to JAWS and why it matters</li>
+            <li>how JAWS converts text into speech and into braille</li>
+            <li>installation and initial setup</li>
+            <li>starting and closing JAWS</li>
+            <li>the JAWS interface</li>
+            <li>speech settings and voice configuration</li>
+            <li>basic keyboard navigation</li>
+          </ul>
+            <h5>Practice in the tool:</h5>
+          <p>install JAWS, start it, set the voice and the rate to what you can work at,</p>
+          <p>and navigate the desktop by keyboard alone</p>
+            <h5>Module 2: Computer fundamentals with JAWS</h5>
 <ul class="syllabus-list">
-          <li>the JAWS modifier key</li>
-          <li>the reading commands</li>
-          <li>the navigation commands</li>
-          <li>the cursor movement commands</li>
-          <li>window navigation</li>
-          <li>application navigation</li>
-          <li>the keyboard shortcuts for menus and controls</li>
-          <li>command layers and keyboard help</li>
-          <li>practising the essential commands</li>
-        </ul>
-        <h4>Practice in the tool:</h4>
-        <p>run the twenty essential JAWS commands from memory, then find three</p>
-        <p>more with keyboard help that you did not know</p>
-        <h4>This week’s assessed work: P1, The professional Word document.</h4>
-        <p>The brief, the</p>
-        <p>deliverable and the marking criteria are set out in full under The six projects.</p>
-        <h3>Week 2</h3>
-        <h4>Module 4: JAWS reading features</h4>
+            <li>the Windows desktop</li>
+            <li>the Start menu</li>
+            <li>the taskbar and the system tray</li>
+            <li>the desktop icons</li>
+            <li>opening and closing applications</li>
+            <li>switching between applications</li>
+            <li>the Windows keyboard shortcuts</li>
+            <li>dialog boxes and notifications</li>
+          </ul>
+            <h5>Practice in the tool:</h5>
+          <p>open three applications, switch between them with the keyboard, answer</p>
+          <p>one dialog box and read one notification, all with JAWS speaking</p>
+            <h5>Module 3: Complete JAWS keyboard commands</h5>
 <ul class="syllabus-list">
-          <li>reading the current line</li>
-          <li>the current word and the current character</li>
-          <li>reading from the cursor</li>
-          <li>reading the entire document</li>
-          <li>reading selected text</li>
-          <li>reading tables and structured content</li>
-          <li>adjusting speech rate, pitch and volume</li>
-          <li>punctuation and verbosity settings</li>
-        </ul>
-        <h4>Practice in the tool:</h4>
-        <p>read a supplied document by line, word, character and in full, then read a</p>
-        <p>table cell by cell and change the punctuation level to prove it took</p>
-        <h4>Module 5: File and folder management</h4>
+            <li>the JAWS modifier key</li>
+            <li>the reading commands</li>
+            <li>the navigation commands</li>
+            <li>the cursor movement commands</li>
+            <li>window navigation</li>
+            <li>application navigation</li>
+            <li>the keyboard shortcuts for menus and controls</li>
+            <li>command layers and keyboard help</li>
+            <li>practising the essential commands</li>
+          </ul>
+            <h5>Practice in the tool:</h5>
+          <p>run the twenty essential JAWS commands from memory, then find three</p>
+          <p>more with keyboard help that you did not know</p>
+            <h5>This week’s assessed work: P1, The professional Word document.</h5>
+          <p>The brief, the</p>
+          <p>deliverable and the marking criteria are set out in full under The six projects.</p>
+            <h4>Week 2</h4>
+            <h5>Module 4: JAWS reading features</h5>
 <ul class="syllabus-list">
-          <li>creating files and folders</li>
-          <li>copying, moving and deleting</li>
-          <li>renaming</li>
-          <li>searching for files</li>
-          <li>file extensions</li>
-          <li>ZIP files</li>
-          <li>managing downloads</li>
-          <li>using File Explorer independently</li>
-        </ul>
-        <h4>Practice in the tool:</h4>
-        <p>create a folder structure, move three files into it, rename one, zip a folder,</p>
-        <p>extract it again and find one file by search</p>
-        <h4>Module 6: Microsoft Word with JAWS</h4>
+            <li>reading the current line</li>
+            <li>the current word and the current character</li>
+            <li>reading from the cursor</li>
+            <li>reading the entire document</li>
+            <li>reading selected text</li>
+            <li>reading tables and structured content</li>
+            <li>adjusting speech rate, pitch and volume</li>
+            <li>punctuation and verbosity settings</li>
+          </ul>
+            <h5>Practice in the tool:</h5>
+          <p>read a supplied document by line, word, character and in full, then read a</p>
+          <p>table cell by cell and change the punctuation level to prove it took</p>
+            <h5>Module 5: File and folder management</h5>
 <ul class="syllabus-list">
-          <li>creating and editing documents</li>
-          <li>selecting, copying and pasting</li>
-          <li>formatting paragraphs</li>
-          <li>headings and styles</li>
-          <li>tables and lists</li>
-          <li>spelling and grammar</li>
-          <li>navigating long documents</li>
-          <li>comments and track changes</li>
-          <li>saving and exporting to PDF</li>
-        </ul>
-        <h4>Practice in the tool:</h4>
-        <p>write and format a two-page document with three heading levels, a table</p>
-        <p>and a list, run the spell check, and export it to a tagged PDF</p>
-        <h4>This week’s assessed work: P2, The Excel expense sheet.</h4>
-        <p>The brief, the deliverable and the</p>
-        <p>marking criteria are set out in full under The six projects.</p>
-        <h3>Week 3</h3>
-        <h4>Module 7: Microsoft Excel with JAWS</h4>
+            <li>creating files and folders</li>
+            <li>copying, moving and deleting</li>
+            <li>renaming</li>
+            <li>searching for files</li>
+            <li>file extensions</li>
+            <li>ZIP files</li>
+            <li>managing downloads</li>
+            <li>using File Explorer independently</li>
+          </ul>
+            <h5>Practice in the tool:</h5>
+          <p>create a folder structure, move three files into it, rename one, zip a folder,</p>
+          <p>extract it again and find one file by search</p>
+            <h5>Module 6: Microsoft Word with JAWS</h5>
 <ul class="syllabus-list">
-          <li>workbooks, worksheets, rows and columns</li>
-          <li>entering and editing data</li>
-          <li>navigating cells and ranges</li>
-          <li>selecting rows and columns</li>
-          <li>formatting cells</li>
-          <li>formulas and functions</li>
-          <li>SUM, AVERAGE, COUNT, MAX and MIN</li>
-          <li>VLOOKUP, HLOOKUP and XLOOKUP</li>
-          <li>sorting and filtering</li>
-          <li>tables</li>
-          <li>charts and pivot tables</li>
-          <li>the JAWS commands for Excel navigation</li>
-        </ul>
-        <h4>Practice in the tool:</h4>
-        <p>build a sheet with SUM, AVERAGE, COUNT, MAX and MIN and one</p>
-        <p>lookup, sort and filter it, and read a chart through its data</p>
-        <h4>Module 8: Microsoft PowerPoint with JAWS</h4>
+            <li>creating and editing documents</li>
+            <li>selecting, copying and pasting</li>
+            <li>formatting paragraphs</li>
+            <li>headings and styles</li>
+            <li>tables and lists</li>
+            <li>spelling and grammar</li>
+            <li>navigating long documents</li>
+            <li>comments and track changes</li>
+            <li>saving and exporting to PDF</li>
+          </ul>
+            <h5>Practice in the tool:</h5>
+          <p>write and format a two-page document with three heading levels, a table</p>
+          <p>and a list, run the spell check, and export it to a tagged PDF</p>
+            <h5>This week’s assessed work: P2, The Excel expense sheet.</h5>
+          <p>The brief, the deliverable and the</p>
+          <p>marking criteria are set out in full under The six projects.</p>
+            <h4>Week 3</h4>
+            <h5>Module 7: Microsoft Excel with JAWS</h5>
 <ul class="syllabus-list">
-          <li>creating presentations</li>
-          <li>navigating slides</li>
-          <li>adding and editing text</li>
-          <li>slide layouts</li>
-          <li>images and shapes</li>
-          <li>creating accessible presentations</li>
-          <li>managing slide order</li>
-          <li>running slide shows</li>
-          <li>checking presentation accessibility</li>
-        </ul>
-        <h4>Practice in the tool:</h4>
-        <p>build a five-slide presentation with alt text on every image, set the reading</p>
-        <p>order, run the slide show and pass the accessibility checker</p>
-        <h4>Module 9: Internet and web browsing</h4>
+            <li>workbooks, worksheets, rows and columns</li>
+            <li>entering and editing data</li>
+            <li>navigating cells and ranges</li>
+            <li>selecting rows and columns</li>
+            <li>formatting cells</li>
+            <li>formulas and functions</li>
+            <li>SUM, AVERAGE, COUNT, MAX and MIN</li>
+            <li>VLOOKUP, HLOOKUP and XLOOKUP</li>
+            <li>sorting and filtering</li>
+            <li>tables</li>
+            <li>charts and pivot tables</li>
+            <li>the JAWS commands for Excel navigation</li>
+          </ul>
+            <h5>Practice in the tool:</h5>
+          <p>build a sheet with SUM, AVERAGE, COUNT, MAX and MIN and one</p>
+          <p>lookup, sort and filter it, and read a chart through its data</p>
+            <h5>Module 8: Microsoft PowerPoint with JAWS</h5>
 <ul class="syllabus-list">
-          <li>Google Chrome and Microsoft Edge</li>
-          <li>navigating websites</li>
-          <li>headings, links and landmarks</li>
-          <li>forms and search boxes</li>
-          <li>web tables</li>
-          <li>downloading files</li>
-          <li>managing browser tabs</li>
-          <li>inaccessible website elements</li>
-          <li>JAWS virtual navigation</li>
-        </ul>
-        <h4>Practice in the tool:</h4>
-        <p>find the headings, links and form fields on a supplied page with quick</p>
-        <p>keys, complete the search box, download one file and name what made the page hard</p>
-        <h4>This week’s assessed work: P3, The PowerPoint presentation.</h4>
-        <p>The brief, the deliverable</p>
-        <p>and the marking criteria are set out in full under The six projects.</p>
-        <h3>Week 4</h3>
-        <h4>Module 10: Email and professional communication</h4>
+            <li>creating presentations</li>
+            <li>navigating slides</li>
+            <li>adding and editing text</li>
+            <li>slide layouts</li>
+            <li>images and shapes</li>
+            <li>creating accessible presentations</li>
+            <li>managing slide order</li>
+            <li>running slide shows</li>
+            <li>checking presentation accessibility</li>
+          </ul>
+            <h5>Practice in the tool:</h5>
+          <p>build a five-slide presentation with alt text on every image, set the reading</p>
+          <p>order, run the slide show and pass the accessibility checker</p>
+            <h5>Module 9: Internet and web browsing</h5>
 <ul class="syllabus-list">
-          <li>creating an email account</li>
-          <li>Gmail and Outlook</li>
-          <li>composing and replying</li>
-          <li>sending attachments</li>
-          <li>folders and labels</li>
-          <li>searching email</li>
-          <li>calendar features</li>
-          <li>attending online meetings</li>
-        </ul>
-        <h4>Practice in the tool:</h4>
-        <p>compose and send a message with an attachment, reply to a thread, file it</p>
-        <p>under a label, search for it, and put the meeting it proposes in the calendar</p>
-        <h4>Module 11: PDF and document accessibility</h4>
+            <li>Google Chrome and Microsoft Edge</li>
+            <li>navigating websites</li>
+            <li>headings, links and landmarks</li>
+            <li>forms and search boxes</li>
+            <li>web tables</li>
+            <li>downloading files</li>
+            <li>managing browser tabs</li>
+            <li>inaccessible website elements</li>
+            <li>JAWS virtual navigation</li>
+          </ul>
+            <h5>Practice in the tool:</h5>
+          <p>find the headings, links and form fields on a supplied page with quick</p>
+          <p>keys, complete the search box, download one file and name what made the page hard</p>
+            <h5>This week’s assessed work: P3, The PowerPoint presentation.</h5>
+          <p>The brief, the deliverable</p>
+          <p>and the marking criteria are set out in full under The six projects.</p>
+            <h4>Week 4</h4>
+            <h5>Module 10: Email and professional communication</h5>
 <ul class="syllabus-list">
-          <li>reading accessible PDFs</li>
-          <li>navigating PDF headings and pages</li>
-          <li>selecting and copying PDF text</li>
-          <li>scanned PDFs</li>
-          <li>OCR</li>
-          <li>accessible forms</li>
-          <li>identifying inaccessible PDFs</li>
-        </ul>
-        <h4>Practice in the tool:</h4>
-        <p>read a tagged PDF by heading and by page, copy a paragraph out of it,</p>
-        <p>run OCR on a scanned page and mark which of the two is usable</p>
-        <h4>Module 12: Advanced JAWS features</h4>
+            <li>creating an email account</li>
+            <li>Gmail and Outlook</li>
+            <li>composing and replying</li>
+            <li>sending attachments</li>
+            <li>folders and labels</li>
+            <li>searching email</li>
+            <li>calendar features</li>
+            <li>attending online meetings</li>
+          </ul>
+            <h5>Practice in the tool:</h5>
+          <p>compose and send a message with an attachment, reply to a thread, file it</p>
+          <p>under a label, search for it, and put the meeting it proposes in the calendar</p>
+            <h5>Module 11: PDF and document accessibility</h5>
 <ul class="syllabus-list">
-          <li>the JAWS Settings Centre</li>
-          <li>Quick Settings</li>
-          <li>Keyboard Manager</li>
-          <li>the Startup Wizard</li>
-          <li>speech and braille configuration</li>
-          <li>customising JAWS commands</li>
-          <li>an introduction to JAWS scripts</li>
-          <li>application-specific scripts</li>
-          <li>managing updates and troubleshooting</li>
-        </ul>
-        <h4>Practice in the tool:</h4>
-        <p>save a personal settings file, remap one key with Keyboard Manager, and</p>
-        <p>read the first ten lines of a supplied script well enough to say what it changes</p>
-        <h4>This week’s assessed work: P4, Professional email management.</h4>
-        <p>The brief, the deliverable</p>
-        <p>and the marking criteria are set out in full under The six projects.</p>
-        <h3>Week 5</h3>
-        <h4>Module 13: Braille display and advanced accessibility</h4>
+            <li>reading accessible PDFs</li>
+            <li>navigating PDF headings and pages</li>
+            <li>selecting and copying PDF text</li>
+            <li>scanned PDFs</li>
+            <li>OCR</li>
+            <li>accessible forms</li>
+            <li>identifying inaccessible PDFs</li>
+          </ul>
+            <h5>Practice in the tool:</h5>
+          <p>read a tagged PDF by heading and by page, copy a paragraph out of it,</p>
+          <p>run OCR on a scanned page and mark which of the two is usable</p>
+            <h5>Module 12: Advanced JAWS features</h5>
 <ul class="syllabus-list">
-          <li>refreshable braille displays</li>
-          <li>connecting a display</li>
-          <li>braille output</li>
-          <li>navigating with braille commands</li>
-          <li>speech and braille together</li>
-          <li>basic braille configuration in JAWS</li>
-        </ul>
-        <h4>Practice in the tool:</h4>
-        <p>connect a braille display or the emulator, read one page on it, and write</p>
-        <p>what changed in your speed when speech was also on</p>
-        <h4>Module 14: Communication and online learning</h4>
+            <li>the JAWS Settings Centre</li>
+            <li>Quick Settings</li>
+            <li>Keyboard Manager</li>
+            <li>the Startup Wizard</li>
+            <li>speech and braille configuration</li>
+            <li>customising JAWS commands</li>
+            <li>an introduction to JAWS scripts</li>
+            <li>application-specific scripts</li>
+            <li>managing updates and troubleshooting</li>
+          </ul>
+            <h5>Practice in the tool:</h5>
+          <p>save a personal settings file, remap one key with Keyboard Manager, and</p>
+          <p>read the first ten lines of a supplied script well enough to say what it changes</p>
+            <h5>This week’s assessed work: P4, Professional email management.</h5>
+          <p>The brief, the deliverable</p>
+          <p>and the marking criteria are set out in full under The six projects.</p>
+            <h4>Week 5</h4>
+            <h5>Module 13: Braille display and advanced accessibility</h5>
 <ul class="syllabus-list">
-          <li>Zoom with JAWS</li>
-          <li>Microsoft Teams</li>
-          <li>Google Meet</li>
-          <li>participating in online classes</li>
-          <li>screen-sharing basics</li>
-          <li>accessible learning platforms</li>
-          <li>online examinations and digital forms</li>
-        </ul>
-        <h4>Practice in the tool:</h4>
-        <p>join one meeting with captions, contribute in it, and complete one online</p>
-        <p>form and one timed digital test</p>
-        <h4>Module 15: AI tools with JAWS</h4>
+            <li>refreshable braille displays</li>
+            <li>connecting a display</li>
+            <li>braille output</li>
+            <li>navigating with braille commands</li>
+            <li>speech and braille together</li>
+            <li>basic braille configuration in JAWS</li>
+          </ul>
+            <h5>Practice in the tool:</h5>
+          <p>connect a braille display or the emulator, read one page on it, and write</p>
+          <p>what changed in your speed when speech was also on</p>
+            <h5>Module 14: Communication and online learning</h5>
 <ul class="syllabus-list">
-          <li>ChatGPT with JAWS</li>
-          <li>Gemini with JAWS</li>
-          <li>writing prompts at the keyboard</li>
-          <li>reading AI responses</li>
-          <li>AI for learning and research</li>
-          <li>AI-generated documents</li>
-          <li>AI accessibility limitations</li>
-          <li>responsible and safe AI use</li>
-        </ul>
-        <h4>Practice in the tool:</h4>
-        <p>use one assistant for an explanation, a draft and a summary, and record</p>
-        <p>one thing it got wrong in each and how you caught it</p>
-        <h4>This week’s assessed work: P5, Internet research on a topic.</h4>
-        <p>The brief, the deliverable and</p>
-        <p>the marking criteria are set out in full under The six projects.</p>
-        <h3>Week 6</h3>
-        <h4>Module 16: Troubleshooting and independent computer use</h4>
+            <li>Zoom with JAWS</li>
+            <li>Microsoft Teams</li>
+            <li>Google Meet</li>
+            <li>participating in online classes</li>
+            <li>screen-sharing basics</li>
+            <li>accessible learning platforms</li>
+            <li>online examinations and digital forms</li>
+          </ul>
+            <h5>Practice in the tool:</h5>
+          <p>join one meeting with captions, contribute in it, and complete one online</p>
+          <p>form and one timed digital test</p>
+            <h5>Module 15: AI tools with JAWS</h5>
 <ul class="syllabus-list">
-          <li>resolving speech problems</li>
-          <li>unresponsive applications</li>
-          <li>JAWS crashes and restarts</li>
-          <li>focus problems</li>
-          <li>inaccessible controls</li>
-          <li>Windows updates</li>
-          <li>sound and audio settings</li>
-          <li>independent problem-solving</li>
-        </ul>
-        <h4>Practice in the tool:</h4>
-        <p>fix five supplied faults, being no speech, the wrong application speaking, a</p>
-        <p>frozen window, a lost focus and no sound, and write the order you tried things in</p>
-        <h4>Module 17: Professional and workplace applications</h4>
+            <li>ChatGPT with JAWS</li>
+            <li>Gemini with JAWS</li>
+            <li>writing prompts at the keyboard</li>
+            <li>reading AI responses</li>
+            <li>AI for learning and research</li>
+            <li>AI-generated documents</li>
+            <li>AI accessibility limitations</li>
+            <li>responsible and safe AI use</li>
+          </ul>
+            <h5>Practice in the tool:</h5>
+          <p>use one assistant for an explanation, a draft and a summary, and record</p>
+          <p>one thing it got wrong in each and how you caught it</p>
+            <h5>This week’s assessed work: P5, Internet research on a topic.</h5>
+          <p>The brief, the deliverable and</p>
+          <p>the marking criteria are set out in full under The six projects.</p>
+            <h4>Week 6</h4>
+            <h5>Module 16: Troubleshooting and independent computer use</h5>
 <ul class="syllabus-list">
-          <li>preparing a resume</li>
-          <li>online job applications</li>
-          <li>workplace email</li>
-          <li>documents and spreadsheets</li>
-          <li>business applications</li>
-          <li>remote work</li>
-          <li>accessibility at the workplace</li>
-          <li>preparing for screen-reader-based job assessments</li>
-        </ul>
-        <h4>Practice in the tool:</h4>
-        <p>prepare the resume, complete one real online job application, and sit one</p>
-        <p>timed screen-reader-based assessment task</p>
-        <h4>Module 18: Integration: practical projects and final assessment</h4>
+            <li>resolving speech problems</li>
+            <li>unresponsive applications</li>
+            <li>JAWS crashes and restarts</li>
+            <li>focus problems</li>
+            <li>inaccessible controls</li>
+            <li>Windows updates</li>
+            <li>sound and audio settings</li>
+            <li>independent problem-solving</li>
+          </ul>
+            <h5>Practice in the tool:</h5>
+          <p>fix five supplied faults, being no speech, the wrong application speaking, a</p>
+          <p>frozen window, a lost focus and no sound, and write the order you tried things in</p>
+            <h5>Module 17: Professional and workplace applications</h5>
 <ul class="syllabus-list">
-          <li>No new technique. The student finishes and presents the six projects set out in the projects section, then sits the final practical examination and the independent computer-use assessment. Then the portfolio is assembled against the marked rubrics and a ten-minute walkthrough is recorded</li>
-        </ul>
-        <h4>Practice in the tool:</h4>
-        <p>present the six projects, sit the final practical examination and complete</p>
-        <p>the independent computer-use assessment with no help</p>
-        <h4>This week’s assessed work: P6, The online form, completed independently.</h4>
-        <p>The brief, the</p>
-        <p>deliverable and the marking criteria are set out in full under The six projects.</p>
-        <h2>The six projects</h2>
-        <p>The six projects are a ladder. Each one removes a support and adds a demand, and the six together become the portfolio an employer sees.</p>
-        <h3>P1: The professional Word document</h3>
-        <p>Set in week 1. Due at the end of week 1. Produce a two-page professional document with JAWS alone: a title, three heading levels, a table with a header row, a bulleted list and a footer with a page number, exported to a tagged PDF. In three sentences, say which command saved you the most time and why.</p>
+            <li>preparing a resume</li>
+            <li>online job applications</li>
+            <li>workplace email</li>
+            <li>documents and spreadsheets</li>
+            <li>business applications</li>
+            <li>remote work</li>
+            <li>accessibility at the workplace</li>
+            <li>preparing for screen-reader-based job assessments</li>
+          </ul>
+            <h5>Practice in the tool:</h5>
+          <p>prepare the resume, complete one real online job application, and sit one</p>
+          <p>timed screen-reader-based assessment task</p>
+            <h5>Module 18: Integration: practical projects and final assessment</h5>
 <ul class="syllabus-list">
-          <li>Deliverable: The Word file, its tagged PDF and the three-sentence note.</li>
-          <li>Marked on: Headings are real styles; the table reads cell by cell; the PDF reads in order.</li>
-          <li>Time: 2 hours.</li>
-        </ul>
-        <h3>P2: The Excel expense sheet</h3>
-        <p>Set in week 2. Due at the end of week 2. Build a twelve-month expense sheet with SUM, AVERAGE, COUNT, MAX and MIN, one lookup that brings a category from a second sheet, and a filter. Every total must be provable by hand. In three sentences, say what the sheet tells its reader that a list of numbers does not.</p>
+            <li>No new technique. The student finishes and presents the six projects set out in the projects section, then sits the final practical examination and the independent computer-use assessment. Then the portfolio is assembled against the marked rubrics and a ten-minute walkthrough is recorded</li>
+          </ul>
+            <h5>Practice in the tool:</h5>
+          <p>present the six projects, sit the final practical examination and complete</p>
+          <p>the independent computer-use assessment with no help</p>
+            <h5>This week’s assessed work: P6, The online form, completed independently.</h5>
+          <p>The brief, the</p>
+          <p>deliverable and the marking criteria are set out in full under The six projects.</p>
+        </div>
+        <div class="tabpanel" role="tabpanel" id="panel-projects" aria-labelledby="tab-projects" tabindex="0">
+          <h2>Projects</h2>
+          <h3>The six projects</h3>
+          <p>The six projects are a ladder. Each one removes a support and adds a demand, and the six together become the portfolio an employer sees.</p>
+            <h4>P1: The professional Word document</h4>
+          <p>Set in week 1. Due at the end of week 1. Produce a two-page professional document with JAWS alone: a title, three heading levels, a table with a header row, a bulleted list and a footer with a page number, exported to a tagged PDF. In three sentences, say which command saved you the most time and why.</p>
 <ul class="syllabus-list">
-          <li>Deliverable: The workbook and the hand check of two totals.</li>
-          <li>Marked on: The formulas are right; the lookup works; the hand check agrees.</li>
-          <li>Time: 3 hours.</li>
-        </ul>
-        <h3>P3: The PowerPoint presentation</h3>
-        <p>Set in week 3. Due at the end of week 3. Build a five-slide presentation on a supplied topic, with alt text on every image, a reading order you have checked, speaker notes on each slide, and a tagged PDF export. Present it to somebody with the screen reader on. In three sentences, say what the audience asked you.</p>
+            <li>Deliverable: The Word file, its tagged PDF and the three-sentence note.</li>
+            <li>Marked on: Headings are real styles; the table reads cell by cell; the PDF reads in order.</li>
+            <li>Time: 2 hours.</li>
+          </ul>
+            <h4>P2: The Excel expense sheet</h4>
+          <p>Set in week 2. Due at the end of week 2. Build a twelve-month expense sheet with SUM, AVERAGE, COUNT, MAX and MIN, one lookup that brings a category from a second sheet, and a filter. Every total must be provable by hand. In three sentences, say what the sheet tells its reader that a list of numbers does not.</p>
 <ul class="syllabus-list">
-          <li>Deliverable: The deck, the PDF and the note.</li>
-          <li>Marked on: Alt text on every image; the order is right; the deck reads aloud as a narrative.</li>
-          <li>Time: 3 hours.</li>
-        </ul>
-        <h3>P4: Professional email management</h3>
-        <p>Set in week 4. Due at the end of week 4. Take a supplied mailbox of forty messages and run it: file them into folders, write two rules that sort automatically, reply to the three that need a reply, attach a document to one, and book the meeting one of them asks for. Then write what your inbox will look like tomorrow.</p>
+            <li>Deliverable: The workbook and the hand check of two totals.</li>
+            <li>Marked on: The formulas are right; the lookup works; the hand check agrees.</li>
+            <li>Time: 3 hours.</li>
+          </ul>
+            <h4>P3: The PowerPoint presentation</h4>
+          <p>Set in week 3. Due at the end of week 3. Build a five-slide presentation on a supplied topic, with alt text on every image, a reading order you have checked, speaker notes on each slide, and a tagged PDF export. Present it to somebody with the screen reader on. In three sentences, say what the audience asked you.</p>
 <ul class="syllabus-list">
-          <li>Deliverable: The organised mailbox and the note.</li>
-          <li>Marked on: The rules fire; the replies are professional; the meeting is booked correctly.</li>
-          <li>Time: 2 hours.</li>
-        </ul>
-        <h3>P5: Internet research on a topic</h3>
-        <p>Set in week 5. Due at the end of week 5. Research a supplied question across three sources, saving each source as you go, and write a one-page answer with the source for every claim. Name one website that defeated JAWS and say what you did instead. In three sentences, say how you knew a claim was safe to use.</p>
+            <li>Deliverable: The deck, the PDF and the note.</li>
+            <li>Marked on: Alt text on every image; the order is right; the deck reads aloud as a narrative.</li>
+            <li>Time: 3 hours.</li>
+          </ul>
+            <h4>P4: Professional email management</h4>
+          <p>Set in week 4. Due at the end of week 4. Take a supplied mailbox of forty messages and run it: file them into folders, write two rules that sort automatically, reply to the three that need a reply, attach a document to one, and book the meeting one of them asks for. Then write what your inbox will look like tomorrow.</p>
 <ul class="syllabus-list">
-          <li>Deliverable: A one-page answer with sources and the note.</li>
-          <li>Marked on: Every claim is sourced; the inaccessible site is described; the checking is explained.</li>
-          <li>Time: 3 hours.</li>
-        </ul>
-        <h3>P6: The online form, completed independently</h3>
-        <p>Set in week 6. Due two weeks after the course ends. Complete a real online form end to end with JAWS and no help: a job application, a government service or a college application. Keep the confirmation. Then sit the final practical examination and the independent computer-use assessment, and write the handover: what you did, where JAWS struggled and what you did about it.</p>
+            <li>Deliverable: The organised mailbox and the note.</li>
+            <li>Marked on: The rules fire; the replies are professional; the meeting is booked correctly.</li>
+            <li>Time: 2 hours.</li>
+          </ul>
+            <h4>P5: Internet research on a topic</h4>
+          <p>Set in week 5. Due at the end of week 5. Research a supplied question across three sources, saving each source as you go, and write a one-page answer with the source for every claim. Name one website that defeated JAWS and say what you did instead. In three sentences, say how you knew a claim was safe to use.</p>
 <ul class="syllabus-list">
-          <li>Deliverable: The completed form, its confirmation, and the handover note.</li>
-          <li>Marked on: The form is real and submitted; the struggle is named honestly; the workaround worked.</li>
-          <li>Time: 4 hours.</li>
-        </ul>
-        <h2>Assessment and certificate</h2>
-        <p>Weights:</p>
+            <li>Deliverable: A one-page answer with sources and the note.</li>
+            <li>Marked on: Every claim is sourced; the inaccessible site is described; the checking is explained.</li>
+            <li>Time: 3 hours.</li>
+          </ul>
+            <h4>P6: The online form, completed independently</h4>
+          <p>Set in week 6. Due two weeks after the course ends. Complete a real online form end to end with JAWS and no help: a job application, a government service or a college application. Keep the confirmation. Then sit the final practical examination and the independent computer-use assessment, and write the handover: what you did, where JAWS struggled and what you did about it.</p>
 <ul class="syllabus-list">
-          <li>Coursework, meaning the six projects and the weekly work: 40 percent.</li>
-          <li>Final practical, a task done live or recorded with a time limit: 30 percent.</li>
-          <li>Spoken walkthrough and questions on one project: 20 percent.</li>
-          <li>Attendance and participation: 10 percent.</li>
-        </ul>
-        <p>The pass rule:</p>
+            <li>Deliverable: The completed form, its confirmation, and the handover note.</li>
+            <li>Marked on: The form is real and submitted; the struggle is named honestly; the workaround worked.</li>
+            <li>Time: 4 hours.</li>
+          </ul>
+        </div>
+        <div class="tabpanel" role="tabpanel" id="panel-assignments" aria-labelledby="tab-assignments" tabindex="0">
+          <h2>Assignments</h2>
+          <h3>Assessment and certificate</h3>
+          <p>Weights:</p>
 <ul class="syllabus-list">
-          <li>40 percent or more overall, and</li>
-          <li>at least 40 percent on the final practical, and</li>
-          <li>all six projects submitted.</li>
-        </ul>
-        <p>Grades: Pass 40 to 54. Merit 55 to 69. Distinction 70 and above. The score is printed on the certificate, not only the grade. Feedback is spoken and comes within three days of each piece of work. The final practical is a 45-minute unseen task with JAWS: read a web page to a named section, complete a five-field form, correct a paragraph in Word and read three formulas in Excel, with the examiner hearing the speech. The certificate states the course name and level, the length and total hours, the date of completion, the overall score and grade, the assessment method in one line, the six project titles, a certificate ID, and the address accessibleknowledgehub@gmail.com for an employer to verify it.</p>
-        <h2>Accessibility</h2>
+            <li>Coursework, meaning the six projects and the weekly work: 40 percent.</li>
+            <li>Final practical, a task done live or recorded with a time limit: 30 percent.</li>
+            <li>Spoken walkthrough and questions on one project: 20 percent.</li>
+            <li>Attendance and participation: 10 percent.</li>
+          </ul>
+          <p>The pass rule:</p>
 <ul class="syllabus-list">
-          <li>The screen reader is on from the first minute of the first class. No lesson begins with “look at the screen”.</li>
-          <li>NVDA is the default; the JAWS route is given wherever the keys or the announcements differ.</li>
-          <li>Every task is keyboard only, taught as keys named aloud in order.</li>
-          <li>The student is taught to hear the context: the control that has focus, its role and state, the heading level or list you are in, and whether you are in browse or forms mode.</li>
-          <li>Every handout is a tagged PDF or a Word file with real headings. Every chart, image or diagram that carries meaning has alt text, and the course teaches the student to write it.</li>
-          <li>Versions are pinned: Windows 11, JAWS 2024 or later, Microsoft 365 (Word, Excel, Outlook), Chrome or Edge current version.</li>
-          <li>Extra time of 25 percent is given in every assessment by default, and more on request.</li>
-          <li>The final practical is done in the tool itself, with the examiner hearing the screen reader output. No task needs a mouse, colour, drag and drop, or an image-only question.</li>
-          <li>Class recordings and a written summary of each class are provided.</li>
-        </ul>
-        <p>Accessible Study Hub exists to teach this subject to visually impaired people, low vision people and people with disabilities. Every class in this course is built so that a visually impaired or low vision student can follow it from the first minute without asking for an exception: the screen reader is on, the keyboard does the work, and the material is written to be heard.</p>
-        <h2>What comes next</h2>
-        <p>NVDA Mastery is the natural next course, because most workplaces have both and NVDA is free to install anywhere. This course does not repeat the ground of NVDA Mastery; the two are taught side by side, and a student who has done one learns the other in half the time.</p>
-        <h2>Disclaimer</h2>
-        <p>This course is for education. It is not advice, and nothing in it is a recommendation to act in any particular way. Every decision a student takes with what they learn here is their own.</p>
-        <h2>Final practical examination and independent computer-use</h2>
-        <h2>assessment</h2>
-        <p>The course ends with two assessments. The final practical examination is a timed set of tasks done in the tools themselves, with the examiner hearing the JAWS output. The independent computer-use assessment is an unseen task completed with no help at all: the student is given a short brief and must deliver the file, the message or the form it asks for, and explain afterwards what they did and why.</p>
-        <h2>Contact and credits</h2>
-        <p>Accessible Study Hub, Hyderabad, India Email: accessibleknowledgehub@gmail.com Prepared by Vishal Jain.</p>
+            <li>40 percent or more overall, and</li>
+            <li>at least 40 percent on the final practical, and</li>
+            <li>all six projects submitted.</li>
+          </ul>
+          <p>Grades: Pass 40 to 54. Merit 55 to 69. Distinction 70 and above. The score is printed on the certificate, not only the grade. Feedback is spoken and comes within three days of each piece of work. The final practical is a 45-minute unseen task with JAWS: read a web page to a named section, complete a five-field form, correct a paragraph in Word and read three formulas in Excel, with the examiner hearing the speech. The certificate states the course name and level, the length and total hours, the date of completion, the overall score and grade, the assessment method in one line, the six project titles, a certificate ID, and the address accessibleknowledgehub@gmail.com for an employer to verify it.</p>
+          <h3>Final practical examination and independent computer-use</h3>
+          <p>The course ends with two assessments. The final practical examination is a timed set of tasks done in the tools themselves, with the examiner hearing the JAWS output. The independent computer-use assessment is an unseen task completed with no help at all: the student is given a short brief and must deliver the file, the message or the form it asks for, and explain afterwards what they did and why.</p>
+        </div>
+      </div>
+      <h2>Disclaimer</h2>
+          <p>This course is for education. It is not advice, and nothing in it is a recommendation to act in any particular way. Every decision a student takes with what they learn here is their own.</p>
+      <h2>Contact and credits</h2>
+          <p>Accessible Study Hub, Hyderabad, India Email: accessibleknowledgehub@gmail.com Prepared by Vishal Jain.</p>
       </div>
       <p><a href="courses.html">Back to all courses</a></p>  </div>
 </main>

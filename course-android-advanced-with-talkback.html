@@ -11,6 +11,7 @@
 /* Applied before the page paints, so a saved choice never flashes the wrong
    colours first. The controls themselves live in site.js. */
 (function () {
+  document.documentElement.className += ' js-tabs';
   try {
     var t = window.localStorage.getItem('ash-theme');
     var s = window.localStorage.getItem('ash-text');
@@ -231,858 +232,883 @@
         <p class="lead">The Android phone run independently at an advanced level: TalkBack, voice, switches, Braille, OCR, AI tools, banking, navigation and troubleshooting, with the safety rules kept.</p>
       </div>
       <div class="syllabus">
-        <h2>About this course</h2>
-        <p>This course covers Android Advanced with TalkBack, for blind smartphone users, people with low vision, visually impaired students, working professionals with visual disabilities, advanced TalkBack users, accessibility trainers and anyone who wants independent smartphone use. It runs in the 25 modules in this order, from the Android system and advanced TalkBack through voice control, Switch Access, Braille, OCR, AI tools, Office, Google Workspace, banking, navigation, security, troubleshooting, education and employment, to advanced AI. The seven projects, of which learners complete at least three, the six-part marks, the twelve trainer guidelines, the safety notes on OTPs and payments, and the closing message are all kept.</p>
-        <h2>Course at a glance</h2>
+      <div class="course-buy">
+        <p class="course-price"><span class="visually-hidden">Rupees </span><span aria-hidden="true">Rs </span>3,000 <span class="price-mode">live with a group</span></p>
+        <p class="course-price"><span class="visually-hidden">Rupees </span><span aria-hidden="true">Rs </span>2,500 <span class="price-mode">recorded</span></p>
+        <!-- [BUY NOW BUTTON] Stage 3: a link to the enrolment form with this course and mode already filled in, plus "Or enrol by email" beside it. -->
+      </div>
+      <div class="course-tabs" data-course-tabs>
+        <div class="tablist" role="tablist" aria-label="Course sections">
+          <button type="button" role="tab" id="tab-overview" aria-controls="panel-overview" aria-selected="true" tabindex="0">Overview</button>
+          <button type="button" role="tab" id="tab-content" aria-controls="panel-content" aria-selected="false" tabindex="-1">Content</button>
+          <button type="button" role="tab" id="tab-projects" aria-controls="panel-projects" aria-selected="false" tabindex="-1">Projects</button>
+          <button type="button" role="tab" id="tab-assignments" aria-controls="panel-assignments" aria-selected="false" tabindex="-1">Assignments</button>
+        </div>
+        <div class="tabpanel" role="tabpanel" id="panel-overview" aria-labelledby="tab-overview" tabindex="0">
+          <h2>Overview</h2>
+          <h3>About this course</h3>
+          <p>This course covers Android Advanced with TalkBack, for blind smartphone users, people with low vision, visually impaired students, working professionals with visual disabilities, advanced TalkBack users, accessibility trainers and anyone who wants independent smartphone use. It runs in the 25 modules in this order, from the Android system and advanced TalkBack through voice control, Switch Access, Braille, OCR, AI tools, Office, Google Workspace, banking, navigation, security, troubleshooting, education and employment, to advanced AI. The seven projects, of which learners complete at least three, the six-part marks, the twelve trainer guidelines, the safety notes on OTPs and payments, and the closing message are all kept.</p>
+          <h3>Course at a glance</h3>
 <ul class="syllabus-list">
-          <li>Course: Android Advanced with TalkBack</li>
-          <li>Group: Screen Readers and Accessibility</li>
-          <li>Provider: Accessible Study Hub</li>
-          <li>Level: Advanced</li>
-          <li>Length: 2 months, 8 weeks</li>
-          <li>Total hours: about 135 hours of student work, of which 40 are live class hours</li>
-          <li>Classes: five one-hour classes a week, Monday to Friday, so 5 live hours a week</li>
-          <li>Weekend: Saturday and Sunday are for the week’s assignment. There are no classes at the weekend.</li>
-          <li>Class length: one hour</li>
-          <li>Modules: 25, plus the integration module, about three a week across eight weeks</li>
-          <li>Format: taught screen-reader first and keyboard only, and taken live, recorded, or one to one</li>
-          <li>Screen readers: TalkBack 14 or later on Android 13 or later, with Switch Access and Voice Access routes given where they differ</li>
-          <li>Class size: 12 to 15 students</li>
-          <li>Teacher ratio: one teacher to 12 students, plus a teaching assistant above 12</li>
-          <li>Coursework: one piece of assessed work every week, taken from the practicals and the seven projects</li>
-          <li>Fee: Rs 3,000 live</li>
-          <li>Recorded: Rs 2,500</li>
-          <li>Self coaching, one to one: Rs 3,500</li>
-          <li>Status: Coming Soon</li>
-        </ul>
-        <h2>Three ways to take this course</h2>
+            <li>Course: Android Advanced with TalkBack</li>
+            <li>Group: Screen Readers and Accessibility</li>
+            <li>Provider: Accessible Study Hub</li>
+            <li>Level: Advanced</li>
+            <li>Length: 2 months, 8 weeks</li>
+            <li>Total hours: about 135 hours of student work, of which 40 are live class hours</li>
+            <li>Classes: five one-hour classes a week, Monday to Friday, so 5 live hours a week</li>
+            <li>Weekend: Saturday and Sunday are for the week’s assignment. There are no classes at the weekend.</li>
+            <li>Class length: one hour</li>
+            <li>Modules: 25, plus the integration module, about three a week across eight weeks</li>
+            <li>Format: taught screen-reader first and keyboard only, and taken live, recorded, or one to one</li>
+            <li>Screen readers: TalkBack 14 or later on Android 13 or later, with Switch Access and Voice Access routes given where they differ</li>
+            <li>Class size: 12 to 15 students</li>
+            <li>Teacher ratio: one teacher to 12 students, plus a teaching assistant above 12</li>
+            <li>Coursework: one piece of assessed work every week, taken from the practicals and the seven projects</li>
+            <li>Fee: Rs 3,000 live</li>
+            <li>Recorded: Rs 2,500</li>
+            <li>Self coaching, one to one: Rs 3,500</li>
+            <li>Status: Coming Soon</li>
+          </ul>
+          <h3>Three ways to take this course</h3>
 <ul class="syllabus-list">
-          <li>Recorded. The classes are watched at any time, to suit the student’s own schedule.</li>
-          <li>Live stream with other members. The class runs live with a group, and the timing is decided by what suits the majority of that group.</li>
-          <li>Self coaching, one to one. The student works at a time they choose, to their own schedule, with the teacher to themselves.</li>
-        </ul>
-        <p>The three fees are in Course at a glance.</p>
-        <h2>Course introduction</h2>
-        <p>This course teaches the Android smartphone as a working tool: using it independently and productively through accessibility technologies, and moving beyond basic operations into advanced TalkBack, accessibility customisation, voice control, magnification, document reading, OCR, productivity applications, AI tools, online services, cybersecurity and troubleshooting. A smartphone used well supports education, employment, banking, business, communication and independent living. The objective is confident, independent smartphone users, not users who need someone beside them.</p>
-        <h2>Course objectives</h2>
+            <li>Recorded. The classes are watched at any time, to suit the student’s own schedule.</li>
+            <li>Live stream with other members. The class runs live with a group, and the timing is decided by what suits the majority of that group.</li>
+            <li>Self coaching, one to one. The student works at a time they choose, to their own schedule, with the teacher to themselves.</li>
+          </ul>
+          <p>The three fees are in Course at a glance.</p>
+          <h3>Course introduction</h3>
+          <p>This course teaches the Android smartphone as a working tool: using it independently and productively through accessibility technologies, and moving beyond basic operations into advanced TalkBack, accessibility customisation, voice control, magnification, document reading, OCR, productivity applications, AI tools, online services, cybersecurity and troubleshooting. A smartphone used well supports education, employment, banking, business, communication and independent living. The objective is confident, independent smartphone users, not users who need someone beside them.</p>
+          <h3>Course objectives</h3>
 <ul class="syllabus-list">
-          <li>Master advanced TalkBack navigation.</li>
-          <li>Customise TalkBack gestures.</li>
-          <li>Configure advanced speech settings.</li>
-          <li>Use TalkBack with different applications.</li>
-          <li>Operate smartphones using voice commands.</li>
-          <li>Understand Switch Access.</li>
-          <li>Use advanced magnification.</li>
-          <li>Read printed documents using OCR.</li>
-          <li>Understand image description technologies.</li>
-          <li>Use advanced Google applications.</li>
-          <li>Work with Microsoft Office on Android.</li>
-          <li>Use AI applications independently.</li>
-          <li>Manage digital documents.</li>
-          <li>Use advanced communication features.</li>
-          <li>Perform digital banking safely.</li>
-          <li>Troubleshoot accessibility problems.</li>
-          <li>Understand Android privacy and security.</li>
-          <li>Use smartphones for education and employment.</li>
-          <li>Explore Braille display support.</li>
-          <li>Develop advanced digital independence.</li>
-        </ul>
-        <h2>A note on the tools and manufacturers named in this course</h2>
-        <p>The tools and interfaces are named by name only, with no addresses, because the name is enough to find them: TalkBack, Voice Access, Select to Speak, Google Lookout, Be My Eyes, Seeing AI, Envision, Google Pay, PhonePe, BHIM, Samsung One UI, Motorola, Xiaomi HyperOS, OnePlus OxygenOS and Google Pixel. Availability differs by device and by country, and every one of them must be checked on the phone in front of you before a learner relies on it.</p>
-        <h2>The time this course takes</h2>
-        <p>The rule is three modules a week, twelve a month, and the duration comes from the module count: twenty-five modules is two months, eight weeks, with the integration module last.</p>
-        <h2>What you will be able to do</h2>
+            <li>Master advanced TalkBack navigation.</li>
+            <li>Customise TalkBack gestures.</li>
+            <li>Configure advanced speech settings.</li>
+            <li>Use TalkBack with different applications.</li>
+            <li>Operate smartphones using voice commands.</li>
+            <li>Understand Switch Access.</li>
+            <li>Use advanced magnification.</li>
+            <li>Read printed documents using OCR.</li>
+            <li>Understand image description technologies.</li>
+            <li>Use advanced Google applications.</li>
+            <li>Work with Microsoft Office on Android.</li>
+            <li>Use AI applications independently.</li>
+            <li>Manage digital documents.</li>
+            <li>Use advanced communication features.</li>
+            <li>Perform digital banking safely.</li>
+            <li>Troubleshoot accessibility problems.</li>
+            <li>Understand Android privacy and security.</li>
+            <li>Use smartphones for education and employment.</li>
+            <li>Explore Braille display support.</li>
+            <li>Develop advanced digital independence.</li>
+          </ul>
+          <h3>A note on the tools and manufacturers named in this course</h3>
+          <p>The tools and interfaces are named by name only, with no addresses, because the name is enough to find them: TalkBack, Voice Access, Select to Speak, Google Lookout, Be My Eyes, Seeing AI, Envision, Google Pay, PhonePe, BHIM, Samsung One UI, Motorola, Xiaomi HyperOS, OnePlus OxygenOS and Google Pixel. Availability differs by device and by country, and every one of them must be checked on the phone in front of you before a learner relies on it.</p>
+          <h3>The time this course takes</h3>
+          <p>The rule is three modules a week, twelve a month, and the duration comes from the module count: twenty-five modules is two months, eight weeks, with the integration module last.</p>
+          <h3>What you will be able to do</h3>
 <ul class="syllabus-list">
-          <li>Operate an Android smartphone independently at an advanced level with TalkBack.</li>
-          <li>Configure TalkBack gestures, speech, verbosity and reading controls for your own use.</li>
-          <li>Navigate applications, web pages and documents by headings, links, controls and containers.</li>
-          <li>Operate a phone by voice, by switch or by keyboard, and explain when each is the right choice.</li>
-          <li>Set up a complete low-vision environment, with magnification, contrast and colour correction.</li>
-          <li>Read printed documents with OCR, and correct what the OCR guessed.</li>
-          <li>Describe a photograph, a diagram or a chart with an AI tool, and verify the description.</li>
-          <li>Use WhatsApp, Microsoft Office and Google Workspace on the phone, including sharing and permissions.</li>
-          <li>Bank and pay safely, never sharing an OTP and never confirming a payment without independent verification.</li>
-          <li>Navigate outdoors with spoken guidance, as a supplement to a cane, a guide dog or mobility training.</li>
-          <li>Audit a phone for security and privacy, and troubleshoot TalkBack when it stops speaking.</li>
-          <li>Build a personalised, AI-assisted smartphone workflow for study or work.</li>
-        </ul>
-        <h2>Prerequisites</h2>
+            <li>Operate an Android smartphone independently at an advanced level with TalkBack.</li>
+            <li>Configure TalkBack gestures, speech, verbosity and reading controls for your own use.</li>
+            <li>Navigate applications, web pages and documents by headings, links, controls and containers.</li>
+            <li>Operate a phone by voice, by switch or by keyboard, and explain when each is the right choice.</li>
+            <li>Set up a complete low-vision environment, with magnification, contrast and colour correction.</li>
+            <li>Read printed documents with OCR, and correct what the OCR guessed.</li>
+            <li>Describe a photograph, a diagram or a chart with an AI tool, and verify the description.</li>
+            <li>Use WhatsApp, Microsoft Office and Google Workspace on the phone, including sharing and permissions.</li>
+            <li>Bank and pay safely, never sharing an OTP and never confirming a payment without independent verification.</li>
+            <li>Navigate outdoors with spoken guidance, as a supplement to a cane, a guide dog or mobility training.</li>
+            <li>Audit a phone for security and privacy, and troubleshoot TalkBack when it stops speaking.</li>
+            <li>Build a personalised, AI-assisted smartphone workflow for study or work.</li>
+          </ul>
+          <h3>Prerequisites</h3>
 <ul class="syllabus-list">
-          <li>You have completed Android Basic with TalkBack, or you know Android and TalkBack to that level.</li>
-          <li>You can use TalkBack to open an application, type and read a screen.</li>
-          <li>You have an Android phone running Android 13 or later, or you will say which version you have.</li>
-          <li>You have a Google account, and a free account on one of the AI tools named in the course.</li>
-          <li>No programming knowledge is needed.</li>
-        </ul>
-        <h2>How the course is taught</h2>
+            <li>You have completed Android Basic with TalkBack, or you know Android and TalkBack to that level.</li>
+            <li>You can use TalkBack to open an application, type and read a screen.</li>
+            <li>You have an Android phone running Android 13 or later, or you will say which version you have.</li>
+            <li>You have a Google account, and a free account on one of the AI tools named in the course.</li>
+            <li>No programming knowledge is needed.</li>
+          </ul>
+          <h3>How the course is taught</h3>
 <ul class="syllabus-list">
-          <li>Every class is demonstrated live with the screen reader speaking, and the student follows along on their own machine.</li>
-          <li>Every task is taught from the keyboard, with the keys named aloud in order. Nothing depends on a mouse, on colour, or on seeing the screen.</li>
-          <li>TalkBack is the screen reader throughout. Every gesture is named aloud, performed once, then repeated with the phone in the hand.</li>
-          <li>Every module carries a practice task in the tool. The modules in a week give that week’s practice, and the week’s single piece of assessed work is set out separately below them.</li>
-          <li>Every week carries one piece of assessed work. It is marked within three days with spoken feedback that names one thing to keep and one thing to change.</li>
-          <li>A failed project may be resubmitted once, within a week, and the resubmission is marked rather than the first attempt.</li>
-          <li>The student receives every handout as a tagged PDF or a Word file with real headings, so it can be navigated by heading with a screen reader.</li>
-        </ul>
-        <h2>Course outline</h2>
-        <p>The course runs for 8 weeks and 40 one-hour classes, and the 26 modules run three modules a week, so the outline below shows the week each module starts. Classes run Monday to Friday, and Saturday and Sunday are for the week’s assignment. Module 1 is the introduction and starts from zero; the last module is integration, where no new technique is taught and the hardest task is done end to end.</p>
-        <h3>Week 1</h3>
-        <h4>Module 1: Advanced Android operating system knowledge</h4>
+            <li>Every class is demonstrated live with the screen reader speaking, and the student follows along on their own machine.</li>
+            <li>Every task is taught from the keyboard, with the keys named aloud in order. Nothing depends on a mouse, on colour, or on seeing the screen.</li>
+            <li>TalkBack is the screen reader throughout. Every gesture is named aloud, performed once, then repeated with the phone in the hand.</li>
+            <li>Every module carries a practice task in the tool. The modules in a week give that week’s practice, and the week’s single piece of assessed work is set out separately below them.</li>
+            <li>Every week carries one piece of assessed work. It is marked within three days with spoken feedback that names one thing to keep and one thing to change.</li>
+            <li>A failed project may be resubmitted once, within a week, and the resubmission is marked rather than the first attempt.</li>
+            <li>The student receives every handout as a tagged PDF or a Word file with real headings, so it can be navigated by heading with a screen reader.</li>
+          </ul>
+          <h3>Accessibility</h3>
 <ul class="syllabus-list">
-          <li>Android architecture at user level</li>
-          <li>operating system evolution</li>
-          <li>security updates</li>
-          <li>Android version differences</li>
-          <li>manufacturer interfaces: Samsung One UI</li>
-          <li>Motorola</li>
-          <li>Xiaomi HyperOS</li>
-          <li>OnePlus OxygenOS</li>
-          <li>Google Pixel</li>
-          <li>system applications</li>
-          <li>application permissions</li>
-          <li>background processes</li>
-          <li>battery optimisation</li>
-          <li>accessibility service permissions</li>
-          <li>default applications</li>
-          <li>system updates</li>
-          <li>developer options</li>
-          <li>Android troubleshooting</li>
-          <li>device compatibility</li>
-        </ul>
-        <h4>Practice in the tool:</h4>
-        <p>compare accessibility settings on two different Android smartphones</p>
-        <h4>Module 2: Advanced TalkBack training</h4>
+            <li>The screen reader is on from the first minute of the first class. No lesson begins with “look at the screen”.</li>
+            <li>NVDA is the default; the JAWS route is given wherever the keys or the announcements differ.</li>
+            <li>Every task is keyboard only, taught as keys named aloud in order.</li>
+            <li>The student is taught to hear the context: the item with focus, the gesture or command that moved it, and the announcement that follows</li>
+            <li>Every handout is a tagged PDF or a Word file with real headings. Every chart, image or diagram that carries meaning has alt text, and the course teaches the student to write it.</li>
+            <li>Versions are pinned: Android 13 or later on a phone with TalkBack 14 or later, a Google account, Microsoft 365 mobile applications and Google Workspace.</li>
+            <li>Extra time of 25 percent is given in every assessment by default, and more on request.</li>
+            <li>The final practical is done in the tool itself, with the examiner hearing the screen reader output. No task needs a mouse, colour, drag and drop, or an image-only question.</li>
+            <li>Class recordings and a written summary of each class are provided.</li>
+          </ul>
+          <p>Accessible Study Hub exists to teach this subject to visually impaired people, low vision people and people with disabilities. Every class in this course is built so that a visually impaired or low vision student can follow it from the first minute without asking for an exception: the screen reader is on, the keyboard does the work, and the material is written to be heard.</p>
+          <h3>What comes next</h3>
+          <p>JAWS Mastery and NVDA Mastery cover the same independence on Windows, and AI Advanced takes the AI tools further. Android Basic with TalkBack is the course before this one.</p>
+          <h3>Trainer guidelines</h3>
 <ul class="syllabus-list">
-          <li>advanced navigation</li>
-          <li>TalkBack focus</li>
-          <li>focus order</li>
-          <li>navigating application interfaces</li>
-          <li>headings</li>
-          <li>navigating by headings</li>
-          <li>navigating by links</li>
-          <li>navigating by controls</li>
-          <li>navigating by paragraphs</li>
-          <li>navigating by characters</li>
-          <li>navigating by words</li>
-          <li>navigating by lines</li>
-          <li>navigating by containers</li>
-          <li>reading controls</li>
-          <li>continuous reading</li>
-          <li>reading from the current position</li>
-          <li>TalkBack menus</li>
-          <li>verbosity</li>
-          <li>speech output</li>
-          <li>advanced troubleshooting</li>
-        </ul>
-        <h4>Practice in the tool:</h4>
-        <p>navigate a long webpage using headings, links and reading controls</p>
-        <h4>Module 3: Advanced TalkBack gestures and customisation</h4>
+            <li>Demonstrate every action verbally.</li>
+            <li>Give learners time to practise gestures.</li>
+            <li>Never assume all Android smartphones have identical settings.</li>
+            <li>Teach TalkBack gestures on the actual device being used.</li>
+            <li>Provide keyboard-accessible and screen-reader-accessible materials.</li>
+            <li>Explain each action step by step.</li>
+            <li>Allow learners to repeat demonstrations.</li>
+            <li>Use practical exercises rather than theory only.</li>
+            <li>Provide alternative instructions for low-vision learners.</li>
+            <li>Never ask learners to disclose passwords or OTPs.</li>
+            <li>Verify accessibility before recommending applications.</li>
+            <li>Encourage independent practice.</li>
+          </ul>
+          <h3>A final message for every learner</h3>
+          <p>A visual impairment should not prevent anyone from using modern technology. With the right settings, the right training and enough practice, an Android smartphone becomes a camera that reads, a keyboard that listens, a map that speaks, and a bank, an office and a classroom in one hand. This programme exists to develop confident, skilled and independent smartphone users: people who set up their own phone, solve their own problems, and do their own work without waiting for someone to do it for them.</p>
+        </div>
+        <div class="tabpanel" role="tabpanel" id="panel-content" aria-labelledby="tab-content" tabindex="0">
+          <h2>Content</h2>
+          <h3>Course outline</h3>
+          <p>The course runs for 8 weeks and 40 one-hour classes, and the 26 modules run three modules a week, so the outline below shows the week each module starts. Classes run Monday to Friday, and Saturday and Sunday are for the week’s assignment. Module 1 is the introduction and starts from zero; the last module is integration, where no new technique is taught and the hardest task is done end to end.</p>
+            <h4>Week 1</h4>
+            <h5>Module 1: Advanced Android operating system knowledge</h5>
 <ul class="syllabus-list">
-          <li>gesture controls</li>
-          <li>customising gestures</li>
-          <li>assigning actions</li>
-          <li>multi-finger gestures</li>
-          <li>gesture conflicts</li>
-          <li>custom shortcuts</li>
-          <li>TalkBack menus</li>
-          <li>reading controls</li>
-          <li>navigation granularity</li>
-          <li>speech rate</li>
-          <li>speech pitch where supported</li>
-          <li>verbosity</li>
-          <li>punctuation announcements</li>
-          <li>keyboard echo</li>
-          <li>language preferences</li>
-          <li>speech engines</li>
-          <li>braille-related TalkBack features</li>
-          <li>TalkBack tutorials</li>
-          <li>resetting settings</li>
-          <li>developing a personalised gesture configuration</li>
-        </ul>
-        <h4>Practice in the tool:</h4>
-        <p>configure a personalised TalkBack gesture system</p>
-        <h4>This week’s assessed work: Module assessments, modules 1 to 3.</h4>
-        <p>Compare accessibility</p>
-        <p>settings on two Android phones, navigate a long webpage with headings, links and reading controls, and configure your own TalkBack gesture system. Deliverable: The completed work and the note. Marked on: It is complete; it works with a screen reader; the note is honest.</p>
-        <h3>Week 2</h3>
-        <h4>Module 4: Advanced text reading and screen reader productivity</h4>
+            <li>Android architecture at user level</li>
+            <li>operating system evolution</li>
+            <li>security updates</li>
+            <li>Android version differences</li>
+            <li>manufacturer interfaces: Samsung One UI</li>
+            <li>Motorola</li>
+            <li>Xiaomi HyperOS</li>
+            <li>OnePlus OxygenOS</li>
+            <li>Google Pixel</li>
+            <li>system applications</li>
+            <li>application permissions</li>
+            <li>background processes</li>
+            <li>battery optimisation</li>
+            <li>accessibility service permissions</li>
+            <li>default applications</li>
+            <li>system updates</li>
+            <li>developer options</li>
+            <li>Android troubleshooting</li>
+            <li>device compatibility</li>
+          </ul>
+            <h5>Practice in the tool:</h5>
+          <p>compare accessibility settings on two different Android smartphones</p>
+            <h5>Module 2: Advanced TalkBack training</h5>
 <ul class="syllabus-list">
-          <li>reading long documents</li>
-          <li>PDFs</li>
-          <li>Word documents</li>
-          <li>web articles</li>
-          <li>email</li>
-          <li>tables</li>
-          <li>complex forms</li>
-          <li>notifications</li>
-          <li>labelled and unlabelled buttons</li>
-          <li>inaccessible applications</li>
-          <li>selecting and copying text</li>
-          <li>sharing selected text</li>
-          <li>text recognition</li>
-          <li>reading history</li>
-          <li>external speech engines</li>
-          <li>reading efficiency</li>
-          <li>screen-reader-friendly applications</li>
-        </ul>
-        <h4>Practice in the tool:</h4>
-        <p>read a lengthy PDF and extract important information with TalkBack</p>
-        <h4>Module 5: Advanced accessibility for low vision</h4>
+            <li>advanced navigation</li>
+            <li>TalkBack focus</li>
+            <li>focus order</li>
+            <li>navigating application interfaces</li>
+            <li>headings</li>
+            <li>navigating by headings</li>
+            <li>navigating by links</li>
+            <li>navigating by controls</li>
+            <li>navigating by paragraphs</li>
+            <li>navigating by characters</li>
+            <li>navigating by words</li>
+            <li>navigating by lines</li>
+            <li>navigating by containers</li>
+            <li>reading controls</li>
+            <li>continuous reading</li>
+            <li>reading from the current position</li>
+            <li>TalkBack menus</li>
+            <li>verbosity</li>
+            <li>speech output</li>
+            <li>advanced troubleshooting</li>
+          </ul>
+            <h5>Practice in the tool:</h5>
+          <p>navigate a long webpage using headings, links and reading controls</p>
+            <h5>Module 3: Advanced TalkBack gestures and customisation</h5>
 <ul class="syllabus-list">
-          <li>display settings</li>
-          <li>font-size adjustment</li>
-          <li>display scaling</li>
-          <li>magnification settings</li>
-          <li>full-screen magnification</li>
-          <li>partial-screen magnification where supported</li>
-          <li>magnification shortcuts</li>
-          <li>magnification gestures</li>
-          <li>magnification with reading applications</li>
-          <li>colour correction</li>
-          <li>colour inversion</li>
-          <li>dark theme</li>
-          <li>contrast and text visibility</li>
-          <li>brightness</li>
-          <li>adaptive brightness</li>
-          <li>screen timeout</li>
-          <li>display orientation</li>
-          <li>reducing visual clutter</li>
-          <li>personalising home screens</li>
-          <li>individual low-vision profiles</li>
-        </ul>
-        <h4>Practice in the tool:</h4>
-        <p>configure a complete low-vision environment for different lighting</p>
-        <p>conditions</p>
-        <h4>Module 6: Advanced voice control and voice accessibility</h4>
+            <li>gesture controls</li>
+            <li>customising gestures</li>
+            <li>assigning actions</li>
+            <li>multi-finger gestures</li>
+            <li>gesture conflicts</li>
+            <li>custom shortcuts</li>
+            <li>TalkBack menus</li>
+            <li>reading controls</li>
+            <li>navigation granularity</li>
+            <li>speech rate</li>
+            <li>speech pitch where supported</li>
+            <li>verbosity</li>
+            <li>punctuation announcements</li>
+            <li>keyboard echo</li>
+            <li>language preferences</li>
+            <li>speech engines</li>
+            <li>braille-related TalkBack features</li>
+            <li>TalkBack tutorials</li>
+            <li>resetting settings</li>
+            <li>developing a personalised gesture configuration</li>
+          </ul>
+            <h5>Practice in the tool:</h5>
+          <p>configure a personalised TalkBack gesture system</p>
+            <h5>This week’s assessed work: Module assessments, modules 1 to 3.</h5>
+          <p>Compare accessibility</p>
+          <p>settings on two Android phones, navigate a long webpage with headings, links and reading controls, and configure your own TalkBack gesture system. Deliverable: The completed work and the note. Marked on: It is complete; it works with a screen reader; the note is honest.</p>
+            <h4>Week 2</h4>
+            <h5>Module 4: Advanced text reading and screen reader productivity</h5>
 <ul class="syllabus-list">
-          <li>voice-based control</li>
-          <li>Google voice typing</li>
-          <li>Voice Access</li>
-          <li>device and language compatibility</li>
-          <li>installing or enabling Voice Access where available</li>
-          <li>microphone permissions</li>
-          <li>starting and stopping Voice Access</li>
-          <li>navigating applications by spoken command</li>
-          <li>selecting screen items by voice</li>
-          <li>scrolling by voice</li>
-          <li>editing text by voice</li>
-          <li>dictating emails</li>
-          <li>writing messages</li>
-          <li>controlling supported phone functions</li>
-          <li>command recognition errors</li>
-          <li>voice typing with TalkBack</li>
-          <li>differences between voice typing and Voice Access</li>
-          <li>troubleshooting recognition</li>
-        </ul>
-        <h4>Practice in the tool:</h4>
-        <p>complete a smartphone task using voice control</p>
-        <h4>This week’s assessed work: P1, Independent Android Setup.</h4>
-        <p>The brief, the deliverable and</p>
-        <p>the marking criteria are set out in full under The seven projects.</p>
-        <h3>Week 3</h3>
-        <h4>Module 7: Switch Access and alternative input methods</h4>
+            <li>reading long documents</li>
+            <li>PDFs</li>
+            <li>Word documents</li>
+            <li>web articles</li>
+            <li>email</li>
+            <li>tables</li>
+            <li>complex forms</li>
+            <li>notifications</li>
+            <li>labelled and unlabelled buttons</li>
+            <li>inaccessible applications</li>
+            <li>selecting and copying text</li>
+            <li>sharing selected text</li>
+            <li>text recognition</li>
+            <li>reading history</li>
+            <li>external speech engines</li>
+            <li>reading efficiency</li>
+            <li>screen-reader-friendly applications</li>
+          </ul>
+            <h5>Practice in the tool:</h5>
+          <p>read a lengthy PDF and extract important information with TalkBack</p>
+            <h5>Module 5: Advanced accessibility for low vision</h5>
 <ul class="syllabus-list">
-          <li>alternative input</li>
-          <li>Android Switch Access</li>
-          <li>external switches</li>
-          <li>Bluetooth switches</li>
-          <li>setting up Switch Access</li>
-          <li>automatic scanning</li>
-          <li>manual scanning</li>
-          <li>selecting items</li>
-          <li>configuring switch actions</li>
-          <li>scanning speed</li>
-          <li>switch accessibility</li>
-          <li>external keyboards</li>
-          <li>keyboard navigation</li>
-          <li>keyboard shortcuts</li>
-          <li>compatibility limitations</li>
-        </ul>
-        <h4>Practice in the tool:</h4>
-        <p>configure Switch Access or an external keyboard navigation setup on a</p>
-        <p>compatible device</p>
-        <h4>Module 8: Braille and Android accessibility</h4>
+            <li>display settings</li>
+            <li>font-size adjustment</li>
+            <li>display scaling</li>
+            <li>magnification settings</li>
+            <li>full-screen magnification</li>
+            <li>partial-screen magnification where supported</li>
+            <li>magnification shortcuts</li>
+            <li>magnification gestures</li>
+            <li>magnification with reading applications</li>
+            <li>colour correction</li>
+            <li>colour inversion</li>
+            <li>dark theme</li>
+            <li>contrast and text visibility</li>
+            <li>brightness</li>
+            <li>adaptive brightness</li>
+            <li>screen timeout</li>
+            <li>display orientation</li>
+            <li>reducing visual clutter</li>
+            <li>personalising home screens</li>
+            <li>individual low-vision profiles</li>
+          </ul>
+            <h5>Practice in the tool:</h5>
+          <p>configure a complete low-vision environment for different lighting</p>
+          <p>conditions</p>
+            <h5>Module 6: Advanced voice control and voice accessibility</h5>
 <ul class="syllabus-list">
-          <li>Braille technology</li>
-          <li>refreshable displays</li>
-          <li>Braille input</li>
-          <li>Braille output</li>
-          <li>TalkBack Braille support</li>
-          <li>compatible displays</li>
-          <li>connecting displays</li>
-          <li>display settings</li>
-          <li>navigating with Braille</li>
-          <li>entering text</li>
-          <li>six-dot input</li>
-          <li>eight-dot input</li>
-          <li>troubleshooting</li>
-          <li>device compatibility</li>
-          <li>Braille for education and employment</li>
-        </ul>
-        <h4>Practice in the tool:</h4>
-        <p>demonstrate Braille input and output on a compatible display</p>
-        <h4>Module 9: OCR and reading printed documents</h4>
+            <li>voice-based control</li>
+            <li>Google voice typing</li>
+            <li>Voice Access</li>
+            <li>device and language compatibility</li>
+            <li>installing or enabling Voice Access where available</li>
+            <li>microphone permissions</li>
+            <li>starting and stopping Voice Access</li>
+            <li>navigating applications by spoken command</li>
+            <li>selecting screen items by voice</li>
+            <li>scrolling by voice</li>
+            <li>editing text by voice</li>
+            <li>dictating emails</li>
+            <li>writing messages</li>
+            <li>controlling supported phone functions</li>
+            <li>command recognition errors</li>
+            <li>voice typing with TalkBack</li>
+            <li>differences between voice typing and Voice Access</li>
+            <li>troubleshooting recognition</li>
+          </ul>
+            <h5>Practice in the tool:</h5>
+          <p>complete a smartphone task using voice control</p>
+            <h5>This week’s assessed work: P1, Independent Android Setup.</h5>
+          <p>The brief, the deliverable and</p>
+          <p>the marking criteria are set out in full under The seven projects.</p>
+            <h4>Week 3</h4>
+            <h5>Module 7: Switch Access and alternative input methods</h5>
 <ul class="syllabus-list">
-          <li>what OCR is</li>
-          <li>how it works</li>
-          <li>Google Lookout</li>
-          <li>supported document-reading tools</li>
-          <li>reading printed text</li>
-          <li>books</li>
-          <li>classroom notes</li>
-          <li>printed forms</li>
-          <li>product labels</li>
-          <li>reading with the camera</li>
-          <li>image quality</li>
-          <li>OCR accuracy</li>
-          <li>multi-page documents</li>
-          <li>extracting recognised text</li>
-          <li>converting to accessible formats</li>
-          <li>language recognition</li>
-          <li>OCR limitations</li>
-          <li>protecting sensitive printed information</li>
-        </ul>
-        <h4>Practice in the tool:</h4>
-        <p>scan a printed document and convert it into readable text</p>
-        <h4>Module 10: AI-powered accessibility tools</h4>
+            <li>alternative input</li>
+            <li>Android Switch Access</li>
+            <li>external switches</li>
+            <li>Bluetooth switches</li>
+            <li>setting up Switch Access</li>
+            <li>automatic scanning</li>
+            <li>manual scanning</li>
+            <li>selecting items</li>
+            <li>configuring switch actions</li>
+            <li>scanning speed</li>
+            <li>switch accessibility</li>
+            <li>external keyboards</li>
+            <li>keyboard navigation</li>
+            <li>keyboard shortcuts</li>
+            <li>compatibility limitations</li>
+          </ul>
+            <h5>Practice in the tool:</h5>
+          <p>configure Switch Access or an external keyboard navigation setup on a</p>
+          <p>compatible device</p>
+            <h5>Module 8: Braille and Android accessibility</h5>
 <ul class="syllabus-list">
-          <li>AI accessibility</li>
-          <li>AI image recognition</li>
-          <li>ChatGPT on Android</li>
-          <li>Google Gemini</li>
-          <li>Microsoft Copilot</li>
-          <li>supported AI visual assistance features</li>
-          <li>describing photographs</li>
-          <li>understanding diagrams</li>
-          <li>reading screenshots</li>
-          <li>charts and graphs</li>
-          <li>identifying objects</li>
-          <li>understanding surroundings through supported tools</li>
-          <li>document summarisation</li>
-          <li>reading assistance</li>
-          <li>education</li>
-          <li>workplace productivity</li>
-          <li>image-description limitations</li>
-          <li>privacy when sharing images</li>
-          <li>verifying AI-generated descriptions</li>
-          <li>developing an AI-assisted accessibility workflow</li>
-        </ul>
-        <h4>Practice in the tool:</h4>
-        <p>use an AI application to describe a photograph and explain a document</p>
-        <h4>This week’s assessed work: P2, Accessible Digital Communication.</h4>
-        <p>The brief, the</p>
-        <p>deliverable and the marking criteria are set out in full under The seven projects.</p>
-        <h3>Week 4</h3>
-        <h4>Module 11: Advanced WhatsApp and digital communication</h4>
+            <li>Braille technology</li>
+            <li>refreshable displays</li>
+            <li>Braille input</li>
+            <li>Braille output</li>
+            <li>TalkBack Braille support</li>
+            <li>compatible displays</li>
+            <li>connecting displays</li>
+            <li>display settings</li>
+            <li>navigating with Braille</li>
+            <li>entering text</li>
+            <li>six-dot input</li>
+            <li>eight-dot input</li>
+            <li>troubleshooting</li>
+            <li>device compatibility</li>
+            <li>Braille for education and employment</li>
+          </ul>
+            <h5>Practice in the tool:</h5>
+          <p>demonstrate Braille input and output on a compatible display</p>
+            <h5>Module 9: OCR and reading printed documents</h5>
 <ul class="syllabus-list">
-          <li>advanced navigation</li>
-          <li>multiple conversations</li>
-          <li>groups</li>
-          <li>sending documents</li>
-          <li>sharing locations</li>
-          <li>voice notes</li>
-          <li>audio messages</li>
-          <li>voice message transcripts where available</li>
-          <li>media downloads</li>
-          <li>WhatsApp Web</li>
-          <li>linked devices</li>
-          <li>privacy settings</li>
-          <li>two-step verification</li>
-          <li>disappearing messages</li>
-          <li>blocking and reporting</li>
-          <li>group permissions</li>
-          <li>business conversations</li>
-          <li>WhatsApp accessibility</li>
-          <li>troubleshooting inaccessible controls</li>
-          <li>safe communication practices</li>
-        </ul>
-        <h4>Practice in the tool:</h4>
-        <p>manage a WhatsApp group and share a document independently</p>
-        <h4>Module 12: Microsoft Office on Android</h4>
+            <li>what OCR is</li>
+            <li>how it works</li>
+            <li>Google Lookout</li>
+            <li>supported document-reading tools</li>
+            <li>reading printed text</li>
+            <li>books</li>
+            <li>classroom notes</li>
+            <li>printed forms</li>
+            <li>product labels</li>
+            <li>reading with the camera</li>
+            <li>image quality</li>
+            <li>OCR accuracy</li>
+            <li>multi-page documents</li>
+            <li>extracting recognised text</li>
+            <li>converting to accessible formats</li>
+            <li>language recognition</li>
+            <li>OCR limitations</li>
+            <li>protecting sensitive printed information</li>
+          </ul>
+            <h5>Practice in the tool:</h5>
+          <p>scan a printed document and convert it into readable text</p>
+            <h5>Module 10: AI-powered accessibility tools</h5>
 <ul class="syllabus-list">
-          <li>Microsoft 365 mobile applications</li>
-          <li>Word for Android</li>
-          <li>creating documents</li>
-          <li>editing</li>
-          <li>formatting text</li>
-          <li>reading Word documents with TalkBack</li>
-          <li>Excel for Android</li>
-          <li>creating spreadsheets</li>
-          <li>entering data</li>
-          <li>formulas</li>
-          <li>basic functions</li>
-          <li>PowerPoint for Android</li>
-          <li>creating presentations</li>
-          <li>editing slides</li>
-          <li>navigating presentations with TalkBack</li>
-          <li>Outlook</li>
-          <li>sending and receiving emails</li>
-          <li>calendars</li>
-          <li>OneDrive</li>
-          <li>document accessibility</li>
-        </ul>
-        <h4>Practice in the tool:</h4>
-        <p>create a Word document, Excel spreadsheet and PowerPoint presentation</p>
-        <p>using Android</p>
-        <h4>Module 13: Google Workspace and cloud productivity</h4>
+            <li>AI accessibility</li>
+            <li>AI image recognition</li>
+            <li>ChatGPT on Android</li>
+            <li>Google Gemini</li>
+            <li>Microsoft Copilot</li>
+            <li>supported AI visual assistance features</li>
+            <li>describing photographs</li>
+            <li>understanding diagrams</li>
+            <li>reading screenshots</li>
+            <li>charts and graphs</li>
+            <li>identifying objects</li>
+            <li>understanding surroundings through supported tools</li>
+            <li>document summarisation</li>
+            <li>reading assistance</li>
+            <li>education</li>
+            <li>workplace productivity</li>
+            <li>image-description limitations</li>
+            <li>privacy when sharing images</li>
+            <li>verifying AI-generated descriptions</li>
+            <li>developing an AI-assisted accessibility workflow</li>
+          </ul>
+            <h5>Practice in the tool:</h5>
+          <p>use an AI application to describe a photograph and explain a document</p>
+            <h5>This week’s assessed work: P2, Accessible Digital Communication.</h5>
+          <p>The brief, the</p>
+          <p>deliverable and the marking criteria are set out in full under The seven projects.</p>
+            <h4>Week 4</h4>
+            <h5>Module 11: Advanced WhatsApp and digital communication</h5>
 <ul class="syllabus-list">
-          <li>advanced Gmail</li>
-          <li>labels</li>
-          <li>searching</li>
-          <li>attachments</li>
-          <li>Google Drive</li>
-          <li>uploading</li>
-          <li>downloading</li>
-          <li>sharing</li>
-          <li>sharing permissions</li>
-          <li>Google Docs</li>
-          <li>creating and editing documents</li>
-          <li>Google Sheets</li>
-          <li>Google Slides</li>
-          <li>Google Calendar</li>
-          <li>events</li>
-          <li>Google Meet</li>
-          <li>collaboration and accessibility</li>
-        </ul>
-        <h4>Practice in the tool:</h4>
-        <p>create and share an accessible Google document</p>
-        <h4>This week’s assessed work: P3, Document Reading System.</h4>
-        <p>The brief, the deliverable and</p>
-        <p>the marking criteria are set out in full under The seven projects.</p>
-        <h3>Week 5</h3>
-        <h4>Module 14: Advanced internet and digital research</h4>
+            <li>advanced navigation</li>
+            <li>multiple conversations</li>
+            <li>groups</li>
+            <li>sending documents</li>
+            <li>sharing locations</li>
+            <li>voice notes</li>
+            <li>audio messages</li>
+            <li>voice message transcripts where available</li>
+            <li>media downloads</li>
+            <li>WhatsApp Web</li>
+            <li>linked devices</li>
+            <li>privacy settings</li>
+            <li>two-step verification</li>
+            <li>disappearing messages</li>
+            <li>blocking and reporting</li>
+            <li>group permissions</li>
+            <li>business conversations</li>
+            <li>WhatsApp accessibility</li>
+            <li>troubleshooting inaccessible controls</li>
+            <li>safe communication practices</li>
+          </ul>
+            <h5>Practice in the tool:</h5>
+          <p>manage a WhatsApp group and share a document independently</p>
+            <h5>Module 12: Microsoft Office on Android</h5>
 <ul class="syllabus-list">
-          <li>advanced Google Search</li>
-          <li>educational resources</li>
-          <li>employment opportunities</li>
-          <li>search filters</li>
-          <li>complex websites</li>
-          <li>online articles</li>
-          <li>downloading PDFs</li>
-          <li>browser tabs</li>
-          <li>bookmarks</li>
-          <li>website accessibility</li>
-          <li>identifying inaccessible websites</li>
-          <li>online forms</li>
-          <li>completing web forms with TalkBack</li>
-          <li>online accounts</li>
-          <li>cookies</li>
-          <li>browser permissions</li>
-          <li>safe research</li>
-          <li>verifying online information</li>
-        </ul>
-        <h4>Practice in the tool:</h4>
-        <p>research a job opportunity and save relevant information in Google Drive</p>
-        <h4>Module 15: Digital banking and online payments</h4>
+            <li>Microsoft 365 mobile applications</li>
+            <li>Word for Android</li>
+            <li>creating documents</li>
+            <li>editing</li>
+            <li>formatting text</li>
+            <li>reading Word documents with TalkBack</li>
+            <li>Excel for Android</li>
+            <li>creating spreadsheets</li>
+            <li>entering data</li>
+            <li>formulas</li>
+            <li>basic functions</li>
+            <li>PowerPoint for Android</li>
+            <li>creating presentations</li>
+            <li>editing slides</li>
+            <li>navigating presentations with TalkBack</li>
+            <li>Outlook</li>
+            <li>sending and receiving emails</li>
+            <li>calendars</li>
+            <li>OneDrive</li>
+            <li>document accessibility</li>
+          </ul>
+            <h5>Practice in the tool:</h5>
+          <p>create a Word document, Excel spreadsheet and PowerPoint presentation</p>
+          <p>using Android</p>
+            <h5>Module 13: Google Workspace and cloud productivity</h5>
 <ul class="syllabus-list">
-          <li>digital banking</li>
-          <li>mobile banking applications</li>
-          <li>UPI</li>
-          <li>Google Pay</li>
-          <li>PhonePe</li>
-          <li>BHIM</li>
-          <li>QR code payments</li>
-          <li>UPI IDs</li>
-          <li>payment requests</li>
-          <li>transaction history</li>
-          <li>bank notifications</li>
-          <li>OTPs</li>
-          <li>transaction alerts</li>
-          <li>accessible banking interfaces</li>
-          <li>inaccessible payment screens</li>
-          <li>fraud and scam attempts</li>
-          <li>protecting banking credentials</li>
-          <li>safe payment practices</li>
-          <li>verifying amounts and recipients</li>
-          <li>the importance of independent verification before confirming any payment</li>
-        </ul>
-        <h4>The warning: never share an OTP or a banking credential with anyone, including a</h4>
-        <h4>trainer, and never confirm a payment without independently verifying the amount and the</h4>
-        <h4>recipient</h4>
-        <h4>Practice in the tool:</h4>
-        <p>navigate a banking application’s demonstration environment, and never</p>
-        <p>use real banking credentials or OTPs during training</p>
-        <h4>Module 16: Google Maps and independent navigation</h4>
+            <li>advanced Gmail</li>
+            <li>labels</li>
+            <li>searching</li>
+            <li>attachments</li>
+            <li>Google Drive</li>
+            <li>uploading</li>
+            <li>downloading</li>
+            <li>sharing</li>
+            <li>sharing permissions</li>
+            <li>Google Docs</li>
+            <li>creating and editing documents</li>
+            <li>Google Sheets</li>
+            <li>Google Slides</li>
+            <li>Google Calendar</li>
+            <li>events</li>
+            <li>Google Meet</li>
+            <li>collaboration and accessibility</li>
+          </ul>
+            <h5>Practice in the tool:</h5>
+          <p>create and share an accessible Google document</p>
+            <h5>This week’s assessed work: P3, Document Reading System.</h5>
+          <p>The brief, the deliverable and</p>
+          <p>the marking criteria are set out in full under The seven projects.</p>
+            <h4>Week 5</h4>
+            <h5>Module 14: Advanced internet and digital research</h5>
 <ul class="syllabus-list">
-          <li>Google Maps</li>
-          <li>searching locations</li>
-          <li>location permissions</li>
-          <li>nearby places</li>
-          <li>hospitals</li>
-          <li>educational institutions</li>
-          <li>public transport</li>
-          <li>walking directions</li>
-          <li>driving directions</li>
-          <li>public transport routes</li>
-          <li>voice navigation</li>
-          <li>sharing live locations</li>
-          <li>saved locations</li>
-          <li>location accuracy</li>
-          <li>maps with TalkBack</li>
-          <li>outdoor navigation limitations</li>
-          <li>safe travel practices</li>
-          <li>assistive navigation tools</li>
-        </ul>
-        <h4>The safety note: smartphone navigation supplements, and does not replace, a white</h4>
-        <h4>cane, a guide dog, orientation and mobility skills, or other appropriate travel support</h4>
-        <h4>Practice in the tool:</h4>
-        <p>find a destination and explore its directions using spoken guidance</p>
-        <h4>This week’s assessed work: P4, Digital Productivity.</h4>
-        <p>The brief, the deliverable and the</p>
-        <p>marking criteria are set out in full under The seven projects.</p>
-        <h3>Week 6</h3>
-        <h4>Module 17: Advanced camera and image accessibility</h4>
+            <li>advanced Google Search</li>
+            <li>educational resources</li>
+            <li>employment opportunities</li>
+            <li>search filters</li>
+            <li>complex websites</li>
+            <li>online articles</li>
+            <li>downloading PDFs</li>
+            <li>browser tabs</li>
+            <li>bookmarks</li>
+            <li>website accessibility</li>
+            <li>identifying inaccessible websites</li>
+            <li>online forms</li>
+            <li>completing web forms with TalkBack</li>
+            <li>online accounts</li>
+            <li>cookies</li>
+            <li>browser permissions</li>
+            <li>safe research</li>
+            <li>verifying online information</li>
+          </ul>
+            <h5>Practice in the tool:</h5>
+          <p>research a job opportunity and save relevant information in Google Drive</p>
+            <h5>Module 15: Digital banking and online payments</h5>
 <ul class="syllabus-list">
-          <li>camera accessibility</li>
-          <li>taking photographs independently</li>
-          <li>audio guidance</li>
-          <li>object detection</li>
-          <li>image description applications</li>
-          <li>document scanning</li>
-          <li>reading printed labels</li>
-          <li>product identification</li>
-          <li>currency recognition limitations</li>
-          <li>photographing documents</li>
-          <li>reading screenshots</li>
-          <li>describing social media images</li>
-          <li>AI image analysis</li>
-          <li>image permissions</li>
-          <li>sharing photographs safely</li>
-        </ul>
-        <h4>Practice in the tool:</h4>
-        <p>photograph a document and use a supported AI or OCR application to</p>
-        <p>extract its content</p>
-        <h4>Module 18: Advanced Android security and privacy</h4>
+            <li>digital banking</li>
+            <li>mobile banking applications</li>
+            <li>UPI</li>
+            <li>Google Pay</li>
+            <li>PhonePe</li>
+            <li>BHIM</li>
+            <li>QR code payments</li>
+            <li>UPI IDs</li>
+            <li>payment requests</li>
+            <li>transaction history</li>
+            <li>bank notifications</li>
+            <li>OTPs</li>
+            <li>transaction alerts</li>
+            <li>accessible banking interfaces</li>
+            <li>inaccessible payment screens</li>
+            <li>fraud and scam attempts</li>
+            <li>protecting banking credentials</li>
+            <li>safe payment practices</li>
+            <li>verifying amounts and recipients</li>
+            <li>the importance of independent verification before confirming any payment</li>
+          </ul>
+            <h5>The warning: never share an OTP or a banking credential with anyone, including a</h5>
+            <h5>trainer, and never confirm a payment without independently verifying the amount and the</h5>
+            <h5>recipient</h5>
+            <h5>Practice in the tool:</h5>
+          <p>navigate a banking application’s demonstration environment, and never</p>
+          <p>use real banking credentials or OTPs during training</p>
+            <h5>Module 16: Google Maps and independent navigation</h5>
 <ul class="syllabus-list">
-          <li>Android security architecture</li>
-          <li>Google Play Protect</li>
-          <li>application permissions</li>
-          <li>accessibility service permissions</li>
-          <li>suspicious accessibility services</li>
-          <li>screen locks</li>
-          <li>biometric security</li>
-          <li>Google account security</li>
-          <li>two-factor authentication</li>
-          <li>password managers</li>
-          <li>phishing</li>
-          <li>fraudulent applications</li>
-          <li>malicious APK files</li>
-          <li>data privacy</li>
-          <li>location privacy</li>
-          <li>camera and microphone permissions</li>
-          <li>remote access scams</li>
-          <li>securing WhatsApp</li>
-          <li>lost devices</li>
-          <li>backup and recovery</li>
-        </ul>
-        <h4>Practice in the tool:</h4>
-        <p>perform a smartphone privacy and security audit</p>
-        <h4>Module 19: Advanced file management and document accessibility</h4>
+            <li>Google Maps</li>
+            <li>searching locations</li>
+            <li>location permissions</li>
+            <li>nearby places</li>
+            <li>hospitals</li>
+            <li>educational institutions</li>
+            <li>public transport</li>
+            <li>walking directions</li>
+            <li>driving directions</li>
+            <li>public transport routes</li>
+            <li>voice navigation</li>
+            <li>sharing live locations</li>
+            <li>saved locations</li>
+            <li>location accuracy</li>
+            <li>maps with TalkBack</li>
+            <li>outdoor navigation limitations</li>
+            <li>safe travel practices</li>
+            <li>assistive navigation tools</li>
+          </ul>
+            <h5>The safety note: smartphone navigation supplements, and does not replace, a white</h5>
+            <h5>cane, a guide dog, orientation and mobility skills, or other appropriate travel support</h5>
+            <h5>Practice in the tool:</h5>
+          <p>find a destination and explore its directions using spoken guidance</p>
+            <h5>This week’s assessed work: P4, Digital Productivity.</h5>
+          <p>The brief, the deliverable and the</p>
+          <p>marking criteria are set out in full under The seven projects.</p>
+            <h4>Week 6</h4>
+            <h5>Module 17: Advanced camera and image accessibility</h5>
 <ul class="syllabus-list">
-          <li>Android file managers</li>
-          <li>Files by Google</li>
-          <li>navigating folders</li>
-          <li>creating folders</li>
-          <li>renaming files</li>
-          <li>moving files</li>
-          <li>copying files</li>
-          <li>deleting files</li>
-          <li>downloads</li>
-          <li>PDF documents</li>
-          <li>Word documents</li>
-          <li>Excel documents</li>
-          <li>audio files</li>
-          <li>video files</li>
-          <li>sharing files</li>
-          <li>compressing files</li>
-          <li>extracting ZIP files</li>
-          <li>cloud storage</li>
-          <li>file permissions</li>
-          <li>organising digital documents independently</li>
-        </ul>
-        <h4>Practice in the tool:</h4>
-        <p>create a structured folder system for educational or professional</p>
-        <p>documents</p>
-        <h4>This week’s assessed work: P5, AI Accessibility Assistant.</h4>
-        <p>The brief, the deliverable and</p>
-        <p>the marking criteria are set out in full under The seven projects.</p>
-        <h3>Week 7</h3>
-        <h4>Module 20: Android troubleshooting for visually impaired users</h4>
+            <li>camera accessibility</li>
+            <li>taking photographs independently</li>
+            <li>audio guidance</li>
+            <li>object detection</li>
+            <li>image description applications</li>
+            <li>document scanning</li>
+            <li>reading printed labels</li>
+            <li>product identification</li>
+            <li>currency recognition limitations</li>
+            <li>photographing documents</li>
+            <li>reading screenshots</li>
+            <li>describing social media images</li>
+            <li>AI image analysis</li>
+            <li>image permissions</li>
+            <li>sharing photographs safely</li>
+          </ul>
+            <h5>Practice in the tool:</h5>
+          <p>photograph a document and use a supported AI or OCR application to</p>
+          <p>extract its content</p>
+            <h5>Module 18: Advanced Android security and privacy</h5>
 <ul class="syllabus-list">
-          <li>TalkBack not speaking</li>
-          <li>TalkBack accidentally disabled</li>
-          <li>gestures not working</li>
-          <li>speech engine problems</li>
-          <li>speech language problems</li>
-          <li>low-volume announcements</li>
-          <li>applications not responding</li>
-          <li>unlabelled buttons</li>
-          <li>inaccessible application updates</li>
-          <li>keyboard accessibility problems</li>
-          <li>Bluetooth problems</li>
-          <li>Wi-Fi problems</li>
-          <li>battery drain</li>
-          <li>storage problems</li>
-          <li>application crashes</li>
-          <li>screen freezing</li>
-          <li>restarting</li>
-          <li>safe mode fundamentals</li>
-          <li>backing up important information</li>
-          <li>factory reset precautions</li>
-        </ul>
-        <h4>Practice in the tool:</h4>
-        <p>diagnose and resolve common TalkBack and smartphone issues using a</p>
-        <p>troubleshooting checklist</p>
-        <h4>Module 21: Android for education and online learning</h4>
+            <li>Android security architecture</li>
+            <li>Google Play Protect</li>
+            <li>application permissions</li>
+            <li>accessibility service permissions</li>
+            <li>suspicious accessibility services</li>
+            <li>screen locks</li>
+            <li>biometric security</li>
+            <li>Google account security</li>
+            <li>two-factor authentication</li>
+            <li>password managers</li>
+            <li>phishing</li>
+            <li>fraudulent applications</li>
+            <li>malicious APK files</li>
+            <li>data privacy</li>
+            <li>location privacy</li>
+            <li>camera and microphone permissions</li>
+            <li>remote access scams</li>
+            <li>securing WhatsApp</li>
+            <li>lost devices</li>
+            <li>backup and recovery</li>
+          </ul>
+            <h5>Practice in the tool:</h5>
+          <p>perform a smartphone privacy and security audit</p>
+            <h5>Module 19: Advanced file management and document accessibility</h5>
 <ul class="syllabus-list">
-          <li>smartphones for online education</li>
-          <li>joining online classes</li>
-          <li>Google Meet</li>
-          <li>Zoom</li>
-          <li>online learning platforms</li>
-          <li>reading study materials</li>
-          <li>digital textbooks</li>
-          <li>reading PDFs</li>
-          <li>recording lectures with permission</li>
-          <li>digital notes</li>
-          <li>AI for learning</li>
-          <li>AI for explanations</li>
-          <li>preparing assignments</li>
-          <li>online examinations</li>
-          <li>accessible examination interfaces</li>
-          <li>educational documents</li>
-          <li>cloud storage</li>
-          <li>independent learning habits</li>
-        </ul>
-        <h4>Practice in the tool:</h4>
-        <p>attend a demonstration online class and prepare accessible notes</p>
-        <h4>Module 22: Android for employment and professional productivity</h4>
+            <li>Android file managers</li>
+            <li>Files by Google</li>
+            <li>navigating folders</li>
+            <li>creating folders</li>
+            <li>renaming files</li>
+            <li>moving files</li>
+            <li>copying files</li>
+            <li>deleting files</li>
+            <li>downloads</li>
+            <li>PDF documents</li>
+            <li>Word documents</li>
+            <li>Excel documents</li>
+            <li>audio files</li>
+            <li>video files</li>
+            <li>sharing files</li>
+            <li>compressing files</li>
+            <li>extracting ZIP files</li>
+            <li>cloud storage</li>
+            <li>file permissions</li>
+            <li>organising digital documents independently</li>
+          </ul>
+            <h5>Practice in the tool:</h5>
+          <p>create a structured folder system for educational or professional</p>
+          <p>documents</p>
+            <h5>This week’s assessed work: P5, AI Accessibility Assistant.</h5>
+          <p>The brief, the deliverable and</p>
+          <p>the marking criteria are set out in full under The seven projects.</p>
+            <h4>Week 7</h4>
+            <h5>Module 20: Android troubleshooting for visually impaired users</h5>
 <ul class="syllabus-list">
-          <li>job searches</li>
-          <li>vacancies</li>
-          <li>job portals</li>
-          <li>professional emails</li>
-          <li>resumes</li>
-          <li>uploading resumes</li>
-          <li>online applications</li>
-          <li>interview schedules</li>
-          <li>online interviews</li>
-          <li>professional networking applications</li>
-          <li>LinkedIn</li>
-          <li>Microsoft Teams</li>
-          <li>workplace communication tools</li>
-          <li>professional documents</li>
-          <li>cloud-based workplace applications</li>
-          <li>AI for workplace tasks</li>
-          <li>digital calendars</li>
-          <li>smartphone-based productivity systems</li>
-        </ul>
-        <h4>Practice in the tool:</h4>
-        <p>find a suitable job advertisement and complete a sample job application</p>
-        <h4>Module 23: Advanced accessibility app ecosystem</h4>
+            <li>TalkBack not speaking</li>
+            <li>TalkBack accidentally disabled</li>
+            <li>gestures not working</li>
+            <li>speech engine problems</li>
+            <li>speech language problems</li>
+            <li>low-volume announcements</li>
+            <li>applications not responding</li>
+            <li>unlabelled buttons</li>
+            <li>inaccessible application updates</li>
+            <li>keyboard accessibility problems</li>
+            <li>Bluetooth problems</li>
+            <li>Wi-Fi problems</li>
+            <li>battery drain</li>
+            <li>storage problems</li>
+            <li>application crashes</li>
+            <li>screen freezing</li>
+            <li>restarting</li>
+            <li>safe mode fundamentals</li>
+            <li>backing up important information</li>
+            <li>factory reset precautions</li>
+          </ul>
+            <h5>Practice in the tool:</h5>
+          <p>diagnose and resolve common TalkBack and smartphone issues using a</p>
+          <p>troubleshooting checklist</p>
+            <h5>Module 21: Android for education and online learning</h5>
 <ul class="syllabus-list">
-          <li>assistive technology applications</li>
-          <li>Google Lookout</li>
-          <li>Google Reading Mode where supported</li>
-          <li>Be My Eyes</li>
-          <li>Seeing AI subject to Android availability</li>
-          <li>Envision applications and services where available</li>
-          <li>Voice Access</li>
-          <li>Select to Speak</li>
-          <li>TalkBack</li>
-          <li>Android Magnification</li>
-          <li>OCR applications</li>
-          <li>AI visual assistance</li>
-          <li>screen-reader-friendly browsers</li>
-          <li>accessible note-taking applications</li>
-          <li>accessibility testing tools</li>
-          <li>app compatibility</li>
-          <li>privacy policies</li>
-          <li>selecting reliable accessibility applications</li>
-        </ul>
-        <h4>Practice in the tool:</h4>
-        <p>evaluate five assistive applications on usability, accessibility, privacy and</p>
-        <p>practical usefulness</p>
-        <h4>This week’s assessed work: P6, Digital Safety.</h4>
-        <p>The brief, the deliverable and the marking</p>
-        <p>criteria are set out in full under The seven projects.</p>
-        <h3>Week 8</h3>
-        <h4>Module 24: Advanced Android customisation and personalisation</h4>
+            <li>smartphones for online education</li>
+            <li>joining online classes</li>
+            <li>Google Meet</li>
+            <li>Zoom</li>
+            <li>online learning platforms</li>
+            <li>reading study materials</li>
+            <li>digital textbooks</li>
+            <li>reading PDFs</li>
+            <li>recording lectures with permission</li>
+            <li>digital notes</li>
+            <li>AI for learning</li>
+            <li>AI for explanations</li>
+            <li>preparing assignments</li>
+            <li>online examinations</li>
+            <li>accessible examination interfaces</li>
+            <li>educational documents</li>
+            <li>cloud storage</li>
+            <li>independent learning habits</li>
+          </ul>
+            <h5>Practice in the tool:</h5>
+          <p>attend a demonstration online class and prepare accessible notes</p>
+            <h5>Module 22: Android for employment and professional productivity</h5>
 <ul class="syllabus-list">
-          <li>home screens</li>
-          <li>launchers</li>
-          <li>widgets</li>
-          <li>organising frequently used applications</li>
-          <li>customising TalkBack gestures</li>
-          <li>accessibility shortcuts</li>
-          <li>quick settings</li>
-          <li>notification settings</li>
-          <li>Do Not Disturb</li>
-          <li>sound profiles</li>
-          <li>display settings</li>
-          <li>text-to-speech</li>
-          <li>language preferences</li>
-          <li>keyboard settings</li>
-          <li>default applications</li>
-          <li>accessibility workflows</li>
-          <li>individual user profiles where supported</li>
-          <li>building a personalised smartphone environment</li>
-        </ul>
-        <h4>Practice in the tool:</h4>
-        <p>design a complete personalised smartphone setup for a blind or low-vision</p>
-        <p>user</p>
-        <h4>Module 25: Advanced AI and the future of accessible Android</h4>
+            <li>job searches</li>
+            <li>vacancies</li>
+            <li>job portals</li>
+            <li>professional emails</li>
+            <li>resumes</li>
+            <li>uploading resumes</li>
+            <li>online applications</li>
+            <li>interview schedules</li>
+            <li>online interviews</li>
+            <li>professional networking applications</li>
+            <li>LinkedIn</li>
+            <li>Microsoft Teams</li>
+            <li>workplace communication tools</li>
+            <li>professional documents</li>
+            <li>cloud-based workplace applications</li>
+            <li>AI for workplace tasks</li>
+            <li>digital calendars</li>
+            <li>smartphone-based productivity systems</li>
+          </ul>
+            <h5>Practice in the tool:</h5>
+          <p>find a suitable job advertisement and complete a sample job application</p>
+            <h5>Module 23: Advanced accessibility app ecosystem</h5>
 <ul class="syllabus-list">
-          <li>multimodal AI</li>
-          <li>AI vision</li>
-          <li>object recognition</li>
-          <li>document reading</li>
-          <li>AI-assisted navigation concepts</li>
-          <li>voice assistants</li>
-          <li>personal assistants</li>
-          <li>ChatGPT on Android</li>
-          <li>Gemini on Android</li>
-          <li>Microsoft Copilot</li>
-          <li>AI agents</li>
-          <li>AI for digital accessibility</li>
-          <li>AI for workplace productivity</li>
-          <li>AI for education</li>
-          <li>AI-powered language translation</li>
-          <li>AI hallucinations</li>
-          <li>protecting sensitive information</li>
-          <li>evaluating AI accessibility tools</li>
-          <li>future assistive technologies</li>
-          <li>building an independent AI-assisted smartphone workflow</li>
-        </ul>
-        <h4>Practice in the tool:</h4>
-        <p>build a personal AI-assisted daily smartphone workflow</p>
-        <h4>Module 26: Integration: the projects defended</h4>
+            <li>assistive technology applications</li>
+            <li>Google Lookout</li>
+            <li>Google Reading Mode where supported</li>
+            <li>Be My Eyes</li>
+            <li>Seeing AI subject to Android availability</li>
+            <li>Envision applications and services where available</li>
+            <li>Voice Access</li>
+            <li>Select to Speak</li>
+            <li>TalkBack</li>
+            <li>Android Magnification</li>
+            <li>OCR applications</li>
+            <li>AI visual assistance</li>
+            <li>screen-reader-friendly browsers</li>
+            <li>accessible note-taking applications</li>
+            <li>accessibility testing tools</li>
+            <li>app compatibility</li>
+            <li>privacy policies</li>
+            <li>selecting reliable accessibility applications</li>
+          </ul>
+            <h5>Practice in the tool:</h5>
+          <p>evaluate five assistive applications on usability, accessibility, privacy and</p>
+          <p>practical usefulness</p>
+            <h5>This week’s assessed work: P6, Digital Safety.</h5>
+          <p>The brief, the deliverable and the marking</p>
+          <p>criteria are set out in full under The seven projects.</p>
+            <h4>Week 8</h4>
+            <h5>Module 24: Advanced Android customisation and personalisation</h5>
 <ul class="syllabus-list">
-          <li>no new technique</li>
-          <li>at least three of the seven projects are presented and defended</li>
-          <li>the settings, the gestures and the workflow are explained</li>
-          <li>the work is shown on the device with TalkBack speaking</li>
-          <li>what failed and what was changed are stated</li>
-        </ul>
-        <h4>Practice in the tool:</h4>
-        <p>present three projects, defend three decisions, and show the work running</p>
-        <p>with TalkBack</p>
-        <h4>This week’s assessed work: P7, Independent Navigation.</h4>
-        <p>The brief, the deliverable and the</p>
-        <p>marking criteria are set out in full under The seven projects.</p>
-        <h2>The seven projects</h2>
-        <p>The seven projects are listed below, and a learner completes at least three of them. Each is done on a real device with TalkBack speaking, and the three chosen are presented and defended at the end.</p>
-        <h3>P1: Independent Android Setup</h3>
-        <p>Set in week 2. Due by the end of the course. Set up an Android phone from scratch for a blind or low-vision user: TalkBack, gestures, speech settings, home screen, default applications, accessibility shortcuts and a written setup sheet another person could follow.</p>
+            <li>home screens</li>
+            <li>launchers</li>
+            <li>widgets</li>
+            <li>organising frequently used applications</li>
+            <li>customising TalkBack gestures</li>
+            <li>accessibility shortcuts</li>
+            <li>quick settings</li>
+            <li>notification settings</li>
+            <li>Do Not Disturb</li>
+            <li>sound profiles</li>
+            <li>display settings</li>
+            <li>text-to-speech</li>
+            <li>language preferences</li>
+            <li>keyboard settings</li>
+            <li>default applications</li>
+            <li>accessibility workflows</li>
+            <li>individual user profiles where supported</li>
+            <li>building a personalised smartphone environment</li>
+          </ul>
+            <h5>Practice in the tool:</h5>
+          <p>design a complete personalised smartphone setup for a blind or low-vision</p>
+          <p>user</p>
+            <h5>Module 25: Advanced AI and the future of accessible Android</h5>
 <ul class="syllabus-list">
-          <li>Deliverable: The configured phone, the setup sheet and a note on what each setting changed.</li>
-          <li>Marked on: The setup is complete and reproducible; every setting is explained; it works with TalkBack on.</li>
-          <li>Time: 12 hours.</li>
-        </ul>
-        <h3>P2: Accessible Digital Communication</h3>
-        <p>Set in week 3. Due by the end of the course. A communication system on the phone: WhatsApp groups, documents, voice notes, privacy settings and two-step verification, with a demonstration of each.</p>
+            <li>multimodal AI</li>
+            <li>AI vision</li>
+            <li>object recognition</li>
+            <li>document reading</li>
+            <li>AI-assisted navigation concepts</li>
+            <li>voice assistants</li>
+            <li>personal assistants</li>
+            <li>ChatGPT on Android</li>
+            <li>Gemini on Android</li>
+            <li>Microsoft Copilot</li>
+            <li>AI agents</li>
+            <li>AI for digital accessibility</li>
+            <li>AI for workplace productivity</li>
+            <li>AI for education</li>
+            <li>AI-powered language translation</li>
+            <li>AI hallucinations</li>
+            <li>protecting sensitive information</li>
+            <li>evaluating AI accessibility tools</li>
+            <li>future assistive technologies</li>
+            <li>building an independent AI-assisted smartphone workflow</li>
+          </ul>
+            <h5>Practice in the tool:</h5>
+          <p>build a personal AI-assisted daily smartphone workflow</p>
+            <h5>Module 26: Integration: the projects defended</h5>
 <ul class="syllabus-list">
-          <li>Deliverable: The configured apps and a short recording or live demonstration.</li>
-          <li>Marked on: Every step is done from the keyboard or gestures; privacy settings are explained.</li>
-          <li>Time: 12 hours.</li>
-        </ul>
-        <h3>P3: Document Reading System</h3>
-        <p>Set in week 4. Due by the end of the course. A system that takes a printed document to readable text: the scan, the OCR, the correction of what OCR guessed, and the accessible file it produces. Hand in the files, the notes and a short spoken explanation of what you did, so that another learner could repeat the task from your notes alone.</p>
+            <li>no new technique</li>
+            <li>at least three of the seven projects are presented and defended</li>
+            <li>the settings, the gestures and the workflow are explained</li>
+            <li>the work is shown on the device with TalkBack speaking</li>
+            <li>what failed and what was changed are stated</li>
+          </ul>
+            <h5>Practice in the tool:</h5>
+          <p>present three projects, defend three decisions, and show the work running</p>
+          <p>with TalkBack</p>
+            <h5>This week’s assessed work: P7, Independent Navigation.</h5>
+          <p>The brief, the deliverable and the</p>
+          <p>marking criteria are set out in full under The seven projects.</p>
+        </div>
+        <div class="tabpanel" role="tabpanel" id="panel-projects" aria-labelledby="tab-projects" tabindex="0">
+          <h2>Projects</h2>
+          <h3>The seven projects</h3>
+          <p>The seven projects are listed below, and a learner completes at least three of them. Each is done on a real device with TalkBack speaking, and the three chosen are presented and defended at the end.</p>
+            <h4>P1: Independent Android Setup</h4>
+          <p>Set in week 2. Due by the end of the course. Set up an Android phone from scratch for a blind or low-vision user: TalkBack, gestures, speech settings, home screen, default applications, accessibility shortcuts and a written setup sheet another person could follow.</p>
 <ul class="syllabus-list">
-          <li>Deliverable: The workflow, one document converted end to end, and the correction list, with a note on what the OCR guessed and how each guess was checked against the printed page.</li>
-          <li>Marked on: The output navigates by heading; the OCR errors are corrected and listed.</li>
-          <li>Time: 12 hours.</li>
-        </ul>
-        <h3>P4: Digital Productivity</h3>
-        <p>Set in week 5. Due by the end of the course. A productivity system on the phone: a Word document, an Excel sheet and a PowerPoint deck, all created with TalkBack and all shared from the phone. Hand in the files, the notes and a short spoken explanation of what you did, so that another learner could repeat the task from your notes alone.</p>
+            <li>Deliverable: The configured phone, the setup sheet and a note on what each setting changed.</li>
+            <li>Marked on: The setup is complete and reproducible; every setting is explained; it works with TalkBack on.</li>
+            <li>Time: 12 hours.</li>
+          </ul>
+            <h4>P2: Accessible Digital Communication</h4>
+          <p>Set in week 3. Due by the end of the course. A communication system on the phone: WhatsApp groups, documents, voice notes, privacy settings and two-step verification, with a demonstration of each.</p>
 <ul class="syllabus-list">
-          <li>Deliverable: The three files and a note on what was hard to do without sight, with the workaround used for each difficulty named and the time each task took.</li>
-          <li>Marked on: All three are complete; each is readable with TalkBack; the note is honest.</li>
-          <li>Time: 12 hours.</li>
-        </ul>
-        <h3>P5: AI Accessibility Assistant</h3>
-        <p>Set in week 6. Due by the end of the course. A personal AI workflow: a photograph described, a document explained, a chart read aloud, and the verification of each answer against the source. Hand in the files, the notes and a short spoken explanation of what you did, so that another learner could repeat the task from your notes alone.</p>
+            <li>Deliverable: The configured apps and a short recording or live demonstration.</li>
+            <li>Marked on: Every step is done from the keyboard or gestures; privacy settings are explained.</li>
+            <li>Time: 12 hours.</li>
+          </ul>
+            <h4>P3: Document Reading System</h4>
+          <p>Set in week 4. Due by the end of the course. A system that takes a printed document to readable text: the scan, the OCR, the correction of what OCR guessed, and the accessible file it produces. Hand in the files, the notes and a short spoken explanation of what you did, so that another learner could repeat the task from your notes alone.</p>
 <ul class="syllabus-list">
-          <li>Deliverable: The workflow, three worked examples and the verification notes, showing for each answer what the tool got right, what it missed and how you checked it against the source.</li>
-          <li>Marked on: The descriptions are checked; the limits of the tools are stated; nothing private was shared.</li>
-          <li>Time: 12 hours.</li>
-        </ul>
-        <h3>P6: Digital Safety</h3>
-        <p>Set in week 7. Due by the end of the course. A safety audit of a phone and a banking routine: permissions, accessibility services, screen lock, two-factor authentication, and the routine that never shares an OTP and always verifies amount and recipient.</p>
+            <li>Deliverable: The workflow, one document converted end to end, and the correction list, with a note on what the OCR guessed and how each guess was checked against the printed page.</li>
+            <li>Marked on: The output navigates by heading; the OCR errors are corrected and listed.</li>
+            <li>Time: 12 hours.</li>
+          </ul>
+            <h4>P4: Digital Productivity</h4>
+          <p>Set in week 5. Due by the end of the course. A productivity system on the phone: a Word document, an Excel sheet and a PowerPoint deck, all created with TalkBack and all shared from the phone. Hand in the files, the notes and a short spoken explanation of what you did, so that another learner could repeat the task from your notes alone.</p>
 <ul class="syllabus-list">
-          <li>Deliverable: The audit checklist, the results, and the banking routine written out.</li>
-          <li>Marked on: The audit is complete; the OTP and verification rules are explicit; the risks are named.</li>
-          <li>Time: 12 hours.</li>
-        </ul>
-        <h3>P7: Independent Navigation</h3>
-        <p>Set in week 8. Due by the end of the course. A navigation exercise: a destination found, a route planned with spoken guidance, a live location shared, and a note on where the phone helped and where it could not.</p>
+            <li>Deliverable: The three files and a note on what was hard to do without sight, with the workaround used for each difficulty named and the time each task took.</li>
+            <li>Marked on: All three are complete; each is readable with TalkBack; the note is honest.</li>
+            <li>Time: 12 hours.</li>
+          </ul>
+            <h4>P5: AI Accessibility Assistant</h4>
+          <p>Set in week 6. Due by the end of the course. A personal AI workflow: a photograph described, a document explained, a chart read aloud, and the verification of each answer against the source. Hand in the files, the notes and a short spoken explanation of what you did, so that another learner could repeat the task from your notes alone.</p>
 <ul class="syllabus-list">
-          <li>Deliverable: The route, the spoken guidance, and the note.</li>
-          <li>Marked on: The route works; the limits of phone navigation are stated; the safety note is respected.</li>
-          <li>Time: 12 hours.</li>
-        </ul>
-        <h2>Assessment and certificate</h2>
-        <p>Weights:</p>
+            <li>Deliverable: The workflow, three worked examples and the verification notes, showing for each answer what the tool got right, what it missed and how you checked it against the source.</li>
+            <li>Marked on: The descriptions are checked; the limits of the tools are stated; nothing private was shared.</li>
+            <li>Time: 12 hours.</li>
+          </ul>
+            <h4>P6: Digital Safety</h4>
+          <p>Set in week 7. Due by the end of the course. A safety audit of a phone and a banking routine: permissions, accessibility services, screen lock, two-factor authentication, and the routine that never shares an OTP and always verifies amount and recipient.</p>
 <ul class="syllabus-list">
-          <li>TalkBack practical examination: 20 percent.</li>
-          <li>Accessibility configuration: 15 percent.</li>
-          <li>Communication and productivity: 15 percent.</li>
-          <li>OCR and AI practical: 15 percent.</li>
-          <li>Security and troubleshooting: 15 percent.</li>
-          <li>Final project: 20 percent.</li>
-          <li>Total: 100 percent.</li>
-        </ul>
-        <p>The pass rule:</p>
+            <li>Deliverable: The audit checklist, the results, and the banking routine written out.</li>
+            <li>Marked on: The audit is complete; the OTP and verification rules are explicit; the risks are named.</li>
+            <li>Time: 12 hours.</li>
+          </ul>
+            <h4>P7: Independent Navigation</h4>
+          <p>Set in week 8. Due by the end of the course. A navigation exercise: a destination found, a route planned with spoken guidance, a live location shared, and a note on where the phone helped and where it could not.</p>
 <ul class="syllabus-list">
-          <li>40 percent or more overall, and</li>
-          <li>at least 40 percent on the TalkBack practical examination, and</li>
-          <li>three of the seven projects submitted and presented.</li>
-        </ul>
-        <p>Grades: Pass 40 to 54. Merit 55 to 69. Distinction 70 and above. The score is printed on the certificate, not only the grade. Feedback is spoken and comes within three days of each piece of work. The final practical is a TalkBack practical examination and three projects, presented on the device with the examiner hearing TalkBack speak. The certificate states the course name and level, the length and total hours, the date of completion, the overall score and grade, the assessment method in one line, the three projects completed and the six assessment parts, a certificate ID, and the address accessibleknowledgehub@gmail.com for an employer to verify it.</p>
-        <h2>Accessibility</h2>
+            <li>Deliverable: The route, the spoken guidance, and the note.</li>
+            <li>Marked on: The route works; the limits of phone navigation are stated; the safety note is respected.</li>
+            <li>Time: 12 hours.</li>
+          </ul>
+        </div>
+        <div class="tabpanel" role="tabpanel" id="panel-assignments" aria-labelledby="tab-assignments" tabindex="0">
+          <h2>Assignments</h2>
+          <h3>Assessment and certificate</h3>
+          <p>Weights:</p>
 <ul class="syllabus-list">
-          <li>The screen reader is on from the first minute of the first class. No lesson begins with “look at the screen”.</li>
-          <li>NVDA is the default; the JAWS route is given wherever the keys or the announcements differ.</li>
-          <li>Every task is keyboard only, taught as keys named aloud in order.</li>
-          <li>The student is taught to hear the context: the item with focus, the gesture or command that moved it, and the announcement that follows</li>
-          <li>Every handout is a tagged PDF or a Word file with real headings. Every chart, image or diagram that carries meaning has alt text, and the course teaches the student to write it.</li>
-          <li>Versions are pinned: Android 13 or later on a phone with TalkBack 14 or later, a Google account, Microsoft 365 mobile applications and Google Workspace.</li>
-          <li>Extra time of 25 percent is given in every assessment by default, and more on request.</li>
-          <li>The final practical is done in the tool itself, with the examiner hearing the screen reader output. No task needs a mouse, colour, drag and drop, or an image-only question.</li>
-          <li>Class recordings and a written summary of each class are provided.</li>
-        </ul>
-        <p>Accessible Study Hub exists to teach this subject to visually impaired people, low vision people and people with disabilities. Every class in this course is built so that a visually impaired or low vision student can follow it from the first minute without asking for an exception: the screen reader is on, the keyboard does the work, and the material is written to be heard.</p>
-        <h2>What comes next</h2>
-        <p>JAWS Mastery and NVDA Mastery cover the same independence on Windows, and AI Advanced takes the AI tools further. Android Basic with TalkBack is the course before this one.</p>
-        <h2>Disclaimer</h2>
-        <p>This course is for education. It is not advice, and nothing in it is a recommendation to act in any particular way. Every decision a student takes with what they learn here is their own. Never share an OTP, a password or a banking credential with anyone, including a trainer, a caller who says they are from the bank, or a message that looks official. Never confirm a payment without independently verifying the amount and the recipient. Smartphone navigation supplements, and does not replace, a white cane, a guide dog, orientation and mobility skills, or other appropriate travel support. AI tools describe an image or a document and can be wrong. Every description that matters must be checked against the source, and no private document or photograph is to be put into a public AI tool.</p>
-        <h2>Trainer guidelines</h2>
+            <li>TalkBack practical examination: 20 percent.</li>
+            <li>Accessibility configuration: 15 percent.</li>
+            <li>Communication and productivity: 15 percent.</li>
+            <li>OCR and AI practical: 15 percent.</li>
+            <li>Security and troubleshooting: 15 percent.</li>
+            <li>Final project: 20 percent.</li>
+            <li>Total: 100 percent.</li>
+          </ul>
+          <p>The pass rule:</p>
 <ul class="syllabus-list">
-          <li>Demonstrate every action verbally.</li>
-          <li>Give learners time to practise gestures.</li>
-          <li>Never assume all Android smartphones have identical settings.</li>
-          <li>Teach TalkBack gestures on the actual device being used.</li>
-          <li>Provide keyboard-accessible and screen-reader-accessible materials.</li>
-          <li>Explain each action step by step.</li>
-          <li>Allow learners to repeat demonstrations.</li>
-          <li>Use practical exercises rather than theory only.</li>
-          <li>Provide alternative instructions for low-vision learners.</li>
-          <li>Never ask learners to disclose passwords or OTPs.</li>
-          <li>Verify accessibility before recommending applications.</li>
-          <li>Encourage independent practice.</li>
-        </ul>
-        <h2>Course completion requirements</h2>
+            <li>40 percent or more overall, and</li>
+            <li>at least 40 percent on the TalkBack practical examination, and</li>
+            <li>three of the seven projects submitted and presented.</li>
+          </ul>
+          <p>Grades: Pass 40 to 54. Merit 55 to 69. Distinction 70 and above. The score is printed on the certificate, not only the grade. Feedback is spoken and comes within three days of each piece of work. The final practical is a TalkBack practical examination and three projects, presented on the device with the examiner hearing TalkBack speak. The certificate states the course name and level, the length and total hours, the date of completion, the overall score and grade, the assessment method in one line, the three projects completed and the six assessment parts, a certificate ID, and the address accessibleknowledgehub@gmail.com for an employer to verify it.</p>
+          <h3>Course completion requirements</h3>
 <ul class="syllabus-list">
-          <li>Complete all twenty-five modules.</li>
-          <li>Attend the practical sessions with your own device.</li>
-          <li>Complete at least three of the seven projects.</li>
-          <li>Pass the TalkBack practical examination.</li>
-          <li>Pass the final assessment.</li>
-        </ul>
-        <h2>A final message for every learner</h2>
-        <p>A visual impairment should not prevent anyone from using modern technology. With the right settings, the right training and enough practice, an Android smartphone becomes a camera that reads, a keyboard that listens, a map that speaks, and a bank, an office and a classroom in one hand. This programme exists to develop confident, skilled and independent smartphone users: people who set up their own phone, solve their own problems, and do their own work without waiting for someone to do it for them.</p>
-        <h2>Contact and credits</h2>
-        <p>Accessible Study Hub, Hyderabad, India Email: accessibleknowledgehub@gmail.com Prepared by Vishal Jain.</p>
+            <li>Complete all twenty-five modules.</li>
+            <li>Attend the practical sessions with your own device.</li>
+            <li>Complete at least three of the seven projects.</li>
+            <li>Pass the TalkBack practical examination.</li>
+            <li>Pass the final assessment.</li>
+          </ul>
+        </div>
+      </div>
+      <h2>Disclaimer</h2>
+          <p>This course is for education. It is not advice, and nothing in it is a recommendation to act in any particular way. Every decision a student takes with what they learn here is their own. Never share an OTP, a password or a banking credential with anyone, including a trainer, a caller who says they are from the bank, or a message that looks official. Never confirm a payment without independently verifying the amount and the recipient. Smartphone navigation supplements, and does not replace, a white cane, a guide dog, orientation and mobility skills, or other appropriate travel support. AI tools describe an image or a document and can be wrong. Every description that matters must be checked against the source, and no private document or photograph is to be put into a public AI tool.</p>
+      <h2>Contact and credits</h2>
+          <p>Accessible Study Hub, Hyderabad, India Email: accessibleknowledgehub@gmail.com Prepared by Vishal Jain.</p>
       </div>
       <p><a href="courses.html">Back to all courses</a></p>  </div>
 </main>
