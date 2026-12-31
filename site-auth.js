@@ -657,17 +657,17 @@ if (createForm) {
     clearError(createError);
     say(createNote, '');
 
-    var readField = function (id) {
+    var readInputValue = function (id) {
       var field = document.getElementById(id);
       return field ? field.value.trim() : '';
     };
-    var first = readField('create-first');
-    var last = readField('create-last');
+    var first = readInputValue('create-first');
+    var last = readInputValue('create-last');
     var name = (first + ' ' + last).trim();
-    var email = readField('create-email');
-    var emailAgain = readField('create-email2');
-    var state = readField('create-state');
-    var country = readField('create-country');
+    var email = readInputValue('create-email');
+    var emailAgain = readInputValue('create-email2');
+    var state = readInputValue('create-state');
+    var country = readInputValue('create-country');
     var typeField = document.getElementById('create-type');
     var accountType = typeField ? typeField.value : 'personal';
     var password = document.getElementById('create-password').value;

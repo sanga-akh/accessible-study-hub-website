@@ -260,70 +260,71 @@
 
         <div class="form-field">
           <label for="enrol-course" data-hi="कोर्स">Course</label>
+          <p id="enrol-course-note" data-hi="अभी सिर्फ़ JAWS Mastery खुला है और उसी में दाख़िला लिया जा सकता है। बाकी कोर्स अभी बन रहे हैं, इसलिए सूची में उनके आगे यही लिखा है और उन्हें चुना नहीं जा सकता।">Only JAWS Mastery is open now, and it is the only course you can enrol in. The other courses are still being built, so the list names them that way and they cannot be chosen.</p>
           <select id="enrol-course" name="course" data-validate="choice" data-label="Course" data-error-id="enrol-course-error" data-message="Choose the course you want to join." data-message-hi="जिस कोर्स से जुड़ना चाहते हैं उसे चुनें।" required>
             <option value="" data-hi="कोर्स चुनें">Choose a course</option>
               <optgroup label="Microsoft Office" data-label-hi="Microsoft Office">
-                <option value="MS Office Complete" data-slug="ms-office-complete" data-hi="MS Office कम्प्लीट">MS Office Complete</option>
-                <option value="Microsoft Word Basic" data-slug="microsoft-word-basic" data-hi="Microsoft Word बेसिक">Microsoft Word Basic</option>
-                <option value="Microsoft Word Mastery" data-slug="microsoft-word-advanced" data-hi="Microsoft Word मास्टरी">Microsoft Word Mastery</option>
-                <option value="Microsoft Excel Basic" data-slug="microsoft-excel-basic" data-hi="Microsoft Excel बेसिक">Microsoft Excel Basic</option>
-                <option value="Microsoft Excel Advanced" data-slug="microsoft-excel-advanced" data-hi="Microsoft Excel एडवांस्ड">Microsoft Excel Advanced</option>
-                <option value="Microsoft PowerPoint Basic" data-slug="microsoft-powerpoint-basic" data-hi="Microsoft PowerPoint बेसिक">Microsoft PowerPoint Basic</option>
-                <option value="Microsoft PowerPoint Mastery" data-slug="microsoft-powerpoint-advanced" data-hi="Microsoft PowerPoint मास्टरी">Microsoft PowerPoint Mastery</option>
-                <option value="Outlook Complete" data-slug="outlook-complete" data-hi="Outlook कम्प्लीट">Outlook Complete</option>
+                <option value="MS Office Complete" data-slug="ms-office-complete" data-hi="MS Office कम्प्लीट (अभी बन रहा है, अभी खुला नहीं)" disabled>MS Office Complete (in development, not open yet)</option>
+                <option value="Microsoft Word Basic" data-slug="microsoft-word-basic" data-hi="Microsoft Word बेसिक (अभी बन रहा है, अभी खुला नहीं)" disabled>Microsoft Word Basic (in development, not open yet)</option>
+                <option value="Microsoft Word Mastery" data-slug="microsoft-word-advanced" data-hi="Microsoft Word मास्टरी (अभी बन रहा है, अभी खुला नहीं)" disabled>Microsoft Word Mastery (in development, not open yet)</option>
+                <option value="Microsoft Excel Basic" data-slug="microsoft-excel-basic" data-hi="Microsoft Excel बेसिक (अभी बन रहा है, अभी खुला नहीं)" disabled>Microsoft Excel Basic (in development, not open yet)</option>
+                <option value="Microsoft Excel Advanced" data-slug="microsoft-excel-advanced" data-hi="Microsoft Excel एडवांस्ड (अभी बन रहा है, अभी खुला नहीं)" disabled>Microsoft Excel Advanced (in development, not open yet)</option>
+                <option value="Microsoft PowerPoint Basic" data-slug="microsoft-powerpoint-basic" data-hi="Microsoft PowerPoint बेसिक (अभी बन रहा है, अभी खुला नहीं)" disabled>Microsoft PowerPoint Basic (in development, not open yet)</option>
+                <option value="Microsoft PowerPoint Mastery" data-slug="microsoft-powerpoint-advanced" data-hi="Microsoft PowerPoint मास्टरी (अभी बन रहा है, अभी खुला नहीं)" disabled>Microsoft PowerPoint Mastery (in development, not open yet)</option>
+                <option value="Outlook Complete" data-slug="outlook-complete" data-hi="Outlook कम्प्लीट (अभी बन रहा है, अभी खुला नहीं)" disabled>Outlook Complete (in development, not open yet)</option>
               </optgroup>
               <optgroup label="Data and Programming" data-label-hi="डेटा और प्रोग्रामिंग">
-                <option value="Power BI Basic" data-slug="power-bi-basic" data-hi="Power BI बेसिक">Power BI Basic</option>
-                <option value="Power BI Advanced" data-slug="power-bi-advanced" data-hi="Power BI एडवांस्ड">Power BI Advanced</option>
-                <option value="Power BI Complete" data-slug="power-bi-complete" data-hi="Power BI कम्प्लीट">Power BI Complete</option>
-                <option value="Tableau Complete" data-slug="tableau-complete" data-hi="Tableau कम्प्लीट">Tableau Complete</option>
-                <option value="SQL Complete" data-slug="sql-complete" data-hi="SQL कम्प्लीट">SQL Complete</option>
-                <option value="Python Basic" data-slug="python-basic" data-hi="Python बेसिक">Python Basic</option>
-                <option value="Python Advanced" data-slug="python-advanced" data-hi="Python एडवांस्ड">Python Advanced</option>
-                <option value="Python Complete" data-slug="python-complete" data-hi="Python कम्प्लीट">Python Complete</option>
+                <option value="Power BI Basic" data-slug="power-bi-basic" data-hi="Power BI बेसिक (अभी बन रहा है, अभी खुला नहीं)" disabled>Power BI Basic (in development, not open yet)</option>
+                <option value="Power BI Advanced" data-slug="power-bi-advanced" data-hi="Power BI एडवांस्ड (अभी बन रहा है, अभी खुला नहीं)" disabled>Power BI Advanced (in development, not open yet)</option>
+                <option value="Power BI Complete" data-slug="power-bi-complete" data-hi="Power BI कम्प्लीट (अभी बन रहा है, अभी खुला नहीं)" disabled>Power BI Complete (in development, not open yet)</option>
+                <option value="Tableau Complete" data-slug="tableau-complete" data-hi="Tableau कम्प्लीट (अभी बन रहा है, अभी खुला नहीं)" disabled>Tableau Complete (in development, not open yet)</option>
+                <option value="SQL Complete" data-slug="sql-complete" data-hi="SQL कम्प्लीट (अभी बन रहा है, अभी खुला नहीं)" disabled>SQL Complete (in development, not open yet)</option>
+                <option value="Python Basic" data-slug="python-basic" data-hi="Python बेसिक (अभी बन रहा है, अभी खुला नहीं)" disabled>Python Basic (in development, not open yet)</option>
+                <option value="Python Advanced" data-slug="python-advanced" data-hi="Python एडवांस्ड (अभी बन रहा है, अभी खुला नहीं)" disabled>Python Advanced (in development, not open yet)</option>
+                <option value="Python Complete" data-slug="python-complete" data-hi="Python कम्प्लीट (अभी बन रहा है, अभी खुला नहीं)" disabled>Python Complete (in development, not open yet)</option>
               </optgroup>
               <optgroup label="Computer Basics" data-label-hi="कंप्यूटर बेसिक्स">
-                <option value="Basic Computer" data-slug="basic-computer" data-hi="बेसिक कंप्यूटर">Basic Computer</option>
-                <option value="Advanced Computer" data-slug="advanced-computer" data-hi="एडवांस्ड कंप्यूटर">Advanced Computer</option>
+                <option value="Basic Computer" data-slug="basic-computer" data-hi="बेसिक कंप्यूटर (अभी बन रहा है, अभी खुला नहीं)" disabled>Basic Computer (in development, not open yet)</option>
+                <option value="Advanced Computer" data-slug="advanced-computer" data-hi="एडवांस्ड कंप्यूटर (अभी बन रहा है, अभी खुला नहीं)" disabled>Advanced Computer (in development, not open yet)</option>
               </optgroup>
               <optgroup label="Screen Readers and Accessibility" data-label-hi="स्क्रीन रीडर और सुगम्यता">
                 <option value="JAWS Mastery" data-slug="jaws-mastery" data-hi="JAWS मास्टरी">JAWS Mastery</option>
-                <option value="NVDA Mastery" data-slug="nvda-mastery" data-hi="NVDA मास्टरी">NVDA Mastery</option>
-                <option value="Android Basic with TalkBack" data-slug="android-basic-with-talkback" data-hi="Android बेसिक, TalkBack के साथ">Android Basic with TalkBack</option>
-                <option value="Android Advanced with TalkBack" data-slug="android-advanced-with-talkback" data-hi="Android एडवांस्ड, TalkBack के साथ">Android Advanced with TalkBack</option>
+                <option value="NVDA Mastery" data-slug="nvda-mastery" data-hi="NVDA मास्टरी (अभी बन रहा है, अभी खुला नहीं)" disabled>NVDA Mastery (in development, not open yet)</option>
+                <option value="Android Basic with TalkBack" data-slug="android-basic-with-talkback" data-hi="Android बेसिक, TalkBack के साथ (अभी बन रहा है, अभी खुला नहीं)" disabled>Android Basic with TalkBack (in development, not open yet)</option>
+                <option value="Android Advanced with TalkBack" data-slug="android-advanced-with-talkback" data-hi="Android एडवांस्ड, TalkBack के साथ (अभी बन रहा है, अभी खुला नहीं)" disabled>Android Advanced with TalkBack (in development, not open yet)</option>
               </optgroup>
               <optgroup label="AI" data-label-hi="AI">
-                <option value="AI Basics" data-slug="ai-basics" data-hi="AI बेसिक्स">AI Basics</option>
-                <option value="AI Advanced" data-slug="ai-advanced" data-hi="AI एडवांस्ड">AI Advanced</option>
-                <option value="AI for Students" data-slug="ai-for-students" data-hi="विद्यार्थियों के लिए AI">AI for Students</option>
-                <option value="AI for Working Professionals" data-slug="ai-for-working-professionals" data-hi="कामकाजी लोगों के लिए AI">AI for Working Professionals</option>
-                <option value="Prompt Engineering" data-slug="prompt-engineering" data-hi="प्रॉम्प्ट इंजीनियरिंग">Prompt Engineering</option>
-                <option value="Vibe Coding" data-slug="vibe-coding" data-hi="वाइब कोडिंग">Vibe Coding</option>
+                <option value="AI Basics" data-slug="ai-basics" data-hi="AI बेसिक्स (अभी बन रहा है, अभी खुला नहीं)" disabled>AI Basics (in development, not open yet)</option>
+                <option value="AI Advanced" data-slug="ai-advanced" data-hi="AI एडवांस्ड (अभी बन रहा है, अभी खुला नहीं)" disabled>AI Advanced (in development, not open yet)</option>
+                <option value="AI for Students" data-slug="ai-for-students" data-hi="विद्यार्थियों के लिए AI (अभी बन रहा है, अभी खुला नहीं)" disabled>AI for Students (in development, not open yet)</option>
+                <option value="AI for Working Professionals" data-slug="ai-for-working-professionals" data-hi="कामकाजी लोगों के लिए AI (अभी बन रहा है, अभी खुला नहीं)" disabled>AI for Working Professionals (in development, not open yet)</option>
+                <option value="Prompt Engineering" data-slug="prompt-engineering" data-hi="प्रॉम्प्ट इंजीनियरिंग (अभी बन रहा है, अभी खुला नहीं)" disabled>Prompt Engineering (in development, not open yet)</option>
+                <option value="Vibe Coding" data-slug="vibe-coding" data-hi="वाइब कोडिंग (अभी बन रहा है, अभी खुला नहीं)" disabled>Vibe Coding (in development, not open yet)</option>
               </optgroup>
               <optgroup label="Digital Marketing and Earning" data-label-hi="डिजिटल मार्केटिंग और कमाई">
-                <option value="Digital Marketing Basics" data-slug="digital-marketing-basics" data-hi="डिजिटल मार्केटिंग बेसिक्स">Digital Marketing Basics</option>
-                <option value="Digital Marketing Advanced" data-slug="digital-marketing-advanced" data-hi="डिजिटल मार्केटिंग एडवांस्ड">Digital Marketing Advanced</option>
-                <option value="Digital Marketing Master Course" data-slug="digital-marketing-master-course" data-hi="डिजिटल मार्केटिंग मास्टर कोर्स">Digital Marketing Master Course</option>
-                <option value="WordPress Complete" data-slug="wordpress-complete" data-hi="WordPress कम्प्लीट">WordPress Complete</option>
-                <option value="Affiliate Marketing Complete" data-slug="affiliate-marketing-complete" data-hi="एफ़िलिएट मार्केटिंग कम्प्लीट">Affiliate Marketing Complete</option>
-                <option value="Freelancing Complete" data-slug="freelancing-complete" data-hi="फ़्रीलांसिंग कम्प्लीट">Freelancing Complete</option>
+                <option value="Digital Marketing Basics" data-slug="digital-marketing-basics" data-hi="डिजिटल मार्केटिंग बेसिक्स (अभी बन रहा है, अभी खुला नहीं)" disabled>Digital Marketing Basics (in development, not open yet)</option>
+                <option value="Digital Marketing Advanced" data-slug="digital-marketing-advanced" data-hi="डिजिटल मार्केटिंग एडवांस्ड (अभी बन रहा है, अभी खुला नहीं)" disabled>Digital Marketing Advanced (in development, not open yet)</option>
+                <option value="Digital Marketing Master Course" data-slug="digital-marketing-master-course" data-hi="डिजिटल मार्केटिंग मास्टर कोर्स (अभी बन रहा है, अभी खुला नहीं)" disabled>Digital Marketing Master Course (in development, not open yet)</option>
+                <option value="WordPress Complete" data-slug="wordpress-complete" data-hi="WordPress कम्प्लीट (अभी बन रहा है, अभी खुला नहीं)" disabled>WordPress Complete (in development, not open yet)</option>
+                <option value="Affiliate Marketing Complete" data-slug="affiliate-marketing-complete" data-hi="एफ़िलिएट मार्केटिंग कम्प्लीट (अभी बन रहा है, अभी खुला नहीं)" disabled>Affiliate Marketing Complete (in development, not open yet)</option>
+                <option value="Freelancing Complete" data-slug="freelancing-complete" data-hi="फ़्रीलांसिंग कम्प्लीट (अभी बन रहा है, अभी खुला नहीं)" disabled>Freelancing Complete (in development, not open yet)</option>
               </optgroup>
               <optgroup label="Finance and Stock Market" data-label-hi="फ़ाइनेंस और शेयर बाज़ार">
-                <option value="Excel for Finance" data-slug="excel-for-finance" data-hi="फ़ाइनेंस के लिए Excel">Excel for Finance</option>
-                <option value="Basics of Stock Market" data-slug="basics-of-stock-market" data-hi="शेयर बाज़ार की बुनियाद">Basics of Stock Market</option>
-                <option value="Advanced Stock Market" data-slug="advanced-stock-market" data-hi="एडवांस्ड शेयर बाज़ार">Advanced Stock Market</option>
-                <option value="Fundamental Analysis" data-slug="fundamental-analysis" data-hi="फ़ंडामेंटल एनालिसिस">Fundamental Analysis</option>
-                <option value="Technical Analysis" data-slug="technical-analysis" data-hi="टेक्निकल एनालिसिस">Technical Analysis</option>
-                <option value="Mutual Funds, REITs, InvITs and ETFs" data-slug="mutual-funds-reits-invits-and-etfs" data-hi="म्यूचुअल फ़ंड, REITs, InvITs और ETFs">Mutual Funds, REITs, InvITs and ETFs</option>
+                <option value="Excel for Finance" data-slug="excel-for-finance" data-hi="फ़ाइनेंस के लिए Excel (अभी बन रहा है, अभी खुला नहीं)" disabled>Excel for Finance (in development, not open yet)</option>
+                <option value="Basics of Stock Market" data-slug="basics-of-stock-market" data-hi="शेयर बाज़ार की बुनियाद (अभी बन रहा है, अभी खुला नहीं)" disabled>Basics of Stock Market (in development, not open yet)</option>
+                <option value="Advanced Stock Market" data-slug="advanced-stock-market" data-hi="एडवांस्ड शेयर बाज़ार (अभी बन रहा है, अभी खुला नहीं)" disabled>Advanced Stock Market (in development, not open yet)</option>
+                <option value="Fundamental Analysis" data-slug="fundamental-analysis" data-hi="फ़ंडामेंटल एनालिसिस (अभी बन रहा है, अभी खुला नहीं)" disabled>Fundamental Analysis (in development, not open yet)</option>
+                <option value="Technical Analysis" data-slug="technical-analysis" data-hi="टेक्निकल एनालिसिस (अभी बन रहा है, अभी खुला नहीं)" disabled>Technical Analysis (in development, not open yet)</option>
+                <option value="Mutual Funds, REITs, InvITs and ETFs" data-slug="mutual-funds-reits-invits-and-etfs" data-hi="म्यूचुअल फ़ंड, REITs, InvITs और ETFs (अभी बन रहा है, अभी खुला नहीं)" disabled>Mutual Funds, REITs, InvITs and ETFs (in development, not open yet)</option>
               </optgroup>
               <optgroup label="Career" data-label-hi="करियर">
-                <option value="Resume, CV and LinkedIn Optimisation" data-slug="resume-cv-and-linkedin-optimisation" data-hi="रेज़्यूमे, CV और LinkedIn सुधार">Resume, CV and LinkedIn Optimisation</option>
-                <option value="Interview Preparation and Business Communication" data-slug="interview-preparation-and-business-communication" data-hi="इंटरव्यू की तैयारी और बिज़नेस कम्युनिकेशन">Interview Preparation and Business Communication</option>
-                <option value="Google Workspace (Gmail, Drive, Docs, Sheets)" data-slug="google-workspace-gmail-drive-docs-sheets" data-hi="Google Workspace (Gmail, Drive, Docs, Sheets) का इस्तेमाल">Google Workspace (Gmail, Drive, Docs, Sheets)</option>
-                <option value="Management Skills" data-slug="management-skills" data-hi="मैनेजमेंट कौशल">Management Skills</option>
+                <option value="Resume, CV and LinkedIn Optimisation" data-slug="resume-cv-and-linkedin-optimisation" data-hi="रेज़्यूमे, CV और LinkedIn सुधार (अभी बन रहा है, अभी खुला नहीं)" disabled>Resume, CV and LinkedIn Optimisation (in development, not open yet)</option>
+                <option value="Interview Preparation and Business Communication" data-slug="interview-preparation-and-business-communication" data-hi="इंटरव्यू की तैयारी और बिज़नेस कम्युनिकेशन (अभी बन रहा है, अभी खुला नहीं)" disabled>Interview Preparation and Business Communication (in development, not open yet)</option>
+                <option value="Google Workspace (Gmail, Drive, Docs, Sheets)" data-slug="google-workspace-gmail-drive-docs-sheets" data-hi="Google Workspace (Gmail, Drive, Docs, Sheets) का इस्तेमाल (अभी बन रहा है, अभी खुला नहीं)" disabled>Google Workspace (Gmail, Drive, Docs, Sheets) (in development, not open yet)</option>
+                <option value="Management Skills" data-slug="management-skills" data-hi="मैनेजमेंट कौशल (अभी बन रहा है, अभी खुला नहीं)" disabled>Management Skills (in development, not open yet)</option>
               </optgroup>
               <optgroup label="Business" data-label-hi="व्यवसाय">
-                <option value="Business Start-up for Visually Impaired" data-slug="business-start-up-for-visually-impaired" data-hi="दृष्टिबाधित लोगों के लिए बिज़नेस शुरू करना">Business Start-up for Visually Impaired</option>
+                <option value="Business Start-up for Visually Impaired" data-slug="business-start-up-for-visually-impaired" data-hi="दृष्टिबाधित लोगों के लिए बिज़नेस शुरू करना (अभी बन रहा है, अभी खुला नहीं)" disabled>Business Start-up for Visually Impaired (in development, not open yet)</option>
               </optgroup>
           </select>
           <span class="field-error" id="enrol-course-error" hidden></span>
