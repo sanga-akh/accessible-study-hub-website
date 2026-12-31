@@ -1,0 +1,253 @@
+<!DOCTYPE html>
+<html lang="en-IN" data-lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title data-hi="श्रेणियाँ: नौ विषय समूह - Accessible Study Hub">Categories: the nine subject groups - Accessible Study Hub</title>
+<meta name="description" content="The nine subject groups at Accessible Study Hub, from Microsoft Office to screen readers, with every course in each group and a link into the Courses page." data-hi="Accessible Study Hub की नौ श्रेणियाँ, Microsoft Office से लेकर स्क्रीन रीडर तक, हर श्रेणी के सारे कोर्स और कोर्स पेज का लिंक।">
+<link rel="stylesheet" href="styles.css">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<script>
+/* Applied before the page paints, so a saved choice never flashes the wrong
+   colours first. The controls themselves live in site.js. */
+(function () {
+  document.documentElement.className += ' js-tabs';
+  try {
+    var t = window.localStorage.getItem('ash-theme');
+    var s = window.localStorage.getItem('ash-text');
+    var p = window.localStorage.getItem('ash-spacing');
+    var l = window.localStorage.getItem('ash-links');
+    var h = document.documentElement;
+    if (t) { h.setAttribute('data-theme', t); }
+    if (s) { h.setAttribute('data-text', s); }
+    if (p) { h.setAttribute('data-spacing', p); }
+    if (l) { h.setAttribute('data-links', l); }
+  } catch (e) { /* private mode: the defaults are the accessible ones */ }
+})();
+</script>
+</head>
+<body>
+<a class="skip-link" href="#main">Skip to main content</a>
+<header class="site-header">
+  <div class="wrap">
+    <div class="header-top">
+    <p class="site-name"><a href="index.html">Accessible Study Hub</a></p>
+    <button type="button" id="menu-toggle" class="menu-toggle" aria-expanded="true" aria-controls="main-menu" data-hi="मेन्यू">Menu</button>
+    <div class="header-tools">
+      <button type="button" id="a11y-toggle" class="a11y-toggle" aria-expanded="false" aria-controls="a11y-panel" data-hi="सुगमता">Accessibility</button>
+    </div>
+    </div>
+    <nav aria-label="Main" data-aria-hi="मुख्य मेन्यू">
+      <div id="main-menu" class="menu-panel">
+        <form class="site-search" role="search" action="search.html" method="get">
+          <label class="site-search-label" for="site-search" data-hi="इस साइट में खोजें">Search this site</label>
+          <div class="site-search-row">
+            <input id="site-search" name="q" type="search" autocomplete="off" data-aria-hi="इस साइट में खोजें">
+            <button type="submit" class="secondary" data-hi="खोजें">Search</button>
+          </div>
+        </form>
+          <ul class="nav-list" role="list">
+        <li><a href="index.html" data-hi="होम">Home</a></li>
+        <li><a href="courses.html" data-hi="कोर्स">Courses</a></li>
+        <li><a href="categories.html" aria-current="page" data-hi="श्रेणियाँ">Categories</a></li>
+        <li><a href="account.html" id="menu-login" data-hi="लॉगिन">Login</a></li>
+        <li><a href="account.html#create" id="menu-signup" data-hi="साइन अप">Sign up</a></li>
+        <li><a href="aboutus.html" data-hi="हमारे बारे में">About us</a></li>
+        <li><a href="contactus.html" data-hi="संपर्क करें">Contact us</a></li>
+          </ul>
+    <div class="lang-switch">
+      <label class="lang-label" for="lang-select" data-hi="भाषा">Language</label>
+      <select id="lang-select" name="language">
+        <option value="en" lang="en">English</option>
+        <option value="hi" lang="hi">हिंदी</option>
+      </select>
+    </div>
+    <noscript><p class="lang-noscript">The Hindi choice needs JavaScript. Without it these pages are in English.</p></noscript>      </div>
+    </nav>
+  </div>
+</header>
+<p id="lang-status" class="visually-hidden" role="status"></p>
+<main id="main" tabindex="-1">
+  <div class="wrap">
+      <div class="page-header">
+        <h1 data-hi="श्रेणियाँ">Categories</h1>
+        <p class="lead" data-hi="सभी 45 कोर्स नौ श्रेणियों में हैं। किसी श्रेणी के नाम पर जाइए और उसके कोर्स देखिए, या उस श्रेणी को कोर्स पेज पर खोलिए।">All 45 courses sit in nine subject groups. Open a group to see its courses, or open that group on the Courses page.</p>
+      </div>
+      <div class="group-list">
+        <section class="group-block" aria-labelledby="cat-1">
+          <h2 id="cat-1" data-hi="Microsoft Office">Microsoft Office</h2>
+          <p class="group-count" data-hi="8 कोर्स">8 courses</p>
+          <ul role="list" class="group-courses">
+            <li><a href="course-ms-office-complete.html">MS Office Complete</a> <span class="status">(Coming Soon)</span></li>
+            <li><a href="course-microsoft-word-basic.html">Microsoft Word Basic</a> <span class="status">(Coming Soon)</span></li>
+            <li><a href="course-microsoft-word-advanced.html">Microsoft Word Mastery</a> <span class="status">(Coming Soon)</span></li>
+            <li><a href="course-microsoft-excel-basic.html">Microsoft Excel Basic</a> <span class="status">(Coming Soon)</span></li>
+            <li><a href="course-microsoft-excel-advanced.html">Microsoft Excel Advanced</a> <span class="status">(Coming Soon)</span></li>
+            <li><a href="course-microsoft-powerpoint-basic.html">Microsoft PowerPoint Basic</a> <span class="status">(Coming Soon)</span></li>
+            <li><a href="course-microsoft-powerpoint-advanced.html">Microsoft PowerPoint Mastery</a> <span class="status">(Coming Soon)</span></li>
+            <li><a href="course-outlook-complete.html">Outlook Complete</a> <span class="status">(Coming Soon)</span></li>
+          </ul>
+          <p><a href="courses.html#group-1" data-hi="इस श्रेणी को कोर्स पेज पर खोलिए">Open this group on the Courses page</a></p>
+        </section>
+        <section class="group-block" aria-labelledby="cat-2">
+          <h2 id="cat-2" data-hi="डेटा और प्रोग्रामिंग">Data and Programming</h2>
+          <p class="group-count" data-hi="8 कोर्स">8 courses</p>
+          <ul role="list" class="group-courses">
+            <li><a href="course-power-bi-basic.html">Power BI Basic</a> <span class="status">(Coming Soon)</span></li>
+            <li><a href="course-power-bi-advanced.html">Power BI Advanced</a> <span class="status">(Coming Soon)</span></li>
+            <li><a href="course-power-bi-complete.html">Power BI Complete</a> <span class="status">(Coming Soon)</span></li>
+            <li><a href="course-tableau-complete.html">Tableau Complete</a> <span class="status">(Coming Soon)</span></li>
+            <li><a href="course-sql-complete.html">SQL Complete</a> <span class="status">(Coming Soon)</span></li>
+            <li><a href="course-python-basic.html">Python Basic</a> <span class="status">(Coming Soon)</span></li>
+            <li><a href="course-python-advanced.html">Python Advanced</a> <span class="status">(Coming Soon)</span></li>
+            <li><a href="course-python-complete.html">Python Complete</a> <span class="status">(Coming Soon)</span></li>
+          </ul>
+          <p><a href="courses.html#group-2" data-hi="इस श्रेणी को कोर्स पेज पर खोलिए">Open this group on the Courses page</a></p>
+        </section>
+        <section class="group-block" aria-labelledby="cat-3">
+          <h2 id="cat-3" data-hi="कंप्यूटर बेसिक्स">Computer Basics</h2>
+          <p class="group-count" data-hi="2 कोर्स">2 courses</p>
+          <ul role="list" class="group-courses">
+            <li><a href="course-basic-computer.html">Basic Computer</a> <span class="status">(Coming Soon)</span></li>
+            <li><a href="course-advanced-computer.html">Advanced Computer</a> <span class="status">(Coming Soon)</span></li>
+          </ul>
+          <p><a href="courses.html#group-3" data-hi="इस श्रेणी को कोर्स पेज पर खोलिए">Open this group on the Courses page</a></p>
+        </section>
+        <section class="group-block" aria-labelledby="cat-4">
+          <h2 id="cat-4" data-hi="स्क्रीन रीडर और सुगम्यता">Screen Readers and Accessibility</h2>
+          <p class="group-count" data-hi="4 कोर्स">4 courses</p>
+          <ul role="list" class="group-courses">
+            <li><a href="course-jaws-mastery.html">JAWS Mastery</a></li>
+            <li><a href="course-nvda-mastery.html">NVDA Mastery</a> <span class="status">(Coming Soon)</span></li>
+            <li><a href="course-android-basic-with-talkback.html">Android Basic with TalkBack</a> <span class="status">(Coming Soon)</span></li>
+            <li><a href="course-android-advanced-with-talkback.html">Android Advanced with TalkBack</a> <span class="status">(Coming Soon)</span></li>
+          </ul>
+          <p><a href="courses.html#group-4" data-hi="इस श्रेणी को कोर्स पेज पर खोलिए">Open this group on the Courses page</a></p>
+        </section>
+        <section class="group-block" aria-labelledby="cat-5">
+          <h2 id="cat-5" data-hi="AI">AI</h2>
+          <p class="group-count" data-hi="6 कोर्स">6 courses</p>
+          <ul role="list" class="group-courses">
+            <li><a href="course-ai-basics.html">AI Basics</a> <span class="status">(Coming Soon)</span></li>
+            <li><a href="course-ai-advanced.html">AI Advanced</a> <span class="status">(Coming Soon)</span></li>
+            <li><a href="course-ai-for-students.html">AI for Students</a> <span class="status">(Coming Soon)</span></li>
+            <li><a href="course-ai-for-working-professionals.html">AI for Working Professionals</a> <span class="status">(Coming Soon)</span></li>
+            <li><a href="course-prompt-engineering.html">Prompt Engineering</a> <span class="status">(Coming Soon)</span></li>
+            <li><a href="course-vibe-coding.html">Vibe Coding</a> <span class="status">(Coming Soon)</span></li>
+          </ul>
+          <p><a href="courses.html#group-5" data-hi="इस श्रेणी को कोर्स पेज पर खोलिए">Open this group on the Courses page</a></p>
+        </section>
+        <section class="group-block" aria-labelledby="cat-6">
+          <h2 id="cat-6" data-hi="डिजिटल मार्केटिंग और कमाई">Digital Marketing and Earning</h2>
+          <p class="group-count" data-hi="6 कोर्स">6 courses</p>
+          <ul role="list" class="group-courses">
+            <li><a href="course-digital-marketing-basics.html">Digital Marketing Basics</a> <span class="status">(Coming Soon)</span></li>
+            <li><a href="course-digital-marketing-advanced.html">Digital Marketing Advanced</a> <span class="status">(Coming Soon)</span></li>
+            <li><a href="course-digital-marketing-master-course.html">Digital Marketing Master Course</a> <span class="status">(Coming Soon)</span></li>
+            <li><a href="course-wordpress-complete.html">WordPress Complete</a> <span class="status">(Coming Soon)</span></li>
+            <li><a href="course-affiliate-marketing-complete.html">Affiliate Marketing Complete</a> <span class="status">(Coming Soon)</span></li>
+            <li><a href="course-freelancing-complete.html">Freelancing Complete</a> <span class="status">(Coming Soon)</span></li>
+          </ul>
+          <p><a href="courses.html#group-6" data-hi="इस श्रेणी को कोर्स पेज पर खोलिए">Open this group on the Courses page</a></p>
+        </section>
+        <section class="group-block" aria-labelledby="cat-7">
+          <h2 id="cat-7" data-hi="फ़ाइनेंस और शेयर बाज़ार">Finance and Stock Market</h2>
+          <p class="group-count" data-hi="6 कोर्स">6 courses</p>
+          <ul role="list" class="group-courses">
+            <li><a href="course-excel-for-finance.html">Excel for Finance</a> <span class="status">(Coming Soon)</span></li>
+            <li><a href="course-basics-of-stock-market.html">Basics of Stock Market</a> <span class="status">(Coming Soon)</span></li>
+            <li><a href="course-advanced-stock-market.html">Advanced Stock Market</a> <span class="status">(Coming Soon)</span></li>
+            <li><a href="course-fundamental-analysis.html">Fundamental Analysis</a> <span class="status">(Coming Soon)</span></li>
+            <li><a href="course-technical-analysis.html">Technical Analysis</a> <span class="status">(Coming Soon)</span></li>
+            <li><a href="course-mutual-funds-reits-invits-and-etfs.html">Mutual Funds, REITs, InvITs and ETFs</a> <span class="status">(Coming Soon)</span></li>
+          </ul>
+          <p><a href="courses.html#group-7" data-hi="इस श्रेणी को कोर्स पेज पर खोलिए">Open this group on the Courses page</a></p>
+        </section>
+        <section class="group-block" aria-labelledby="cat-8">
+          <h2 id="cat-8" data-hi="करियर">Career</h2>
+          <p class="group-count" data-hi="4 कोर्स">4 courses</p>
+          <ul role="list" class="group-courses">
+            <li><a href="course-resume-cv-and-linkedin-optimisation.html">Resume, CV and LinkedIn Optimisation</a> <span class="status">(Coming Soon)</span></li>
+            <li><a href="course-interview-preparation-and-business-communication.html">Interview Preparation and Business Communication</a> <span class="status">(Coming Soon)</span></li>
+            <li><a href="course-google-workspace-gmail-drive-docs-sheets.html">Google Workspace (Gmail, Drive, Docs, Sheets)</a> <span class="status">(Coming Soon)</span></li>
+            <li><a href="course-management-skills.html">Management Skills</a> <span class="status">(Coming Soon)</span></li>
+          </ul>
+          <p><a href="courses.html#group-8" data-hi="इस श्रेणी को कोर्स पेज पर खोलिए">Open this group on the Courses page</a></p>
+        </section>
+        <section class="group-block" aria-labelledby="cat-9">
+          <h2 id="cat-9" data-hi="व्यवसाय">Business</h2>
+          <p class="group-count" data-hi="1 कोर्स">1 courses</p>
+          <ul role="list" class="group-courses">
+            <li><a href="course-business-start-up-for-visually-impaired.html">Business Start-up for Visually Impaired</a> <span class="status">(Coming Soon)</span></li>
+          </ul>
+          <p><a href="courses.html#group-9" data-hi="इस श्रेणी को कोर्स पेज पर खोलिए">Open this group on the Courses page</a></p>
+        </section>
+      </div>  </div>
+</main>
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div>
+        <p class="footer-title">Accessible Study Hub</p>
+        <p><span data-hi="हैदराबाद, तेलंगाना, भारत। ईमेल ">Hyderabad, Telangana, India. Email </span><a class="footer-email" href="mailto:accessiblestudyhub@gmail.com">accessiblestudyhub@gmail.com</a></p>
+      </div>
+      <div>
+        <h2 id="policies-and-accessibility" class="footer-heading" data-hi="नीति और सुगम्यता">Policies and accessibility</h2>
+        <ul role="list" class="footer-links">
+          <li><a href="accessibilitystatement.html" data-hi="एक्सेसिबिलिटी विवरण">Accessibility Statement</a></li>
+          <li><a href="privacypolicy.html" data-hi="गोपनीयता नीति">Privacy Policy</a></li>
+          <li><a href="termsandconditions.html" data-hi="नियम और शर्तें">Terms and Conditions</a></li>
+          <li><a href="deleteaccount.html" data-hi="अपना खाता हटाएं">Delete your account</a></li>
+        </ul>
+        <p data-hi="यह साइट WCAG 2.2 स्तर AA को पूरा करने का लक्ष्य रखती है।">This site aims to meet WCAG 2.2 Level AA.</p>
+      </div>
+      <div>
+        <h2 id="find-us" class="footer-heading" data-hi="हमें यहाँ खोजिए">Find us</h2>
+        <ul role="list" class="footer-links">
+          <li><a href="https://youtube.com/@accessiblestudyhub" rel="noopener" data-hi="Accessible Study Hub YouTube पर">Accessible Study Hub on YouTube</a></li>
+          <li><a href="https://www.linkedin.com/in/vishal-jain-analyst" rel="noopener" data-hi="Vishal Jain LinkedIn पर">Vishal Jain on LinkedIn</a></li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</footer>
+    <section id="a11y-panel" class="a11y-panel" aria-labelledby="a11y-panel-title" hidden>
+      <h2 id="a11y-panel-title" tabindex="-1" data-hi="सुगमता के विकल्प">Accessibility options</h2>
+      <fieldset class="a11y-group">
+        <legend data-hi="रंग">Colour</legend>
+        <p class="a11y-row">
+          <button type="button" class="a11y-choice" data-theme-choice="light" aria-pressed="true" data-hi="हल्का">Light</button>
+          <button type="button" class="a11y-choice" data-theme-choice="dark" aria-pressed="false" data-hi="गहरा">Dark</button>
+          <button type="button" class="a11y-choice" data-theme-choice="contrast" aria-pressed="false" data-hi="अधिक कंट्रास्ट">High contrast</button>
+        </p>
+      </fieldset>
+      <fieldset class="a11y-group">
+        <legend data-hi="अक्षरों का आकार">Text size</legend>
+        <p class="a11y-row">
+          <button type="button" class="a11y-choice" data-text-choice="normal" aria-pressed="true" data-hi="सामान्य">Normal</button>
+          <button type="button" class="a11y-choice" data-text-choice="large" aria-pressed="false" data-hi="बड़ा">Larger</button>
+          <button type="button" class="a11y-choice" data-text-choice="largest" aria-pressed="false" data-hi="सबसे बड़ा">Largest</button>
+        </p>
+      </fieldset>
+      <fieldset class="a11y-group">
+        <legend data-hi="लिखाई का फैलाव">Text spacing</legend>
+        <p class="a11y-row">
+          <button type="button" class="a11y-choice" data-spacing-choice="normal" aria-pressed="true" data-hi="सामान्य">Normal</button>
+          <button type="button" class="a11y-choice" data-spacing-choice="wide" aria-pressed="false" data-hi="खुला">Wide</button>
+        </p>
+      </fieldset>
+      <fieldset class="a11y-group">
+        <legend data-hi="लिंक">Links</legend>
+        <p class="a11y-row">
+          <button type="button" class="a11y-choice" data-link-choice="normal" aria-pressed="true" data-hi="सामान्य">Normal</button>
+          <button type="button" class="a11y-choice" data-link-choice="strong" aria-pressed="false" data-hi="ज़्यादा साफ़">Strong</button>
+        </p>
+      </fieldset>
+      <p><button type="button" class="secondary" id="a11y-reset" data-hi="सब सामान्य करें">Reset these settings</button></p>
+      <p id="a11y-status" role="status"></p>
+    </section>
+<script src="site.js"></script>
+<script type="module" src="site-auth.js"></script>
+
+</body>
+</html>

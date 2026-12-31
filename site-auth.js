@@ -211,20 +211,64 @@ function prefill(account) {
   });
 }
 
+/* Sign up in the menu points at account.html#create, so the page opens on the
+   create form rather than the sign-in form. */
+if (panel && window.location.hash === '#create') {
+  var createSection = document.getElementById('account-create-section');
+  var signinSection = document.getElementById('account-signin-section');
+  if (createSection && signinSection) {
+    createSection.hidden = false;
+    signinSection.hidden = true;
+  }
+}
+
 var ACCOUNT_KEY = 'ash-account-email';
 
 function updateBar(account) {
   var barSignIn = document.getElementById('account-bar-signin');
-  if (!barSignIn) { return; }
-  /* One control, and it says what it does: "Sign in" before, "Your account"
-     after. The panel it opens holds the profile, the courses, the
-     registrations, the submissions and the Sign out button. */
-  if (account) {
-    sayBoth(barSignIn, 'Your account', 'आपका खाता');
-  } else {
-    sayBoth(barSignIn, 'Sign in', 'साइन इन करें');
+  if (barSignIn) {
+    if (account) {
+      sayBoth(barSignIn, 'Your account', 'आपका खाता');
+    } else {
+      sayBoth(barSignIn, 'Sign in', 'साइन इन करें');
+    }
+  }
+  /* The menu carries Login and Sign up as ordinary links. Signed in, they say
+     My account and Sign out, as section 4.1 asks. */
+  var loginLink = document.getElementById('menu-login');
+  var signupLink = document.getElementById('menu-signup');
+  if (loginLink) {
+    if (account) {
+      loginLink.setAttribute('href', 'account.html');
+      sayBoth(loginLink, 'My account', 'मेरा खाता');
+    } else {
+      loginLink.setAttribute('href', 'account.html');
+      sayBoth(loginLink, 'Login', 'लॉगिन');
+    }
+  }
+  if (signupLink) {
+    if (account) {
+      signupLink.setAttribute('href', 'account.html');
+      signupLink.setAttribute('data-signout', 'true');
+      sayBoth(signupLink, 'Sign out', 'साइन आउट करें');
+    } else {
+      signupLink.setAttribute('href', 'account.html#create');
+      signupLink.removeAttribute('data-signout');
+      sayBoth(signupLink, 'Sign up', 'साइन अप');
+    }
   }
 }
+
+/* Sign out from the menu: the link keeps working as a link to the account page
+   when the script is not there, and signs the person out when it is. */
+document.addEventListener('click', function (event) {
+  var link = event.target && event.target.closest ? event.target.closest('a[data-signout]') : null;
+  if (!link) { return; }
+  event.preventDefault();
+  signOut(auth).then(function () {
+    window.location.href = 'account.html';
+  }, signOutFailed);
+});
 
 function showSignedIn(user) {
   var account = { email: user.email || '', uid: user.uid, name: user.displayName || '' };
