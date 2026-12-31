@@ -7,6 +7,23 @@
 <meta name="description" content="Course syllabus for Microsoft Excel Basic: modules, weeks, projects and fees.">
 <link rel="stylesheet" href="styles.css">
 <link rel="icon" href="favicon.svg" type="image/svg+xml">
+<script>
+/* Applied before the page paints, so a saved choice never flashes the wrong
+   colours first. The controls themselves live in site.js. */
+(function () {
+  try {
+    var t = window.localStorage.getItem('ash-theme');
+    var s = window.localStorage.getItem('ash-text');
+    var p = window.localStorage.getItem('ash-spacing');
+    var l = window.localStorage.getItem('ash-links');
+    var h = document.documentElement;
+    if (t) { h.setAttribute('data-theme', t); }
+    if (s) { h.setAttribute('data-text', s); }
+    if (p) { h.setAttribute('data-spacing', p); }
+    if (l) { h.setAttribute('data-links', l); }
+  } catch (e) { /* private mode: the defaults are the accessible ones */ }
+})();
+</script>
 </head>
 <body>
 <a class="skip-link" href="#main">Skip to main content</a>
@@ -17,12 +34,12 @@
     <div class="account-bar">
       <p id="account-bar-status" class="account-status-text" data-hi="साइन इन नहीं हैं।">Not signed in.</p>
       <ul role="list" class="account-links">
-        <li><button type="button" id="account-bar-signin" class="link-button" aria-expanded="false" aria-controls="account-app" data-hi="साइन इन करें">Sign in</button></li>
-        <li><button type="button" id="account-bar-create" class="link-button" data-hi="नया खाता बनाएँ">Create an account</button></li>
+        <li><button type="button" id="account-bar-signin" class="link-button" aria-expanded="false" aria-controls="account-app" data-hi="साइन इन करें या नया खाता बनाएँ">Sign in or create an account</button></li>
       </ul>
       <p id="account-bar-note" class="account-note" role="status" hidden></p>
       <noscript><p class="account-note">Signing in needs JavaScript, which is switched off in this browser. The course enrolment and internship forms still work without it and open your email app. The workshop registration form needs JavaScript.</p></noscript>
     </div>
+      <button type="button" id="a11y-toggle" class="a11y-toggle" aria-expanded="false" aria-controls="a11y-panel" data-hi="सुगमता">Accessibility</button>
 
     </div>
     <nav aria-label="Main" data-aria-hi="मुख्य मेन्यू">
@@ -45,8 +62,9 @@
       </div>
     </nav>
     <section id="account-app" class="account-panel" aria-labelledby="account-panel-title" hidden>
-      <h2 id="account-panel-title" data-hi="आपका खाता">Your account</h2>
+      <h2 id="account-panel-title" tabindex="-1" data-hi="Accessible Study Hub में साइन इन करें">Sign in to Accessible Study Hub</h2>
       <p id="account-status" role="status"></p>
+      <div id="account-signin-section">
 
       <div id="account-signed-in" hidden>
         <p><span data-hi="आप साइन इन हैं: ">You are signed in as </span><strong id="account-email"></strong><span data-hi="।">.</span></p>
@@ -91,33 +109,117 @@
           <p id="signin-note" role="status"></p>
         </form>
 
-        <h3 data-hi="नया खाता बनाएँ">Create an account</h3>
+        <details class="code-details" id="code-details">
+        <summary data-hi="कोड से साइन इन करें">Sign in with a code instead</summary>
+        <p data-hi="पासवर्ड की ज़रूरत नहीं। हम आपके ईमेल पते पर छह अंकों का कोड भेजेंगे, और आप उसे यहाँ लिखेंगे।">No password needed. We email you a six digit code, and you type it here.</p>
+        <p class="error-summary" id="code-error" role="alert" tabindex="-1" hidden></p>
+        <form id="code-form" class="account-form" novalidate>
+          <div class="form-field">
+            <label for="code-email" data-hi="ईमेल पता">Email address</label>
+            <input type="email" id="code-email" name="email" autocomplete="email" spellcheck="false" maxlength="254" required>
+          </div>
+          <p><button type="submit" data-hi="मुझे कोड ईमेल करें">Email me a code</button></p>
+        </form>
+        <form id="code-verify-form" class="account-form" novalidate hidden>
+          <div class="form-field">
+            <label for="code-value" data-hi="ईमेल में मिला छह अंकों का कोड">The six digit code from the email</label>
+            <input type="text" id="code-value" name="code" inputmode="numeric" autocomplete="one-time-code" maxlength="6" pattern="[0-9]{6}" aria-describedby="code-hint" required>
+            <span class="hint" id="code-hint" data-hi="छह अंक, बिना स्पेस।">Six digits, no spaces.</span>
+          </div>
+          <p><button type="submit" data-hi="इस कोड से साइन इन करें">Sign in with this code</button></p>
+          <p><button type="button" class="secondary" id="code-again" data-hi="दूसरा कोड माँगें">Ask for another code</button></p>
+        </form>
+        </details>
+
+        <h3 data-hi="पहली बार यहाँ आए हैं?">Is this your first time here?</h3>
+        <p data-hi="इस साइट का पूरा इस्तेमाल करने के लिए पहले खाता बनाना होता है। एक ही खाता वेबसाइट और Android ऐप में चलता है।">To use this site in full you first need to create an account. One account works on this website and in the Android app.</p>
+        <p><button type="button" id="account-switch-create" data-hi="नया खाता बनाएँ">Create new account</button></p>
+      </div>
+      </div>
+      <div id="account-create-section" hidden>
+        <h3 data-hi="नया खाता बनाएँ">Create new account</h3>
+        <p data-hi="पहले से खाता है?">Already have an account?</p>
+        <p><button type="button" class="secondary" id="account-switch-signin" data-hi="साइन इन करें">Sign in</button></p>
         <p data-hi="नए हैं? एक खाता बनाएँ और उसे वेबसाइट और ऐप दोनों में इस्तेमाल करें।">New here? Create one account and use it on the website and in the app.</p>
         <form id="create-form" class="account-form" novalidate>
           <p class="error-summary" id="create-error" role="alert" tabindex="-1" hidden></p>
-          <div class="form-field">
-            <label for="create-name" data-hi="आपका नाम">Your name</label>
-            <input type="text" id="create-name" name="name" autocomplete="name" maxlength="100" required>
-          </div>
           <div class="form-field">
             <label for="create-email" data-hi="ईमेल पता">Email address</label>
             <input type="email" id="create-email" name="email" autocomplete="email" spellcheck="false" maxlength="254" required>
           </div>
           <div class="form-field">
-            <label for="create-password" data-hi="पासवर्ड चुनें">Choose a password</label>
-            <input type="password" id="create-password" name="password" autocomplete="new-password" aria-describedby="create-password-hint" required>
-            <span class="hint" id="create-password-hint" data-hi="कम से कम 6 अक्षर। यही पासवर्ड Android ऐप में भी चलेगा।">At least 6 characters. You will use the same password in the Android app.</span>
+            <label for="create-email2" data-hi="ईमेल पता दोबारा">Email address again</label>
+            <input type="email" id="create-email2" name="email2" autocomplete="email" spellcheck="false" maxlength="254" aria-describedby="create-email2-hint" required>
+            <span class="hint" id="create-email2-hint" data-hi="दोनों बार वही पता लिखें, ताकि लिखने की ग़लती पकड़ी जाए।">Type it the same way twice, so a typing mistake is caught here.</span>
           </div>
           <div class="form-field">
-            <label class="age-label" for="create-age">
-              <input type="checkbox" id="create-age" name="age18" required>
-              <span data-hi="मैं 18 वर्ष या उससे अधिक हूँ।">I am 18 or older.</span>
-            </label>
+            <label for="create-first" data-hi="पहला नाम">First name</label>
+            <input type="text" id="create-first" name="given-name" autocomplete="given-name" maxlength="60" required>
+          </div>
+          <div class="form-field">
+            <label for="create-last" data-hi="अंतिम नाम">Last name</label>
+            <input type="text" id="create-last" name="family-name" autocomplete="family-name" maxlength="60">
+          </div>
+          <div class="form-field">
+            <label for="create-state" data-hi="राज्य">State</label>
+            <input type="text" id="create-state" name="state" autocomplete="address-level1" maxlength="60">
+          </div>
+          <div class="form-field">
+            <label for="create-country" data-hi="देश">Country</label>
+            <input type="text" id="create-country" name="country" autocomplete="country-name" maxlength="60" value="India">
+          </div>
+          <div class="form-field">
+            <label for="create-password" data-hi="पासवर्ड चुनें">Choose a password</label>
+            <input type="password" id="create-password" name="password" autocomplete="new-password" aria-describedby="create-password-hint" required>
+            <span class="hint" id="create-password-hint" data-hi="कम से कम 8 अक्षर, जिनमें एक अंक, एक छोटा अक्षर, एक बड़ा अक्षर और एक चिह्न जैसे *, - या # हो। यही पासवर्ड Android ऐप में भी चलेगा।">At least 8 characters, with a digit, a lower case letter, an upper case letter, and a symbol such as *, - or #. You will use the same password in the Android app.</span>
+          </div>
+          <div class="form-field">
+            <label for="create-type" data-hi="खाते का प्रकार">Account type</label>
+            <select id="create-type" name="accountType">
+              <option value="personal" data-hi="व्यक्तिगत">Personal</option>
+              <option value="student" data-hi="विद्यार्थी">Student</option>
+              <option value="organization" data-hi="संस्था">Organization</option>
+            </select>
           </div>
           <p><button type="submit" data-hi="मेरा खाता बनाएँ">Create my account</button></p>
           <p id="create-note" role="status"></p>
         </form>
       </div>
+    </section>
+    <section id="a11y-panel" class="a11y-panel" aria-labelledby="a11y-panel-title" hidden>
+      <h2 id="a11y-panel-title" tabindex="-1" data-hi="सुगमता के विकल्प">Accessibility options</h2>
+      <fieldset class="a11y-group">
+        <legend data-hi="रंग">Colour</legend>
+        <p class="a11y-row">
+          <button type="button" class="a11y-choice" data-theme-choice="light" aria-pressed="true" data-hi="हल्का">Light</button>
+          <button type="button" class="a11y-choice" data-theme-choice="dark" aria-pressed="false" data-hi="गहरा">Dark</button>
+          <button type="button" class="a11y-choice" data-theme-choice="contrast" aria-pressed="false" data-hi="अधिक कंट्रास्ट">High contrast</button>
+        </p>
+      </fieldset>
+      <fieldset class="a11y-group">
+        <legend data-hi="अक्षरों का आकार">Text size</legend>
+        <p class="a11y-row">
+          <button type="button" class="a11y-choice" data-text-choice="normal" aria-pressed="true" data-hi="सामान्य">Normal</button>
+          <button type="button" class="a11y-choice" data-text-choice="large" aria-pressed="false" data-hi="बड़ा">Larger</button>
+          <button type="button" class="a11y-choice" data-text-choice="largest" aria-pressed="false" data-hi="सबसे बड़ा">Largest</button>
+        </p>
+      </fieldset>
+      <fieldset class="a11y-group">
+        <legend data-hi="लिखाई का फैलाव">Text spacing</legend>
+        <p class="a11y-row">
+          <button type="button" class="a11y-choice" data-spacing-choice="normal" aria-pressed="true" data-hi="सामान्य">Normal</button>
+          <button type="button" class="a11y-choice" data-spacing-choice="wide" aria-pressed="false" data-hi="खुला">Wide</button>
+        </p>
+      </fieldset>
+      <fieldset class="a11y-group">
+        <legend data-hi="लिंक">Links</legend>
+        <p class="a11y-row">
+          <button type="button" class="a11y-choice" data-link-choice="normal" aria-pressed="true" data-hi="सामान्य">Normal</button>
+          <button type="button" class="a11y-choice" data-link-choice="strong" aria-pressed="false" data-hi="ज़्यादा साफ़">Strong</button>
+        </p>
+      </fieldset>
+      <p><button type="button" class="secondary" id="a11y-reset" data-hi="सब सामान्य करें">Reset these settings</button></p>
+      <p id="a11y-status" role="status"></p>
     </section>
   </div>
 </header>

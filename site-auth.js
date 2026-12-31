@@ -172,22 +172,26 @@ function explain(code) {
 /* Creates the same users/{uid} document the app creates, for an account that
    has only ever been used on the website. An existing document is never
    overwritten: app users keep exactly what the app wrote. */
-function ensureUserDocument(user) {
+function ensureUserDocument(user, extra) {
   if (!user) { return Promise.resolve(); }
+  var chosen = extra || {};
   return firestore().then(function (store) {
     var mod = store.mod;
     var db = store.db;
     var ref = mod.doc(db, 'users', user.uid);
     return mod.getDoc(ref).then(function (snapshot) {
       if (snapshot.exists()) { return null; }
-      return mod.setDoc(ref, {
+      var record = {
         name: user.displayName || '',
         email: user.email || '',
-        accountType: 'personal',
+        accountType: chosen.accountType || 'personal',
         accountStatus: 'active',
         createdAt: mod.serverTimestamp(),
         source: 'web'
-      });
+      };
+      if (chosen.state) { record.state = chosen.state; }
+      if (chosen.country) { record.country = chosen.country; }
+      return mod.setDoc(ref, record);
     });
   }).catch(function () {
     return null;
@@ -210,7 +214,7 @@ var ACCOUNT_KEY = 'ash-account-email';
 function updateBar(account) {
   var barStatus = document.getElementById('account-bar-status');
   var barSignIn = document.getElementById('account-bar-signin');
-  var barCreate = document.getElementById('account-bar-create');
+  var barCreate = document.getElementById('account-bar-create'); /* gone from the markup: one account button now */
   if (!barStatus) { return; }
   if (account) {
     sayBoth(barStatus, 'Signed in as ' + account.email + '.', account.email + ' से साइन इन हैं।');
@@ -509,8 +513,16 @@ function addCloseButton() {
 addCloseButton();
 
 function openPanel(focusId) {
+  if (typeof showSection === 'function') {
+    showSection(focusId === 'create-first' || focusId === 'create-email' ? 'create' : 'signin');
+  }
   if (!panel) { return; }
   panel.hidden = false;
+  var heading = document.getElementById('account-panel-title');
+  if (heading) {
+    heading.focus();
+    if (heading.scrollIntoView) { heading.scrollIntoView({ block: 'start' }); }
+  }
   var toggle = document.getElementById('account-bar-signin');
   if (toggle) { toggle.setAttribute('aria-expanded', 'true'); }
   var target = focusId ? document.getElementById(focusId) : null;
@@ -569,10 +581,42 @@ if (barSignIn) {
   });
 }
 
-if (barCreate) {
-  barCreate.addEventListener('click', function () {
-    if (window.ASH_ACCOUNT) { return; }
-    openPanel('create-name');
+/* One account area, two sections. These two buttons are the only way to move
+   between them, so account creation lives in one place instead of two. */
+var switchSignIn = document.getElementById('account-switch-signin');
+var switchCreate = document.getElementById('account-switch-create');
+var signInSection = document.getElementById('account-signin-section');
+var createSection = document.getElementById('account-create-section');
+
+function showSection(which) {
+  var create = which === 'create';
+  if (signInSection) { signInSection.hidden = create; }
+  if (createSection) { createSection.hidden = !create; }
+  if (switchSignIn) { switchSignIn.setAttribute('aria-pressed', create ? 'false' : 'true'); }
+  if (switchCreate) { switchCreate.setAttribute('aria-pressed', create ? 'true' : 'false'); }
+  /* The button that was just pressed is now hidden with its own section, so
+     focus has to be put somewhere on purpose or it falls back to the page. */
+  var target = create ? createSection : signInSection;
+  if (target) {
+    window.setTimeout(function () {
+      var field = target.querySelector('input:not([type=hidden]), select, button');
+      if (field) { field.focus(); }
+    }, 0);
+  }
+}
+
+if (switchSignIn) {
+  switchSignIn.addEventListener('click', function () {
+    showSection('signin');
+    var field = document.getElementById('signin-email');
+    if (field) { window.setTimeout(function () { field.focus(); }, 0); }
+  });
+}
+if (switchCreate) {
+  switchCreate.addEventListener('click', function () {
+    showSection('create');
+    var field = document.getElementById('create-email');
+    if (field) { window.setTimeout(function () { field.focus(); }, 0); }
   });
 }
 
@@ -611,27 +655,55 @@ if (signInForm) {
   });
 }
 
+/* The password rules the form states, in one place, so the page and the check
+   cannot drift apart. These are the rules NAB Delhi Academy states on its own
+   registration form: eight characters, a digit, both cases, a symbol. */
+function passwordRuleProblem(password) {
+  if (password.length < 8) { return pair('Choose a password of at least 8 characters.', 'कम से कम 8 अक्षरों का पासवर्ड चुनें।'); }
+  if (!/[0-9]/.test(password)) { return pair('Add a digit to your password.', 'पासवर्ड में एक अंक जोड़ें।'); }
+  if (!/[a-z]/.test(password)) { return pair('Add a lower case letter to your password.', 'पासवर्ड में एक छोटा अक्षर जोड़ें।'); }
+  if (!/[A-Z]/.test(password)) { return pair('Add an upper case letter to your password.', 'पासवर्ड में एक बड़ा अक्षर जोड़ें।'); }
+  if (!/[^A-Za-z0-9]/.test(password)) { return pair('Add a symbol such as *, - or # to your password.', 'पासवर्ड में *, - या # जैसा कोई चिह्न जोड़ें।'); }
+  return null;
+}
+
 if (createForm) {
   createForm.addEventListener('submit', function (event) {
     event.preventDefault();
     clearError(createError);
     say(createNote, '');
 
-    var name = document.getElementById('create-name').value.trim();
-    var email = document.getElementById('create-email').value.trim();
+    var readField = function (id) {
+      var field = document.getElementById(id);
+      return field ? field.value.trim() : '';
+    };
+    var first = readField('create-first');
+    var last = readField('create-last');
+    var name = (first + ' ' + last).trim();
+    var email = readField('create-email');
+    var emailAgain = readField('create-email2');
+    var state = readField('create-state');
+    var country = readField('create-country');
+    var typeField = document.getElementById('create-type');
+    var accountType = typeField ? typeField.value : 'personal';
     var password = document.getElementById('create-password').value;
 
-    if (name === '') { showError(createError, pair('Enter your name.', 'अपना नाम लिखें।')); return; }
+    if (first === '') { showError(createError, pair('Enter your first name.', 'अपना पहला नाम लिखें।')); return; }
     if (email === '') { showError(createError, pair('Enter your email address.', 'अपना ईमेल पता लिखें।')); return; }
-    if (password.length < 6) { showError(createError, pair('Choose a password of at least 6 characters.', 'कम से कम 6 अक्षरों का पासवर्ड चुनें।')); return; }
-    var age = document.getElementById('create-age');
-    if (age && !age.checked) { showError(createError, pair('Confirm that you are 18 or older, then create the account.', 'पुष्टि करें कि आप 18 वर्ष या उससे अधिक हैं, फिर खाता बनाएँ।')); return; }
+    if (emailAgain !== email) {
+      showError(createError, pair('The two email addresses are not the same. Type the same address in both boxes.', 'दोनों ईमेल पते एक जैसे नहीं हैं। दोनों खानों में वही पता लिखें।'));
+      return;
+    }
+    var passwordProblem = passwordRuleProblem(password);
+    if (passwordProblem) { showError(createError, passwordProblem); return; }
 
     if (createForm.getAttribute('aria-busy') === 'true') { return; }
     createForm.setAttribute('aria-busy', 'true');
     say(createNote, say2('Creating your account.', 'आपका खाता बनाया जा रहा है।'));
     createUserWithEmailAndPassword(auth, email, password).then(function (result) {
-      return updateProfile(result.user, { displayName: name }).then(function () {
+      return updateProfile(result.user, { displayName: name })
+        .then(function () { return ensureUserDocument(result.user, { accountType: accountType, state: state, country: country }); })
+        .then(function () {
         createForm.removeAttribute('aria-busy');
         prefill({ email: email, name: name });
         say(createNote, say2('Your account is created and you are signed in. The forms below will use your details.', 'आपका खाता बन गया और आप साइन इन हैं। नीचे के फ़ॉर्म आपकी जानकारी इस्तेमाल करेंगे।'));
@@ -742,6 +814,11 @@ var OTP_ENDPOINT = 'https://ashub-otp.accessible-study-hub.workers.dev';
 
 var codeForm = document.getElementById('code-form');
 var codeVerifyForm = document.getElementById('code-verify-form');
+var codeDetails = document.getElementById('code-details');
+
+/* The code form lives inside a disclosure so the account panel stays short.
+   Whenever the form is shown, the disclosure is opened first, or the person
+   would be typing into something they cannot see. */
 var codeError = document.getElementById('code-error');
 var codeNote = document.getElementById('code-note');
 var codeAgain = document.getElementById('code-again');
@@ -781,6 +858,9 @@ function otpPost(path, payload) {
 }
 
 function showCodeStep(step, email) {
+  /* The code form sits inside a disclosure, so it is opened before the step is
+     shown; otherwise the person would be typing into something they cannot see. */
+  if (codeDetails) { codeDetails.open = true; }
  if (codeForm) { codeForm.hidden = step !== 'email'; }
  if (codeVerifyForm) { codeVerifyForm.hidden = step !== 'code'; }
  if (step === 'code') {

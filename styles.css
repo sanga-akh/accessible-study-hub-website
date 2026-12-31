@@ -421,3 +421,93 @@ fieldset { min-width: 0; }
    the same shape as the radio rows on the enrolment form. */
 .age-label { display: flex; align-items: center; gap: 0.6rem; min-height: 48px; cursor: pointer; }
 .age-label input[type="checkbox"] { width: 24px; height: 24px; min-height: 0; flex: none; margin: 0; }
+
+/* ---------- Language select ---------- */
+.lang-switch { display: flex; align-items: center; gap: var(--space-2); flex-wrap: wrap; }
+.lang-label { font-size: var(--label-large); color: var(--muted); }
+.lang-switch select {
+  min-height: 44px; padding: 0 var(--space-3);
+  font: inherit; font-size: var(--label-large);
+  color: var(--on-surface); background: var(--card);
+  border: 2px solid var(--card-border); border-radius: var(--radius);
+}
+
+/* ---------- Accessibility menu ---------- */
+.a11y-toggle {
+  min-height: 44px; padding: 0 var(--space-3);
+  font: inherit; font-size: var(--label-large);
+  color: var(--on-surface); background: var(--card);
+  border: 2px solid var(--card-border); border-radius: var(--radius);
+  cursor: pointer;
+}
+.a11y-panel {
+  margin: var(--space-3) 0 var(--space-2);
+  padding: var(--space-4);
+  background: var(--card); color: var(--on-surface);
+  border: 2px solid var(--card-border); border-radius: var(--radius);
+}
+.a11y-panel h2 { margin: 0 0 var(--space-3); font-size: var(--title-large); }
+.a11y-group { border: 0; margin: 0 0 var(--space-4); padding: 0; }
+.a11y-group legend { padding: 0; margin-bottom: var(--space-2); font-size: var(--label-large); font-weight: 700; }
+.a11y-row { display: flex; flex-wrap: wrap; gap: var(--space-2); margin: 0; }
+.a11y-choice {
+  min-height: 44px; min-width: 44px; padding: 0 var(--space-3);
+  font: inherit; font-size: var(--label-large);
+  color: var(--on-surface); background: var(--surface);
+  border: 2px solid var(--card-border); border-radius: var(--radius);
+  cursor: pointer;
+}
+.a11y-choice[aria-pressed="true"] { background: var(--primary); color: var(--on-primary); border-color: var(--primary); }
+
+/* ---------- Themes chosen from the accessibility menu ----------
+   The site already follows the device's dark setting. These two blocks let a
+   person override it either way, and the third is a maximum-contrast scheme. */
+:root[data-theme="light"] {
+  color-scheme: light;
+  --primary: #1550BE; --on-primary: #FFFFFF; --primary-container: #D9E2FF; --on-primary-container: #2D4578;
+  --secondary: #575E71; --secondary-container: #DBE2F9; --on-secondary-container: #404759;
+  --tertiary: #725573; --surface: #FAF8FF; --on-surface: #1A1B20; --card: #F3F3FA; --card-high: #E2E2E9;
+  --muted: #44464F; --outline: #757780; --divider: #C5C6D0; --card-border: #AEB2BE;
+  --error: #BA1A1A; --error-container: #FFDAD6; --focus: #1A1B20; --focus-bg: #D9E2FF;
+}
+:root[data-theme="dark"] {
+  color-scheme: dark;
+  --primary: #AFC6FF; --on-primary: #142F60; --primary-container: #2D4578; --on-primary-container: #D9E2FF;
+  --secondary: #BFC6DC; --secondary-container: #404759; --on-secondary-container: #DBE2F9;
+  --tertiary: #DEBBDF; --surface: #121318; --on-surface: #E2E2E9; --card: #1A1B20; --card-high: #33353A;
+  --muted: #C5C6D0; --outline: #8F9099; --divider: #44464F; --card-border: #5A5D66;
+  --error: #FFB4AB; --error-container: #93000A; --focus: #FFFFFF; --focus-bg: #2D4578;
+}
+:root[data-theme="contrast"] {
+  color-scheme: dark;
+  --primary: #FFFF00; --on-primary: #000000; --primary-container: #000000; --on-primary-container: #FFFF00;
+  --secondary: #FFFFFF; --secondary-container: #000000; --on-secondary-container: #FFFFFF;
+  --tertiary: #FFFF00; --surface: #000000; --on-surface: #FFFFFF; --card: #000000; --card-high: #1A1A1A;
+  --muted: #FFFFFF; --outline: #FFFFFF; --divider: #FFFFFF; --card-border: #FFFFFF;
+  --error: #FF8080; --error-container: #000000; --focus: #FFFF00; --focus-bg: #000000;
+}
+:root[data-theme="contrast"] a { color: #FFFF00; }
+:root[data-theme="contrast"] a:visited { color: #FFFF00; }
+:root[data-theme="contrast"] .a11y-choice,
+:root[data-theme="contrast"] .a11y-toggle,
+:root[data-theme="contrast"] .lang-switch select { border-color: #FFFFFF; }
+:root[data-theme="contrast"] .a11y-choice[aria-pressed="true"] { background: #FFFF00; color: #000000; border-color: #FFFF00; }
+
+/* ---------- Text size, text spacing and link emphasis ---------- */
+:root[data-text="large"] { font-size: 115%; }
+:root[data-text="largest"] { font-size: 130%; }
+
+:root[data-spacing="wide"] body { line-height: 1.8; letter-spacing: 0.05em; word-spacing: 0.1em; }
+:root[data-spacing="wide"] p,
+:root[data-spacing="wide"] li { margin-bottom: 1.5em; }
+
+:root[data-links="strong"] a {
+  background: var(--primary-container);
+  color: var(--on-primary-container);
+  text-decoration-thickness: 3px;
+  outline: 2px solid var(--primary);
+  outline-offset: 1px;
+  padding: 0 0.15em;
+  border-radius: 4px;
+}
+:root[data-links="strong"] a:visited { color: var(--on-primary-container); }

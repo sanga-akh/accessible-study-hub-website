@@ -179,20 +179,128 @@
   var saved = null;
   try { saved = window.localStorage.getItem(LANG_KEY); } catch (error) { saved = null; }
 
+  var languageSelect = document.getElementById('lang-select');
+
+  var chooseLanguage = function (language, announce) {
+    try { window.localStorage.setItem(LANG_KEY, language); } catch (error) { /* private mode */ }
+    applyLanguage(language, announce);
+    if (typeof applyFilters === 'function') { applyFilters(); }
+    if (typeof applyBlogFilter === 'function') { applyBlogFilter(); }
+  };
+
   if (document.querySelector('.lang-switch')) {
     applyLanguage(saved === 'hi' ? 'hi' : 'en', false);
+    if (languageSelect) { languageSelect.value = saved === 'hi' ? 'hi' : 'en'; }
 
+    /* The old two-button switch, kept working for any page that still carries it. */
     Array.prototype.forEach.call(document.querySelectorAll('.lang-option'), function (option) {
       option.addEventListener('click', function (event) {
         event.preventDefault();
-        var language = option.getAttribute('data-lang');
-        try { window.localStorage.setItem(LANG_KEY, language); } catch (error) { /* private mode */ }
-        applyLanguage(language, true);
-        if (typeof applyFilters === 'function') { applyFilters(); }
-        if (typeof applyBlogFilter === 'function') { applyBlogFilter(); }
+        chooseLanguage(option.getAttribute('data-lang'), true);
         var heading = document.querySelector('main h1');
         if (heading) { heading.setAttribute('tabindex', '-1'); heading.focus(); }
       });
+    });
+
+    if (languageSelect) {
+      languageSelect.addEventListener('change', function () {
+        chooseLanguage(languageSelect.value === 'hi' ? 'hi' : 'en', true);
+      });
+    }
+  }
+
+  /* ---------- Accessibility options: colour, text size, spacing, links ----------
+     Every choice is written to the browser, applied to the html element as a
+     data attribute, and announced through a status line. The same four
+     attributes are applied before paint by the script in the page head. */
+
+  var a11yToggle = document.getElementById('a11y-toggle');
+  var a11yPanel = document.getElementById('a11y-panel');
+  var a11yStatus = document.getElementById('a11y-status');
+  var root = document.documentElement;
+
+  var A11Y_KEYS = { theme: 'ash-theme', text: 'ash-text', spacing: 'ash-spacing', links: 'ash-links' };
+  var A11Y_DEFAULTS = { theme: 'light', text: 'normal', spacing: 'normal', links: 'normal' };
+  var A11Y_ATTRS = { theme: 'data-theme', text: 'data-text', spacing: 'data-spacing', links: 'data-links' };
+  var A11Y_NAMES = {
+    theme: { light: ['Light', 'हल्का'], dark: ['Dark', 'गहरा'], contrast: ['High contrast', 'अधिक कंट्रास्ट'] },
+    text: { normal: ['Normal', 'सामान्य'], large: ['Larger', 'बड़ा'], largest: ['Largest', 'सबसे बड़ा'] },
+    spacing: { normal: ['Normal', 'सामान्य'], wide: ['Wide', 'खुला'] },
+    links: { normal: ['Normal', 'सामान्य'], strong: ['Strong', 'ज़्यादा साफ़'] }
+  };
+
+  var readChoice = function (kind) {
+    var value = null;
+    try { value = window.localStorage.getItem(A11Y_KEYS[kind]); } catch (error) { value = null; }
+    if (!value || !A11Y_NAMES[kind][value]) { return A11Y_DEFAULTS[kind]; }
+    return value;
+  };
+
+  var paintChoice = function (kind, value) {
+    root.setAttribute(A11Y_ATTRS[kind], value);
+    Array.prototype.forEach.call(document.querySelectorAll('[data-' + kind + '-choice]'), function (button) {
+      button.setAttribute('aria-pressed', button.getAttribute('data-' + kind + '-choice') === value ? 'true' : 'false');
+    });
+  };
+
+  var announceChoice = function (kind, value) {
+    if (!a11yStatus) { return; }
+    var hindi = document.documentElement.getAttribute('data-lang') === 'hi';
+    var label = A11Y_NAMES[kind][value][hindi ? 1 : 0];
+    var names = { theme: ['Colour', 'रंग'], text: ['Text size', 'अक्षरों का आकार'],
+                  spacing: ['Text spacing', 'लिखाई का फैलाव'], links: ['Links', 'लिंक'] };
+    a11yStatus.textContent = hindi
+      ? names[kind][1] + ': ' + label
+      : names[kind][0] + ': ' + label;
+  };
+
+  var setChoice = function (kind, value, announce) {
+    try { window.localStorage.setItem(A11Y_KEYS[kind], value); } catch (error) { /* private mode */ }
+    paintChoice(kind, value);
+    if (announce) { announceChoice(kind, value); }
+  };
+
+  ['theme', 'text', 'spacing', 'links'].forEach(function (kind) {
+    paintChoice(kind, readChoice(kind));
+    Array.prototype.forEach.call(document.querySelectorAll('[data-' + kind + '-choice]'), function (button) {
+      button.addEventListener('click', function () {
+        setChoice(kind, button.getAttribute('data-' + kind + '-choice'), true);
+      });
+    });
+  });
+
+  var a11yReset = document.getElementById('a11y-reset');
+  if (a11yReset) {
+    a11yReset.addEventListener('click', function () {
+      ['theme', 'text', 'spacing', 'links'].forEach(function (kind) {
+        setChoice(kind, A11Y_DEFAULTS[kind], false);
+      });
+      if (a11yStatus) {
+        a11yStatus.textContent = document.documentElement.getAttribute('data-lang') === 'hi'
+          ? 'सारे विकल्प सामान्य कर दिए गए हैं।' : 'All accessibility settings are back to normal.';
+      }
+      var first = a11yPanel ? a11yPanel.querySelector('button') : null;
+      if (first) { first.focus(); }
+    });
+  }
+
+  if (a11yToggle && a11yPanel) {
+    var openA11y = function (open, focusFirst) {
+      a11yToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+      if (open) { a11yPanel.removeAttribute('hidden'); } else { a11yPanel.setAttribute('hidden', ''); }
+      if (open && focusFirst) {
+        var first = a11yPanel.querySelector('button');
+        if (first) { first.focus(); }
+      }
+    };
+    a11yToggle.addEventListener('click', function () {
+      openA11y(a11yToggle.getAttribute('aria-expanded') !== 'true', true);
+    });
+    document.addEventListener('keydown', function (event) {
+      if (event.key === 'Escape' && a11yToggle.getAttribute('aria-expanded') === 'true') {
+        openA11y(false, false);
+        a11yToggle.focus();
+      }
     });
   }
 
