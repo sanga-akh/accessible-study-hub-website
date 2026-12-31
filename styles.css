@@ -591,3 +591,8 @@ fieldset { min-width: 0; }
 /* ---------- Proof line ---------- */
 .proof-line { margin: var(--space-3) 0 0; font-size: var(--body-medium); color: var(--muted); max-width: 44rem; }
 .proof-line a { color: var(--primary); }
+
+/* ---------- App screenshot ---------- */
+.app-shot { margin: var(--space-4) 0; }
+.app-shot img { max-width: 100%; width: auto; max-height: 640px; height: auto; border: 1px solid var(--card-border); border-radius: var(--radius); }
+.app-shot figcaption { margin-top: var(--space-2); font-size: var(--body-medium); color: var(--muted); max-width: 44rem; }
