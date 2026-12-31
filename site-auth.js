@@ -107,6 +107,7 @@ var PREFILL = [
 ];
 
 function say(element, message) {
+  if (!element) { return; }
   element.textContent = message;
 }
 
@@ -805,6 +806,14 @@ var codeDetails = document.getElementById('code-details');
    would be typing into something they cannot see. */
 var codeError = document.getElementById('code-error');
 var codeNote = document.getElementById('code-note');
+if (!codeNote && codeForm && codeForm.parentNode) {
+  codeNote = document.createElement('p');
+  codeNote.id = 'code-note';
+  codeNote.className = 'note';
+  codeNote.setAttribute('role', 'status');
+  codeNote.setAttribute('aria-live', 'polite');
+  codeForm.parentNode.insertBefore(codeNote, codeForm);
+}
 var codeAgain = document.getElementById('code-again');
 var codeSentTo = '';
 
