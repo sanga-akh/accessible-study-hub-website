@@ -596,3 +596,18 @@ fieldset { min-width: 0; }
 .app-shot { margin: var(--space-4) 0; }
 .app-shot img { max-width: 100%; width: auto; max-height: 640px; height: auto; border: 1px solid var(--card-border); border-radius: var(--radius); }
 .app-shot figcaption { margin-top: var(--space-2); font-size: var(--body-medium); color: var(--muted); max-width: 44rem; }
+
+/* ---------- Home page (7.6 with 4.3) ----------
+   Three cards, a follow pair, and the app figure. Everything here uses the
+   spacing and colour tokens above, so the type scale stays the site's own. */
+.home-card { display: flex; flex-direction: column; gap: var(--space-2); }
+.home-card h3 { margin: 0; font-size: var(--title-large); }
+.home-card h3 a { text-decoration: underline; }
+.course-outcome { margin: 0; }
+.course-facts-inline { margin: 0; color: var(--muted); font-size: var(--body-medium); }
+.course-status { margin: 0; font-weight: 500; }
+.follow-blocks { display: grid; gap: var(--space-4); margin-top: var(--space-6); }
+@media (min-width: 64rem) {
+  .follow-blocks { grid-template-columns: 1fr 1fr; }
+}
+.follow-blocks .section { margin: 0; }

@@ -116,7 +116,7 @@
   <div class="wrap">
             <div class="page-header">
 <h1 data-hi="स्क्रीन रीडर के साथ सीखें, बुनियादी बातों से महारत तक">Learn with a screen reader, from basics to mastery</h1>
-      <p class="lead" data-hi="भारत में दृष्टिबाधित और कम दृष्टि वाले शिक्षार्थियों के लिए सीखने का एक मंच। यहाँ का हर पृष्ठ, हर कोर्स और हर फ़ॉर्म स्क्रीन रीडर और कीबोर्ड से चलाने के लिए बनाया गया है, केवल देखने के लिए नहीं।">A learning platform for blind and low-vision learners in India. Every page, course and form here is built to be used with a screen reader and a keyboard, not just looked at.</p>
+      <p class="lead" data-hi="भारत में दृष्टिबाधित और कम दृष्टि वाले शिक्षार्थियों के लिए सीखने का एक मंच, जहाँ हर पेज, हर कोर्स और हर फ़ॉर्म स्क्रीन रीडर और कीबोर्ड से चलने के लिए बना है।">A learning platform for blind and low-vision learners in India, where every page, course and form is built to be used with a screen reader and a keyboard.</p>
             </div>
 <!-- Proof, from what is true today: the catalogue, the community and the
            channel. No testimonial, no student result, no counter that starts at
@@ -126,8 +126,41 @@
 
       <div class="button-row">
         <a class="button" href="courses.html" data-hi="सभी 45 कोर्स देखें">See all 45 courses</a>
-        <a class="button secondary" href="registrations.html" data-hi="कोर्स के लिए रजिस्टर करें">Register for a course</a>
       </div>
+
+      <section class="section" aria-labelledby="search-heading">
+        <h2 id="search-heading" data-hi="साइट में खोजें">Search the site</h2>
+      <form class="site-search" role="search" action="search.html" method="get">
+        <label class="site-search-label" for="site-search-home" data-hi="इस साइट में खोजें">Search this site</label>
+        <div class="site-search-row">
+          <input id="site-search-home" name="q" type="search" autocomplete="off" data-aria-hi="इस साइट में खोजें">
+          <button type="submit" class="secondary" data-hi="खोजें">Search</button>
+        </div>
+      </form>
+      </section>
+
+      <section class="section" aria-labelledby="start-heading">
+        <h2 id="start-heading" data-hi="यहाँ से शुरू कीजिए">Start here</h2>
+        <p data-hi="एक कोर्स अभी खुला है, और दो ऐसे हैं जिनसे शुरुआत करना आसान है। हर कार्ड बताता है कि कोर्स के बाद आप क्या कर सकेंगे।">One course is open now, and two are the easiest places to begin. Each card says what you will be able to do afterwards.</p>
+        <ul class="card-grid" role="list">
+        <li class="course home-card">
+          <h3 id="jaws-mastery"><a href="course-jaws-mastery.html">JAWS Mastery</a></h3>
+            <p class="course-outcome" data-hi="Operate Windows independently with JAWS.">Operate Windows independently with JAWS.</p>
+            <p class="course-facts-inline"><span data-hi="निपुणता">Mastery</span> · <span data-hi="1.5 महीने">1.5 months</span></p>
+            <p class="course-price"><span class="visually-hidden" data-hi="रुपये ">Rupees </span><span aria-hidden="true" data-hi="रु ">Rs&nbsp;</span>1,000 <span class="price-mode" data-hi="समूह के साथ लाइव">live with a group</span></p>            <p class="course-status" data-hi="अभी खुला है">Open now</p>        </li>
+        <li class="course home-card">
+          <h3 id="basic-computer"><a href="course-basic-computer.html">Basic Computer</a></h3>
+            <p class="course-outcome" data-hi="Operate a computer independently, from switching it on to shutting it down.">Operate a computer independently, from switching it on to shutting it down.</p>
+            <p class="course-facts-inline"><span data-hi="बुनियादी">Basic</span> · <span data-hi="1.5 महीने">1.5 months</span></p>
+            <p class="course-status" data-hi="जल्द आ रहा है">Coming soon</p>        </li>
+        <li class="course home-card">
+          <h3 id="microsoft-word-basic"><a href="course-microsoft-word-basic.html">Microsoft Word Basic</a></h3>
+            <p class="course-outcome" data-hi="Understand the Word interface and find any command on it.">Understand the Word interface and find any command on it.</p>
+            <p class="course-facts-inline"><span data-hi="बुनियादी">Basic</span> · <span data-hi="1.5 महीने">1.5 months</span></p>
+            <p class="course-status" data-hi="जल्द आ रहा है">Coming soon</p>        </li>
+        </ul>
+        <p><a href="courses.html" data-hi="सभी 45 कोर्स देखें, स्तर, अवधि, कीमत और स्थिति के साथ">See all 45 courses with their levels, lengths, prices and status</a></p>
+      </section>
 
       <section class="section" aria-labelledby="sample-heading">
         <h2 id="sample-heading" data-hi="पढ़ाई का एक नमूना">A sample of the teaching</h2>
@@ -148,46 +181,13 @@
         <p>and navigate the desktop by keyboard alone</p>
       </section>
 
-      <section class="section" aria-labelledby="who-heading">
-        <h2 id="who-heading" data-hi="यह किसके लिए है">Who this is for</h2>
-        <p data-hi="भारत में दृष्टिबाधित और कम दृष्टि वाले शिक्षार्थी जो स्क्रीन रीडर के साथ पढ़ना चाहते हैं, और उनके शिक्षक और परिवार।">Blind and low-vision learners in India who want to study with a screen reader, and the teachers and families who support them.</p>
-        <p data-hi="Accessible Study Hub में आपका स्वागत है। हम तकनीक और सुगम्यता के बीच की दूरी कम करने के लिए काम करते हैं और दृष्टिबाधित लोगों को स्वतंत्र और भरा-पूरा जीवन जीने के लिए ज़रूरी प्रशिक्षण देते हैं।">Welcome to Accessible Study Hub. We are dedicated to bridging the gap between technology and accessibility, providing the tools and training needed for individuals with visual impairments to lead independent, fulfilling lives.</p>
-      </section>
-
-      <section class="section" aria-labelledby="teach-heading">
-        <h2 id="teach-heading" data-hi="हम क्या सिखाते हैं">What we teach</h2>
-        <p data-hi="हम 45 कोर्स चलाते हैं, 9 विषय समूहों में: कंप्यूटर बेसिक्स और Microsoft Office से लेकर स्क्रीन रीडर में महारत, आर्टिफ़िशियल इंटेलिजेंस, डिजिटल मार्केटिंग, फ़ाइनेंस और अपना व्यवसाय शुरू करने तक।">We run 45 courses in 9 subject groups, from computer basics and Microsoft Office to screen reader mastery, artificial intelligence, digital marketing, finance and starting a business.</p>
-        <ul class="card-grid" role="list">
-          <li><p class="group-name" data-hi="Microsoft Office">Microsoft Office</p><p class="group-count" data-hi="8 कोर्स">8 courses</p></li>
-          <li><p class="group-name" data-hi="डेटा और प्रोग्रामिंग">Data and Programming</p><p class="group-count" data-hi="8 कोर्स">8 courses</p></li>
-          <li><p class="group-name" data-hi="कंप्यूटर बेसिक्स">Computer Basics</p><p class="group-count" data-hi="2 कोर्स">2 courses</p></li>
-          <li><p class="group-name" data-hi="स्क्रीन रीडर और सुगम्यता">Screen Readers and Accessibility</p><p class="group-count" data-hi="4 कोर्स">4 courses</p></li>
-          <li><p class="group-name" data-hi="AI">AI</p><p class="group-count" data-hi="6 कोर्स">6 courses</p></li>
-          <li><p class="group-name" data-hi="डिजिटल मार्केटिंग और कमाई">Digital Marketing and Earning</p><p class="group-count" data-hi="6 कोर्स">6 courses</p></li>
-          <li><p class="group-name" data-hi="फ़ाइनेंस और शेयर बाज़ार">Finance and Stock Market</p><p class="group-count" data-hi="6 कोर्स">6 courses</p></li>
-          <li><p class="group-name" data-hi="करियर">Career</p><p class="group-count" data-hi="4 कोर्स">4 courses</p></li>
-          <li><p class="group-name" data-hi="व्यवसाय">Business</p><p class="group-count" data-hi="1 कोर्स">1 course</p></li>
-        </ul>
-        <p><a href="courses.html" data-hi="सभी 45 कोर्स देखें, स्तर, अवधि, कीमत और स्थिति के साथ">See all 45 courses with their levels, lengths, prices and status</a></p>
-      </section>
-
-      <section class="section" aria-labelledby="now-heading">
-        <h2 id="now-heading" data-hi="अभी शुरू हो सकने वाले कोर्स">Courses you can start now</h2>
-        <p data-hi="45 में से 1 कोर्स अभी खुला है। बाकी 44 अभी बन रहे हैं और अभी खरीदे नहीं जा सकते।">1 of the 45 courses is open now. The other 44 are still being built and cannot be bought yet.</p>
-        <ul class="card-grid" role="list">
-        <li><strong data-hi="JAWS मास्टरी">JAWS Mastery</strong>, <span data-hi="निपुणता">Mastery</span>, <span data-hi="1.5 महीने">1.5 months</span>, <span class="visually-hidden" data-hi="रुपये ">Rupees </span><span aria-hidden="true" data-hi="रु ">Rs </span>1,000. <a href="enrolment.html" data-hi="JAWS मास्टरी में दाख़िला लें">Enrol in JAWS Mastery</a>.</li>
-        </ul>
-        <p><a href="courses.html" data-hi="हर कोर्स की स्थिति देखें">Check the status of every course</a></p>
-      </section>
-
       <section class="section" aria-labelledby="different-heading">
-        <h2 id="different-heading" data-hi="यह अलग क्यों है">Why this is different</h2>
+        <h2 id="different-heading" data-hi="यह क्यों काम करता है">Why this works</h2>
         <ul>
-          <li data-hi="हर पृष्ठ पहले स्क्रीन रीडर और कीबोर्ड के लिए बनाया गया है, बाद में ठीक किया हुआ नहीं।">Every page is built for a screen reader and a keyboard first, not adapted afterwards.</li>
-          <li data-hi="हम स्क्रीन रीडर भी सिखाते हैं: JAWS, NVDA और TalkBack, साथ में Microsoft Office, डेटा और AI।">We teach the screen readers themselves: JAWS, NVDA and TalkBack, alongside Microsoft Office, data and artificial intelligence.</li>
+          <li data-hi="हर पृष्ठ पहले स्क्रीन रीडर और कीबोर्ड के लिए बनाया गया है, बाद में ठीक किया हुआ नहीं: हर पेज पर एक मुख्य शीर्षक, क्रम में शीर्षक और मुख्य सामग्री तक जाने वाला स्किप लिंक।">Every page is built for a screen reader and a keyboard first, not adapted afterwards: one main heading per page, headings in order, and a skip link to the main content.</li>
+          <li data-hi="हम स्क्रीन रीडर भी सिखाते हैं: JAWS, NVDA और TalkBack, Microsoft Office, डेटा और AI के साथ, 45 कोर्स में नौ विषय समूहों के अंदर।">We teach the screen readers themselves: JAWS, NVDA and TalkBack, alongside Microsoft Office, data and artificial intelligence, in 45 courses across nine subject groups.</li>
           <li data-hi="एक ही खाता इस वेबसाइट और Android ऐप दोनों में चलता है।">One account works on this website and in the Android app.</li>
-          <li data-hi="हर कोर्स अपनी सही स्थिति दिखाता है: आज क्या खुला है और क्या अभी बन रहा है।">Every course shows its real status: what is open today and what is still being built.</li>
-          <li data-hi="इस साइट पर कुछ भी अपने आप नहीं चलता, आवाज़ नहीं बजाता, और माउस की ज़रूरत नहीं।">Nothing on this site moves on its own, plays sound, or needs a mouse.</li>
+          <li data-hi="हर सिलेबस खुला है: सभी 45 सिलेबस पूरे पढ़े जा सकते हैं, बिना नाम, ईमेल या फ़ोन नंबर दिए।">Every syllabus is open: all 45 can be read in full without giving a name, an email address or a phone number.</li>
         </ul>
       </section>
 
@@ -204,24 +204,46 @@
       <section class="section panel" aria-labelledby="a11y-heading">
         <h2 id="a11y-heading" data-hi="सुगम्यता ही हमारा उत्पाद है">Accessibility is the product</h2>
         <p data-hi="यह साइट WCAG 2.2 स्तर AA पर बनाई गई है। हर पृष्ठ पर एक मुख्य शीर्षक, मुख्य सामग्री तक जाने वाला स्किप लिंक, क्रम में शीर्षक, पूरा कीबोर्ड उपयोग और दिखने वाला फ़ोकस संकेत, फ़ॉर्म लेबल अपने इनपुट से जुड़े, गलतियाँ शब्दों में, और कोई जानकारी केवल रंग से नहीं।">This site is built to WCAG 2.2 Level AA. One main heading per page, a skip link to the main content, headings in order, full keyboard use with a focus indicator you can see, form labels tied to their inputs, errors written in words, and no information carried by colour alone.</p>
+        <p data-hi="इस साइट पर कुछ भी अपने आप नहीं चलता, आवाज़ नहीं बजाता, और माउस की ज़रूरत नहीं।">Nothing on this site moves on its own, plays sound, or needs a mouse.</p>
         <p><a href="accessibilitystatement.html" data-hi="एक्सेसिबिलिटी विवरण पढ़ें">Read the accessibility statement</a><span data-hi=", इसमें यह भी है कि रुकावट की शिकायत कैसे करें।">, including how to report a barrier</span>.</p>
       </section>
 
       <section class="section" aria-labelledby="app-heading">
         <h2 id="app-heading" data-hi="Android ऐप">The Android app</h2>
         <p data-hi="कोर्स, अभ्यास क्विज़ और ब्लॉग Android के लिए Accessible Study Hub ऐप में हैं। ऐप Google Play के लिए अंतिम परीक्षण में है, और आप आज ही मौजूदा संस्करण सीधे इंस्टॉल कर सकते हैं।">Courses, practice quizzes and the blog live in the Accessible Study Hub app for Android. The app is in final testing for Google Play, and you can install the current version directly today.</p>
+        <div class="button-row">
+          <a class="button secondary" href="downloadtheapp.html" data-hi="ऐप डाउनलोड करें">Download the app</a>
+        </div>
         <figure class="app-shot">
           <img src="app-jaws-en.png" width="720" height="1568" alt="The JAWS Mastery course page in the Android app: the level, the length, Available Now, the live and recorded prices, the two format choices, the free demo class and a note that the lesson list is not in the app yet." data-alt-hi="Android ऐप में JAWS मास्टरी का कोर्स पेज: स्तर, अवधि, अभी उपलब्ध, लाइव और रिकॉर्डेड कीमतें, दोनों तरीके, मुफ़्त डेमो क्लास, और यह बात कि पाठ-सूची अभी ऐप में नहीं है।">
           <figcaption>This is a render of the app's own screen at phone size, made from the app's widget tree, not a photograph of a phone. <a href="downloadtheapp.html" data-hi="ऐप डाउनलोड करें और इंस्टॉल करने का तरीका पढ़ें">Download the app and read how to install it</a>.</figcaption>
         </figure>
-        <!-- A Hindi render of the same screen is at app-jaws-hi.png, for the
-             Hindi app section when that is built. -->
       </section>
 
-      <section class="section" aria-labelledby="contact-heading">
-        <h2 id="contact-heading" data-hi="संपर्क करें">Contact us</h2>
-        <p><span data-hi="किसी कोर्स, रजिस्ट्रेशन, या इस साइट पर किसी ऐसी चीज़ के बारे में लिखें जो आपके स्क्रीन रीडर के साथ ठीक से काम नहीं करती: ">Write to </span><a href="mailto:accessiblestudyhub@gmail.com">accessiblestudyhub@gmail.com</a><span data-hi="।"> about a course, a registration, or anything on this site that does not work with your screen reader.</span></p>
+      <section class="section" aria-labelledby="cta-heading">
+        <h2 id="cta-heading" data-hi="सभी कोर्स देखिए">See all the courses</h2>
+        <p data-hi="सभी 45 सिलेबस, हर कोर्स का स्तर, अवधि, कीमत और स्थिति, बिना कुछ भरे पढ़िए।">All 45 syllabi, with each course's level, length, price and status, readable without giving anything.</p>
+        <div class="button-row">
+          <a class="button" href="courses.html" data-hi="सभी 45 कोर्स देखें">See all 45 courses</a>
+        </div>
       </section>
+
+      <div class="follow-blocks">
+        <section class="section panel" aria-labelledby="linkedin-heading">
+          <h2 id="linkedin-heading" data-hi="LinkedIn पर">On LinkedIn</h2>
+          <p data-hi="विशाल जैन, सह-संस्थापक और शिक्षक, LinkedIn पर स्क्रीन रीडर, सुगम्यता और फ़ाइनेंस पर लिखते हैं।">Vishal Jain, co-founder and teacher, writes on LinkedIn about screen readers, accessibility and finance.</p>
+          <!-- A follower or connection count goes here if he supplies one. Until
+               then the block carries no number. -->
+          <p><a href="https://www.linkedin.com/in/vishal-jain-analyst" rel="noopener" data-hi="LinkedIn पर विशाल जैन को फ़ॉलो करें">Follow Vishal Jain on LinkedIn</a></p>
+        </section>
+        <section class="section panel" aria-labelledby="youtube-heading">
+          <h2 id="youtube-heading" data-hi="YouTube पर">On YouTube</h2>
+          <p data-hi="97 मुफ़्त वीडियो, स्क्रीन रीडर, कंप्यूटर और सुगम्यता पर।">97 free videos on screen readers, computers and accessibility.</p>
+          <!-- A subscriber count goes here if he supplies one. Until then the
+               block carries no number. -->
+          <p><a href="https://youtube.com/@accessiblestudyhub" rel="noopener" data-hi="हमारे YouTube चैनल को सब्सक्राइब करें">Subscribe to our YouTube channel</a></p>
+        </section>
+      </div>
   </div>
 </main>
 <footer class="site-footer">
