@@ -587,3 +587,7 @@ fieldset { min-width: 0; }
 .live-class { margin: 0 0 var(--space-4); padding: var(--space-3) var(--space-4); background: var(--card); border: 2px solid currentColor; border-radius: var(--radius); }
 .live-class h2 { margin: 0 0 var(--space-1); font-size: var(--title-large); }
 .live-class-title { margin: 0 0 var(--space-1); font-weight: 700; }
+
+/* ---------- Proof line ---------- */
+.proof-line { margin: var(--space-3) 0 0; font-size: var(--body-medium); color: var(--muted); max-width: 44rem; }
+.proof-line a { color: var(--primary); }
