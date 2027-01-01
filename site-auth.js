@@ -311,7 +311,7 @@ function showSignedOut() {
 var PROFILE_LABELS = {
   name: 'Name', displayName: 'Name', fullName: 'Name',
   email: 'Email', phone: 'Phone', mobile: 'Phone', mobileNumber: 'Phone',
-  state: 'State', country: 'Country', gender: 'Gender', dob: 'Date of birth',
+  state: 'State', city: 'City', country: 'Country', gender: 'Gender', dob: 'Date of birth',
   dateOfBirth: 'Date of birth', accountType: 'Account type', role: 'Role',
   language: 'Language'
 };
@@ -319,7 +319,7 @@ var PROFILE_LABELS = {
 var PROFILE_LABELS_HI = {
   name: 'नाम', displayName: 'नाम', fullName: 'नाम',
   email: 'ईमेल', phone: 'फ़ोन', mobile: 'फ़ोन', mobileNumber: 'फ़ोन',
-  state: 'राज्य', country: 'देश', gender: 'लिंग', dob: 'जन्म तिथि',
+  state: 'राज्य', city: 'शहर', country: 'देश', gender: 'लिंग', dob: 'जन्म तिथि',
   dateOfBirth: 'जन्म तिथि', accountType: 'खाते का प्रकार', role: 'भूमिका',
   language: 'भाषा'
 };
@@ -557,7 +557,7 @@ if (panel && panel.closest('header')) {
 
 function openPanel(focusId) {
   if (typeof showSection === 'function') {
-    showSection(focusId === 'create-first' || focusId === 'create-email' ? 'create' : 'signin');
+    showSection(focusId === 'create-full' || focusId === 'create-first' || focusId === 'create-email' ? 'create' : 'signin');
   }
   if (!panel) { return; }
   panel.hidden = false;
@@ -704,6 +704,25 @@ function passwordRuleProblem(password) {
 }
 
 if (createForm) {
+  var typeSelect = document.getElementById('create-type');
+  var genderWrap = document.getElementById('create-gender-field');
+  var nameLabel = document.getElementById('create-full-label');
+  if (typeSelect && genderWrap && nameLabel) {
+    typeSelect.addEventListener('change', function () {
+      var organisation = typeSelect.value === 'organization';
+      genderWrap.hidden = organisation;
+      nameLabel.setAttribute('data-hi', organisation ? 'संपर्क व्यक्ति का नाम' : 'पूरा नाम');
+      var inHindi = document.documentElement.getAttribute('data-lang') === 'hi';
+      nameLabel.textContent = organisation
+        ? (inHindi ? 'संपर्क व्यक्ति का नाम' : "Contact person's name")
+        : (inHindi ? 'पूरा नाम' : 'Full name');
+      say(createNote, organisation
+        ? say2('Organization selected. Gender is not needed. Your answers are kept.', 'संस्था चुनी गई। लिंग की ज़रूरत नहीं है। आपके जवाब सुरक्षित हैं।')
+        : say2('Personal account selected. Gender is back. Your answers are kept.', 'व्यक्तिगत खाता चुना गया। लिंग फिर दिख रहा है। आपके जवाब सुरक्षित हैं।'));
+      typeSelect.focus();
+    });
+  }
+
   createForm.addEventListener('submit', function (event) {
     event.preventDefault();
     clearError(createError);
@@ -713,18 +732,29 @@ if (createForm) {
       var field = document.getElementById(id);
       return field ? field.value.trim() : '';
     };
-    var first = readInputValue('create-first');
-    var last = readInputValue('create-last');
-    var name = (first + ' ' + last).trim();
+    var name = readInputValue('create-full');
     var email = readInputValue('create-email');
     var emailAgain = readInputValue('create-email2');
+    var mobile = readInputValue('create-mobile');
     var state = readInputValue('create-state');
-    var country = readInputValue('create-country');
+    var city = readInputValue('create-city');
+    var countryField = document.getElementById('create-country');
+    var country = countryField ? countryField.value : '';
+    var genderField = document.getElementById('create-gender');
+    var genderHidden = !genderField || (document.getElementById('create-gender-field') || {}).hidden;
+    var gender = (genderField && !genderHidden) ? genderField.value : '';
     var typeField = document.getElementById('create-type');
     var accountType = typeField ? typeField.value : 'personal';
     var password = document.getElementById('create-password').value;
 
-    if (first === '') { showError(createError, pair('Enter your first name.', 'अपना पहला नाम लिखें।')); return; }
+    if (name === '') { showError(createError, pair('Enter your full name.', 'अपना पूरा नाम लिखें।')); return; }
+    if (!/^[+0-9][0-9 +()-]*$/.test(mobile) || mobile.replace(/[^0-9]/g, '').length < 10) {
+      showError(createError, pair('Enter a mobile number with at least ten digits, and include the country code.', 'मोबाइल नंबर में कम से कम दस अंक लिखें, और देश कोड भी लिखें।'));
+      return;
+    }
+    if (state === '') { showError(createError, pair('Enter your state or region.', 'अपना राज्य या क्षेत्र लिखें।')); return; }
+    if (city === '') { showError(createError, pair('Enter your city or town.', 'अपना शहर या कस्बा लिखें।')); return; }
+    if (country === '') { showError(createError, pair('Choose your country from the list.', 'सूची में से अपना देश चुनिए।')); return; }
     if (email === '') { showError(createError, pair('Enter your email address.', 'अपना ईमेल पता लिखें।')); return; }
     if (emailAgain !== email) {
       showError(createError, pair('The two email addresses are not the same. Type the same address in both boxes.', 'दोनों ईमेल पते एक जैसे नहीं हैं। दोनों खानों में वही पता लिखें।'));
@@ -738,7 +768,7 @@ if (createForm) {
     say(createNote, say2('Creating your account.', 'आपका खाता बनाया जा रहा है।'));
     createUserWithEmailAndPassword(auth, email, password).then(function (result) {
       return updateProfile(result.user, { displayName: name })
-        .then(function () { return ensureUserDocument(result.user, { accountType: accountType, state: state, country: country }); })
+        .then(function () { return ensureUserDocument(result.user, { accountType: accountType, state: state, city: city, country: country, mobile: mobile, gender: gender, fullName: name }); })
         .then(function () {
         createForm.removeAttribute('aria-busy');
         prefill({ email: email, name: name });
