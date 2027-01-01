@@ -1,62 +1,65 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-  <url><loc>https://accessiblestudyhub.in/index.html</loc></url>
-  <url><loc>https://accessiblestudyhub.in/courses.html</loc></url>
-  <url><loc>https://accessiblestudyhub.in/categories.html</loc></url>
-  <url><loc>https://accessiblestudyhub.in/account.html</loc></url>
-  <url><loc>https://accessiblestudyhub.in/account.html#create</loc></url>
   <url><loc>https://accessiblestudyhub.in/aboutus.html</loc></url>
-  <url><loc>https://accessiblestudyhub.in/contactus.html</loc></url>
   <url><loc>https://accessiblestudyhub.in/accessibilitystatement.html</loc></url>
-  <url><loc>https://accessiblestudyhub.in/privacypolicy.html</loc></url>
-  <url><loc>https://accessiblestudyhub.in/termsandconditions.html</loc></url>
-  <url><loc>https://accessiblestudyhub.in/enrolment.html</loc></url>
-  <url><loc>https://accessiblestudyhub.in/workshop.html</loc></url>
-  <url><loc>https://accessiblestudyhub.in/internship.html</loc></url>
-  <url><loc>https://accessiblestudyhub.in/search.html</loc></url>
-  <url><loc>https://accessiblestudyhub.in/course-ms-office-complete.html</loc></url>
-  <url><loc>https://accessiblestudyhub.in/course-microsoft-word-basic.html</loc></url>
-  <url><loc>https://accessiblestudyhub.in/course-microsoft-word-advanced.html</loc></url>
-  <url><loc>https://accessiblestudyhub.in/course-microsoft-excel-basic.html</loc></url>
-  <url><loc>https://accessiblestudyhub.in/course-microsoft-excel-advanced.html</loc></url>
-  <url><loc>https://accessiblestudyhub.in/course-microsoft-powerpoint-basic.html</loc></url>
-  <url><loc>https://accessiblestudyhub.in/course-microsoft-powerpoint-advanced.html</loc></url>
-  <url><loc>https://accessiblestudyhub.in/course-outlook-complete.html</loc></url>
-  <url><loc>https://accessiblestudyhub.in/course-power-bi-basic.html</loc></url>
-  <url><loc>https://accessiblestudyhub.in/course-power-bi-advanced.html</loc></url>
-  <url><loc>https://accessiblestudyhub.in/course-power-bi-complete.html</loc></url>
-  <url><loc>https://accessiblestudyhub.in/course-tableau-complete.html</loc></url>
-  <url><loc>https://accessiblestudyhub.in/course-sql-complete.html</loc></url>
-  <url><loc>https://accessiblestudyhub.in/course-python-basic.html</loc></url>
-  <url><loc>https://accessiblestudyhub.in/course-python-advanced.html</loc></url>
-  <url><loc>https://accessiblestudyhub.in/course-python-complete.html</loc></url>
-  <url><loc>https://accessiblestudyhub.in/course-basic-computer.html</loc></url>
+  <url><loc>https://accessiblestudyhub.in/account.html</loc></url>
+  <url><loc>https://accessiblestudyhub.in/blog.html</loc></url>
+  <url><loc>https://accessiblestudyhub.in/categories.html</loc></url>
+  <url><loc>https://accessiblestudyhub.in/contactus.html</loc></url>
   <url><loc>https://accessiblestudyhub.in/course-advanced-computer.html</loc></url>
-  <url><loc>https://accessiblestudyhub.in/course-jaws-mastery.html</loc></url>
-  <url><loc>https://accessiblestudyhub.in/course-nvda-mastery.html</loc></url>
-  <url><loc>https://accessiblestudyhub.in/course-android-basic-with-talkback.html</loc></url>
-  <url><loc>https://accessiblestudyhub.in/course-android-advanced-with-talkback.html</loc></url>
-  <url><loc>https://accessiblestudyhub.in/course-ai-basics.html</loc></url>
+  <url><loc>https://accessiblestudyhub.in/course-advanced-stock-market.html</loc></url>
+  <url><loc>https://accessiblestudyhub.in/course-affiliate-marketing-complete.html</loc></url>
   <url><loc>https://accessiblestudyhub.in/course-ai-advanced.html</loc></url>
+  <url><loc>https://accessiblestudyhub.in/course-ai-basics.html</loc></url>
   <url><loc>https://accessiblestudyhub.in/course-ai-for-students.html</loc></url>
   <url><loc>https://accessiblestudyhub.in/course-ai-for-working-professionals.html</loc></url>
-  <url><loc>https://accessiblestudyhub.in/course-prompt-engineering.html</loc></url>
-  <url><loc>https://accessiblestudyhub.in/course-vibe-coding.html</loc></url>
-  <url><loc>https://accessiblestudyhub.in/course-digital-marketing-basics.html</loc></url>
-  <url><loc>https://accessiblestudyhub.in/course-digital-marketing-advanced.html</loc></url>
-  <url><loc>https://accessiblestudyhub.in/course-digital-marketing-master-course.html</loc></url>
-  <url><loc>https://accessiblestudyhub.in/course-wordpress-complete.html</loc></url>
-  <url><loc>https://accessiblestudyhub.in/course-affiliate-marketing-complete.html</loc></url>
-  <url><loc>https://accessiblestudyhub.in/course-freelancing-complete.html</loc></url>
-  <url><loc>https://accessiblestudyhub.in/course-excel-for-finance.html</loc></url>
+  <url><loc>https://accessiblestudyhub.in/course-android-advanced-with-talkback.html</loc></url>
+  <url><loc>https://accessiblestudyhub.in/course-android-basic-with-talkback.html</loc></url>
+  <url><loc>https://accessiblestudyhub.in/course-basic-computer.html</loc></url>
   <url><loc>https://accessiblestudyhub.in/course-basics-of-stock-market.html</loc></url>
-  <url><loc>https://accessiblestudyhub.in/course-advanced-stock-market.html</loc></url>
-  <url><loc>https://accessiblestudyhub.in/course-fundamental-analysis.html</loc></url>
-  <url><loc>https://accessiblestudyhub.in/course-technical-analysis.html</loc></url>
-  <url><loc>https://accessiblestudyhub.in/course-mutual-funds-reits-invits-and-etfs.html</loc></url>
-  <url><loc>https://accessiblestudyhub.in/course-resume-cv-and-linkedin-optimisation.html</loc></url>
-  <url><loc>https://accessiblestudyhub.in/course-interview-preparation-and-business-communication.html</loc></url>
-  <url><loc>https://accessiblestudyhub.in/course-google-workspace-gmail-drive-docs-sheets.html</loc></url>
-  <url><loc>https://accessiblestudyhub.in/course-management-skills.html</loc></url>
   <url><loc>https://accessiblestudyhub.in/course-business-start-up-for-visually-impaired.html</loc></url>
+  <url><loc>https://accessiblestudyhub.in/course-digital-marketing-advanced.html</loc></url>
+  <url><loc>https://accessiblestudyhub.in/course-digital-marketing-basics.html</loc></url>
+  <url><loc>https://accessiblestudyhub.in/course-digital-marketing-master-course.html</loc></url>
+  <url><loc>https://accessiblestudyhub.in/course-excel-for-finance.html</loc></url>
+  <url><loc>https://accessiblestudyhub.in/course-freelancing-complete.html</loc></url>
+  <url><loc>https://accessiblestudyhub.in/course-fundamental-analysis.html</loc></url>
+  <url><loc>https://accessiblestudyhub.in/course-google-workspace-gmail-drive-docs-sheets.html</loc></url>
+  <url><loc>https://accessiblestudyhub.in/course-interview-preparation-and-business-communication.html</loc></url>
+  <url><loc>https://accessiblestudyhub.in/course-jaws-mastery.html</loc></url>
+  <url><loc>https://accessiblestudyhub.in/course-management-skills.html</loc></url>
+  <url><loc>https://accessiblestudyhub.in/course-microsoft-excel-advanced.html</loc></url>
+  <url><loc>https://accessiblestudyhub.in/course-microsoft-excel-basic.html</loc></url>
+  <url><loc>https://accessiblestudyhub.in/course-microsoft-powerpoint-advanced.html</loc></url>
+  <url><loc>https://accessiblestudyhub.in/course-microsoft-powerpoint-basic.html</loc></url>
+  <url><loc>https://accessiblestudyhub.in/course-microsoft-word-advanced.html</loc></url>
+  <url><loc>https://accessiblestudyhub.in/course-microsoft-word-basic.html</loc></url>
+  <url><loc>https://accessiblestudyhub.in/course-ms-office-complete.html</loc></url>
+  <url><loc>https://accessiblestudyhub.in/course-mutual-funds-reits-invits-and-etfs.html</loc></url>
+  <url><loc>https://accessiblestudyhub.in/course-nvda-mastery.html</loc></url>
+  <url><loc>https://accessiblestudyhub.in/course-outlook-complete.html</loc></url>
+  <url><loc>https://accessiblestudyhub.in/course-power-bi-advanced.html</loc></url>
+  <url><loc>https://accessiblestudyhub.in/course-power-bi-basic.html</loc></url>
+  <url><loc>https://accessiblestudyhub.in/course-power-bi-complete.html</loc></url>
+  <url><loc>https://accessiblestudyhub.in/course-prompt-engineering.html</loc></url>
+  <url><loc>https://accessiblestudyhub.in/course-python-advanced.html</loc></url>
+  <url><loc>https://accessiblestudyhub.in/course-python-basic.html</loc></url>
+  <url><loc>https://accessiblestudyhub.in/course-python-complete.html</loc></url>
+  <url><loc>https://accessiblestudyhub.in/course-resume-cv-and-linkedin-optimisation.html</loc></url>
+  <url><loc>https://accessiblestudyhub.in/course-sql-complete.html</loc></url>
+  <url><loc>https://accessiblestudyhub.in/course-tableau-complete.html</loc></url>
+  <url><loc>https://accessiblestudyhub.in/course-technical-analysis.html</loc></url>
+  <url><loc>https://accessiblestudyhub.in/course-vibe-coding.html</loc></url>
+  <url><loc>https://accessiblestudyhub.in/course-wordpress-complete.html</loc></url>
+  <url><loc>https://accessiblestudyhub.in/courses.html</loc></url>
+  <url><loc>https://accessiblestudyhub.in/deleteaccount.html</loc></url>
+  <url><loc>https://accessiblestudyhub.in/downloadtheapp.html</loc></url>
+  <url><loc>https://accessiblestudyhub.in/enrolment.html</loc></url>
+  <url><loc>https://accessiblestudyhub.in/index.html</loc></url>
+  <url><loc>https://accessiblestudyhub.in/internship.html</loc></url>
+  <url><loc>https://accessiblestudyhub.in/privacypolicy.html</loc></url>
+  <url><loc>https://accessiblestudyhub.in/registrations.html</loc></url>
+  <url><loc>https://accessiblestudyhub.in/search.html</loc></url>
+  <url><loc>https://accessiblestudyhub.in/termsandconditions.html</loc></url>
+  <url><loc>https://accessiblestudyhub.in/workshop.html</loc></url>
 </urlset>

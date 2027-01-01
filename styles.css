@@ -777,3 +777,9 @@ textarea:focus-visible, summary:focus-visible, [tabindex]:focus-visible,
 /* The account panel's sections are h2: the panel's own title is the page h1,
    so the next level down is h2, not h3. Same look as before. */
 .account-panel h2 { font-size: var(--title-medium); font-weight: 500; margin: var(--space-5) 0 var(--space-2); }
+
+/* The nine groups on the home page: a plain list, no card, so the page keeps
+   its order and a reader can jump straight into a group. */
+.group-links { list-style: none; margin: var(--space-3) 0 0; padding: 0; display: flex; flex-wrap: wrap; gap: var(--space-2) var(--space-4); }
+.group-links li { margin: 0; }
+.group-links .group-count { color: var(--text-body); font-size: 0.9375rem; }
