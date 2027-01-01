@@ -15,7 +15,8 @@ import {
   updateProfile,
   GoogleAuthProvider,
   signInWithPopup,
-  signInWithCustomToken
+  signInWithCustomToken,
+  sendEmailVerification
 } from 'https://www.gstatic.com/firebasejs/11.6.0/firebase-auth.js';
 import { describeCourses, describeRegistrations, describeSubmissions } from './account-format.js';
 import { courseTitles } from './course-titles.js';
@@ -195,9 +196,10 @@ function ensureUserDocument(user, extra) {
       // Every field the person filled in is written, not only the two that
       // were here first: a sign-up that silently drops what someone typed is
       // worse than one that refuses it.
-      ['mobile', 'state', 'city', 'country', 'gender'].forEach(function (key) {
+      ['mobile', 'state', 'city', 'country', 'gender', 'ageConfirmed', 'consentPolicyVersion'].forEach(function (key) {
         if (chosen[key]) { record[key] = chosen[key]; }
       });
+      if (chosen.ageConfirmed) { record.consentAt = mod.serverTimestamp(); }
       return mod.setDoc(ref, record);
     });
   }).catch(function (error) {
@@ -290,6 +292,20 @@ function showSignedIn(user) {
   if (signedInBox) { signedInBox.hidden = false; }
   if (signedOutBox) { signedOutBox.hidden = true; }
   if (emailLine) { emailLine.textContent = account.email; }
+  var unverified = document.getElementById('account-unverified');
+  if (unverified) { unverified.hidden = user.emailVerified !== false; }
+  var resend = document.getElementById('account-resend');
+  if (resend && !resend.getAttribute('data-wired')) {
+    resend.setAttribute('data-wired', '1');
+    resend.addEventListener('click', function () {
+      var line = document.getElementById('account-status');
+      sendEmailVerification(user).then(function () {
+        sayBoth(line, 'Another confirmation link is on its way to your email address.', 'पुष्टि का एक और लिंक आपके ईमेल पते पर भेज दिया गया है।');
+      }).catch(function () {
+        sayBoth(line, 'The link could not be sent just now. Try again in a few minutes.', 'लिंक अभी नहीं भेजा जा सका। कुछ मिनट बाद दोबारा कोशिश कीजिए।');
+      });
+    });
+  }
   sayBoth(statusLine, 'You are signed in.', 'आप साइन इन हैं।');
   ensureUserDocument(user);
   prefill(account);
@@ -317,6 +333,10 @@ function showSignedOut() {
 }
 
 /* ---- the signed-in person's own data, read live from the app's collections ---- */
+
+/* The version of the Terms and Privacy Policy a new account agrees to.
+   Change it when either document changes, so each account records what it agreed to. */
+var POLICY_VERSION = '2027-01-01';
 
 var PROFILE_LABELS = {
   name: 'Name', displayName: 'Name', fullName: 'Name',
@@ -756,6 +776,8 @@ if (createForm) {
     var typeField = document.getElementById('create-type');
     var accountType = typeField ? typeField.value : 'personal';
     var password = document.getElementById('create-password').value;
+    var ageBox = document.getElementById('create-age');
+    var consentBox = document.getElementById('create-consent');
 
     if (name === '') { showError(createError, pair('Enter your full name.', 'अपना पूरा नाम लिखें।')); return; }
     if (!/^[+0-9][0-9 +()-]*$/.test(mobile) || mobile.replace(/[^0-9]/g, '').length < 10) {
@@ -770,6 +792,14 @@ if (createForm) {
       showError(createError, pair('The two email addresses are not the same. Type the same address in both boxes.', 'दोनों ईमेल पते एक जैसे नहीं हैं। दोनों खानों में वही पता लिखें।'));
       return;
     }
+    if (!ageBox || !ageBox.checked) {
+      showError(createError, pair('Confirm that you are 18 or older before creating the account.', 'खाता बनाने से पहले पुष्टि कीजिए कि आप 18 साल या उससे बड़े हैं।'));
+      return;
+    }
+    if (!consentBox || !consentBox.checked) {
+      showError(createError, pair('Accept the Terms and the Privacy Policy to create the account.', 'खाता बनाने के लिए शर्तें और गोपनीयता नीति स्वीकार कीजिए।'));
+      return;
+    }
     var passwordProblem = passwordRuleProblem(password);
     if (passwordProblem) { showError(createError, passwordProblem); return; }
 
@@ -778,7 +808,7 @@ if (createForm) {
     say(createNote, say2('Creating your account.', 'आपका खाता बनाया जा रहा है।'));
     createUserWithEmailAndPassword(auth, email, password).then(function (result) {
       return updateProfile(result.user, { displayName: name })
-        .then(function () { return ensureUserDocument(result.user, { accountType: accountType, state: state, city: city, country: country, mobile: mobile, gender: gender, fullName: name }); })
+        .then(function () { return ensureUserDocument(result.user, { accountType: accountType, state: state, city: city, country: country, mobile: mobile, gender: gender, fullName: name, ageConfirmed: true, consentAt: 'client', consentPolicyVersion: POLICY_VERSION }).then(function (saved) { return sendEmailVerification(result.user).then(function () { return saved; }).catch(function () { return saved; }); }); })
         .then(function (saved) {
         createForm.removeAttribute('aria-busy');
         prefill({ email: email, name: name });

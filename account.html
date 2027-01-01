@@ -98,6 +98,7 @@
 
       <div id="account-signed-in" hidden>
         <p><span data-hi="आप साइन इन हैं: ">You are signed in as </span><strong id="account-email"></strong><span data-hi="।">.</span></p>
+        <p id="account-unverified" class="notice" role="status" hidden data-hi="आपका ईमेल पता अभी पुष्ट नहीं हुआ है। हमने आपको एक लिंक भेजा है; उसे खोलकर पुष्ट कीजिए।">Your email address is not confirmed yet. We have sent you a link; open it to confirm it. <button type="button" id="account-resend" class="secondary" data-hi="लिंक फिर भेजें">Send the link again</button></p>
         <p data-hi="इस वेबसाइट के फ़ॉर्म आपका खाता साथ ले जाते हैं, इसलिए आपको एक ही जानकारी दो बार नहीं देनी पड़ती।">Forms on this website will carry your account with them, so you do not have to give the same details twice.</p>
 
         <h2 id="your-profile" data-hi="आपकी प्रोफ़ाइल">Your profile</h2>
@@ -476,6 +477,17 @@
             <label for="create-password" data-hi="पासवर्ड चुनें">Choose a password</label>
             <input type="password" id="create-password" name="password" autocomplete="new-password" aria-describedby="create-password-hint" required>
             <span class="hint" id="create-password-hint" data-hi="कम से कम 8 अक्षर, जिनमें एक अंक, एक छोटा अक्षर, एक बड़ा अक्षर और एक चिह्न हो।">At least 8 characters, with a number, a lower case letter, an upper case letter and a symbol.</span>
+          </div>
+          <div class="form-field check-field">
+            <input type="checkbox" id="create-age" name="ageConfirm" aria-describedby="create-age-hint">
+            <label for="create-age" data-hi="मैं 18 साल या उससे बड़ा हूँ">I am 18 or older</label>
+            <span class="hint" id="create-age-hint" data-hi="इस मंच का खाता 18 साल या उससे बड़ा व्यक्ति ही बना सकता है। 18 साल से छोटे पाठक का खाता माता-पिता या अभिभावक बनाते हैं।">Only a person of 18 or over can make an account here. A learner under 18 has the account made by a parent or guardian.</span>
+          </div>
+          <div class="form-field check-field">
+            <input type="checkbox" id="create-consent" name="consent" aria-describedby="create-consent-hint">
+            <label for="create-consent" data-hi="मैं शर्तें और गोपनीयता नीति स्वीकार करता हूँ">I accept the Terms and the Privacy Policy</label>
+            <span class="hint" id="create-consent-hint" data-hi="आपकी सहमति की तारीख़ आपके खाते के साथ दर्ज होती है।">The date you agree is recorded with your account.</span>
+            <p class="hint"><a href="termsandconditions.html" data-hi="शर्तें">Terms</a> · <a href="privacypolicy.html" data-hi="गोपनीयता नीति">Privacy Policy</a></p>
           </div>
           <p><button type="submit" data-hi="मेरा खाता बनाएँ">Create my account</button></p>
           <p id="create-note" role="status"></p>
