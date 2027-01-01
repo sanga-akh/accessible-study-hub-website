@@ -121,8 +121,8 @@
      headings in both languages. Nothing is fetched until someone actually
      searches on the results page, so no other page pays for it. */
 
-  var searchForm = document.querySelector('.site-search');
-  var searchInput = document.getElementById('site-search');
+  var searchForm = document.querySelector('main .site-search') || document.querySelector('.site-search');
+  var searchInput = (searchForm && searchForm.querySelector('input[type="search"]')) || document.getElementById('site-search');
   var searchResults = document.getElementById('search-results');
   var searchStatus = document.getElementById('search-status');
   var searchFallback = document.getElementById('search-fallback');

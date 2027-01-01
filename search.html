@@ -50,6 +50,7 @@
   <div class="wrap">
     <div class="header-top">
     <p class="site-name"><a href="index.html"><img src="logo.svg" alt="Accessible Study Hub" width="335" height="36"></a></p>
+    <a class="button secondary header-search" href="search.html" data-hi="खोजें">Search</a>
     <button type="button" id="menu-toggle" class="menu-toggle" aria-expanded="true" aria-controls="main-menu" data-hi="मेन्यू">Menu</button>
     </div>
     <nav aria-label="Main" data-aria-hi="मुख्य मेन्यू">
@@ -93,10 +94,17 @@
   <div class="wrap">
       <div class="page-header">
 <h1 data-hi="इस साइट में खोजिए">Search this site</h1>
-      <p class="lead" data-hi="मेन्यू के खोज बक्से में कोई शब्द या वाक्यांश लिखिए और Enter दबाइए। नतीजों में पेज, उसके अंदर का हिस्सा और छोटा विवरण दिखता है, और हर नतीजा एक लिंक है।">Type a word or a phrase in the search box in the menu, then press Enter. The results show the page, the section inside it and a short description, and every result is a link.</p>
-
             </div>
-<p id="search-status" role="status" aria-live="polite"></p>
+<form class="site-search" role="search" action="search.html" method="get">
+        <label class="site-search-label" for="search-page-input" data-hi="इस साइट में खोजें">Search this site</label>
+        <div class="site-search-row">
+          <input id="search-page-input" name="q" type="search" autocomplete="off" data-aria-hi="इस साइट में खोजें">
+          <button type="submit" class="secondary" data-hi="खोजें">Search</button>
+        </div>
+      </form>
+      <p data-hi="कोई शब्द या वाक्यांश लिखिए, फिर Enter दबाइए। नतीजों में पेज, उसके अंदर का हिस्सा और छोटा विवरण दिखता है, और हर नतीजा एक लिंक है।">Type a word or a phrase, then press Enter. The results show the page, the section inside it and a short description, and every result is a link.</p>
+
+      <p id="search-status" role="status" aria-live="polite"></p>
       <ol id="search-results" class="search-results"></ol>
 
       <div id="search-fallback">
