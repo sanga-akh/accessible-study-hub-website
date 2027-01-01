@@ -149,5 +149,29 @@ async function look(app) {
   }
 }
 
+/* A member may open the page before the class starts, so the page checks again
+ * while it is open. The check stops while the page is hidden, so a phone in a
+ * pocket costs nothing, and it runs once as soon as the page is shown again.
+ * Nothing is announced: the section simply appears when a class is running. */
+var RECHECK_MS = 60000;
+var recheck = null;
+
+function startRecheck(app) {
+  if (recheck) { return; }
+  recheck = window.setInterval(function () {
+    if (document.hidden) { return; }
+    look(app);
+  }, RECHECK_MS);
+}
+
+function stopRecheck() {
+  if (recheck) { window.clearInterval(recheck); recheck = null; }
+}
+
 var app = getApps().length ? getApps()[0] : initializeApp(firebaseConfig);
-onAuthStateChanged(getAuth(app), function () { look(app); });
+onAuthStateChanged(getAuth(app), function () { look(app); startRecheck(app); });
+
+document.addEventListener('visibilitychange', function () {
+  if (document.hidden) { stopRecheck(); }
+  else { look(app); startRecheck(app); }
+});
