@@ -290,10 +290,30 @@ function showSignedIn(user) {
   /* The account interface lives on account.html only, so every other page
      reaches this with none of it in the document. */
   if (signedInBox) { signedInBox.hidden = false; }
+  var pageTitle = document.getElementById('account-panel-title');
+  if (pageTitle) {
+    var inHindiTitle = document.documentElement.getAttribute('data-lang') === 'hi';
+    pageTitle.setAttribute('data-hi', 'आपका खाता');
+    pageTitle.textContent = inHindiTitle ? 'आपका खाता' : 'Your account';
+  }
+  var signInBlock = document.getElementById('account-signin-section');
+  if (signInBlock) { signInBlock.hidden = true; }
   if (signedOutBox) { signedOutBox.hidden = true; }
   if (emailLine) { emailLine.textContent = account.email; }
   var unverified = document.getElementById('account-unverified');
   if (unverified) { unverified.hidden = user.emailVerified !== false; }
+  var changePassword = document.getElementById('account-change-password');
+  if (changePassword && !changePassword.getAttribute('data-wired')) {
+    changePassword.setAttribute('data-wired', '1');
+    changePassword.addEventListener('click', function () {
+      var line = document.getElementById('account-status');
+      sendPasswordResetEmail(auth, user.email).then(function () {
+        sayBoth(line, 'A link to choose a new password has been sent to ' + user.email + '.', 'नया पासवर्ड चुनने का लिंक ' + user.email + ' पर भेज दिया गया है।');
+      }).catch(function () {
+        sayBoth(line, 'The link could not be sent just now. Try again in a few minutes.', 'लिंक अभी नहीं भेजा जा सका। कुछ मिनट बाद दोबारा कोशिश कीजिए।');
+      });
+    });
+  }
   var resend = document.getElementById('account-resend');
   if (resend && !resend.getAttribute('data-wired')) {
     resend.setAttribute('data-wired', '1');
@@ -741,6 +761,8 @@ if (createForm) {
     typeSelect.addEventListener('change', function () {
       var organisation = typeSelect.value === 'organization';
       genderWrap.hidden = organisation;
+      var orgNote = document.getElementById('create-org-note');
+      if (orgNote) { orgNote.hidden = !organisation; }
       nameLabel.setAttribute('data-hi', organisation ? 'संपर्क व्यक्ति का नाम' : 'पूरा नाम');
       var inHindi = document.documentElement.getAttribute('data-lang') === 'hi';
       nameLabel.textContent = organisation

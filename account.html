@@ -101,6 +101,8 @@
         <p id="account-unverified" class="notice" role="status" hidden data-hi="आपका ईमेल पता अभी पुष्ट नहीं हुआ है। हमने आपको एक लिंक भेजा है; उसे खोलकर पुष्ट कीजिए।">Your email address is not confirmed yet. We have sent you a link; open it to confirm it. <button type="button" id="account-resend" class="secondary" data-hi="लिंक फिर भेजें">Send the link again</button></p>
         <p data-hi="इस वेबसाइट के फ़ॉर्म आपका खाता साथ ले जाते हैं, इसलिए आपको एक ही जानकारी दो बार नहीं देनी पड़ती।">Forms on this website will carry your account with them, so you do not have to give the same details twice.</p>
 
+        <p><button type="button" id="account-change-password" class="secondary" data-hi="पासवर्ड बदलने का लिंक भेजें">Send a link to change my password</button></p>
+        <p><a href="deleteaccount.html" data-hi="अपना खाता मिटाइए">Delete your account</a></p>
         <h2 id="your-profile" data-hi="आपकी प्रोफ़ाइल">Your profile</h2>
         <dl id="account-profile" class="account-facts"></dl>
         <p id="account-profile-empty" role="status" hidden data-hi="इस खाते के साथ अभी कोई प्रोफ़ाइल जानकारी नहीं मिली।">We could not find any profile details saved against this account yet.</p>
@@ -473,6 +475,7 @@
               <option value="prefer-not-to-say" data-hi="नहीं बताना" selected>Prefer not to say</option>
             </select>
           </div>
+          <p class="hint" id="create-org-note" hidden data-hi="संस्था का सत्यापन, जिसमें प्रमाणपत्र की तस्वीर भी शामिल है, खाता बनने के बाद ऐप में पूरा होता है। जब तक वह पूरा न हो, आपकी प्रोफ़ाइल में यह &quot;बाक़ी&quot; दिखेगा।">Verification of an organisation, including the certificate image, is completed in the app after you sign up. Until it is done, your profile shows it as pending.</p>
           <div class="form-field">
             <label for="create-password" data-hi="पासवर्ड चुनें">Choose a password</label>
             <input type="password" id="create-password" name="password" autocomplete="new-password" aria-describedby="create-password-hint" required>
