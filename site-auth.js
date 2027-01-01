@@ -267,6 +267,7 @@ function writeUserDocument(store, user, chosen, ref) {
     email: user.email || '',
     mobile: chosen.mobile || '',
     gender: chosen.gender || '',
+    dob: chosen.dob || '',
     country: chosen.countryCode || countryCode,
     countryName: chosen.countryName || countryName,
     state: chosen.state || '',
@@ -540,26 +541,38 @@ function wireEditForm(user, record) {
       var error = document.getElementById('edit-error');
       var value = function (id) { var el = document.getElementById(id); return el ? el.value.trim() : ''; };
       var name = value('edit-full');
-      if (name === '') {
-        showError(error, pair('Enter your full name.', 'अपना पूरा नाम लिखें।'));
-        return;
-      }
-      error.hidden = true;
+      var dob = value('edit-dob');
+      var gender = value('edit-gender');
+      var mobile = value('edit-mobile');
+      var state = value('edit-state');
       var countrySelect = document.getElementById('edit-country');
       var countryName = countrySelect ? countrySelect.value : '';
       var countryOption = countrySelect && countrySelect.selectedOptions ? countrySelect.selectedOptions[0] : null;
       var countryCode = countryOption ? (countryOption.getAttribute('data-code') || '') : '';
+      /* The same required set as the create form, with the same sentences, so a
+         value the sign-up would have refused cannot be cleared afterwards. */
+      var problems = [];
+      if (name === '') { problems.push(pair('Enter your full name.', 'अपना पूरा नाम लिखें।')); }
+      var dobProblem = dateOfBirthProblem(dob);
+      if (dobProblem) { problems.push(dobProblem); }
+      if (gender === '') { problems.push(pair('Choose an answer for gender, or choose Prefer not to say.', 'लिंग के लिए एक जवाब चुनिए, या नहीं बताना चुनिए।')); }
+      var mobileProblem = mobileProblemFor(mobile);
+      if (mobileProblem) { problems.push(mobileProblem); }
+      if (countryName === '') { problems.push(pair('Choose your country from the list.', 'सूची में से अपना देश चुनिए।')); }
+      if (state === '') { problems.push(pair('Enter your state or region.', 'अपना राज्य या क्षेत्र लिखें।')); }
+      if (problems.length) { showError(error, problems); return; }
+      error.hidden = true;
       firestore().then(function (store) {
         var mod = store.mod;
         var db = store.db;
         var changes = {
           name: name,
-          mobile: value('edit-mobile'),
-          state: value('edit-state'),
-          city: value('edit-city'),
+          dob: dob,
+          gender: gender,
+          mobile: mobile,
           country: countryCode,
           countryName: countryName,
-          gender: value('edit-gender'),
+          state: state,
           updatedAt: mod.serverTimestamp()
         };
         return mod.updateDoc(mod.doc(db, 'users', user.uid), changes);
@@ -574,9 +587,9 @@ function wireEditForm(user, record) {
   if (record) {
     var set = function (id, v) { var el = document.getElementById(id); if (el && v) { el.value = v; } };
     set('edit-full', record.name || record.fullName);
+    set('edit-dob', record.dob);
     set('edit-mobile', record.mobile);
     set('edit-state', record.state);
-    set('edit-city', record.city);
     selectCountry(record);
     keepGender(record.gender);
   }
@@ -614,16 +627,19 @@ function selectCountry(record) {
 
 /* Gender is a short list. A record holding a value this page does not offer
    keeps that value as an option of its own, so the box shows what is stored and
-   a save leaves it alone. It is never shown as one value and saved as another. */
+   a save leaves it alone. It is never shown as one value and saved as another.
+   The older answer "prefer-not-to-say" is the same answer as "undisclosed" under
+   the shared vocabulary, so it is shown as that rather than as a raw value. */
 function keepGender(stored) {
   var select = document.getElementById('edit-gender');
   if (!select || !stored) { return; }
+  var wanted = stored === 'prefer-not-to-say' ? 'undisclosed' : stored;
   var options = Array.prototype.slice.call(select.options);
-  var match = options.filter(function (option) { return option.value === stored; })[0] || null;
+  var match = options.filter(function (option) { return option.value === wanted; })[0] || null;
   if (!match) {
     match = document.createElement('option');
-    match.value = stored;
-    match.textContent = stored;
+    match.value = wanted;
+    match.textContent = wanted;
     select.appendChild(match);
   }
   select.value = match.value;
@@ -1043,6 +1059,61 @@ if (signInForm) {
 /* The password rules the form states, in one place, so the page and the check
    cannot drift apart. These are the rules NAB Delhi Academy states on its own
    registration form: eight characters, a digit, both cases, a symbol. */
+/* Mobile: at least ten digits after removing everything that is not a digit. A
+   country code is accepted if it is given and not demanded if it is not, so the
+   message never asks for something the rule does not check. */
+function mobileProblemFor(value) {
+  var digits = String(value || '').replace(/[^0-9]/g, '');
+  if (digits.length < 10) {
+    return pair('Enter a mobile number with at least ten digits.', 'मोबाइल नंबर में कम से कम दस अंक लिखें।');
+  }
+  if (!/^[0-9 +()-]+$/.test(String(value || ''))) {
+    return pair('Use only digits, spaces and the marks + ( ) - in a mobile number.', 'मोबाइल नंबर में सिर्फ़ अंक, स्पेस और + ( ) - चिह्न लिखें।');
+  }
+  return null;
+}
+
+/* Today as yyyy-mm-dd, built from local parts so a timezone east of UTC cannot
+   move the date by a day. */
+function todayIso() {
+  var now = new Date();
+  var pad = function (n) { return (n < 10 ? '0' : '') + n; };
+  return now.getFullYear() + '-' + pad(now.getMonth() + 1) + '-' + pad(now.getDate());
+}
+
+/* Date of birth: a real date from the calendar, on or after 1900 and not in the
+   future. It is stored as yyyy-mm-dd, which is what the picker gives. */
+function dateOfBirthProblem(value) {
+  if (!value) {
+    return pair('Enter your date of birth.', 'अपनी जन्म तिथि लिखें।');
+  }
+  if (!/^[0-9]{4}-[0-9]{2}-[0-9]{2}$/.test(value)) {
+    return pair('Choose your date of birth from the calendar.', 'कैलेंडर से अपनी जन्म तिथि चुनिए।');
+  }
+  if (value < '1900-01-01') {
+    return pair('Enter a date of birth on or after 1 January 1900.', '1 जनवरी 1900 या उसके बाद की जन्म तिथि लिखें।');
+  }
+  if (value > todayIso()) {
+    return pair('A date of birth cannot be in the future.', 'जन्म तिथि भविष्य की नहीं हो सकती।');
+  }
+  return null;
+}
+
+/* The calendar opens at today minus eighteen years, which is the youngest age an
+   account may have, and it will not offer a date before 1900 or after today. */
+function setDateLimits() {
+  var now = new Date();
+  var pad = function (n) { return (n < 10 ? '0' : '') + n; };
+  var eighteen = new Date(now.getFullYear() - 18, now.getMonth(), now.getDate());
+  var opening = eighteen.getFullYear() + '-' + pad(eighteen.getMonth() + 1) + '-' + pad(eighteen.getDate());
+  Array.prototype.forEach.call(['create-dob', 'edit-dob'], function (id) {
+    var field = document.getElementById(id);
+    if (!field) { return; }
+    field.setAttribute('max', todayIso());
+    if (id === 'create-dob' && !field.value) { field.value = opening; }
+  });
+}
+
 function passwordRuleProblem(password) {
   if (password.length < 8) { return pair('Choose a password of at least 8 characters.', 'कम से कम 8 अक्षरों का पासवर्ड चुनें।'); }
   if (!/[0-9]/.test(password)) { return pair('Add a digit to your password.', 'पासवर्ड में एक अंक जोड़ें।'); }
@@ -1081,15 +1152,14 @@ function localizeCountries() {
 
 document.addEventListener('ash:language', localizeCountries);
 if (document.readyState === 'loading') { document.addEventListener('DOMContentLoaded', localizeCountries); } else { localizeCountries(); }
+if (document.readyState === 'loading') { document.addEventListener('DOMContentLoaded', setDateLimits); } else { setDateLimits(); }
 
 if (createForm) {
   var typeSelect = document.getElementById('create-type');
-  var genderWrap = document.getElementById('create-gender-field');
   var nameLabel = document.getElementById('create-full-label');
-  if (typeSelect && genderWrap && nameLabel) {
+  if (typeSelect && nameLabel) {
     typeSelect.addEventListener('change', function () {
       var organisation = typeSelect.value === 'organization';
-      genderWrap.hidden = organisation;
       var orgNote = document.getElementById('create-org-note');
       if (orgNote) { orgNote.hidden = !organisation; }
       nameLabel.setAttribute('data-hi', organisation ? 'संपर्क व्यक्ति का नाम' : 'पूरा नाम');
@@ -1097,9 +1167,11 @@ if (createForm) {
       nameLabel.textContent = organisation
         ? (inHindi ? 'संपर्क व्यक्ति का नाम' : "Contact person's name")
         : (inHindi ? 'पूरा नाम' : 'Full name');
+      /* Gender is asked of every account type, including an organization: the
+         account is made by a person, and the person answers it. */
       say(createNote, organisation
-        ? say2('Organization selected. Gender is not needed. Your answers are kept.', 'संस्था चुनी गई। लिंग की ज़रूरत नहीं है। आपके जवाब सुरक्षित हैं।')
-        : say2('Personal account selected. Gender is back. Your answers are kept.', 'व्यक्तिगत खाता चुना गया। लिंग फिर दिख रहा है। आपके जवाब सुरक्षित हैं।'));
+        ? say2('Organization selected. Your answers are kept.', 'संस्था चुनी गई। आपके जवाब सुरक्षित हैं।')
+        : say2('Personal account selected. Your answers are kept.', 'व्यक्तिगत खाता चुना गया। आपके जवाब सुरक्षित हैं।'));
       typeSelect.focus();
     });
   }
@@ -1118,20 +1190,27 @@ if (createForm) {
     var emailAgain = readInputValue('create-email2');
     var mobile = readInputValue('create-mobile');
     var state = readInputValue('create-state');
-    var city = readInputValue('create-city');
+    var dob = readInputValue('create-dob');
     var countryField = document.getElementById('create-country');
     var country = countryField ? countryField.value : '';
     var genderField = document.getElementById('create-gender');
-    var genderHidden = !genderField || (document.getElementById('create-gender-field') || {}).hidden;
-    var gender = (genderField && !genderHidden) ? genderField.value : '';
+    var gender = genderField ? genderField.value : '';
     var typeField = document.getElementById('create-type');
     var accountType = typeField ? typeField.value : 'personal';
     var password = document.getElementById('create-password').value;
+    var passwordAgain = document.getElementById('create-password2').value;
     var ageBox = document.getElementById('create-age');
     var consentBox = document.getElementById('create-consent');
 
+    /* The order of these checks is the order of the fields, which is the order
+       the shared account specification fixes for both the website and the app. */
     var problems = [];
     if (name === '') { problems.push(pair('Enter your full name.', 'अपना पूरा नाम लिखें।')); }
+    var dobProblem = dateOfBirthProblem(dob);
+    if (dobProblem) { problems.push(dobProblem); }
+    if (gender === '') { problems.push(pair('Choose an answer for gender, or choose Prefer not to say.', 'लिंग के लिए एक जवाब चुनिए, या नहीं बताना चुनिए।')); }
+    var mobileProblem = mobileProblemFor(mobile);
+    if (mobileProblem) { problems.push(mobileProblem); }
     if (email === '') { problems.push(pair('Enter your email address.', 'अपना ईमेल पता लिखें।')); }
     else if (!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email)) {
       problems.push(pair('Enter a valid email address, for example name@example.com.', 'मान्य ईमेल पता लिखें, जैसे name@example.com।'));
@@ -1142,20 +1221,19 @@ if (createForm) {
     if (email.toLowerCase() !== emailAgain.toLowerCase()) {
       problems.push(pair('The two email addresses are not the same. Type the same address in both boxes.', 'दोनों ईमेल पते एक जैसे नहीं हैं। दोनों खानों में वही पता लिखें।'));
     }
-    if (!/^[+0-9][0-9 +()-]*$/.test(mobile) || mobile.replace(/[^0-9]/g, '').length < 10) {
-      problems.push(pair('Enter a mobile number with at least ten digits, and include the country code.', 'मोबाइल नंबर में कम से कम दस अंक लिखें, और देश कोड भी लिखें।'));
+    var passwordProblem = passwordRuleProblem(password);
+    if (passwordProblem) { problems.push(passwordProblem); }
+    if (passwordAgain !== password) {
+      problems.push(pair('The two passwords are not the same. Type the same password in both boxes.', 'दोनों पासवर्ड एक जैसे नहीं हैं। दोनों खानों में वही पासवर्ड लिखें।'));
     }
-    if (state === '') { problems.push(pair('Enter your state or region.', 'अपना राज्य या क्षेत्र लिखें।')); }
-    if (city === '') { problems.push(pair('Enter your city or town.', 'अपना शहर या कस्बा लिखें।')); }
     if (country === '') { problems.push(pair('Choose your country from the list.', 'सूची में से अपना देश चुनिए।')); }
+    if (state === '') { problems.push(pair('Enter your state or region.', 'अपना राज्य या क्षेत्र लिखें।')); }
     if (!ageBox || !ageBox.checked) {
       problems.push(pair('Confirm that you are 18 or older before creating the account.', 'खाता बनाने से पहले पुष्टि कीजिए कि आप 18 साल या उससे बड़े हैं।'));
     }
     if (!consentBox || !consentBox.checked) {
       problems.push(pair('Accept the Terms and the Privacy Policy to create the account.', 'खाता बनाने के लिए शर्तें और गोपनीयता नीति स्वीकार कीजिए।'));
     }
-    var passwordProblem = passwordRuleProblem(password);
-    if (passwordProblem) { problems.push(passwordProblem); }
     if (problems.length) { showError(createError, problems); return; }
 
     if (createForm.getAttribute('aria-busy') === 'true') { return; }
@@ -1169,7 +1247,7 @@ if (createForm) {
           var countryCode = (countryOption && countryOption.selectedOptions && countryOption.selectedOptions[0])
             ? (countryOption.selectedOptions[0].getAttribute('data-code') || '') : '';
           return ensureUserDocument(result.user, {
-            accountType: accountType, state: state, city: city,
+            accountType: accountType, state: state, dob: dob,
             countryCode: countryCode, countryName: country,
             mobile: mobile, gender: gender, fullName: name
           });
@@ -1193,6 +1271,7 @@ if (createForm) {
           say(createNote, say2('Your account is created and you are signed in. The forms below will use your details.', 'आपका खाता बन गया और आप साइन इन हैं। नीचे के फ़ॉर्म आपकी जानकारी इस्तेमाल करेंगे।'));
         }
         createForm.reset();
+        setDateLimits();
       });
     }).catch(function (error) {
       createInFlight = false;

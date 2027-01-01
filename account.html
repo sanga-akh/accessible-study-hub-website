@@ -113,28 +113,35 @@
         <p id="account-profile-empty" role="status" hidden data-hi="इस खाते के साथ अभी कोई प्रोफ़ाइल जानकारी नहीं मिली।">We could not find any profile details saved against this account yet.</p>
 
         <h2 id="change-your-details" data-hi="अपनी जानकारी बदलिए">Change your details</h2>
-        <form id="edit-form" class="account-form" novalidate hidden>
+                <form id="edit-form" class="account-form" novalidate hidden>
           <p class="error-summary" id="edit-error" role="alert" tabindex="-1" hidden></p>
           <div class="form-field">
             <label for="edit-full" data-hi="पूरा नाम">Full name</label>
-            <input type="text" id="edit-full" name="name" autocomplete="name" maxlength="80">
+            <input type="text" id="edit-full" name="name" autocomplete="name" maxlength="80" required>
+          </div>
+          <div class="form-field">
+            <label for="edit-dob" data-hi="जन्म तिथि">Date of birth</label>
+            <input type="date" id="edit-dob" name="dob" min="1900-01-01" aria-describedby="edit-dob-hint" required>
+            <span class="hint" id="edit-dob-hint" data-hi="तारीख़ चुनने के लिए कैलेंडर खोलिए।">Open the calendar to choose the date.</span>
+          </div>
+          <div class="form-field">
+            <label for="edit-gender" data-hi="लिंग">Gender</label>
+            <select id="edit-gender" name="gender" required>
+              <option value="" data-hi="चुनिए">Choose</option>
+              <option value="female" data-hi="महिला">Female</option>
+              <option value="male" data-hi="पुरुष">Male</option>
+              <option value="other" data-hi="अन्य">Other</option>
+              <option value="undisclosed" data-hi="नहीं बताना">Prefer not to say</option>
+            </select>
           </div>
           <div class="form-field">
             <label for="edit-mobile" data-hi="मोबाइल नंबर">Mobile number</label>
-            <input type="tel" id="edit-mobile" name="mobile" autocomplete="tel" maxlength="20" aria-describedby="edit-mobile-hint">
-            <span class="hint" id="edit-mobile-hint" data-hi="देश कोड के साथ लिखें, जैसे +91 98765 43210।">Include the country code, for example +91 98765 43210.</span>
-          </div>
-          <div class="form-field">
-            <label for="edit-state" data-hi="राज्य">State</label>
-            <input type="text" id="edit-state" name="state" autocomplete="address-level1" maxlength="60">
-          </div>
-          <div class="form-field">
-            <label for="edit-city" data-hi="शहर">City</label>
-            <input type="text" id="edit-city" name="city" autocomplete="address-level2" maxlength="60">
+            <input type="tel" id="edit-mobile" name="mobile" autocomplete="tel" maxlength="20" aria-describedby="edit-mobile-hint" required>
+            <span class="hint" id="edit-mobile-hint" data-hi="देश कोड के साथ लिखें, जैसे +91 98765 43210।">Include the country code if you know it, for example +91 98765 43210.</span>
           </div>
           <div class="form-field">
             <label for="edit-country" data-hi="देश">Country</label>
-            <select id="edit-country" name="country" autocomplete="country-name">
+            <select id="edit-country" name="country" autocomplete="country-name" required>
               <option value="" data-hi="अपना देश चुनिए">Choose your country</option>
               <option value="Afghanistan" data-code="AF">Afghanistan</option>
               <option value="Åland Islands" data-code="AX">Åland Islands</option>
@@ -388,14 +395,8 @@
             </select>
           </div>
           <div class="form-field">
-            <label for="edit-gender" data-hi="लिंग">Gender</label>
-            <select id="edit-gender" name="gender">
-              <option value="" data-hi="चुनिए">Choose</option>
-              <option value="female" data-hi="महिला">Female</option>
-              <option value="male" data-hi="पुरुष">Male</option>
-              <option value="other" data-hi="अन्य">Other</option>
-              <option value="prefer-not-to-say" data-hi="नहीं बताना">Prefer not to say</option>
-            </select>
+            <label for="edit-state" data-hi="राज्य">State</label>
+            <input type="text" id="edit-state" name="state" autocomplete="address-level1" maxlength="60" required>
           </div>
           <p><button type="submit" data-hi="बदलाव सहेजें">Save my changes</button></p>
           <p id="edit-note" role="status"></p>
@@ -468,8 +469,16 @@
         <p data-hi="पहले से खाता है?">Already have an account?</p>
         <p><button type="button" class="secondary" id="account-switch-signin" data-hi="साइन इन करें">Sign in</button></p>
         <p data-hi="नए हैं? एक खाता बनाएँ और उसे वेबसाइट और ऐप दोनों में इस्तेमाल करें।">New here? Create one account and use it on the website and in the app.</p>
+                <!-- The order of these fields is fixed by the shared account specification:
+             name, account type, the organization note, date of birth, gender, mobile,
+             email, confirm email, password, confirm password, country, state, the age
+             box and the terms box. Both the website and the app follow that order. -->
         <form id="create-form" class="account-form" novalidate>
           <p class="error-summary" id="create-error" role="alert" tabindex="-1" hidden></p>
+          <div class="form-field">
+            <label for="create-full" id="create-full-label" data-hi="पूरा नाम">Full name</label>
+            <input type="text" id="create-full" name="name" autocomplete="name" maxlength="80" required>
+          </div>
           <div class="form-field">
             <label for="create-type" data-hi="खाते का प्रकार">Account type</label>
             <select id="create-type" name="accountType">
@@ -479,9 +488,31 @@
               <option value="instructor" data-hi="प्रशिक्षक">Instructor</option>
             </select>
           </div>
+          <!-- The one deliberate difference between the two forms. An organization
+               gives its registration number and its certificate in the app, because
+               a file upload is an app capability; the website says so here and asks
+               for neither, rather than asking for something it cannot finish. -->
+          <p class="hint" id="create-org-note" hidden data-hi="संस्था का सत्यापन, जिसमें प्रमाणपत्र की तस्वीर भी शामिल है, खाता बनने के बाद ऐप में पूरा होता है। जब तक वह पूरा न हो, आपकी प्रोफ़ाइल में यह &quot;बाक़ी&quot; दिखेगा।">Verification of an organisation, including the certificate image, is completed in the app after you sign up. Until it is done, your profile shows it as pending.</p>
           <div class="form-field">
-            <label for="create-full" id="create-full-label" data-hi="पूरा नाम">Full name</label>
-            <input type="text" id="create-full" name="name" autocomplete="name" maxlength="80" required>
+            <label for="create-dob" data-hi="जन्म तिथि">Date of birth</label>
+            <input type="date" id="create-dob" name="dob" min="1900-01-01" aria-describedby="create-dob-hint" required>
+            <span class="hint" id="create-dob-hint" data-hi="तारीख़ चुनने के लिए कैलेंडर खोलिए।">Open the calendar to choose the date.</span>
+          </div>
+          <div class="form-field" id="create-gender-field">
+            <label for="create-gender" data-hi="लिंग">Gender</label>
+            <select id="create-gender" name="gender" aria-describedby="create-gender-hint" required>
+              <option value="" data-hi="चुनिए">Choose</option>
+              <option value="female" data-hi="महिला">Female</option>
+              <option value="male" data-hi="पुरुष">Male</option>
+              <option value="other" data-hi="अन्य">Other</option>
+              <option value="undisclosed" data-hi="नहीं बताना">Prefer not to say</option>
+            </select>
+            <span class="hint" id="create-gender-hint" data-hi="&quot;नहीं बताना&quot; भी पूरा जवाब है।">Prefer not to say is a complete answer.</span>
+          </div>
+          <div class="form-field">
+            <label for="create-mobile" data-hi="मोबाइल नंबर">Mobile number</label>
+            <input type="tel" id="create-mobile" name="mobile" autocomplete="tel" maxlength="20" aria-describedby="create-mobile-hint" required>
+            <span class="hint" id="create-mobile-hint" data-hi="कम से कम दस अंक। देश कोड लिखना ज़रूरी नहीं, पर लिख सकते हैं, जैसे +91 98765 43210।">At least ten digits. A country code is welcome but not needed, for example +91 98765 43210.</span>
           </div>
           <div class="form-field">
             <label for="create-email" data-hi="ईमेल पता">Email ID</label>
@@ -493,17 +524,14 @@
             <span class="hint" id="create-email2-hint" data-hi="दोनों बार वही पता लिखें, ताकि लिखने की ग़लती पकड़ी जाए।">Type the same address in both boxes so a typing mistake is caught.</span>
           </div>
           <div class="form-field">
-            <label for="create-mobile" data-hi="मोबाइल नंबर">Mobile number</label>
-            <input type="tel" id="create-mobile" name="mobile" autocomplete="tel" maxlength="20" aria-describedby="create-mobile-hint" required>
-            <span class="hint" id="create-mobile-hint" data-hi="देश कोड के साथ लिखें, जैसे +91 98765 43210।">Include the country code, for example +91 98765 43210.</span>
+            <label for="create-password" data-hi="पासवर्ड चुनें">Choose a password</label>
+            <input type="password" id="create-password" name="password" autocomplete="new-password" maxlength="128" aria-describedby="create-password-hint" required>
+            <span class="hint" id="create-password-hint" data-hi="कम से कम 8 अक्षर, जिनमें एक अंक, एक छोटा अक्षर, एक बड़ा अक्षर और एक चिह्न हो।">At least 8 characters, with a number, a lower case letter, an upper case letter and a symbol.</span>
           </div>
           <div class="form-field">
-            <label for="create-state" data-hi="राज्य">State</label>
-            <input type="text" id="create-state" name="state" autocomplete="address-level1" maxlength="60" required>
-          </div>
-          <div class="form-field">
-            <label for="create-city" data-hi="शहर">City</label>
-            <input type="text" id="create-city" name="city" autocomplete="address-level2" maxlength="60" required>
+            <label for="create-password2" data-hi="पासवर्ड दोबारा">Confirm password</label>
+            <input type="password" id="create-password2" name="password2" autocomplete="new-password" maxlength="128" aria-describedby="create-password2-hint" required>
+            <span class="hint" id="create-password2-hint" data-hi="दोनों बार वही पासवर्ड लिखें।">Type the same password in both boxes.</span>
           </div>
           <div class="form-field">
             <label for="create-country" data-hi="देश">Country</label>
@@ -760,20 +788,9 @@
               <option value="Zimbabwe" data-code="ZW">Zimbabwe</option>
             </select>
           </div>
-          <div class="form-field" id="create-gender-field">
-            <label for="create-gender" data-hi="लिंग">Gender</label>
-            <select id="create-gender" name="gender">
-              <option value="female" data-hi="महिला">Female</option>
-              <option value="male" data-hi="पुरुष">Male</option>
-              <option value="other" data-hi="अन्य">Other</option>
-              <option value="prefer-not-to-say" data-hi="नहीं बताना" selected>Prefer not to say</option>
-            </select>
-          </div>
-          <p class="hint" id="create-org-note" hidden data-hi="संस्था का सत्यापन, जिसमें प्रमाणपत्र की तस्वीर भी शामिल है, खाता बनने के बाद ऐप में पूरा होता है। जब तक वह पूरा न हो, आपकी प्रोफ़ाइल में यह &quot;बाक़ी&quot; दिखेगा।">Verification of an organisation, including the certificate image, is completed in the app after you sign up. Until it is done, your profile shows it as pending.</p>
           <div class="form-field">
-            <label for="create-password" data-hi="पासवर्ड चुनें">Choose a password</label>
-            <input type="password" id="create-password" name="password" autocomplete="new-password" maxlength="128" aria-describedby="create-password-hint" required>
-            <span class="hint" id="create-password-hint" data-hi="कम से कम 8 अक्षर, जिनमें एक अंक, एक छोटा अक्षर, एक बड़ा अक्षर और एक चिह्न हो।">At least 8 characters, with a number, a lower case letter, an upper case letter and a symbol.</span>
+            <label for="create-state" data-hi="राज्य">State</label>
+            <input type="text" id="create-state" name="state" autocomplete="address-level1" maxlength="60" required>
           </div>
           <div class="form-field check-field">
             <input type="checkbox" id="create-age" name="ageConfirm" aria-describedby="create-age-hint" required>
