@@ -289,7 +289,7 @@
               <label for="edit-length" data-hi="अवधि">Length</label>
               <input type="text" id="edit-length" name="length" maxlength="40">
             </div>
-            <p class="dash-note" data-hi="ये सिर्फ़ एडमिन बदल सकता है: हिंदी नाम, स्थिति, पैक, सिलेबस पेज का पता और तीनों क़ीमतें।">Only the admin can change these: the Hindi title, the status, the pack, the syllabus page address and the three prices.</p>
+            <p class="dash-note" id="edit-price-note" data-hi="क़ीमत सिर्फ़ एडमिन बदल सकता है।">Only the admin can change a price.</p>
             <dl class="dash-prices" id="edit-prices">
               <dt data-hi="लाइव क़ीमत">Live price</dt>
               <dd id="edit-live-text">—</dd>
@@ -297,6 +297,23 @@
               <dd id="edit-recorded-text">—</dd>
               <dt data-hi="सेल्फ कोचिंग क़ीमत">Self-coaching price</dt>
               <dd id="edit-self-text">—</dd>
+            </dl>
+            <div id="edit-prices-admin" hidden>
+              <div class="form-field">
+                <label for="edit-live" data-hi="लाइव क़ीमत">Live price</label>
+                <input type="number" id="edit-live" name="livePrice" min="0" step="1" inputmode="numeric">
+              </div>
+              <div class="form-field">
+                <label for="edit-recorded" data-hi="रिकॉर्डेड क़ीमत">Recorded price</label>
+                <input type="number" id="edit-recorded" name="recordedPrice" min="0" step="1" inputmode="numeric">
+              </div>
+              <div class="form-field">
+                <label for="edit-self" data-hi="सेल्फ कोचिंग क़ीमत">Self-coaching price</label>
+                <input type="number" id="edit-self" name="selfPrice" min="0" step="1" inputmode="numeric">
+              </div>
+            </div>
+            <p class="dash-note" data-hi="ये सिर्फ़ एडमिन बदल सकता है: हिंदी नाम, स्थिति, पैक, सिलेबस पेज का पता।">Only the admin can change these: the Hindi title, the status, the pack, the syllabus page address.</p>
+            <dl class="dash-prices" id="edit-fixed">
               <dt data-hi="हिंदी नाम">Hindi title</dt>
               <dd id="edit-titlehi-text">—</dd>
               <dt data-hi="स्थिति">Status</dt>

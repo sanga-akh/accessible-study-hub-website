@@ -32,6 +32,17 @@ function hide(element) { if (element) { element.hidden = true; } }
 function text(node, value) { if (node) { node.textContent = value; } }
 
 var statusLine = byId('dash-status');
+
+/* Whether this account is an admin, by the one document the rules read for the
+   word: admins/{uid}. The owner appoints the admin once, in the app, and the
+   dashboard reads the same document. */
+var isAdmin = false;
+
+function readAdminFlag(uid) {
+  return getDoc(doc(db, 'admins', uid)).then(function (snapshot) {
+    return snapshot.exists();
+  }).catch(function () { return false; });
+}
 function announce(message) { text(statusLine, message); }
 
 function make(tag, className, content) {
@@ -129,9 +140,10 @@ onAuthStateChanged(auth, function (user) {
     return;
   }
   announce(say('Loading the dashboard.', 'डैशबोर्ड तैयार हो रहा है।'));
-  Promise.all([readAccount(user.uid), readStaff(user.uid)]).then(function (results) {
+  Promise.all([readAccount(user.uid), readStaff(user.uid), readAdminFlag(user.uid)]).then(function (results) {
     var account = results[0] || {};
     var staff = results[1];
+    isAdmin = results[2] === true;
     var shared = window.ASH && window.ASH.resolveAccountType;
     var type = shared ? shared(account, staff) : (account.accountType || 'personal');
     var expected = (type === 'instructor') ? 'instructor' : (type === 'student' ? 'student' : 'personal');
@@ -394,6 +406,12 @@ function openEdit(course) {
   text(byId('edit-live-text'), formatRupees(course.livePrice));
   text(byId('edit-recorded-text'), formatRupees(course.recordedPrice));
   text(byId('edit-self-text'), formatRupees(course.selfPrice));
+  byId('edit-live').value = course.livePrice == null ? '' : course.livePrice;
+  byId('edit-recorded').value = course.recordedPrice == null ? '' : course.recordedPrice;
+  byId('edit-self').value = course.selfPrice == null ? '' : course.selfPrice;
+  byId('edit-prices').hidden = isAdmin;
+  byId('edit-prices-admin').hidden = !isAdmin;
+  byId('edit-price-note').hidden = isAdmin;
   /* The rest are the admin's: shown, never offered for editing. An empty one
      says so in words, because a dash tells a screen reader nothing. */
   var notSet = say('Not set', 'तय नहीं');
@@ -422,7 +440,7 @@ function saveEdit(event) {
     box.focus();
     return;
   }
-  updateDoc(doc(db, 'courses', editingCourse.slug), {
+  var patch = {
     title: title,
     group: byId('edit-group').value,
     level: byId('edit-level').value,
@@ -434,7 +452,15 @@ function saveEdit(event) {
        undo of a delete impossible from the page that did the delete. */
     archived: byId('edit-listed').checked ? false : (editingCourse.archived === true),
     updatedAt: serverTimestamp()
-  }).then(function () {
+  };
+  /* The three prices are the admin's, and the database rule refuses them from
+     anyone else, so the page only sends them when the account is an admin. */
+  if (isAdmin) {
+    patch.livePrice = Number(byId('edit-live').value);
+    patch.recordedPrice = Number(byId('edit-recorded').value);
+    patch.selfPrice = Number(byId('edit-self').value);
+  }
+  updateDoc(doc(db, 'courses', editingCourse.slug), patch).then(function () {
     editingCourse.title = title;
     editingCourse.listed = byId('edit-listed').checked;
     renderCourses();
