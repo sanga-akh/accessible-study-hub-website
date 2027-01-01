@@ -128,15 +128,32 @@ function sayBoth(element, english, hindi) {
 }
 
 function showError(element, message) {
-  var en = (message && typeof message === 'object') ? message.en : message;
-  var hi = (message && typeof message === 'object') ? (message.hi || message.en) : message;
+  /* One problem reads as a sentence; several read as a list, so a person hears
+     everything that is wrong in one go instead of fixing one field, submitting,
+     and being told about the next. */
+  var items = Array.isArray(message) ? message : [message];
   element.textContent = '';
   var heading = document.createElement('h3');
   sayBoth(heading, 'There is a problem', 'एक समस्या है');
-  var paragraph = document.createElement('p');
-  sayBoth(paragraph, en, hi);
   element.appendChild(heading);
-  element.appendChild(paragraph);
+  if (items.length === 1) {
+    var only = items[0];
+    var paragraph = document.createElement('p');
+    sayBoth(paragraph,
+      (only && typeof only === 'object') ? only.en : only,
+      (only && typeof only === 'object') ? (only.hi || only.en) : only);
+    element.appendChild(paragraph);
+  } else {
+    var list = document.createElement('ul');
+    items.forEach(function (item) {
+      var li = document.createElement('li');
+      sayBoth(li,
+        (item && typeof item === 'object') ? item.en : item,
+        (item && typeof item === 'object') ? (item.hi || item.en) : item);
+      list.appendChild(li);
+    });
+    element.appendChild(list);
+  }
   element.hidden = false;
   element.focus();
 }
@@ -172,6 +189,26 @@ function explain(code) {
 }
 
 
+/* The database will not take the consent fields in the account document, so
+   the record is written by the Worker, which is the only thing allowed to
+   write consents/{uid}. It is tried twice, and a failure is never silent. */
+var CONSENT_ENDPOINT = 'https://ashub-otp.accessible-study-hub.workers.dev/consent';
+
+function recordConsent(user) {
+  if (!user || typeof fetch !== 'function') { return Promise.resolve(false); }
+  return user.getIdToken().then(function (token) {
+    var body = JSON.stringify({ idToken: token, ageConfirmed: true, policyVersion: POLICY_VERSION });
+    var attempt = function () {
+      return fetch(CONSENT_ENDPOINT, {
+        method: 'POST',
+        headers: { 'Content-Type': 'application/json' },
+        body: body
+      }).then(function (response) { return response.ok; }).catch(function () { return false; });
+    };
+    return attempt().then(function (ok) { return ok ? true : attempt(); });
+  }).catch(function () { return false; });
+}
+
 /* Creates the same users/{uid} document the app creates, for an account that
    has only ever been used on the website. An existing document is never
    overwritten: app users keep exactly what the app wrote. */
@@ -184,27 +221,31 @@ function ensureUserDocument(user, extra) {
     var ref = mod.doc(db, 'users', user.uid);
     return mod.getDoc(ref).then(function (snapshot) {
       if (snapshot.exists()) { return null; }
+      /* The database accepts this document only with exactly these keys: an
+         extra key fails the whole create, which is how a signup used to end
+         with a session and no profile. Nothing is added here that the rules
+         do not name. */
+      var countryField = document.getElementById('create-country');
+      var countryCode = countryField && countryField.selectedOptions && countryField.selectedOptions[0]
+        ? (countryField.selectedOptions[0].getAttribute('data-code') || '') : '';
+      var countryName = countryField ? countryField.value : (chosen.country || '');
       var record = {
+        uid: user.uid,
         name: chosen.fullName || user.displayName || '',
-        fullName: chosen.fullName || user.displayName || '',
         email: user.email || '',
+        mobile: chosen.mobile || '',
+        gender: chosen.gender || '',
+        country: chosen.countryCode || countryCode,
+        countryName: chosen.countryName || countryName,
+        state: chosen.state || '',
         accountType: chosen.accountType || 'personal',
-        accountStatus: 'active',
+        accountStatus: (chosen.accountType === 'organization') ? 'pending' : 'active',
         createdAt: mod.serverTimestamp(),
-        source: 'web'
+        updatedAt: mod.serverTimestamp()
       };
-      // Every field the person filled in is written, not only the two that
-      // were here first: a sign-up that silently drops what someone typed is
-      // worse than one that refuses it.
-      ['mobile', 'state', 'city', 'country', 'gender', 'ageConfirmed', 'consentPolicyVersion'].forEach(function (key) {
-        if (chosen[key]) { record[key] = chosen[key]; }
-      });
-      if (chosen.ageConfirmed) { record.consentAt = mod.serverTimestamp(); }
       return mod.setDoc(ref, record);
     });
   }).catch(function (error) {
-    // The write can be refused by the database. Silence here is how a person
-    // ends up signed in with nothing saved, so the caller is told.
     if (typeof console !== 'undefined' && console.warn) {
       console.warn('profile write failed', error && error.code ? error.code : error);
     }
@@ -330,6 +371,58 @@ function showSignedIn(user) {
   ensureUserDocument(user);
   prefill(account);
   loadAccountData(user);
+}
+
+/* A person can correct what they typed at sign-up without asking anyone. Only
+   the fields the sign-up asks for are editable, and only the keys the database
+   accepts are written back. */
+function wireEditForm(user, record) {
+  var form = document.getElementById('edit-form');
+  if (!form || !user) { return; }
+  form.hidden = false;
+  if (!form.getAttribute('data-wired')) {
+    form.setAttribute('data-wired', '1');
+    form.addEventListener('submit', function (event) {
+      event.preventDefault();
+      var note = document.getElementById('edit-note');
+      var error = document.getElementById('edit-error');
+      var value = function (id) { var el = document.getElementById(id); return el ? el.value.trim() : ''; };
+      var name = value('edit-full');
+      if (name === '') {
+        showError(error, pair('Enter your full name.', 'अपना पूरा नाम लिखें।'));
+        return;
+      }
+      error.hidden = true;
+      firestore().then(function (store) {
+        var mod = store.mod;
+        var db = store.db;
+        var changes = {
+          name: name,
+          mobile: value('edit-mobile'),
+          state: value('edit-state'),
+          city: value('edit-city'),
+          countryName: value('edit-country'),
+          gender: value('edit-gender'),
+          updatedAt: mod.serverTimestamp()
+        };
+        return mod.updateDoc(mod.doc(db, 'users', user.uid), changes);
+      }).then(function () {
+        sayBoth(note, 'Your details are saved.', 'आपकी जानकारी सहेज दी गई है।');
+        loadAccountData(user);
+      }).catch(function () {
+        sayBoth(note, 'Your details could not be saved just now. Try again in a minute.', 'आपकी जानकारी अभी सहेजी नहीं जा सकी। एक मिनट बाद दोबारा कोशिश कीजिए।');
+      });
+    });
+  }
+  if (record) {
+    var set = function (id, v) { var el = document.getElementById(id); if (el && v) { el.value = v; } };
+    set('edit-full', record.name || record.fullName);
+    set('edit-mobile', record.mobile);
+    set('edit-state', record.state);
+    set('edit-city', record.city);
+    set('edit-country', record.countryName || record.country);
+    set('edit-gender', record.gender);
+  }
 }
 
 function showSignedOut() {
@@ -484,6 +577,7 @@ function loadAccountData(user) {
     }).then(function (snapshot) {
       if (snapshot && snapshot.exists()) { profileRecords.push(snapshot.data()); }
       renderProfile(profileRecords);
+      wireEditForm(user, profileRecords[0] || null);
     }).catch(function () {
       renderProfile(profileRecords);
     });
@@ -753,6 +847,36 @@ function passwordRuleProblem(password) {
   return null;
 }
 
+
+/* The country list is written into the page in English so it works with
+   JavaScript off. Where the browser can name regions in the page's language,
+   the visible names follow the language switch; where it cannot, they stay
+   English, which is still readable and still a working list. */
+function localizeCountries() {
+  var select = document.getElementById('create-country');
+  if (!select || typeof Intl === 'undefined' || !Intl.DisplayNames) { return; }
+  var language = document.documentElement.getAttribute('data-lang') === 'hi' ? 'hi' : 'en';
+  var names;
+  try {
+    names = new Intl.DisplayNames([language], { type: 'region' });
+  } catch (error) {
+    return;
+  }
+  Array.prototype.forEach.call(select.options, function (option) {
+    var code = option.getAttribute('data-code');
+    if (!code) { return; }
+    if (!option.hasAttribute('data-name-en')) {
+      option.setAttribute('data-name-en', option.textContent);
+    }
+    var translated = '';
+    try { translated = names.of(code) || ''; } catch (error) { translated = ''; }
+    option.textContent = translated || option.getAttribute('data-name-en');
+  });
+}
+
+document.addEventListener('ash:language', localizeCountries);
+if (document.readyState === 'loading') { document.addEventListener('DOMContentLoaded', localizeCountries); } else { localizeCountries(); }
+
 if (createForm) {
   var typeSelect = document.getElementById('create-type');
   var genderWrap = document.getElementById('create-gender-field');
@@ -801,41 +925,57 @@ if (createForm) {
     var ageBox = document.getElementById('create-age');
     var consentBox = document.getElementById('create-consent');
 
-    if (name === '') { showError(createError, pair('Enter your full name.', 'अपना पूरा नाम लिखें।')); return; }
+    var problems = [];
+    if (name === '') { problems.push(pair('Enter your full name.', 'अपना पूरा नाम लिखें।')); }
+    if (email === '') { problems.push(pair('Enter your email address.', 'अपना ईमेल पता लिखें।')); }
+    else if (emailAgain !== email) {
+      problems.push(pair('The two email addresses are not the same. Type the same address in both boxes.', 'दोनों ईमेल पते एक जैसे नहीं हैं। दोनों खानों में वही पता लिखें।'));
+    }
     if (!/^[+0-9][0-9 +()-]*$/.test(mobile) || mobile.replace(/[^0-9]/g, '').length < 10) {
-      showError(createError, pair('Enter a mobile number with at least ten digits, and include the country code.', 'मोबाइल नंबर में कम से कम दस अंक लिखें, और देश कोड भी लिखें।'));
-      return;
+      problems.push(pair('Enter a mobile number with at least ten digits, and include the country code.', 'मोबाइल नंबर में कम से कम दस अंक लिखें, और देश कोड भी लिखें।'));
     }
-    if (state === '') { showError(createError, pair('Enter your state or region.', 'अपना राज्य या क्षेत्र लिखें।')); return; }
-    if (city === '') { showError(createError, pair('Enter your city or town.', 'अपना शहर या कस्बा लिखें।')); return; }
-    if (country === '') { showError(createError, pair('Choose your country from the list.', 'सूची में से अपना देश चुनिए।')); return; }
-    if (email === '') { showError(createError, pair('Enter your email address.', 'अपना ईमेल पता लिखें।')); return; }
-    if (emailAgain !== email) {
-      showError(createError, pair('The two email addresses are not the same. Type the same address in both boxes.', 'दोनों ईमेल पते एक जैसे नहीं हैं। दोनों खानों में वही पता लिखें।'));
-      return;
-    }
+    if (state === '') { problems.push(pair('Enter your state or region.', 'अपना राज्य या क्षेत्र लिखें।')); }
+    if (city === '') { problems.push(pair('Enter your city or town.', 'अपना शहर या कस्बा लिखें।')); }
+    if (country === '') { problems.push(pair('Choose your country from the list.', 'सूची में से अपना देश चुनिए।')); }
     if (!ageBox || !ageBox.checked) {
-      showError(createError, pair('Confirm that you are 18 or older before creating the account.', 'खाता बनाने से पहले पुष्टि कीजिए कि आप 18 साल या उससे बड़े हैं।'));
-      return;
+      problems.push(pair('Confirm that you are 18 or older before creating the account.', 'खाता बनाने से पहले पुष्टि कीजिए कि आप 18 साल या उससे बड़े हैं।'));
     }
     if (!consentBox || !consentBox.checked) {
-      showError(createError, pair('Accept the Terms and the Privacy Policy to create the account.', 'खाता बनाने के लिए शर्तें और गोपनीयता नीति स्वीकार कीजिए।'));
-      return;
+      problems.push(pair('Accept the Terms and the Privacy Policy to create the account.', 'खाता बनाने के लिए शर्तें और गोपनीयता नीति स्वीकार कीजिए।'));
     }
     var passwordProblem = passwordRuleProblem(password);
-    if (passwordProblem) { showError(createError, passwordProblem); return; }
+    if (passwordProblem) { problems.push(passwordProblem); }
+    if (problems.length) { showError(createError, problems); return; }
 
     if (createForm.getAttribute('aria-busy') === 'true') { return; }
     createForm.setAttribute('aria-busy', 'true');
     say(createNote, say2('Creating your account.', 'आपका खाता बनाया जा रहा है।'));
     createUserWithEmailAndPassword(auth, email, password).then(function (result) {
       return updateProfile(result.user, { displayName: name })
-        .then(function () { return ensureUserDocument(result.user, { accountType: accountType, state: state, city: city, country: country, mobile: mobile, gender: gender, fullName: name, ageConfirmed: true, consentAt: 'client', consentPolicyVersion: POLICY_VERSION }).then(function (saved) { return sendEmailVerification(result.user).then(function () { return saved; }).catch(function () { return saved; }); }); })
+        .then(function () {
+          var countryOption = document.getElementById('create-country');
+          var countryCode = (countryOption && countryOption.selectedOptions && countryOption.selectedOptions[0])
+            ? (countryOption.selectedOptions[0].getAttribute('data-code') || '') : '';
+          return ensureUserDocument(result.user, {
+            accountType: accountType, state: state, city: city,
+            countryCode: countryCode, countryName: country,
+            mobile: mobile, gender: gender, fullName: name
+          });
+        })
         .then(function (saved) {
+          return recordConsent(result.user).then(function (consented) {
+            return sendEmailVerification(result.user).catch(function () { return null; }).then(function () {
+              return { saved: saved, consented: consented };
+            });
+          });
+        })
+        .then(function (outcome) {
         createForm.removeAttribute('aria-busy');
         prefill({ email: email, name: name });
-        if (saved && saved.failed) {
-          say(createNote, say2('Your account is created and you are signed in, but your details could not be saved just now. Open your account page in a moment and add them again.', 'आपका खाता बन गया और आप साइन इन हैं, लेकिन आपकी जानकारी अभी सहेजी नहीं जा सकी। थोड़ी देर में अपना खाता पेज खोलिए और जानकारी दोबारा भरिए।'));
+        if (outcome.saved && outcome.saved.failed) {
+          say(createNote, say2('Your account is created and you are signed in, but your details could not be saved just now. Open your account page in a moment and add them again.', 'आपका खाता बन गया और आप साइन इन हैं, लेकिन आपकी जानकारी अभी सहेजी नहीं जा सकी। थोड़े समय में अपना खाता पेज खोलिए और जानकारी दोबारा भरिए।'));
+        } else if (outcome.consented === false) {
+          say(createNote, say2('Your account is created and you are signed in, but your consent could not be saved. Please write to accessiblestudyhub@gmail.com so we can record it.', 'आपका खाता बन गया और आप साइन इन हैं, लेकिन आपकी सहमति सहेजी नहीं जा सकी। कृपया accessiblestudyhub@gmail.com पर लिखिए ताकि हम उसे दर्ज कर सकें।'));
         } else {
           say(createNote, say2('Your account is created and you are signed in. The forms below will use your details.', 'आपका खाता बन गया और आप साइन इन हैं। नीचे के फ़ॉर्म आपकी जानकारी इस्तेमाल करेंगे।'));
         }
