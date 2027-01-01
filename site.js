@@ -126,8 +126,24 @@
   var searchResults = document.getElementById('search-results');
   var searchStatus = document.getElementById('search-status');
   var searchFallback = document.getElementById('search-fallback');
+  var searchScopeBox = document.getElementById('search-scope');
   var searchIndex = null;
   var searchLimit = 50;
+
+  /* The scope chips. A page in the index carries its kind in the seventh
+     place, so limiting the search is a filter on one field rather than a
+     second list to keep in step. */
+  function searchScope() {
+    if (!searchScopeBox) { return 'all'; }
+    var chosen = searchScopeBox.querySelector('input[name="scope"]:checked');
+    return chosen ? chosen.value : 'all';
+  }
+
+  function setSearchScope(scope) {
+    if (!searchScopeBox) { return; }
+    var box = searchScopeBox.querySelector('input[name="scope"][value="' + scope + '"]');
+    if (box) { box.checked = true; }
+  }
 
   function searchWords(text) {
     return (text || '').toLowerCase().split(/\s+/).filter(function (w) { return w.length > 0; });
@@ -152,8 +168,10 @@
     }
     if (!searchIndex) { return; }
     var hindi = searchLang() === 'hi';
+    var scope = searchScope();
     var found = [];
     (searchIndex.pages || []).forEach(function (page, index) {
+      if (scope !== 'all' && (page[6] || 'site') !== scope) { return; }
       var en = (page[1] + ' ' + page[2]).toLowerCase();
       var hi = ((page[4] || '') + ' ' + (page[5] || '')).toLowerCase();
       var mine = hindi ? hi : en;
@@ -207,11 +225,13 @@
       searchResults.appendChild(li);
     });
     var count = found.length;
+    var chosenScope = searchScopeBox ? searchScopeBox.querySelector('input[name="scope"]:checked') : null;
+    var where = (scope === 'all' || !chosenScope) ? '' : ' in ' + (chosenScope.parentNode.textContent || '').trim();
     var message = count === 0
-      ? say('No results for ' + query + '. Try a shorter word.', query + ' के लिए कुछ नहीं मिला। छोटा शब्द आज़माएँ।')
+      ? say('No results for ' + query + where + '. Try a shorter word, or Everything.', query + ' के लिए कुछ नहीं मिला। छोटा शब्द आज़माएँ, या सब जगह चुनें।')
       : (count > searchLimit
-        ? say(count + ' results for ' + query + '. Showing the first ' + searchLimit + '.', query + ' के लिए ' + count + ' परिणाम। पहले ' + searchLimit + ' दिख रहे हैं।')
-        : say(count + (count === 1 ? ' result for ' : ' results for ') + query + '.', query + ' के लिए ' + count + ' परिणाम।'));
+        ? say(count + ' results for ' + query + where + '. Showing the first ' + searchLimit + '.', query + ' के लिए ' + count + ' परिणाम। पहले ' + searchLimit + ' दिख रहे हैं।')
+        : say(count + (count === 1 ? ' result for ' : ' results for ') + query + where + '.', query + ' के लिए ' + count + ' परिणाम।'));
     searchStatus.textContent = message;
     if (searchFallback) { searchFallback.hidden = count > 0; }
   }
@@ -219,6 +239,7 @@
   if (searchResults && searchInput) {
     var params = new URLSearchParams(window.location.search);
     var startQuery = params.get('q') || '';
+    if (params.get('scope')) { setSearchScope(params.get('scope')); }
     if (startQuery) { searchInput.value = startQuery; }
     fetch('search-index.json').then(function (response) { return response.json(); }).then(function (data) {
       searchIndex = data;
@@ -229,13 +250,28 @@
           'खोज सूची लोड नहीं हो सकी। नीचे दी गई पूरी सूची अभी भी काम करती है।');
       }
     });
+    var addressFor = function (query) {
+      var parts = [];
+      if (query) { parts.push('q=' + encodeURIComponent(query)); }
+      if (searchScope() !== 'all') { parts.push('scope=' + searchScope()); }
+      return 'search.html' + (parts.length ? '?' + parts.join('&') : '');
+    };
     if (searchForm) {
       searchForm.addEventListener('submit', function (event) {
         event.preventDefault();
         var query = searchInput.value.trim();
-        var url = query ? 'search.html?q=' + encodeURIComponent(query) : 'search.html';
+        var url = addressFor(query);
         if (window.history && window.history.replaceState) { window.history.replaceState(null, '', url); }
         runSearch(query);
+      });
+    }
+    if (searchScopeBox) {
+      Array.prototype.forEach.call(searchScopeBox.querySelectorAll('input[name="scope"]'), function (box) {
+        box.addEventListener('change', function () {
+          var query = searchInput.value.trim();
+          if (window.history && window.history.replaceState) { window.history.replaceState(null, '', addressFor(query)); }
+          if (query) { runSearch(query); }
+        });
       });
     }
   }
@@ -647,6 +683,40 @@
         statusLine.textContent = 'Showing ' + shown + ' of ' + total + ' courses. ' +
           'Group: ' + groupText + '. Level: ' + levelText + '.';
       }
+      writeFilterParams();
+    };
+
+    /* A filter is worth sending to somebody, so the choice is kept in the
+       address: courses.html?group=microsoft-office&level=basic. The address
+       carries the readable name, not the option's own value, and the page
+       reads it back and chooses those options before anything is drawn. A
+       name that matches no group is ignored, so a stale link still lands on
+       the whole list rather than on nothing. */
+    var slugOf = function (text) {
+      return (text || '').toLowerCase().replace(/&/g, ' and ')
+        .replace(/[^a-z0-9]+/g, '-').replace(/^-+|-+$/g, '');
+    };
+    var valueForSlug = function (select, slug) {
+      if (!slug) { return null; }
+      for (var i = 0; i < select.options.length; i++) {
+        if (slugOf(select.options[i].value) === slug) { return select.options[i].value; }
+      }
+      return null;
+    };
+    var readFilterParams = function () {
+      var params = new URLSearchParams(window.location.search);
+      var chosenGroup = valueForSlug(groupSelect, params.get('group'));
+      var chosenLevel = valueForSlug(levelSelect, params.get('level'));
+      if (chosenGroup !== null) { groupSelect.value = chosenGroup; }
+      if (chosenLevel !== null) { levelSelect.value = chosenLevel; }
+    };
+    var writeFilterParams = function () {
+      if (!window.history || !window.history.replaceState) { return; }
+      var parts = [];
+      if (groupSelect.value !== 'all') { parts.push('group=' + slugOf(groupSelect.value)); }
+      if (levelSelect.value !== 'all') { parts.push('level=' + slugOf(levelSelect.value)); }
+      var address = window.location.pathname + (parts.length ? '?' + parts.join('&') : '') + window.location.hash;
+      try { window.history.replaceState(null, '', address); } catch (error) { /* file: */ }
     };
 
     document.addEventListener('courses-updated', function () {
@@ -663,6 +733,7 @@
       applyFilters();
     });
 
+    readFilterParams();
     applyFilters();
   }
 
@@ -1041,7 +1112,7 @@
      and without scrolling. With JavaScript off none of this runs, the tab list
      stays hidden, and every panel is simply in the page. */
 
-  Array.prototype.forEach.call(document.querySelectorAll('[data-course-tabs]'), function (wrapper) {
+  Array.prototype.forEach.call(document.querySelectorAll('[data-course-tabs], [data-aria-tabs]'), function (wrapper) {
     var tabs = Array.prototype.slice.call(wrapper.querySelectorAll('[role="tab"]'));
     var panels = Array.prototype.slice.call(wrapper.querySelectorAll('[role="tabpanel"]'));
     if (!tabs.length || tabs.length !== panels.length) { return; }

@@ -45,7 +45,20 @@
 </script>
 </head>
 <body>
-<a class="skip-link" href="#main">Skip to main content</a>
+<a class="skip-link" href="#main" data-hi="मुख्य सामग्री पर जाएँ">Skip to main content</a>
+<a class="skip-link skip-link-second" href="#site-search" data-hi="खोज पर जाएँ">Skip to search</a>
+<div class="utility-bar">
+  <div class="wrap utility-inner">
+    <div class="lang-switch">
+      <label class="lang-label" for="lang-select" data-hi="भाषा">Language</label>
+      <select id="lang-select" name="language">
+        <option value="en" lang="en">English</option>
+        <option value="hi" lang="hi">हिंदी</option>
+      </select>
+    </div>
+    <noscript><p class="lang-noscript">The Hindi choice needs JavaScript. Without it these pages are in English.</p></noscript>      <button type="button" id="a11y-toggle" class="a11y-toggle" aria-expanded="false" aria-controls="a11y-panel" data-hi="सुगमता">Accessibility</button>
+  </div>
+</div>
 <header class="site-header">
   <div class="wrap">
     <div class="header-top">
@@ -68,16 +81,9 @@
         <li><a href="contactus.html" data-hi="संपर्क करें">Contact us</a></li>
         <li id="menu-dashboard" hidden><a href="account.html" data-hi="डैशबोर्ड">Dashboard</a></li>
           </ul>
-      <button type="button" id="a11y-toggle" class="a11y-toggle" aria-expanded="false" aria-controls="a11y-panel" data-hi="सुगमता">Accessibility</button>
+
       <div class="header-row-two">
-    <div class="lang-switch">
-      <label class="lang-label" for="lang-select" data-hi="भाषा">Language</label>
-      <select id="lang-select" name="language">
-        <option value="en" lang="en">English</option>
-        <option value="hi" lang="hi">हिंदी</option>
-      </select>
-    </div>
-    <noscript><p class="lang-noscript">The Hindi choice needs JavaScript. Without it these pages are in English.</p></noscript>        <form class="site-search" role="search" action="search.html" method="get">
+        <form class="site-search" role="search" action="search.html" method="get">
           <label class="site-search-label" for="site-search" data-hi="इस साइट में खोजें">Search this site</label>
           <div class="site-search-row">
             <input id="site-search" name="q" type="search" autocomplete="off" data-aria-hi="इस साइट में खोजें">
@@ -110,7 +116,7 @@
             <li><a href="course-microsoft-powerpoint-advanced.html">Microsoft PowerPoint Mastery</a></li>
             <li><a href="course-outlook-complete.html">Outlook Complete</a></li>
           </ul>
-          <p><a href="courses.html#group-1" data-hi="इस श्रेणी को कोर्स पेज पर खोलिए">Open this group on the Courses page</a></p>
+          <p><a href="courses.html?group=microsoft-office" data-hi="इस श्रेणी को कोर्स पेज पर खोलिए">Open this group on the Courses page</a></p>
         </section>
         <section class="group-block" aria-labelledby="cat-2">
           <h2 id="cat-2" data-hi="डेटा और प्रोग्रामिंग">Data and Programming</h2>
@@ -125,7 +131,7 @@
             <li><a href="course-python-advanced.html">Python Advanced</a></li>
             <li><a href="course-python-complete.html">Python Complete</a></li>
           </ul>
-          <p><a href="courses.html#group-2" data-hi="इस श्रेणी को कोर्स पेज पर खोलिए">Open this group on the Courses page</a></p>
+          <p><a href="courses.html?group=data-and-programming" data-hi="इस श्रेणी को कोर्स पेज पर खोलिए">Open this group on the Courses page</a></p>
         </section>
         <section class="group-block" aria-labelledby="cat-3">
           <h2 id="cat-3" data-hi="कंप्यूटर बेसिक्स">Computer Basics</h2>
@@ -134,7 +140,7 @@
             <li><a href="course-basic-computer.html">Basic Computer</a></li>
             <li><a href="course-advanced-computer.html">Advanced Computer</a></li>
           </ul>
-          <p><a href="courses.html#group-3" data-hi="इस श्रेणी को कोर्स पेज पर खोलिए">Open this group on the Courses page</a></p>
+          <p><a href="courses.html?group=computer-basics" data-hi="इस श्रेणी को कोर्स पेज पर खोलिए">Open this group on the Courses page</a></p>
         </section>
         <section class="group-block" aria-labelledby="cat-4">
           <h2 id="cat-4" data-hi="स्क्रीन रीडर और सुगम्यता">Screen Readers and Accessibility</h2>
@@ -145,7 +151,7 @@
             <li><a href="course-android-basic-with-talkback.html">Android Basic with TalkBack</a></li>
             <li><a href="course-android-advanced-with-talkback.html">Android Advanced with TalkBack</a></li>
           </ul>
-          <p><a href="courses.html#group-4" data-hi="इस श्रेणी को कोर्स पेज पर खोलिए">Open this group on the Courses page</a></p>
+          <p><a href="courses.html?group=screen-readers-and-accessibility" data-hi="इस श्रेणी को कोर्स पेज पर खोलिए">Open this group on the Courses page</a></p>
         </section>
         <section class="group-block" aria-labelledby="cat-5">
           <h2 id="cat-5" data-hi="AI">AI</h2>
@@ -158,7 +164,7 @@
             <li><a href="course-prompt-engineering.html">Prompt Engineering</a></li>
             <li><a href="course-vibe-coding.html">Vibe Coding</a></li>
           </ul>
-          <p><a href="courses.html#group-5" data-hi="इस श्रेणी को कोर्स पेज पर खोलिए">Open this group on the Courses page</a></p>
+          <p><a href="courses.html?group=ai" data-hi="इस श्रेणी को कोर्स पेज पर खोलिए">Open this group on the Courses page</a></p>
         </section>
         <section class="group-block" aria-labelledby="cat-6">
           <h2 id="cat-6" data-hi="डिजिटल मार्केटिंग और कमाई">Digital Marketing and Earning</h2>
@@ -171,7 +177,7 @@
             <li><a href="course-affiliate-marketing-complete.html">Affiliate Marketing Complete</a></li>
             <li><a href="course-freelancing-complete.html">Freelancing Complete</a></li>
           </ul>
-          <p><a href="courses.html#group-6" data-hi="इस श्रेणी को कोर्स पेज पर खोलिए">Open this group on the Courses page</a></p>
+          <p><a href="courses.html?group=digital-marketing-and-earning" data-hi="इस श्रेणी को कोर्स पेज पर खोलिए">Open this group on the Courses page</a></p>
         </section>
         <section class="group-block" aria-labelledby="cat-7">
           <h2 id="cat-7" data-hi="फ़ाइनेंस और शेयर बाज़ार">Finance and Stock Market</h2>
@@ -184,7 +190,7 @@
             <li><a href="course-technical-analysis.html">Technical Analysis</a></li>
             <li><a href="course-mutual-funds-reits-invits-and-etfs.html">Mutual Funds, REITs, InvITs and ETFs</a></li>
           </ul>
-          <p><a href="courses.html#group-7" data-hi="इस श्रेणी को कोर्स पेज पर खोलिए">Open this group on the Courses page</a></p>
+          <p><a href="courses.html?group=finance-and-stock-market" data-hi="इस श्रेणी को कोर्स पेज पर खोलिए">Open this group on the Courses page</a></p>
         </section>
         <section class="group-block" aria-labelledby="cat-8">
           <h2 id="cat-8" data-hi="करियर">Career</h2>
@@ -195,7 +201,7 @@
             <li><a href="course-google-workspace-gmail-drive-docs-sheets.html">Google Workspace (Gmail, Drive, Docs, Sheets)</a></li>
             <li><a href="course-management-skills.html">Management Skills</a></li>
           </ul>
-          <p><a href="courses.html#group-8" data-hi="इस श्रेणी को कोर्स पेज पर खोलिए">Open this group on the Courses page</a></p>
+          <p><a href="courses.html?group=career" data-hi="इस श्रेणी को कोर्स पेज पर खोलिए">Open this group on the Courses page</a></p>
         </section>
         <section class="group-block" aria-labelledby="cat-9">
           <h2 id="cat-9" data-hi="व्यवसाय">Business</h2>
@@ -203,7 +209,7 @@
           <ul role="list" class="group-courses">
             <li><a href="course-business-start-up-for-visually-impaired.html">Business Start-up for Visually Impaired</a></li>
           </ul>
-          <p><a href="courses.html#group-9" data-hi="इस श्रेणी को कोर्स पेज पर खोलिए">Open this group on the Courses page</a></p>
+          <p><a href="courses.html?group=business" data-hi="इस श्रेणी को कोर्स पेज पर खोलिए">Open this group on the Courses page</a></p>
         </section>
       </div>  </div>
 </main>
@@ -211,8 +217,23 @@
   <div class="wrap">
     <div class="footer-grid">
       <div>
-        <p class="footer-title">Accessible Study Hub</p>
-        <p><span data-hi="भारत भर में ऑनलाइन। ईमेल ">Online across India. Email </span><a class="footer-email" href="mailto:accessiblestudyhub@gmail.com">accessiblestudyhub@gmail.com</a></p>
+        <h2 id="explore" class="footer-heading" data-hi="देखिए">Explore</h2>
+        <ul role="list" class="footer-links">
+          <li><a href="index.html" data-hi="होम">Home</a></li>
+          <li><a href="courses.html" data-hi="कोर्स">Courses</a></li>
+          <li><a href="categories.html" data-hi="श्रेणियाँ">Categories</a></li>
+          <li><a href="workshop.html" data-hi="वर्कशॉप">Workshops</a></li>
+          <li><a href="blog.html" data-hi="ब्लॉग">Blog</a></li>
+        </ul>
+      </div>
+      <div>
+        <h2 id="your-account" class="footer-heading" data-hi="आपका खाता">Your account</h2>
+        <ul role="list" class="footer-links">
+          <li><a href="account.html" data-hi="लॉग इन">Log in</a></li>
+          <li><a href="account.html#create" data-hi="साइन अप">Sign up</a></li>
+          <li><a href="registrations.html" data-hi="रजिस्ट्रेशन">Registrations</a></li>
+          <li><a href="downloadtheapp.html" data-hi="ऐप डाउनलोड करें">Download the app</a></li>
+        </ul>
       </div>
       <div>
         <h2 id="policies-and-accessibility" class="footer-heading" data-hi="नीति और सुगम्यता">Policies and accessibility</h2>
@@ -220,17 +241,22 @@
           <li><a href="accessibilitystatement.html" data-hi="एक्सेसिबिलिटी विवरण">Accessibility Statement</a></li>
           <li><a href="privacypolicy.html" data-hi="गोपनीयता नीति">Privacy Policy</a></li>
           <li><a href="termsandconditions.html" data-hi="नियम और शर्तें">Terms and Conditions</a></li>
+          <li><a href="deleteaccount.html" data-hi="अपना खाता मिटाइए">Delete your account</a></li>
         </ul>
         <p data-hi="यह साइट WCAG 2.2 स्तर AA को पूरा करने का लक्ष्य रखती है।">This site aims to meet WCAG 2.2 Level AA.</p>
       </div>
       <div>
-        <h2 id="find-us" class="footer-heading" data-hi="हमें यहाँ खोजिए">Find us</h2>
+        <h2 id="connect-and-support" class="footer-heading" data-hi="संपर्क और सहायता">Connect and support</h2>
         <ul role="list" class="footer-links">
-          <li><a href="https://youtube.com/@accessiblestudyhub" rel="noopener" data-hi="Accessible Study Hub YouTube पर">Accessible Study Hub on YouTube</a></li>
-          <li><a href="https://www.linkedin.com/in/vishal-jain-analyst" rel="noopener" data-hi="Vishal Jain LinkedIn पर">Vishal Jain on LinkedIn</a></li>
+          <li><a class="footer-email" href="mailto:accessiblestudyhub@gmail.com">accessiblestudyhub@gmail.com</a></li>
+          <li><a href="contactus.html" data-hi="संपर्क करें">Contact us</a></li>
+          <li><a href="https://youtube.com/@accessiblestudyhub" rel="noopener">YouTube<span class="visually-hidden"> <span data-hi="बाहरी साइट">(external site)</span></span></a></li>
+          <li><a href="https://www.linkedin.com/in/vishal-jain-analyst" rel="noopener">LinkedIn<span class="visually-hidden"> <span data-hi="बाहरी साइट">(external site)</span></span></a></li>
         </ul>
+        <p data-hi="हैदराबाद, तेलंगाना, भारत। भारत भर में ऑनलाइन।">Hyderabad, Telangana, India. Online across India.</p>
       </div>
     </div>
+    <p class="footer-stamp"><span data-hi="वेबसाइट का स्वामित्व और रखरखाव Accessible Study Hub, हैदराबाद के पास है। अंतिम अद्यतन: 02 Jan 2027। सुगम्यता की समस्याओं की पुष्टि 24 घंटे में की जाती है।">Website owned and maintained by Accessible Study Hub, Hyderabad. Last updated: 02 Jan 2027. Accessibility issues acknowledged in 24 hours.</span></p>
   </div>
 </footer>
     <section id="a11y-panel" class="a11y-panel" aria-labelledby="a11y-panel-title" hidden>

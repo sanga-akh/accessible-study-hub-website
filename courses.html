@@ -45,7 +45,20 @@
 </script>
 </head>
 <body>
-<a class="skip-link" href="#main">Skip to main content</a>
+<a class="skip-link" href="#main" data-hi="मुख्य सामग्री पर जाएँ">Skip to main content</a>
+<a class="skip-link skip-link-second" href="#site-search" data-hi="खोज पर जाएँ">Skip to search</a>
+<div class="utility-bar">
+  <div class="wrap utility-inner">
+    <div class="lang-switch">
+      <label class="lang-label" for="lang-select" data-hi="भाषा">Language</label>
+      <select id="lang-select" name="language">
+        <option value="en" lang="en">English</option>
+        <option value="hi" lang="hi">हिंदी</option>
+      </select>
+    </div>
+    <noscript><p class="lang-noscript">The Hindi choice needs JavaScript. Without it these pages are in English.</p></noscript>      <button type="button" id="a11y-toggle" class="a11y-toggle" aria-expanded="false" aria-controls="a11y-panel" data-hi="सुगमता">Accessibility</button>
+  </div>
+</div>
 <header class="site-header">
   <div class="wrap">
     <div class="header-top">
@@ -68,16 +81,9 @@
         <li><a href="contactus.html" data-hi="संपर्क करें">Contact us</a></li>
         <li id="menu-dashboard" hidden><a href="account.html" data-hi="डैशबोर्ड">Dashboard</a></li>
           </ul>
-      <button type="button" id="a11y-toggle" class="a11y-toggle" aria-expanded="false" aria-controls="a11y-panel" data-hi="सुगमता">Accessibility</button>
+
       <div class="header-row-two">
-    <div class="lang-switch">
-      <label class="lang-label" for="lang-select" data-hi="भाषा">Language</label>
-      <select id="lang-select" name="language">
-        <option value="en" lang="en">English</option>
-        <option value="hi" lang="hi">हिंदी</option>
-      </select>
-    </div>
-    <noscript><p class="lang-noscript">The Hindi choice needs JavaScript. Without it these pages are in English.</p></noscript>        <form class="site-search" role="search" action="search.html" method="get">
+        <form class="site-search" role="search" action="search.html" method="get">
           <label class="site-search-label" for="site-search" data-hi="इस साइट में खोजें">Search this site</label>
           <div class="site-search-row">
             <input id="site-search" name="q" type="search" autocomplete="off" data-aria-hi="इस साइट में खोजें">
@@ -98,6 +104,15 @@
             </div>
 <p data-hi="कुछ शब्द हिंदी में भी अंग्रेज़ी में रहते हैं, क्योंकि सीखने वाले इन्हीं नामों से काम करते हैं: prompt (जो काम आप AI को देते हैं), chart (चित्र), table (तालिका), dashboard (एक पेज पर सारी जानकारी), spreadsheet (हिसाब की शीट)।">Some words stay in English on the Hindi pages, because that is how learners say them: prompt (the instruction you give an AI), chart (a picture of the numbers), table (rows and columns of data), dashboard (one page with the whole picture), spreadsheet (a sheet of figures).</p>
       <p data-hi="इस पेज का हर कोर्स रजिस्ट्रेशन के लिए खुला है। हर कोर्स पेज पर ऊपर और आख़िर में रजिस्टर ब्लॉक है।">Every course on this page is open for registration. Each course page has a register block at the top and another at the end.</p>
+
+      <nav class="on-this-page" aria-labelledby="on-this-page-title">
+        <h2 id="on-this-page-title" data-hi="इस पेज पर">On this page</h2>
+        <ul role="list">
+          <li><a href="#find-a-course" data-target="find-a-course" data-hi="कोर्स खोजें">Find a course</a></li>
+          <li><a href="#prices-and-payment" data-target="prices-and-payment" data-hi="कीमतें और भुगतान">Prices and payment</a></li>
+          <li><a href="#how-this-page-was-checked" data-target="how-this-page-was-checked" data-hi="यह पेज कैसे जाँचा गया">How this page was checked</a></li>
+        </ul>
+      </nav>
 
       <section aria-labelledby="find-a-course">
       <h2 id="find-a-course" data-hi="कोर्स खोजें">Find a course</h2>
@@ -133,6 +148,7 @@
           </div>
           <p class="form-field"><button type="button" id="filter-reset" class="secondary" data-hi="सभी कोर्स दिखाएँ">Show all courses</button></p>
         </div>
+        <p class="filter-note" data-hi="जब आप समूह या स्तर चुनते हैं, वही चुनाव इस पेज के पते में जुड़ जाता है। उस पते को कॉपी करके किसी को भेजिए: वह उसी छँटाई के साथ खुलेगा।">When you choose a group or a level, the choice is added to this page's address. Copy that address and send it to someone: it opens with the same filter.</p>
         <p id="filter-status" role="status" data-live="true">Showing all 45 courses.</p>
       </form>
       <noscript>
@@ -876,8 +892,23 @@
   <div class="wrap">
     <div class="footer-grid">
       <div>
-        <p class="footer-title">Accessible Study Hub</p>
-        <p><span data-hi="भारत भर में ऑनलाइन। ईमेल ">Online across India. Email </span><a class="footer-email" href="mailto:accessiblestudyhub@gmail.com">accessiblestudyhub@gmail.com</a></p>
+        <h2 id="explore" class="footer-heading" data-hi="देखिए">Explore</h2>
+        <ul role="list" class="footer-links">
+          <li><a href="index.html" data-hi="होम">Home</a></li>
+          <li><a href="courses.html" data-hi="कोर्स">Courses</a></li>
+          <li><a href="categories.html" data-hi="श्रेणियाँ">Categories</a></li>
+          <li><a href="workshop.html" data-hi="वर्कशॉप">Workshops</a></li>
+          <li><a href="blog.html" data-hi="ब्लॉग">Blog</a></li>
+        </ul>
+      </div>
+      <div>
+        <h2 id="your-account" class="footer-heading" data-hi="आपका खाता">Your account</h2>
+        <ul role="list" class="footer-links">
+          <li><a href="account.html" data-hi="लॉग इन">Log in</a></li>
+          <li><a href="account.html#create" data-hi="साइन अप">Sign up</a></li>
+          <li><a href="registrations.html" data-hi="रजिस्ट्रेशन">Registrations</a></li>
+          <li><a href="downloadtheapp.html" data-hi="ऐप डाउनलोड करें">Download the app</a></li>
+        </ul>
       </div>
       <div>
         <h2 id="policies-and-accessibility" class="footer-heading" data-hi="नीति और सुगम्यता">Policies and accessibility</h2>
@@ -885,17 +916,22 @@
           <li><a href="accessibilitystatement.html" data-hi="एक्सेसिबिलिटी विवरण">Accessibility Statement</a></li>
           <li><a href="privacypolicy.html" data-hi="गोपनीयता नीति">Privacy Policy</a></li>
           <li><a href="termsandconditions.html" data-hi="नियम और शर्तें">Terms and Conditions</a></li>
+          <li><a href="deleteaccount.html" data-hi="अपना खाता मिटाइए">Delete your account</a></li>
         </ul>
         <p data-hi="यह साइट WCAG 2.2 स्तर AA को पूरा करने का लक्ष्य रखती है।">This site aims to meet WCAG 2.2 Level AA.</p>
       </div>
       <div>
-        <h2 id="find-us" class="footer-heading" data-hi="हमें यहाँ खोजिए">Find us</h2>
+        <h2 id="connect-and-support" class="footer-heading" data-hi="संपर्क और सहायता">Connect and support</h2>
         <ul role="list" class="footer-links">
-          <li><a href="https://youtube.com/@accessiblestudyhub" rel="noopener" data-hi="Accessible Study Hub YouTube पर">Accessible Study Hub on YouTube</a></li>
-          <li><a href="https://www.linkedin.com/in/vishal-jain-analyst" rel="noopener" data-hi="Vishal Jain LinkedIn पर">Vishal Jain on LinkedIn</a></li>
+          <li><a class="footer-email" href="mailto:accessiblestudyhub@gmail.com">accessiblestudyhub@gmail.com</a></li>
+          <li><a href="contactus.html" data-hi="संपर्क करें">Contact us</a></li>
+          <li><a href="https://youtube.com/@accessiblestudyhub" rel="noopener">YouTube<span class="visually-hidden"> <span data-hi="बाहरी साइट">(external site)</span></span></a></li>
+          <li><a href="https://www.linkedin.com/in/vishal-jain-analyst" rel="noopener">LinkedIn<span class="visually-hidden"> <span data-hi="बाहरी साइट">(external site)</span></span></a></li>
         </ul>
+        <p data-hi="हैदराबाद, तेलंगाना, भारत। भारत भर में ऑनलाइन।">Hyderabad, Telangana, India. Online across India.</p>
       </div>
     </div>
+    <p class="footer-stamp"><span data-hi="वेबसाइट का स्वामित्व और रखरखाव Accessible Study Hub, हैदराबाद के पास है। अंतिम अद्यतन: 02 Jan 2027। सुगम्यता की समस्याओं की पुष्टि 24 घंटे में की जाती है।">Website owned and maintained by Accessible Study Hub, Hyderabad. Last updated: 02 Jan 2027. Accessibility issues acknowledged in 24 hours.</span></p>
   </div>
 </footer>
     <section id="a11y-panel" class="a11y-panel" aria-labelledby="a11y-panel-title" hidden>

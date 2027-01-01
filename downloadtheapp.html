@@ -45,7 +45,20 @@
 </script>
 </head>
 <body>
-<a class="skip-link" href="#main">Skip to main content</a>
+<a class="skip-link" href="#main" data-hi="मुख्य सामग्री पर जाएँ">Skip to main content</a>
+<a class="skip-link skip-link-second" href="#site-search" data-hi="खोज पर जाएँ">Skip to search</a>
+<div class="utility-bar">
+  <div class="wrap utility-inner">
+    <div class="lang-switch">
+      <label class="lang-label" for="lang-select" data-hi="भाषा">Language</label>
+      <select id="lang-select" name="language">
+        <option value="en" lang="en">English</option>
+        <option value="hi" lang="hi">हिंदी</option>
+      </select>
+    </div>
+    <noscript><p class="lang-noscript">The Hindi choice needs JavaScript. Without it these pages are in English.</p></noscript>      <button type="button" id="a11y-toggle" class="a11y-toggle" aria-expanded="false" aria-controls="a11y-panel" data-hi="सुगमता">Accessibility</button>
+  </div>
+</div>
 <header class="site-header">
   <div class="wrap">
     <div class="header-top">
@@ -68,16 +81,9 @@
         <li><a href="contactus.html" data-hi="संपर्क करें">Contact us</a></li>
         <li id="menu-dashboard" hidden><a href="account.html" data-hi="डैशबोर्ड">Dashboard</a></li>
           </ul>
-      <button type="button" id="a11y-toggle" class="a11y-toggle" aria-expanded="false" aria-controls="a11y-panel" data-hi="सुगमता">Accessibility</button>
+
       <div class="header-row-two">
-    <div class="lang-switch">
-      <label class="lang-label" for="lang-select" data-hi="भाषा">Language</label>
-      <select id="lang-select" name="language">
-        <option value="en" lang="en">English</option>
-        <option value="hi" lang="hi">हिंदी</option>
-      </select>
-    </div>
-    <noscript><p class="lang-noscript">The Hindi choice needs JavaScript. Without it these pages are in English.</p></noscript>        <form class="site-search" role="search" action="search.html" method="get">
+        <form class="site-search" role="search" action="search.html" method="get">
           <label class="site-search-label" for="site-search" data-hi="इस साइट में खोजें">Search this site</label>
           <div class="site-search-row">
             <input id="site-search" name="q" type="search" autocomplete="off" data-aria-hi="इस साइट में खोजें">
@@ -113,11 +119,23 @@
       <p data-hi="डाउनलोड GitHub से आता है, जहाँ ऐप के रिलीज़ रखे जाते हैं। यह सीधे ऐप फ़ाइल का डाउनलोड है, कोई स्टोर पेज नहीं।">The download comes from GitHub, where the app's releases are kept. It is a direct download of the app file, not a store page.</p>
 
       <h3 id="how-to-install-it" data-hi="इंस्टॉल कैसे करें">How to install it</h3>
-      <ol>
-        <li data-hi="ऊपर दिया लिंक अपने Android फ़ोन पर खोलें और फ़ाइल डाउनलोड करें।">Open the link above on your Android phone and download the file.</li>
-        <li data-hi="डाउनलोड की गई फ़ाइल को नोटिफ़िकेशन से या Downloads फ़ोल्डर से खोलें।">Open the downloaded file from your notifications or from your Downloads folder.</li>
-        <li data-hi="Android पूछेगा कि क्या आप इस स्रोत को ऐप इंस्टॉल करने की अनुमति देते हैं। जिस ऐप से आप इंस्टॉल कर रहे हैं उसे अनुमति दें, जैसे Chrome या Files।">Android will ask whether you allow this source to install apps. Allow it for the app you are installing from, such as Chrome or Files.</li>
-        <li data-hi="Install पर टैप करें, फिर Open पर।">Tap Install, then Open.</li>
+      <p class="app-badge"><span data-hi="जाँचा गया संस्करण ">Version checked </span><strong>1.10.105</strong><span data-hi=", 1 जनवरी 2027 को प्रकाशित, इस पेज के 02 Jan 2027 के संस्करण में।">, published 1 January 2027, on this page of 02 Jan 2027.</span></p>
+      <ol class="install-steps">
+        <li>
+          <p class="step-number" data-hi="चरण 1">Step 1</p>
+          <h4 data-hi="फ़ाइल डाउनलोड करें">Download the file</h4>
+          <p data-hi="ऊपर दिया लिंक अपने Android फ़ोन पर खोलें और फ़ाइल डाउनलोड करें। फिर उसे नोटिफ़िकेशन से या Downloads फ़ोल्डर से खोलें।">Open the link above on your Android phone and download the file. Then open it from your notifications or from your Downloads folder.</p>
+        </li>
+        <li>
+          <p class="step-number" data-hi="चरण 2">Step 2</p>
+          <h4 data-hi="इंस्टॉल की अनुमति दें">Allow the install</h4>
+          <p data-hi="Android पूछेगा कि क्या आप इस स्रोत को ऐप इंस्टॉल करने की अनुमति देते हैं। जिस ऐप से आप इंस्टॉल कर रहे हैं उसे अनुमति दें, जैसे Chrome या Files, फिर Install पर टैप करें और फिर Open पर।">Android will ask whether you allow this source to install apps. Allow it for the app you are installing from, such as Chrome or Files, then tap Install, and then Open.</p>
+        </li>
+        <li>
+          <p class="step-number" data-hi="चरण 3">Step 3</p>
+          <h4 data-hi="उसी खाते से साइन इन करें">Sign in with the same account</h4>
+          <p><span data-hi="वही ईमेल पता और पासवर्ड इस्तेमाल कीजिए जो इस वेबसाइट पर है। नीचे ">Use the same email address and password you use on this website. The section below, </span><a href="#the-same-account-in-both-places" data-hi="दोनों जगह एक ही खाता">The same account in both places</a><span data-hi=", बताता है कि यह कैसे चलता है।">, explains how that works.</span></p>
+        </li>
       </ol>
       <p data-hi="आगे के संस्करण भी इसी तरह इंस्टॉल होते हैं। ऐप खुद भी अपडेट जाँचता है और नया संस्करण तैयार होने पर बताता है।">Later versions can be installed the same way. The app also checks for updates itself and tells you when a new version is ready.</p>
 
@@ -132,8 +150,23 @@
   <div class="wrap">
     <div class="footer-grid">
       <div>
-        <p class="footer-title">Accessible Study Hub</p>
-        <p><span data-hi="भारत भर में ऑनलाइन। ईमेल ">Online across India. Email </span><a class="footer-email" href="mailto:accessiblestudyhub@gmail.com">accessiblestudyhub@gmail.com</a></p>
+        <h2 id="explore" class="footer-heading" data-hi="देखिए">Explore</h2>
+        <ul role="list" class="footer-links">
+          <li><a href="index.html" data-hi="होम">Home</a></li>
+          <li><a href="courses.html" data-hi="कोर्स">Courses</a></li>
+          <li><a href="categories.html" data-hi="श्रेणियाँ">Categories</a></li>
+          <li><a href="workshop.html" data-hi="वर्कशॉप">Workshops</a></li>
+          <li><a href="blog.html" data-hi="ब्लॉग">Blog</a></li>
+        </ul>
+      </div>
+      <div>
+        <h2 id="your-account" class="footer-heading" data-hi="आपका खाता">Your account</h2>
+        <ul role="list" class="footer-links">
+          <li><a href="account.html" data-hi="लॉग इन">Log in</a></li>
+          <li><a href="account.html#create" data-hi="साइन अप">Sign up</a></li>
+          <li><a href="registrations.html" data-hi="रजिस्ट्रेशन">Registrations</a></li>
+          <li><a href="downloadtheapp.html" data-hi="ऐप डाउनलोड करें">Download the app</a></li>
+        </ul>
       </div>
       <div>
         <h2 id="policies-and-accessibility" class="footer-heading" data-hi="नीति और सुगम्यता">Policies and accessibility</h2>
@@ -141,17 +174,22 @@
           <li><a href="accessibilitystatement.html" data-hi="एक्सेसिबिलिटी विवरण">Accessibility Statement</a></li>
           <li><a href="privacypolicy.html" data-hi="गोपनीयता नीति">Privacy Policy</a></li>
           <li><a href="termsandconditions.html" data-hi="नियम और शर्तें">Terms and Conditions</a></li>
+          <li><a href="deleteaccount.html" data-hi="अपना खाता मिटाइए">Delete your account</a></li>
         </ul>
         <p data-hi="यह साइट WCAG 2.2 स्तर AA को पूरा करने का लक्ष्य रखती है।">This site aims to meet WCAG 2.2 Level AA.</p>
       </div>
       <div>
-        <h2 id="find-us" class="footer-heading" data-hi="हमें यहाँ खोजिए">Find us</h2>
+        <h2 id="connect-and-support" class="footer-heading" data-hi="संपर्क और सहायता">Connect and support</h2>
         <ul role="list" class="footer-links">
-          <li><a href="https://youtube.com/@accessiblestudyhub" rel="noopener" data-hi="Accessible Study Hub YouTube पर">Accessible Study Hub on YouTube</a></li>
-          <li><a href="https://www.linkedin.com/in/vishal-jain-analyst" rel="noopener" data-hi="Vishal Jain LinkedIn पर">Vishal Jain on LinkedIn</a></li>
+          <li><a class="footer-email" href="mailto:accessiblestudyhub@gmail.com">accessiblestudyhub@gmail.com</a></li>
+          <li><a href="contactus.html" data-hi="संपर्क करें">Contact us</a></li>
+          <li><a href="https://youtube.com/@accessiblestudyhub" rel="noopener">YouTube<span class="visually-hidden"> <span data-hi="बाहरी साइट">(external site)</span></span></a></li>
+          <li><a href="https://www.linkedin.com/in/vishal-jain-analyst" rel="noopener">LinkedIn<span class="visually-hidden"> <span data-hi="बाहरी साइट">(external site)</span></span></a></li>
         </ul>
+        <p data-hi="हैदराबाद, तेलंगाना, भारत। भारत भर में ऑनलाइन।">Hyderabad, Telangana, India. Online across India.</p>
       </div>
     </div>
+    <p class="footer-stamp"><span data-hi="वेबसाइट का स्वामित्व और रखरखाव Accessible Study Hub, हैदराबाद के पास है। अंतिम अद्यतन: 02 Jan 2027। सुगम्यता की समस्याओं की पुष्टि 24 घंटे में की जाती है।">Website owned and maintained by Accessible Study Hub, Hyderabad. Last updated: 02 Jan 2027. Accessibility issues acknowledged in 24 hours.</span></p>
   </div>
 </footer>
     <section id="a11y-panel" class="a11y-panel" aria-labelledby="a11y-panel-title" hidden>

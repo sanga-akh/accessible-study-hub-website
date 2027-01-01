@@ -45,7 +45,20 @@
 </script>
 </head>
 <body>
-<a class="skip-link" href="#main">Skip to main content</a>
+<a class="skip-link" href="#main" data-hi="मुख्य सामग्री पर जाएँ">Skip to main content</a>
+<a class="skip-link skip-link-second" href="#site-search" data-hi="खोज पर जाएँ">Skip to search</a>
+<div class="utility-bar">
+  <div class="wrap utility-inner">
+    <div class="lang-switch">
+      <label class="lang-label" for="lang-select" data-hi="भाषा">Language</label>
+      <select id="lang-select" name="language">
+        <option value="en" lang="en">English</option>
+        <option value="hi" lang="hi">हिंदी</option>
+      </select>
+    </div>
+    <noscript><p class="lang-noscript">The Hindi choice needs JavaScript. Without it these pages are in English.</p></noscript>      <button type="button" id="a11y-toggle" class="a11y-toggle" aria-expanded="false" aria-controls="a11y-panel" data-hi="सुगमता">Accessibility</button>
+  </div>
+</div>
 <header class="site-header">
   <div class="wrap">
     <div class="header-top">
@@ -68,16 +81,9 @@
         <li><a href="contactus.html" data-hi="संपर्क करें">Contact us</a></li>
         <li id="menu-dashboard" hidden><a href="account.html" data-hi="डैशबोर्ड">Dashboard</a></li>
           </ul>
-      <button type="button" id="a11y-toggle" class="a11y-toggle" aria-expanded="false" aria-controls="a11y-panel" data-hi="सुगमता">Accessibility</button>
+
       <div class="header-row-two">
-    <div class="lang-switch">
-      <label class="lang-label" for="lang-select" data-hi="भाषा">Language</label>
-      <select id="lang-select" name="language">
-        <option value="en" lang="en">English</option>
-        <option value="hi" lang="hi">हिंदी</option>
-      </select>
-    </div>
-    <noscript><p class="lang-noscript">The Hindi choice needs JavaScript. Without it these pages are in English.</p></noscript>        <form class="site-search" role="search" action="search.html" method="get">
+        <form class="site-search" role="search" action="search.html" method="get">
           <label class="site-search-label" for="site-search" data-hi="इस साइट में खोजें">Search this site</label>
           <div class="site-search-row">
             <input id="site-search" name="q" type="search" autocomplete="off" data-aria-hi="इस साइट में खोजें">
@@ -97,6 +103,19 @@
       <p class="lead" data-hi="Accessible Study Hub उन लोगों के लिए बना है जो अपने कानों से पढ़ते हैं। यह विवरण इस वेबसाइट, accessiblestudyhub.in, के बारे में है।">Accessible Study Hub is built for people who read with their ears. This statement covers this website, accessiblestudyhub.in.</p>
             </div>
 <p data-hi="यह साइट जिन स्क्रीन रीडर के लिए बनी है वे हैं कंप्यूटर पर NVDA और JAWS, और Android फ़ोन पर TalkBack। यही हमारे पाठक हैं, और इस साइट का हर फ़ैसला उन्हीं को ध्यान में रखकर लिया गया है।">The screen readers this site is built for are NVDA and JAWS on a computer, and TalkBack on an Android phone. That is the audience, and it is what every choice on this site is aimed at.</p>
+
+      <nav class="on-this-page" aria-labelledby="on-this-page-title">
+        <h2 id="on-this-page-title" data-hi="इस पेज पर">On this page</h2>
+        <ul role="list">
+          <li><a href="#conformance-target" data-target="conformance-target" data-hi="अनुरूपता का लक्ष्य">Conformance target</a></li>
+          <li><a href="#what-this-site-does" data-target="what-this-site-does" data-hi="यह साइट क्या करती है">What this site does</a></li>
+          <li><a href="#how-this-site-was-checked" data-target="how-this-site-was-checked" data-hi="इस साइट की जाँच कैसे की गई">How this site was checked</a></li>
+          <li><a href="#screen-reader-testing" data-target="screen-reader-testing" data-hi="स्क्रीन रीडर से जाँच">Screen reader testing</a></li>
+          <li><a href="#known-limitations" data-target="known-limitations" data-hi="ज्ञात कमियाँ">Known limitations</a></li>
+          <li><a href="#reporting-a-problem" data-target="reporting-a-problem" data-hi="समस्या बताना">Reporting a problem</a></li>
+          <li><a href="#statement-date" data-target="statement-date" data-hi="इस विवरण की तारीख">Date of this statement</a></li>
+        </ul>
+      </nav>
 
       <h2 id="conformance-target"><span data-hi="अनुरूपता का लक्ष्य">Conformance target</span></h2>
       <p data-hi="यह वेबसाइट WCAG 2.2 स्तर AA को पूरा करने के लिए बनाई गई है, जो World Wide Web Consortium की Web Content Accessibility Guidelines हैं। जहाँ बिना पेज को कठिन बनाए आगे जाना संभव है, हम जाते हैं।">This website is built to meet WCAG 2.2 Level AA, the Web Content Accessibility Guidelines from the World Wide Web Consortium. Where we can go further without making a page harder to use, we do.</p>
@@ -142,7 +161,7 @@
       <p><span data-hi="अगर कोई पेज या कोर्स आपके इस्तेमाल किए जाने वाले टूल के साथ ठीक से काम नहीं करता, तो ">If any page or course doesn&#x27;t work well with the tools you use, write to </span><a href="mailto:accessiblestudyhub@gmail.com">accessiblestudyhub@gmail.com</a><span data-hi=" पर पेज और सहायक तकनीक के साथ लिखिए — हम सुगम्यता की गड़बड़ियों को सबसे पहले ठीक करते हैं।"> with the page and assistive technology involved — we prioritize accessibility fixes.</span></p>
       <p data-hi="कृपया पेज का नाम, आप क्या करना चाह रहे थे, उसकी जगह क्या हुआ, और आप कौन सा स्क्रीन रीडर और ब्राउज़र इस्तेमाल करते हैं, यह बताइए। हम 24 घंटे के भीतर पुष्टि करते हैं और 15 दिन में सुगम्यता की गड़बड़ियाँ ठीक करने का प्रयास करते हैं।">Please tell us the page by name, what you were trying to do, what happened instead, and the screen reader and browser you use. We acknowledge within 24 hours and aim to fix accessibility faults within 15 days.</p>
 
-      <h2 id="date-of-this-statement" data-hi="इस विवरण की तारीख">Date of this statement</h2>
+      <h2 id="statement-date" data-hi="इस विवरण की तारीख">Date of this statement</h2>
       <p data-hi="यह विवरण अंतिम बार 1 जनवरी 2027 को अद्यतन किया गया और उसी दिन की वेबसाइट का वर्णन करता है।">This statement was last updated on 1 January 2027 and describes the website as it is on that date.</p>
   </div>
 </main>
@@ -150,8 +169,23 @@
   <div class="wrap">
     <div class="footer-grid">
       <div>
-        <p class="footer-title">Accessible Study Hub</p>
-        <p><span data-hi="भारत भर में ऑनलाइन। ईमेल ">Online across India. Email </span><a class="footer-email" href="mailto:accessiblestudyhub@gmail.com">accessiblestudyhub@gmail.com</a></p>
+        <h2 id="explore" class="footer-heading" data-hi="देखिए">Explore</h2>
+        <ul role="list" class="footer-links">
+          <li><a href="index.html" data-hi="होम">Home</a></li>
+          <li><a href="courses.html" data-hi="कोर्स">Courses</a></li>
+          <li><a href="categories.html" data-hi="श्रेणियाँ">Categories</a></li>
+          <li><a href="workshop.html" data-hi="वर्कशॉप">Workshops</a></li>
+          <li><a href="blog.html" data-hi="ब्लॉग">Blog</a></li>
+        </ul>
+      </div>
+      <div>
+        <h2 id="your-account" class="footer-heading" data-hi="आपका खाता">Your account</h2>
+        <ul role="list" class="footer-links">
+          <li><a href="account.html" data-hi="लॉग इन">Log in</a></li>
+          <li><a href="account.html#create" data-hi="साइन अप">Sign up</a></li>
+          <li><a href="registrations.html" data-hi="रजिस्ट्रेशन">Registrations</a></li>
+          <li><a href="downloadtheapp.html" data-hi="ऐप डाउनलोड करें">Download the app</a></li>
+        </ul>
       </div>
       <div>
         <h2 id="policies-and-accessibility" class="footer-heading" data-hi="नीति और सुगम्यता">Policies and accessibility</h2>
@@ -159,17 +193,22 @@
           <li><a href="accessibilitystatement.html" data-hi="एक्सेसिबिलिटी विवरण">Accessibility Statement</a></li>
           <li><a href="privacypolicy.html" data-hi="गोपनीयता नीति">Privacy Policy</a></li>
           <li><a href="termsandconditions.html" data-hi="नियम और शर्तें">Terms and Conditions</a></li>
+          <li><a href="deleteaccount.html" data-hi="अपना खाता मिटाइए">Delete your account</a></li>
         </ul>
         <p data-hi="यह साइट WCAG 2.2 स्तर AA को पूरा करने का लक्ष्य रखती है।">This site aims to meet WCAG 2.2 Level AA.</p>
       </div>
       <div>
-        <h2 id="find-us" class="footer-heading" data-hi="हमें यहाँ खोजिए">Find us</h2>
+        <h2 id="connect-and-support" class="footer-heading" data-hi="संपर्क और सहायता">Connect and support</h2>
         <ul role="list" class="footer-links">
-          <li><a href="https://youtube.com/@accessiblestudyhub" rel="noopener" data-hi="Accessible Study Hub YouTube पर">Accessible Study Hub on YouTube</a></li>
-          <li><a href="https://www.linkedin.com/in/vishal-jain-analyst" rel="noopener" data-hi="Vishal Jain LinkedIn पर">Vishal Jain on LinkedIn</a></li>
+          <li><a class="footer-email" href="mailto:accessiblestudyhub@gmail.com">accessiblestudyhub@gmail.com</a></li>
+          <li><a href="contactus.html" data-hi="संपर्क करें">Contact us</a></li>
+          <li><a href="https://youtube.com/@accessiblestudyhub" rel="noopener">YouTube<span class="visually-hidden"> <span data-hi="बाहरी साइट">(external site)</span></span></a></li>
+          <li><a href="https://www.linkedin.com/in/vishal-jain-analyst" rel="noopener">LinkedIn<span class="visually-hidden"> <span data-hi="बाहरी साइट">(external site)</span></span></a></li>
         </ul>
+        <p data-hi="हैदराबाद, तेलंगाना, भारत। भारत भर में ऑनलाइन।">Hyderabad, Telangana, India. Online across India.</p>
       </div>
     </div>
+    <p class="footer-stamp"><span data-hi="वेबसाइट का स्वामित्व और रखरखाव Accessible Study Hub, हैदराबाद के पास है। अंतिम अद्यतन: 02 Jan 2027। सुगम्यता की समस्याओं की पुष्टि 24 घंटे में की जाती है।">Website owned and maintained by Accessible Study Hub, Hyderabad. Last updated: 02 Jan 2027. Accessibility issues acknowledged in 24 hours.</span></p>
   </div>
 </footer>
     <section id="a11y-panel" class="a11y-panel" aria-labelledby="a11y-panel-title" hidden>

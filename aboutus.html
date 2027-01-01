@@ -63,7 +63,20 @@
 </script>
 </head>
 <body>
-<a class="skip-link" href="#main">Skip to main content</a>
+<a class="skip-link" href="#main" data-hi="मुख्य सामग्री पर जाएँ">Skip to main content</a>
+<a class="skip-link skip-link-second" href="#site-search" data-hi="खोज पर जाएँ">Skip to search</a>
+<div class="utility-bar">
+  <div class="wrap utility-inner">
+    <div class="lang-switch">
+      <label class="lang-label" for="lang-select" data-hi="भाषा">Language</label>
+      <select id="lang-select" name="language">
+        <option value="en" lang="en">English</option>
+        <option value="hi" lang="hi">हिंदी</option>
+      </select>
+    </div>
+    <noscript><p class="lang-noscript">The Hindi choice needs JavaScript. Without it these pages are in English.</p></noscript>      <button type="button" id="a11y-toggle" class="a11y-toggle" aria-expanded="false" aria-controls="a11y-panel" data-hi="सुगमता">Accessibility</button>
+  </div>
+</div>
 <header class="site-header">
   <div class="wrap">
     <div class="header-top">
@@ -86,16 +99,9 @@
         <li><a href="contactus.html" data-hi="संपर्क करें">Contact us</a></li>
         <li id="menu-dashboard" hidden><a href="account.html" data-hi="डैशबोर्ड">Dashboard</a></li>
           </ul>
-      <button type="button" id="a11y-toggle" class="a11y-toggle" aria-expanded="false" aria-controls="a11y-panel" data-hi="सुगमता">Accessibility</button>
+
       <div class="header-row-two">
-    <div class="lang-switch">
-      <label class="lang-label" for="lang-select" data-hi="भाषा">Language</label>
-      <select id="lang-select" name="language">
-        <option value="en" lang="en">English</option>
-        <option value="hi" lang="hi">हिंदी</option>
-      </select>
-    </div>
-    <noscript><p class="lang-noscript">The Hindi choice needs JavaScript. Without it these pages are in English.</p></noscript>        <form class="site-search" role="search" action="search.html" method="get">
+        <form class="site-search" role="search" action="search.html" method="get">
           <label class="site-search-label" for="site-search" data-hi="इस साइट में खोजें">Search this site</label>
           <div class="site-search-row">
             <input id="site-search" name="q" type="search" autocomplete="off" data-aria-hi="इस साइट में खोजें">
@@ -116,6 +122,22 @@
 
             </div>
 <p data-hi="हम विशाल जैन और संगाराम चौधरी हैं। यह शुरुआत अप्रैल 2021 में एक WhatsApp समूह से हुई थी, जिसमें 20 सदस्य थे और जो उस डिजिटल दुनिया के तौर-तरीके बाँट रहे थे जो उनके लिए नहीं बनी थी। वह समुदाय आज तीन WhatsApp समूहों में 4,500 से अधिक लोगों का है, और कोर्स उन्हीं सवालों से बने जो बार-बार पूछे जाते थे।">We are Vishal Jain and Sanga Ram Chaudhary. The venture grew out of a WhatsApp group that started in April 2021 with 20 members, sharing tips about a digital world that was not built for them. That community is now more than 4,500 people across three WhatsApp groups, and the courses came out of the questions they kept asking.</p>
+
+      <nav class="on-this-page" aria-labelledby="on-this-page-title">
+        <h2 id="on-this-page-title" data-hi="इस पेज पर">On this page</h2>
+        <ul role="list">
+          <li><a href="#who-runs-it" data-target="who-runs-it" data-hi="इसे कौन चलाता है">Who runs it</a></li>
+          <li><a href="#what-we-teach" data-target="what-we-teach" data-hi="हम क्या पढ़ाते हैं">What we teach</a></li>
+          <li><a href="#how-a-class-works" data-target="how-a-class-works" data-hi="क्लास कैसे चलती है">How a class works</a></li>
+          <li><a href="#four-ways" data-target="four-ways" data-hi="कोर्स करने के चार तरीके">Four ways to take a course</a></li>
+          <li><a href="#what-you-can-count-on" data-target="what-you-can-count-on" data-hi="आप किन बातों पर भरोसा कर सकते हैं">What you can count on</a></li>
+          <li><a href="#who-it-is-for" data-target="who-it-is-for" data-hi="यह किसके लिए है">Who it is for</a></li>
+          <li><a href="#the-community" data-target="the-community" data-hi="समुदाय">The community</a></li>
+          <li><a href="#what-we-do-not-do" data-target="what-we-do-not-do" data-hi="हम क्या नहीं करते">What we do not do</a></li>
+          <li><a href="#where-we-are" data-target="where-we-are" data-hi="हम कहाँ हैं">Where we are</a></li>
+          <li><a href="#start-here" data-target="start-here" data-hi="यहाँ से शुरू करें">Start here</a></li>
+        </ul>
+      </nav>
 
       <h2 id="who-runs-it" data-hi="इसे कौन चलाता है">Who runs it</h2>
 
@@ -153,6 +175,47 @@
         <li data-hi="हर कोर्स में एक मुफ़्त डेमो क्लास, ताकि पैसे देने से पहले एक पाठ सुन सकें।">One free demo class per course, so you can hear a lesson before you pay for one.</li>
       </ul>
 
+      <h2 id="four-ways" data-hi="कोर्स करने के चार तरीके">Four ways to take a course</h2>
+      <p data-hi="ये चारों तरीके ऊपर बताए गए हैं, यहाँ एक जगह पर। कोई नई बात नहीं जोड़ी गई है।">All four are described above; this is the same four in one place. Nothing new is added here.</p>
+      <ul class="card-grid format-grid" role="list">
+        <li class="format-card">
+          <h3 id="live-group-class" data-hi="समूह के साथ लाइव क्लास">Live group class</h3>
+          <p data-hi="एक घंटा, सोमवार से शुक्रवार, क्लास में 12 से 15 विद्यार्थी।">One hour, Monday to Friday, with 12 to 15 students in the class.</p>
+          <p class="card-link"><a href="courses.html" data-hi="कोर्स और उनकी लाइव कीमतें देखिए">See the courses and their live prices</a></p>
+        </li>
+        <li class="format-card">
+          <h3 id="recorded-at-your-own-pace" data-hi="रिकॉर्डेड, अपनी गति से">Recorded, at your own pace</h3>
+          <p data-hi="हर क्लास की रिकॉर्डिंग और लिखित सार, ताकि छूटा हुआ कुछ भी दोबारा देख सकें।">Recordings and a written summary of each class, so you can go back over anything you missed.</p>
+          <p class="card-link"><a href="courses.html" data-hi="कोर्स और उनकी रिकॉर्डेड कीमतें देखिए">See the courses and their recorded prices</a></p>
+        </li>
+        <li class="format-card">
+          <h3 id="free-demo-class" data-hi="मुफ़्त डेमो क्लास">Free demo class</h3>
+          <p data-hi="हर कोर्स में एक मुफ़्त डेमो क्लास, ताकि पैसे देने से पहले एक पाठ सुन सकें।">One free demo class per course, so you can hear a lesson before you pay for one.</p>
+          <p class="card-link"><a href="contactus.html" data-hi="डेमो क्लास के लिए लिखिए">Write to us about a demo class</a></p>
+        </li>
+        <li class="format-card">
+          <h3 id="one-to-one-coaching" data-hi="एक-से-एक कोचिंग">One-to-one coaching</h3>
+          <p data-hi="अकेले एक-से-एक कोचिंग कहने पर तय की जाती है और उसका शुल्क उसी हिसाब से बताया जाता है।">One-to-one coaching is arranged on request and quoted for the learner.</p>
+          <p class="card-link"><a href="contactus.html" data-hi="कोचिंग के बारे में लिखिए">Write to us about coaching</a></p>
+        </li>
+      </ul>
+
+      <h2 id="what-you-can-count-on" data-hi="आप किन बातों पर भरोसा कर सकते हैं">What you can count on</h2>
+      <ul class="card-grid trust-grid" role="list">
+        <li class="trust-card">
+          <h3 id="who-runs-it-2" data-hi="कौन चलाता है">Who runs it</h3>
+          <p data-hi="विशाल जैन और संगाराम चौधरी। विशाल दृष्टिबाधित हैं और स्क्रीन रीडर से पढ़ाते हैं; संगा मार्केटिंग और करियर मार्गदर्शन पर काम करते हैं।">Vishal Jain and Sanga Ram Chaudhary. Vishal is blind and teaches with a screen reader; Sanga works on marketing and career guidance.</p>
+        </li>
+        <li class="trust-card">
+          <h3 id="how-a-class-is-run" data-hi="क्लास का तरीका">How a class is run</h3>
+          <p data-hi="पहली मिनट से स्क्रीन रीडर चालू रहता है, हैंडआउट टैग किए हुए PDF या Word फ़ाइलें होती हैं जिनमें असली हेडिंग होती हैं, और हर मूल्यांकन में डिफ़ॉल्ट रूप से 25 प्रतिशत अतिरिक्त समय मिलता है।">The screen reader is on from the first minute, handouts are tagged PDFs or Word files with real headings, and every assessment carries 25 percent extra time by default.</p>
+        </li>
+        <li class="trust-card">
+          <h3 id="paying" data-hi="भुगतान">Paying</h3>
+          <p data-hi="इस वेबसाइट पर कोई भुगतान नहीं लिया जाता, और हम आपका पासवर्ड, कार्ड नंबर या UPI पिन कभी नहीं माँगेंगे, न ईमेल से न फ़ोन पर।">Nothing is paid on this website, and we will never ask for your password, your card number or your UPI PIN, by email or on a call.</p>
+        </li>
+      </ul>
+
       <h2 id="who-it-is-for" data-hi="यह किसके लिए है">Who it is for</h2>
       <p data-hi="भारत में दृष्टिबाधित और कम दृष्टि वाले शिक्षार्थी, और वे दिव्यांग लोग जिनके लिए कीबोर्ड माउस से आसान है। जिन्होंने कभी कंप्यूटर नहीं चलाया, और जिन्हें वह Excel, Power BI या स्क्रीन रीडर कौशल चाहिए जो नौकरी में सचमुच माँगा जाता है। शिक्षक, परिवार और नियोक्ता जो किसी शिक्षार्थी का साथ देते हैं।">Visually impaired and low vision learners in India, and people with disabilities for whom a keyboard is easier than a mouse. People who have never used a computer, and people who want the Excel, Power BI or screen reader skill that a job actually asks for. Teachers, families and employers who support a learner.</p>
       <p data-hi="यहाँ कोर्स करने के लिए स्क्रीन दिखना ज़रूरी नहीं है। ज़्यादातर कोर्सों के लिए Windows 11 लैपटॉप चाहिए जिस पर सॉफ़्टवेयर इंस्टॉल कर सकें। फ़ोन वाले कोर्सों के लिए Android फ़ोन चाहिए। बुनियादी कोर्स शून्य से शुरू होते हैं। आपको टाइप करना आना चाहिए, या अभ्यास करने की इच्छा होनी चाहिए।">You do not need to see the screen to take a course here. For most courses you need a Windows 11 laptop you can install software on. For the phone courses you need an Android phone. The basic courses start from zero. You need to be able to type, or be willing to practise.</p>
@@ -185,8 +248,23 @@
   <div class="wrap">
     <div class="footer-grid">
       <div>
-        <p class="footer-title">Accessible Study Hub</p>
-        <p><span data-hi="भारत भर में ऑनलाइन। ईमेल ">Online across India. Email </span><a class="footer-email" href="mailto:accessiblestudyhub@gmail.com">accessiblestudyhub@gmail.com</a></p>
+        <h2 id="explore" class="footer-heading" data-hi="देखिए">Explore</h2>
+        <ul role="list" class="footer-links">
+          <li><a href="index.html" data-hi="होम">Home</a></li>
+          <li><a href="courses.html" data-hi="कोर्स">Courses</a></li>
+          <li><a href="categories.html" data-hi="श्रेणियाँ">Categories</a></li>
+          <li><a href="workshop.html" data-hi="वर्कशॉप">Workshops</a></li>
+          <li><a href="blog.html" data-hi="ब्लॉग">Blog</a></li>
+        </ul>
+      </div>
+      <div>
+        <h2 id="your-account" class="footer-heading" data-hi="आपका खाता">Your account</h2>
+        <ul role="list" class="footer-links">
+          <li><a href="account.html" data-hi="लॉग इन">Log in</a></li>
+          <li><a href="account.html#create" data-hi="साइन अप">Sign up</a></li>
+          <li><a href="registrations.html" data-hi="रजिस्ट्रेशन">Registrations</a></li>
+          <li><a href="downloadtheapp.html" data-hi="ऐप डाउनलोड करें">Download the app</a></li>
+        </ul>
       </div>
       <div>
         <h2 id="policies-and-accessibility" class="footer-heading" data-hi="नीति और सुगम्यता">Policies and accessibility</h2>
@@ -194,17 +272,22 @@
           <li><a href="accessibilitystatement.html" data-hi="एक्सेसिबिलिटी विवरण">Accessibility Statement</a></li>
           <li><a href="privacypolicy.html" data-hi="गोपनीयता नीति">Privacy Policy</a></li>
           <li><a href="termsandconditions.html" data-hi="नियम और शर्तें">Terms and Conditions</a></li>
+          <li><a href="deleteaccount.html" data-hi="अपना खाता मिटाइए">Delete your account</a></li>
         </ul>
         <p data-hi="यह साइट WCAG 2.2 स्तर AA को पूरा करने का लक्ष्य रखती है।">This site aims to meet WCAG 2.2 Level AA.</p>
       </div>
       <div>
-        <h2 id="find-us" class="footer-heading" data-hi="हमें यहाँ खोजिए">Find us</h2>
+        <h2 id="connect-and-support" class="footer-heading" data-hi="संपर्क और सहायता">Connect and support</h2>
         <ul role="list" class="footer-links">
-          <li><a href="https://youtube.com/@accessiblestudyhub" rel="noopener" data-hi="Accessible Study Hub YouTube पर">Accessible Study Hub on YouTube</a></li>
-          <li><a href="https://www.linkedin.com/in/vishal-jain-analyst" rel="noopener" data-hi="Vishal Jain LinkedIn पर">Vishal Jain on LinkedIn</a></li>
+          <li><a class="footer-email" href="mailto:accessiblestudyhub@gmail.com">accessiblestudyhub@gmail.com</a></li>
+          <li><a href="contactus.html" data-hi="संपर्क करें">Contact us</a></li>
+          <li><a href="https://youtube.com/@accessiblestudyhub" rel="noopener">YouTube<span class="visually-hidden"> <span data-hi="बाहरी साइट">(external site)</span></span></a></li>
+          <li><a href="https://www.linkedin.com/in/vishal-jain-analyst" rel="noopener">LinkedIn<span class="visually-hidden"> <span data-hi="बाहरी साइट">(external site)</span></span></a></li>
         </ul>
+        <p data-hi="हैदराबाद, तेलंगाना, भारत। भारत भर में ऑनलाइन।">Hyderabad, Telangana, India. Online across India.</p>
       </div>
     </div>
+    <p class="footer-stamp"><span data-hi="वेबसाइट का स्वामित्व और रखरखाव Accessible Study Hub, हैदराबाद के पास है। अंतिम अद्यतन: 02 Jan 2027। सुगम्यता की समस्याओं की पुष्टि 24 घंटे में की जाती है।">Website owned and maintained by Accessible Study Hub, Hyderabad. Last updated: 02 Jan 2027. Accessibility issues acknowledged in 24 hours.</span></p>
   </div>
 </footer>
     <section id="a11y-panel" class="a11y-panel" aria-labelledby="a11y-panel-title" hidden>
