@@ -551,41 +551,6 @@
     }, 0);
   });
 
-  /* ---------- Blog: filter by category ---------- */
-
-  var blogFilter = document.getElementById('blog-category');
-
-  if (blogFilter) {
-    var blogPanel = document.getElementById('blog-filters');
-    if (blogPanel) { blogPanel.hidden = false; }
-    var blogStatus = document.getElementById('blog-status');
-    var blogArticles = document.querySelectorAll('article.article');
-    var blogLinks = document.querySelectorAll('#main ul li[data-category]');
-
-    var applyBlogFilter = function () {
-      var choice = blogFilter.value;
-      var shown = 0;
-      Array.prototype.forEach.call(blogArticles, function (article) {
-        var match = choice === 'all' || article.getAttribute('data-category') === choice;
-        article.hidden = !match;
-        if (match) { shown = shown + 1; }
-      });
-      Array.prototype.forEach.call(blogLinks, function (item) {
-        item.hidden = !(choice === 'all' || item.getAttribute('data-category') === choice);
-      });
-      if (blogStatus) {
-        var chosen = blogFilter.options[blogFilter.selectedIndex];
-        var label = chosen ? chosen.text : '';
-        blogStatus.textContent = say(
-          'Showing ' + shown + ' of ' + blogArticles.length + ' posts. Category: ' + label + '.',
-          blogArticles.length + ' में से ' + shown + ' लेख दिख रहे हैं। श्रेणी: ' + label + '।');
-      }
-    };
-
-    blogFilter.addEventListener('change', applyBlogFilter);
-    applyBlogFilter();
-  }
-
   /* ---------- Courses: group and level filters ---------- */
 
   var filterForm = document.getElementById('course-filters');
@@ -596,9 +561,19 @@
     var resetButton = document.getElementById('filter-reset');
     var statusLine = document.getElementById('filter-status');
     var emptyNote = document.getElementById('filter-empty');
-    var courses = Array.prototype.slice.call(document.querySelectorAll('.course'));
-    var groups = Array.prototype.slice.call(document.querySelectorAll('.course-group'));
-    var total = courses.length;
+    var courses = [];
+    var groups = [];
+    var total = 0;
+
+    /* The Courses page can be redrawn from the courses collection after this
+       file has read the list, so the list is read again when that happens
+       rather than being fixed at load time. */
+    var readList = function () {
+      courses = Array.prototype.slice.call(document.querySelectorAll('.course'));
+      groups = Array.prototype.slice.call(document.querySelectorAll('.course-group'));
+      total = courses.length;
+    };
+    readList();
 
     filterForm.hidden = false;
 
@@ -631,6 +606,11 @@
           'Group: ' + groupText + '. Level: ' + levelText + '.';
       }
     };
+
+    document.addEventListener('courses-updated', function () {
+      readList();
+      applyFilters();
+    });
 
     groupSelect.addEventListener('change', applyFilters);
     levelSelect.addEventListener('change', applyFilters);

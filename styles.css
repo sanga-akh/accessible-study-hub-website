@@ -786,6 +786,36 @@ textarea:focus-visible, summary:focus-visible, [tabindex]:focus-visible,
 .group-links a { display: inline-block; min-height: 24px; min-width: 24px; }
 .group-links .group-count { color: var(--text-body); font-size: 0.9375rem; }
 
+/* The dashboard tables. Without this the headings run together: "Level Live
+   price Recorded price Listed" reads as one phrase, and a sighted reader cannot
+   see where one column ends. The header row carries a background and a heavier
+   rule, and every cell has air on both sides. Nothing here changes what a
+   screen reader announces: the caption and the header cells stay as they are. */
+.dash-table { width: 100%; border-collapse: collapse; margin: var(--space-3) 0 var(--space-4); }
+/* The sentence above a table is ordinary prose, outside the scrolling box: a
+   sentence cut in half by the edge of a box is worse than no sentence. */
+.dash-table-caption { font-weight: 500; margin: var(--space-2) 0; }
+/* Whole words, not pieces of them: the page-wide rule breaks anywhere, which
+   split "Level" into "Lev el" and "Basic" into "Basi c" once the cells had
+   padding. Where there is room a column grows instead of a word breaking. */
+.dash-table th, .dash-table td { padding: var(--space-2) var(--space-3); text-align: left; vertical-align: top; border-bottom: 1px solid var(--divider); overflow-wrap: break-word; }
+.dash-table thead th { background: var(--card); border-bottom: 2px solid var(--card-border); }
+.dash-table tbody th { font-weight: 500; }
+/* On a phone the table has seven columns and no room to grow them, so there a
+   long word may break rather than push the page sideways. */
+/* A wide table scrolls inside its own box instead of pushing the page sideways:
+   the page never scrolls, the box does, and a keyboard user can reach the box
+   and scroll it. The box is named by the table's own caption, so it announces
+   in whichever language is showing. On a phone the table keeps a minimum width
+   so no column is squeezed to a single letter. */
+.table-scroll { overflow-x: auto; max-width: 100%; }
+.table-scroll:focus-visible { outline: 3px solid var(--focus); outline-offset: 2px; }
+@media (max-width: 34em) {
+  .dash-table th, .dash-table td { padding: var(--space-1) var(--space-2); }
+  .table-scroll .dash-table { min-width: 34rem; }
+}
+}
+
 /* Nothing may scroll sideways. Long unbroken strings (a URL, an email, a long
    course name) wrap instead of pushing the page wider than the screen. */
 html { overflow-x: hidden; }

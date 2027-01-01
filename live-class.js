@@ -115,7 +115,6 @@ function render(live, url, slug) {
 }
 
 async function look(app) {
-  removeSection();
   var slugs = courseSlugs();
   if (slugs.length === 0) return;
 
@@ -144,9 +143,62 @@ async function look(app) {
       var allowed = await enrolled(db, user.uid, slug);
       if (!allowed) continue;
     }
-    render(live, url, slug);
+    applyLive(live, url, slug);
     return;
   }
+  applyLive(null, '', '');
+}
+
+/* What is on the page now. A poll that finds the same class does nothing at all:
+   no section is rebuilt, nothing moves under a reader's cursor, and nothing is
+   said. Only a real change touches the page, and only then does the live region
+   speak, once. The first answer is not a change: someone who opens the page in
+   the middle of a class sees the section without being told it just started. */
+var shown = { known: false, key: '' };
+
+/* READ, NOT WATCHED. The start and end announcements have been reasoned through
+   and read line by line, but nobody has watched one happen: that needs a live
+   class on a course record, which only the app or the admin console writes, and
+   no test class was written just to see it. The first real class is the first
+   real test. If you are here because an announcement did not arrive, check that
+   the answer really changed, that the page was visible, and that the live
+   region was in the document before you look for a bug in the comparison. */
+function applyLive(live, url, slug) {
+  var key = live ? (slug + '|' + url + '|' + String(live.liveTitle || '')) : '';
+  if (shown.known && key === shown.key) { return; }
+  var first = !shown.known;
+  var wasLive = shown.key !== '';
+  shown.known = true;
+  shown.key = key;
+  if (live) {
+    render(live, url, slug);
+    if (!first && !wasLive) {
+      announce('The live class has started.', 'लाइव क्लास शुरू हो गई है।');
+    }
+    return;
+  }
+  removeSection();
+  if (!first && wasLive) {
+    announce('The live class has ended.', 'लाइव क्लास ख़त्म हो गई है।');
+  }
+}
+
+/* A change is spoken once, through one live region of our own. The section
+   itself is not a live region: rebuilding it would make a screen reader read
+   the whole panel again every time the class state changed. */
+var ANNOUNCER_ID = 'live-class-announcer';
+
+function announce(english, hindiText) {
+  var region = document.getElementById(ANNOUNCER_ID);
+  if (!region) {
+    region = document.createElement('p');
+    region.id = ANNOUNCER_ID;
+    region.className = 'visually-hidden';
+    region.setAttribute('role', 'status');
+    region.setAttribute('aria-live', 'polite');
+    document.body.appendChild(region);
+  }
+  say(region, english, hindiText);
 }
 
 /* A member may open the page before the class starts, so the page checks again

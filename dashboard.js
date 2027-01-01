@@ -68,10 +68,13 @@ function closeAllGates() {
 var heading = document.querySelector('[data-dashboard]');
 var pageKind = heading ? heading.getAttribute('data-dashboard') : '';
 
+/* The page names and the type rule live in site-auth.js, which every page
+   loads, so the menu link and this door can never drift apart. If that file
+   somehow did not run, the personal dashboard is the safe page: it carries the
+   wrong-door sentence for everyone else. */
 function dashboardFor(type) {
-  if (type === 'instructor') { return 'dashboard-instructor.html'; }
-  if (type === 'student') { return 'dashboard-student.html'; }
-  return 'dashboard-personal.html';
+  var shared = window.ASH && window.ASH.dashboardFor;
+  return shared ? shared(type) : 'dashboard-personal.html';
 }
 
 function dashboardName(type) {
@@ -129,10 +132,8 @@ onAuthStateChanged(auth, function (user) {
   Promise.all([readAccount(user.uid), readStaff(user.uid)]).then(function (results) {
     var account = results[0] || {};
     var staff = results[1];
-    /* A missing users document does not make someone a personal account. The
-       staff document is the database's own statement that this person is staff,
-       and when there is no profile it is the only statement there is. */
-    var type = account.accountType || (staff && staff.role ? staff.role : 'personal');
+    var shared = window.ASH && window.ASH.resolveAccountType;
+    var type = shared ? shared(account, staff) : (account.accountType || 'personal');
     var expected = (type === 'instructor') ? 'instructor' : (type === 'student' ? 'student' : 'personal');
     if (pageKind !== expected) { showWrongDoor(type); return; }
     if (pageKind === 'instructor') { showInstructor(user, account, staff); return; }
@@ -207,10 +208,16 @@ function renderCourses() {
     row.appendChild(make('td', null, course.listed === false
       ? say('Not listed', 'सूची में नहीं') : say('Listed', 'सूची में')));
     var actions = make('td');
-    var edit = make('button', 'button', say('Edit ' + (course.title || course.slug), 'बदलिए ' + (course.title || course.slug)));
+    /* The visible label is one short word so the actions column stays narrow on
+       a phone. The accessible name still says which course, and it begins with
+       the visible word, so saying "click Edit" still finds the button. */
+    var actionName = course.title || course.slug;
+    var edit = make('button', 'button', say('Edit', 'बदलिए'));
+    edit.setAttribute('aria-label', say('Edit ' + actionName, 'बदलिए ' + actionName));
     edit.type = 'button';
     edit.addEventListener('click', function () { openEdit(course); });
-    var del = make('button', 'button button-danger', say('Delete ' + (course.title || course.slug), 'हटाइए ' + (course.title || course.slug)));
+    var del = make('button', 'button button-danger', say('Delete', 'हटाइए'));
+    del.setAttribute('aria-label', say('Delete ' + actionName, 'हटाइए ' + actionName));
     del.type = 'button';
     del.addEventListener('click', function () { openDelete(course); });
     actions.appendChild(edit);

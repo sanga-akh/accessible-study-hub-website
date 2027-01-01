@@ -310,9 +310,8 @@ if (panel && window.location.hash === '#create') {
 function goToDashboard(user) {
   if (!user) { return; }
   firestore().then(function (store) {
-    return store.mod.getDoc(store.mod.doc(store.db, 'users', user.uid));
-  }).then(function (snapshot) {
-    var type = snapshot && snapshot.exists() ? (snapshot.data().accountType || 'personal') : 'personal';
+    return accountTypeOf(store.mod, store.db, user.uid);
+  }).then(function (type) {
     window.location.href = dashboardFor(type);
   }).catch(function () {
     window.location.href = 'dashboard-personal.html';
@@ -364,13 +363,41 @@ function updateDashboardLink(user) {
   }).catch(function () { setDashboardLink('personal'); });
 }
 
-function mod_getDoc(mod, db, uid) {
+/* The one place the account type is decided. A users document says what a
+   person is. When there is no users document, a staff document's role is the
+   database's own statement of it, and that is the only statement there is. The
+   dashboards call this same function, so the menu link and the dashboard door
+   cannot disagree. */
+function resolveAccountType(account, staff) {
+  if (account && account.accountType) { return account.accountType; }
+  if (staff && staff.role) { return staff.role; }
+  return 'personal';
+}
+
+/* Reads the account type for a uid, using the users document and, only when
+   there is none, the staff document. A refused staff read means "not staff"; a
+   staff read that fails for any other reason leaves the type personal, which
+   points at the page that carries the wrong-door sentence, so nothing is
+   hidden from the person by a network fault. */
+function accountTypeOf(mod, db, uid) {
   return mod.getDoc(mod.doc(db, 'users', uid)).then(function (snapshot) {
-    if (!snapshot.exists()) { return ''; }
-    var data = snapshot.data() || {};
-    return data.accountType || 'personal';
+    if (snapshot.exists()) { return resolveAccountType(snapshot.data() || {}, null); }
+    return mod.getDoc(mod.doc(db, 'staff', uid)).then(function (staffDoc) {
+      return resolveAccountType(null, staffDoc.exists() ? (staffDoc.data() || {}) : null);
+    }).catch(function () { return 'personal'; });
   });
 }
+
+/* The dashboards read the two documents themselves, so they pass them in. */
+function mod_getDoc(mod, db, uid) {
+  return accountTypeOf(mod, db, uid);
+}
+
+/* dashboard.js and this file are separate modules; these two functions are the
+   shared answer to "which dashboard", and both use them. */
+window.ASH = window.ASH || {};
+window.ASH.dashboardFor = dashboardFor;
+window.ASH.resolveAccountType = resolveAccountType;
 
 var ACCOUNT_KEY = 'ash-account-email';
 
