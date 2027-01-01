@@ -419,7 +419,7 @@ function openEdit(course) {
   text(byId('edit-status-text'), course.status || notSet);
   text(byId('edit-pack-text'), course.pack ? say('Yes', 'हाँ') : say('No', 'नहीं'));
   text(byId('edit-bundle-text'), course.bundleNote || notSet);
-  text(byId('edit-url-text'), course.syllabusUrl || notSet);
+  byId('edit-url').value = course.syllabusUrl || '';
   byId('edit-listed').checked = course.listed !== false;
   hide(byId('edit-error'));
   show(panel);
@@ -459,6 +459,7 @@ function saveEdit(event) {
     patch.livePrice = Number(byId('edit-live').value);
     patch.recordedPrice = Number(byId('edit-recorded').value);
     patch.selfPrice = Number(byId('edit-self').value);
+    patch.syllabusUrl = byId('edit-url').value.trim();
   }
   updateDoc(doc(db, 'courses', editingCourse.slug), patch).then(function () {
     editingCourse.title = title;
