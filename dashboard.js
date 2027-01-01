@@ -394,7 +394,14 @@ function openEdit(course) {
   text(byId('edit-live-text'), formatRupees(course.livePrice));
   text(byId('edit-recorded-text'), formatRupees(course.recordedPrice));
   text(byId('edit-self-text'), formatRupees(course.selfPrice));
-  byId('edit-url').value = course.syllabusUrl || '';
+  /* The rest are the admin's: shown, never offered for editing. An empty one
+     says so in words, because a dash tells a screen reader nothing. */
+  var notSet = say('Not set', 'तय नहीं');
+  text(byId('edit-titlehi-text'), course.titleHi || notSet);
+  text(byId('edit-status-text'), course.status || notSet);
+  text(byId('edit-pack-text'), course.pack ? say('Yes', 'हाँ') : say('No', 'नहीं'));
+  text(byId('edit-bundle-text'), course.bundleNote || notSet);
+  text(byId('edit-url-text'), course.syllabusUrl || notSet);
   byId('edit-listed').checked = course.listed !== false;
   hide(byId('edit-error'));
   show(panel);
@@ -420,7 +427,6 @@ function saveEdit(event) {
     group: byId('edit-group').value,
     level: byId('edit-level').value,
     length: byId('edit-length').value.trim(),
-    syllabusUrl: byId('edit-url').value.trim(),
     listed: byId('edit-listed').checked,
     /* Ticking Listed on a course that was soft-deleted puts it back on the
        Courses page. Without this the document keeps archived: true and the
