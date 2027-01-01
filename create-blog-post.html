@@ -1,0 +1,232 @@
+<!DOCTYPE html>
+<html lang="en-IN" data-lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title data-hi="नया लेख लिखिए - Accessible Study Hub">Write a blog post - Accessible Study Hub</title>
+<meta name="description" content="Write a post for the Accessible Study Hub blog. This page is for the team: an admin, a moderator or the owner." data-hi="Accessible Study Hub के ब्लॉग के लिए लेख लिखिए। यह पेज टीम के लिए है: एडमिन, मॉडरेटर या मालिक।">
+<meta name="referrer" content="strict-origin-when-cross-origin">
+<link rel="canonical" href="https://accessiblestudyhub.in/create-blog-post.html">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="icon" href="favicon.ico" sizes="48x48 32x32 16x16">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Accessible Study Hub">
+<meta property="og:title" content="Write a blog post - Accessible Study Hub">
+<meta property="og:description" content="Write a post for the Accessible Study Hub blog. This page is for the team: an admin, a moderator or the owner.">
+<meta property="og:url" content="https://accessiblestudyhub.in/create-blog-post.html">
+<meta property="og:image" content="https://accessiblestudyhub.in/share.png">
+<meta property="og:image:alt" content="Accessible Study Hub: learn with a screen reader, from basics to mastery">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Write a blog post - Accessible Study Hub">
+<meta name="twitter:description" content="Write a post for the Accessible Study Hub blog. This page is for the team: an admin, a moderator or the owner.">
+<meta name="twitter:image" content="https://accessiblestudyhub.in/share.png">
+<link rel="stylesheet" href="styles.css">
+
+<script>
+/* Applied before the page paints, so a saved choice never flashes the wrong
+   colours first. The controls themselves live in site.js. */
+(function () {
+  document.documentElement.className += ' js-tabs';
+  try {
+    var t = window.localStorage.getItem('ash-theme');
+    var s = window.localStorage.getItem('ash-text');
+    var p = window.localStorage.getItem('ash-spacing');
+    var l = window.localStorage.getItem('ash-links');
+    var h = document.documentElement;
+    if (t) { h.setAttribute('data-theme', t); }
+    if (s) { h.setAttribute('data-text', s); }
+    if (p) { h.setAttribute('data-spacing', p); }
+    if (l) { h.setAttribute('data-links', l); }
+  } catch (e) { /* private mode: the defaults are the accessible ones */ }
+})();
+</script>
+</head>
+<body>
+<a class="skip-link" href="#main">Skip to main content</a>
+<header class="site-header">
+  <div class="wrap">
+    <div class="header-top">
+    <p class="site-name"><a href="index.html">Accessible Study Hub</a></p>
+    <button type="button" id="menu-toggle" class="menu-toggle" aria-expanded="true" aria-controls="main-menu" data-hi="मेन्यू">Menu</button>
+    </div>
+    <nav aria-label="Main" data-aria-hi="मुख्य मेन्यू">
+      <div id="main-menu" class="menu-panel">
+          <ul class="nav-list" role="list">
+        <li><a href="index.html" data-hi="होम">Home</a></li>
+        <li><a href="courses.html" data-hi="कोर्स">Courses</a></li>
+        <li><a href="categories.html" data-hi="श्रेणियाँ">Categories</a></li>
+        <li><a href="blog.html" data-hi="ब्लॉग">Blog</a></li>
+        <li><a href="account.html" id="menu-login" data-hi="लॉगिन">Login</a></li>
+        <li><a href="account.html#create" id="menu-signup" data-hi="साइन अप">Sign up</a></li>
+        <li><a href="aboutus.html" data-hi="हमारे बारे में">About us</a></li>
+        <li><a href="contactus.html" data-hi="संपर्क करें">Contact us</a></li>
+        <li id="menu-dashboard" hidden><a href="account.html" data-hi="डैशबोर्ड">Dashboard</a></li>
+          </ul>
+      <div class="header-tools">
+      <button type="button" id="a11y-toggle" class="a11y-toggle" aria-expanded="false" aria-controls="a11y-panel" data-hi="सुगमता">Accessibility</button>
+      </div>
+    <div class="lang-switch">
+      <label class="lang-label" for="lang-select" data-hi="भाषा">Language</label>
+      <select id="lang-select" name="language">
+        <option value="en" lang="en">English</option>
+        <option value="hi" lang="hi">हिंदी</option>
+      </select>
+    </div>
+    <noscript><p class="lang-noscript">The Hindi choice needs JavaScript. Without it these pages are in English.</p></noscript>        <form class="site-search" role="search" action="search.html" method="get">
+          <label class="site-search-label" for="site-search" data-hi="इस साइट में खोजें">Search this site</label>
+          <div class="site-search-row">
+            <input id="site-search" name="q" type="search" autocomplete="off" data-aria-hi="इस साइट में खोजें">
+            <button type="submit" class="secondary" data-hi="खोजें">Search</button>
+          </div>
+        </form>
+      </div>
+    </nav>
+  </div>
+</header>
+<p id="lang-status" class="visually-hidden" role="status"></p>
+<main id="main" tabindex="-1">
+  <div class="wrap">
+            <div class="page-header">
+<h1 data-hi="नया लेख लिखिए">Write a blog post</h1>
+            </div>
+<p id="write-status" role="status" data-live="true" data-hi="देखा जा रहा है कि आप यहाँ लिख सकते हैं या नहीं।">Checking whether you can write here.</p>
+
+      <section id="write-checking" aria-labelledby="write-checking-title">
+        <h2 id="write-checking-title" data-hi="जाँच हो रही है">Checking</h2>
+        <p data-hi="आपके खाते की जाँच हो रही है।">Checking your account.</p>
+      </section>
+
+      <section id="write-signed-out" aria-labelledby="write-signed-out-title" hidden>
+        <h2 id="write-signed-out-title" data-hi="पहले साइन इन कीजिए">Sign in first</h2>
+        <p data-hi="लेख लिखने के लिए अपने खाते से साइन इन कीजिए।">Sign in with your account to write a post.</p>
+        <p><a class="button" href="account.html" data-hi="साइन इन कीजिए">Sign in</a></p>
+      </section>
+
+      <section id="write-not-allowed" aria-labelledby="write-not-allowed-title" hidden>
+        <h2 id="write-not-allowed-title" data-hi="यह पेज टीम के लिए है">This page is for the team</h2>
+        <p data-hi="लेख एडमिन, मॉडरेटर या मालिक लिख सकते हैं। अगर आपको लिखना है तो accessiblestudyhub@gmail.com पर लिखिए।">Posts are written by an admin, a moderator or the owner. If you should be writing here, write to accessiblestudyhub@gmail.com.</p>
+        <p><a href="blog.html" data-hi="ब्लॉग पर लौटिए">Back to the blog</a></p>
+      </section>
+
+      <form id="write-form" hidden>
+        <fieldset>
+          <legend data-hi="लेख">The post</legend>
+          <p>
+            <label for="write-title" data-hi="शीर्षक">Title</label>
+            <input type="text" id="write-title" name="title" maxlength="120" required autocomplete="off">
+          </p>
+          <p>
+            <label for="write-summary" data-hi="सार">Summary</label>
+            <span class="hint" id="write-summary-hint" data-hi="एक या दो वाक्य। यही सूची में दिखता है।">One or two sentences. This is what the list shows.</span>
+            <textarea id="write-summary" name="summary" rows="3" maxlength="400" aria-describedby="write-summary-hint" required></textarea>
+          </p>
+          <p>
+            <label for="write-body" data-hi="पूरा लेख">The post</label>
+            <span class="hint" id="write-body-hint" data-hi="सादा पाठ। ख़ाली पंक्ति छोड़ने पर नया पैराग्राफ़ बनता है। कोई HTML नहीं, तस्वीर में लिखा पाठ नहीं।">Plain text. Leave a blank line between paragraphs. No HTML, and never a picture of text.</span>
+            <textarea id="write-body" name="body" rows="14" aria-describedby="write-body-hint" required></textarea>
+          </p>
+          <p>
+            <label for="write-category" data-hi="श्रेणी (वैकल्पिक)">Category (optional)</label>
+            <input type="text" id="write-category" name="category" maxlength="60" autocomplete="off">
+          </p>
+          <p>
+            <input type="checkbox" id="write-published" name="published" checked>
+            <label for="write-published" data-hi="ब्लॉग पर दिखाइए">Show it on the Blog page</label>
+          </p>
+        </fieldset>
+
+        <fieldset>
+          <legend data-hi="हिंदी (वैकल्पिक)">Hindi (optional)</legend>
+          <p class="hint" data-hi="हिंदी ख़ाली छोड़ने पर हिंदी पेज पर अंग्रेज़ी लेख दिखेगा।">If the Hindi is left empty, the Hindi page shows the English.</p>
+          <p>
+            <label for="write-title-hi" data-hi="हिंदी शीर्षक">Hindi title</label>
+            <input type="text" id="write-title-hi" name="titleHi" maxlength="120" lang="hi" autocomplete="off">
+          </p>
+          <p>
+            <label for="write-summary-hi" data-hi="हिंदी सार">Hindi summary</label>
+            <textarea id="write-summary-hi" name="summaryHi" rows="3" maxlength="400" lang="hi"></textarea>
+          </p>
+          <p>
+            <label for="write-body-hi" data-hi="हिंदी लेख">Hindi post</label>
+            <textarea id="write-body-hi" name="bodyHi" rows="10" lang="hi"></textarea>
+          </p>
+        </fieldset>
+
+        <p><button type="submit" data-hi="लेख सहेजिए">Save the post</button></p>
+      </form>
+      <noscript>
+        <p data-hi="लेख लिखने के लिए JavaScript चाहिए।">Writing a post needs JavaScript.</p>
+      </noscript>
+      <script type="module" src="blog-write.js"></script>
+  </div>
+</main>
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div>
+        <p class="footer-title">Accessible Study Hub</p>
+        <p><span data-hi="भारत भर में ऑनलाइन। ईमेल ">Online across India. Email </span><a class="footer-email" href="mailto:accessiblestudyhub@gmail.com">accessiblestudyhub@gmail.com</a></p>
+      </div>
+      <div>
+        <h2 id="policies-and-accessibility" class="footer-heading" data-hi="नीति और सुगम्यता">Policies and accessibility</h2>
+        <ul role="list" class="footer-links">
+          <li><a href="accessibilitystatement.html" data-hi="एक्सेसिबिलिटी विवरण">Accessibility Statement</a></li>
+          <li><a href="privacypolicy.html" data-hi="गोपनीयता नीति">Privacy Policy</a></li>
+          <li><a href="termsandconditions.html" data-hi="नियम और शर्तें">Terms and Conditions</a></li>
+          <li><a href="deleteaccount.html" data-hi="अपना खाता हटाएं">Delete your account</a></li>
+        </ul>
+        <p data-hi="यह साइट WCAG 2.2 स्तर AA को पूरा करने का लक्ष्य रखती है।">This site aims to meet WCAG 2.2 Level AA.</p>
+      </div>
+      <div>
+        <h2 id="find-us" class="footer-heading" data-hi="हमें यहाँ खोजिए">Find us</h2>
+        <ul role="list" class="footer-links">
+          <li><a href="https://youtube.com/@accessiblestudyhub" rel="noopener" data-hi="Accessible Study Hub YouTube पर">Accessible Study Hub on YouTube</a></li>
+          <li><a href="https://www.linkedin.com/in/vishal-jain-analyst" rel="noopener" data-hi="Vishal Jain LinkedIn पर">Vishal Jain on LinkedIn</a></li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</footer>
+    <section id="a11y-panel" class="a11y-panel" aria-labelledby="a11y-panel-title" hidden>
+      <h2 id="a11y-panel-title" tabindex="-1" data-hi="सुगमता के विकल्प">Accessibility options</h2>
+      <fieldset class="a11y-group">
+        <legend data-hi="रंग">Colour</legend>
+        <p class="a11y-row">
+          <button type="button" class="a11y-choice" data-theme-choice="light" aria-pressed="true" data-hi="हल्का">Light</button>
+          <button type="button" class="a11y-choice" data-theme-choice="dark" aria-pressed="false" data-hi="गहरा">Dark</button>
+          <button type="button" class="a11y-choice" data-theme-choice="contrast" aria-pressed="false" data-hi="अधिक कंट्रास्ट">High contrast</button>
+        </p>
+      </fieldset>
+      <fieldset class="a11y-group">
+        <legend data-hi="अक्षरों का आकार">Text size</legend>
+        <p class="a11y-row">
+          <button type="button" class="a11y-choice" data-text-choice="normal" aria-pressed="true" data-hi="सामान्य">Normal</button>
+          <button type="button" class="a11y-choice" data-text-choice="large" aria-pressed="false" data-hi="बड़ा">Larger</button>
+          <button type="button" class="a11y-choice" data-text-choice="largest" aria-pressed="false" data-hi="सबसे बड़ा">Largest</button>
+        </p>
+      </fieldset>
+      <fieldset class="a11y-group">
+        <legend data-hi="लिखाई का फैलाव">Text spacing</legend>
+        <p class="a11y-row">
+          <button type="button" class="a11y-choice" data-spacing-choice="normal" aria-pressed="true" data-hi="सामान्य">Normal</button>
+          <button type="button" class="a11y-choice" data-spacing-choice="wide" aria-pressed="false" data-hi="खुला">Wide</button>
+        </p>
+      </fieldset>
+      <fieldset class="a11y-group">
+        <legend data-hi="लिंक">Links</legend>
+        <p class="a11y-row">
+          <button type="button" class="a11y-choice" data-link-choice="normal" aria-pressed="true" data-hi="सामान्य">Normal</button>
+          <button type="button" class="a11y-choice" data-link-choice="strong" aria-pressed="false" data-hi="ज़्यादा साफ़">Strong</button>
+        </p>
+      </fieldset>
+      <p><button type="button" class="secondary" id="a11y-reset" data-hi="सब सामान्य करें">Reset these settings</button></p>
+      <p id="a11y-status" role="status"></p>
+    </section>
+<script src="site.js"></script>
+<script type="module" src="site-auth.js"></script>
+
+</body>
+</html>

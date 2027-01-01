@@ -58,6 +58,7 @@
         <li><a href="index.html" data-hi="होम">Home</a></li>
         <li><a href="courses.html" data-hi="कोर्स">Courses</a></li>
         <li><a href="categories.html" data-hi="श्रेणियाँ">Categories</a></li>
+        <li><a href="blog.html" data-hi="ब्लॉग">Blog</a></li>
         <li><a href="account.html" id="menu-login" data-hi="लॉगिन">Login</a></li>
         <li><a href="account.html#create" id="menu-signup" data-hi="साइन अप">Sign up</a></li>
         <li><a href="aboutus.html" data-hi="हमारे बारे में">About us</a></li>
@@ -123,8 +124,9 @@
           <h2 id="panel-courses-title" data-hi="आपके कोर्स">Your courses</h2>
           <p id="courses-summary" data-hi="कोर्स गिने जा रहे हैं।">Counting your courses.</p>
           <p><button type="button" id="courses-refresh" class="button" data-hi="फिर से पढ़ें">Refresh</button></p>
-          <table id="courses-table" class="dash-table">
-            <caption data-hi="आपके कोर्स, उनका समूह, स्तर, क़ीमतें और सूची में होने की हालत।">Your courses, with their group, level, prices and whether they are listed.</caption>
+          <p class="dash-table-caption" id="courses-table-caption" data-hi="आपके कोर्स, उनका समूह, स्तर, क़ीमतें और सूची में होने की हालत।">Your courses, with their group, level, prices and whether they are listed.</p>
+          <div class="table-scroll" role="region" aria-labelledby="courses-table-caption" tabindex="0">
+            <table id="courses-table" class="dash-table" aria-labelledby="courses-table-caption">
             <thead>
               <tr>
                 <th scope="col" data-hi="कोर्स">Title</th>
@@ -137,7 +139,9 @@
               </tr>
             </thead>
             <tbody id="courses-body"></tbody>
-          </table>
+              </table>
+          </div>
+          </div>
           <p id="courses-note" data-hi="कोर्स जोड़ना एडमिन का काम है। नया कोर्स जोड़ने के लिए accessiblestudyhub@gmail.com पर लिखिए।">Adding a course is an admin job. To add one, write to accessiblestudyhub@gmail.com.</p>
         </section>
 
@@ -150,8 +154,9 @@
               <option value="" data-hi="सभी कोर्स">All courses</option>
             </select>
           </div>
-          <table id="enrolments-table" class="dash-table">
-            <caption data-hi="चुने हुए कोर्स के दाख़िले, नए पहले।">The enrolments for the chosen course, newest first.</caption>
+          <p class="dash-table-caption" id="enrolments-table-caption" data-hi="चुने हुए कोर्स के दाख़िले, नए पहले।">The enrolments for the chosen course, newest first.</p>
+          <div class="table-scroll" role="region" aria-labelledby="enrolments-table-caption" tabindex="0">
+            <table id="enrolments-table" class="dash-table" aria-labelledby="enrolments-table-caption">
             <thead>
               <tr>
                 <th scope="col" data-hi="सीखने वाला">Learner</th>
