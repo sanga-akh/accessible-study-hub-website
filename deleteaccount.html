@@ -45,7 +45,20 @@
 </script>
 </head>
 <body>
-<a class="skip-link" href="#main">Skip to main content</a>
+<a class="skip-link" href="#main" data-hi="मुख्य सामग्री पर जाएँ">Skip to main content</a>
+<a class="skip-link skip-link-second" href="#site-search" data-hi="खोज पर जाएँ">Skip to search</a>
+<div class="utility-bar">
+  <div class="wrap utility-inner">
+    <div class="lang-switch">
+      <label class="lang-label" for="lang-select" data-hi="भाषा">Language</label>
+      <select id="lang-select" name="language">
+        <option value="en" lang="en">English</option>
+        <option value="hi" lang="hi">हिंदी</option>
+      </select>
+    </div>
+    <noscript><p class="lang-noscript">The Hindi choice needs JavaScript. Without it these pages are in English.</p></noscript>      <button type="button" id="a11y-toggle" class="a11y-toggle" aria-expanded="false" aria-controls="a11y-panel" data-hi="सुगमता">Accessibility</button>
+  </div>
+</div>
 <header class="site-header">
   <div class="wrap">
     <div class="header-top">
@@ -68,16 +81,9 @@
         <li><a href="contactus.html" data-hi="संपर्क करें">Contact us</a></li>
         <li id="menu-dashboard" hidden><a href="account.html" data-hi="डैशबोर्ड">Dashboard</a></li>
           </ul>
-      <button type="button" id="a11y-toggle" class="a11y-toggle" aria-expanded="false" aria-controls="a11y-panel" data-hi="सुगमता">Accessibility</button>
+
       <div class="header-row-two">
-    <div class="lang-switch">
-      <label class="lang-label" for="lang-select" data-hi="भाषा">Language</label>
-      <select id="lang-select" name="language">
-        <option value="en" lang="en">English</option>
-        <option value="hi" lang="hi">हिंदी</option>
-      </select>
-    </div>
-    <noscript><p class="lang-noscript">The Hindi choice needs JavaScript. Without it these pages are in English.</p></noscript>        <form class="site-search" role="search" action="search.html" method="get">
+        <form class="site-search" role="search" action="search.html" method="get">
           <label class="site-search-label" for="site-search" data-hi="इस साइट में खोजें">Search this site</label>
           <div class="site-search-row">
             <input id="site-search" name="q" type="search" autocomplete="off" data-aria-hi="इस साइट में खोजें">
@@ -98,18 +104,16 @@
 
             </div>
 <h2 id="delete-it-in-the-app" data-hi="ऐप में हटाएं">Delete it in the app</h2>
-      <p data-hi="ऐप खोलिए और साइन इन कीजिए। Profile में जाइए, मेरा खाता हटाएं चुनिए, और पुष्टि कीजिए। आपका खाता उसी समय हट जाता है। बाद में हमारे करने के लिए कुछ बाकी नहीं रहता।">Open the app and sign in. Go to Profile, choose Delete my account, and confirm. Your account is deleted at that moment. Nothing is left for us to do later.</p>
+      <p data-hi="ऐप खोलिए और साइन इन कीजिए। Profile में जाइए, मेरा खाता हटाएं चुनिए, और पुष्टि कीजिए। आपका खाता और आपके अपने रिकॉर्ड उसी समय हट जाते हैं। आपका साइन-इन अलग चरण में हटता है, इसलिए वह रिकॉर्ड के कुछ पल बाद हो सकता है, और अगर वह दूसरा चरण विफल हो जाए, तो ऐप यह बताता है और उसे पूरा करने का तरीका देता है।">Open the app and sign in. Go to Profile, choose Delete my account, and confirm. Your account and your own records are deleted at that moment. Your sign-in is removed as a separate step, so it can happen a moment after the records, and if that second step fails the app says so and gives you a way to finish it.</p>
 
       <h2 id="ask-us-to-delete-it" data-hi="हमसे हटवाने के लिए कहिए">Ask us to delete it</h2>
-      <p><span data-hi="अगर आपने ऐप अनइंस्टॉल कर दिया है, तो खाते के ईमेल पते से ">If you have uninstalled the app, write to </span><a href="mailto:accessiblestudyhub@gmail.com">accessiblestudyhub@gmail.com</a><span data-hi=" पर लिखिए, और विषय में Delete my account लिखिए। कोई व्यक्ति उसे पढ़कर खाता हटा देता है।"> from the email address of the account, with Delete my account in the subject. A person reads it and deletes the account.</span></p>
+      <p><span data-hi="अगर आपने ऐप अनइंस्टॉल कर दिया है, तो खाते के ईमेल पते से ">If you have uninstalled the app, write to </span><a href="mailto:accessiblestudyhub@gmail.com">accessiblestudyhub@gmail.com</a><span data-hi=" पर लिखिए, और विषय में Delete my account लिखिए। कोई व्यक्ति उसे पढ़कर आपके ईमेल के 7 दिन के भीतर खाता हटा देता है, और आपको बताने के लिए जवाब देता है।"> from the email address of the account, with Delete my account in the subject. A person reads it and deletes the account within 7 days of your email, and replies to tell you it is done.</span></p>
       <p data-hi="यह दूसरा तरीका अनुरोध है: खाता तब हटता है जब कोई व्यक्ति उसे हटाता है, आपके संदेश भेजते ही नहीं। ऐप वाला तरीका उसी समय काम करता है।">The second route is a request: the account is deleted when a person does it, not the moment you press Send. The route in the app works at once.</p>
 
       <h2 id="what-is-deleted" data-hi="क्या हटता है">What is deleted</h2>
       <ul>
-        <li data-hi="आपका खाता, और उसके नीचे रखा सब कुछ, जिसमें कोई सब-कलेक्शन भी शामिल है: प्रोफ़ाइल, एडमिन रिकॉर्ड, इतिहास, स्टाफ़, टीम और संस्था के प्रमाण। अगर आपने संस्था के रूप में कोई प्रमाणपत्र तस्वीर अपलोड की थी, तो वह भी मिट जाती है।">Your account, and everything held under it, including any subcollection: your profile, admin records, history, staff, team and organisation proofs. If you uploaded an organisation certificate image, that is deleted too.</li>
-        <li data-hi="आपकी लिखी कोई पोस्ट या भरा हुआ फ़ॉर्म मिटता नहीं, क्योंकि उसे दूसरे लोग पढ़ते हैं। उस पर आपकी पहचान लेखक के रूप में बनी रहती है।">A post you wrote or a form you filled in stays, because other people read it. Your id stays on it as the author.</li>
-        <li data-hi="कैटेगरी और कोर्स के बदलाव बने रहते हैं।">Categories and course overrides stay.</li>
-        <li data-hi="दाख़िले और बिल के रिकॉर्ड, जहाँ हैं, बने रहते हैं, क्योंकि वे पैसे के रिकॉर्ड हैं और कानून उन्हें रखने को कहता है।">Enrolment and invoice records stay where they exist, because they are money records the law requires us to keep.</li>
+        <li data-hi="आपकी लिखी कोई ब्लॉग पोस्ट या भरा हुआ इंटरव्यू फ़ॉर्म प्रकाशित रहता है, क्योंकि उसे दूसरे लोग पढ़ते हैं, और उस पर लेखक के रूप में आपका नाम बना रहता है। अगर आप उसे हटवाना चाहते हैं, तो खाते के ईमेल पते से accessiblestudyhub@gmail.com पर लिखिए और हम उसे हटा देंगे।">A blog post you wrote or an interview form you filled in stays published, because other people read it, and your name stays on it as the author. If you want it taken down, write to accessiblestudyhub@gmail.com from the email address of the account and we will remove it.</li>
+        <li data-hi="आपका खाता, आपकी प्रोफ़ाइल, आपके सीखने के रिकॉर्ड, आपका इतिहास, आपकी सहेजी गई जानकारी और संस्था के प्रमाणपत्र की कोई तस्वीर हट जाती है। कैटेगरी और कोर्स के बदलाव बने रहते हैं। दाख़िले और बिल के रिकॉर्ड, जहाँ हैं, बने रहते हैं, क्योंकि वे पैसे के रिकॉर्ड हैं और कानून उन्हें रखने को कहता है।">Your account, your profile, your learning records, your history, your saved details and any organisation certificate image are deleted. Categories and course overrides stay. Enrolment and invoice records stay where they exist, because they are money records the law requires us to keep.</li>
 </ul>
 
       <h2 id="what-stays" data-hi="क्या रह जाता है">What stays</h2>
@@ -143,6 +147,7 @@
         </ul>
       </div>
     </div>
+    <p class="footer-stamp"><span data-hi="वेबसाइट का स्वामित्व और रखरखाव Accessible Study Hub, हैदराबाद के पास है। अंतिम अद्यतन: 02 Jan 2027। सुगम्यता की समस्याओं की पुष्टि 24 घंटे में की जाती है।">Website owned and maintained by Accessible Study Hub, Hyderabad. Last updated: 02 Jan 2027. Accessibility issues acknowledged in 24 hours.</span></p>
   </div>
 </footer>
     <section id="a11y-panel" class="a11y-panel" aria-labelledby="a11y-panel-title" hidden>
