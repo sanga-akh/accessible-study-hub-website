@@ -239,7 +239,7 @@ function ensureUserDocument(user, extra) {
         countryName: chosen.countryName || countryName,
         state: chosen.state || '',
         accountType: chosen.accountType || 'personal',
-        accountStatus: (chosen.accountType === 'organization') ? 'pending' : 'active',
+        accountStatus: (chosen.accountType === 'organization' || chosen.accountType === 'instructor') ? 'pending' : 'active',
         createdAt: mod.serverTimestamp(),
         updatedAt: mod.serverTimestamp()
       };
@@ -275,7 +275,87 @@ if (panel && window.location.hash === '#create') {
   }
 }
 
+/* After a sign-in the person goes to their own dashboard, as the second change
+   instruction asks. The account panel stays reachable from the menu, so this is
+   not a trap: My account still opens account.html, which holds the profile and
+   Sign out. Signing up does not redirect, because the new account has to read
+   the verification banner first. If the type cannot be read, the personal
+   dashboard is the safe landing: it carries the wrong-door sentence for
+   everyone else. */
+function goToDashboard(user) {
+  if (!user) { return; }
+  firestore().then(function (store) {
+    return store.mod.getDoc(store.mod.doc(store.db, 'users', user.uid));
+  }).then(function (snapshot) {
+    var type = snapshot && snapshot.exists() ? (snapshot.data().accountType || 'personal') : 'personal';
+    window.location.href = dashboardFor(type);
+  }).catch(function () {
+    window.location.href = 'dashboard-personal.html';
+  });
+}
+
+/* Which dashboard a person belongs on. Organization has no dashboard of its
+   own: the second change instruction puts it on the personal page with one
+   extra panel, so it maps there. The dashboards check the type again
+   themselves and show the wrong-door sentence, so this is a convenience and
+   never the gate. */
+function dashboardFor(type) {
+  if (type === 'instructor') { return 'dashboard-instructor.html'; }
+  if (type === 'student') { return 'dashboard-student.html'; }
+  return 'dashboard-personal.html';
+}
+
+/* The Dashboard link is in the menu on every page and hidden until someone is
+   signed in. The account type is read once per browser session from
+   users/{uid}, which the account may read itself, and remembered so a page
+   load does not repeat the read. A failed read leaves the link pointing at the
+   personal dashboard, which is the safe default: that page carries the
+   wrong-door sentence for everyone else. */
+var DASHBOARD_KEY = 'ash-dashboard-page';
+
+function setDashboardLink(type) {
+  var link = document.getElementById('menu-dashboard');
+  if (!link) { return; }
+  var target = dashboardFor(type);
+  var anchor = link.querySelector('a');
+  if (anchor) { anchor.setAttribute('href', target); }
+  link.hidden = false;
+}
+
+function updateDashboardLink(user) {
+  var link = document.getElementById('menu-dashboard');
+  if (!link) { return; }
+  if (!user) { link.hidden = true; return; }
+  var cached = '';
+  try { cached = window.sessionStorage.getItem(DASHBOARD_KEY) || ''; } catch (error) { cached = ''; }
+  if (cached) { setDashboardLink(cached); return; }
+  firestore().then(function (store) {
+    return mod_getDoc(store.mod, store.db, user.uid);
+  }).then(function (type) {
+    if (type) {
+      try { window.sessionStorage.setItem(DASHBOARD_KEY, type); } catch (error) { /* ignore */ }
+    }
+    setDashboardLink(type || 'personal');
+  }).catch(function () { setDashboardLink('personal'); });
+}
+
+function mod_getDoc(mod, db, uid) {
+  return mod.getDoc(mod.doc(db, 'users', uid)).then(function (snapshot) {
+    if (!snapshot.exists()) { return ''; }
+    var data = snapshot.data() || {};
+    return data.accountType || 'personal';
+  });
+}
+
 var ACCOUNT_KEY = 'ash-account-email';
+
+/* True only while a new account is being created. The auth listener fires the
+   moment the account exists, before the create form has written the details the
+   person typed, so the listener must not write the account document first: its
+   write carries the default type and the create flow's write then lands as an
+   update the rules refuse. That race made every website sign-up personal and
+   told the person their details could not be saved. */
+var createInFlight = false;
 
 function updateBar(account) {
   var barSignIn = document.getElementById('account-bar-signin');
@@ -299,6 +379,7 @@ function updateBar(account) {
       sayBoth(loginLink, 'Login', 'लॉगिन');
     }
   }
+  updateDashboardLink(account);
   if (signupLink) {
     if (account) {
       signupLink.setAttribute('href', 'account.html');
@@ -368,7 +449,9 @@ function showSignedIn(user) {
     });
   }
   sayBoth(statusLine, 'You are signed in.', 'आप साइन इन हैं।');
-  ensureUserDocument(user);
+  if (!createInFlight) {
+    ensureUserDocument(user);
+  }
   prefill(account);
   loadAccountData(user);
 }
@@ -827,6 +910,7 @@ if (signInForm) {
       signInForm.removeAttribute('aria-busy');
       say(signInNote, say2('You are signed in.', 'आप साइन इन हैं।'));
       signInForm.reset();
+      goToDashboard(auth.currentUser);
     }).catch(function (error) {
       signInForm.removeAttribute('aria-busy');
       say(signInNote, '');
@@ -950,6 +1034,7 @@ if (createForm) {
     if (createForm.getAttribute('aria-busy') === 'true') { return; }
     createForm.setAttribute('aria-busy', 'true');
     say(createNote, say2('Creating your account.', 'आपका खाता बनाया जा रहा है।'));
+    createInFlight = true;
     createUserWithEmailAndPassword(auth, email, password).then(function (result) {
       return updateProfile(result.user, { displayName: name })
         .then(function () {
@@ -970,6 +1055,7 @@ if (createForm) {
           });
         })
         .then(function (outcome) {
+        createInFlight = false;
         createForm.removeAttribute('aria-busy');
         prefill({ email: email, name: name });
         if (outcome.saved && outcome.saved.failed) {
@@ -982,6 +1068,7 @@ if (createForm) {
         createForm.reset();
       });
     }).catch(function (error) {
+      createInFlight = false;
       createForm.removeAttribute('aria-busy');
       say(createNote, '');
       showError(createError, explain(error.code));
@@ -1065,6 +1152,7 @@ if (googleButton) {
       googleButton.removeAttribute('aria-disabled');
       return ensureUserDocument(result.user).then(function () {
         say(googleNote, say2('You are signed in with Google as ' + (result.user.email || 'your Google account') + '.', 'आप Google से ' + (result.user.email || 'अपने Google खाते') + ' से साइन इन हैं।'));
+        goToDashboard(result.user);
       });
     }).catch(function (error) {
       window.clearTimeout(stuck);
@@ -1208,6 +1296,7 @@ if (codeVerifyForm) {
  showCodeStep('email', '');
  sayBoth(statusLine, 'You are signed in.', 'आप साइन इन हैं।');
  say(codeNote, say2('You are signed in. The forms below will use your details.', 'आप साइन इन हैं। नीचे के फ़ॉर्म आपकी जानकारी इस्तेमाल करेंगे।'));
+ goToDashboard(auth.currentUser);
  }).catch(function (error) {
  codeVerifyForm.removeAttribute('aria-busy');
  say(codeNote, '');

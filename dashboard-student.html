@@ -1,0 +1,204 @@
+<!DOCTYPE html>
+<html lang="en-IN" data-lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title data-hi="विद्यार्थी डैशबोर्ड - Accessible Study Hub">Student dashboard - Accessible Study Hub</title>
+<meta name="description" content="The courses you are enrolled in, the work you have sent, and the registrations you have made from this website." data-hi="आपके दाख़िल किए हुए कोर्स, आपका भेजा हुआ काम, और इस वेबसाइट से भेजे गए रजिस्ट्रेशन।">
+<meta name="referrer" content="strict-origin-when-cross-origin">
+<link rel="canonical" href="https://accessiblestudyhub.in/dashboard-student.html">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="icon" href="favicon.ico" sizes="48x48 32x32 16x16">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Accessible Study Hub">
+<meta property="og:title" content="Student dashboard - Accessible Study Hub">
+<meta property="og:description" content="The courses you are enrolled in, the work you have sent, and the registrations you have made from this website.">
+<meta property="og:url" content="https://accessiblestudyhub.in/dashboard-student.html">
+<meta property="og:image" content="https://accessiblestudyhub.in/share.png">
+<meta property="og:image:alt" content="Accessible Study Hub: learn with a screen reader, from basics to mastery">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Student dashboard - Accessible Study Hub">
+<meta name="twitter:description" content="The courses you are enrolled in, the work you have sent, and the registrations you have made from this website.">
+<meta name="twitter:image" content="https://accessiblestudyhub.in/share.png">
+<link rel="stylesheet" href="styles.css">
+
+<script>
+/* Applied before the page paints, so a saved choice never flashes the wrong
+   colours first. The controls themselves live in site.js. */
+(function () {
+  document.documentElement.className += ' js-tabs';
+  try {
+    var t = window.localStorage.getItem('ash-theme');
+    var s = window.localStorage.getItem('ash-text');
+    var p = window.localStorage.getItem('ash-spacing');
+    var l = window.localStorage.getItem('ash-links');
+    var h = document.documentElement;
+    if (t) { h.setAttribute('data-theme', t); }
+    if (s) { h.setAttribute('data-text', s); }
+    if (p) { h.setAttribute('data-spacing', p); }
+    if (l) { h.setAttribute('data-links', l); }
+  } catch (e) { /* private mode: the defaults are the accessible ones */ }
+})();
+</script>
+</head>
+<body>
+<a class="skip-link" href="#main">Skip to main content</a>
+<header class="site-header">
+  <div class="wrap">
+    <div class="header-top">
+    <p class="site-name"><a href="index.html">Accessible Study Hub</a></p>
+    <button type="button" id="menu-toggle" class="menu-toggle" aria-expanded="true" aria-controls="main-menu" data-hi="मेन्यू">Menu</button>
+    </div>
+    <nav aria-label="Main" data-aria-hi="मुख्य मेन्यू">
+      <div id="main-menu" class="menu-panel">
+          <ul class="nav-list" role="list">
+        <li><a href="index.html" data-hi="होम">Home</a></li>
+        <li><a href="courses.html" data-hi="कोर्स">Courses</a></li>
+        <li><a href="categories.html" data-hi="श्रेणियाँ">Categories</a></li>
+        <li><a href="account.html" id="menu-login" data-hi="लॉगिन">Login</a></li>
+        <li><a href="account.html#create" id="menu-signup" data-hi="साइन अप">Sign up</a></li>
+        <li><a href="aboutus.html" data-hi="हमारे बारे में">About us</a></li>
+        <li><a href="contactus.html" data-hi="संपर्क करें">Contact us</a></li>
+        <li id="menu-dashboard" hidden><a href="account.html" data-hi="डैशबोर्ड">Dashboard</a></li>
+          </ul>
+      <div class="header-tools">
+      <button type="button" id="a11y-toggle" class="a11y-toggle" aria-expanded="false" aria-controls="a11y-panel" data-hi="सुगमता">Accessibility</button>
+      </div>
+    <div class="lang-switch">
+      <label class="lang-label" for="lang-select" data-hi="भाषा">Language</label>
+      <select id="lang-select" name="language">
+        <option value="en" lang="en">English</option>
+        <option value="hi" lang="hi">हिंदी</option>
+      </select>
+    </div>
+    <noscript><p class="lang-noscript">The Hindi choice needs JavaScript. Without it these pages are in English.</p></noscript>        <form class="site-search" role="search" action="search.html" method="get">
+          <label class="site-search-label" for="site-search" data-hi="इस साइट में खोजें">Search this site</label>
+          <div class="site-search-row">
+            <input id="site-search" name="q" type="search" autocomplete="off" data-aria-hi="इस साइट में खोजें">
+            <button type="submit" class="secondary" data-hi="खोजें">Search</button>
+          </div>
+        </form>
+      </div>
+    </nav>
+  </div>
+</header>
+<p id="lang-status" class="visually-hidden" role="status"></p>
+<main id="main" tabindex="-1">
+  <div class="wrap">
+      <div class="page-header">
+        <h1 id="dashboard-title" tabindex="-1" data-dashboard="student" data-hi="विद्यार्थी डैशबोर्ड">Student dashboard</h1>
+        <p class="lead" data-hi="आपके कोर्स, आपका भेजा हुआ काम, और आपके रजिस्ट्रेशन।">Your courses, the work you have sent, and your registrations.</p>
+      </div>
+
+      <p class="dash-status" id="dash-status" role="status" data-hi="डैशबोर्ड तैयार हो रहा है।">Loading the dashboard.</p>
+
+      <section class="dash-gate" id="dash-signed-out" hidden aria-labelledby="dash-signed-out-title">
+        <h2 id="dash-signed-out-title" data-hi="साइन इन करें">Sign in</h2>
+        <p data-hi="यह पेज आपके खाते के साथ खुलता है। पहले साइन इन कीजिए, फिर यहाँ वापस आइए।">This page opens with your account. Sign in first, then come back here.</p>
+        <p><a href="account.html" data-hi="साइन इन करें या खाता बनाएँ">Sign in or create an account</a></p>
+      </section>
+
+      <section class="dash-gate" id="dash-wrong-door" hidden aria-labelledby="dash-wrong-door-title">
+        <h2 id="dash-wrong-door-title" data-hi="यह विद्यार्थी डैशबोर्ड है">This is the student dashboard</h2>
+        <p id="dash-wrong-door-text" data-hi="यह विद्यार्थी डैशबोर्ड है। आपका डैशबोर्ड दूसरा है।">This is the student dashboard. Your dashboard is a different one.</p>
+        <p><a id="dash-wrong-door-link" href="dashboard-personal.html" data-hi="अपने डैशबोर्ड पर जाएँ">Go to your dashboard</a></p>
+      </section>
+
+      <div id="dash-content" hidden>
+        <section class="dash-panel" aria-labelledby="panel-courses-title">
+          <h2 id="panel-courses-title" data-hi="आपके कोर्स">Your courses</h2>
+          <p id="panel-courses-empty" hidden data-hi="आपने अभी कोई कोर्स नहीं लिया है। सारे कोर्स कोर्स पेज पर हैं।">You are not enrolled in any course yet. The courses are on the Courses page.</p>
+          <ul id="panel-courses-list" class="dash-list" role="list"></ul>
+        </section>
+
+        <section class="dash-panel" aria-labelledby="panel-work-title">
+          <h2 id="panel-work-title" data-hi="आपका भेजा हुआ काम">Your assignments</h2>
+          <p id="panel-work-empty" hidden data-hi="आपने अभी कोई काम नहीं भेजा है।">You have not sent any work yet.</p>
+          <ul id="panel-work-list" class="dash-list" role="list"></ul>
+        </section>
+
+        <section class="dash-panel" aria-labelledby="panel-regs-title">
+          <h2 id="panel-regs-title" data-hi="आपके रजिस्ट्रेशन">Your registrations</h2>
+          <p id="panel-regs-empty" hidden data-hi="आपने इस वेबसाइट से अभी कोई रजिस्ट्रेशन नहीं भेजा है।">You have not sent a registration from this website yet.</p>
+          <ul id="panel-regs-list" class="dash-list" role="list"></ul>
+        </section>
+
+        <section class="dash-panel" aria-labelledby="panel-account-title">
+          <h2 id="panel-account-title" data-hi="आपका खाता">Your account</h2>
+          <p><a href="account.html" data-hi="प्रोफ़ाइल और साइन आउट">Your profile and Sign out</a></p>
+          <p id="panel-account-type"></p>
+        </section>
+      </div>
+  </div>
+</main>
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div>
+        <p class="footer-title">Accessible Study Hub</p>
+        <p><span data-hi="भारत भर में ऑनलाइन। ईमेल ">Online across India. Email </span><a class="footer-email" href="mailto:accessiblestudyhub@gmail.com">accessiblestudyhub@gmail.com</a></p>
+      </div>
+      <div>
+        <h2 id="policies-and-accessibility" class="footer-heading" data-hi="नीति और सुगम्यता">Policies and accessibility</h2>
+        <ul role="list" class="footer-links">
+          <li><a href="accessibilitystatement.html" data-hi="एक्सेसिबिलिटी विवरण">Accessibility Statement</a></li>
+          <li><a href="privacypolicy.html" data-hi="गोपनीयता नीति">Privacy Policy</a></li>
+          <li><a href="termsandconditions.html" data-hi="नियम और शर्तें">Terms and Conditions</a></li>
+          <li><a href="deleteaccount.html" data-hi="अपना खाता हटाएं">Delete your account</a></li>
+        </ul>
+        <p data-hi="यह साइट WCAG 2.2 स्तर AA को पूरा करने का लक्ष्य रखती है।">This site aims to meet WCAG 2.2 Level AA.</p>
+      </div>
+      <div>
+        <h2 id="find-us" class="footer-heading" data-hi="हमें यहाँ खोजिए">Find us</h2>
+        <ul role="list" class="footer-links">
+          <li><a href="https://youtube.com/@accessiblestudyhub" rel="noopener" data-hi="Accessible Study Hub YouTube पर">Accessible Study Hub on YouTube</a></li>
+          <li><a href="https://www.linkedin.com/in/vishal-jain-analyst" rel="noopener" data-hi="Vishal Jain LinkedIn पर">Vishal Jain on LinkedIn</a></li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</footer>
+    <section id="a11y-panel" class="a11y-panel" aria-labelledby="a11y-panel-title" hidden>
+      <h2 id="a11y-panel-title" tabindex="-1" data-hi="सुगमता के विकल्प">Accessibility options</h2>
+      <fieldset class="a11y-group">
+        <legend data-hi="रंग">Colour</legend>
+        <p class="a11y-row">
+          <button type="button" class="a11y-choice" data-theme-choice="light" aria-pressed="true" data-hi="हल्का">Light</button>
+          <button type="button" class="a11y-choice" data-theme-choice="dark" aria-pressed="false" data-hi="गहरा">Dark</button>
+          <button type="button" class="a11y-choice" data-theme-choice="contrast" aria-pressed="false" data-hi="अधिक कंट्रास्ट">High contrast</button>
+        </p>
+      </fieldset>
+      <fieldset class="a11y-group">
+        <legend data-hi="अक्षरों का आकार">Text size</legend>
+        <p class="a11y-row">
+          <button type="button" class="a11y-choice" data-text-choice="normal" aria-pressed="true" data-hi="सामान्य">Normal</button>
+          <button type="button" class="a11y-choice" data-text-choice="large" aria-pressed="false" data-hi="बड़ा">Larger</button>
+          <button type="button" class="a11y-choice" data-text-choice="largest" aria-pressed="false" data-hi="सबसे बड़ा">Largest</button>
+        </p>
+      </fieldset>
+      <fieldset class="a11y-group">
+        <legend data-hi="लिखाई का फैलाव">Text spacing</legend>
+        <p class="a11y-row">
+          <button type="button" class="a11y-choice" data-spacing-choice="normal" aria-pressed="true" data-hi="सामान्य">Normal</button>
+          <button type="button" class="a11y-choice" data-spacing-choice="wide" aria-pressed="false" data-hi="खुला">Wide</button>
+        </p>
+      </fieldset>
+      <fieldset class="a11y-group">
+        <legend data-hi="लिंक">Links</legend>
+        <p class="a11y-row">
+          <button type="button" class="a11y-choice" data-link-choice="normal" aria-pressed="true" data-hi="सामान्य">Normal</button>
+          <button type="button" class="a11y-choice" data-link-choice="strong" aria-pressed="false" data-hi="ज़्यादा साफ़">Strong</button>
+        </p>
+      </fieldset>
+      <p><button type="button" class="secondary" id="a11y-reset" data-hi="सब सामान्य करें">Reset these settings</button></p>
+      <p id="a11y-status" role="status"></p>
+    </section>
+<script src="site.js"></script>
+<script type="module" src="site-auth.js"></script>
+
+<script type="module" src="dashboard.js"></script>
+</body>
+</html>

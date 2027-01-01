@@ -1,0 +1,603 @@
+/* The three dashboards. Loaded as a module on dashboard-instructor.html,
+   dashboard-student.html and dashboard-personal.html only.
+
+   What the security rules allow is narrower than what the document first
+   described, and this file is written to the live rules, not to the document:
+   an instructor may read the courses collection and may read an enrolment only
+   for a course in his own staff document. There is no read of users/{uid} for
+   an instructor, no submissions and no registrations, so the learner's name
+   comes from the enrolment, then from profiles/{uid}.displayName, then from the
+   local part of the email. Nothing here queries without its course. */
+
+import { firebaseConfig } from './firebase-config.js';
+import { initializeApp, getApps } from 'https://www.gstatic.com/firebasejs/11.6.0/firebase-app.js';
+import { getAuth, onAuthStateChanged } from 'https://www.gstatic.com/firebasejs/11.6.0/firebase-auth.js';
+import {
+  getFirestore, doc, getDoc, getDocs, collection, query, where, updateDoc, serverTimestamp
+} from 'https://www.gstatic.com/firebasejs/11.6.0/firebase-firestore.js';
+
+var app = getApps().length ? getApps()[0] : initializeApp(firebaseConfig);
+var auth = getAuth(app);
+var db = getFirestore(app);
+
+function hindi() {
+  return document.documentElement.getAttribute('data-lang') === 'hi';
+}
+function say(english, hindiText) {
+  return hindi() ? hindiText : english;
+}
+function byId(id) { return document.getElementById(id); }
+function show(element) { if (element) { element.hidden = false; } }
+function hide(element) { if (element) { element.hidden = true; } }
+function text(node, value) { if (node) { node.textContent = value; } }
+
+var statusLine = byId('dash-status');
+function announce(message) { text(statusLine, message); }
+
+function make(tag, className, content) {
+  var node = document.createElement(tag);
+  if (className) { node.className = className; }
+  if (content !== undefined && content !== null) { node.textContent = content; }
+  return node;
+}
+
+function formatDate(value) {
+  if (!value) { return ''; }
+  var date = value && value.toDate ? value.toDate() : new Date(value);
+  if (isNaN(date.getTime())) { return ''; }
+  return date.toLocaleDateString(hindi() ? 'hi-IN' : 'en-IN', { day: 'numeric', month: 'short', year: 'numeric' });
+}
+
+function formatRupees(amount) {
+  if (amount === null || amount === undefined || amount === '') { return ''; }
+  return say('Rs ' + Number(amount).toLocaleString('en-IN'), 'रु ' + Number(amount).toLocaleString('en-IN'));
+}
+
+var gates = {
+  signedOut: byId('dash-signed-out'),
+  wrongDoor: byId('dash-wrong-door'),
+  pending: byId('dash-pending'),
+  noCourses: byId('dash-no-courses'),
+  content: byId('dash-content')
+};
+
+function closeAllGates() {
+  Object.keys(gates).forEach(function (key) { hide(gates[key]); });
+}
+
+var heading = document.querySelector('[data-dashboard]');
+var pageKind = heading ? heading.getAttribute('data-dashboard') : '';
+
+function dashboardFor(type) {
+  if (type === 'instructor') { return 'dashboard-instructor.html'; }
+  if (type === 'student') { return 'dashboard-student.html'; }
+  return 'dashboard-personal.html';
+}
+
+function dashboardName(type) {
+  if (type === 'instructor') { return say('instructor dashboard', 'प्रशिक्षक डैशबोर्ड'); }
+  if (type === 'student') { return say('student dashboard', 'विद्यार्थी डैशबोर्ड'); }
+  return say('personal dashboard', 'व्यक्तिगत डैशबोर्ड');
+}
+
+function thisDashboardName() {
+  if (pageKind === 'instructor') { return say('instructor dashboard', 'प्रशिक्षक डैशबोर्ड'); }
+  if (pageKind === 'student') { return say('student dashboard', 'विद्यार्थी डैशबोर्ड'); }
+  return say('personal dashboard', 'व्यक्तिगत डैशबोर्ड');
+}
+
+/* The wrong door: said plainly, with the right page linked, and no data from
+   this page's collections is ever fetched first. */
+function showWrongDoor(type) {
+  closeAllGates();
+  var sentence = say(
+    'This is the ' + thisDashboardName() + '. Your dashboard is the ' + dashboardName(type) + '.',
+    'यह ' + thisDashboardName() + ' है। आपका डैशबोर्ड ' + dashboardName(type) + ' है।');
+  text(byId('dash-wrong-door-text'), sentence);
+  var link = byId('dash-wrong-door-link');
+  if (link) { link.setAttribute('href', dashboardFor(type)); }
+  show(gates.wrongDoor);
+  if (heading) { heading.focus(); }
+  announce(sentence);
+}
+
+function readAccount(uid) {
+  return getDoc(doc(db, 'users', uid)).then(function (snapshot) {
+    return snapshot.exists() ? (snapshot.data() || {}) : {};
+  });
+}
+
+function readStaff(uid) {
+  return getDoc(doc(db, 'staff', uid)).then(function (snapshot) {
+    return snapshot.exists() ? (snapshot.data() || {}) : null;
+  }).catch(function (error) {
+    /* A pending instructor may not read a staff document that does not exist
+       yet; that is not an error worth showing, it is the no-courses state. */
+    if (error && error.code === 'permission-denied') { return null; }
+    throw error;
+  });
+}
+
+onAuthStateChanged(auth, function (user) {
+  if (!user) {
+    closeAllGates();
+    show(gates.signedOut);
+    announce(say('You are signed out.', 'आप साइन आउट हैं।'));
+    return;
+  }
+  announce(say('Loading the dashboard.', 'डैशबोर्ड तैयार हो रहा है।'));
+  Promise.all([readAccount(user.uid), readStaff(user.uid)]).then(function (results) {
+    var account = results[0] || {};
+    var staff = results[1];
+    var type = account.accountType || 'personal';
+    var expected = (type === 'instructor') ? 'instructor' : (type === 'student' ? 'student' : 'personal');
+    if (pageKind !== expected) { showWrongDoor(type); return; }
+    if (pageKind === 'instructor') { showInstructor(user, account, staff); return; }
+    showMember(user, account);
+  }).catch(function (error) {
+    announce(say('The dashboard could not be loaded. Please reload the page.',
+                 'डैशबोर्ड खुल नहीं सका। पेज फिर से खोलिए।'));
+    if (window.console && console.warn) { console.warn('dashboard load failed', error && error.code ? error.code : error); }
+  });
+});
+
+/* ---------------------------------------------------------------- instructor */
+
+var instructorCourses = [];
+var instructorEnrolments = [];
+var courseTitlesBySlug = {};
+
+function showInstructor(user, account, staff) {
+  closeAllGates();
+  if (account.accountStatus === 'pending') {
+    show(gates.pending);
+    announce(say('Your instructor account is waiting for approval.', 'आपका प्रशिक्षक खाता मंज़ूरी का इंतज़ार कर रहा है।'));
+    if (heading) { heading.focus(); }
+    return;
+  }
+  var slugs = staff && staff.courses ? staff.courses : [];
+  if (!slugs.length) {
+    show(gates.noCourses);
+    announce(say('No course has been given to you yet.', 'अभी आपको कोई कोर्स नहीं सौंपा गया।'));
+    if (heading) { heading.focus(); }
+    return;
+  }
+  show(gates.content);
+  loadCourses(user, slugs).then(function () {
+    return loadEnrolments(user, slugs);
+  }).then(function () {
+    announce(say('Dashboard loaded.', 'डैशबोर्ड खुल गया।'));
+  }).catch(function (error) {
+    announce(say('The courses could not be loaded. Please reload the page.',
+                 'कोर्स खुल नहीं सके। पेज फिर से खोलिए।'));
+    if (window.console && console.warn) { console.warn('courses failed', error && error.code ? error.code : error); }
+  });
+}
+
+function loadCourses(user, slugs) {
+  return Promise.all(slugs.map(function (slug) {
+    return getDoc(doc(db, 'courses', slug)).then(function (snapshot) {
+      return snapshot.exists() ? Object.assign({ slug: slug }, snapshot.data()) : { slug: slug, missing: true };
+    });
+  })).then(function (rows) {
+    instructorCourses = rows.filter(function (row) { return !row.missing; });
+    renderCourses();
+    fillCourseChooser();
+  });
+}
+
+function renderCourses() {
+  var body = byId('courses-body');
+  if (!body) { return; }
+  body.innerHTML = '';
+  var listed = 0;
+  instructorCourses.forEach(function (course) {
+    if (course.listed !== false) { listed += 1; }
+    var row = document.createElement('tr');
+    var title = make('th', null, course.title || course.slug);
+    title.setAttribute('scope', 'row');
+    row.appendChild(title);
+    row.appendChild(make('td', null, course.group || ''));
+    row.appendChild(make('td', null, course.level || ''));
+    row.appendChild(make('td', null, formatRupees(course.livePrice)));
+    row.appendChild(make('td', null, formatRupees(course.recordedPrice)));
+    row.appendChild(make('td', null, course.listed === false
+      ? say('Not listed', 'सूची में नहीं') : say('Listed', 'सूची में')));
+    var actions = make('td');
+    var edit = make('button', 'button', say('Edit ' + (course.title || course.slug), 'बदलिए ' + (course.title || course.slug)));
+    edit.type = 'button';
+    edit.addEventListener('click', function () { openEdit(course); });
+    var del = make('button', 'button button-danger', say('Delete ' + (course.title || course.slug), 'हटाइए ' + (course.title || course.slug)));
+    del.type = 'button';
+    del.addEventListener('click', function () { openDelete(course); });
+    actions.appendChild(edit);
+    actions.appendChild(document.createTextNode(' '));
+    actions.appendChild(del);
+    row.appendChild(actions);
+    body.appendChild(row);
+    courseTitlesBySlug[course.slug] = course.title || course.slug;
+  });
+  var total = instructorCourses.length;
+  text(byId('courses-summary'), say(
+    total + (total === 1 ? ' course. ' : ' courses. ') + listed + ' listed, ' + (total - listed) + ' not listed.',
+    total + ' कोर्स। ' + listed + ' सूची में, ' + (total - listed) + ' सूची में नहीं।'));
+}
+
+function fillCourseChooser() {
+  var select = byId('enrol-course');
+  if (!select) { return; }
+  var current = select.value;
+  while (select.options.length > 1) { select.remove(1); }
+  instructorCourses.forEach(function (course) {
+    var option = document.createElement('option');
+    option.value = course.slug;
+    option.textContent = course.title || course.slug;
+    select.appendChild(option);
+  });
+  select.value = current && instructorCourses.some(function (c) { return c.slug === current; }) ? current : '';
+}
+
+function loadEnrolments(user, slugs) {
+  return Promise.all(slugs.map(function (slug) {
+    return getDocs(query(collection(db, 'enrollments'), where('course', '==', slug)))
+      .then(function (snapshot) {
+        var rows = [];
+        snapshot.forEach(function (item) { rows.push(Object.assign({ id: item.id }, item.data())); });
+        return rows;
+      });
+  })).then(function (groups) {
+    var rows = [];
+    groups.forEach(function (group) { rows = rows.concat(group); });
+    instructorEnrolments = rows;
+    return addDisplayNames(rows);
+  }).then(function () {
+    renderEnrolments();
+  });
+}
+
+/* profiles/{uid}.displayName is readable by any signed-in account. Most
+   learners have none, so the fall back is the email's local part, which is
+   recognisable to the person reading the table. */
+function addDisplayNames(rows) {
+  var wanted = {};
+  rows.forEach(function (row) { if (!row.name && row.uid) { wanted[row.uid] = true; } });
+  var uids = Object.keys(wanted);
+  return Promise.all(uids.map(function (uid) {
+    return getDoc(doc(db, 'profiles', uid)).then(function (snapshot) {
+      if (!snapshot.exists()) { return null; }
+      var data = snapshot.data() || {};
+      return data.displayName || null;
+    }).catch(function () { return null; });
+  })).then(function (names) {
+    var byUid = {};
+    uids.forEach(function (uid, index) { byUid[uid] = names[index]; });
+    rows.forEach(function (row) {
+      if (!row.name && row.uid && byUid[row.uid]) { row.name = byUid[row.uid]; }
+      if (!row.name && row.email) { row.name = String(row.email).split('@')[0]; }
+    });
+  });
+}
+
+function renderEnrolments() {
+  var body = byId('enrolments-body');
+  if (!body) { return; }
+  var chosen = byId('enrol-course') ? byId('enrol-course').value : '';
+  var rows = instructorEnrolments.filter(function (row) {
+    return !chosen || row.course === chosen;
+  });
+  rows.sort(function (a, b) {
+    var left = a.grantedAt || a.updatedAt;
+    var right = b.grantedAt || b.updatedAt;
+    var leftTime = left && left.toDate ? left.toDate().getTime() : 0;
+    var rightTime = right && right.toDate ? right.toDate().getTime() : 0;
+    return rightTime - leftTime;
+  });
+  body.innerHTML = '';
+  rows.forEach(function (row) {
+    var tr = document.createElement('tr');
+    tr.appendChild(make('td', null, row.name || row.email || row.uid || ''));
+    tr.appendChild(make('td', null, row.email || ''));
+    tr.appendChild(make('td', null, courseTitlesBySlug[row.course] || row.course || ''));
+    tr.appendChild(make('td', null, row.mode === 'recorded'
+      ? say('recorded', 'रिकॉर्डेड') : say('live', 'लाइव')));
+    tr.appendChild(make('td', null, row.paid === true ? say('paid', 'भुगतान हुआ') : say('not paid', 'भुगतान नहीं')));
+    tr.appendChild(make('td', null, formatDate(row.grantedAt || row.updatedAt)));
+    body.appendChild(tr);
+  });
+  var courses = {};
+  rows.forEach(function (row) { if (row.course) { courses[row.course] = true; } });
+  var courseCount = Object.keys(courses).length;
+  text(byId('enrolments-summary'), rows.length
+    ? say(rows.length + (rows.length === 1 ? ' enrolment' : ' enrolments') + ' across ' + courseCount + (courseCount === 1 ? ' course.' : ' courses.'),
+          rows.length + ' दाख़िले, ' + courseCount + ' कोर्स में।')
+    : say('No enrolments yet.', 'अभी कोई दाख़िला नहीं।'));
+  var notPaid = rows.filter(function (row) { return row.paid !== true; }).length;
+  text(byId('enrolments-not-paid'), notPaid
+    ? say(notPaid + (notPaid === 1 ? ' enrolment is' : ' enrolments are') + ' marked not paid.',
+          notPaid + ' दाख़िलों का भुगतान नहीं हुआ।')
+    : '');
+}
+
+var pendingDelete = null;
+var lastDeleteButton = null;
+
+function openDelete(course) {
+  var dialog = byId('delete-dialog');
+  if (!dialog) { return; }
+  pendingDelete = course;
+  var learners = instructorEnrolments.filter(function (row) { return row.course === course.slug; }).length;
+  var name = course.title || course.slug;
+  var sentence = say('Delete ' + name + ' from the Courses page? The record stays, and the learners already enrolled keep their access.',
+                     name + ' को कोर्स पेज से हटाएँ? रिकॉर्ड रहेगा, और दाख़िला ले चुके सीखने वालों का दाख़िला बना रहेगा।');
+  if (learners) {
+    sentence += ' ' + say(learners + (learners === 1 ? ' learner is' : ' learners are') + ' enrolled in this course. They keep their access.',
+                          'इस कोर्स में ' + learners + ' सीखने वाले दाख़िल हैं। उनका दाख़िला बना रहेगा।');
+  }
+  text(byId('delete-dialog-text'), sentence);
+  show(dialog);
+  if (dialog.showModal) { dialog.showModal(); }
+  var cancel = byId('delete-cancel');
+  if (cancel) { cancel.focus(); }
+}
+
+function closeDelete() {
+  var dialog = byId('delete-dialog');
+  if (!dialog) { return; }
+  if (dialog.close) { dialog.close(); }
+  hide(dialog);
+  pendingDelete = null;
+  if (lastDeleteButton && document.body.contains(lastDeleteButton)) { lastDeleteButton.focus(); }
+  else if (byId('panel-courses-title')) { byId('panel-courses-title').setAttribute('tabindex', '-1'); byId('panel-courses-title').focus(); }
+}
+
+function confirmDelete() {
+  var course = pendingDelete;
+  if (!course) { return; }
+  var name = course.title || course.slug;
+  updateDoc(doc(db, 'courses', course.slug), {
+    listed: false,
+    archived: true,
+    updatedAt: serverTimestamp()
+  }).then(function () {
+    closeDelete();
+    course.listed = false;
+    renderCourses();
+    announce(say(name + ' is no longer listed.', name + ' अब सूची में नहीं है।'));
+    var panel = byId('panel-courses-title');
+    if (panel) { panel.setAttribute('tabindex', '-1'); panel.focus(); }
+  }).catch(function (error) {
+    announce(say('That course could not be deleted. Please try again.',
+                 'वह कोर्स हटाया नहीं जा सका। फिर कोशिश कीजिए।'));
+    if (window.console && console.warn) { console.warn('delete failed', error && error.code ? error.code : error); }
+  });
+}
+
+var editingCourse = null;
+
+function openEdit(course) {
+  editingCourse = course;
+  var panel = byId('edit-panel');
+  if (!panel) { return; }
+  byId('edit-title').value = course.title || '';
+  byId('edit-group').value = course.group || '';
+  byId('edit-level').value = course.level || '';
+  byId('edit-length').value = course.length || '';
+  byId('edit-live').value = course.livePrice === undefined || course.livePrice === null ? '' : course.livePrice;
+  byId('edit-recorded').value = course.recordedPrice === undefined || course.recordedPrice === null ? '' : course.recordedPrice;
+  byId('edit-self').value = course.selfPrice === undefined || course.selfPrice === null ? '' : course.selfPrice;
+  byId('edit-url').value = course.syllabusUrl || '';
+  byId('edit-listed').checked = course.listed !== false;
+  hide(byId('edit-error'));
+  show(panel);
+  announce(say('Editing ' + (course.title || course.slug) + '.', (course.title || course.slug) + ' बदला जा रहा है।'));
+  byId('edit-title').focus();
+}
+
+function saveEdit(event) {
+  if (event) { event.preventDefault(); }
+  if (!editingCourse) { return; }
+  var title = byId('edit-title').value.trim();
+  var errors = [];
+  if (!title) { errors.push(say('A title is needed.', 'कोर्स का नाम ज़रूरी है।')); }
+  ['edit-live', 'edit-recorded', 'edit-self'].forEach(function (id) {
+    var value = byId(id).value.trim();
+    if (value && (!/^\d+$/.test(value))) { errors.push(say('Prices are whole rupees.', 'क़ीमतें पूरे रुपयों में लिखिए।')); }
+  });
+  if (errors.length) {
+    var box = byId('edit-error');
+    box.textContent = errors.join(' ');
+    show(box);
+    box.focus();
+    return;
+  }
+  var number = function (id) {
+    var value = byId(id).value.trim();
+    return value === '' ? null : Number(value);
+  };
+  updateDoc(doc(db, 'courses', editingCourse.slug), {
+    title: title,
+    group: byId('edit-group').value,
+    level: byId('edit-level').value,
+    length: byId('edit-length').value.trim(),
+    livePrice: number('edit-live'),
+    recordedPrice: number('edit-recorded'),
+    selfPrice: number('edit-self'),
+    syllabusUrl: byId('edit-url').value.trim(),
+    listed: byId('edit-listed').checked,
+    updatedAt: serverTimestamp()
+  }).then(function () {
+    editingCourse.title = title;
+    editingCourse.listed = byId('edit-listed').checked;
+    renderCourses();
+    hide(byId('edit-panel'));
+    announce(say(title + ' saved.', title + ' सहेजा गया।'));
+    var panel = byId('panel-courses-title');
+    if (panel) { panel.setAttribute('tabindex', '-1'); panel.focus(); }
+  }).catch(function (error) {
+    var box = byId('edit-error');
+    box.textContent = say('That change could not be saved. Please try again.',
+                          'वह बदलाव सहेजा नहीं जा सका। फिर कोशिश कीजिए।');
+    show(box);
+    box.focus();
+    if (window.console && console.warn) { console.warn('save failed', error && error.code ? error.code : error); }
+  });
+  editingCourse = null;
+}
+
+/* -------------------------------------------------------------------- member */
+
+function showMember(user, account) {
+  closeAllGates();
+  show(gates.content);
+  var type = account.accountType || 'personal';
+  var accountLine = byId('panel-account-type');
+  if (accountLine) {
+    var label = say('This account is a ', 'यह खाता है: ');
+    var names = {
+      personal: say('personal account.', 'व्यक्तिगत खाता।'),
+      student: say('student account.', 'विद्यार्थी खाता।'),
+      organization: say('organisation account.', 'संस्था खाता।')
+    };
+    accountLine.textContent = label + (names[type] || names.personal);
+  }
+  if (type === 'organization') { showOrganisationPanel(user, account); }
+
+  var enrolments = getDocs(query(collection(db, 'enrollments'), where('uid', '==', user.uid)))
+    .then(function (snapshot) {
+      var rows = [];
+      snapshot.forEach(function (item) { rows.push(item.data()); });
+      return rows;
+    });
+  var submissions = getDocs(query(collection(db, 'submissions'), where('userId', '==', user.uid)))
+    .then(function (snapshot) {
+      var rows = [];
+      snapshot.forEach(function (item) { rows.push(item.data()); });
+      return rows;
+    }).catch(function () { return []; });
+  var registrations = getDocs(query(collection(db, 'website_registrations'), where('uid', '==', user.uid)))
+    .then(function (snapshot) {
+      var rows = [];
+      snapshot.forEach(function (item) { rows.push(item.data()); });
+      return rows;
+    }).catch(function () { return []; });
+
+  Promise.all([enrolments, submissions, registrations]).then(function (results) {
+    renderMemberCourses(results[0]);
+    renderMemberSubmissions(results[1], type);
+    renderMemberRegistrations(results[2]);
+    announce(say('Dashboard loaded.', 'डैशबोर्ड खुल गया।'));
+  }).catch(function (error) {
+    announce(say('The dashboard could not be loaded. Please reload the page.',
+                 'डैशबोर्ड खुल नहीं सका। पेज फिर से खोलिए।'));
+    if (window.console && console.warn) { console.warn('member load failed', error && error.code ? error.code : error); }
+  });
+}
+
+function renderMemberCourses(rows) {
+  var list = byId('panel-courses-list');
+  var empty = byId('panel-courses-empty');
+  if (!list) { return; }
+  list.innerHTML = '';
+  if (!rows.length) { show(empty); return; }
+  hide(empty);
+  rows.forEach(function (row) {
+    var item = document.createElement('li');
+    var title = row.courseTitle || courseTitlesBySlug[row.course] || row.course || '';
+    var link = make('a', null, title);
+    link.setAttribute('href', row.course ? 'course-' + row.course + '.html' : 'courses.html');
+    item.appendChild(link);
+    item.appendChild(document.createTextNode(', '));
+    item.appendChild(document.createTextNode(row.mode === 'recorded' ? say('recorded', 'रिकॉर्डेड') : say('live', 'लाइव')));
+    item.appendChild(document.createTextNode(', '));
+    item.appendChild(document.createTextNode(row.paid === true ? say('paid', 'भुगतान हुआ') : say('not paid yet', 'भुगतान अभी नहीं')));
+    list.appendChild(item);
+  });
+}
+
+function renderMemberSubmissions(rows, type) {
+  var list = byId(type === 'student' ? 'panel-work-list' : 'panel-payments-list');
+  var empty = byId(type === 'student' ? 'panel-work-empty' : 'panel-payments-empty');
+  if (!list) { return; }
+  list.innerHTML = '';
+  if (!rows.length) { show(empty); return; }
+  hide(empty);
+  rows.forEach(function (row) {
+    var item = document.createElement('li');
+    var kind = row.kind || say('sent', 'भेजा गया');
+    var date = formatDate(row.createdAt || row.submittedAt || row.updatedAt);
+    item.textContent = kind + (date ? ', ' + date : '');
+    list.appendChild(item);
+  });
+}
+
+function renderMemberRegistrations(rows) {
+  var list = byId('panel-regs-list');
+  var empty = byId('panel-regs-empty');
+  if (!list) { return; }
+  list.innerHTML = '';
+  if (!rows.length) { show(empty); return; }
+  hide(empty);
+  rows.forEach(function (row) {
+    var item = document.createElement('li');
+    var parts = [row.kind || say('registration', 'रजिस्ट्रेशन')];
+    if (row.courseTitle) { parts.push(row.courseTitle); }
+    var date = formatDate(row.submittedAt || row.createdAt);
+    if (date) { parts.push(date); }
+    item.textContent = parts.join(', ');
+    list.appendChild(item);
+  });
+}
+
+function showOrganisationPanel(user, account) {
+  var panel = byId('panel-organisation');
+  if (!panel) { return; }
+  show(panel);
+  var nameLine = byId('panel-organisation-name');
+  var name = account.organisationName || '';
+  if (nameLine) {
+    nameLine.textContent = name
+      ? say('Organisation: ' + name, 'संस्था: ' + name)
+      : say('No organisation name is saved on this account yet.',
+            'इस खाते में अभी संस्था का नाम दर्ज नहीं है।');
+  }
+}
+
+/* ---------------------------------------------------------------- the wiring */
+
+(function wire() {
+  var refresh = byId('courses-refresh');
+  if (refresh) {
+    refresh.addEventListener('click', function () {
+      announce(say('Loading the courses.', 'कोर्स पढ़े जा रहे हैं।'));
+      var slugs = instructorCourses.map(function (course) { return course.slug; });
+      if (!slugs.length) { return; }
+      loadCourses(auth.currentUser, slugs).then(function () { return loadEnrolments(auth.currentUser, slugs); })
+        .then(function () { announce(say('The courses are up to date.', 'कोर्स ताज़ा हैं।')); });
+    });
+  }
+  var chooser = byId('enrol-course');
+  if (chooser) {
+    chooser.addEventListener('change', function () {
+      renderEnrolments();
+      announce(byId('enrolments-summary').textContent);
+    });
+  }
+  var cancel = byId('delete-cancel');
+  if (cancel) { cancel.addEventListener('click', closeDelete); }
+  var confirm = byId('delete-confirm');
+  if (confirm) { confirm.addEventListener('click', confirmDelete); }
+  var dialog = byId('delete-dialog');
+  if (dialog) {
+    dialog.addEventListener('close', function () { pendingDelete = null; });
+  }
+  var editForm = byId('edit-form');
+  if (editForm) { editForm.addEventListener('submit', saveEdit); }
+  var editCancel = byId('edit-cancel');
+  if (editCancel) {
+    editCancel.addEventListener('click', function () {
+      hide(byId('edit-panel'));
+      var panel = byId('panel-courses-title');
+      if (panel) { panel.setAttribute('tabindex', '-1'); panel.focus(); }
+    });
+  }
+})();
