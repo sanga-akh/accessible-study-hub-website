@@ -3,8 +3,8 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>AI for Students - Accessible Study Hub</title>
-<meta name="description" content="AI for Students: a 1.5-month course at Foundation level for blind and low vision learners in India. Modules, weeks, projects and fees on one page.">
+<title data-hi="AI for Students: कोर्स सिलेबस - Accessible Study Hub">AI for Students - Accessible Study Hub</title>
+<meta name="description" content="AI for Students: a 1.5-month course at Foundation level for blind and low vision learners in India. Modules, weeks, projects and fees on one page." data-hi="AI for Students का पूरा सिलेबस: 15 मॉड्यूल, हर मॉड्यूल का प्रैक्टिकल, दस कैपस्टोन, आकलन और फ़ीस। स्क्रीन रीडर के साथ AI से पढ़ाई सीखिए।">
 <meta name="referrer" content="strict-origin-when-cross-origin">
 <link rel="canonical" href="https://accessiblestudyhub.in/course-ai-for-students.html">
 <link rel="icon" href="favicon.svg" type="image/svg+xml">
@@ -114,7 +114,14 @@
       <div class="header-tools">
       <button type="button" id="a11y-toggle" class="a11y-toggle" aria-expanded="false" aria-controls="a11y-panel" data-hi="सुगमता">Accessibility</button>
       </div>
-        <form class="site-search" role="search" action="search.html" method="get">
+    <div class="lang-switch">
+      <label class="lang-label" for="lang-select" data-hi="भाषा">Language</label>
+      <select id="lang-select" name="language">
+        <option value="en" lang="en">English</option>
+        <option value="hi" lang="hi">हिंदी</option>
+      </select>
+    </div>
+    <noscript><p class="lang-noscript">The Hindi choice needs JavaScript. Without it these pages are in English.</p></noscript>        <form class="site-search" role="search" action="search.html" method="get">
           <label class="site-search-label" for="site-search" data-hi="इस साइट में खोजें">Search this site</label>
           <div class="site-search-row">
             <input id="site-search" name="q" type="search" autocomplete="off" data-aria-hi="इस साइट में खोजें">
@@ -125,12 +132,12 @@
     </nav>
   </div>
 </header>
-
+<p id="lang-status" class="visually-hidden" role="status"></p>
 <main id="main" tabindex="-1">
   <div class="wrap">
       <div class="page-header">
-        <h1>AI for Students</h1>
-        <p class="lead">AI as a learning partner: study, research, writing, subjects, exams and career, done from the keyboard, with the checking that keeps the learning your own.</p>
+        <h1 data-hi="AI for Students">AI for Students</h1>
+        <p class="lead" data-hi="छात्रों के लिए AI सीखने का साथी: पढ़ाई, रिसर्च, लेखन, विषय, परीक्षा और करियर, सब कीबोर्ड से, और ऐसी जाँच के साथ जिससे सीखना आपका अपना रहे।">AI as a learning partner: study, research, writing, subjects, exams and career, done from the keyboard, with the checking that keeps the learning your own.</p>
       </div>
       <div class="enrol-block">
         <h2 id="enrol-on-this-course" class="enrol-heading" data-hi="इस कोर्स में दाख़िला">Enrol on this course</h2>
@@ -139,11 +146,11 @@
           <li><span class="format-name" data-hi="रिकॉर्डेड">Recorded</span> <span class="format-price"><span class="visually-hidden" data-hi="रुपये ">Rupees </span><span aria-hidden="true" data-hi="रु ">Rs&nbsp;</span>1,000</span></li>
         </ul>
         <ul class="enrol-facts" role="list">
-          <li><span class="fact-label" data-hi="कुल घंटे">Total hours</span> <span class="fact-value">about 105 hours of student work, of which 30 are live class hours</span></li>
-          <li><span class="fact-label" data-hi="क्लास">Classes</span> <span class="fact-value">five one-hour classes a week, Monday to Friday, so 5 live hours a week</span></li>
-          <li><span class="fact-label" data-hi="मॉड्यूल">Modules</span> <span class="fact-value">15, plus the integration module, about three a week across six weeks</span></li>
-          <li><span class="fact-label" data-hi="क्लास का आकार">Class size</span> <span class="fact-value">12 to 15 students</span></li>
-          <li><span class="fact-label" data-hi="कोर्सवर्क">Coursework</span> <span class="fact-value">one module assessment every week, taken from the practical activity attached to that week’s module</span></li>
+          <li><span class="fact-label" data-hi="कुल घंटे">Total hours</span> <span class="fact-value" data-hi="लगभग 105 घंटे का छात्र-कार्य, जिसमें 30 घंटे लाइव क्लास के हैं">about 105 hours of student work, of which 30 are live class hours</span></li>
+          <li><span class="fact-label" data-hi="क्लास">Classes</span> <span class="fact-value" data-hi="हफ़्ते में पाँच एक घंटे की क्लास, सोमवार से शुक्रवार, यानी हफ़्ते में 5 लाइव घंटे">five one-hour classes a week, Monday to Friday, so 5 live hours a week</span></li>
+          <li><span class="fact-label" data-hi="मॉड्यूल">Modules</span> <span class="fact-value" data-hi="15, और इंटीग्रेशन मॉड्यूल, छह हफ़्तों में हफ़्ते में लगभग तीन">15, plus the integration module, about three a week across six weeks</span></li>
+          <li><span class="fact-label" data-hi="क्लास का आकार">Class size</span> <span class="fact-value" data-hi="12 से 15 छात्र">12 to 15 students</span></li>
+          <li><span class="fact-label" data-hi="कोर्सवर्क">Coursework</span> <span class="fact-value" data-hi="हर हफ़्ते एक मॉड्यूल आकलन, उस हफ़्ते के मॉड्यूल के साथ दी गई प्रैक्टिकल गतिविधि से">one module assessment every week, taken from the practical activity attached to that week’s module</span></li>
         </ul>
           <p class="enrol-status" data-hi="यह कोर्स अभी खुला है।">This course is open now.</p>
           <p class="enrol-action"><a class="button" href="https://docs.google.com/forms/d/e/1FAIpQLSdNVCs5HFpzv0Tp7RQEWMUuMq0UYc9gA-TileQ_kd0VLTt6FA/viewform?usp=pp_url&amp;entry.47087026=AI+for+Students" rel="noopener" data-hi="AI for Students में दाख़िला लें">Enrol in AI for Students</a></p>
@@ -151,489 +158,489 @@
       </div>
       <div class="syllabus">
       <nav class="on-this-page" id="on-this-page" aria-labelledby="on-this-page-title">
-        <h2 id="on-this-page-title">On this page</h2>
+        <h2 id="on-this-page-title" data-hi="इस पेज पर">On this page</h2>
         <ul>
-          <li><a href="#about-this-course" data-tab="overview" data-target="about-this-course">About this course</a></li>
-          <li><a href="#course-at-a-glance" data-tab="overview" data-target="course-at-a-glance">Course at a glance</a></li>
-          <li><a href="#three-ways-to-take-this-course" data-tab="overview" data-target="three-ways-to-take-this-course">Three ways to take this course</a></li>
-          <li><a href="#a-note-on-the-tools-named-in-this-course" data-tab="overview" data-target="a-note-on-the-tools-named-in-this-course">A note on the tools named in this course</a></li>
-          <li><a href="#the-time-this-course-takes" data-tab="overview" data-target="the-time-this-course-takes">The time this course takes</a></li>
-          <li><a href="#what-you-will-be-able-to-do" data-tab="overview" data-target="what-you-will-be-able-to-do">What you will be able to do</a></li>
-          <li><a href="#how-the-course-is-taught" data-tab="overview" data-target="how-the-course-is-taught">How the course is taught</a></li>
-          <li><a href="#what-comes-next" data-tab="overview" data-target="what-comes-next">What comes next</a></li>
-          <li><a href="#an-important-note" data-tab="overview" data-target="an-important-note">An important note</a></li>
-          <li><a href="#the-ten-projects" data-tab="projects" data-target="the-ten-projects">The ten projects</a></li>
-          <li><a href="#assessment-and-certificate" data-tab="assignments" data-target="assessment-and-certificate">Assessment and certificate</a></li>
-          <li><a href="#course-completion-requirements" data-tab="assignments" data-target="course-completion-requirements">Course completion requirements</a></li>
-          <li><a href="#contact-and-credits" data-target="contact-and-credits">Contact and credits</a></li>
+          <li><a href="#about-this-course" data-tab="overview" data-target="about-this-course" data-hi="इस कोर्स के बारे में">About this course</a></li>
+          <li><a href="#course-at-a-glance" data-tab="overview" data-target="course-at-a-glance" data-hi="एक नज़र में कोर्स">Course at a glance</a></li>
+          <li><a href="#three-ways-to-take-this-course" data-tab="overview" data-target="three-ways-to-take-this-course" data-hi="यह कोर्स तीन तरह से लिया जा सकता है">Three ways to take this course</a></li>
+          <li><a href="#a-note-on-the-tools-named-in-this-course" data-tab="overview" data-target="a-note-on-the-tools-named-in-this-course" data-hi="इस कोर्स में नाम लिए गए टूल के बारे में एक टिप्पणी">A note on the tools named in this course</a></li>
+          <li><a href="#the-time-this-course-takes" data-tab="overview" data-target="the-time-this-course-takes" data-hi="इस कोर्स में लगने वाला समय">The time this course takes</a></li>
+          <li><a href="#what-you-will-be-able-to-do" data-tab="overview" data-target="what-you-will-be-able-to-do" data-hi="आप क्या कर पाएँगे">What you will be able to do</a></li>
+          <li><a href="#how-the-course-is-taught" data-tab="overview" data-target="how-the-course-is-taught" data-hi="कोर्स कैसे पढ़ाया जाता है">How the course is taught</a></li>
+          <li><a href="#what-comes-next" data-tab="overview" data-target="what-comes-next" data-hi="आगे क्या">What comes next</a></li>
+          <li><a href="#an-important-note" data-tab="overview" data-target="an-important-note" data-hi="एक ज़रूरी टिप्पणी">An important note</a></li>
+          <li><a href="#the-ten-projects" data-tab="projects" data-target="the-ten-projects" data-hi="दस प्रोजेक्ट">The ten projects</a></li>
+          <li><a href="#assessment-and-certificate" data-tab="assignments" data-target="assessment-and-certificate" data-hi="आकलन और सर्टिफ़िकेट">Assessment and certificate</a></li>
+          <li><a href="#course-completion-requirements" data-tab="assignments" data-target="course-completion-requirements" data-hi="कोर्स पूरा करने की शर्तें">Course completion requirements</a></li>
+          <li><a href="#contact-and-credits" data-target="contact-and-credits" data-hi="संपर्क और श्रेय">Contact and credits</a></li>
         </ul>
       </nav>
       <div class="course-tabs" data-course-tabs>
         <div class="tablist" role="tablist" aria-label="Course sections">
-          <button type="button" role="tab" id="tab-overview" aria-controls="panel-overview" aria-selected="true" tabindex="0">Overview</button>
-          <button type="button" role="tab" id="tab-content" aria-controls="panel-content" aria-selected="false" tabindex="-1">Content</button>
-          <button type="button" role="tab" id="tab-projects" aria-controls="panel-projects" aria-selected="false" tabindex="-1">Projects</button>
-          <button type="button" role="tab" id="tab-assignments" aria-controls="panel-assignments" aria-selected="false" tabindex="-1">Assignments</button>
+          <button type="button" role="tab" id="tab-overview" aria-controls="panel-overview" aria-selected="true" tabindex="0" data-hi="अवलोकन">Overview</button>
+          <button type="button" role="tab" id="tab-content" aria-controls="panel-content" aria-selected="false" tabindex="-1" data-hi="सामग्री">Content</button>
+          <button type="button" role="tab" id="tab-projects" aria-controls="panel-projects" aria-selected="false" tabindex="-1" data-hi="प्रोजेक्ट">Projects</button>
+          <button type="button" role="tab" id="tab-assignments" aria-controls="panel-assignments" aria-selected="false" tabindex="-1" data-hi="असाइनमेंट">Assignments</button>
         </div>
         <div class="tabpanel" role="tabpanel" id="panel-overview" aria-labelledby="tab-overview" tabindex="0">
-          <h2 id="overview">Overview</h2>
-          <h3 id="about-this-course">About this course</h3>
-          <p>This course covers AI for Students, for school, college and university students, competitive examination aspirants and fresh graduates. It runs in the 15 modules in this order, from what AI is and the tools themselves, through prompting, study, subjects, English, research, assignments, mathematics and data, coding, image and video, examinations and careers, accessibility for visually impaired students and students with disabilities, ethics, and advanced AI in education, with a practical activity attached to every module. The five-part marks weighting, the five completion requirements, the ten capstone projects of which each student completes any two, and the important note on independent learning are all kept. No programming experience is needed, and the whole course is keyboard-first with a screen reader.</p>
-          <h3 id="course-at-a-glance">Course at a glance</h3>
+          <h2 id="overview" data-hi="अवलोकन">Overview</h2>
+          <h3 id="about-this-course" data-hi="इस कोर्स के बारे में">About this course</h3>
+          <p data-hi="यह कोर्स छात्रों के लिए AI को कवर करता है, स्कूल, कॉलेज और यूनिवर्सिटी के छात्रों, प्रतियोगी परीक्षा की तैयारी करने वालों और नए ग्रेजुएट के लिए। यह इन 16 मॉड्यूल में इसी क्रम में चलता है: AI क्या है और टूल ख़ुद, फिर प्रॉम्प्टिंग, पढ़ाई, विषय, अंग्रेज़ी, रिसर्च, असाइनमेंट, गणित और डेटा, कोडिंग, तस्वीर और वीडियो, परीक्षा और करियर, दृष्टिबाधित छात्रों और अक्षमता वाले छात्रों के लिए सुगम्यता, नैतिकता, और पढ़ाई में उन्नत AI, और हर मॉड्यूल के साथ एक प्रैक्टिकल गतिविधि जुड़ी है। पाँच भागों वाला अंक-भार, पूरा करने की पाँच शर्तें, दस कैपस्टोन प्रोजेक्ट जिनमें से हर छात्र कोई दो पूरे करता है, और अपने दम पर सीखने पर ज़रूरी टिप्पणी, सब बरकरार हैं। कोई प्रोग्रामिंग अनुभव ज़रूरी नहीं है, और पूरा कोर्स कीबोर्ड पहले और स्क्रीन रीडर के साथ है।">This course covers AI for Students, for school, college and university students, competitive examination aspirants and fresh graduates. It runs in the 16 modules in this order, from what AI is and the tools themselves, through prompting, study, subjects, English, research, assignments, mathematics and data, coding, image and video, examinations and careers, accessibility for visually impaired students and students with disabilities, ethics, and advanced AI in education, with a practical activity attached to every module. The five-part marks weighting, the five completion requirements, the ten capstone projects of which each student completes any two, and the important note on independent learning are all kept. No programming experience is needed, and the whole course is keyboard-first with a screen reader.</p>
+          <h3 id="course-at-a-glance" data-hi="एक नज़र में कोर्स">Course at a glance</h3>
 <ul class="syllabus-list">
-            <li>Course: AI for Students</li>
-            <li>Group: AI</li>
-            <li>Provider: Accessible Study Hub</li>
-            <li>Level: Foundation</li>
-            <li>Length: 1.5 months, 6 weeks</li>
-            <li>Total hours: about 105 hours of student work, of which 30 are live class hours</li>
-            <li>Classes: five one-hour classes a week, Monday to Friday, so 5 live hours a week</li>
-            <li>Weekend: Saturday and Sunday are for the week’s assignment. There are no classes at the weekend.</li>
-            <li>Class length: one hour</li>
-            <li>Modules: 15, plus the integration module, about three a week across six weeks</li>
-            <li>Format: taught screen-reader first and keyboard only, and taken live, recorded, or one to one</li>
-            <li>Screen readers: NVDA 2024 or later on Windows 11, with the JAWS 2024 route given wherever the keys differ</li>
-            <li>Class size: 12 to 15 students</li>
-            <li>Teacher ratio: one teacher to 12 students, plus a teaching assistant above 12</li>
-            <li>Coursework: one module assessment every week, taken from the practical activity attached to that week’s module</li>
-            <li>Fee: <span class="visually-hidden" data-hi="रुपये ">Rupees </span><span aria-hidden="true">Rs </span>1,500 live</li>
-            <li>Recorded: <span class="visually-hidden" data-hi="रुपये ">Rupees </span><span aria-hidden="true">Rs </span>1,000</li>
+            <li data-hi="कोर्स: AI for Students">Course: AI for Students</li>
+            <li data-hi="समूह: AI">Group: AI</li>
+            <li data-hi="प्रदाता: Accessible Study Hub">Provider: Accessible Study Hub</li>
+            <li data-hi="स्तर: बुनियादी">Level: Foundation</li>
+            <li data-hi="अवधि: 1.5 महीने, 6 हफ़्ते">Length: 1.5 months, 6 weeks</li>
+            <li data-hi="कुल घंटे: लगभग 105 घंटे का छात्र-कार्य, जिसमें 30 घंटे लाइव क्लास के हैं">Total hours: about 105 hours of student work, of which 30 are live class hours</li>
+            <li data-hi="क्लास: हफ़्ते में पाँच एक घंटे की क्लास, सोमवार से शुक्रवार, यानी हफ़्ते में 5 लाइव घंटे">Classes: five one-hour classes a week, Monday to Friday, so 5 live hours a week</li>
+            <li data-hi="सप्ताहांत: शनिवार और रविवार हफ़्ते के असाइनमेंट के लिए हैं। सप्ताहांत में क्लास नहीं होती।">Weekend: Saturday and Sunday are for the week’s assignment. There are no classes at the weekend.</li>
+            <li data-hi="क्लास की अवधि: एक घंटा">Class length: one hour</li>
+            <li data-hi="मॉड्यूल: 15, और इंटीग्रेशन मॉड्यूल, छह हफ़्तों में हफ़्ते में लगभग तीन">Modules: 15, plus the integration module, about three a week across six weeks</li>
+            <li data-hi="तरीक़ा: स्क्रीन रीडर पहले और सिर्फ़ कीबोर्ड से सिखाया जाता है, और लाइव, रिकॉर्डेड या वन-टू-वन लिया जा सकता है">Format: taught screen-reader first and keyboard only, and taken live, recorded, or one to one</li>
+            <li data-hi="स्क्रीन रीडर: Windows 11 पर NVDA 2024 या उसके बाद का, और जहाँ कुंजियाँ अलग हैं वहाँ JAWS 2024 का रास्ता भी दिया जाता है">Screen readers: NVDA 2024 or later on Windows 11, with the JAWS 2024 route given wherever the keys differ</li>
+            <li data-hi="क्लास का आकार: 12 से 15 छात्र">Class size: 12 to 15 students</li>
+            <li data-hi="शिक्षक अनुपात: एक शिक्षक पर 12 छात्र, और 12 से ऊपर एक टीचिंग असिस्टेंट">Teacher ratio: one teacher to 12 students, plus a teaching assistant above 12</li>
+            <li data-hi="कोर्सवर्क: हर हफ़्ते एक मॉड्यूल आकलन, उस हफ़्ते के मॉड्यूल के साथ दी गई प्रैक्टिकल गतिविधि से">Coursework: one module assessment every week, taken from the practical activity attached to that week’s module</li>
+            <li data-hi="फ़ीस: रुपये 1,500 लाइव">Fee: <span class="visually-hidden" data-hi="रुपये ">Rupees </span><span aria-hidden="true">Rs </span>1,500 live</li>
+            <li data-hi="रिकॉर्डेड: रुपये 1,000">Recorded: <span class="visually-hidden" data-hi="रुपये ">Rupees </span><span aria-hidden="true">Rs </span>1,000</li>
           </ul>
-          <h3 id="three-ways-to-take-this-course">Three ways to take this course</h3>
+          <h3 id="three-ways-to-take-this-course" data-hi="यह कोर्स तीन तरह से लिया जा सकता है">Three ways to take this course</h3>
 <ul class="syllabus-list">
-            <li>Recorded. The classes are watched at any time, to suit the student’s own schedule.</li>
-            <li>Live stream with other members. The class runs live with a group, and the timing is decided by what suits the majority of that group.</li>
-            <li>Self coaching, one to one. The student works at a time they choose, to their own schedule, with the teacher to themselves.</li>
+            <li data-hi="रिकॉर्डेड। क्लास कभी भी देखी जाती है, छात्र के अपने समय के हिसाब से।">Recorded. The classes are watched at any time, to suit the student’s own schedule.</li>
+            <li data-hi="दूसरे सदस्यों के साथ लाइव स्ट्रीम। क्लास एक समूह के साथ लाइव चलती है, और समय वह तय होता है जो उस समूह के ज़्यादातर लोगों को ठीक लगे।">Live stream with other members. The class runs live with a group, and the timing is decided by what suits the majority of that group.</li>
+            <li data-hi="सेल्फ कोचिंग, वन-टू-वन। छात्र अपने चुने हुए समय पर, अपने हिसाब से काम करता है, और शिक्षक पूरा उसी का होता है।">Self coaching, one to one. The student works at a time they choose, to their own schedule, with the teacher to themselves.</li>
           </ul>
-          <p>The three fees are in Course at a glance.</p>
-          <p>Course introduction</p>
-          <p>AI is transforming education, research, communication, creativity and career development. Students can use it to understand difficult subjects, prepare notes, improve writing, solve problems, research, learn languages, prepare for examinations, develop presentations and explore careers. The course introduces AI from the fundamentals and gradually develops advanced practical skills. The objective is not to make students dependent on AI but to teach them to use it as a learning partner, research assistant, productivity tool and creative companion.</p>
-          <p>Course objectives</p>
+          <p data-hi="तीनों फ़ीस एक नज़र में कोर्स में दी हैं।">The three fees are in Course at a glance.</p>
+          <p data-hi="कोर्स का परिचय">Course introduction</p>
+          <p data-hi="AI पढ़ाई, रिसर्च, बातचीत, रचनात्मकता और करियर को बदल रहा है। छात्र इससे मुश्किल विषय समझ सकते हैं, नोट्स बना सकते हैं, लिखना सुधार सकते हैं, सवाल हल कर सकते हैं, रिसर्च कर सकते हैं, भाषाएँ सीख सकते हैं, परीक्षा की तैयारी कर सकते हैं, प्रेज़ेंटेशन बना सकते हैं और करियर के बारे में जान सकते हैं। कोर्स AI की बुनियाद से शुरू होता है और धीरे-धीरे उन्नत प्रैक्टिकल हुनर बनाता है। मक़सद छात्रों को AI पर निर्भर बनाना नहीं है, बल्कि उन्हें यह सिखाना है कि वे इसे सीखने का साथी, रिसर्च असिस्टेंट, काम तेज़ करने का टूल और रचनात्मक साथी की तरह इस्तेमाल करें।">AI is transforming education, research, communication, creativity and career development. Students can use it to understand difficult subjects, prepare notes, improve writing, solve problems, research, learn languages, prepare for examinations, develop presentations and explore careers. The course introduces AI from the fundamentals and gradually develops advanced practical skills. The objective is not to make students dependent on AI but to teach them to use it as a learning partner, research assistant, productivity tool and creative companion.</p>
+          <p data-hi="कोर्स के लक्ष्य">Course objectives</p>
 <ul class="syllabus-list">
-            <li>understand artificial intelligence and generative AI.</li>
-            <li>understand how AI chatbots and language models work.</li>
-            <li>use popular AI tools for educational activities.</li>
-            <li>write effective prompts.</li>
-            <li>generate notes, summaries and study materials.</li>
-            <li>use AI for mathematics, science, commerce and humanities.</li>
-            <li>improve English grammar, vocabulary and communication.</li>
-            <li>conduct academic research using AI.</li>
-            <li>create presentations and educational documents.</li>
-            <li>use AI for coding and basic programming.</li>
-            <li>generate images, audio and videos.</li>
-            <li>prepare for competitive examinations and interviews.</li>
-            <li>verify AI-generated information.</li>
-            <li>understand AI ethics, privacy and academic integrity.</li>
-            <li>build practical AI projects.</li>
+            <li data-hi="आर्टिफ़िशियल इंटेलिजेंस और जनरेटिव AI को समझना।">understand artificial intelligence and generative AI.</li>
+            <li data-hi="AI चैटबॉट और लैंग्वेज मॉडल कैसे काम करते हैं, यह समझना।">understand how AI chatbots and language models work.</li>
+            <li data-hi="पढ़ाई के कामों के लिए मशहूर AI टूल इस्तेमाल करना।">use popular AI tools for educational activities.</li>
+            <li data-hi="काम के प्रॉम्प्ट लिखना।">write effective prompts.</li>
+            <li data-hi="नोट्स, सार और पढ़ाई की सामग्री बनाना।">generate notes, summaries and study materials.</li>
+            <li data-hi="गणित, विज्ञान, कॉमर्स और ह्यूमैनिटीज़ में AI इस्तेमाल करना।">use AI for mathematics, science, commerce and humanities.</li>
+            <li data-hi="अंग्रेज़ी का व्याकरण, शब्द-भंडार और बातचीत सुधारना।">improve English grammar, vocabulary and communication.</li>
+            <li data-hi="AI की मदद से अकादमिक रिसर्च करना।">conduct academic research using AI.</li>
+            <li data-hi="प्रेज़ेंटेशन और पढ़ाई के दस्तावेज़ बनाना।">create presentations and educational documents.</li>
+            <li data-hi="कोडिंग और बुनियादी प्रोग्रामिंग में AI इस्तेमाल करना।">use AI for coding and basic programming.</li>
+            <li data-hi="तस्वीरें, ऑडियो और वीडियो बनाना।">generate images, audio and videos.</li>
+            <li data-hi="प्रतियोगी परीक्षाओं और इंटरव्यू की तैयारी करना।">prepare for competitive examinations and interviews.</li>
+            <li data-hi="AI से बनी जानकारी जाँचना।">verify AI-generated information.</li>
+            <li data-hi="AI की नैतिकता, निजता और अकादमिक ईमानदारी समझना।">understand AI ethics, privacy and academic integrity.</li>
+            <li data-hi="प्रैक्टिकल AI प्रोजेक्ट बनाना।">build practical AI projects.</li>
           </ul>
-          <h3 id="a-note-on-the-tools-named-in-this-course">A note on the tools named in this course</h3>
-          <p>The tools are named by name only, with no addresses, because the name is enough to find them: ChatGPT, Google Gemini, Microsoft Copilot, Claude, Perplexity and NotebookLM. They are examples and not endorsements, their free limits and terms change, and each must be checked before a student relies on it. Every practical in this course can be done on a free account, and nothing here needs a paid plan.</p>
-          <h3 id="the-time-this-course-takes">The time this course takes</h3>
-          <p>The rule is three modules a week, twelve a month, and the duration comes from the module count and nothing else: fifteen modules is one and a half months, six weeks. In total the course is about 105 hours of student work, of which 30 are live class hours.</p>
-          <h3 id="what-you-will-be-able-to-do">What you will be able to do</h3>
+          <h3 id="a-note-on-the-tools-named-in-this-course" data-hi="इस कोर्स में नाम लिए गए टूल के बारे में एक टिप्पणी">A note on the tools named in this course</h3>
+          <p data-hi="टूल के नाम सिर्फ़ नाम से लिए गए हैं, पते नहीं, क्योंकि नाम से ही वे मिल जाते हैं: ChatGPT, Google Gemini, Microsoft Copilot, Claude, Perplexity और NotebookLM। ये उदाहरण हैं, सिफ़ारिश नहीं; इनकी मुफ़्त सीमाएँ और शर्तें बदलती रहती हैं, और छात्र किसी पर भरोसा करने से पहले हर एक को जाँचे। इस कोर्स का हर प्रैक्टिकल मुफ़्त अकाउंट पर हो सकता है, और यहाँ किसी चीज़ के लिए पेड प्लान नहीं चाहिए।">The tools are named by name only, with no addresses, because the name is enough to find them: ChatGPT, Google Gemini, Microsoft Copilot, Claude, Perplexity and NotebookLM. They are examples and not endorsements, their free limits and terms change, and each must be checked before a student relies on it. Every practical in this course can be done on a free account, and nothing here needs a paid plan.</p>
+          <h3 id="the-time-this-course-takes" data-hi="इस कोर्स में लगने वाला समय">The time this course takes</h3>
+          <p data-hi="नियम है हफ़्ते में तीन मॉड्यूल, महीने में बारह, और अवधि सिर्फ़ मॉड्यूल की गिनती से निकलती है: सोलह मॉड्यूल यानी डेढ़ महीना, छह हफ़्ते। कुल मिलाकर कोर्स लगभग 105 घंटे का छात्र-कार्य है, जिसमें 30 घंटे लाइव क्लास के हैं।">The rule is three modules a week, twelve a month, and the duration comes from the module count and nothing else: sixteen modules is one and a half months, six weeks. In total the course is about 105 hours of student work, of which 30 are live class hours.</p>
+          <h3 id="what-you-will-be-able-to-do" data-hi="आप क्या कर पाएँगे">What you will be able to do</h3>
 <ul class="syllabus-list">
-            <li>Explain what artificial intelligence is, how it works, and where it is still weak.</li>
-            <li>Use ChatGPT, Google Gemini, Microsoft Copilot, Claude, Perplexity and NotebookLM for study.</li>
-            <li>Write prompts that produce notes, explanations, questions, summaries and practice papers.</li>
-            <li>Turn a chapter into notes, flashcards, a quiz and a revision plan.</li>
-            <li>Use AI across commerce, science, mathematics, humanities and languages without losing the subject.</li>
-            <li>Research and write with verified sources, without fabricating references or misrepresenting authorship.</li>
-            <li>Build a presentation, a marksheet analysis and a simple webpage with AI assistance.</li>
-            <li>Prepare for a competitive examination or a career with a plan you set yourself.</li>
-            <li>Use AI with a screen reader to read a diagram, a chart, a scanned page and a textbook.</li>
-            <li>Judge an AI answer, correct it, and say what a student must still do alone.</li>
+            <li data-hi="आर्टिफ़िशियल इंटेलिजेंस क्या है, कैसे काम करता है और कहाँ अब भी कमज़ोर है, यह समझा पाएँगे।">Explain what artificial intelligence is, how it works, and where it is still weak.</li>
+            <li data-hi="पढ़ाई के लिए ChatGPT, Google Gemini, Microsoft Copilot, Claude, Perplexity और NotebookLM इस्तेमाल कर पाएँगे।">Use ChatGPT, Google Gemini, Microsoft Copilot, Claude, Perplexity and NotebookLM for study.</li>
+            <li data-hi="ऐसे प्रॉम्प्ट लिख पाएँगे जिनसे नोट्स, समझाना, सवाल, सार और अभ्यास के पेपर बनें।">Write prompts that produce notes, explanations, questions, summaries and practice papers.</li>
+            <li data-hi="एक चैप्टर को नोट्स, फ़्लैशकार्ड, क्विज़ और दोहराई की योजना में बदल पाएँगे।">Turn a chapter into notes, flashcards, a quiz and a revision plan.</li>
+            <li data-hi="कॉमर्स, विज्ञान, गणित, ह्यूमैनिटीज़ और भाषाओं में विषय को बिगाड़े बिना AI इस्तेमाल कर पाएँगे।">Use AI across commerce, science, mathematics, humanities and languages without losing the subject.</li>
+            <li data-hi="जाँचे हुए स्रोतों से रिसर्च और लेखन कर पाएँगे, बिना संदर्भ गढ़े या लेखकत्व पर ग़लत दावा किए।">Research and write with verified sources, without fabricating references or misrepresenting authorship.</li>
+            <li data-hi="AI की मदद से एक प्रेज़ेंटेशन, अंकतालिका का विश्लेषण और एक सादा वेबपेज बना पाएँगे।">Build a presentation, a marksheet analysis and a simple webpage with AI assistance.</li>
+            <li data-hi="अपने बनाए हुए प्लान से किसी प्रतियोगी परीक्षा या करियर की तैयारी कर पाएँगे।">Prepare for a competitive examination or a career with a plan you set yourself.</li>
+            <li data-hi="डायग्राम, chart, स्कैन किया हुआ पन्ना और पाठ्यपुस्तक पढ़ने के लिए स्क्रीन रीडर के साथ AI इस्तेमाल कर पाएँगे।">Use AI with a screen reader to read a diagram, a chart, a scanned page and a textbook.</li>
+            <li data-hi="AI के जवाब को परख पाएँगे, उसे ठीक कर पाएँगे, और बता पाएँगे कि छात्र को अब भी ख़ुद क्या करना है।">Judge an AI answer, correct it, and say what a student must still do alone.</li>
           </ul>
-          <p>Prerequisites</p>
+          <p data-hi="पहले से क्या चाहिए">Prerequisites</p>
 <ul class="syllabus-list">
-            <li>You can use a computer and a smartphone, or you have passed Basic Computer.</li>
-            <li>You can type, and read a document and a web page with a screen reader.</li>
-            <li>You have a free account on one of the AI tools named in the course.</li>
-            <li>You can start NVDA or JAWS, or you use another screen reader and will say so at enrolment.</li>
-            <li>Basic computer and smartphone knowledge is expected. No programming experience is required.</li>
+            <li data-hi="आप कंप्यूटर और स्मार्टफ़ोन चला सकते हैं, या Basic Computer पास कर चुके हैं।">You can use a computer and a smartphone, or you have passed Basic Computer.</li>
+            <li data-hi="आप टाइप कर सकते हैं, और स्क्रीन रीडर से दस्तावेज़ और वेबपेज पढ़ सकते हैं।">You can type, and read a document and a web page with a screen reader.</li>
+            <li data-hi="कोर्स में नाम लिए गए किसी एक AI टूल पर आपका मुफ़्त अकाउंट है।">You have a free account on one of the AI tools named in the course.</li>
+            <li data-hi="आप NVDA या JAWS शुरू कर सकते हैं, या कोई दूसरा स्क्रीन रीडर इस्तेमाल करते हैं और दाख़िले के समय बता देंगे।">You can start NVDA or JAWS, or you use another screen reader and will say so at enrolment.</li>
+            <li data-hi="कंप्यूटर और स्मार्टफ़ोन की बुनियादी जानकारी चाहिए। प्रोग्रामिंग का अनुभव ज़रूरी नहीं है।">Basic computer and smartphone knowledge is expected. No programming experience is required.</li>
           </ul>
-          <h3 id="how-the-course-is-taught">How the course is taught</h3>
+          <h3 id="how-the-course-is-taught" data-hi="कोर्स कैसे पढ़ाया जाता है">How the course is taught</h3>
 <ul class="syllabus-list">
-            <li>Every class is demonstrated live with the screen reader speaking, and the student follows along on their own machine.</li>
-            <li>Every task is taught from the keyboard, with the keys named aloud in order. Nothing depends on a mouse, on colour, or on seeing the screen.</li>
-            <li>NVDA is the default screen reader. Where JAWS needs a different key or a different setting, both routes are given.</li>
-            <li>Every module carries a practice task in the tool. The modules in a week give that week’s practice, and the week’s single piece of assessed work is set out separately below them.</li>
-            <li>Every week carries one piece of assessed work. It is marked within three days with spoken feedback that names one thing to keep and one thing to change.</li>
-            <li>A failed project may be resubmitted once, within a week, and the resubmission is marked rather than the first attempt.</li>
-            <li>The student receives every handout as a tagged PDF or a Word file with real headings, so it can be navigated by heading with a screen reader.</li>
+            <li data-hi="हर क्लास लाइव दिखाई जाती है, स्क्रीन रीडर बोलता रहता है, और छात्र अपनी मशीन पर साथ-साथ करता है।">Every class is demonstrated live with the screen reader speaking, and the student follows along on their own machine.</li>
+            <li data-hi="हर काम कीबोर्ड से सिखाया जाता है, कुंजियाँ क्रम से बोली जाती हैं। कुछ भी माउस पर, रंग पर या स्क्रीन देखने पर निर्भर नहीं है।">Every task is taught from the keyboard, with the keys named aloud in order. Nothing depends on a mouse, on colour, or on seeing the screen.</li>
+            <li data-hi="डिफ़ॉल्ट स्क्रीन रीडर NVDA है। जहाँ JAWS को दूसरी कुंजी या दूसरी सेटिंग चाहिए, वहाँ दोनों रास्ते दिए जाते हैं।">NVDA is the default screen reader. Where JAWS needs a different key or a different setting, both routes are given.</li>
+            <li data-hi="हर मॉड्यूल में टूल में एक अभ्यास का काम है। एक हफ़्ते के मॉड्यूल उस हफ़्ते का अभ्यास देते हैं, और हफ़्ते का एक मूल्यांकन वाला काम उनके नीचे अलग से लिखा होता है।">Every module carries a practice task in the tool. The modules in a week give that week’s practice, and the week’s single piece of assessed work is set out separately below them.</li>
+            <li data-hi="हर हफ़्ते मूल्यांकन वाला एक काम है। तीन दिन के अंदर बोलकर टिप्पणी के साथ अंक दिए जाते हैं, जिसमें एक बात बताई जाती है जो बनी रहे और एक जो बदले।">Every week carries one piece of assessed work. It is marked within three days with spoken feedback that names one thing to keep and one thing to change.</li>
+            <li data-hi="प्रोजेक्ट में फेल होने पर एक हफ़्ते के अंदर एक बार दोबारा दे सकते हैं, और अंक दोबारा दिए गए काम पर लगते हैं, पहले वाले पर नहीं।">A failed project may be resubmitted once, within a week, and the resubmission is marked rather than the first attempt.</li>
+            <li data-hi="हर हैंडआउट छात्र को टैग किए हुए PDF या Word फ़ाइल में मिलता है जिसमें असली हेडिंग होती हैं, ताकि स्क्रीन रीडर से हेडिंग के हिसाब से घूमा जा सके।">The student receives every handout as a tagged PDF or a Word file with real headings, so it can be navigated by heading with a screen reader.</li>
           </ul>
-          <p>Course outline</p>
-          <p>The course runs for 6 weeks and 30 one-hour classes, and the 16 modules run two modules a week, so the outline below shows the week each module starts. Classes run Monday to Friday, and Saturday and Sunday are for the week’s assignment. Module 1 is the introduction and starts from zero; the last module is integration, where no new technique is taught and the hardest task is done end to end.</p>
-            <h4>Week 1</h4>
-            <h5>Module 1: Introduction to artificial intelligence</h5>
+          <p data-hi="कोर्स की रूपरेखा">Course outline</p>
+          <p data-hi="कोर्स 6 हफ़्तों और 30 एक घंटे की क्लास का है, और 16 मॉड्यूल हफ़्ते में दो मॉड्यूल चलते हैं, इसलिए नीचे की रूपरेखा में वह हफ़्ता दिखता है जब हर मॉड्यूल शुरू होता है। क्लास सोमवार से शुक्रवार चलती हैं, और शनिवार और रविवार हफ़्ते के असाइनमेंट के लिए हैं। मॉड्यूल 1 परिचय है और शून्य से शुरू होता है; आख़िरी मॉड्यूल इंटीग्रेशन है, जहाँ कोई नई तकनीक नहीं सिखाई जाती और सबसे कठिन काम शुरू से आख़िर तक किया जाता है।">The course runs for 6 weeks and 30 one-hour classes, and the 16 modules run two modules a week, so the outline below shows the week each module starts. Classes run Monday to Friday, and Saturday and Sunday are for the week’s assignment. Module 1 is the introduction and starts from zero; the last module is integration, where no new technique is taught and the hardest task is done end to end.</p>
+            <h4 data-hi="हफ़्ता 1">Week 1</h4>
+            <h5 data-hi="मॉड्यूल 1: आर्टिफ़िशियल इंटेलिजेंस का परिचय">Module 1: Introduction to artificial intelligence</h5>
 <ul class="syllabus-list">
-            <li>what is Artificial Intelligence</li>
-            <li>definition and meaning of AI</li>
-            <li>history and evolution of AI</li>
-            <li>traditional computing versus AI</li>
-            <li>Artificial Intelligence versus Human Intelligence</li>
-            <li>how AI is changing the education industry</li>
-            <li>applications of AI in everyday life</li>
-            <li>types of Artificial Intelligence: narrow AI</li>
-            <li>general AI</li>
-            <li>super AI, which is a theoretical concept</li>
-            <li>introduction to Machine Learning</li>
-            <li>introduction to Deep Learning</li>
-            <li>introduction to Neural Networks</li>
-            <li>what is Generative AI</li>
-            <li>what are Large Language Models</li>
-            <li>what are AI chatbots</li>
-            <li>understanding tokens, training data and context windows</li>
-            <li>benefits and limitations of AI</li>
+            <li data-hi="आर्टिफ़िशियल इंटेलिजेंस क्या है">what is Artificial Intelligence</li>
+            <li data-hi="AI की परिभाषा और अर्थ">definition and meaning of AI</li>
+            <li data-hi="AI का इतिहास और विकास">history and evolution of AI</li>
+            <li data-hi="पुरानी कंप्यूटिंग और AI में फ़र्क़">traditional computing versus AI</li>
+            <li data-hi="आर्टिफ़िशियल इंटेलिजेंस और इंसानी बुद्धि">Artificial Intelligence versus Human Intelligence</li>
+            <li data-hi="AI पढ़ाई के क्षेत्र को कैसे बदल रहा है">how AI is changing the education industry</li>
+            <li data-hi="रोज़मर्रा की ज़िंदगी में AI का इस्तेमाल">applications of AI in everyday life</li>
+            <li data-hi="आर्टिफ़िशियल इंटेलिजेंस के प्रकार: narrow AI">types of Artificial Intelligence: narrow AI</li>
+            <li data-hi="general AI">general AI</li>
+            <li data-hi="super AI, जो एक सैद्धांतिक विचार है">super AI, which is a theoretical concept</li>
+            <li data-hi="मशीन लर्निंग का परिचय">introduction to Machine Learning</li>
+            <li data-hi="डीप लर्निंग का परिचय">introduction to Deep Learning</li>
+            <li data-hi="न्यूरल नेटवर्क का परिचय">introduction to Neural Networks</li>
+            <li data-hi="जनरेटिव AI क्या है">what is Generative AI</li>
+            <li data-hi="Large Language Model क्या होते हैं">what are Large Language Models</li>
+            <li data-hi="AI चैटबॉट क्या होते हैं">what are AI chatbots</li>
+            <li data-hi="tokens, ट्रेनिंग डेटा और कॉन्टेक्स्ट विंडो समझना">understanding tokens, training data and context windows</li>
+            <li data-hi="AI के फ़ायदे और सीमाएँ">benefits and limitations of AI</li>
           </ul>
-          <p class="practice"><strong>Practice in the tool:</strong></p>
-          <p>identify twenty examples of AI in everyday student life</p>
-            <h5>Module 2: Introduction to popular AI tools</h5>
+          <p class="practice"><strong data-hi="टूल में अभ्यास:">Practice in the tool:</strong></p>
+          <p data-hi="छात्र की रोज़मर्रा की ज़िंदगी में AI के बीस उदाहरण पहचानिए">identify twenty examples of AI in everyday student life</p>
+            <h5 data-hi="मॉड्यूल 2: मशहूर AI टूल का परिचय">Module 2: Introduction to popular AI tools</h5>
 <ul class="syllabus-list">
-            <li>the tools, by name: ChatGPT</li>
-            <li>Google Gemini</li>
-            <li>Microsoft Copilot</li>
-            <li>Claude</li>
-            <li>Perplexity</li>
-            <li>NotebookLM</li>
-            <li>AI search engines</li>
-            <li>image tools</li>
-            <li>video tools</li>
-            <li>voice and transcription tools</li>
-            <li>free and paid plans</li>
-            <li>comparing tools</li>
-            <li>selecting the right one for a task</li>
+            <li data-hi="टूल, नाम से: ChatGPT">the tools, by name: ChatGPT</li>
+            <li data-hi="Google Gemini">Google Gemini</li>
+            <li data-hi="Microsoft Copilot">Microsoft Copilot</li>
+            <li data-hi="Claude">Claude</li>
+            <li data-hi="Perplexity">Perplexity</li>
+            <li data-hi="NotebookLM">NotebookLM</li>
+            <li data-hi="AI सर्च इंजन">AI search engines</li>
+            <li data-hi="तस्वीर के टूल">image tools</li>
+            <li data-hi="वीडियो के टूल">video tools</li>
+            <li data-hi="आवाज़ और ट्रांसक्रिप्शन के टूल">voice and transcription tools</li>
+            <li data-hi="मुफ़्त और पेड प्लान">free and paid plans</li>
+            <li data-hi="टूल की तुलना">comparing tools</li>
+            <li data-hi="किस काम के लिए कौन सा टूल चुनना">selecting the right one for a task</li>
           </ul>
-          <p class="practice"><strong>Practice in the tool:</strong></p>
-          <p>ask the same educational question in three tools and compare the three</p>
-          <p>answers</p>
-            <h5>Module 3: Prompt engineering for students</h5>
+          <p class="practice"><strong data-hi="टूल में अभ्यास:">Practice in the tool:</strong></p>
+          <p data-hi="एक ही पढ़ाई का सवाल तीन टूल में पूछिए और तीनों">ask the same educational question in three tools and compare the three</p>
+          <p data-hi="जवाबों की तुलना कीजिए">answers</p>
+            <h5 data-hi="मॉड्यूल 3: छात्रों के लिए प्रॉम्प्ट इंजीनियरिंग">Module 3: Prompt engineering for students</h5>
 <ul class="syllabus-list">
-            <li>what is prompt engineering</li>
-            <li>why are prompts important</li>
-            <li>understanding instructions and context</li>
-            <li>writing clear and specific prompts</li>
-            <li>role-based prompting</li>
-            <li>zero-shot prompting</li>
-            <li>few-shot prompting</li>
-            <li>step-by-step prompting</li>
-            <li>context-based prompting</li>
-            <li>structured prompting</li>
-            <li>iterative prompting</li>
-            <li>output-format prompting</li>
-            <li>summarisation prompts</li>
-            <li>explanation prompts</li>
-            <li>comparison prompts</li>
-            <li>research prompts</li>
-            <li>revision prompts</li>
-            <li>quiz-generation prompts</li>
-            <li>creating reusable prompt templates</li>
-            <li>common prompting mistakes</li>
+            <li data-hi="प्रॉम्प्ट इंजीनियरिंग क्या है">what is prompt engineering</li>
+            <li data-hi="प्रॉम्प्ट क्यों ज़रूरी हैं">why are prompts important</li>
+            <li data-hi="निर्देश और कॉन्टेक्स्ट समझना">understanding instructions and context</li>
+            <li data-hi="साफ़ और सटीक प्रॉम्प्ट लिखना">writing clear and specific prompts</li>
+            <li data-hi="रोल के आधार पर प्रॉम्प्ट">role-based prompting</li>
+            <li data-hi="zero-shot प्रॉम्प्ट">zero-shot prompting</li>
+            <li data-hi="few-shot प्रॉम्प्ट">few-shot prompting</li>
+            <li data-hi="कदम-दर-कदम प्रॉम्प्ट">step-by-step prompting</li>
+            <li data-hi="कॉन्टेक्स्ट के आधार पर प्रॉम्प्ट">context-based prompting</li>
+            <li data-hi="ढाँचे वाला प्रॉम्प्ट">structured prompting</li>
+            <li data-hi="बार-बार सुधारते हुए प्रॉम्प्ट">iterative prompting</li>
+            <li data-hi="नतीजे का फ़ॉर्मेट बताने वाला प्रॉम्प्ट">output-format prompting</li>
+            <li data-hi="सार बनाने वाले प्रॉम्प्ट">summarisation prompts</li>
+            <li data-hi="समझाने वाले प्रॉम्प्ट">explanation prompts</li>
+            <li data-hi="तुलना करने वाले प्रॉम्प्ट">comparison prompts</li>
+            <li data-hi="रिसर्च के प्रॉम्प्ट">research prompts</li>
+            <li data-hi="दोहराई के प्रॉम्प्ट">revision prompts</li>
+            <li data-hi="क्विज़ बनाने वाले प्रॉम्प्ट">quiz-generation prompts</li>
+            <li data-hi="दोबारा इस्तेमाल करने लायक प्रॉम्प्ट टेम्पलेट बनाना">creating reusable prompt templates</li>
+            <li data-hi="प्रॉम्प्ट में आम ग़लतियाँ">common prompting mistakes</li>
           </ul>
-          <p class="practice"><strong>Practice in the tool:</strong></p>
-          <p>create twenty-five reusable prompts for academic activities</p>
-          <p class="practice"><strong>This week’s assessed work:</strong> <span>Module assessments, modules 1 to 3.</span></p>
-          <p>Identify twenty</p>
-          <p>examples of AI in everyday student life, ask the same educational question in three tools and compare them, and create twenty-five reusable prompts for academic activities. Deliverable: The completed work and the note. Marked on: It is complete; it works with a screen reader; the note is honest.</p>
-            <h4>Week 2</h4>
-            <h5>Module 4: AI for school and college studies</h5>
+          <p class="practice"><strong data-hi="टूल में अभ्यास:">Practice in the tool:</strong></p>
+          <p data-hi="पढ़ाई के कामों के लिए पच्चीस दोबारा इस्तेमाल करने लायक प्रॉम्प्ट बनाइए">create twenty-five reusable prompts for academic activities</p>
+          <p class="practice"><strong data-hi="इस हफ़्ते का मूल्यांकन वाला काम:">This week’s assessed work:</strong> <span data-hi="मॉड्यूल आकलन, मॉड्यूल 1 से 3।">Module assessments, modules 1 to 3.</span></p>
+          <p data-hi="छात्र की रोज़मर्रा की ज़िंदगी में AI के बीस उदाहरण">Identify twenty</p>
+          <p data-hi="पहचानिए, एक ही पढ़ाई का सवाल तीन टूल में पूछिए और उनकी तुलना कीजिए, और पढ़ाई के कामों के लिए पच्चीस दोबारा इस्तेमाल करने लायक प्रॉम्प्ट बनाइए। जमा करना है: पूरा किया हुआ काम और टिप्पणी। अंक इन पर: काम पूरा है; यह स्क्रीन रीडर के साथ चलता है; टिप्पणी सच्ची है।">examples of AI in everyday student life, ask the same educational question in three tools and compare them, and create twenty-five reusable prompts for academic activities. Deliverable: The completed work and the note. Marked on: It is complete; it works with a screen reader; the note is honest.</p>
+            <h4 data-hi="हफ़्ता 2">Week 2</h4>
+            <h5 data-hi="मॉड्यूल 4: स्कूल और कॉलेज की पढ़ाई के लिए AI">Module 4: AI for school and college studies</h5>
 <ul class="syllabus-list">
-            <li>using AI to understand textbooks</li>
-            <li>explaining difficult topics in simple language</li>
-            <li>preparing chapter summaries</li>
-            <li>creating examination notes</li>
-            <li>generating important questions</li>
-            <li>preparing short-answer questions</li>
-            <li>preparing long-answer questions</li>
-            <li>creating multiple-choice questions</li>
-            <li>creating flashcards</li>
-            <li>generating revision schedules</li>
-            <li>preparing study timetables</li>
-            <li>creating mind maps and concept explanations</li>
-            <li>learning through examples</li>
-            <li>understanding case studies</li>
-            <li>preparing for internal assessments</li>
-            <li>developing subject-wise study plans</li>
+            <li data-hi="पाठ्यपुस्तकें समझने के लिए AI का इस्तेमाल">using AI to understand textbooks</li>
+            <li data-hi="मुश्किल विषय सादी भाषा में समझाना">explaining difficult topics in simple language</li>
+            <li data-hi="चैप्टर का सार तैयार करना">preparing chapter summaries</li>
+            <li data-hi="परीक्षा के नोट्स बनाना">creating examination notes</li>
+            <li data-hi="ज़रूरी सवाल बनाना">generating important questions</li>
+            <li data-hi="छोटे जवाब वाले सवाल तैयार करना">preparing short-answer questions</li>
+            <li data-hi="लंबे जवाब वाले सवाल तैयार करना">preparing long-answer questions</li>
+            <li data-hi="बहुविकल्पीय सवाल बनाना">creating multiple-choice questions</li>
+            <li data-hi="फ़्लैशकार्ड बनाना">creating flashcards</li>
+            <li data-hi="दोहराई का शेड्यूल बनाना">generating revision schedules</li>
+            <li data-hi="पढ़ाई का टाइमटेबल तैयार करना">preparing study timetables</li>
+            <li data-hi="माइंड मैप और विचारों की समझ बनाना">creating mind maps and concept explanations</li>
+            <li data-hi="उदाहरणों से सीखना">learning through examples</li>
+            <li data-hi="केस स्टडी समझना">understanding case studies</li>
+            <li data-hi="अंदरूनी परीक्षाओं की तैयारी करना">preparing for internal assessments</li>
+            <li data-hi="हर विषय के लिए पढ़ाई का प्लान बनाना">developing subject-wise study plans</li>
           </ul>
-          <p class="practice"><strong>Practice in the tool:</strong></p>
-          <p>convert one textbook chapter into notes, flashcards, a quiz and a revision</p>
-          <p>plan</p>
-            <h5>Module 5: AI for different academic subjects</h5>
-            <h5>Commerce and Management</h5>
+          <p class="practice"><strong data-hi="टूल में अभ्यास:">Practice in the tool:</strong></p>
+          <p data-hi="एक पाठ्यपुस्तक के चैप्टर को नोट्स, फ़्लैशकार्ड, क्विज़ और दोहराई की">convert one textbook chapter into notes, flashcards, a quiz and a revision</p>
+          <p data-hi="योजना में बदलिए">plan</p>
+            <h5 data-hi="मॉड्यूल 5: अलग-अलग विषयों के लिए AI">Module 5: AI for different academic subjects</h5>
+            <h5 data-hi="कॉमर्स और मैनेजमेंट">Commerce and Management</h5>
 <ul class="syllabus-list">
-            <li>AI for Accountancy</li>
-            <li>AI for Business Studies</li>
-            <li>AI for Economics</li>
-            <li>AI for Marketing</li>
-            <li>AI for Human Resource Management</li>
-            <li>AI for Business Analytics</li>
-            <li>AI for Entrepreneurship</li>
-            <li>AI for Financial Management</li>
-            <li>AI for understanding stock-market concepts</li>
-            <li>AI for business case studies</li>
+            <li data-hi="Accountancy के लिए AI">AI for Accountancy</li>
+            <li data-hi="Business Studies के लिए AI">AI for Business Studies</li>
+            <li data-hi="Economics के लिए AI">AI for Economics</li>
+            <li data-hi="Marketing के लिए AI">AI for Marketing</li>
+            <li data-hi="Human Resource Management के लिए AI">AI for Human Resource Management</li>
+            <li data-hi="Business Analytics के लिए AI">AI for Business Analytics</li>
+            <li data-hi="Entrepreneurship के लिए AI">AI for Entrepreneurship</li>
+            <li data-hi="Financial Management के लिए AI">AI for Financial Management</li>
+            <li data-hi="शेयर बाज़ार की बातें समझने के लिए AI">AI for understanding stock-market concepts</li>
+            <li data-hi="कारोबार की केस स्टडी के लिए AI">AI for business case studies</li>
           </ul>
-            <h5>Science and Mathematics</h5>
+            <h5 data-hi="विज्ञान और गणित">Science and Mathematics</h5>
 <ul class="syllabus-list">
-            <li>AI for understanding scientific concepts</li>
-            <li>AI for mathematical explanations</li>
-            <li>AI for solving numerical problems step by step</li>
-            <li>AI for physics concepts</li>
-            <li>AI for chemistry concepts</li>
-            <li>AI for biology concepts</li>
-            <li>AI for scientific terminology</li>
-            <li>AI for laboratory report preparation</li>
+            <li data-hi="विज्ञान की बातें समझने के लिए AI">AI for understanding scientific concepts</li>
+            <li data-hi="गणित की समझ के लिए AI">AI for mathematical explanations</li>
+            <li data-hi="संख्यात्मक सवाल कदम-दर-कदम हल करने के लिए AI">AI for solving numerical problems step by step</li>
+            <li data-hi="फ़िज़िक्स की बातें समझने के लिए AI">AI for physics concepts</li>
+            <li data-hi="केमिस्ट्री की बातें समझने के लिए AI">AI for chemistry concepts</li>
+            <li data-hi="बायोलॉजी की बातें समझने के लिए AI">AI for biology concepts</li>
+            <li data-hi="वैज्ञानिक शब्दावली के लिए AI">AI for scientific terminology</li>
+            <li data-hi="लैब रिपोर्ट तैयार करने के लिए AI">AI for laboratory report preparation</li>
           </ul>
-            <h5>Humanities and Languages</h5>
+            <h5 data-hi="ह्यूमैनिटीज़ और भाषाएँ">Humanities and Languages</h5>
 <ul class="syllabus-list">
-            <li>AI for history</li>
-            <li>AI for geography</li>
-            <li>AI for political science</li>
-            <li>AI for sociology</li>
-            <li>AI for psychology</li>
-            <li>AI for English literature</li>
-            <li>AI for language learning</li>
-            <li>AI for translation and grammar</li>
+            <li data-hi="इतिहास के लिए AI">AI for history</li>
+            <li data-hi="भूगोल के लिए AI">AI for geography</li>
+            <li data-hi="राजनीति विज्ञान के लिए AI">AI for political science</li>
+            <li data-hi="समाजशास्त्र के लिए AI">AI for sociology</li>
+            <li data-hi="मनोविज्ञान के लिए AI">AI for psychology</li>
+            <li data-hi="अंग्रेज़ी साहित्य के लिए AI">AI for English literature</li>
+            <li data-hi="भाषा सीखने के लिए AI">AI for language learning</li>
+            <li data-hi="अनुवाद और व्याकरण के लिए AI">AI for translation and grammar</li>
           </ul>
-          <p class="practice"><strong>Practice in the tool:</strong></p>
-          <p>create a subject-specific AI learning assistant for one subject you actually</p>
-          <p>study</p>
-          <p class="practice"><strong>This week’s assessed work:</strong> <span>Module assessments, modules 4 and 5.</span></p>
-          <p>Convert one textbook</p>
-          <p>chapter into notes, flashcards, a quiz and a revision plan, and build a subject-specific AI learning assistant for one subject you study. Deliverable: The completed work and the note. Marked on: It is complete; it works with a screen reader; the note is honest.</p>
-            <h4>Week 3</h4>
-            <h5>Module 6: AI for English and communication skills</h5>
+          <p class="practice"><strong data-hi="टूल में अभ्यास:">Practice in the tool:</strong></p>
+          <p data-hi="एक ऐसे विषय के लिए उस विषय का AI लर्निंग असिस्टेंट बनाइए जो आप">create a subject-specific AI learning assistant for one subject you actually</p>
+          <p data-hi="असल में पढ़ते हैं">study</p>
+          <p class="practice"><strong data-hi="इस हफ़्ते का मूल्यांकन वाला काम:">This week’s assessed work:</strong> <span data-hi="मॉड्यूल आकलन, मॉड्यूल 4 और 5।">Module assessments, modules 4 and 5.</span></p>
+          <p data-hi="एक पाठ्यपुस्तक के">Convert one textbook</p>
+          <p data-hi="चैप्टर को नोट्स, फ़्लैशकार्ड, क्विज़ और दोहराई की योजना में बदलिए, और उस विषय का AI लर्निंग असिस्टेंट बनाइए जो आप पढ़ते हैं। जमा करना है: पूरा किया हुआ काम और टिप्पणी। अंक इन पर: काम पूरा है; यह स्क्रीन रीडर के साथ चलता है; टिप्पणी सच्ची है।">chapter into notes, flashcards, a quiz and a revision plan, and build a subject-specific AI learning assistant for one subject you study. Deliverable: The completed work and the note. Marked on: It is complete; it works with a screen reader; the note is honest.</p>
+            <h4 data-hi="हफ़्ता 3">Week 3</h4>
+            <h5 data-hi="मॉड्यूल 6: अंग्रेज़ी और बातचीत के हुनर के लिए AI">Module 6: AI for English and communication skills</h5>
 <ul class="syllabus-list">
-            <li>improving English grammar</li>
-            <li>learning new vocabulary</li>
-            <li>understanding difficult English words</li>
-            <li>sentence formation</li>
-            <li>paragraph writing</li>
-            <li>essay writing</li>
-            <li>letter writing</li>
-            <li>email writing</li>
-            <li>spoken English practice</li>
-            <li>conversation practice</li>
-            <li>pronunciation guidance</li>
-            <li>interview communication</li>
-            <li>public speaking preparation</li>
-            <li>presentation preparation</li>
-            <li>translating between Indian languages and English</li>
+            <li data-hi="अंग्रेज़ी व्याकरण सुधारना">improving English grammar</li>
+            <li data-hi="नए शब्द सीखना">learning new vocabulary</li>
+            <li data-hi="अंग्रेज़ी के मुश्किल शब्द समझना">understanding difficult English words</li>
+            <li data-hi="वाक्य बनाना">sentence formation</li>
+            <li data-hi="पैराग्राफ़ लिखना">paragraph writing</li>
+            <li data-hi="निबंध लिखना">essay writing</li>
+            <li data-hi="पत्र लिखना">letter writing</li>
+            <li data-hi="ईमेल लिखना">email writing</li>
+            <li data-hi="बोलकर अंग्रेज़ी का अभ्यास">spoken English practice</li>
+            <li data-hi="बातचीत का अभ्यास">conversation practice</li>
+            <li data-hi="उच्चारण की समझ">pronunciation guidance</li>
+            <li data-hi="इंटरव्यू में बातचीत">interview communication</li>
+            <li data-hi="भाषण की तैयारी">public speaking preparation</li>
+            <li data-hi="प्रेज़ेंटेशन की तैयारी">presentation preparation</li>
+            <li data-hi="भारतीय भाषाओं और अंग्रेज़ी के बीच अनुवाद">translating between Indian languages and English</li>
           </ul>
-          <p class="practice"><strong>Practice in the tool:</strong></p>
-          <p>complete a seven-day AI-assisted English improvement programme and</p>
-          <p>record each day</p>
-            <h5>Module 7: AI for research and academic writing</h5>
+          <p class="practice"><strong data-hi="टूल में अभ्यास:">Practice in the tool:</strong></p>
+          <p data-hi="सात दिन का AI की मदद वाला अंग्रेज़ी सुधार कार्यक्रम पूरा कीजिए और">complete a seven-day AI-assisted English improvement programme and</p>
+          <p data-hi="हर दिन का हिसाब लिखिए">record each day</p>
+            <h5 data-hi="मॉड्यूल 7: रिसर्च और अकादमिक लेखन के लिए AI">Module 7: AI for research and academic writing</h5>
 <ul class="syllabus-list">
-            <li>introduction to academic research</li>
-            <li>identifying research topics</li>
-            <li>developing research questions</li>
-            <li>finding relevant sources</li>
-            <li>using AI for literature exploration</li>
-            <li>understanding research papers</li>
-            <li>summarising research papers</li>
-            <li>preparing research outlines</li>
-            <li>understanding citations and references</li>
-            <li>fact-checking research information</li>
-            <li>avoiding fabricated references</li>
-            <li>understanding plagiarism</li>
-            <li>academic integrity</li>
-            <li>using AI to improve writing without misrepresenting authorship</li>
-            <li>preparing research presentations</li>
+            <li data-hi="अकादमिक रिसर्च का परिचय">introduction to academic research</li>
+            <li data-hi="रिसर्च के विषय चुनना">identifying research topics</li>
+            <li data-hi="रिसर्च के सवाल बनाना">developing research questions</li>
+            <li data-hi="काम के स्रोत ढूँढना">finding relevant sources</li>
+            <li data-hi="साहित्य खोजने के लिए AI का इस्तेमाल">using AI for literature exploration</li>
+            <li data-hi="रिसर्च पेपर समझना">understanding research papers</li>
+            <li data-hi="रिसर्च पेपर का सार बनाना">summarising research papers</li>
+            <li data-hi="रिसर्च की रूपरेखा तैयार करना">preparing research outlines</li>
+            <li data-hi="citation और संदर्भ समझना">understanding citations and references</li>
+            <li data-hi="रिसर्च की जानकारी की सच्चाई जाँचना">fact-checking research information</li>
+            <li data-hi="गढ़े हुए संदर्भ से बचना">avoiding fabricated references</li>
+            <li data-hi="साहित्यिक चोरी (plagiarism) समझना">understanding plagiarism</li>
+            <li data-hi="अकादमिक ईमानदारी">academic integrity</li>
+            <li data-hi="लेखकत्व पर ग़लत दावा किए बिना लिखावट सुधारने के लिए AI का इस्तेमाल">using AI to improve writing without misrepresenting authorship</li>
+            <li data-hi="रिसर्च प्रेज़ेंटेशन तैयार करना">preparing research presentations</li>
           </ul>
-          <p class="practice"><strong>Practice in the tool:</strong></p>
-          <p>write a short research report using verified sources, and show how each</p>
-          <p>source was opened and checked</p>
-            <h5>Module 8: AI for assignments, projects and presentations</h5>
+          <p class="practice"><strong data-hi="टूल में अभ्यास:">Practice in the tool:</strong></p>
+          <p data-hi="जाँचे हुए स्रोतों से एक छोटी रिसर्च रिपोर्ट लिखिए, और दिखाइए कि हर">write a short research report using verified sources, and show how each</p>
+          <p data-hi="स्रोत कैसे खोला और जाँचा गया">source was opened and checked</p>
+            <h5 data-hi="मॉड्यूल 8: असाइनमेंट, प्रोजेक्ट और प्रेज़ेंटेशन के लिए AI">Module 8: AI for assignments, projects and presentations</h5>
 <ul class="syllabus-list">
-            <li>understanding project requirements</li>
-            <li>selecting project topics</li>
-            <li>preparing project outlines</li>
-            <li>creating project reports</li>
-            <li>preparing PowerPoint presentations</li>
-            <li>generating presentation content</li>
-            <li>creating presentation structures</li>
-            <li>preparing speaker notes</li>
-            <li>creating project documentation</li>
-            <li>preparing viva questions</li>
-            <li>creating project timelines</li>
-            <li>using AI for group projects</li>
-            <li>reviewing and improving assignments</li>
+            <li data-hi="प्रोजेक्ट की ज़रूरतें समझना">understanding project requirements</li>
+            <li data-hi="प्रोजेक्ट के विषय चुनना">selecting project topics</li>
+            <li data-hi="प्रोजेक्ट की रूपरेखा तैयार करना">preparing project outlines</li>
+            <li data-hi="प्रोजेक्ट रिपोर्ट बनाना">creating project reports</li>
+            <li data-hi="PowerPoint प्रेज़ेंटेशन तैयार करना">preparing PowerPoint presentations</li>
+            <li data-hi="प्रेज़ेंटेशन की सामग्री बनाना">generating presentation content</li>
+            <li data-hi="प्रेज़ेंटेशन का ढाँचा बनाना">creating presentation structures</li>
+            <li data-hi="बोलने के नोट तैयार करना">preparing speaker notes</li>
+            <li data-hi="प्रोजेक्ट का दस्तावेज़ बनाना">creating project documentation</li>
+            <li data-hi="viva के सवाल तैयार करना">preparing viva questions</li>
+            <li data-hi="प्रोजेक्ट का समय-पटल बनाना">creating project timelines</li>
+            <li data-hi="समूह प्रोजेक्ट में AI का इस्तेमाल">using AI for group projects</li>
+            <li data-hi="असाइनमेंट देखना और सुधारना">reviewing and improving assignments</li>
           </ul>
-          <p class="practice"><strong>Practice in the tool:</strong></p>
-          <p>build a complete academic project presentation, with its slides, its notes</p>
-          <p>and its spoken walkthrough</p>
-          <p class="practice"><strong>This week’s assessed work:</strong> <span>Module assessments, modules 6 to 8.</span></p>
-          <p>Complete the seven-</p>
-          <p>day English programme, write a short research report with verified sources and the fabrication check, and build the academic project presentation. Deliverable: The completed work and the note. Marked on: It is complete; it works with a screen reader; the note is honest.</p>
-            <h4>Week 4</h4>
-            <h5>Module 9: AI for mathematics, Excel and data analysis</h5>
+          <p class="practice"><strong data-hi="टूल में अभ्यास:">Practice in the tool:</strong></p>
+          <p data-hi="पूरा अकादमिक प्रोजेक्ट प्रेज़ेंटेशन बनाइए, उसकी स्लाइड, उसके नोट">build a complete academic project presentation, with its slides, its notes</p>
+          <p data-hi="और उसका बोलकर किया गया वॉकथ्रू">and its spoken walkthrough</p>
+          <p class="practice"><strong data-hi="इस हफ़्ते का मूल्यांकन वाला काम:">This week’s assessed work:</strong> <span data-hi="मॉड्यूल आकलन, मॉड्यूल 6 से 8।">Module assessments, modules 6 to 8.</span></p>
+          <p data-hi="सात दिन का">Complete the seven-</p>
+          <p data-hi="अंग्रेज़ी कार्यक्रम पूरा कीजिए, जाँचे हुए स्रोतों के साथ एक छोटी रिसर्च रिपोर्ट लिखिए और गढ़े हुए संदर्भ की जाँच दिखाइए, और अकादमिक प्रोजेक्ट प्रेज़ेंटेशन बनाइए। जमा करना है: पूरा किया हुआ काम और टिप्पणी। अंक इन पर: काम पूरा है; यह स्क्रीन रीडर के साथ चलता है; टिप्पणी सच्ची है।">day English programme, write a short research report with verified sources and the fabrication check, and build the academic project presentation. Deliverable: The completed work and the note. Marked on: It is complete; it works with a screen reader; the note is honest.</p>
+            <h4 data-hi="हफ़्ता 4">Week 4</h4>
+            <h5 data-hi="मॉड्यूल 9: गणित, Excel और डेटा विश्लेषण के लिए AI">Module 9: AI for mathematics, Excel and data analysis</h5>
 <ul class="syllabus-list">
-            <li>introduction to AI-assisted calculations</li>
-            <li>understanding mathematical formulas</li>
-            <li>learning Microsoft Excel with AI</li>
-            <li>understanding Excel functions</li>
-            <li>using AI to explain VLOOKUP and XLOOKUP</li>
-            <li>learning IF, SUMIF and COUNTIF</li>
-            <li>creating Excel formulas through prompts</li>
-            <li>identifying errors in spreadsheets</li>
-            <li>understanding data tables</li>
-            <li>introduction to data cleaning</li>
-            <li>introduction to data analysis</li>
-            <li>creating charts and graphs</li>
-            <li>understanding Power BI basics</li>
-            <li>learning basic statistical concepts</li>
+            <li data-hi="AI की मदद से हिसाब का परिचय">introduction to AI-assisted calculations</li>
+            <li data-hi="गणित के फ़ॉर्मूले समझना">understanding mathematical formulas</li>
+            <li data-hi="AI के साथ Microsoft Excel सीखना">learning Microsoft Excel with AI</li>
+            <li data-hi="Excel फ़ंक्शन समझना">understanding Excel functions</li>
+            <li data-hi="VLOOKUP और XLOOKUP समझाने के लिए AI का इस्तेमाल">using AI to explain VLOOKUP and XLOOKUP</li>
+            <li data-hi="IF, SUMIF और COUNTIF सीखना">learning IF, SUMIF and COUNTIF</li>
+            <li data-hi="प्रॉम्प्ट से Excel फ़ॉर्मूले बनाना">creating Excel formulas through prompts</li>
+            <li data-hi="स्प्रेडशीट में एरर पहचानना">identifying errors in spreadsheets</li>
+            <li data-hi="डेटा table समझना">understanding data tables</li>
+            <li data-hi="डेटा साफ़ करने का परिचय">introduction to data cleaning</li>
+            <li data-hi="डेटा विश्लेषण का परिचय">introduction to data analysis</li>
+            <li data-hi="chart और ग्राफ़ बनाना">creating charts and graphs</li>
+            <li data-hi="Power BI की बुनियादी बातें समझना">understanding Power BI basics</li>
+            <li data-hi="आँकड़ों की बुनियादी बातें सीखना">learning basic statistical concepts</li>
           </ul>
-          <p class="practice"><strong>Practice in the tool:</strong></p>
-          <p>build a student marksheet and a performance analysis dashboard</p>
-            <h5>Module 10: AI for coding and technology</h5>
+          <p class="practice"><strong data-hi="टूल में अभ्यास:">Practice in the tool:</strong></p>
+          <p data-hi="एक छात्र अंकतालिका और एक प्रदर्शन विश्लेषण डैशबोर्ड बनाइए">build a student marksheet and a performance analysis dashboard</p>
+            <h5 data-hi="मॉड्यूल 10: कोडिंग और टेक्नोलॉजी के लिए AI">Module 10: AI for coding and technology</h5>
 <ul class="syllabus-list">
-            <li>introduction to programming</li>
-            <li>understanding programming languages</li>
-            <li>introduction to Python</li>
-            <li>understanding variables and data types</li>
-            <li>learning conditions and loops</li>
-            <li>understanding functions</li>
-            <li>writing simple Python programmes</li>
-            <li>using AI to explain code</li>
-            <li>identifying programming errors</li>
-            <li>debugging code</li>
-            <li>introduction to HTML</li>
-            <li>creating a simple webpage</li>
-            <li>introduction to website development</li>
-            <li>introduction to no-code development</li>
-            <li>creating small technology projects using AI</li>
+            <li data-hi="प्रोग्रामिंग का परिचय">introduction to programming</li>
+            <li data-hi="प्रोग्रामिंग भाषाएँ समझना">understanding programming languages</li>
+            <li data-hi="Python का परिचय">introduction to Python</li>
+            <li data-hi="वेरिएबल और डेटा टाइप समझना">understanding variables and data types</li>
+            <li data-hi="शर्तें और लूप सीखना">learning conditions and loops</li>
+            <li data-hi="फ़ंक्शन समझना">understanding functions</li>
+            <li data-hi="सादे Python प्रोग्राम लिखना">writing simple Python programmes</li>
+            <li data-hi="कोड समझाने के लिए AI का इस्तेमाल">using AI to explain code</li>
+            <li data-hi="प्रोग्रामिंग की ग़लतियाँ पहचानना">identifying programming errors</li>
+            <li data-hi="कोड डीबग करना">debugging code</li>
+            <li data-hi="HTML का परिचय">introduction to HTML</li>
+            <li data-hi="एक सादा वेबपेज बनाना">creating a simple webpage</li>
+            <li data-hi="वेबसाइट बनाने का परिचय">introduction to website development</li>
+            <li data-hi="नो-कोड डेवलपमेंट का परिचय">introduction to no-code development</li>
+            <li data-hi="AI से छोटे टेक्नोलॉजी प्रोजेक्ट बनाना">creating small technology projects using AI</li>
           </ul>
-          <p class="practice"><strong>Practice in the tool:</strong></p>
-          <p>build a simple calculator or a student information webpage, and explain</p>
-          <p>how it works</p>
-            <h5>Module 11: AI image, audio and video generation</h5>
+          <p class="practice"><strong data-hi="टूल में अभ्यास:">Practice in the tool:</strong></p>
+          <p data-hi="एक सादा कैलकुलेटर या छात्र जानकारी वाला वेबपेज बनाइए, और समझाइए">build a simple calculator or a student information webpage, and explain</p>
+          <p data-hi="कि वह कैसे चलता है">how it works</p>
+            <h5 data-hi="मॉड्यूल 11: AI से तस्वीर, ऑडियो और वीडियो बनाना">Module 11: AI image, audio and video generation</h5>
 <ul class="syllabus-list">
-            <li>understanding multimodal AI</li>
-            <li>introduction to text-to-image generation</li>
-            <li>writing image-generation prompts</li>
-            <li>creating educational illustrations</li>
-            <li>generating diagrams</li>
-            <li>creating posters</li>
-            <li>creating social media graphics</li>
-            <li>introduction to text-to-speech</li>
-            <li>introduction to speech-to-text</li>
-            <li>AI-assisted audio generation</li>
-            <li>AI video generation fundamentals</li>
-            <li>creating educational video scripts</li>
-            <li>creating subtitles and captions</li>
-            <li>understanding deepfakes</li>
-            <li>identifying manipulated media</li>
+            <li data-hi="मल्टीमॉडल AI समझना">understanding multimodal AI</li>
+            <li data-hi="टेक्स्ट से तस्वीर बनाने का परिचय">introduction to text-to-image generation</li>
+            <li data-hi="तस्वीर बनाने वाले प्रॉम्प्ट लिखना">writing image-generation prompts</li>
+            <li data-hi="पढ़ाई के लिए चित्र बनाना">creating educational illustrations</li>
+            <li data-hi="डायग्राम बनाना">generating diagrams</li>
+            <li data-hi="पोस्टर बनाना">creating posters</li>
+            <li data-hi="सोशल मीडिया के ग्राफ़िक बनाना">creating social media graphics</li>
+            <li data-hi="टेक्स्ट से आवाज़ बनाने का परिचय">introduction to text-to-speech</li>
+            <li data-hi="आवाज़ से टेक्स्ट बनाने का परिचय">introduction to speech-to-text</li>
+            <li data-hi="AI की मदद से ऑडियो बनाना">AI-assisted audio generation</li>
+            <li data-hi="AI से वीडियो बनाने की बुनियाद">AI video generation fundamentals</li>
+            <li data-hi="पढ़ाई के वीडियो की स्क्रिप्ट लिखना">creating educational video scripts</li>
+            <li data-hi="सबटाइटल और कैप्शन बनाना">creating subtitles and captions</li>
+            <li data-hi="डीपफ़ेक समझना">understanding deepfakes</li>
+            <li data-hi="बदले हुए मीडिया को पहचानना">identifying manipulated media</li>
           </ul>
-          <p class="practice"><strong>Practice in the tool:</strong></p>
-          <p>produce an educational poster and a short educational video</p>
-          <p class="practice"><strong>This week’s assessed work:</strong> <span>Module assessments, modules 9 to 11.</span></p>
-          <p>Build the marksheet</p>
-          <p>and performance dashboard, the webpage or calculator, and the educational poster and video. Deliverable: The completed work and the note. Marked on: It is complete; it works with a screen reader; the note is honest.</p>
-            <h4>Week 5</h4>
-            <h5>Module 12: AI for competitive examinations and career preparation</h5>
+          <p class="practice"><strong data-hi="टूल में अभ्यास:">Practice in the tool:</strong></p>
+          <p data-hi="एक पढ़ाई का पोस्टर और एक छोटा पढ़ाई का वीडियो बनाइए">produce an educational poster and a short educational video</p>
+          <p class="practice"><strong data-hi="इस हफ़्ते का मूल्यांकन वाला काम:">This week’s assessed work:</strong> <span data-hi="मॉड्यूल आकलन, मॉड्यूल 9 से 11।">Module assessments, modules 9 to 11.</span></p>
+          <p data-hi="अंकतालिका और">Build the marksheet</p>
+          <p data-hi="प्रदर्शन डैशबोर्ड, वेबपेज या कैलकुलेटर, और पढ़ाई का पोस्टर और वीडियो बनाइए। जमा करना है: पूरा किया हुआ काम और टिप्पणी। अंक इन पर: काम पूरा है; यह स्क्रीन रीडर के साथ चलता है; टिप्पणी सच्ची है।">and performance dashboard, the webpage or calculator, and the educational poster and video. Deliverable: The completed work and the note. Marked on: It is complete; it works with a screen reader; the note is honest.</p>
+            <h4 data-hi="हफ़्ता 5">Week 5</h4>
+            <h5 data-hi="मॉड्यूल 12: प्रतियोगी परीक्षाओं और करियर की तैयारी के लिए AI">Module 12: AI for competitive examinations and career preparation</h5>
 <ul class="syllabus-list">
-            <li>AI for competitive examination preparation</li>
-            <li>AI for government examination preparation</li>
-            <li>AI for aptitude practice</li>
-            <li>AI for logical reasoning</li>
-            <li>AI for general knowledge revision</li>
-            <li>AI for mock tests</li>
-            <li>AI for interview preparation</li>
-            <li>AI for resume preparation</li>
-            <li>AI for cover letters</li>
-            <li>AI for group discussion preparation</li>
-            <li>AI for communication skills</li>
-            <li>AI for career exploration</li>
-            <li>AI for identifying skill gaps</li>
-            <li>AI for career planning</li>
-            <li>AI for professional networking</li>
+            <li data-hi="प्रतियोगी परीक्षा की तैयारी के लिए AI">AI for competitive examination preparation</li>
+            <li data-hi="सरकारी परीक्षा की तैयारी के लिए AI">AI for government examination preparation</li>
+            <li data-hi="aptitude के अभ्यास के लिए AI">AI for aptitude practice</li>
+            <li data-hi="तार्किक सोच के लिए AI">AI for logical reasoning</li>
+            <li data-hi="सामान्य ज्ञान दोहराने के लिए AI">AI for general knowledge revision</li>
+            <li data-hi="mock test के लिए AI">AI for mock tests</li>
+            <li data-hi="इंटरव्यू की तैयारी के लिए AI">AI for interview preparation</li>
+            <li data-hi="रिज़्यूमे तैयार करने के लिए AI">AI for resume preparation</li>
+            <li data-hi="कवर लेटर के लिए AI">AI for cover letters</li>
+            <li data-hi="ग्रुप डिस्कशन की तैयारी के लिए AI">AI for group discussion preparation</li>
+            <li data-hi="बातचीत के हुनर के लिए AI">AI for communication skills</li>
+            <li data-hi="करियर की जानकारी के लिए AI">AI for career exploration</li>
+            <li data-hi="हुनर की कमी पहचानने के लिए AI">AI for identifying skill gaps</li>
+            <li data-hi="करियर की योजना के लिए AI">AI for career planning</li>
+            <li data-hi="प्रोफ़ेशनल नेटवर्किंग के लिए AI">AI for professional networking</li>
           </ul>
-          <p class="practice"><strong>Practice in the tool:</strong></p>
-          <p>build a personalised thirty-day examination or career preparation plan</p>
-            <h5>Module 13: AI for visually impaired students and students with disabilities</h5>
+          <p class="practice"><strong data-hi="टूल में अभ्यास:">Practice in the tool:</strong></p>
+          <p data-hi="अपना ख़ुद का तीस दिन का परीक्षा या करियर तैयारी प्लान बनाइए">build a personalised thirty-day examination or career preparation plan</p>
+            <h5 data-hi="मॉड्यूल 13: दृष्टिबाधित छात्रों और अक्षमता वाले छात्रों के लिए AI">Module 13: AI for visually impaired students and students with disabilities</h5>
 <ul class="syllabus-list">
-            <li>understanding accessible AI</li>
-            <li>AI as a learning support tool</li>
-            <li>using AI with screen readers</li>
-            <li>understanding image descriptions</li>
-            <li>reading printed educational material with supported AI tools</li>
-            <li>explaining diagrams and charts</li>
-            <li>converting complex content into accessible text</li>
-            <li>creating structured examination notes</li>
-            <li>using speech-to-text</li>
-            <li>using text-to-speech</li>
-            <li>understanding OCR technology</li>
-            <li>improving digital accessibility</li>
-            <li>using keyboard-friendly AI interfaces</li>
-            <li>preparing accessible presentations</li>
-            <li>using AI for independent learning</li>
-            <li>understanding the limitations of AI accessibility tools</li>
+            <li data-hi="सुगम AI समझना">understanding accessible AI</li>
+            <li data-hi="सीखने के सहारे के तौर पर AI">AI as a learning support tool</li>
+            <li data-hi="स्क्रीन रीडर के साथ AI का इस्तेमाल">using AI with screen readers</li>
+            <li data-hi="तस्वीर के विवरण समझना">understanding image descriptions</li>
+            <li data-hi="छपी हुई पढ़ाई की सामग्री सहायक AI टूल से पढ़ना">reading printed educational material with supported AI tools</li>
+            <li data-hi="डायग्राम और chart समझाना">explaining diagrams and charts</li>
+            <li data-hi="मुश्किल सामग्री को सुगम टेक्स्ट में बदलना">converting complex content into accessible text</li>
+            <li data-hi="ढाँचे वाले परीक्षा नोट्स बनाना">creating structured examination notes</li>
+            <li data-hi="आवाज़ से टेक्स्ट का इस्तेमाल">using speech-to-text</li>
+            <li data-hi="टेक्स्ट से आवाज़ का इस्तेमाल">using text-to-speech</li>
+            <li data-hi="OCR तकनीक समझना">understanding OCR technology</li>
+            <li data-hi="डिजिटल सुगम्यता सुधारना">improving digital accessibility</li>
+            <li data-hi="कीबोर्ड से चलने वाले AI इंटरफ़ेस का इस्तेमाल">using keyboard-friendly AI interfaces</li>
+            <li data-hi="सुगम प्रेज़ेंटेशन तैयार करना">preparing accessible presentations</li>
+            <li data-hi="अपने दम पर सीखने के लिए AI का इस्तेमाल">using AI for independent learning</li>
+            <li data-hi="AI सुगम्यता टूल की सीमाएँ समझना">understanding the limitations of AI accessibility tools</li>
           </ul>
-          <p class="practice"><strong>Practice in the tool:</strong></p>
-          <p>convert a scanned educational document into structured screen-reader-</p>
-          <p>friendly notes and verify the result</p>
-          <p class="practice"><strong>This week’s assessed work:</strong> <span>Module assessments, modules 12 to 15.</span></p>
-          <p>Build the thirty-day</p>
-          <p>examination or career plan, convert a scanned document into screen-reader notes and verify it, correct the errors in an AI-generated answer, and design a personalised study assistant. Deliverable: The completed work and the note. Marked on: It is complete; it works with a screen reader; the note is honest.</p>
-            <h4>Week 6</h4>
-            <h5>Module 14: AI ethics, safety and responsible use</h5>
+          <p class="practice"><strong data-hi="टूल में अभ्यास:">Practice in the tool:</strong></p>
+          <p data-hi="स्कैन किए हुए पढ़ाई के दस्तावेज़ को ढाँचे वाले, स्क्रीन रीडर से">convert a scanned educational document into structured screen-reader-</p>
+          <p data-hi="पढ़ने लायक नोट्स में बदलिए और नतीजा जाँचिए">friendly notes and verify the result</p>
+          <p class="practice"><strong data-hi="इस हफ़्ते का मूल्यांकन वाला काम:">This week’s assessed work:</strong> <span data-hi="मॉड्यूल आकलन, मॉड्यूल 12 से 15।">Module assessments, modules 12 to 15.</span></p>
+          <p data-hi="तीस दिन का">Build the thirty-day</p>
+          <p data-hi="परीक्षा या करियर प्लान बनाइए, स्कैन किए दस्तावेज़ को स्क्रीन रीडर नोट्स में बदलिए और जाँचिए, AI के बनाए जवाब की ग़लतियाँ ठीक कीजिए, और अपना ख़ुद का पढ़ाई सहायक बनाइए। जमा करना है: पूरा किया हुआ काम और टिप्पणी। अंक इन पर: काम पूरा है; यह स्क्रीन रीडर के साथ चलता है; टिप्पणी सच्ची है।">examination or career plan, convert a scanned document into screen-reader notes and verify it, correct the errors in an AI-generated answer, and design a personalised study assistant. Deliverable: The completed work and the note. Marked on: It is complete; it works with a screen reader; the note is honest.</p>
+            <h4 data-hi="हफ़्ता 6">Week 6</h4>
+            <h5 data-hi="मॉड्यूल 14: AI की नैतिकता, सुरक्षा और ज़िम्मेदार इस्तेमाल">Module 14: AI ethics, safety and responsible use</h5>
 <ul class="syllabus-list">
-            <li>responsible AI usage</li>
-            <li>AI-generated misinformation</li>
-            <li>understanding hallucinations</li>
-            <li>verifying AI-generated answers</li>
-            <li>data privacy</li>
-            <li>personal information protection</li>
-            <li>cybersecurity basics</li>
-            <li>copyright and intellectual property</li>
-            <li>academic honesty</li>
-            <li>bias in AI systems</li>
-            <li>deepfake awareness</li>
-            <li>digital citizenship</li>
-            <li>human judgement and AI</li>
-            <li>appropriate disclosure of AI assistance</li>
-            <li>developing responsible AI habits</li>
+            <li data-hi="AI का ज़िम्मेदार इस्तेमाल">responsible AI usage</li>
+            <li data-hi="AI से बनी ग़लत जानकारी">AI-generated misinformation</li>
+            <li data-hi="AI के ग़लत जवाब (hallucination) समझना">understanding hallucinations</li>
+            <li data-hi="AI के बनाए जवाब जाँचना">verifying AI-generated answers</li>
+            <li data-hi="डेटा की निजता">data privacy</li>
+            <li data-hi="निजी जानकारी की सुरक्षा">personal information protection</li>
+            <li data-hi="साइबर सुरक्षा की बुनियादी बातें">cybersecurity basics</li>
+            <li data-hi="कॉपीराइट और बौद्धिक संपदा">copyright and intellectual property</li>
+            <li data-hi="अकादमिक ईमानदारी">academic honesty</li>
+            <li data-hi="AI सिस्टम में पक्षपात">bias in AI systems</li>
+            <li data-hi="डीपफ़ेक की जानकारी">deepfake awareness</li>
+            <li data-hi="डिजिटल नागरिकता">digital citizenship</li>
+            <li data-hi="इंसानी फ़ैसला और AI">human judgement and AI</li>
+            <li data-hi="AI की मदद का सही तरीक़े से खुलासा">appropriate disclosure of AI assistance</li>
+            <li data-hi="AI की ज़िम्मेदार आदतें बनाना">developing responsible AI habits</li>
           </ul>
-          <p class="practice"><strong>Practice in the tool:</strong></p>
-          <p>identify and correct the errors in an AI-generated academic answer</p>
-            <h5>Module 15: Advanced AI and the future of education</h5>
+          <p class="practice"><strong data-hi="टूल में अभ्यास:">Practice in the tool:</strong></p>
+          <p data-hi="AI के बनाए अकादमिक जवाब में ग़लतियाँ पहचानिए और ठीक कीजिए">identify and correct the errors in an AI-generated academic answer</p>
+            <h5 data-hi="मॉड्यूल 15: उन्नत AI और पढ़ाई का भविष्य">Module 15: Advanced AI and the future of education</h5>
 <ul class="syllabus-list">
-            <li>introduction to advanced AI models</li>
-            <li>understanding reasoning models</li>
-            <li>multimodal AI systems</li>
-            <li>AI agents and their applications</li>
-            <li>introduction to AI automation</li>
-            <li>introduction to Retrieval-Augmented Generation</li>
-            <li>understanding AI knowledge assistants</li>
-            <li>introduction to custom GPTs and AI assistants</li>
-            <li>building personalised learning assistants</li>
-            <li>AI-powered education platforms</li>
-            <li>future skills in an AI-driven economy</li>
-            <li>emerging AI career opportunities</li>
-            <li>human-AI collaboration</li>
-            <li>future of education and employment</li>
+            <li data-hi="उन्नत AI मॉडल का परिचय">introduction to advanced AI models</li>
+            <li data-hi="reasoning मॉडल समझना">understanding reasoning models</li>
+            <li data-hi="मल्टीमॉडल AI सिस्टम">multimodal AI systems</li>
+            <li data-hi="AI एजेंट और उनका इस्तेमाल">AI agents and their applications</li>
+            <li data-hi="AI ऑटोमेशन का परिचय">introduction to AI automation</li>
+            <li data-hi="Retrieval-Augmented Generation का परिचय">introduction to Retrieval-Augmented Generation</li>
+            <li data-hi="AI ज्ञान सहायक समझना">understanding AI knowledge assistants</li>
+            <li data-hi="कस्टम GPT और AI असिस्टेंट का परिचय">introduction to custom GPTs and AI assistants</li>
+            <li data-hi="अपने हिसाब के पढ़ाई सहायक बनाना">building personalised learning assistants</li>
+            <li data-hi="AI से चलने वाले पढ़ाई के प्लेटफ़ॉर्म">AI-powered education platforms</li>
+            <li data-hi="AI से चलने वाली अर्थव्यवस्था में आगे के हुनर">future skills in an AI-driven economy</li>
+            <li data-hi="AI में उभरते करियर के मौक़े">emerging AI career opportunities</li>
+            <li data-hi="इंसान और AI का साथ">human-AI collaboration</li>
+            <li data-hi="पढ़ाई और नौकरी का भविष्य">future of education and employment</li>
           </ul>
-          <p class="practice"><strong>Practice in the tool:</strong></p>
-          <p>design a personalised AI study assistant for your own course</p>
-            <h5>Module 16: Integration: the capstones presented</h5>
+          <p class="practice"><strong data-hi="टूल में अभ्यास:">Practice in the tool:</strong></p>
+          <p data-hi="अपने कोर्स के लिए अपना ख़ुद का AI पढ़ाई सहायक बनाइए">design a personalised AI study assistant for your own course</p>
+            <h5 data-hi="मॉड्यूल 16: इंटीग्रेशन: कैपस्टोन पेश करना">Module 16: Integration: the capstones presented</h5>
 <ul class="syllabus-list">
-            <li>no new technique</li>
-            <li>the two capstones are presented together</li>
-            <li>the prompts, the checking and the parts done alone are explained</li>
-            <li>the work is shown in the tools with a screen reader running</li>
-            <li>what the model got wrong is stated</li>
+            <li data-hi="कोई नई तकनीक नहीं">no new technique</li>
+            <li data-hi="दोनों कैपस्टोन साथ में पेश किए जाते हैं">the two capstones are presented together</li>
+            <li data-hi="प्रॉम्प्ट, जाँच और अकेले किए गए हिस्से समझाए जाते हैं">the prompts, the checking and the parts done alone are explained</li>
+            <li data-hi="काम टूल में दिखाया जाता है, स्क्रीन रीडर चलता रहता है">the work is shown in the tools with a screen reader running</li>
+            <li data-hi="मॉडल कहाँ ग़लत हुआ, यह बताया जाता है">what the model got wrong is stated</li>
           </ul>
-          <p class="practice"><strong>Practice in the tool:</strong></p>
-          <p>present the two capstones, defend three decisions, and show the work</p>
-          <p>working with a screen reader</p>
-          <p class="practice"><strong>This week’s assessed work:</strong> <span>The two capstones, presented together.</span></p>
-          <p>The brief, the</p>
-          <p>deliverable and the marking criteria are set out in full under The ten projects.</p>
-          <h3 id="what-comes-next">What comes next</h3>
-          <p>AI Basics covers the tools from the beginning, and Prompt Engineering goes deeper on the craft alone. AI for Working Professionals takes the same skills into the workplace.</p>
-          <p>Disclaimer</p>
-          <p>This course is for education. It is not advice, and nothing in it is a recommendation to act in any particular way. Every decision a student takes with what they learn here is their own. AI systems produce answers that sound confident and can be wrong. Every fact, figure, reference and citation a model returns must be checked before it goes into an assignment, and a reference that cannot be opened does not exist. Submitting AI output as your own work breaks academic integrity, and every institution’s rules on it must be read before the work is handed in. No personal information is to be put into a public AI tool. The privacy terms of each tool change and must be read.</p>
-          <h3 id="an-important-note">An important note</h3>
-          <p>AI should support independent learning, not replace subject knowledge, critical thinking or personal effort. Every answer in this course is checked, every source is opened, and the work handed in is the student’s own.</p>
+          <p class="practice"><strong data-hi="टूल में अभ्यास:">Practice in the tool:</strong></p>
+          <p data-hi="दोनों कैपस्टोन पेश कीजिए, तीन फ़ैसलों का बचाव कीजिए, और काम दिखाइए">present the two capstones, defend three decisions, and show the work</p>
+          <p data-hi="स्क्रीन रीडर चलाते हुए">working with a screen reader</p>
+          <p class="practice"><strong data-hi="इस हफ़्ते का मूल्यांकन वाला काम:">This week’s assessed work:</strong> <span data-hi="दोनों कैपस्टोन, साथ में पेश किए हुए।">The two capstones, presented together.</span></p>
+          <p data-hi="काम, जमा करने की चीज़">The brief, the</p>
+          <p data-hi="और अंक देने के नियम दस प्रोजेक्ट वाले हिस्से में पूरे लिखे हैं।">deliverable and the marking criteria are set out in full under The ten projects.</p>
+          <h3 id="what-comes-next" data-hi="आगे क्या">What comes next</h3>
+          <p data-hi="AI Basics टूल की शुरुआत से शुरू करता है, और Prompt Engineering सिर्फ़ इस हुनर को और गहराई से सिखाता है। AI for Working Professionals वही हुनर काम की जगह पर ले जाता है।">AI Basics covers the tools from the beginning, and Prompt Engineering goes deeper on the craft alone. AI for Working Professionals takes the same skills into the workplace.</p>
+          <p data-hi="अस्वीकरण">Disclaimer</p>
+          <p data-hi="यह कोर्स पढ़ाई के लिए है। यह सलाह नहीं है, और इसमें कुछ भी किसी ख़ास तरह से काम करने की सिफ़ारिश नहीं है। छात्र यहाँ से जो सीखकर जो भी फ़ैसला लेता है, वह उसका अपना है। AI सिस्टम ऐसे जवाब देते हैं जो भरोसे से भरे लगते हैं और ग़लत हो सकते हैं। मॉडल जो भी तथ्य, आँकड़ा, संदर्भ या citation दे, उसे असाइनमेंट में जाने से पहले जाँचना चाहिए, और जो संदर्भ खोला ही न जा सके वह है ही नहीं। AI का नतीजा अपने काम के रूप में जमा करना अकादमिक ईमानदारी तोड़ता है, और काम जमा करने से पहले हर संस्था के नियम पढ़ने चाहिए। किसी भी सार्वजनिक AI टूल में निजी जानकारी नहीं डालनी चाहिए। हर टूल की निजता की शर्तें बदलती रहती हैं और पढ़नी चाहिए।">This course is for education. It is not advice, and nothing in it is a recommendation to act in any particular way. Every decision a student takes with what they learn here is their own. AI systems produce answers that sound confident and can be wrong. Every fact, figure, reference and citation a model returns must be checked before it goes into an assignment, and a reference that cannot be opened does not exist. Submitting AI output as your own work breaks academic integrity, and every institution’s rules on it must be read before the work is handed in. No personal information is to be put into a public AI tool. The privacy terms of each tool change and must be read.</p>
+          <h3 id="an-important-note" data-hi="एक ज़रूरी टिप्पणी">An important note</h3>
+          <p data-hi="AI को अपने दम पर सीखने में सहारा देना चाहिए, विषय की जानकारी, सोच या अपनी मेहनत की जगह नहीं लेनी चाहिए। इस कोर्स का हर जवाब जाँचा जाता है, हर स्रोत खोला जाता है, और जो काम जमा होता है वह छात्र का अपना होता है।">AI should support independent learning, not replace subject knowledge, critical thinking or personal effort. Every answer in this course is checked, every source is opened, and the work handed in is the student’s own.</p>
       <div class="enrol-block">
         <h2 id="enrol-on-this-course-2" class="enrol-heading" data-hi="इस कोर्स में दाख़िला">Enrol on this course</h2>
         <ul class="enrol-formats" role="list">
@@ -641,147 +648,147 @@
           <li><span class="format-name" data-hi="रिकॉर्डेड">Recorded</span> <span class="format-price"><span class="visually-hidden" data-hi="रुपये ">Rupees </span><span aria-hidden="true" data-hi="रु ">Rs&nbsp;</span>1,000</span></li>
         </ul>
         <ul class="enrol-facts" role="list">
-          <li><span class="fact-label" data-hi="कुल घंटे">Total hours</span> <span class="fact-value">about 105 hours of student work, of which 30 are live class hours</span></li>
-          <li><span class="fact-label" data-hi="क्लास">Classes</span> <span class="fact-value">five one-hour classes a week, Monday to Friday, so 5 live hours a week</span></li>
-          <li><span class="fact-label" data-hi="मॉड्यूल">Modules</span> <span class="fact-value">15, plus the integration module, about three a week across six weeks</span></li>
-          <li><span class="fact-label" data-hi="क्लास का आकार">Class size</span> <span class="fact-value">12 to 15 students</span></li>
-          <li><span class="fact-label" data-hi="कोर्सवर्क">Coursework</span> <span class="fact-value">one module assessment every week, taken from the practical activity attached to that week’s module</span></li>
+          <li><span class="fact-label" data-hi="कुल घंटे">Total hours</span> <span class="fact-value" data-hi="लगभग 105 घंटे का छात्र-कार्य, जिसमें 30 घंटे लाइव क्लास के हैं">about 105 hours of student work, of which 30 are live class hours</span></li>
+          <li><span class="fact-label" data-hi="क्लास">Classes</span> <span class="fact-value" data-hi="हफ़्ते में पाँच एक घंटे की क्लास, सोमवार से शुक्रवार, यानी हफ़्ते में 5 लाइव घंटे">five one-hour classes a week, Monday to Friday, so 5 live hours a week</span></li>
+          <li><span class="fact-label" data-hi="मॉड्यूल">Modules</span> <span class="fact-value" data-hi="15, और इंटीग्रेशन मॉड्यूल, छह हफ़्तों में हफ़्ते में लगभग तीन">15, plus the integration module, about three a week across six weeks</span></li>
+          <li><span class="fact-label" data-hi="क्लास का आकार">Class size</span> <span class="fact-value" data-hi="12 से 15 छात्र">12 to 15 students</span></li>
+          <li><span class="fact-label" data-hi="कोर्सवर्क">Coursework</span> <span class="fact-value" data-hi="हर हफ़्ते एक मॉड्यूल आकलन, उस हफ़्ते के मॉड्यूल के साथ दी गई प्रैक्टिकल गतिविधि से">one module assessment every week, taken from the practical activity attached to that week’s module</span></li>
         </ul>
           <p class="enrol-status" data-hi="यह कोर्स अभी खुला है।">This course is open now.</p>
           <p class="enrol-action"><a class="button" href="https://docs.google.com/forms/d/e/1FAIpQLSdNVCs5HFpzv0Tp7RQEWMUuMq0UYc9gA-TileQ_kd0VLTt6FA/viewform?usp=pp_url&amp;entry.47087026=AI+for+Students" rel="noopener" data-hi="AI for Students में दाख़िला लें">Enrol in AI for Students</a></p>
         <p class="enrol-email"><span data-hi="या ईमेल कीजिए ">Or email </span><a href="mailto:accessiblestudyhub@gmail.com">accessiblestudyhub@gmail.com</a><span data-hi=" और हम आपको जवाब देंगे।"> and we will answer.</span></p>
       </div>
-          <p class="back-to-contents"><a href="#on-this-page">Back to contents</a></p>
+          <p class="back-to-contents"><a href="#on-this-page" data-hi="विषय-सूची पर वापस">Back to contents</a></p>
         </div>
         <div class="tabpanel" role="tabpanel" id="panel-content" aria-labelledby="tab-content" tabindex="0">
-          <h2 id="content">Content</h2>
-          <p>Nothing is listed under this heading for this course yet.</p>
-          <p class="back-to-contents"><a href="#on-this-page">Back to contents</a></p>
+          <h2 id="content" data-hi="सामग्री">Content</h2>
+          <p data-hi="इस कोर्स में इस शीर्षक के नीचे अभी कुछ नहीं है।">Nothing is listed under this heading for this course yet.</p>
+          <p class="back-to-contents"><a href="#on-this-page" data-hi="विषय-सूची पर वापस">Back to contents</a></p>
         </div>
         <div class="tabpanel" role="tabpanel" id="panel-projects" aria-labelledby="tab-projects" tabindex="0">
-          <h2 id="projects">Projects</h2>
-          <h3 id="the-ten-projects">The ten projects</h3>
-          <p>The ten capstone projects are offered, and each student completes any two of them. The two chosen are the student’s own work, presented together at the end, with the checking shown and the parts done alone named.</p>
-          <p class="practice"><strong>P1:</strong> <span>AI-powered study assistant</span></p>
-          <p>Set in week 1. Due by the end of the course. A study assistant for one course you actually take: the prompts, the way you feed it your syllabus, the questions you ask it, and the record of where it was wrong about your subject.</p>
+          <h2 id="projects" data-hi="प्रोजेक्ट">Projects</h2>
+          <h3 id="the-ten-projects" data-hi="दस प्रोजेक्ट">The ten projects</h3>
+          <p data-hi="दस कैपस्टोन प्रोजेक्ट दिए गए हैं, और हर छात्र इनमें से कोई दो पूरे करता है। चुने हुए दो छात्र के अपने काम हैं, जो अंत में साथ पेश किए जाते हैं, जाँच दिखाई जाती है और अकेले किए गए हिस्सों के नाम बताए जाते हैं।">The ten capstone projects are offered, and each student completes any two of them. The two chosen are the student’s own work, presented together at the end, with the checking shown and the parts done alone named.</p>
+          <p class="practice"><strong data-hi="P1:">P1:</strong> <span data-hi="AI से चलने वाला पढ़ाई सहायक">AI-powered study assistant</span></p>
+          <p data-hi="हफ़्ता 1 में दिया जाता है। कोर्स के अंत तक जमा करना है। उस एक कोर्स के लिए पढ़ाई सहायक जो आप असल में पढ़ते हैं: प्रॉम्प्ट, जिनसे आप उसे अपना सिलेबस देते हैं, उससे पूछे गए सवाल, और उसका हिसाब कि आपके विषय पर वह कहाँ ग़लत था।">Set in week 1. Due by the end of the course. A study assistant for one course you actually take: the prompts, the way you feed it your syllabus, the questions you ask it, and the record of where it was wrong about your subject.</p>
 <ul class="syllabus-list">
-            <li>Deliverable: The assistant as a prompt set, three worked examples, and the record of its errors.</li>
-            <li>Marked on: It is specific to a real course; the errors are recorded; the student can explain what it cannot do.</li>
-            <li>Time: 15 hours.</li>
+            <li data-hi="जमा करना है: सहायक, प्रॉम्प्ट के सेट के रूप में, तीन किए हुए उदाहरण, और उसकी ग़लतियों का हिसाब।">Deliverable: The assistant as a prompt set, three worked examples, and the record of its errors.</li>
+            <li data-hi="अंक इन पर: यह किसी असली कोर्स के लिए है; ग़लतियाँ दर्ज हैं; छात्र बता सकता है कि यह क्या नहीं कर सकता।">Marked on: It is specific to a real course; the errors are recorded; the student can explain what it cannot do.</li>
+            <li data-hi="समय: 15 घंटे।">Time: 15 hours.</li>
           </ul>
-          <p class="practice"><strong>P2:</strong> <span>AI-generated academic notes system</span></p>
-          <p>Set in week 1. Due by the end of the course. A system that turns a chapter into notes: the prompts, the note structure, the headings a screen reader can navigate, and the check that every fact came from the book.</p>
+          <p class="practice"><strong data-hi="P2:">P2:</strong> <span data-hi="AI से बनी अकादमिक नोट्स की व्यवस्था">AI-generated academic notes system</span></p>
+          <p data-hi="हफ़्ता 1 में दिया जाता है। कोर्स के अंत तक जमा करना है। एक ऐसी व्यवस्था जो चैप्टर को नोट्स में बदलती है: प्रॉम्प्ट, नोट्स का ढाँचा, वे हेडिंग जिन पर स्क्रीन रीडर से जाया जा सके, और यह जाँच कि हर बात किताब से ही आई है।">Set in week 1. Due by the end of the course. A system that turns a chapter into notes: the prompts, the note structure, the headings a screen reader can navigate, and the check that every fact came from the book.</p>
 <ul class="syllabus-list">
-            <li>Deliverable: The system, one chapter of notes, and the fact check.</li>
-            <li>Marked on: The notes navigate by heading; every fact is traced to the book; the system can be reused.</li>
-            <li>Time: 15 hours.</li>
+            <li data-hi="जमा करना है: व्यवस्था, एक चैप्टर के नोट्स, और तथ्यों की जाँच।">Deliverable: The system, one chapter of notes, and the fact check.</li>
+            <li data-hi="अंक इन पर: नोट्स हेडिंग से खुलते हैं; हर बात किताब तक पहुँचती है; व्यवस्था दोबारा काम ले सकती है।">Marked on: The notes navigate by heading; every fact is traced to the book; the system can be reused.</li>
+            <li data-hi="समय: 15 घंटे।">Time: 15 hours.</li>
           </ul>
-          <p class="practice"><strong>P3:</strong> <span>AI-based examination preparation planner</span></p>
-          <p>Set in week 2. Due by the end of the course. A preparation planner for a named examination: the syllabus broken down, the daily plan, the practice tests, the weak areas and how they will be reviewed.</p>
+          <p class="practice"><strong data-hi="P3:">P3:</strong> <span data-hi="AI पर आधारित परीक्षा तैयारी योजना">AI-based examination preparation planner</span></p>
+          <p data-hi="हफ़्ता 2 में दिया जाता है। कोर्स के अंत तक जमा करना है। किसी नाम लिए हुए परीक्षा के लिए तैयारी की योजना: सिलेबस का बँटवारा, रोज़ का प्लान, अभ्यास के टेस्ट, कमज़ोर हिस्से और उनकी दोहराई कैसे होगी।">Set in week 2. Due by the end of the course. A preparation planner for a named examination: the syllabus broken down, the daily plan, the practice tests, the weak areas and how they will be reviewed.</p>
 <ul class="syllabus-list">
-            <li>Deliverable: The plan, the syllabus breakdown, and the review method.</li>
-            <li>Marked on: The plan is realistic and dated by day; the review method is stated; the student owns it.</li>
-            <li>Time: 12 hours.</li>
+            <li data-hi="जमा करना है: प्लान, सिलेबस का बँटवारा, और दोहराई का तरीक़ा।">Deliverable: The plan, the syllabus breakdown, and the review method.</li>
+            <li data-hi="अंक इन पर: प्लान असल में हो सकता है और दिन के हिसाब से तारीख़ लिए है; दोहराई का तरीक़ा लिखा है; प्लान छात्र का अपना है।">Marked on: The plan is realistic and dated by day; the review method is stated; the student owns it.</li>
+            <li data-hi="समय: 12 घंटे।">Time: 12 hours.</li>
           </ul>
-          <p class="practice"><strong>P4:</strong> <span>AI-powered English learning assistant</span></p>
-          <p>Set in week 2. Due by the end of the course. An English assistant for one weak area of your own: the daily prompts, the exercises, the feedback and the record of what improved over the programme. Each day names the prompt used, what the model returned, what you wrote yourself, and what was corrected.</p>
+          <p class="practice"><strong data-hi="P4:">P4:</strong> <span data-hi="AI से चलने वाला अंग्रेज़ी सीखने का सहायक">AI-powered English learning assistant</span></p>
+          <p data-hi="हफ़्ता 2 में दिया जाता है। कोर्स के अंत तक जमा करना है। अपने किसी एक कमज़ोर हिस्से के लिए अंग्रेज़ी का सहायक: रोज़ के प्रॉम्प्ट, अभ्यास, टिप्पणी और कार्यक्रम में क्या सुधरा, उसका हिसाब। हर दिन लिखा हो: कौन सा प्रॉम्प्ट इस्तेमाल हुआ, मॉडल ने क्या लौटाया, आपने ख़ुद क्या लिखा, और क्या ठीक किया गया।">Set in week 2. Due by the end of the course. An English assistant for one weak area of your own: the daily prompts, the exercises, the feedback and the record of what improved over the programme. Each day names the prompt used, what the model returned, what you wrote yourself, and what was corrected.</p>
 <ul class="syllabus-list">
-            <li>Deliverable: The assistant, the work done with it, and the record of improvement.</li>
-            <li>Marked on: The programme is complete; the feedback is used; the record is honest about what did not improve.</li>
-            <li>Time: 12 hours.</li>
+            <li data-hi="जमा करना है: सहायक, उसके साथ किया हुआ काम, और सुधार का हिसाब।">Deliverable: The assistant, the work done with it, and the record of improvement.</li>
+            <li data-hi="अंक इन पर: कार्यक्रम पूरा है; टिप्पणी का इस्तेमाल हुआ है; हिसाब सच बोलता है कि क्या नहीं सुधरा।">Marked on: The programme is complete; the feedback is used; the record is honest about what did not improve.</li>
+            <li data-hi="समय: 12 घंटे।">Time: 12 hours.</li>
           </ul>
-          <p class="practice"><strong>P5:</strong> <span>Student performance analysis dashboard</span></p>
-          <p>Set in week 3. Due by the end of the course. A marksheet analysed into a dashboard: the data, the formulas, the charts, and the conclusions a student could act on, with the charts described aloud.</p>
+          <p class="practice"><strong data-hi="P5:">P5:</strong> <span data-hi="छात्रों के प्रदर्शन का विश्लेषण डैशबोर्ड">Student performance analysis dashboard</span></p>
+          <p data-hi="हफ़्ता 3 में दिया जाता है। कोर्स के अंत तक जमा करना है। एक अंकतालिका का डैशबोर्ड में विश्लेषण: डेटा, फ़ॉर्मूले, chart, और वे नतीजे जिन पर छात्र कुछ कर सके, chart को बोलकर बताते हुए।">Set in week 3. Due by the end of the course. A marksheet analysed into a dashboard: the data, the formulas, the charts, and the conclusions a student could act on, with the charts described aloud.</p>
 <ul class="syllabus-list">
-            <li>Deliverable: The spreadsheet, the dashboard, and the written analysis.</li>
-            <li>Marked on: The formulas are correct; the charts are described; the conclusions follow from the marks.</li>
-            <li>Time: 15 hours.</li>
+            <li data-hi="जमा करना है: स्प्रेडशीट, डैशबोर्ड, और लिखा हुआ विश्लेषण।">Deliverable: The spreadsheet, the dashboard, and the written analysis.</li>
+            <li data-hi="अंक इन पर: फ़ॉर्मूले सही हैं; chart बोलकर बताए गए हैं; नतीजे अंकों से ही निकले हैं।">Marked on: The formulas are correct; the charts are described; the conclusions follow from the marks.</li>
+            <li data-hi="समय: 15 घंटे।">Time: 15 hours.</li>
           </ul>
-          <p class="practice"><strong>P6:</strong> <span>Educational presentation and video project</span></p>
-          <p>Set in week 3. Due by the end of the course. A presentation and a short educational video on one topic: the slides, the speaker notes, the script, the captions, and a note on what was generated and what was checked.</p>
+          <p class="practice"><strong data-hi="P6:">P6:</strong> <span data-hi="पढ़ाई का प्रेज़ेंटेशन और वीडियो प्रोजेक्ट">Educational presentation and video project</span></p>
+          <p data-hi="हफ़्ता 3 में दिया जाता है। कोर्स के अंत तक जमा करना है। एक विषय पर एक प्रेज़ेंटेशन और एक छोटा पढ़ाई का वीडियो: स्लाइड, बोलने के नोट, स्क्रिप्ट, कैप्शन, और एक टिप्पणी कि क्या AI से बना और क्या जाँचा गया।">Set in week 3. Due by the end of the course. A presentation and a short educational video on one topic: the slides, the speaker notes, the script, the captions, and a note on what was generated and what was checked.</p>
 <ul class="syllabus-list">
-            <li>Deliverable: The slide file, the video, the script and the note.</li>
-            <li>Marked on: The slides are readable with a screen reader; the video carries its content in speech; the note is honest.</li>
-            <li>Time: 15 hours.</li>
+            <li data-hi="जमा करना है: स्लाइड की फ़ाइल, वीडियो, स्क्रिप्ट और टिप्पणी।">Deliverable: The slide file, the video, the script and the note.</li>
+            <li data-hi="अंक इन पर: स्लाइड स्क्रीन रीडर से पढ़ी जा सकती हैं; वीडियो अपनी सामग्री बोलकर देता है; टिप्पणी सच्ची है।">Marked on: The slides are readable with a screen reader; the video carries its content in speech; the note is honest.</li>
+            <li data-hi="समय: 15 घंटे।">Time: 15 hours.</li>
           </ul>
-          <p class="practice"><strong>P7:</strong> <span>AI-assisted research report</span></p>
-          <p>Set in week 4. Due by the end of the course. A short research report on a question in your field, with every source opened and checked, and a note on which references the AI produced that did not exist.</p>
+          <p class="practice"><strong data-hi="P7:">P7:</strong> <span data-hi="AI की मदद से रिसर्च रिपोर्ट">AI-assisted research report</span></p>
+          <p data-hi="हफ़्ता 4 में दिया जाता है। कोर्स के अंत तक जमा करना है। अपने क्षेत्र के एक सवाल पर एक छोटी रिसर्च रिपोर्ट, जिसमें हर स्रोत खोला और जाँचा गया हो, और एक टिप्पणी कि AI ने कौन से संदर्भ बनाए जो थे ही नहीं।">Set in week 4. Due by the end of the course. A short research report on a question in your field, with every source opened and checked, and a note on which references the AI produced that did not exist.</p>
 <ul class="syllabus-list">
-            <li>Deliverable: The report, the source list, and the note on fabricated references.</li>
-            <li>Marked on: Every source exists and is opened; the fabrication check is shown; the writing is the student’s own.</li>
-            <li>Time: 15 hours.</li>
+            <li data-hi="जमा करना है: रिपोर्ट, स्रोतों की सूची, और गढ़े हुए संदर्भों पर टिप्पणी।">Deliverable: The report, the source list, and the note on fabricated references.</li>
+            <li data-hi="अंक इन पर: हर स्रोत है और खोला गया है; गढ़े संदर्भों की जाँच दिखती है; लिखावट छात्र की अपनी है।">Marked on: Every source exists and is opened; the fabrication check is shown; the writing is the student’s own.</li>
+            <li data-hi="समय: 15 घंटे।">Time: 15 hours.</li>
           </ul>
-          <p class="practice"><strong>P8:</strong> <span>Accessible learning resource for students with disabilities</span></p>
-          <p>Set in week 4. Due by the end of the course. A learning resource built for students with disabilities: a scanned document turned into structured notes, a chart described aloud, a keyboard route through the task, and the verification of the result.</p>
+          <p class="practice"><strong data-hi="P8:">P8:</strong> <span data-hi="अक्षमता वाले छात्रों के लिए सुगम पढ़ाई का संसाधन">Accessible learning resource for students with disabilities</span></p>
+          <p data-hi="हफ़्ता 4 में दिया जाता है। कोर्स के अंत तक जमा करना है। अक्षमता वाले छात्रों के लिए बना पढ़ाई का संसाधन: स्कैन किए दस्तावेज़ को ढाँचे वाले नोट्स में बदलना, chart को बोलकर बताना, काम के लिए कीबोर्ड का रास्ता, और नतीजे की जाँच।">Set in week 4. Due by the end of the course. A learning resource built for students with disabilities: a scanned document turned into structured notes, a chart described aloud, a keyboard route through the task, and the verification of the result.</p>
 <ul class="syllabus-list">
-            <li>Deliverable: The resource as a tagged document, the OCR output, and the list of corrections.</li>
-            <li>Marked on: The resource navigates by heading; the OCR errors are corrected and listed; it was verified with a screen reader.</li>
-            <li>Time: 15 hours.</li>
+            <li data-hi="जमा करना है: टैग किए दस्तावेज़ के रूप में संसाधन, OCR का नतीजा, और सुधारों की सूची।">Deliverable: The resource as a tagged document, the OCR output, and the list of corrections.</li>
+            <li data-hi="अंक इन पर: संसाधन हेडिंग से खुलता है; OCR की ग़लतियाँ ठीक और सूचीबद्ध हैं; स्क्रीन रीडर से जाँचा गया है।">Marked on: The resource navigates by heading; the OCR errors are corrected and listed; it was verified with a screen reader.</li>
+            <li data-hi="समय: 15 घंटे।">Time: 15 hours.</li>
           </ul>
-          <p class="practice"><strong>P9:</strong> <span>AI-powered career guidance project</span></p>
-          <p>Set in week 5. Due by the end of the course. A career guidance project for a path you are considering: the research, the skill gap, the courses and roles, the ninety-day plan and the questions you would ask a person who does the job.</p>
+          <p class="practice"><strong data-hi="P9:">P9:</strong> <span data-hi="AI से चलने वाला करियर मार्गदर्शन प्रोजेक्ट">AI-powered career guidance project</span></p>
+          <p data-hi="हफ़्ता 5 में दिया जाता है। कोर्स के अंत तक जमा करना है। उस रास्ते के लिए करियर मार्गदर्शन प्रोजेक्ट जिस पर आप सोच रहे हैं: रिसर्च, हुनर की कमी, कोर्स और पद, नब्बे दिन का प्लान, और वे सवाल जो आप उस काम को करने वाले किसी इंसान से पूछेंगे।">Set in week 5. Due by the end of the course. A career guidance project for a path you are considering: the research, the skill gap, the courses and roles, the ninety-day plan and the questions you would ask a person who does the job.</p>
 <ul class="syllabus-list">
-            <li>Deliverable: The project document and the plan.</li>
-            <li>Marked on: The research is sourced; the gap is specific; the plan is one the student can start.</li>
-            <li>Time: 12 hours.</li>
+            <li data-hi="जमा करना है: प्रोजेक्ट का दस्तावेज़ और प्लान।">Deliverable: The project document and the plan.</li>
+            <li data-hi="अंक इन पर: रिसर्च स्रोतों के साथ है; कमी साफ़ बताई गई है; प्लान वह है जिसे छात्र शुरू कर सके।">Marked on: The research is sourced; the gap is specific; the plan is one the student can start.</li>
+            <li data-hi="समय: 12 घंटे।">Time: 12 hours.</li>
           </ul>
-          <p class="practice"><strong>P10:</strong> <span>AI-assisted college information website</span></p>
-          <p>Set in week 5. Due by the end of the course. A simple website or page for a college or course: the content, the code or no-code build, the explanation of how it works, and the changes made to what the model first produced.</p>
+          <p class="practice"><strong data-hi="P10:">P10:</strong> <span data-hi="AI की मदद से कॉलेज की जानकारी वाली वेबसाइट">AI-assisted college information website</span></p>
+          <p data-hi="हफ़्ता 5 में दिया जाता है। कोर्स के अंत तक जमा करना है। किसी कॉलेज या कोर्स के लिए एक सादी वेबसाइट या पेज: सामग्री, कोड या नो-कोड से बनाया गया, यह समझाना कि वह कैसे चलता है, और मॉडल ने पहले जो बनाया उसमें किए गए बदलाव।">Set in week 5. Due by the end of the course. A simple website or page for a college or course: the content, the code or no-code build, the explanation of how it works, and the changes made to what the model first produced.</p>
 <ul class="syllabus-list">
-            <li>Deliverable: The working page, the code or build, and the explanation.</li>
-            <li>Marked on: It works; the student can explain each part; the changes from the first output are shown.</li>
-            <li>Time: 15 hours.</li>
+            <li data-hi="जमा करना है: चलता हुआ पेज, कोड या बनावट, और समझाना।">Deliverable: The working page, the code or build, and the explanation.</li>
+            <li data-hi="अंक इन पर: यह चलता है; छात्र हर हिस्सा समझा सकता है; पहले नतीजे से किए गए बदलाव दिखते हैं।">Marked on: It works; the student can explain each part; the changes from the first output are shown.</li>
+            <li data-hi="समय: 15 घंटे।">Time: 15 hours.</li>
           </ul>
-          <p class="back-to-contents"><a href="#on-this-page">Back to contents</a></p>
+          <p class="back-to-contents"><a href="#on-this-page" data-hi="विषय-सूची पर वापस">Back to contents</a></p>
         </div>
         <div class="tabpanel" role="tabpanel" id="panel-assignments" aria-labelledby="tab-assignments" tabindex="0">
-          <h2 id="assignments">Assignments</h2>
-          <h3 id="assessment-and-certificate">Assessment and certificate</h3>
-          <p>Weights:</p>
+          <h2 id="assignments" data-hi="असाइनमेंट">Assignments</h2>
+          <h3 id="assessment-and-certificate" data-hi="आकलन और सर्टिफ़िकेट">Assessment and certificate</h3>
+          <p data-hi="भार:">Weights:</p>
 <ul class="syllabus-list">
-            <li>Module quizzes: 20 percent.</li>
-            <li>Practical assignments: 20 percent.</li>
-            <li>Prompt engineering assessment: 15 percent.</li>
-            <li>Individual project: 20 percent.</li>
-            <li>Final capstone project: 25 percent.</li>
-            <li>Total: 100 percent.</li>
+            <li data-hi="मॉड्यूल क्विज़: 20 प्रतिशत।">Module quizzes: 20 percent.</li>
+            <li data-hi="प्रैक्टिकल असाइनमेंट: 20 प्रतिशत।">Practical assignments: 20 percent.</li>
+            <li data-hi="प्रॉम्प्ट इंजीनियरिंग का आकलन: 15 प्रतिशत।">Prompt engineering assessment: 15 percent.</li>
+            <li data-hi="अलग प्रोजेक्ट: 20 प्रतिशत।">Individual project: 20 percent.</li>
+            <li data-hi="अंतिम कैपस्टोन प्रोजेक्ट: 25 प्रतिशत।">Final capstone project: 25 percent.</li>
+            <li data-hi="कुल: 100 प्रतिशत।">Total: 100 percent.</li>
           </ul>
-          <p>The pass rule:</p>
+          <p data-hi="पास होने का नियम:">The pass rule:</p>
 <ul class="syllabus-list">
-            <li>40 percent or more overall, and</li>
-            <li>at least 40 percent on the final capstone project, and</li>
-            <li>two capstone projects submitted and presented.</li>
+            <li data-hi="कुल मिलाकर 40 प्रतिशत या ज़्यादा, और">40 percent or more overall, and</li>
+            <li data-hi="अंतिम कैपस्टोन प्रोजेक्ट में कम से कम 40 प्रतिशत, और">at least 40 percent on the final capstone project, and</li>
+            <li data-hi="दो कैपस्टोन प्रोजेक्ट जमा किए गए हों और पेश किए गए हों।">two capstone projects submitted and presented.</li>
           </ul>
-          <p>Grades: Pass 40 to 54. Merit 55 to 69. Distinction 70 and above. The score is printed on the certificate, not only the grade. Feedback is spoken and comes within three days of each piece of work. The final practical is two capstone projects, presented and defended with the examiner hearing the screen reader output, with the work they produced shown live. The certificate states the course name and level, the length and total hours, the date of completion, the overall score and grade, the assessment method in one line, the two capstones completed and the five assessment parts, a certificate ID, and the address accessiblestudyhub@gmail.com for an employer to verify it.</p>
-          <p>Accessibility</p>
+          <p data-hi="ग्रेड: पास 40 से 54। मेरिट 55 से 69। डिस्टिंक्शन 70 और उससे ऊपर। सर्टिफ़िकेट पर सिर्फ़ ग्रेड नहीं, अंक भी छपते हैं। टिप्पणी बोलकर दी जाती है और हर काम के तीन दिन के अंदर आती है। अंतिम प्रैक्टिकल दो कैपस्टोन प्रोजेक्ट हैं, जो पेश और उनका बचाव किया जाता है, परीक्षक स्क्रीन रीडर का आउटपुट सुनता रहता है और उनके बनाए काम लाइव दिखाए जाते हैं। सर्टिफ़िकेट पर कोर्स का नाम और स्तर, अवधि और कुल घंटे, पूरा होने की तारीख़, कुल अंक और ग्रेड, एक पंक्ति में आकलन का तरीक़ा, पूरे किए गए दो कैपस्टोन और आकलन के पाँच भाग, सर्टिफ़िकेट की एक आईडी, और नियोक्ता के जाँचने के लिए accessiblestudyhub@gmail.com लिखा होता है।">Grades: Pass 40 to 54. Merit 55 to 69. Distinction 70 and above. The score is printed on the certificate, not only the grade. Feedback is spoken and comes within three days of each piece of work. The final practical is two capstone projects, presented and defended with the examiner hearing the screen reader output, with the work they produced shown live. The certificate states the course name and level, the length and total hours, the date of completion, the overall score and grade, the assessment method in one line, the two capstones completed and the five assessment parts, a certificate ID, and the address accessiblestudyhub@gmail.com for an employer to verify it.</p>
+          <p data-hi="सुगम्यता">Accessibility</p>
 <ul class="syllabus-list">
-            <li>The screen reader is on from the first minute of the first class. No lesson begins with “look at the screen”.</li>
-            <li>NVDA is the default; the JAWS route is given wherever the keys or the announcements differ.</li>
-            <li>Every task is keyboard only, taught as keys named aloud in order.</li>
-            <li>The student is taught to hear the context: the document or page you are in, the box you type in, the answer as it arrives, and the control that has focus</li>
-            <li>Every handout is a tagged PDF or a Word file with real headings. Every chart, image or diagram that carries meaning has alt text, and the course teaches the student to write it.</li>
-            <li>Versions are pinned: Windows 11, a browser for the AI tools named in the course, Microsoft Word or Google Docs, Microsoft Excel or Google Sheets, NVDA 2024 or later, and JAWS 2024 or later.</li>
-            <li>Extra time of 25 percent is given in every assessment by default, and more on request.</li>
-            <li>The final practical is done in the tool itself, with the examiner hearing the screen reader output. No task needs a mouse, colour, drag and drop, or an image-only question.</li>
-            <li>Class recordings and a written summary of each class are provided.</li>
+            <li data-hi="स्क्रीन रीडर पहली क्लास के पहले मिनट से चालू है। कोई पाठ “स्क्रीन देखिए” से शुरू नहीं होता।">The screen reader is on from the first minute of the first class. No lesson begins with “look at the screen”.</li>
+            <li data-hi="डिफ़ॉल्ट NVDA है; जहाँ कुंजियाँ या घोषणाएँ अलग हैं वहाँ JAWS का रास्ता दिया जाता है।">NVDA is the default; the JAWS route is given wherever the keys or the announcements differ.</li>
+            <li data-hi="हर काम सिर्फ़ कीबोर्ड से है, कुंजियाँ क्रम से बोलकर सिखाई जाती हैं।">Every task is keyboard only, taught as keys named aloud in order.</li>
+            <li data-hi="छात्र को आस-पास की बात सुनकर समझना सिखाया जाता है: आप किस दस्तावेज़ या पेज में हैं, किस खाने में टाइप कर रहे हैं, जवाब जैसे आता है वैसे, और किस कंट्रोल पर फ़ोकस है">The student is taught to hear the context: the document or page you are in, the box you type in, the answer as it arrives, and the control that has focus</li>
+            <li data-hi="हर हैंडआउट टैग किया हुआ PDF या असली हेडिंग वाली Word फ़ाइल है। हर chart, तस्वीर या डायग्राम जिसमें कोई अर्थ है, उसका alt text होता है, और कोर्स छात्र को वह लिखना सिखाता है।">Every handout is a tagged PDF or a Word file with real headings. Every chart, image or diagram that carries meaning has alt text, and the course teaches the student to write it.</li>
+            <li data-hi="वर्ज़न तय हैं: Windows 11, कोर्स में नाम लिए गए AI टूल के लिए एक ब्राउज़र, Microsoft Word या Google Docs, Microsoft Excel या Google Sheets, NVDA 2024 या उसके बाद का, और JAWS 2024 या उसके बाद का।">Versions are pinned: Windows 11, a browser for the AI tools named in the course, Microsoft Word or Google Docs, Microsoft Excel or Google Sheets, NVDA 2024 or later, and JAWS 2024 or later.</li>
+            <li data-hi="हर आकलन में डिफ़ॉल्ट रूप से 25 प्रतिशत अतिरिक्त समय दिया जाता है, और माँगने पर उससे ज़्यादा।">Extra time of 25 percent is given in every assessment by default, and more on request.</li>
+            <li data-hi="अंतिम प्रैक्टिकल टूल में ही किया जाता है, परीक्षक स्क्रीन रीडर का आउटपुट सुनता रहता है। किसी काम में माउस, रंग, ड्रैग और ड्रॉप, या सिर्फ़ तस्वीर वाला सवाल नहीं होता।">The final practical is done in the tool itself, with the examiner hearing the screen reader output. No task needs a mouse, colour, drag and drop, or an image-only question.</li>
+            <li data-hi="क्लास की रिकॉर्डिंग और हर क्लास का लिखित सार दिया जाता है।">Class recordings and a written summary of each class are provided.</li>
           </ul>
-          <p>Accessible Study Hub exists to teach this subject to visually impaired people, low vision people and people with disabilities. Every class in this course is built so that a visually impaired or low vision student can follow it from the first minute without asking for an exception: the screen reader is on, the keyboard does the work, and the material is written to be heard.</p>
-          <h3 id="course-completion-requirements">Course completion requirements</h3>
+          <p data-hi="Accessible Study Hub इस विषय को दृष्टिबाधित लोगों, कम दृष्टि वाले लोगों और अक्षमता वाले लोगों को पढ़ाने के लिए है। इस कोर्स की हर क्लास ऐसे बनाई गई है कि दृष्टिबाधित या कम दृष्टि वाला छात्र पहले मिनट से बिना कोई छूट माँगे उसे पूरा कर सके: स्क्रीन रीडर चालू है, काम कीबोर्ड करता है, और सामग्री सुनने के लिए लिखी गई है।">Accessible Study Hub exists to teach this subject to visually impaired people, low vision people and people with disabilities. Every class in this course is built so that a visually impaired or low vision student can follow it from the first minute without asking for an exception: the screen reader is on, the keyboard does the work, and the material is written to be heard.</p>
+          <h3 id="course-completion-requirements" data-hi="कोर्स पूरा करने की शर्तें">Course completion requirements</h3>
 <ul class="syllabus-list">
-            <li>Complete all learning modules.</li>
-            <li>Participate in the practical activities.</li>
-            <li>Submit the required assignments.</li>
-            <li>Complete the final project.</li>
-            <li>Achieve the institute’s prescribed passing score.</li>
+            <li data-hi="सारे पढ़ाई मॉड्यूल पूरे कीजिए।">Complete all learning modules.</li>
+            <li data-hi="प्रैक्टिकल गतिविधियों में हिस्सा लीजिए।">Participate in the practical activities.</li>
+            <li data-hi="तय किए गए असाइनमेंट जमा कीजिए।">Submit the required assignments.</li>
+            <li data-hi="अंतिम प्रोजेक्ट पूरा कीजिए।">Complete the final project.</li>
+            <li data-hi="संस्थान के तय किए हुए पास होने के अंक पाइए।">Achieve the institute’s prescribed passing score.</li>
           </ul>
-          <p class="back-to-contents"><a href="#on-this-page">Back to contents</a></p>
+          <p class="back-to-contents"><a href="#on-this-page" data-hi="विषय-सूची पर वापस">Back to contents</a></p>
         </div>
       </div>
-      <h2 id="contact-and-credits">Contact and credits</h2>
-          <p>Accessible Study Hub. Email: accessiblestudyhub@gmail.com Prepared by Vishal Jain.</p>
-      <p class="back-to-contents"><a href="#on-this-page">Back to contents</a></p>
+      <h2 id="contact-and-credits" data-hi="संपर्क और श्रेय">Contact and credits</h2>
+          <p data-hi="Accessible Study Hub। ईमेल: accessiblestudyhub@gmail.com तैयार किया: Vishal Jain।">Accessible Study Hub. Email: accessiblestudyhub@gmail.com Prepared by Vishal Jain.</p>
+      <p class="back-to-contents"><a href="#on-this-page" data-hi="विषय-सूची पर वापस">Back to contents</a></p>
       </div>
-      <p><a href="courses.html">Back to all courses</a></p>  </div>
+      <p><a href="courses.html" data-hi="सारे कोर्स पर वापस">Back to all courses</a></p>  </div>
 </main>
 <footer class="site-footer">
   <div class="wrap">
