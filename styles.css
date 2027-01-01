@@ -292,6 +292,7 @@ button.secondary { background: transparent; color: var(--primary); border-color:
 .filter-panel { border: 1px solid var(--card-border); border-radius: var(--radius); background: var(--card); padding: var(--space-4); margin: var(--space-4) 0; }
 .filter-row { display: flex; flex-wrap: wrap; gap: var(--space-4); align-items: flex-end; }
 .filter-row .form-field { margin: 0; }
+.filter-toggle { margin: var(--space-4) 0 0; }
 #filter-status { font-weight: 500; margin-top: var(--space-3); }
 
 .hub-list { list-style: none; margin: var(--space-4) 0; padding: 0; display: grid; gap: var(--space-4); grid-template-columns: repeat(auto-fit, minmax(min(17rem, 100%), 1fr)); }

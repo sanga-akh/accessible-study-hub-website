@@ -575,7 +575,49 @@
     };
     readList();
 
+    /* On a narrow screen the filters start closed behind one button, so the
+       first course comes before the fold. On a wide screen they start open and
+       the button is not shown at all. The button is a real button, and the
+       closed panel is hidden, so nothing in it is read out or reachable. */
+    var filterToggle = document.getElementById('filter-toggle');
+    var narrowScreen = window.matchMedia('(max-width: 30em)');
+
+    var setFiltersOpen = function (open) {
+      filterForm.hidden = !open;
+      if (filterToggle) {
+        filterToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+      }
+    };
+
     filterForm.hidden = false;
+    if (filterToggle) {
+      if (narrowScreen.matches) {
+        filterToggle.hidden = false;
+        setFiltersOpen(false);
+      } else {
+        filterToggle.hidden = true;
+        setFiltersOpen(true);
+      }
+      filterToggle.addEventListener('click', function () {
+        var opening = filterForm.hidden;
+        setFiltersOpen(opening);
+        if (opening) { groupSelect.focus(); }
+      });
+      var onBreakpointChange = function (event) {
+        if (event.matches) {
+          filterToggle.hidden = false;
+          setFiltersOpen(false);
+        } else {
+          filterToggle.hidden = true;
+          setFiltersOpen(true);
+        }
+      };
+      if (narrowScreen.addEventListener) {
+        narrowScreen.addEventListener('change', onBreakpointChange);
+      } else if (narrowScreen.addListener) {
+        narrowScreen.addListener(onBreakpointChange);
+      }
+    }
 
     var applyFilters = function () {
       var group = groupSelect.value;
