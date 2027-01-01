@@ -783,3 +783,10 @@ textarea:focus-visible, summary:focus-visible, [tabindex]:focus-visible,
 .group-links { list-style: none; margin: var(--space-3) 0 0; padding: 0; display: flex; flex-wrap: wrap; gap: var(--space-2) var(--space-4); }
 .group-links li { margin: 0; }
 .group-links .group-count { color: var(--text-body); font-size: 0.9375rem; }
+
+/* Nothing may scroll sideways. Long unbroken strings (a URL, an email, a long
+   course name) wrap instead of pushing the page wider than the screen. */
+html { overflow-x: hidden; }
+body { overflow-x: clip; }
+a, p, li, td, th, dd, dt, h1, h2, h3, h4, figcaption, label, span { overflow-wrap: anywhere; }
+img, svg, video, iframe { max-width: 100%; }

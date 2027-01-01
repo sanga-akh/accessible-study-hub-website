@@ -268,6 +268,31 @@
 
   var languageStatus = document.getElementById('lang-status');
 
+  /* Any leaf block that stays in English while the page is in Hindi carries
+     lang="en-IN", so a screen reader uses its English voice for English words
+     instead of reading them with a Hindi voice. Blocks that do have a Hindi
+     replacement are left alone, because they are Hindi once the swap runs. */
+  var tagEnglishBlocks = function (hindi) {
+    var scope = document.querySelector('main') || document.body;
+    if (!scope) { return; }
+    Array.prototype.forEach.call(scope.querySelectorAll('*'), function (element) {
+      if (element.children.length > 0) { return; }
+      if (element.hasAttribute('data-hi')) { return; }
+      if (element.closest('script, style, svg')) { return; }
+      var text = (element.textContent || '').trim();
+      if (!/[A-Za-z]{4,}/.test(text)) { return; }
+      if (hindi) {
+        if (!element.hasAttribute('lang')) {
+          element.setAttribute('lang', 'en-IN');
+          element.setAttribute('data-lang-added', 'en');
+        }
+      } else if (element.getAttribute('data-lang-added') === 'en') {
+        element.removeAttribute('lang');
+        element.removeAttribute('data-lang-added');
+      }
+    });
+  };
+
   var applyLanguage = function (language, announce) {
     var hindi = language === 'hi';
     document.documentElement.lang = hindi ? 'hi' : 'en-IN';
@@ -334,6 +359,8 @@
     if (announce && languageStatus) {
       languageStatus.textContent = hindi ? 'भाषा बदलकर हिंदी कर दी गई है।' : 'Language changed to English.';
     }
+
+    tagEnglishBlocks(hindi);
   };
 
   /* The skip link is the first thing a keyboard or screen-reader user meets, so
@@ -348,10 +375,30 @@
   var saved = null;
   try { saved = window.localStorage.getItem(LANG_KEY); } catch (error) { saved = null; }
 
+  /* A link can ask for a language: ?lang=hi opens the page in Hindi, so a Hindi
+     link can be sent on WhatsApp and opened in Hindi. The parameter wins over a
+     saved choice, and the address bar follows the selector afterwards. */
+  var urlLanguage = null;
+  try {
+    var asked = new URLSearchParams(window.location.search).get('lang');
+    if (asked === 'hi' || asked === 'en') { urlLanguage = asked; }
+  } catch (error) { urlLanguage = null; }
+  if (urlLanguage) { saved = urlLanguage; }
+
+  var rememberInUrl = function (language) {
+    try {
+      var url = new URL(window.location.href);
+      if (language === 'hi') { url.searchParams.set('lang', 'hi'); }
+      else { url.searchParams.delete('lang'); }
+      window.history.replaceState(null, '', url.pathname + (url.search || '') + url.hash);
+    } catch (error) { /* file: and old browsers keep working */ }
+  };
+
   var languageSelect = document.getElementById('lang-select');
 
   var chooseLanguage = function (language, announce) {
     try { window.localStorage.setItem(LANG_KEY, language); } catch (error) { /* private mode */ }
+    rememberInUrl(language);
     applyLanguage(language, announce);
     if (typeof applyFilters === 'function') { applyFilters(); }
     if (typeof applyBlogFilter === 'function') { applyBlogFilter(); }
