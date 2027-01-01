@@ -99,19 +99,9 @@
     <div class="header-top">
     <p class="site-name"><a href="index.html">Accessible Study Hub</a></p>
     <button type="button" id="menu-toggle" class="menu-toggle" aria-expanded="true" aria-controls="main-menu" data-hi="मेन्यू">Menu</button>
-    <div class="header-tools">
-      <button type="button" id="a11y-toggle" class="a11y-toggle" aria-expanded="false" aria-controls="a11y-panel" data-hi="सुगमता">Accessibility</button>
-    </div>
     </div>
     <nav aria-label="Main" data-aria-hi="मुख्य मेन्यू">
       <div id="main-menu" class="menu-panel">
-        <form class="site-search" role="search" action="search.html" method="get">
-          <label class="site-search-label" for="site-search" data-hi="इस साइट में खोजें">Search this site</label>
-          <div class="site-search-row">
-            <input id="site-search" name="q" type="search" autocomplete="off" data-aria-hi="इस साइट में खोजें">
-            <button type="submit" class="secondary" data-hi="खोजें">Search</button>
-          </div>
-        </form>
           <ul class="nav-list" role="list">
         <li><a href="index.html" data-hi="होम">Home</a></li>
         <li><a href="courses.html" aria-current="page" data-hi="कोर्स">Courses</a></li>
@@ -121,6 +111,9 @@
         <li><a href="aboutus.html" data-hi="हमारे बारे में">About us</a></li>
         <li><a href="contactus.html" data-hi="संपर्क करें">Contact us</a></li>
           </ul>
+      <div class="header-tools">
+      <button type="button" id="a11y-toggle" class="a11y-toggle" aria-expanded="false" aria-controls="a11y-panel" data-hi="सुगमता">Accessibility</button>
+      </div>
     <div class="lang-switch">
       <label class="lang-label" for="lang-select" data-hi="भाषा">Language</label>
       <select id="lang-select" name="language">
@@ -128,7 +121,14 @@
         <option value="hi" lang="hi">हिंदी</option>
       </select>
     </div>
-    <noscript><p class="lang-noscript">The Hindi choice needs JavaScript. Without it these pages are in English.</p></noscript>      </div>
+    <noscript><p class="lang-noscript">The Hindi choice needs JavaScript. Without it these pages are in English.</p></noscript>        <form class="site-search" role="search" action="search.html" method="get">
+          <label class="site-search-label" for="site-search" data-hi="इस साइट में खोजें">Search this site</label>
+          <div class="site-search-row">
+            <input id="site-search" name="q" type="search" autocomplete="off" data-aria-hi="इस साइट में खोजें">
+            <button type="submit" class="secondary" data-hi="खोजें">Search</button>
+          </div>
+        </form>
+      </div>
     </nav>
   </div>
 </header>
@@ -169,7 +169,7 @@
           <li><a href="#what-comes-next" data-tab="overview" data-target="what-comes-next" data-hi="आगे क्या">What comes next</a></li>
           <li><a href="#the-seven-projects" data-tab="projects" data-target="the-seven-projects" data-hi="सात प्रोजेक्ट">The seven projects</a></li>
           <li><a href="#assessment-and-certificate" data-tab="assignments" data-target="assessment-and-certificate" data-hi="मूल्यांकन और सर्टिफ़िकेट">Assessment and certificate</a></li>
-          <li><a href="#final-practical-examination-and-independ" data-tab="assignments" data-target="final-practical-examination-and-independ" data-hi="आख़िरी practical परीक्षा और अपने दम पर कंप्यूटर चलाना">Final practical examination and independent computer-use assessment</a></li>
+          <li><a href="#final-practical-examination-and-independent-computer-use-assessment" data-tab="assignments" data-target="final-practical-examination-and-independent-computer-use-assessment" data-hi="आख़िरी practical परीक्षा और अपने दम पर कंप्यूटर चलाना">Final practical examination and independent computer-use assessment</a></li>
           <li><a href="#contact-and-credits" data-target="contact-and-credits" data-hi="संपर्क और श्रेय">Contact and credits</a></li>
         </ul>
       </nav>
@@ -710,7 +710,7 @@
             <li data-hi="क्लास की रिकॉर्डिंग और हर क्लास का लिखा हुआ सार दिया जाता है।">Class recordings and a written summary of each class are provided.</li>
           </ul>
           <p data-hi="Accessible Study Hub इस विषय को दृष्टिबाधित लोगों, कम दृष्टि वाले लोगों और अक्षमता वाले लोगों को पढ़ाने के लिए है। इस कोर्स की हर क्लास इस तरह बनी है कि दृष्टिबाधित या कम दृष्टि वाला छात्र पहले मिनट से उसे बिना कोई छूट माँगे पढ़ सके: स्क्रीन रीडर चालू है, काम कीबोर्ड करता है, और सामग्री सुनने के लिए लिखी गई है।">Accessible Study Hub exists to teach this subject to visually impaired people, low vision people and people with disabilities. Every class in this course is built so that a visually impaired or low vision student can follow it from the first minute without asking for an exception: the screen reader is on, the keyboard does the work, and the material is written to be heard.</p>
-          <h3 id="final-practical-examination-and-independ" data-hi="आख़िरी practical परीक्षा और अपने दम पर कंप्यूटर चलाना">Final practical examination and independent computer-use assessment</h3>
+          <h3 id="final-practical-examination-and-independent-computer-use-assessment" data-hi="आख़िरी practical परीक्षा और अपने दम पर कंप्यूटर चलाना">Final practical examination and independent computer-use assessment</h3>
           <p data-hi="कोर्स दो मूल्यांकनों पर ख़त्म होता है। आख़िरी practical परीक्षा समय-सीमा में, उन्हीं औज़ारों में किए जाने वाले कामों का सेट है, और परीक्षक NVDA का आउटपुट सुनता है। अपने दम पर कंप्यूटर चलाने की जाँच एक बिना देखा काम है जो बिना किसी मदद के पूरा करना होता है: छात्र को छोटा brief दिया जाता है और उसे वह फ़ाइल, संदेश या form देना होता है जो उसमें माँगा गया है, और बाद में समझाना होता है कि उसने क्या किया और क्यों।">The course ends with two assessments. The final practical examination is a timed set of tasks done in the tools themselves, with the examiner hearing the NVDA output. The independent computer-use assessment is an unseen task completed with no help: the student is given a short brief and must deliver the file, the message or the form it asks for, and explain afterwards what they did and why.</p>
           <p class="back-to-contents"><a href="#on-this-page" data-hi="विषय-सूची पर वापस">Back to contents</a></p>
         </div>
