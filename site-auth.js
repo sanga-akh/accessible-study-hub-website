@@ -180,7 +180,7 @@ function explain(code) {
     case 'auth/email-already-in-use':
       return pair('There is already an account with this email address. Sign in instead, or use the password reset button.', 'इस ईमेल पते से पहले से एक खाता है। उससे साइन इन करें, या पासवर्ड रीसेट का बटन इस्तेमाल करें।');
     case 'auth/weak-password':
-      return pair('Choose a password of at least 6 characters.', 'कम से कम 6 अक्षरों का पासवर्ड चुनें।');
+      return pair('Choose a password of at least 8 characters, with a number, a lower case letter, an upper case letter and a symbol.', 'कम से कम 8 अक्षरों का पासवर्ड चुनें, जिसमें एक अंक, एक छोटा अक्षर, एक बड़ा अक्षर और एक चिह्न हो।');
     case 'auth/operation-not-allowed':
       return pair('Signing in with email and password is not switched on for this service. Please write to us.', 'इस सेवा के लिए ईमेल और पासवर्ड से साइन इन चालू नहीं है। कृपया हमें लिखें।');
     default:
@@ -324,6 +324,7 @@ function goToDashboard(user) {
    themselves and show the wrong-door sentence, so this is a convenience and
    never the gate. */
 function dashboardFor(type) {
+  if (type === 'admin') { return 'dashboard-admin.html'; }
   if (type === 'instructor') { return 'dashboard-instructor.html'; }
   if (type === 'student') { return 'dashboard-student.html'; }
   return 'dashboard-personal.html';
@@ -354,7 +355,10 @@ function updateDashboardLink(user) {
   try { cached = window.sessionStorage.getItem(DASHBOARD_KEY) || ''; } catch (error) { cached = ''; }
   if (cached) { setDashboardLink(cached); return; }
   firestore().then(function (store) {
-    return mod_getDoc(store.mod, store.db, user.uid);
+    return isAdminAccount(store.mod, store.db, user.uid).then(function (admin) {
+      if (admin) { return 'admin'; }
+      return mod_getDoc(store.mod, store.db, user.uid);
+    });
   }).then(function (type) {
     if (type) {
       try { window.sessionStorage.setItem(DASHBOARD_KEY, type); } catch (error) { /* ignore */ }
@@ -386,6 +390,19 @@ function accountTypeOf(mod, db, uid) {
       return resolveAccountType(null, staffDoc.exists() ? (staffDoc.data() || {}) : null);
     }).catch(function () { return 'personal'; });
   });
+}
+
+/* An admin is admins/{uid}, or users/{uid}.role set to admin: the same two
+   documents the rules read for that word, and the same pair blog-roles.js
+   reads for the blog. A moderator is not an admin. */
+function isAdminAccount(mod, db, uid) {
+  return mod.getDoc(mod.doc(db, 'admins', uid)).then(function (snapshot) {
+    if (snapshot.exists()) { return true; }
+    return mod.getDoc(mod.doc(db, 'users', uid)).then(function (userDoc) {
+      var data = userDoc.exists() ? (userDoc.data() || {}) : {};
+      return data.role === 'admin';
+    });
+  }).catch(function () { return false; });
 }
 
 /* The dashboards read the two documents themselves, so they pass them in. */
@@ -528,6 +545,10 @@ function wireEditForm(user, record) {
         return;
       }
       error.hidden = true;
+      var countrySelect = document.getElementById('edit-country');
+      var countryName = countrySelect ? countrySelect.value : '';
+      var countryOption = countrySelect && countrySelect.selectedOptions ? countrySelect.selectedOptions[0] : null;
+      var countryCode = countryOption ? (countryOption.getAttribute('data-code') || '') : '';
       firestore().then(function (store) {
         var mod = store.mod;
         var db = store.db;
@@ -536,7 +557,8 @@ function wireEditForm(user, record) {
           mobile: value('edit-mobile'),
           state: value('edit-state'),
           city: value('edit-city'),
-          countryName: value('edit-country'),
+          country: countryCode,
+          countryName: countryName,
           gender: value('edit-gender'),
           updatedAt: mod.serverTimestamp()
         };
@@ -555,9 +577,56 @@ function wireEditForm(user, record) {
     set('edit-mobile', record.mobile);
     set('edit-state', record.state);
     set('edit-city', record.city);
-    set('edit-country', record.countryName || record.country);
-    set('edit-gender', record.gender);
+    selectCountry(record);
+    keepGender(record.gender);
   }
+}
+
+/* The country box in the edit form is the same list the sign-up uses: the
+   option's value is the English name and its data-code is the ISO code, so one
+   save writes both fields and they cannot drift apart. An account made
+   somewhere else may hold only a code, or a name this list does not carry; that
+   value is kept as an option of its own and shown, so saving the form can never
+   silently clear a country it could not display. */
+function selectCountry(record) {
+  var select = document.getElementById('edit-country');
+  if (!select) { return; }
+  var name = (record && record.countryName) || '';
+  var code = (record && record.country) || '';
+  if (!name && !code) { return; }
+  var options = Array.prototype.slice.call(select.options);
+  var match = null;
+  if (name) {
+    match = options.filter(function (option) { return option.value === name; })[0] || null;
+  }
+  if (!match && code) {
+    match = options.filter(function (option) { return option.getAttribute('data-code') === code; })[0] || null;
+  }
+  if (!match) {
+    match = document.createElement('option');
+    match.value = name || code;
+    match.textContent = name || code;
+    if (code) { match.setAttribute('data-code', code); }
+    select.appendChild(match);
+  }
+  select.value = match.value;
+}
+
+/* Gender is a short list. A record holding a value this page does not offer
+   keeps that value as an option of its own, so the box shows what is stored and
+   a save leaves it alone. It is never shown as one value and saved as another. */
+function keepGender(stored) {
+  var select = document.getElementById('edit-gender');
+  if (!select || !stored) { return; }
+  var options = Array.prototype.slice.call(select.options);
+  var match = options.filter(function (option) { return option.value === stored; })[0] || null;
+  if (!match) {
+    match = document.createElement('option');
+    match.value = stored;
+    match.textContent = stored;
+    select.appendChild(match);
+  }
+  select.value = match.value;
 }
 
 function showSignedOut() {
@@ -1064,7 +1133,13 @@ if (createForm) {
     var problems = [];
     if (name === '') { problems.push(pair('Enter your full name.', 'अपना पूरा नाम लिखें।')); }
     if (email === '') { problems.push(pair('Enter your email address.', 'अपना ईमेल पता लिखें।')); }
-    else if (emailAgain !== email) {
+    else if (!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email)) {
+      problems.push(pair('Enter a valid email address, for example name@example.com.', 'मान्य ईमेल पता लिखें, जैसे name@example.com।'));
+    }
+    /* Addresses are compared without regard to capitals: the same address typed
+       with a capital letter in one box and not in the other is the same address,
+       and refusing it would be the page's mistake, not the person's. */
+    if (email.toLowerCase() !== emailAgain.toLowerCase()) {
       problems.push(pair('The two email addresses are not the same. Type the same address in both boxes.', 'दोनों ईमेल पते एक जैसे नहीं हैं। दोनों खानों में वही पता लिखें।'));
     }
     if (!/^[+0-9][0-9 +()-]*$/.test(mobile) || mobile.replace(/[^0-9]/g, '').length < 10) {
