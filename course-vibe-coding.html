@@ -3,8 +3,8 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Vibe Coding - Accessible Study Hub</title>
-<meta name="description" content="Vibe Coding: a 4-month course at Foundation level for blind and low vision learners in India. Modules, weeks, projects and fees on one page.">
+<title data-hi="Vibe Coding: कोर्स सिलेबस - Accessible Study Hub">Vibe Coding - Accessible Study Hub</title>
+<meta name="description" content="Vibe Coding: a 4-month course at Foundation level for blind and low vision learners in India. Modules, weeks, projects and fees on one page." data-hi="Vibe Coding का पूरा सिलेबस: 32 मॉड्यूल, छह प्रोजेक्ट, सुगम्यता की जाँच और फ़ीस। स्क्रीन रीडर के साथ AI से ऐप बनाना सीखिए।">
 <meta name="referrer" content="strict-origin-when-cross-origin">
 <link rel="canonical" href="https://accessiblestudyhub.in/course-vibe-coding.html">
 <link rel="icon" href="favicon.svg" type="image/svg+xml">
@@ -114,7 +114,14 @@
       <div class="header-tools">
       <button type="button" id="a11y-toggle" class="a11y-toggle" aria-expanded="false" aria-controls="a11y-panel" data-hi="सुगमता">Accessibility</button>
       </div>
-        <form class="site-search" role="search" action="search.html" method="get">
+    <div class="lang-switch">
+      <label class="lang-label" for="lang-select" data-hi="भाषा">Language</label>
+      <select id="lang-select" name="language">
+        <option value="en" lang="en">English</option>
+        <option value="hi" lang="hi">हिंदी</option>
+      </select>
+    </div>
+    <noscript><p class="lang-noscript">The Hindi choice needs JavaScript. Without it these pages are in English.</p></noscript>        <form class="site-search" role="search" action="search.html" method="get">
           <label class="site-search-label" for="site-search" data-hi="इस साइट में खोजें">Search this site</label>
           <div class="site-search-row">
             <input id="site-search" name="q" type="search" autocomplete="off" data-aria-hi="इस साइट में खोजें">
@@ -125,12 +132,12 @@
     </nav>
   </div>
 </header>
-
+<p id="lang-status" class="visually-hidden" role="status"></p>
 <main id="main" tabindex="-1">
   <div class="wrap">
       <div class="page-header">
-        <h1>Vibe Coding</h1>
-        <p class="lead">Building a small working tool by describing it to an AI, then testing, fixing and publishing it.</p>
+        <h1 data-hi="Vibe Coding">Vibe Coding</h1>
+        <p class="lead" data-hi="AI को बताकर एक छोटा चलता हुआ टूल बनाना, फिर उसे जाँचना, ठीक करना और पब्लिश करना।">Building a small working tool by describing it to an AI, then testing, fixing and publishing it.</p>
       </div>
       <div class="enrol-block">
         <h2 id="enrol-on-this-course" class="enrol-heading" data-hi="इस कोर्स में दाख़िला">Enrol on this course</h2>
@@ -139,11 +146,11 @@
           <li><span class="format-name" data-hi="रिकॉर्डेड">Recorded</span> <span class="format-price"><span class="visually-hidden" data-hi="रुपये ">Rupees </span><span aria-hidden="true" data-hi="रु ">Rs&nbsp;</span>5,000</span></li>
         </ul>
         <ul class="enrol-facts" role="list">
-          <li><span class="fact-label" data-hi="कुल घंटे">Total hours</span> <span class="fact-value">about 255 hours of student work, of which 80 are live class hours</span></li>
-          <li><span class="fact-label" data-hi="क्लास">Classes</span> <span class="fact-value">five one-hour classes a week, Monday to Friday, so 5 live hours a week</span></li>
-          <li><span class="fact-label" data-hi="मॉड्यूल">Modules</span> <span class="fact-value">32, two modules a week</span></li>
-          <li><span class="fact-label" data-hi="क्लास का आकार">Class size</span> <span class="fact-value">12 to 15 students</span></li>
-          <li><span class="fact-label" data-hi="कोर्सवर्क">Coursework</span> <span class="fact-value">one piece of assessed work every week and six projects</span></li>
+          <li><span class="fact-label" data-hi="कुल घंटे">Total hours</span> <span class="fact-value" data-hi="लगभग 255 घंटे का छात्र-कार्य, जिसमें 80 घंटे लाइव क्लास के हैं">about 255 hours of student work, of which 80 are live class hours</span></li>
+          <li><span class="fact-label" data-hi="क्लास">Classes</span> <span class="fact-value" data-hi="हफ़्ते में पाँच एक घंटे की क्लास, सोमवार से शुक्रवार, यानी हफ़्ते में 5 लाइव घंटे">five one-hour classes a week, Monday to Friday, so 5 live hours a week</span></li>
+          <li><span class="fact-label" data-hi="मॉड्यूल">Modules</span> <span class="fact-value" data-hi="32, हफ़्ते में दो मॉड्यूल">32, two modules a week</span></li>
+          <li><span class="fact-label" data-hi="क्लास का आकार">Class size</span> <span class="fact-value" data-hi="12 से 15 छात्र">12 to 15 students</span></li>
+          <li><span class="fact-label" data-hi="कोर्सवर्क">Coursework</span> <span class="fact-value" data-hi="हर हफ़्ते मूल्यांकन वाला एक काम और छह प्रोजेक्ट">one piece of assessed work every week and six projects</span></li>
         </ul>
           <p class="enrol-status" data-hi="यह कोर्स अभी खुला है।">This course is open now.</p>
           <p class="enrol-action"><a class="button" href="https://docs.google.com/forms/d/e/1FAIpQLSdNVCs5HFpzv0Tp7RQEWMUuMq0UYc9gA-TileQ_kd0VLTt6FA/viewform?usp=pp_url&amp;entry.47087026=Vibe+Coding" rel="noopener" data-hi="Vibe Coding में दाख़िला लें">Enrol in Vibe Coding</a></p>
@@ -151,586 +158,586 @@
       </div>
       <div class="syllabus">
       <nav class="on-this-page" id="on-this-page" aria-labelledby="on-this-page-title">
-        <h2 id="on-this-page-title">On this page</h2>
+        <h2 id="on-this-page-title" data-hi="इस पेज पर">On this page</h2>
         <ul>
-          <li><a href="#about-this-course" data-tab="overview" data-target="about-this-course">About this course</a></li>
-          <li><a href="#course-at-a-glance" data-tab="overview" data-target="course-at-a-glance">Course at a glance</a></li>
-          <li><a href="#three-ways-to-take-this-course" data-tab="overview" data-target="three-ways-to-take-this-course">Three ways to take this course</a></li>
-          <li><a href="#what-you-will-be-able-to-do" data-tab="overview" data-target="what-you-will-be-able-to-do">What you will be able to do</a></li>
-          <li><a href="#how-the-course-is-taught" data-tab="overview" data-target="how-the-course-is-taught">How the course is taught</a></li>
-          <li><a href="#what-comes-next" data-tab="overview" data-target="what-comes-next">What comes next</a></li>
-          <li><a href="#special-accessibility-teaching-approach" data-tab="overview" data-target="special-accessibility-teaching-approach">Special accessibility teaching approach</a></li>
-          <li><a href="#the-six-projects" data-tab="projects" data-target="the-six-projects">The six projects</a></li>
-          <li><a href="#final-course-project" data-tab="projects" data-target="final-course-project">Final course project</a></li>
-          <li><a href="#assessment-and-certificate" data-tab="assignments" data-target="assessment-and-certificate">Assessment and certificate</a></li>
-          <li><a href="#contact-and-credits" data-target="contact-and-credits">Contact and credits</a></li>
+          <li><a href="#about-this-course" data-tab="overview" data-target="about-this-course" data-hi="इस कोर्स के बारे में">About this course</a></li>
+          <li><a href="#course-at-a-glance" data-tab="overview" data-target="course-at-a-glance" data-hi="एक नज़र में कोर्स">Course at a glance</a></li>
+          <li><a href="#three-ways-to-take-this-course" data-tab="overview" data-target="three-ways-to-take-this-course" data-hi="यह कोर्स तीन तरह से लिया जा सकता है">Three ways to take this course</a></li>
+          <li><a href="#what-you-will-be-able-to-do" data-tab="overview" data-target="what-you-will-be-able-to-do" data-hi="आप क्या कर पाएँगे">What you will be able to do</a></li>
+          <li><a href="#how-the-course-is-taught" data-tab="overview" data-target="how-the-course-is-taught" data-hi="कोर्स कैसे पढ़ाया जाता है">How the course is taught</a></li>
+          <li><a href="#what-comes-next" data-tab="overview" data-target="what-comes-next" data-hi="आगे क्या">What comes next</a></li>
+          <li><a href="#special-accessibility-teaching-approach" data-tab="overview" data-target="special-accessibility-teaching-approach" data-hi="सुगम्यता सिखाने का ख़ास तरीक़ा">Special accessibility teaching approach</a></li>
+          <li><a href="#the-six-projects" data-tab="projects" data-target="the-six-projects" data-hi="छह प्रोजेक्ट">The six projects</a></li>
+          <li><a href="#final-course-project" data-tab="projects" data-target="final-course-project" data-hi="कोर्स का आख़िरी प्रोजेक्ट">Final course project</a></li>
+          <li><a href="#assessment-and-certificate" data-tab="assignments" data-target="assessment-and-certificate" data-hi="आकलन और सर्टिफ़िकेट">Assessment and certificate</a></li>
+          <li><a href="#contact-and-credits" data-target="contact-and-credits" data-hi="संपर्क और श्रेय">Contact and credits</a></li>
         </ul>
       </nav>
       <div class="course-tabs" data-course-tabs>
         <div class="tablist" role="tablist" aria-label="Course sections">
-          <button type="button" role="tab" id="tab-overview" aria-controls="panel-overview" aria-selected="true" tabindex="0">Overview</button>
-          <button type="button" role="tab" id="tab-content" aria-controls="panel-content" aria-selected="false" tabindex="-1">Content</button>
-          <button type="button" role="tab" id="tab-projects" aria-controls="panel-projects" aria-selected="false" tabindex="-1">Projects</button>
-          <button type="button" role="tab" id="tab-assignments" aria-controls="panel-assignments" aria-selected="false" tabindex="-1">Assignments</button>
+          <button type="button" role="tab" id="tab-overview" aria-controls="panel-overview" aria-selected="true" tabindex="0" data-hi="अवलोकन">Overview</button>
+          <button type="button" role="tab" id="tab-content" aria-controls="panel-content" aria-selected="false" tabindex="-1" data-hi="सामग्री">Content</button>
+          <button type="button" role="tab" id="tab-projects" aria-controls="panel-projects" aria-selected="false" tabindex="-1" data-hi="प्रोजेक्ट">Projects</button>
+          <button type="button" role="tab" id="tab-assignments" aria-controls="panel-assignments" aria-selected="false" tabindex="-1" data-hi="असाइनमेंट">Assignments</button>
         </div>
         <div class="tabpanel" role="tabpanel" id="panel-overview" aria-labelledby="tab-overview" tabindex="0">
-          <h2 id="overview">Overview</h2>
-          <h3 id="about-this-course">About this course</h3>
-          <p>This course teaches application development through AI: the student describes what they want in plain language, the tool writes the code, and the student learns to read it, test it, secure it, make it accessible and put it on the internet. It runs from what Vibe Coding is, through the tools and an accessible coding environment, the basics of HTML, CSS, JavaScript, databases and APIs, prompt engineering for code, debugging with AI, deployment, AI-powered features, real projects and the career routes. No programming experience is needed and nothing depends on a mouse. The course is practical throughout: every module is done in a tool, and the six projects build one working application from a first page to a deployed product.</p>
-          <h3 id="course-at-a-glance">Course at a glance</h3>
+          <h2 id="overview" data-hi="अवलोकन">Overview</h2>
+          <h3 id="about-this-course" data-hi="इस कोर्स के बारे में">About this course</h3>
+          <p data-hi="यह कोर्स ऐप बनाना सिखाता है AI के ज़रिए: छात्र सादी भाषा में बताता है कि उसे क्या चाहिए, टूल कोड लिखता है, और छात्र उसे पढ़ना, जाँचना, सुरक्षित करना, सुगम बनाना और इंटरनेट पर डालना सीखता है। यह Vibe Coding क्या है, वहाँ से शुरू होकर टूल और सुगम कोडिंग माहौल, HTML, CSS, JavaScript, डेटाबेस और API की बुनियाद, कोड के लिए प्रॉम्प्ट इंजीनियरिंग, AI से डीबगिंग, डिप्लॉयमेंट, AI वाली सुविधाएँ, असली प्रोजेक्ट और करियर के रास्तों तक चलता है। कोई प्रोग्रामिंग अनुभव ज़रूरी नहीं है और कुछ भी माउस पर निर्भर नहीं है। कोर्स शुरू से आख़िर तक प्रैक्टिकल है: हर मॉड्यूल टूल में किया जाता है, और छह प्रोजेक्ट मिलकर एक चलता हुआ ऐप बनाते हैं, पहले पेज से लेकर डिप्लॉय हुए प्रोडक्ट तक।">This course teaches application development through AI: the student describes what they want in plain language, the tool writes the code, and the student learns to read it, test it, secure it, make it accessible and put it on the internet. It runs from what Vibe Coding is, through the tools and an accessible coding environment, the basics of HTML, CSS, JavaScript, databases and APIs, prompt engineering for code, debugging with AI, deployment, AI-powered features, real projects and the career routes. No programming experience is needed and nothing depends on a mouse. The course is practical throughout: every module is done in a tool, and the six projects build one working application from a first page to a deployed product.</p>
+          <h3 id="course-at-a-glance" data-hi="एक नज़र में कोर्स">Course at a glance</h3>
 <ul class="syllabus-list">
-            <li>Course: Vibe Coding</li>
-            <li>Group: AI</li>
-            <li>Level: Foundation</li>
-            <li>Length: 4 months, 16 weeks</li>
-            <li>Total hours: about 255 hours of student work, of which 80 are live class hours</li>
-            <li>Classes: five one-hour classes a week, Monday to Friday, so 5 live hours a week</li>
-            <li>Weekend: Saturday and Sunday are for the week’s assignment. There are no classes at the weekend.</li>
-            <li>Class length: one hour</li>
-            <li>Modules: 32, two modules a week</li>
-            <li>Format: taught screen-reader first and keyboard only, and taken live, recorded, or one to one</li>
-            <li>Screen readers: NVDA 2024 or later on Windows 11, with the JAWS 2024 route given wherever the keys differ</li>
-            <li>Class size: 12 to 15 students</li>
-            <li>Teacher ratio: one teacher to 12 students, plus a teaching assistant above 12</li>
-            <li>Coursework: one piece of assessed work every week and six projects</li>
-            <li>Fee: <span class="visually-hidden" data-hi="रुपये ">Rupees </span><span aria-hidden="true">Rs </span>5,500 live</li>
-            <li>Recorded: <span class="visually-hidden" data-hi="रुपये ">Rupees </span><span aria-hidden="true">Rs </span>5,000</li>
+            <li data-hi="कोर्स: Vibe Coding">Course: Vibe Coding</li>
+            <li data-hi="समूह: AI">Group: AI</li>
+            <li data-hi="स्तर: बुनियादी">Level: Foundation</li>
+            <li data-hi="अवधि: 4 महीने, 16 हफ़्ते">Length: 4 months, 16 weeks</li>
+            <li data-hi="कुल घंटे: लगभग 255 घंटे का छात्र-कार्य, जिसमें 80 घंटे लाइव क्लास के हैं">Total hours: about 255 hours of student work, of which 80 are live class hours</li>
+            <li data-hi="क्लास: हफ़्ते में पाँच एक घंटे की क्लास, सोमवार से शुक्रवार, यानी हफ़्ते में 5 लाइव घंटे">Classes: five one-hour classes a week, Monday to Friday, so 5 live hours a week</li>
+            <li data-hi="सप्ताहांत: शनिवार और रविवार हफ़्ते के असाइनमेंट के लिए हैं। सप्ताहांत में क्लास नहीं होती।">Weekend: Saturday and Sunday are for the week’s assignment. There are no classes at the weekend.</li>
+            <li data-hi="क्लास की अवधि: एक घंटा">Class length: one hour</li>
+            <li data-hi="मॉड्यूल: 32, हफ़्ते में दो मॉड्यूल">Modules: 32, two modules a week</li>
+            <li data-hi="तरीक़ा: स्क्रीन रीडर पहले और सिर्फ़ कीबोर्ड से सिखाया जाता है, और लाइव, रिकॉर्डेड या वन-टू-वन लिया जा सकता है">Format: taught screen-reader first and keyboard only, and taken live, recorded, or one to one</li>
+            <li data-hi="स्क्रीन रीडर: Windows 11 पर NVDA 2024 या उसके बाद का, और जहाँ कुंजियाँ अलग हैं वहाँ JAWS 2024 का रास्ता भी दिया जाता है">Screen readers: NVDA 2024 or later on Windows 11, with the JAWS 2024 route given wherever the keys differ</li>
+            <li data-hi="क्लास का आकार: 12 से 15 छात्र">Class size: 12 to 15 students</li>
+            <li data-hi="शिक्षक अनुपात: एक शिक्षक पर 12 छात्र, और 12 से ऊपर एक टीचिंग असिस्टेंट">Teacher ratio: one teacher to 12 students, plus a teaching assistant above 12</li>
+            <li data-hi="कोर्सवर्क: हर हफ़्ते मूल्यांकन वाला एक काम और छह प्रोजेक्ट">Coursework: one piece of assessed work every week and six projects</li>
+            <li data-hi="फ़ीस: रुपये 5,500 लाइव">Fee: <span class="visually-hidden" data-hi="रुपये ">Rupees </span><span aria-hidden="true">Rs </span>5,500 live</li>
+            <li data-hi="रिकॉर्डेड: रुपये 5,000">Recorded: <span class="visually-hidden" data-hi="रुपये ">Rupees </span><span aria-hidden="true">Rs </span>5,000</li>
           </ul>
-          <h3 id="three-ways-to-take-this-course">Three ways to take this course</h3>
+          <h3 id="three-ways-to-take-this-course" data-hi="यह कोर्स तीन तरह से लिया जा सकता है">Three ways to take this course</h3>
 <ul class="syllabus-list">
-            <li>Recorded. The classes are watched at any time, to suit the student’s own schedule.</li>
-            <li>Live stream with other members. The class runs live with a group, and the timing is decided by what suits the majority of that group.</li>
-            <li>Self coaching, one to one. The student works at a time they choose, to their own schedule, with the teacher to themselves.</li>
+            <li data-hi="रिकॉर्डेड। क्लास कभी भी देखी जाती है, छात्र के अपने समय के हिसाब से।">Recorded. The classes are watched at any time, to suit the student’s own schedule.</li>
+            <li data-hi="दूसरे सदस्यों के साथ लाइव स्ट्रीम। क्लास एक समूह के साथ लाइव चलती है, और समय वह तय होता है जो उस समूह के ज़्यादातर लोगों को ठीक लगे।">Live stream with other members. The class runs live with a group, and the timing is decided by what suits the majority of that group.</li>
+            <li data-hi="सेल्फ कोचिंग, वन-टू-वन। छात्र अपने चुने हुए समय पर, अपने हिसाब से काम करता है, और शिक्षक पूरा उसी का होता है।">Self coaching, one to one. The student works at a time they choose, to their own schedule, with the teacher to themselves.</li>
           </ul>
-          <p>The three fees are in Course at a glance.</p>
-          <p>Course objectives</p>
-          <p>The course is built so that a student can:</p>
+          <p data-hi="तीनों फ़ीस एक नज़र में कोर्स में दी हैं।">The three fees are in Course at a glance.</p>
+          <p data-hi="कोर्स के लक्ष्य">Course objectives</p>
+          <p data-hi="कोर्स ऐसे बनाया गया है कि छात्र यह कर सके:">The course is built so that a student can:</p>
 <ul class="syllabus-list">
-            <li>understand what Vibe Coding is;</li>
-            <li>build applications using AI tools;</li>
-            <li>create websites and web applications without extensive programming knowledge;</li>
-            <li>use screen readers and keyboard shortcuts while coding;</li>
-            <li>communicate coding requirements to AI;</li>
-            <li>build accessible and responsive applications;</li>
-            <li>identify and fix errors with AI assistance;</li>
-            <li>publish applications on the internet;</li>
-            <li>develop independent digital products and projects;</li>
-            <li>explore entrepreneurship and career opportunities through AI-assisted development.</li>
+            <li data-hi="Vibe Coding क्या है, यह समझना;">understand what Vibe Coding is;</li>
+            <li data-hi="AI टूल से ऐप बनाना;">build applications using AI tools;</li>
+            <li data-hi="बहुत ज़्यादा प्रोग्रामिंग जाने बिना वेबसाइट और वेब ऐप बनाना;">create websites and web applications without extensive programming knowledge;</li>
+            <li data-hi="कोडिंग करते हुए स्क्रीन रीडर और कीबोर्ड shortcut का इस्तेमाल करना;">use screen readers and keyboard shortcuts while coding;</li>
+            <li data-hi="AI को कोडिंग की ज़रूरतें बताना;">communicate coding requirements to AI;</li>
+            <li data-hi="सुगम और हर स्क्रीन पर ठीक दिखने वाले ऐप बनाना;">build accessible and responsive applications;</li>
+            <li data-hi="AI की मदद से ग़लतियाँ पहचानना और ठीक करना;">identify and fix errors with AI assistance;</li>
+            <li data-hi="ऐप इंटरनेट पर पब्लिश करना;">publish applications on the internet;</li>
+            <li data-hi="अपने दम पर डिजिटल प्रोडक्ट और प्रोजेक्ट बनाना;">develop independent digital products and projects;</li>
+            <li data-hi="AI की मदद से बनाने के ज़रिए कारोबार और करियर के मौक़े तलाशना।">explore entrepreneurship and career opportunities through AI-assisted development.</li>
           </ul>
-          <h3 id="what-you-will-be-able-to-do">What you will be able to do</h3>
+          <h3 id="what-you-will-be-able-to-do" data-hi="आप क्या कर पाएँगे">What you will be able to do</h3>
 <ul class="syllabus-list">
-            <li>Understand and use AI coding assistants.</li>
-            <li>Build websites and applications using natural-language prompts.</li>
-            <li>Understand the fundamentals of HTML, CSS and JavaScript.</li>
-            <li>Work with databases and APIs.</li>
-            <li>Develop screen-reader-friendly applications.</li>
-            <li>Debug and troubleshoot applications using AI.</li>
-            <li>Deploy projects on the internet.</li>
-            <li>Build practical AI-powered products.</li>
-            <li>Develop independent projects and portfolios.</li>
-            <li>Explore freelancing, employment and entrepreneurship opportunities.</li>
+            <li data-hi="AI कोडिंग असिस्टेंट समझ पाएँगे और इस्तेमाल कर पाएँगे।">Understand and use AI coding assistants.</li>
+            <li data-hi="सादी भाषा के प्रॉम्प्ट से वेबसाइट और ऐप बना पाएँगे।">Build websites and applications using natural-language prompts.</li>
+            <li data-hi="HTML, CSS और JavaScript की बुनियादी बातें समझ पाएँगे।">Understand the fundamentals of HTML, CSS and JavaScript.</li>
+            <li data-hi="डेटाबेस और API के साथ काम कर पाएँगे।">Work with databases and APIs.</li>
+            <li data-hi="स्क्रीन रीडर के साथ चलने वाले ऐप बना पाएँगे।">Develop screen-reader-friendly applications.</li>
+            <li data-hi="AI से ऐप में एरर ढूँढकर ठीक कर पाएँगे।">Debug and troubleshoot applications using AI.</li>
+            <li data-hi="प्रोजेक्ट इंटरनेट पर डिप्लॉय कर पाएँगे।">Deploy projects on the internet.</li>
+            <li data-hi="AI से चलने वाले काम के प्रोडक्ट बना पाएँगे।">Build practical AI-powered products.</li>
+            <li data-hi="अपने प्रोजेक्ट और पोर्टफ़ोलियो बना पाएँगे।">Develop independent projects and portfolios.</li>
+            <li data-hi="फ़्रीलांसिंग, नौकरी और कारोबार के मौक़े तलाश पाएँगे।">Explore freelancing, employment and entrepreneurship opportunities.</li>
           </ul>
-          <p>Prerequisites</p>
+          <p data-hi="पहले से क्या चाहिए">Prerequisites</p>
 <ul class="syllabus-list">
-            <li>You can use a computer with a screen reader and a browser by keyboard.</li>
-            <li>You have an internet connection and can create accounts on free services.</li>
-            <li>You can copy, paste and edit text and manage files and folders.</li>
-            <li>You have a free account on at least one AI coding tool, or you create one in the first class.</li>
-            <li>No programming experience is needed.</li>
+            <li data-hi="आप स्क्रीन रीडर वाला कंप्यूटर और ब्राउज़र कीबोर्ड से चला सकते हैं।">You can use a computer with a screen reader and a browser by keyboard.</li>
+            <li data-hi="आपके पास इंटरनेट है और आप मुफ़्त सेवाओं पर अकाउंट बना सकते हैं।">You have an internet connection and can create accounts on free services.</li>
+            <li data-hi="आप टेक्स्ट कॉपी, पेस्ट और बदल सकते हैं, और फ़ाइलें और फ़ोल्डर संभाल सकते हैं।">You can copy, paste and edit text and manage files and folders.</li>
+            <li data-hi="कम से कम एक AI कोडिंग टूल पर आपका मुफ़्त अकाउंट है, या आप पहली क्लास में बना लेंगे।">You have a free account on at least one AI coding tool, or you create one in the first class.</li>
+            <li data-hi="प्रोग्रामिंग का अनुभव ज़रूरी नहीं है।">No programming experience is needed.</li>
           </ul>
-          <h3 id="how-the-course-is-taught">How the course is taught</h3>
+          <h3 id="how-the-course-is-taught" data-hi="कोर्स कैसे पढ़ाया जाता है">How the course is taught</h3>
 <ul class="syllabus-list">
-            <li>Every class is demonstrated live with the screen reader speaking, and the student follows along on their own machine.</li>
-            <li>Every task is taught from the keyboard, with the keys named aloud in order. Nothing depends on a mouse, on colour, or on seeing the screen.</li>
-            <li>NVDA is the default screen reader. Where JAWS needs a different key or a different setting, both routes are given.</li>
-            <li>Every module carries a practice task in the tool. The modules in a week give that week’s practice, and the week’s single piece of assessed work is set out separately below them.</li>
-            <li>Every week carries one piece of assessed work. It is marked within three days with spoken feedback that names one thing to keep and one thing to change.</li>
-            <li>A failed project may be resubmitted once, within a week, and the resubmission is marked rather than the first attempt.</li>
-            <li>The student receives every handout as a tagged PDF or a Word file with real headings, so it can be navigated by heading with a screen reader.</li>
+            <li data-hi="हर क्लास लाइव दिखाई जाती है, स्क्रीन रीडर बोलता रहता है, और छात्र अपनी मशीन पर साथ-साथ करता है।">Every class is demonstrated live with the screen reader speaking, and the student follows along on their own machine.</li>
+            <li data-hi="हर काम कीबोर्ड से सिखाया जाता है, कुंजियाँ क्रम से बोली जाती हैं। कुछ भी माउस पर, रंग पर या स्क्रीन देखने पर निर्भर नहीं है।">Every task is taught from the keyboard, with the keys named aloud in order. Nothing depends on a mouse, on colour, or on seeing the screen.</li>
+            <li data-hi="डिफ़ॉल्ट स्क्रीन रीडर NVDA है। जहाँ JAWS को दूसरी कुंजी या दूसरी सेटिंग चाहिए, वहाँ दोनों रास्ते दिए जाते हैं।">NVDA is the default screen reader. Where JAWS needs a different key or a different setting, both routes are given.</li>
+            <li data-hi="हर मॉड्यूल में टूल में एक अभ्यास का काम है। एक हफ़्ते के मॉड्यूल उस हफ़्ते का अभ्यास देते हैं, और हफ़्ते का एक मूल्यांकन वाला काम उनके नीचे अलग से लिखा होता है।">Every module carries a practice task in the tool. The modules in a week give that week’s practice, and the week’s single piece of assessed work is set out separately below them.</li>
+            <li data-hi="हर हफ़्ते मूल्यांकन वाला एक काम है। तीन दिन के अंदर बोलकर टिप्पणी के साथ अंक दिए जाते हैं, जिसमें एक बात बताई जाती है जो बनी रहे और एक जो बदले।">Every week carries one piece of assessed work. It is marked within three days with spoken feedback that names one thing to keep and one thing to change.</li>
+            <li data-hi="प्रोजेक्ट में फेल होने पर एक हफ़्ते के अंदर एक बार दोबारा दे सकते हैं, और अंक दोबारा दिए गए काम पर लगते हैं, पहले वाले पर नहीं।">A failed project may be resubmitted once, within a week, and the resubmission is marked rather than the first attempt.</li>
+            <li data-hi="हर हैंडआउट छात्र को टैग किए हुए PDF या Word फ़ाइल में मिलता है जिसमें असली हेडिंग होती हैं, ताकि स्क्रीन रीडर से हेडिंग के हिसाब से घूमा जा सके।">The student receives every handout as a tagged PDF or a Word file with real headings, so it can be navigated by heading with a screen reader.</li>
           </ul>
-          <p>Course outline</p>
-          <p>The course runs for 16 weeks, two modules a week, and 80 one-hour classes. Classes run Monday to Friday, and Saturday and Sunday are for the week’s assignment. Module 1 is the introduction and starts from zero; the last module is integration, where no new technique is taught and the hardest task is done end to end.</p>
-            <h4>Week 1</h4>
-            <h5>Module 1: Introduction to Vibe Coding (part 1)</h5>
+          <p data-hi="कोर्स की रूपरेखा">Course outline</p>
+          <p data-hi="कोर्स 16 हफ़्तों, हफ़्ते में दो मॉड्यूल और 80 एक घंटे की क्लास का है। क्लास सोमवार से शुक्रवार चलती हैं, और शनिवार और रविवार हफ़्ते के असाइनमेंट के लिए हैं। मॉड्यूल 1 परिचय है और शून्य से शुरू होता है; आख़िरी मॉड्यूल इंटीग्रेशन है, जहाँ कोई नई तकनीक नहीं सिखाई जाती और सबसे कठिन काम शुरू से आख़िर तक किया जाता है।">The course runs for 16 weeks, two modules a week, and 80 one-hour classes. Classes run Monday to Friday, and Saturday and Sunday are for the week’s assignment. Module 1 is the introduction and starts from zero; the last module is integration, where no new technique is taught and the hardest task is done end to end.</p>
+            <h4 data-hi="हफ़्ता 1">Week 1</h4>
+            <h5 data-hi="मॉड्यूल 1: Vibe Coding का परिचय (भाग 1)">Module 1: Introduction to Vibe Coding (part 1)</h5>
 <ul class="syllabus-list">
-            <li>what is Vibe Coding</li>
-            <li>history and evolution of AI-assisted coding</li>
-            <li>how Vibe Coding works</li>
-            <li>traditional coding versus AI-assisted coding</li>
-            <li>how AI understands natural-language instructions</li>
-            <li>introduction to Large Language Models</li>
+            <li data-hi="Vibe Coding क्या है">what is Vibe Coding</li>
+            <li data-hi="AI की मदद से कोडिंग का इतिहास और विकास">history and evolution of AI-assisted coding</li>
+            <li data-hi="Vibe Coding कैसे काम करता है">how Vibe Coding works</li>
+            <li data-hi="पुरानी कोडिंग और AI की मदद वाली कोडिंग में फ़र्क़">traditional coding versus AI-assisted coding</li>
+            <li data-hi="AI सादी भाषा के निर्देश कैसे समझता है">how AI understands natural-language instructions</li>
+            <li data-hi="Large Language Model का परिचय">introduction to Large Language Models</li>
           </ul>
-          <p class="practice"><strong>Practice in the tool:</strong></p>
-          <p>open one AI coding assistant and ask it to explain, in plain words, what it</p>
-          <p>can and cannot build, then write down the three things you want to build in this course</p>
-            <h5>Module 2: Introduction to Vibe Coding (part 2)</h5>
+          <p class="practice"><strong data-hi="टूल में अभ्यास:">Practice in the tool:</strong></p>
+          <p data-hi="एक AI कोडिंग असिस्टेंट खोलिए और उससे सादे शब्दों में पूछिए कि वह क्या">open one AI coding assistant and ask it to explain, in plain words, what it</p>
+          <p data-hi="बना सकता है और क्या नहीं, फिर लिखिए कि इस कोर्स में आप कौन सी तीन चीज़ें बनाना चाहते हैं">can and cannot build, then write down the three things you want to build in this course</p>
+            <h5 data-hi="मॉड्यूल 2: Vibe Coding का परिचय (भाग 2)">Module 2: Introduction to Vibe Coding (part 2)</h5>
 <ul class="syllabus-list">
-            <li>introduction to AI coding assistants</li>
-            <li>role of prompts in application development</li>
-            <li>understanding frontend and backend development</li>
-            <li>understanding websites, applications and software</li>
-            <li>opportunities for people with disabilities in Vibe Coding</li>
+            <li data-hi="AI कोडिंग असिस्टेंट का परिचय">introduction to AI coding assistants</li>
+            <li data-hi="ऐप बनाने में प्रॉम्प्ट की भूमिका">role of prompts in application development</li>
+            <li data-hi="frontend और backend डेवलपमेंट समझना">understanding frontend and backend development</li>
+            <li data-hi="वेबसाइट, ऐप और सॉफ़्टवेयर समझना">understanding websites, applications and software</li>
+            <li data-hi="Vibe Coding में अक्षमता वाले लोगों के लिए मौक़े">opportunities for people with disabilities in Vibe Coding</li>
           </ul>
-          <p class="practice"><strong>Practice in the tool:</strong></p>
-          <p>list the parts of a web application you can already name, frontend,</p>
-          <p>backend and data, and say which part you are most unsure about</p>
-            <h5>Module 3: Introduction to AI Tools for Coding (part 1)</h5>
+          <p class="practice"><strong data-hi="टूल में अभ्यास:">Practice in the tool:</strong></p>
+          <p data-hi="वेब ऐप के जो हिस्से आप अभी नाम ले सकते हैं, वे लिखिए: frontend,">list the parts of a web application you can already name, frontend,</p>
+          <p data-hi="backend और डेटा, और बताइए कि किस हिस्से पर आपको सबसे ज़्यादा शक है">backend and data, and say which part you are most unsure about</p>
+            <h5 data-hi="मॉड्यूल 3: कोडिंग के लिए AI टूल का परिचय (भाग 1)">Module 3: Introduction to AI Tools for Coding (part 1)</h5>
 <ul class="syllabus-list">
-            <li>ChatGPT</li>
-            <li>Claude</li>
-            <li>Google Gemini</li>
-            <li>GitHub Copilot</li>
-            <li>Cursor</li>
-            <li>Replit</li>
+            <li data-hi="ChatGPT">ChatGPT</li>
+            <li data-hi="Claude">Claude</li>
+            <li data-hi="Google Gemini">Google Gemini</li>
+            <li data-hi="GitHub Copilot">GitHub Copilot</li>
+            <li data-hi="Cursor">Cursor</li>
+            <li data-hi="Replit">Replit</li>
           </ul>
-          <p class="practice"><strong>Practice in the tool:</strong></p>
-          <p>build the same one-line page in two of these tools and record which was</p>
-          <p>easier to drive with a screen reader</p>
-          <p class="practice"><strong>This week’s assessed work:</strong> <span>Exercise, the tool comparison.</span></p>
-          <p>Build the same one-page site in</p>
-          <p>two different AI coding tools. Record which was easier to drive with a screen reader, which produced cleaner code, and which you would keep. Deliverable: Two versions of one page and a written comparison. Marked on: Both are built; the comparison is specific; the choice is argued.</p>
-            <h4>Week 2</h4>
-            <h5>Module 4: Introduction to AI Tools for Coding (part 2)</h5>
+          <p class="practice"><strong data-hi="टूल में अभ्यास:">Practice in the tool:</strong></p>
+          <p data-hi="इनमें से दो टूल में एक ही पंक्ति वाला पेज बनाइए और लिखिए कि कौन सा">build the same one-line page in two of these tools and record which was</p>
+          <p data-hi="स्क्रीन रीडर से चलाने में आसान रहा">easier to drive with a screen reader</p>
+          <p class="practice"><strong data-hi="इस हफ़्ते का मूल्यांकन वाला काम:">This week’s assessed work:</strong> <span data-hi="अभ्यास, टूल की तुलना।">Exercise, the tool comparison.</span></p>
+          <p data-hi="एक ही एक पेज की साइट दो अलग AI कोडिंग">Build the same one-page site in</p>
+          <p data-hi="टूल में बनाइए। लिखिए कि कौन सा स्क्रीन रीडर से चलाने में आसान रहा, किसने साफ़ कोड दिया, और आप किसे रखेंगे। जमा करना है: एक पेज के दो संस्करण और एक लिखी हुई तुलना। अंक इन पर: दोनों बने हैं; तुलना सटीक है; चुनाव का कारण बताया गया है।">two different AI coding tools. Record which was easier to drive with a screen reader, which produced cleaner code, and which you would keep. Deliverable: Two versions of one page and a written comparison. Marked on: Both are built; the comparison is specific; the choice is argued.</p>
+            <h4 data-hi="हफ़्ता 2">Week 2</h4>
+            <h5 data-hi="मॉड्यूल 4: कोडिंग के लिए AI टूल का परिचय (भाग 2)">Module 4: Introduction to AI Tools for Coding (part 2)</h5>
 <ul class="syllabus-list">
-            <li>Lovable</li>
-            <li>Bolt</li>
-            <li>comparing AI coding platforms</li>
-            <li>choosing the right tool for different projects</li>
-            <li>free and paid AI tools</li>
-            <li>privacy and security while using AI coding tools</li>
+            <li data-hi="Lovable">Lovable</li>
+            <li data-hi="Bolt">Bolt</li>
+            <li data-hi="AI कोडिंग प्लेटफ़ॉर्म की तुलना">comparing AI coding platforms</li>
+            <li data-hi="अलग-अलग प्रोजेक्ट के लिए सही टूल चुनना">choosing the right tool for different projects</li>
+            <li data-hi="मुफ़्त और पेड AI टूल">free and paid AI tools</li>
+            <li data-hi="AI कोडिंग टूल इस्तेमाल करते समय निजता और सुरक्षा">privacy and security while using AI coding tools</li>
           </ul>
-          <p class="practice"><strong>Practice in the tool:</strong></p>
-          <p>write the one-page tool choice sheet you would keep: which tool for which</p>
-          <p>job, what each costs, and what never goes into a prompt</p>
-            <h5>Module 5: Accessible Computer and Coding Environment (part 1)</h5>
+          <p class="practice"><strong data-hi="टूल में अभ्यास:">Practice in the tool:</strong></p>
+          <p data-hi="एक पेज की वह टूल-चुनाव चादर लिखिए जो आप रखेंगे: कौन सा टूल किस">write the one-page tool choice sheet you would keep: which tool for which</p>
+          <p data-hi="काम के लिए, हर एक का क्या ख़र्च, और प्रॉम्प्ट में कभी क्या नहीं जाता">job, what each costs, and what never goes into a prompt</p>
+            <h5 data-hi="मॉड्यूल 5: सुगम कंप्यूटर और कोडिंग माहौल (भाग 1)">Module 5: Accessible Computer and Coding Environment (part 1)</h5>
 <ul class="syllabus-list">
-            <li>understanding accessible coding environments</li>
-            <li>introduction to screen readers</li>
-            <li>using JAWS for coding</li>
-            <li>using NVDA for coding</li>
-            <li>using TalkBack for coding</li>
-            <li>keyboard-only navigation</li>
-            <li>accessible menus and buttons</li>
+            <li data-hi="सुगम कोडिंग माहौल समझना">understanding accessible coding environments</li>
+            <li data-hi="स्क्रीन रीडर का परिचय">introduction to screen readers</li>
+            <li data-hi="कोडिंग के लिए JAWS का इस्तेमाल">using JAWS for coding</li>
+            <li data-hi="कोडिंग के लिए NVDA का इस्तेमाल">using NVDA for coding</li>
+            <li data-hi="कोडिंग के लिए TalkBack का इस्तेमाल">using TalkBack for coding</li>
+            <li data-hi="सिर्फ़ कीबोर्ड से घूमना">keyboard-only navigation</li>
+            <li data-hi="सुगम मेन्यू और बटन">accessible menus and buttons</li>
           </ul>
-          <p class="practice"><strong>Practice in the tool:</strong></p>
-          <p>set up one code editor so NVDA announces indentation, line numbers and</p>
-          <p>punctuation, and prove it by reading a twenty-line file aloud</p>
-            <h5>Module 6: Accessible Computer and Coding Environment (part 2)</h5>
+          <p class="practice"><strong data-hi="टूल में अभ्यास:">Practice in the tool:</strong></p>
+          <p data-hi="एक कोड एडिटर ऐसे सेट कीजिए कि NVDA इंडेंटेशन, पंक्ति संख्या और">set up one code editor so NVDA announces indentation, line numbers and</p>
+          <p data-hi="विराम-चिह्न बोले, और बीस पंक्तियों की फ़ाइल बोलकर पढ़कर इसे साबित कीजिए">punctuation, and prove it by reading a twenty-line file aloud</p>
+            <h5 data-hi="मॉड्यूल 6: सुगम कंप्यूटर और कोडिंग माहौल (भाग 2)">Module 6: Accessible Computer and Coding Environment (part 2)</h5>
 <ul class="syllabus-list">
-            <li>browser accessibility settings</li>
-            <li>working with code editors using a screen reader</li>
-            <li>code announcements and cursor navigation</li>
-            <li>managing files and folders</li>
-            <li>copying, pasting and editing code</li>
-            <li>troubleshooting inaccessible interfaces</li>
-            <li>using AI to describe visual interfaces</li>
+            <li data-hi="ब्राउज़र की सुगम्यता सेटिंग">browser accessibility settings</li>
+            <li data-hi="स्क्रीन रीडर से कोड एडिटर में काम करना">working with code editors using a screen reader</li>
+            <li data-hi="कोड की घोषणाएँ और कर्सर से घूमना">code announcements and cursor navigation</li>
+            <li data-hi="फ़ाइलें और फ़ोल्डर संभालना">managing files and folders</li>
+            <li data-hi="कोड कॉपी, पेस्ट और बदलना">copying, pasting and editing code</li>
+            <li data-hi="ऐसे इंटरफ़ेस ठीक करना जिन तक पहुँच नहीं">troubleshooting inaccessible interfaces</li>
+            <li data-hi="दिखने वाले इंटरफ़ेस का हाल जानने के लिए AI का इस्तेमाल">using AI to describe visual interfaces</li>
           </ul>
-          <p class="practice"><strong>Practice in the tool:</strong></p>
-          <p>break your editor setup on purpose, then repair it and write down the five</p>
-          <p>settings that matter</p>
-          <p class="practice"><strong>This week’s assessed work:</strong> <span>P1, The first page.</span></p>
-          <p>The brief, the deliverable and the marking</p>
-          <p>criteria are set out in full under The six projects.</p>
-            <h4>Week 3</h4>
-            <h5>Module 7: Understanding the Basics of Web Development (part 1)</h5>
+          <p class="practice"><strong data-hi="टूल में अभ्यास:">Practice in the tool:</strong></p>
+          <p data-hi="अपना एडिटर सेटअप जान-बूझकर बिगाड़िए, फिर उसे ठीक कीजिए और वे पाँच">break your editor setup on purpose, then repair it and write down the five</p>
+          <p data-hi="सेटिंग लिखिए जो मायने रखती हैं">settings that matter</p>
+          <p class="practice"><strong data-hi="इस हफ़्ते का मूल्यांकन वाला काम:">This week’s assessed work:</strong> <span data-hi="P1, पहला पेज।">P1, The first page.</span></p>
+          <p data-hi="काम, जमा करने की चीज़ और अंक देने के नियम">The brief, the deliverable and the marking</p>
+          <p data-hi="छह प्रोजेक्ट वाले हिस्से में पूरे लिखे हैं।">criteria are set out in full under The six projects.</p>
+            <h4 data-hi="हफ़्ता 3">Week 3</h4>
+            <h5 data-hi="मॉड्यूल 7: वेब डेवलपमेंट की बुनियाद समझना (भाग 1)">Module 7: Understanding the Basics of Web Development (part 1)</h5>
 <ul class="syllabus-list">
-            <li>what is a website</li>
-            <li>how websites work</li>
-            <li>introduction to HTML</li>
-            <li>HTML document structure</li>
-            <li>headings, paragraphs and links</li>
-            <li>images and alternative text</li>
-            <li>forms and input fields</li>
+            <li data-hi="वेबसाइट क्या है">what is a website</li>
+            <li data-hi="वेबसाइट कैसे चलती है">how websites work</li>
+            <li data-hi="HTML का परिचय">introduction to HTML</li>
+            <li data-hi="HTML दस्तावेज़ का ढाँचा">HTML document structure</li>
+            <li data-hi="हेडिंग, पैराग्राफ़ और लिंक">headings, paragraphs and links</li>
+            <li data-hi="तस्वीरें और alt text">images and alternative text</li>
+            <li data-hi="फ़ॉर्म और इनपुट के खाने">forms and input fields</li>
           </ul>
-          <p class="practice"><strong>Practice in the tool:</strong></p>
-          <p>hand-write a page of HTML with a heading, a paragraph, a link, an image</p>
-          <p>with alt text and a form, without asking AI, then open it in the browser</p>
-            <h5>Module 8: Understanding the Basics of Web Development (part 2)</h5>
+          <p class="practice"><strong data-hi="टूल में अभ्यास:">Practice in the tool:</strong></p>
+          <p data-hi="AI से बिना पूछे हाथ से HTML का एक पेज लिखिए, जिसमें एक हेडिंग, एक पैराग्राफ़, एक लिंक, alt text वाली एक तस्वीर">hand-write a page of HTML with a heading, a paragraph, a link, an image</p>
+          <p data-hi="और एक फ़ॉर्म हो, फिर उसे ब्राउज़र में खोलिए">with alt text and a form, without asking AI, then open it in the browser</p>
+            <h5 data-hi="मॉड्यूल 8: वेब डेवलपमेंट की बुनियाद समझना (भाग 2)">Module 8: Understanding the Basics of Web Development (part 2)</h5>
 <ul class="syllabus-list">
-            <li>introduction to CSS</li>
-            <li>colours, fonts and layouts</li>
-            <li>introduction to JavaScript</li>
-            <li>variables and data types</li>
-            <li>functions and events</li>
+            <li data-hi="CSS का परिचय">introduction to CSS</li>
+            <li data-hi="रंग, फ़ॉन्ट और लेआउट">colours, fonts and layouts</li>
+            <li data-hi="JavaScript का परिचय">introduction to JavaScript</li>
+            <li data-hi="वेरिएबल और डेटा टाइप">variables and data types</li>
+            <li data-hi="फ़ंक्शन और इवेंट">functions and events</li>
           </ul>
-          <p class="practice"><strong>Practice in the tool:</strong></p>
-          <p>style the page you wrote, then add one JavaScript button that changes</p>
-          <p>something on it and explain what fired</p>
-            <h5>Module 9: Understanding the Basics of Web Development (part 3)</h5>
+          <p class="practice"><strong data-hi="टूल में अभ्यास:">Practice in the tool:</strong></p>
+          <p data-hi="अपने लिखे पेज को सजाइए, फिर एक JavaScript बटन जोड़िए जो उसमें कुछ">style the page you wrote, then add one JavaScript button that changes</p>
+          <p data-hi="बदले और समझाइए कि क्या चला">something on it and explain what fired</p>
+            <h5 data-hi="मॉड्यूल 9: वेब डेवलपमेंट की बुनियाद समझना (भाग 3)">Module 9: Understanding the Basics of Web Development (part 3)</h5>
 <ul class="syllabus-list">
-            <li>understanding frontend development</li>
-            <li>understanding backend development</li>
-            <li>introduction to databases</li>
+            <li data-hi="frontend डेवलपमेंट समझना">understanding frontend development</li>
+            <li data-hi="backend डेवलपमेंट समझना">understanding backend development</li>
+            <li data-hi="डेटाबेस का परिचय">introduction to databases</li>
           </ul>
-          <p class="practice"><strong>Practice in the tool:</strong></p>
-          <p>draw the three layers of your own project on one page and say where</p>
-          <p>each piece of data lives</p>
-          <p class="practice"><strong>This week’s assessed work:</strong> <span>Exercise, the real-world project sprint.</span></p>
-          <p>Choose one of the</p>
-          <p>twelve real-world projects and build a working first version in a week by reusing what you already have. Record what you reused and what you had to build. Deliverable: A working first version and a reuse note. Marked on: It runs; the reuse is real; the note is specific.</p>
-            <h4>Week 4</h4>
-            <h5>Module 10: Prompt Engineering for Vibe Coding (part 1)</h5>
+          <p class="practice"><strong data-hi="टूल में अभ्यास:">Practice in the tool:</strong></p>
+          <p data-hi="अपने प्रोजेक्ट की तीन परतें एक पेज पर बनाइए और बताइए कि हर">draw the three layers of your own project on one page and say where</p>
+          <p data-hi="डेटा कहाँ रहता है">each piece of data lives</p>
+          <p class="practice"><strong data-hi="इस हफ़्ते का मूल्यांकन वाला काम:">This week’s assessed work:</strong> <span data-hi="अभ्यास, असली दुनिया के प्रोजेक्ट का स्प्रिंट।">Exercise, the real-world project sprint.</span></p>
+          <p data-hi="बारह असली दुनिया के प्रोजेक्ट में से एक चुनिए">Choose one of the</p>
+          <p data-hi="और जो आपके पास पहले से है उसे दोबारा इस्तेमाल करके एक हफ़्ते में एक चलता हुआ पहला संस्करण बनाइए। लिखिए कि क्या दोबारा इस्तेमाल हुआ और क्या नया बनाना पड़ा। जमा करना है: चलता हुआ पहला संस्करण और दोबारा इस्तेमाल की टिप्पणी। अंक इन पर: यह चलता है; दोबारा इस्तेमाल सच में हुआ है; टिप्पणी सटीक है।">twelve real-world projects and build a working first version in a week by reusing what you already have. Record what you reused and what you had to build. Deliverable: A working first version and a reuse note. Marked on: It runs; the reuse is real; the note is specific.</p>
+            <h4 data-hi="हफ़्ता 4">Week 4</h4>
+            <h5 data-hi="मॉड्यूल 10: Vibe Coding के लिए प्रॉम्प्ट इंजीनियरिंग (भाग 1)">Module 10: Prompt Engineering for Vibe Coding (part 1)</h5>
 <ul class="syllabus-list">
-            <li>what is prompt engineering</li>
-            <li>how to write effective coding prompts</li>
-            <li>understanding context and instructions</li>
-            <li>giving clear application requirements</li>
-            <li>breaking complex projects into smaller tasks</li>
-            <li>asking AI to generate website structures</li>
-            <li>asking AI to create frontend interfaces</li>
+            <li data-hi="प्रॉम्प्ट इंजीनियरिंग क्या है">what is prompt engineering</li>
+            <li data-hi="काम के कोडिंग प्रॉम्प्ट कैसे लिखें">how to write effective coding prompts</li>
+            <li data-hi="कॉन्टेक्स्ट और निर्देश समझना">understanding context and instructions</li>
+            <li data-hi="ऐप की साफ़ ज़रूरतें बताना">giving clear application requirements</li>
+            <li data-hi="बड़े प्रोजेक्ट को छोटे कामों में बाँटना">breaking complex projects into smaller tasks</li>
+            <li data-hi="AI से वेबसाइट का ढाँचा बनवाना">asking AI to generate website structures</li>
+            <li data-hi="AI से frontend इंटरफ़ेस बनवाना">asking AI to create frontend interfaces</li>
           </ul>
-          <p class="practice"><strong>Practice in the tool:</strong></p>
-          <p>take one vague prompt and rewrite it four times until the same tool</p>
-          <p>produces working code, keeping each version and what changed</p>
-            <h5>Module 11: Prompt Engineering for Vibe Coding (part 2)</h5>
+          <p class="practice"><strong data-hi="टूल में अभ्यास:">Practice in the tool:</strong></p>
+          <p data-hi="एक धुँधला प्रॉम्प्ट लीजिए और उसे चार बार दोबारा लिखिए जब तक वही टूल">take one vague prompt and rewrite it four times until the same tool</p>
+          <p data-hi="चलता हुआ कोड न दे, हर संस्करण और उसमें हुआ बदलाव रखते हुए">produces working code, keeping each version and what changed</p>
+            <h5 data-hi="मॉड्यूल 11: Vibe Coding के लिए प्रॉम्प्ट इंजीनियरिंग (भाग 2)">Module 11: Prompt Engineering for Vibe Coding (part 2)</h5>
 <ul class="syllabus-list">
-            <li>asking AI to develop backend functionality</li>
-            <li>asking AI to explain generated code</li>
-            <li>asking AI to identify and fix errors</li>
-            <li>iterative prompting and improving results</li>
-            <li>creating reusable coding prompts</li>
-            <li>testing AI-generated code</li>
-            <li>avoiding vague and incomplete prompts</li>
+            <li data-hi="AI से backend का काम बनवाना">asking AI to develop backend functionality</li>
+            <li data-hi="AI से बने कोड को समझाना">asking AI to explain generated code</li>
+            <li data-hi="AI से ग़लतियाँ पहचानवाना और ठीक करवाना">asking AI to identify and fix errors</li>
+            <li data-hi="बार-बार सुधारते हुए नतीजा बेहतर करना">iterative prompting and improving results</li>
+            <li data-hi="दोबारा इस्तेमाल करने लायक कोडिंग प्रॉम्प्ट बनाना">creating reusable coding prompts</li>
+            <li data-hi="AI से बने कोड को जाँचना">testing AI-generated code</li>
+            <li data-hi="धुँधले और अधूरे प्रॉम्प्ट से बचना">avoiding vague and incomplete prompts</li>
           </ul>
-          <p class="practice"><strong>Practice in the tool:</strong></p>
-          <p>build a reusable prompt template with slots for the job, the data and the</p>
-          <p>constraints, and use it three times</p>
-            <h5>Module 12: Building Your First Website Using AI (part 1)</h5>
+          <p class="practice"><strong data-hi="टूल में अभ्यास:">Practice in the tool:</strong></p>
+          <p data-hi="काम, डेटा और सीमाओं के लिए खाली जगह वाला दोबारा इस्तेमाल करने लायक प्रॉम्प्ट">build a reusable prompt template with slots for the job, the data and the</p>
+          <p data-hi="टेम्पलेट बनाइए और उसे तीन बार इस्तेमाल कीजिए">constraints, and use it three times</p>
+            <h5 data-hi="मॉड्यूल 12: AI से अपनी पहली वेबसाइट बनाना (भाग 1)">Module 12: Building Your First Website Using AI (part 1)</h5>
 <ul class="syllabus-list">
-            <li>selecting an AI coding platform</li>
-            <li>understanding the project workspace</li>
-            <li>writing your first website prompt</li>
-            <li>generating a website using AI</li>
-            <li>creating a homepage</li>
-            <li>adding navigation menus</li>
+            <li data-hi="AI कोडिंग प्लेटफ़ॉर्म चुनना">selecting an AI coding platform</li>
+            <li data-hi="प्रोजेक्ट का कामकाजी माहौल समझना">understanding the project workspace</li>
+            <li data-hi="अपना पहला वेबसाइट प्रॉम्प्ट लिखना">writing your first website prompt</li>
+            <li data-hi="AI से वेबसाइट बनवाना">generating a website using AI</li>
+            <li data-hi="होमपेज बनाना">creating a homepage</li>
+            <li data-hi="नेविगेशन मेन्यू जोड़ना">adding navigation menus</li>
           </ul>
-          <p class="practice"><strong>Practice in the tool:</strong></p>
-          <p>generate a homepage and a menu from prompts and open both with a</p>
-          <p>screen reader</p>
-          <p class="practice"><strong>This week’s assessed work:</strong> <span>P2, The accessible page.</span></p>
-          <p>The brief, the deliverable and the</p>
-          <p>marking criteria are set out in full under The six projects.</p>
-            <h4>Week 5</h4>
-            <h5>Module 13: Building Your First Website Using AI (part 2)</h5>
+          <p class="practice"><strong data-hi="टूल में अभ्यास:">Practice in the tool:</strong></p>
+          <p data-hi="प्रॉम्प्ट से एक होमपेज और एक मेन्यू बनवाइए और दोनों को">generate a homepage and a menu from prompts and open both with a</p>
+          <p data-hi="स्क्रीन रीडर से खोलिए">screen reader</p>
+          <p class="practice"><strong data-hi="इस हफ़्ते का मूल्यांकन वाला काम:">This week’s assessed work:</strong> <span data-hi="P2, सुगम पेज।">P2, The accessible page.</span></p>
+          <p data-hi="काम, जमा करने की चीज़ और">The brief, the deliverable and the</p>
+          <p data-hi="अंक देने के नियम छह प्रोजेक्ट वाले हिस्से में पूरे लिखे हैं।">marking criteria are set out in full under The six projects.</p>
+            <h4 data-hi="हफ़्ता 5">Week 5</h4>
+            <h5 data-hi="मॉड्यूल 13: AI से अपनी पहली वेबसाइट बनाना (भाग 2)">Module 13: Building Your First Website Using AI (part 2)</h5>
 <ul class="syllabus-list">
-            <li>creating About Us and Contact pages</li>
-            <li>adding forms and buttons</li>
-            <li>creating responsive website layouts</li>
-            <li>improving the website using follow-up prompts</li>
-            <li>testing website functionality</li>
-            <li>publishing your first website</li>
-            <li>practical project: build a personal portfolio website</li>
+            <li data-hi="About Us और Contact पेज बनाना">creating About Us and Contact pages</li>
+            <li data-hi="फ़ॉर्म और बटन जोड़ना">adding forms and buttons</li>
+            <li data-hi="हर स्क्रीन पर ठीक दिखने वाला वेबसाइट लेआउट बनाना">creating responsive website layouts</li>
+            <li data-hi="आगे के प्रॉम्प्ट से वेबसाइट सुधारना">improving the website using follow-up prompts</li>
+            <li data-hi="वेबसाइट के काम की जाँच करना">testing website functionality</li>
+            <li data-hi="अपनी पहली वेबसाइट पब्लिश करना">publishing your first website</li>
+            <li data-hi="प्रैक्टिकल प्रोजेक्ट: अपनी निजी पोर्टफ़ोलियो वेबसाइट बनाना">practical project: build a personal portfolio website</li>
           </ul>
-          <p class="practice"><strong>Practice in the tool:</strong></p>
-          <p>build and publish the personal portfolio website, then open it on a phone</p>
-          <p>and read it with a screen reader</p>
-            <h5>Module 14: Building Web Applications Using AI (part 1)</h5>
+          <p class="practice"><strong data-hi="टूल में अभ्यास:">Practice in the tool:</strong></p>
+          <p data-hi="निजी पोर्टफ़ोलियो वेबसाइट बनाइए और पब्लिश कीजिए, फिर उसे फ़ोन पर">build and publish the personal portfolio website, then open it on a phone</p>
+          <p data-hi="खोलिए और स्क्रीन रीडर से पढ़िए">and read it with a screen reader</p>
+            <h5 data-hi="मॉड्यूल 14: AI से वेब ऐप बनाना (भाग 1)">Module 14: Building Web Applications Using AI (part 1)</h5>
 <ul class="syllabus-list">
-            <li>website versus web application</li>
-            <li>understanding application requirements</li>
-            <li>creating user registration pages</li>
-            <li>creating login systems</li>
-            <li>creating user dashboards</li>
-            <li>building forms and data-entry systems</li>
-            <li>creating search functionality</li>
+            <li data-hi="वेबसाइट और वेब ऐप में फ़र्क़">website versus web application</li>
+            <li data-hi="ऐप की ज़रूरतें समझना">understanding application requirements</li>
+            <li data-hi="यूज़र रजिस्ट्रेशन के पेज बनाना">creating user registration pages</li>
+            <li data-hi="लॉगिन सिस्टम बनाना">creating login systems</li>
+            <li data-hi="यूज़र डैशबोर्ड बनाना">creating user dashboards</li>
+            <li data-hi="फ़ॉर्म और डेटा भरने के सिस्टम बनाना">building forms and data-entry systems</li>
+            <li data-hi="खोजने की सुविधा बनाना">creating search functionality</li>
           </ul>
-          <p class="practice"><strong>Practice in the tool:</strong></p>
-          <p>build the registration, login and dashboard of a small application, and</p>
-          <p>record what the AI got wrong first time</p>
-            <h5>Module 15: Building Web Applications Using AI (part 2)</h5>
+          <p class="practice"><strong data-hi="टूल में अभ्यास:">Practice in the tool:</strong></p>
+          <p data-hi="एक छोटे ऐप का रजिस्ट्रेशन, लॉगिन और डैशबोर्ड बनाइए, और">build the registration, login and dashboard of a small application, and</p>
+          <p data-hi="लिखिए कि AI पहली बार में कहाँ ग़लत हुआ">record what the AI got wrong first time</p>
+            <h5 data-hi="मॉड्यूल 15: AI से वेब ऐप बनाना (भाग 2)">Module 15: Building Web Applications Using AI (part 2)</h5>
 <ul class="syllabus-list">
-            <li>creating calculators</li>
-            <li>building interactive tools</li>
-            <li>connecting frontend and backend</li>
-            <li>understanding databases</li>
-            <li>storing and retrieving information</li>
-            <li>testing application functionality</li>
-            <li>improving application performance</li>
-            <li>practical projects: a student management system, an expense tracker, an online quiz application, a personal finance calculator</li>
+            <li data-hi="कैलकुलेटर बनाना">creating calculators</li>
+            <li data-hi="काम करने वाले टूल बनाना">building interactive tools</li>
+            <li data-hi="frontend और backend जोड़ना">connecting frontend and backend</li>
+            <li data-hi="डेटाबेस समझना">understanding databases</li>
+            <li data-hi="जानकारी सहेजना और निकालना">storing and retrieving information</li>
+            <li data-hi="ऐप के काम की जाँच करना">testing application functionality</li>
+            <li data-hi="ऐप की रफ़्तार सुधारना">improving application performance</li>
+            <li data-hi="प्रैक्टिकल प्रोजेक्ट: छात्र प्रबंधन सिस्टम, खर्च ट्रैकर, ऑनलाइन क्विज़ ऐप, निजी पैसे का कैलकुलेटर">practical projects: a student management system, an expense tracker, an online quiz application, a personal finance calculator</li>
           </ul>
-          <p class="practice"><strong>Practice in the tool:</strong></p>
-          <p>build one of the four practical applications with a working data-entry form</p>
-          <p>and a search, and time how long it takes to load</p>
-          <p class="practice"><strong>This week’s assessed work:</strong> <span>Exercise, the accessible editor.</span></p>
-          <p>Set up one code editor and</p>
-          <p>one browser so NVDA announces indentation, line numbers and punctuation. Prove it by reading a twenty-line file aloud, then break the setup and repair it, recording the five settings that matter. Deliverable: A recorded read-through and a five-setting note. Marked on: The settings are real; the read-through is audible; the note would let someone else repeat it.</p>
-            <h4>Week 6</h4>
-            <h5>Module 16: Backend Development and Databases (part 1)</h5>
+          <p class="practice"><strong data-hi="टूल में अभ्यास:">Practice in the tool:</strong></p>
+          <p data-hi="चार प्रैक्टिकल ऐप में से एक बनाइए, जिसमें चलता हुआ डेटा भरने का फ़ॉर्म">build one of the four practical applications with a working data-entry form</p>
+          <p data-hi="और एक खोज हो, और मापिए कि उसे खुलने में कितना समय लगता है">and a search, and time how long it takes to load</p>
+          <p class="practice"><strong data-hi="इस हफ़्ते का मूल्यांकन वाला काम:">This week’s assessed work:</strong> <span data-hi="अभ्यास, सुगम एडिटर।">Exercise, the accessible editor.</span></p>
+          <p data-hi="एक कोड एडिटर और एक ब्राउज़र ऐसे सेट कीजिए">Set up one code editor and</p>
+          <p data-hi="कि NVDA इंडेंटेशन, पंक्ति संख्या और विराम-चिह्न बोले। बीस पंक्तियों की फ़ाइल बोलकर पढ़कर इसे साबित कीजिए, फिर सेटअप बिगाड़िए और ठीक कीजिए, और वे पाँच सेटिंग लिखिए जो मायने रखती हैं। जमा करना है: रिकॉर्ड की हुई पढ़ाई और पाँच सेटिंग वाली टिप्पणी। अंक इन पर: सेटिंग असली हैं; पढ़ाई सुनाई देती है; टिप्पणी से कोई दूसरा इसे दोहरा सके।">one browser so NVDA announces indentation, line numbers and punctuation. Prove it by reading a twenty-line file aloud, then break the setup and repair it, recording the five settings that matter. Deliverable: A recorded read-through and a five-setting note. Marked on: The settings are real; the read-through is audible; the note would let someone else repeat it.</p>
+            <h4 data-hi="हफ़्ता 6">Week 6</h4>
+            <h5 data-hi="मॉड्यूल 16: backend डेवलपमेंट और डेटाबेस (भाग 1)">Module 16: Backend Development and Databases (part 1)</h5>
 <ul class="syllabus-list">
-            <li>understanding backend development</li>
-            <li>introduction to servers</li>
-            <li>introduction to APIs</li>
-            <li>HTTP requests and responses</li>
-            <li>introduction to databases</li>
-            <li>SQL fundamentals</li>
-            <li>tables, rows and columns</li>
+            <li data-hi="backend डेवलपमेंट समझना">understanding backend development</li>
+            <li data-hi="सर्वर का परिचय">introduction to servers</li>
+            <li data-hi="API का परिचय">introduction to APIs</li>
+            <li data-hi="HTTP रिक्वेस्ट और रिस्पॉन्स">HTTP requests and responses</li>
+            <li data-hi="डेटाबेस का परिचय">introduction to databases</li>
+            <li data-hi="SQL की बुनियाद">SQL fundamentals</li>
+            <li data-hi="table, row और column">tables, rows and columns</li>
           </ul>
-          <p class="practice"><strong>Practice in the tool:</strong></p>
-          <p>create a table, insert five records and read them back with a query you</p>
-          <p>wrote yourself</p>
-            <h5>Module 17: Backend Development and Databases (part 2)</h5>
+          <p class="practice"><strong data-hi="टूल में अभ्यास:">Practice in the tool:</strong></p>
+          <p data-hi="एक table बनाइए, पाँच रिकॉर्ड डालिए और उन्हें अपने लिखे हुए">create a table, insert five records and read them back with a query you</p>
+          <p data-hi="query से वापस पढ़िए">wrote yourself</p>
+            <h5 data-hi="मॉड्यूल 17: backend डेवलपमेंट और डेटाबेस (भाग 2)">Module 17: Backend Development and Databases (part 2)</h5>
 <ul class="syllabus-list">
-            <li>creating and managing database records</li>
-            <li>user authentication</li>
-            <li>user permissions</li>
-            <li>connecting APIs with applications</li>
-            <li>backend error handling</li>
-            <li>data validation</li>
-            <li>database security and backups</li>
+            <li data-hi="डेटाबेस रिकॉर्ड बनाना और संभालना">creating and managing database records</li>
+            <li data-hi="यूज़र की पहचान जाँचना">user authentication</li>
+            <li data-hi="यूज़र के अधिकार">user permissions</li>
+            <li data-hi="API को ऐप से जोड़ना">connecting APIs with applications</li>
+            <li data-hi="backend में एरर संभालना">backend error handling</li>
+            <li data-hi="डेटा की जाँच">data validation</li>
+            <li data-hi="डेटाबेस की सुरक्षा और बैकअप">database security and backups</li>
           </ul>
-          <p class="practice"><strong>Practice in the tool:</strong></p>
-          <p>try to read another user’s record through your own application and prove</p>
-          <p>that permissions stop you</p>
-            <h5>Module 18: Accessible Web Design and Development (part 1)</h5>
+          <p class="practice"><strong data-hi="टूल में अभ्यास:">Practice in the tool:</strong></p>
+          <p data-hi="अपने ऐप से किसी दूसरे यूज़र का रिकॉर्ड पढ़ने की कोशिश कीजिए और साबित कीजिए">try to read another user’s record through your own application and prove</p>
+          <p data-hi="कि अधिकार आपको रोक देते हैं">that permissions stop you</p>
+            <h5 data-hi="मॉड्यूल 18: सुगम वेब डिज़ाइन और डेवलपमेंट (भाग 1)">Module 18: Accessible Web Design and Development (part 1)</h5>
 <ul class="syllabus-list">
-            <li>introduction to digital accessibility</li>
-            <li>WCAG guidelines</li>
-            <li>semantic HTML</li>
-            <li>accessible headings and page structure</li>
-            <li>accessible forms and labels</li>
-            <li>alternative text for images</li>
-            <li>keyboard accessibility</li>
-            <li>screen-reader compatibility</li>
+            <li data-hi="डिजिटल सुगम्यता का परिचय">introduction to digital accessibility</li>
+            <li data-hi="WCAG के नियम">WCAG guidelines</li>
+            <li data-hi="अर्थ वाला HTML">semantic HTML</li>
+            <li data-hi="सुगम हेडिंग और पेज का ढाँचा">accessible headings and page structure</li>
+            <li data-hi="सुगम फ़ॉर्म और लेबल">accessible forms and labels</li>
+            <li data-hi="तस्वीरों के लिए alt text">alternative text for images</li>
+            <li data-hi="कीबोर्ड से सुगम्यता">keyboard accessibility</li>
+            <li data-hi="स्क्रीन रीडर के साथ चलना">screen-reader compatibility</li>
           </ul>
-          <p class="practice"><strong>Practice in the tool:</strong></p>
-          <p>run an accessibility audit on your own application with a screen reader and</p>
-          <p>fix five faults, recording each one</p>
-          <p class="practice"><strong>This week’s assessed work:</strong> <span>Exercise, the hand-written page.</span></p>
-          <p>Write a page of HTML by</p>
-          <p>hand, with no AI help: a heading, a paragraph, a link, an image with alt text and a form. Open it in the browser, read it with a screen reader, and list what you had to look up. Deliverable: A hand-written page and a list of what you looked up. Marked on: Every element is present; it renders; the list is honest.</p>
-            <h4>Week 7</h4>
-            <h5>Module 19: Accessible Web Design and Development (part 2)</h5>
+          <p class="practice"><strong data-hi="टूल में अभ्यास:">Practice in the tool:</strong></p>
+          <p data-hi="अपने ऐप पर स्क्रीन रीडर से सुगम्यता की जाँच कीजिए और">run an accessibility audit on your own application with a screen reader and</p>
+          <p data-hi="पाँच गड़बड़ियाँ ठीक कीजिए, हर एक लिखते हुए">fix five faults, recording each one</p>
+          <p class="practice"><strong data-hi="इस हफ़्ते का मूल्यांकन वाला काम:">This week’s assessed work:</strong> <span data-hi="अभ्यास, हाथ से लिखा पेज।">Exercise, the hand-written page.</span></p>
+          <p data-hi="बिना AI की मदद के हाथ से HTML का एक पेज">Write a page of HTML by</p>
+          <p data-hi="लिखिए: एक हेडिंग, एक पैराग्राफ़, एक लिंक, alt text वाली एक तस्वीर और एक फ़ॉर्म। उसे ब्राउज़र में खोलिए, स्क्रीन रीडर से पढ़िए, और लिखिए कि क्या-क्या देखना पड़ा। जमा करना है: हाथ से लिखा पेज और देखी हुई चीज़ों की सूची। अंक इन पर: हर चीज़ मौजूद है; पेज बनता है; सूची सच्ची है।">hand, with no AI help: a heading, a paragraph, a link, an image with alt text and a form. Open it in the browser, read it with a screen reader, and list what you had to look up. Deliverable: A hand-written page and a list of what you looked up. Marked on: Every element is present; it renders; the list is honest.</p>
+            <h4 data-hi="हफ़्ता 7">Week 7</h4>
+            <h5 data-hi="मॉड्यूल 19: सुगम वेब डिज़ाइन और डेवलपमेंट (भाग 2)">Module 19: Accessible Web Design and Development (part 2)</h5>
 <ul class="syllabus-list">
-            <li>accessible navigation menus</li>
-            <li>colour contrast and readable typography</li>
-            <li>focus indicators</li>
-            <li>accessible error messages</li>
-            <li>accessible tables and data presentation</li>
-            <li>testing websites using screen readers</li>
-            <li>accessibility testing tools</li>
-            <li>creating inclusive digital experiences</li>
+            <li data-hi="सुगम नेविगेशन मेन्यू">accessible navigation menus</li>
+            <li data-hi="रंगों का फ़र्क़ और पढ़ने लायक अक्षर">colour contrast and readable typography</li>
+            <li data-hi="फ़ोकस दिखने के संकेत">focus indicators</li>
+            <li data-hi="सुगम एरर मैसेज">accessible error messages</li>
+            <li data-hi="सुगम table और डेटा दिखाना">accessible tables and data presentation</li>
+            <li data-hi="स्क्रीन रीडर से वेबसाइट जाँचना">testing websites using screen readers</li>
+            <li data-hi="सुगम्यता जाँचने के टूल">accessibility testing tools</li>
+            <li data-hi="सबको साथ लेकर चलने वाले डिजिटल अनुभव बनाना">creating inclusive digital experiences</li>
           </ul>
-          <p class="practice"><strong>Practice in the tool:</strong></p>
-          <p>test your application with two screen readers and one checker, and record</p>
-          <p>where the three disagree</p>
-            <h5>Module 20: Debugging and Troubleshooting Using AI (part 1)</h5>
+          <p class="practice"><strong data-hi="टूल में अभ्यास:">Practice in the tool:</strong></p>
+          <p data-hi="अपने ऐप को दो स्क्रीन रीडर और एक जाँचने वाले टूल से जाँचिए, और लिखिए">test your application with two screen readers and one checker, and record</p>
+          <p data-hi="कि तीनों कहाँ अलग-अलग बोलते हैं">where the three disagree</p>
+            <h5 data-hi="मॉड्यूल 20: AI से डीबगिंग और गड़बड़ियाँ ठीक करना (भाग 1)">Module 20: Debugging and Troubleshooting Using AI (part 1)</h5>
 <ul class="syllabus-list">
-            <li>what is debugging</li>
-            <li>understanding programming errors</li>
-            <li>syntax errors</li>
-            <li>runtime errors</li>
-            <li>logical errors</li>
-            <li>understanding error messages</li>
-            <li>asking AI to explain errors</li>
-            <li>asking AI to fix code</li>
+            <li data-hi="डीबगिंग क्या है">what is debugging</li>
+            <li data-hi="प्रोग्रामिंग की ग़लतियाँ समझना">understanding programming errors</li>
+            <li data-hi="syntax एरर">syntax errors</li>
+            <li data-hi="runtime एरर">runtime errors</li>
+            <li data-hi="logical एरर">logical errors</li>
+            <li data-hi="एरर मैसेज समझना">understanding error messages</li>
+            <li data-hi="एरर समझाने के लिए AI से कहना">asking AI to explain errors</li>
+            <li data-hi="कोड ठीक करने के लिए AI से कहना">asking AI to fix code</li>
           </ul>
-          <p class="practice"><strong>Practice in the tool:</strong></p>
-          <p>break your application on purpose in three ways and find, explain and fix</p>
-          <p>each from the error message alone</p>
-            <h5>Module 21: Debugging and Troubleshooting Using AI (part 2)</h5>
+          <p class="practice"><strong data-hi="टूल में अभ्यास:">Practice in the tool:</strong></p>
+          <p data-hi="अपने ऐप को जान-बूझकर तीन तरह से बिगाड़िए और हर एक को सिर्फ़ एरर मैसेज">break your application on purpose in three ways and find, explain and fix</p>
+          <p data-hi="से ढूँढिए, समझाइए और ठीक कीजिए">each from the error message alone</p>
+            <h5 data-hi="मॉड्यूल 21: AI से डीबगिंग और गड़बड़ियाँ ठीक करना (भाग 2)">Module 21: Debugging and Troubleshooting Using AI (part 2)</h5>
 <ul class="syllabus-list">
-            <li>identifying broken website functionality</li>
-            <li>testing individual features</li>
-            <li>debugging frontend applications</li>
-            <li>debugging backend applications</li>
-            <li>browser developer tools</li>
-            <li>preventing repeated errors</li>
-            <li>maintaining and improving existing projects</li>
+            <li data-hi="वेबसाइट के टूटे हुए काम पहचानना">identifying broken website functionality</li>
+            <li data-hi="हर सुविधा को अलग-अलग जाँचना">testing individual features</li>
+            <li data-hi="frontend ऐप की डीबगिंग">debugging frontend applications</li>
+            <li data-hi="backend ऐप की डीबगिंग">debugging backend applications</li>
+            <li data-hi="ब्राउज़र के डेवलपर टूल">browser developer tools</li>
+            <li data-hi="बार-बार होने वाली ग़लतियाँ रोकना">preventing repeated errors</li>
+            <li data-hi="पुराने प्रोजेक्ट सँभालना और सुधारना">maintaining and improving existing projects</li>
           </ul>
-          <p class="practice"><strong>Practice in the tool:</strong></p>
-          <p>test every feature of your application one by one and write the test list you</p>
-          <p>will reuse after every change</p>
-          <p class="practice"><strong>This week’s assessed work:</strong> <span>P3, The application with a login.</span></p>
-          <p>The brief, the deliverable and</p>
-          <p>the marking criteria are set out in full under The six projects.</p>
-            <h4>Week 8</h4>
-            <h5>Module 22: Advanced Vibe Coding (part 1)</h5>
+          <p class="practice"><strong data-hi="टूल में अभ्यास:">Practice in the tool:</strong></p>
+          <p data-hi="अपने ऐप की हर सुविधा एक-एक करके जाँचिए और वह जाँच-सूची लिखिए जो">test every feature of your application one by one and write the test list you</p>
+          <p data-hi="आप हर बदलाव के बाद दोबारा चलाएँगे">will reuse after every change</p>
+          <p class="practice"><strong data-hi="इस हफ़्ते का मूल्यांकन वाला काम:">This week’s assessed work:</strong> <span data-hi="P3, लॉगिन वाला ऐप।">P3, The application with a login.</span></p>
+          <p data-hi="काम, जमा करने की चीज़ और">The brief, the deliverable and</p>
+          <p data-hi="अंक देने के नियम छह प्रोजेक्ट वाले हिस्से में पूरे लिखे हैं।">the marking criteria are set out in full under The six projects.</p>
+            <h4 data-hi="हफ़्ता 8">Week 8</h4>
+            <h5 data-hi="मॉड्यूल 22: उन्नत Vibe Coding (भाग 1)">Module 22: Advanced Vibe Coding (part 1)</h5>
 <ul class="syllabus-list">
-            <li>building complex applications</li>
-            <li>application architecture</li>
-            <li>working with multiple files</li>
-            <li>integrating third-party APIs</li>
-            <li>payment gateway integration</li>
-            <li>user authentication and authorisation</li>
-            <li>admin dashboards</li>
+            <li data-hi="मुश्किल ऐप बनाना">building complex applications</li>
+            <li data-hi="ऐप का ढाँचा">application architecture</li>
+            <li data-hi="कई फ़ाइलों के साथ काम करना">working with multiple files</li>
+            <li data-hi="दूसरों के API जोड़ना">integrating third-party APIs</li>
+            <li data-hi="पेमेंट गेटवे जोड़ना">payment gateway integration</li>
+            <li data-hi="यूज़र की पहचान और अधिकार">user authentication and authorisation</li>
+            <li data-hi="एडमिन डैशबोर्ड">admin dashboards</li>
           </ul>
-          <p class="practice"><strong>Practice in the tool:</strong></p>
-          <p>split your project into multiple files and add one third-party API that is not</p>
-          <p>an AI service</p>
-            <h5>Module 23: Advanced Vibe Coding (part 2)</h5>
+          <p class="practice"><strong data-hi="टूल में अभ्यास:">Practice in the tool:</strong></p>
+          <p data-hi="अपने प्रोजेक्ट को कई फ़ाइलों में बाँटिए और एक ऐसा API जोड़िए जो">split your project into multiple files and add one third-party API that is not</p>
+          <p data-hi="AI सेवा न हो">an AI service</p>
+            <h5 data-hi="मॉड्यूल 23: उन्नत Vibe Coding (भाग 2)">Module 23: Advanced Vibe Coding (part 2)</h5>
 <ul class="syllabus-list">
-            <li>real-time features</li>
-            <li>AI chatbot integration</li>
-            <li>connecting applications with AI models</li>
-            <li>automating repetitive tasks</li>
-            <li>application security</li>
-            <li>performance optimisation</li>
-            <li>version control using Git and GitHub</li>
-            <li>maintaining and updating applications</li>
+            <li data-hi="तुरंत दिखने वाली सुविधाएँ">real-time features</li>
+            <li data-hi="AI चैटबॉट जोड़ना">AI chatbot integration</li>
+            <li data-hi="ऐप को AI मॉडल से जोड़ना">connecting applications with AI models</li>
+            <li data-hi="बार-बार होने वाले काम अपने आप करना">automating repetitive tasks</li>
+            <li data-hi="ऐप की सुरक्षा">application security</li>
+            <li data-hi="रफ़्तार सुधारना">performance optimisation</li>
+            <li data-hi="Git और GitHub से वर्ज़न संभालना">version control using Git and GitHub</li>
+            <li data-hi="ऐप सँभालना और अपडेट करना">maintaining and updating applications</li>
           </ul>
-          <p class="practice"><strong>Practice in the tool:</strong></p>
-          <p>put the project in a Git repository and make five commits that each say</p>
-          <p>what changed and why</p>
-            <h5>Module 24: Deployment and Hosting (part 1)</h5>
+          <p class="practice"><strong data-hi="टूल में अभ्यास:">Practice in the tool:</strong></p>
+          <p data-hi="प्रोजेक्ट को Git रिपॉज़िटरी में डालिए और पाँच कमिट कीजिए, हर एक में">put the project in a Git repository and make five commits that each say</p>
+          <p data-hi="लिखिए कि क्या बदला और क्यों">what changed and why</p>
+            <h5 data-hi="मॉड्यूल 24: डिप्लॉयमेंट और होस्टिंग (भाग 1)">Module 24: Deployment and Hosting (part 1)</h5>
 <ul class="syllabus-list">
-            <li>what is web hosting</li>
-            <li>understanding domains</li>
-            <li>introduction to GitHub</li>
-            <li>creating a GitHub account</li>
-            <li>uploading project files</li>
-            <li>Git repositories</li>
-            <li>introduction to Netlify</li>
+            <li data-hi="वेब होस्टिंग क्या है">what is web hosting</li>
+            <li data-hi="डोमेन समझना">understanding domains</li>
+            <li data-hi="GitHub का परिचय">introduction to GitHub</li>
+            <li data-hi="GitHub अकाउंट बनाना">creating a GitHub account</li>
+            <li data-hi="प्रोजेक्ट की फ़ाइलें अपलोड करना">uploading project files</li>
+            <li data-hi="Git रिपॉज़िटरी">Git repositories</li>
+            <li data-hi="Netlify का परिचय">introduction to Netlify</li>
           </ul>
-          <p class="practice"><strong>Practice in the tool:</strong></p>
-          <p>push your project to GitHub and deploy it from there so a push updates</p>
-          <p>the live site</p>
-          <p class="practice"><strong>This week’s assessed work:</strong> <span>Exercise, the prompt template.</span></p>
-          <p>Build a reusable coding prompt</p>
-          <p>with slots for the job, the data and the constraints, then use it three times on three different tasks and record which slot mattered most. Deliverable: One template and three uses. Marked on: The template is reusable; all three runs produced working code; the reflection is specific.</p>
-            <h4>Week 9</h4>
-            <h5>Module 25: Deployment and Hosting (part 2)</h5>
+          <p class="practice"><strong data-hi="टूल में अभ्यास:">Practice in the tool:</strong></p>
+          <p data-hi="अपने प्रोजेक्ट को GitHub पर पुश कीजिए और वहीं से डिप्लॉय कीजिए, ताकि एक पुश">push your project to GitHub and deploy it from there so a push updates</p>
+          <p data-hi="से लाइव साइट अपडेट हो जाए">the live site</p>
+          <p class="practice"><strong data-hi="इस हफ़्ते का मूल्यांकन वाला काम:">This week’s assessed work:</strong> <span data-hi="अभ्यास, प्रॉम्प्ट टेम्पलेट।">Exercise, the prompt template.</span></p>
+          <p data-hi="काम, डेटा और सीमाओं के लिए खाली जगह वाला दोबारा इस्तेमाल करने लायक कोडिंग प्रॉम्प्ट">Build a reusable coding prompt</p>
+          <p data-hi="बनाइए, फिर उसे तीन अलग कामों पर तीन बार इस्तेमाल कीजिए और लिखिए कि कौन सी जगह सबसे ज़्यादा मायने रखी। जमा करना है: एक टेम्पलेट और तीन इस्तेमाल। अंक इन पर: टेम्पलेट दोबारा काम आता है; तीनों बार चलता हुआ कोड बना; सोच सटीक है।">with slots for the job, the data and the constraints, then use it three times on three different tasks and record which slot mattered most. Deliverable: One template and three uses. Marked on: The template is reusable; all three runs produced working code; the reflection is specific.</p>
+            <h4 data-hi="हफ़्ता 9">Week 9</h4>
+            <h5 data-hi="मॉड्यूल 25: डिप्लॉयमेंट और होस्टिंग (भाग 2)">Module 25: Deployment and Hosting (part 2)</h5>
 <ul class="syllabus-list">
-            <li>introduction to Vercel</li>
-            <li>introduction to Render</li>
-            <li>deploying a website</li>
-            <li>deploying a web application</li>
-            <li>connecting a custom domain</li>
-            <li>managing application updates</li>
-            <li>hosting costs</li>
-            <li>troubleshooting deployment errors</li>
+            <li data-hi="Vercel का परिचय">introduction to Vercel</li>
+            <li data-hi="Render का परिचय">introduction to Render</li>
+            <li data-hi="वेबसाइट डिप्लॉय करना">deploying a website</li>
+            <li data-hi="वेब ऐप डिप्लॉय करना">deploying a web application</li>
+            <li data-hi="अपना डोमेन जोड़ना">connecting a custom domain</li>
+            <li data-hi="ऐप के अपडेट संभालना">managing application updates</li>
+            <li data-hi="होस्टिंग का ख़र्च">hosting costs</li>
+            <li data-hi="डिप्लॉयमेंट के एरर ठीक करना">troubleshooting deployment errors</li>
           </ul>
-          <p class="practice"><strong>Practice in the tool:</strong></p>
-          <p>record every deployment error you hit and what fixed it, and note the</p>
-          <p>monthly cost of keeping it live</p>
-            <h5>Module 26: Building AI-Powered Applications (part 1)</h5>
+          <p class="practice"><strong data-hi="टूल में अभ्यास:">Practice in the tool:</strong></p>
+          <p data-hi="हर डिप्लॉयमेंट एरर लिखिए जो आया और उसे किसने ठीक किया, और लिखिए कि">record every deployment error you hit and what fixed it, and note the</p>
+          <p data-hi="इसे लाइव रखने का महीने का ख़र्च क्या है">monthly cost of keeping it live</p>
+            <h5 data-hi="मॉड्यूल 26: AI से चलने वाले ऐप बनाना (भाग 1)">Module 26: Building AI-Powered Applications (part 1)</h5>
 <ul class="syllabus-list">
-            <li>introduction to AI APIs</li>
-            <li>understanding AI models</li>
-            <li>connecting ChatGPT-compatible APIs</li>
-            <li>building AI chatbots</li>
-            <li>AI-powered content generators</li>
-            <li>AI summarisation tools</li>
-            <li>document-reading applications</li>
+            <li data-hi="AI API का परिचय">introduction to AI APIs</li>
+            <li data-hi="AI मॉडल समझना">understanding AI models</li>
+            <li data-hi="ChatGPT से चलने वाले API जोड़ना">connecting ChatGPT-compatible APIs</li>
+            <li data-hi="AI चैटबॉट बनाना">building AI chatbots</li>
+            <li data-hi="AI से सामग्री बनाने वाले टूल">AI-powered content generators</li>
+            <li data-hi="AI से सार बनाने वाले टूल">AI summarisation tools</li>
+            <li data-hi="दस्तावेज़ पढ़ने वाले ऐप">document-reading applications</li>
           </ul>
-          <p class="practice"><strong>Practice in the tool:</strong></p>
-          <p>add one AI feature to your application through an API with the key kept out</p>
-          <p>of the code</p>
-            <h5>Module 27: Building AI-Powered Applications (part 2)</h5>
+          <p class="practice"><strong data-hi="टूल में अभ्यास:">Practice in the tool:</strong></p>
+          <p data-hi="अपने ऐप में API से एक AI सुविधा जोड़िए, और key को कोड से">add one AI feature to your application through an API with the key kept out</p>
+          <p data-hi="बाहर रखिए">of the code</p>
+            <h5 data-hi="मॉड्यूल 27: AI से चलने वाले ऐप बनाना (भाग 2)">Module 27: Building AI-Powered Applications (part 2)</h5>
 <ul class="syllabus-list">
-            <li>AI-powered educational tools</li>
-            <li>voice-enabled applications</li>
-            <li>speech-to-text</li>
-            <li>text-to-speech</li>
-            <li>API keys and usage limits</li>
-            <li>protecting user data</li>
-            <li>testing AI-powered applications</li>
+            <li data-hi="AI से चलने वाले पढ़ाई के टूल">AI-powered educational tools</li>
+            <li data-hi="आवाज़ से चलने वाले ऐप">voice-enabled applications</li>
+            <li data-hi="आवाज़ से टेक्स्ट">speech-to-text</li>
+            <li data-hi="टेक्स्ट से आवाज़">text-to-speech</li>
+            <li data-hi="API key और इस्तेमाल की सीमाएँ">API keys and usage limits</li>
+            <li data-hi="यूज़र का डेटा बचाना">protecting user data</li>
+            <li data-hi="AI से चलने वाले ऐप की जाँच">testing AI-powered applications</li>
           </ul>
-          <p class="practice"><strong>Practice in the tool:</strong></p>
-          <p>test the AI feature with ten inputs, including three that should fail, and</p>
-          <p>record what it cost to run</p>
-          <p class="practice"><strong>This week’s assessed work:</strong> <span>Exercise, the database query.</span></p>
-          <p>Create a table, insert five</p>
-          <p>records, and read them back with a query you wrote yourself rather than one the AI wrote. Then try to read another user’s record and prove the permissions stop you. Deliverable: A working query and a permissions test. Marked on: The query is the student’s own; the permission test is real; the result is shown.</p>
-            <h4>Week 10</h4>
-            <h5>Module 28: Real-World Projects (part 1)</h5>
+          <p class="practice"><strong data-hi="टूल में अभ्यास:">Practice in the tool:</strong></p>
+          <p data-hi="AI सुविधा को दस इनपुट से जाँचिए, जिनमें तीन ऐसे हों जो फेल होने चाहिए, और">test the AI feature with ten inputs, including three that should fail, and</p>
+          <p data-hi="लिखिए कि उसे चलाने का ख़र्च क्या आया">record what it cost to run</p>
+          <p class="practice"><strong data-hi="इस हफ़्ते का मूल्यांकन वाला काम:">This week’s assessed work:</strong> <span data-hi="अभ्यास, डेटाबेस query।">Exercise, the database query.</span></p>
+          <p data-hi="एक table बनाइए, पाँच">Create a table, insert five</p>
+          <p data-hi="रिकॉर्ड डालिए, और उन्हें अपने लिखे query से वापस पढ़िए, AI के लिखे से नहीं। फिर किसी दूसरे यूज़र का रिकॉर्ड पढ़ने की कोशिश कीजिए और साबित कीजिए कि अधिकार आपको रोक देते हैं। जमा करना है: चलता हुआ query और अधिकार की जाँच। अंक इन पर: query छात्र का अपना है; अधिकार की जाँच असली है; नतीजा दिखाया गया है।">records, and read them back with a query you wrote yourself rather than one the AI wrote. Then try to read another user’s record and prove the permissions stop you. Deliverable: A working query and a permissions test. Marked on: The query is the student’s own; the permission test is real; the result is shown.</p>
+            <h4 data-hi="हफ़्ता 10">Week 10</h4>
+            <h5 data-hi="मॉड्यूल 28: असली दुनिया के प्रोजेक्ट (भाग 1)">Module 28: Real-World Projects (part 1)</h5>
 <ul class="syllabus-list">
-            <li>build a personal portfolio website</li>
-            <li>an accessible online learning platform</li>
-            <li>a student management system</li>
-            <li>a stock market information dashboard</li>
-            <li>a personal expense tracker</li>
-            <li>an AI-powered resume generator</li>
+            <li data-hi="अपनी निजी पोर्टफ़ोलियो वेबसाइट बनाना">build a personal portfolio website</li>
+            <li data-hi="एक सुगम ऑनलाइन पढ़ाई का प्लेटफ़ॉर्म">an accessible online learning platform</li>
+            <li data-hi="छात्र प्रबंधन सिस्टम">a student management system</li>
+            <li data-hi="शेयर बाज़ार की जानकारी का डैशबोर्ड">a stock market information dashboard</li>
+            <li data-hi="निजी खर्च का ट्रैकर">a personal expense tracker</li>
+            <li data-hi="AI से बनने वाला रिज़्यूमे जनरेटर">an AI-powered resume generator</li>
           </ul>
-          <p class="practice"><strong>Practice in the tool:</strong></p>
-          <p>choose one of the twelve real-world projects and build a working first</p>
-          <p>version in a week by reusing what you already have</p>
-            <h5>Module 29: Real-World Projects (part 2)</h5>
+          <p class="practice"><strong data-hi="टूल में अभ्यास:">Practice in the tool:</strong></p>
+          <p data-hi="बारह असली दुनिया के प्रोजेक्ट में से एक चुनिए और जो आपके पास पहले से है">choose one of the twelve real-world projects and build a working first</p>
+          <p data-hi="उसे दोबारा इस्तेमाल करके एक हफ़्ते में चलता हुआ पहला संस्करण बनाइए">version in a week by reusing what you already have</p>
+            <h5 data-hi="मॉड्यूल 29: असली दुनिया के प्रोजेक्ट (भाग 2)">Module 29: Real-World Projects (part 2)</h5>
 <ul class="syllabus-list">
-            <li>an accessible document reader</li>
-            <li>an AI-powered chatbot</li>
-            <li>an online course registration system</li>
-            <li>a job portal for people with disabilities</li>
-            <li>an accessible financial education platform</li>
-            <li>an AI-powered voice assistant</li>
+            <li data-hi="सुगम दस्तावेज़ पढ़ने वाला टूल">an accessible document reader</li>
+            <li data-hi="AI से चलने वाला चैटबॉट">an AI-powered chatbot</li>
+            <li data-hi="ऑनलाइन कोर्स रजिस्ट्रेशन सिस्टम">an online course registration system</li>
+            <li data-hi="अक्षमता वाले लोगों के लिए नौकरी का पोर्टल">a job portal for people with disabilities</li>
+            <li data-hi="सुगम वित्तीय शिक्षा का प्लेटफ़ॉर्म">an accessible financial education platform</li>
+            <li data-hi="AI से चलने वाला आवाज़ असिस्टेंट">an AI-powered voice assistant</li>
           </ul>
-          <p class="practice"><strong>Practice in the tool:</strong></p>
-          <p>write the requirement list for your chosen project, with what it must do and</p>
-          <p>what it will not do in the first version</p>
-            <h5>Module 30: Career and Entrepreneurship Opportunities (part 1)</h5>
+          <p class="practice"><strong data-hi="टूल में अभ्यास:">Practice in the tool:</strong></p>
+          <p data-hi="अपने चुने हुए प्रोजेक्ट की ज़रूरतों की सूची लिखिए, जिसमें हो कि उसे क्या करना है और">write the requirement list for your chosen project, with what it must do and</p>
+          <p data-hi="पहले संस्करण में क्या नहीं करना">what it will not do in the first version</p>
+            <h5 data-hi="मॉड्यूल 30: करियर और कारोबार के मौक़े (भाग 1)">Module 30: Career and Entrepreneurship Opportunities (part 1)</h5>
 <ul class="syllabus-list">
-            <li>career opportunities in AI-assisted development</li>
-            <li>freelancing using Vibe Coding</li>
-            <li>building websites for clients</li>
-            <li>developing applications for businesses</li>
-            <li>creating and selling digital products</li>
-            <li>starting a technology-based business</li>
-            <li>building SaaS products</li>
+            <li data-hi="AI की मदद वाले डेवलपमेंट में करियर के मौक़े">career opportunities in AI-assisted development</li>
+            <li data-hi="Vibe Coding से फ़्रीलांसिंग">freelancing using Vibe Coding</li>
+            <li data-hi="ग्राहकों के लिए वेबसाइट बनाना">building websites for clients</li>
+            <li data-hi="कारोबारों के लिए ऐप बनाना">developing applications for businesses</li>
+            <li data-hi="डिजिटल प्रोडक्ट बनाना और बेचना">creating and selling digital products</li>
+            <li data-hi="टेक्नोलॉजी पर आधारित कारोबार शुरू करना">starting a technology-based business</li>
+            <li data-hi="SaaS प्रोडक्ट बनाना">building SaaS products</li>
           </ul>
-          <p class="practice"><strong>Practice in the tool:</strong></p>
-          <p>write the one-page offer you would put to a client, with a price and a</p>
-          <p>delivery date, and the portfolio page that supports it</p>
-          <p class="practice"><strong>This week’s assessed work:</strong> <span>P4, The debugged application.</span></p>
-          <p>The brief, the deliverable and</p>
-          <p>the marking criteria are set out in full under The six projects.</p>
-            <h4>Week 11</h4>
-            <h5>Module 31: Career and Entrepreneurship Opportunities (part 2)</h5>
+          <p class="practice"><strong data-hi="टूल में अभ्यास:">Practice in the tool:</strong></p>
+          <p data-hi="वह एक पेज का ऑफ़र लिखिए जो आप किसी ग्राहक को देंगे, कीमत और">write the one-page offer you would put to a client, with a price and a</p>
+          <p data-hi="डिलीवरी की तारीख़ के साथ, और वह पोर्टफ़ोलियो पेज जो उसे सहारा दे">delivery date, and the portfolio page that supports it</p>
+          <p class="practice"><strong data-hi="इस हफ़्ते का मूल्यांकन वाला काम:">This week’s assessed work:</strong> <span data-hi="P4, डीबग किया हुआ ऐप।">P4, The debugged application.</span></p>
+          <p data-hi="काम, जमा करने की चीज़ और">The brief, the deliverable and</p>
+          <p data-hi="अंक देने के नियम छह प्रोजेक्ट वाले हिस्से में पूरे लिखे हैं।">the marking criteria are set out in full under The six projects.</p>
+            <h4 data-hi="हफ़्ता 11">Week 11</h4>
+            <h5 data-hi="मॉड्यूल 31: करियर और कारोबार के मौक़े (भाग 2)">Module 31: Career and Entrepreneurship Opportunities (part 2)</h5>
 <ul class="syllabus-list">
-            <li>understanding client requirements</li>
-            <li>project pricing and estimation</li>
-            <li>building a professional portfolio</li>
-            <li>finding freelance projects</li>
-            <li>creating a personal technology brand</li>
-            <li>opportunities for entrepreneurs with disabilities</li>
-            <li>building accessible products for the disability community</li>
+            <li data-hi="ग्राहक की ज़रूरतें समझना">understanding client requirements</li>
+            <li data-hi="प्रोजेक्ट की कीमत और समय का अंदाज़ा">project pricing and estimation</li>
+            <li data-hi="प्रोफ़ेशनल पोर्टफ़ोलियो बनाना">building a professional portfolio</li>
+            <li data-hi="फ़्रीलांस प्रोजेक्ट ढूँढना">finding freelance projects</li>
+            <li data-hi="अपना टेक्नोलॉजी ब्रांड बनाना">creating a personal technology brand</li>
+            <li data-hi="अक्षमता वाले कारोबारियों के लिए मौक़े">opportunities for entrepreneurs with disabilities</li>
+            <li data-hi="अक्षमता वाले समुदाय के लिए सुगम प्रोडक्ट बनाना">building accessible products for the disability community</li>
           </ul>
-          <p class="practice"><strong>Practice in the tool:</strong></p>
-          <p>price your last project three ways and record which the client would have</p>
-          <p>preferred and which paid you better</p>
-            <h5>Module 32: Integration: the application handed over</h5>
+          <p class="practice"><strong data-hi="टूल में अभ्यास:">Practice in the tool:</strong></p>
+          <p data-hi="अपने पिछले प्रोजेक्ट की कीमत तीन तरह से लगाइए और लिखिए कि ग्राहक को कौन">price your last project three ways and record which the client would have</p>
+          <p data-hi="बेहतर लगती और आपको किसमें ज़्यादा मिला">preferred and which paid you better</p>
+            <h5 data-hi="मॉड्यूल 32: इंटीग्रेशन: ऐप सौंपना">Module 32: Integration: the application handed over</h5>
 <ul class="syllabus-list">
-            <li>No new technique. The student finishes the final course project, runs the accessibility and error checks, deploys it, writes the documentation and presents it. Then the portfolio is assembled with the marked rubrics and a five-minute walkthrough is recorded</li>
+            <li data-hi="कोई नई तकनीक नहीं। छात्र आख़िरी कोर्स प्रोजेक्ट पूरा करता है, सुगम्यता और एरर की जाँच चलाता है, उसे डिप्लॉय करता है, दस्तावेज़ लिखता है और पेश करता है। फिर अंक देने के नियमों के साथ पोर्टफ़ोलियो तैयार होता है और पाँच मिनट का वॉकथ्रू रिकॉर्ड किया जाता है">No new technique. The student finishes the final course project, runs the accessibility and error checks, deploys it, writes the documentation and presents it. Then the portfolio is assembled with the marked rubrics and a five-minute walkthrough is recorded</li>
           </ul>
-          <p class="practice"><strong>Practice in the tool:</strong></p>
-          <p>finish the final project, deploy it, document it and present it</p>
-          <p class="practice"><strong>This week’s assessed work:</strong> <span>Exercise, the accessibility audit.</span></p>
-          <p>Run a full accessibility audit</p>
-          <p>on your own application with two screen readers and one automated checker, and record where the three disagree and which one you trust. Deliverable: A three-way audit record with a judgement. Marked on: All three tools are used; the disagreements are real; the judgement is argued.</p>
-            <h4>Week 12</h4>
-          <p class="practice"><strong>This week’s assessed work:</strong> <span>Exercise, the test list.</span></p>
-          <p>Write the test list you will run after every</p>
-          <p>change: every feature, what good looks like, and how you would know it broke. Run it once and record what it caught. Deliverable: A reusable test list and one run. Marked on: Every feature is covered; the run is real; something was caught.</p>
-            <h4>Week 13</h4>
-          <p class="practice"><strong>This week’s assessed work:</strong> <span>P5, The AI-powered feature.</span></p>
-          <p>The brief, the deliverable and the</p>
-          <p>marking criteria are set out in full under The six projects.</p>
-            <h4>Week 14</h4>
-          <p class="practice"><strong>This week’s assessed work:</strong> <span>Exercise, the deployment log.</span></p>
-          <p>Deploy your application and</p>
-          <p>record every error you hit and what fixed it, plus the monthly cost of keeping it live. Then push one change and prove the live site updated. Deliverable: A deployment log, a cost note and a live update. Marked on: The log is complete; the cost is measured; the update is visible.</p>
-            <h4>Week 15</h4>
-          <p class="practice"><strong>This week’s assessed work:</strong> <span>Exercise, the client offer.</span></p>
-          <p>Write the one-page offer you would</p>
-          <p>put to a client: what you would build, what it costs, when it would be ready, and what you would not include. Add the portfolio page that supports it. Deliverable: A one-page offer and a portfolio page. Marked on: The scope is clear; the price is defensible; the portfolio supports the claim.</p>
-            <h4>Week 16</h4>
-          <p class="practice"><strong>This week’s assessed work:</strong> <span>P6, The deployed product.</span></p>
-          <p>The brief, the deliverable and the</p>
-          <p>marking criteria are set out in full under The six projects.</p>
-          <h3 id="what-comes-next">What comes next</h3>
-          <p>Prompt Engineering goes deeper on the craft of instruction and is a natural companion. Python Complete is the route for anyone who wants to read and write the code rather than direct it. Freelancing Complete covers selling this work. This course does not repeat any of them.</p>
-          <p>Disclaimer</p>
-          <p>This course is for education. It is not advice, and nothing in it is a recommendation to act in any particular way. Every decision a student takes with what they learn here is their own. AI-generated code may contain errors or security vulnerabilities. Students must learn to review, test and validate applications before publishing them.</p>
-          <h3 id="special-accessibility-teaching-approach">Special accessibility teaching approach</h3>
+          <p class="practice"><strong data-hi="टूल में अभ्यास:">Practice in the tool:</strong></p>
+          <p data-hi="आख़िरी प्रोजेक्ट पूरा कीजिए, उसे डिप्लॉय कीजिए, उसका दस्तावेज़ लिखिए और पेश कीजिए">finish the final project, deploy it, document it and present it</p>
+          <p class="practice"><strong data-hi="इस हफ़्ते का मूल्यांकन वाला काम:">This week’s assessed work:</strong> <span data-hi="अभ्यास, सुगम्यता की जाँच।">Exercise, the accessibility audit.</span></p>
+          <p data-hi="अपने ऐप पर दो स्क्रीन रीडर और एक अपने आप जाँचने वाले टूल से">Run a full accessibility audit</p>
+          <p data-hi="पूरी सुगम्यता की जाँच कीजिए, और लिखिए कि तीनों कहाँ अलग-अलग बोलते हैं और आप किस पर भरोसा करते हैं। जमा करना है: तीन तरह की जाँच का हिसाब और उस पर अपना फ़ैसला। अंक इन पर: तीनों टूल इस्तेमाल हुए हैं; फ़र्क़ असली हैं; फ़ैसले का कारण बताया गया है।">on your own application with two screen readers and one automated checker, and record where the three disagree and which one you trust. Deliverable: A three-way audit record with a judgement. Marked on: All three tools are used; the disagreements are real; the judgement is argued.</p>
+            <h4 data-hi="हफ़्ता 12">Week 12</h4>
+          <p class="practice"><strong data-hi="इस हफ़्ते का मूल्यांकन वाला काम:">This week’s assessed work:</strong> <span data-hi="अभ्यास, जाँच-सूची।">Exercise, the test list.</span></p>
+          <p data-hi="वह जाँच-सूची लिखिए जो आप हर बदलाव के बाद">Write the test list you will run after every</p>
+          <p data-hi="चलाएँगे: हर सुविधा, अच्छा क्या दिखता है, और आपको कैसे पता चलेगा कि कुछ टूटा। उसे एक बार चलाइए और लिखिए कि उसने क्या पकड़ा। जमा करना है: दोबारा काम आने वाली जाँच-सूची और एक बार चलाना। अंक इन पर: हर सुविधा शामिल है; चलाना असली है; कुछ पकड़ा गया है।">change: every feature, what good looks like, and how you would know it broke. Run it once and record what it caught. Deliverable: A reusable test list and one run. Marked on: Every feature is covered; the run is real; something was caught.</p>
+            <h4 data-hi="हफ़्ता 13">Week 13</h4>
+          <p class="practice"><strong data-hi="इस हफ़्ते का मूल्यांकन वाला काम:">This week’s assessed work:</strong> <span data-hi="P5, AI वाली सुविधा।">P5, The AI-powered feature.</span></p>
+          <p data-hi="काम, जमा करने की चीज़ और">The brief, the deliverable and the</p>
+          <p data-hi="अंक देने के नियम छह प्रोजेक्ट वाले हिस्से में पूरे लिखे हैं।">marking criteria are set out in full under The six projects.</p>
+            <h4 data-hi="हफ़्ता 14">Week 14</h4>
+          <p class="practice"><strong data-hi="इस हफ़्ते का मूल्यांकन वाला काम:">This week’s assessed work:</strong> <span data-hi="अभ्यास, डिप्लॉयमेंट का हिसाब।">Exercise, the deployment log.</span></p>
+          <p data-hi="अपना ऐप डिप्लॉय कीजिए और">Deploy your application and</p>
+          <p data-hi="हर एरर लिखिए जो आया और उसे किसने ठीक किया, साथ में उसे लाइव रखने का महीने का ख़र्च। फिर एक बदलाव पुश कीजिए और साबित कीजिए कि लाइव साइट अपडेट हुई। जमा करना है: डिप्लॉयमेंट का हिसाब, ख़र्च की टिप्पणी और एक लाइव अपडेट। अंक इन पर: हिसाब पूरा है; ख़र्च मापा गया है; अपडेट दिखता है।">record every error you hit and what fixed it, plus the monthly cost of keeping it live. Then push one change and prove the live site updated. Deliverable: A deployment log, a cost note and a live update. Marked on: The log is complete; the cost is measured; the update is visible.</p>
+            <h4 data-hi="हफ़्ता 15">Week 15</h4>
+          <p class="practice"><strong data-hi="इस हफ़्ते का मूल्यांकन वाला काम:">This week’s assessed work:</strong> <span data-hi="अभ्यास, ग्राहक को ऑफ़र।">Exercise, the client offer.</span></p>
+          <p data-hi="वह एक पेज का ऑफ़र लिखिए जो आप किसी">Write the one-page offer you would</p>
+          <p data-hi="ग्राहक को देंगे: आप क्या बनाएँगे, उसका ख़र्च क्या होगा, वह कब तैयार होगा, और उसमें क्या शामिल नहीं होगा। वह पोर्टफ़ोलियो पेज जोड़िए जो उसे सहारा दे। जमा करना है: एक पेज का ऑफ़र और एक पोर्टफ़ोलियो पेज। अंक इन पर: दायरा साफ़ है; कीमत का आधार है; पोर्टफ़ोलियो दावे को सहारा देता है।">put to a client: what you would build, what it costs, when it would be ready, and what you would not include. Add the portfolio page that supports it. Deliverable: A one-page offer and a portfolio page. Marked on: The scope is clear; the price is defensible; the portfolio supports the claim.</p>
+            <h4 data-hi="हफ़्ता 16">Week 16</h4>
+          <p class="practice"><strong data-hi="इस हफ़्ते का मूल्यांकन वाला काम:">This week’s assessed work:</strong> <span data-hi="P6, डिप्लॉय किया हुआ प्रोडक्ट।">P6, The deployed product.</span></p>
+          <p data-hi="काम, जमा करने की चीज़ और">The brief, the deliverable and the</p>
+          <p data-hi="अंक देने के नियम छह प्रोजेक्ट वाले हिस्से में पूरे लिखे हैं।">marking criteria are set out in full under The six projects.</p>
+          <h3 id="what-comes-next" data-hi="आगे क्या">What comes next</h3>
+          <p data-hi="Prompt Engineering निर्देश देने के हुनर को और गहराई से सिखाता है और सही साथी है। जो कोड लिखवाने के बजाय ख़ुद पढ़ना और लिखना चाहते हैं, उनके लिए Python Complete रास्ता है। Freelancing Complete यह काम बेचना सिखाता है। यह कोर्स इनमें से कुछ नहीं दोहराता।">Prompt Engineering goes deeper on the craft of instruction and is a natural companion. Python Complete is the route for anyone who wants to read and write the code rather than direct it. Freelancing Complete covers selling this work. This course does not repeat any of them.</p>
+          <p data-hi="अस्वीकरण">Disclaimer</p>
+          <p data-hi="यह कोर्स पढ़ाई के लिए है। यह सलाह नहीं है, और इसमें कुछ भी किसी ख़ास तरह से काम करने की सिफ़ारिश नहीं है। छात्र यहाँ से जो सीखकर जो भी फ़ैसला लेता है, वह उसका अपना है। AI से बने कोड में ग़लतियाँ या सुरक्षा की कमज़ोरियाँ हो सकती हैं। छात्रों को ऐप पब्लिश करने से पहले उसे देखना, जाँचना और परखना सीखना चाहिए।">This course is for education. It is not advice, and nothing in it is a recommendation to act in any particular way. Every decision a student takes with what they learn here is their own. AI-generated code may contain errors or security vulnerabilities. Students must learn to review, test and validate applications before publishing them.</p>
+          <h3 id="special-accessibility-teaching-approach" data-hi="सुगम्यता सिखाने का ख़ास तरीक़ा">Special accessibility teaching approach</h3>
 <ul class="syllabus-list">
-            <li>Keyboard-first instruction for every practical activity.</li>
-            <li>Screen-reader-friendly learning materials.</li>
-            <li>Step-by-step verbal explanations.</li>
-            <li>Accessible coding platforms wherever possible.</li>
-            <li>AI-generated code explained in simple language.</li>
-            <li>No activity that depends on a mouse.</li>
-            <li>Practical exercises with real-world examples.</li>
-            <li>Low-vision-friendly text, layouts and contrast.</li>
-            <li>Recorded explanations and accessible notes.</li>
-            <li>Flexible learning activities for learners with different disabilities.</li>
+            <li data-hi="हर प्रैक्टिकल काम कीबोर्ड से सिखाया जाता है।">Keyboard-first instruction for every practical activity.</li>
+            <li data-hi="स्क्रीन रीडर से चलने वाली पढ़ाई की सामग्री।">Screen-reader-friendly learning materials.</li>
+            <li data-hi="एक-एक कदम बोलकर समझाना।">Step-by-step verbal explanations.</li>
+            <li data-hi="जहाँ हो सके, सुगम कोडिंग प्लेटफ़ॉर्म।">Accessible coding platforms wherever possible.</li>
+            <li data-hi="AI से बने कोड को सादी भाषा में समझाना।">AI-generated code explained in simple language.</li>
+            <li data-hi="कोई काम माउस पर निर्भर नहीं।">No activity that depends on a mouse.</li>
+            <li data-hi="असली दुनिया के उदाहरणों वाले प्रैक्टिकल अभ्यास।">Practical exercises with real-world examples.</li>
+            <li data-hi="कम दृष्टि वालों के लिए ठीक टेक्स्ट, लेआउट और कंट्रास्ट।">Low-vision-friendly text, layouts and contrast.</li>
+            <li data-hi="रिकॉर्ड की हुई समझाइश और सुगम नोट्स।">Recorded explanations and accessible notes.</li>
+            <li data-hi="अलग-अलग अक्षमताओं वाले छात्रों के लिए लचीले काम।">Flexible learning activities for learners with different disabilities.</li>
           </ul>
       <div class="enrol-block">
         <h2 id="enrol-on-this-course-2" class="enrol-heading" data-hi="इस कोर्स में दाख़िला">Enrol on this course</h2>
@@ -739,123 +746,123 @@
           <li><span class="format-name" data-hi="रिकॉर्डेड">Recorded</span> <span class="format-price"><span class="visually-hidden" data-hi="रुपये ">Rupees </span><span aria-hidden="true" data-hi="रु ">Rs&nbsp;</span>5,000</span></li>
         </ul>
         <ul class="enrol-facts" role="list">
-          <li><span class="fact-label" data-hi="कुल घंटे">Total hours</span> <span class="fact-value">about 255 hours of student work, of which 80 are live class hours</span></li>
-          <li><span class="fact-label" data-hi="क्लास">Classes</span> <span class="fact-value">five one-hour classes a week, Monday to Friday, so 5 live hours a week</span></li>
-          <li><span class="fact-label" data-hi="मॉड्यूल">Modules</span> <span class="fact-value">32, two modules a week</span></li>
-          <li><span class="fact-label" data-hi="क्लास का आकार">Class size</span> <span class="fact-value">12 to 15 students</span></li>
-          <li><span class="fact-label" data-hi="कोर्सवर्क">Coursework</span> <span class="fact-value">one piece of assessed work every week and six projects</span></li>
+          <li><span class="fact-label" data-hi="कुल घंटे">Total hours</span> <span class="fact-value" data-hi="लगभग 255 घंटे का छात्र-कार्य, जिसमें 80 घंटे लाइव क्लास के हैं">about 255 hours of student work, of which 80 are live class hours</span></li>
+          <li><span class="fact-label" data-hi="क्लास">Classes</span> <span class="fact-value" data-hi="हफ़्ते में पाँच एक घंटे की क्लास, सोमवार से शुक्रवार, यानी हफ़्ते में 5 लाइव घंटे">five one-hour classes a week, Monday to Friday, so 5 live hours a week</span></li>
+          <li><span class="fact-label" data-hi="मॉड्यूल">Modules</span> <span class="fact-value" data-hi="32, हफ़्ते में दो मॉड्यूल">32, two modules a week</span></li>
+          <li><span class="fact-label" data-hi="क्लास का आकार">Class size</span> <span class="fact-value" data-hi="12 से 15 छात्र">12 to 15 students</span></li>
+          <li><span class="fact-label" data-hi="कोर्सवर्क">Coursework</span> <span class="fact-value" data-hi="हर हफ़्ते मूल्यांकन वाला एक काम और छह प्रोजेक्ट">one piece of assessed work every week and six projects</span></li>
         </ul>
           <p class="enrol-status" data-hi="यह कोर्स अभी खुला है।">This course is open now.</p>
           <p class="enrol-action"><a class="button" href="https://docs.google.com/forms/d/e/1FAIpQLSdNVCs5HFpzv0Tp7RQEWMUuMq0UYc9gA-TileQ_kd0VLTt6FA/viewform?usp=pp_url&amp;entry.47087026=Vibe+Coding" rel="noopener" data-hi="Vibe Coding में दाख़िला लें">Enrol in Vibe Coding</a></p>
         <p class="enrol-email"><span data-hi="या ईमेल कीजिए ">Or email </span><a href="mailto:accessiblestudyhub@gmail.com">accessiblestudyhub@gmail.com</a><span data-hi=" और हम आपको जवाब देंगे।"> and we will answer.</span></p>
       </div>
-          <p class="back-to-contents"><a href="#on-this-page">Back to contents</a></p>
+          <p class="back-to-contents"><a href="#on-this-page" data-hi="विषय-सूची पर वापस">Back to contents</a></p>
         </div>
         <div class="tabpanel" role="tabpanel" id="panel-content" aria-labelledby="tab-content" tabindex="0">
-          <h2 id="content">Content</h2>
-          <p>Nothing is listed under this heading for this course yet.</p>
-          <p class="back-to-contents"><a href="#on-this-page">Back to contents</a></p>
+          <h2 id="content" data-hi="सामग्री">Content</h2>
+          <p data-hi="इस कोर्स में इस शीर्षक के नीचे अभी कुछ नहीं है।">Nothing is listed under this heading for this course yet.</p>
+          <p class="back-to-contents"><a href="#on-this-page" data-hi="विषय-सूची पर वापस">Back to contents</a></p>
         </div>
         <div class="tabpanel" role="tabpanel" id="panel-projects" aria-labelledby="tab-projects" tabindex="0">
-          <h2 id="projects">Projects</h2>
-          <h3 id="the-six-projects">The six projects</h3>
-          <p>The six projects are a ladder. Each one removes a support and adds a demand, and the six together become the portfolio an employer sees.</p>
-          <p class="practice"><strong>P1:</strong> <span>The first page</span></p>
-          <p>Set in week 2. Due at the end of week 1. Build and publish a personal portfolio page from prompts alone: a heading that says who you are, what you do and how to reach you, one image with alt text, and a contact link. Then open it on a phone and read it with a screen reader. Hand in the address and a note on what the AI got wrong first time.</p>
+          <h2 id="projects" data-hi="प्रोजेक्ट">Projects</h2>
+          <h3 id="the-six-projects" data-hi="छह प्रोजेक्ट">The six projects</h3>
+          <p data-hi="छह प्रोजेक्ट एक सीढ़ी की तरह हैं। हर एक में सहारा एक कदम कम होता है और माँग एक कदम बढ़ती है, और छहों मिलकर वह पोर्टफ़ोलियो बनते हैं जो नियोक्ता देखता है।">The six projects are a ladder. Each one removes a support and adds a demand, and the six together become the portfolio an employer sees.</p>
+          <p class="practice"><strong data-hi="P1:">P1:</strong> <span data-hi="पहला पेज">The first page</span></p>
+          <p data-hi="हफ़्ता 2 में दिया जाता है। हफ़्ता 1 के अंत तक जमा करना है। सिर्फ़ प्रॉम्प्ट से अपना निजी पोर्टफ़ोलियो पेज बनाइए और पब्लिश कीजिए: एक हेडिंग जो बताए कि आप कौन हैं, क्या करते हैं और आप तक कैसे पहुँचें, alt text वाली एक तस्वीर, और एक संपर्क लिंक। फिर उसे फ़ोन पर खोलिए और स्क्रीन रीडर से पढ़िए। पता और एक टिप्पणी जमा कीजिए कि AI पहली बार में कहाँ ग़लत हुआ।">Set in week 2. Due at the end of week 1. Build and publish a personal portfolio page from prompts alone: a heading that says who you are, what you do and how to reach you, one image with alt text, and a contact link. Then open it on a phone and read it with a screen reader. Hand in the address and a note on what the AI got wrong first time.</p>
 <ul class="syllabus-list">
-            <li>Deliverable: A published page and a note on the first failure.</li>
-            <li>Marked on: The page loads; alt text is meaningful; the note names a real failure.</li>
-            <li>Time: 3 hours.</li>
+            <li data-hi="जमा करना है: पब्लिश किया हुआ पेज और पहली ग़लती पर टिप्पणी।">Deliverable: A published page and a note on the first failure.</li>
+            <li data-hi="अंक इन पर: पेज खुलता है; alt text के मायने हैं; टिप्पणी किसी असली ग़लती का नाम लेती है।">Marked on: The page loads; alt text is meaningful; the note names a real failure.</li>
+            <li data-hi="समय: 3 घंटे।">Time: 3 hours.</li>
           </ul>
-          <p class="practice"><strong>P2:</strong> <span>The accessible page</span></p>
-          <p>Set in week 4. Due at the end of week 2. Take the page from week 1 and rebuild it to the accessibility standard: semantic HTML, headings in order, labelled form fields, keyboard access throughout, visible focus, and contrast that passes. Run a screen reader and a checker over it and fix five faults. Hand in the page and the fault record.</p>
+          <p class="practice"><strong data-hi="P2:">P2:</strong> <span data-hi="सुगम पेज">The accessible page</span></p>
+          <p data-hi="हफ़्ता 4 में दिया जाता है। हफ़्ता 2 के अंत तक जमा करना है। हफ़्ता 1 के पेज को लीजिए और उसे सुगम्यता के हिसाब से दोबारा बनाइए: अर्थ वाला HTML, क्रम में हेडिंग, लेबल वाले फ़ॉर्म खाने, हर जगह कीबोर्ड की पहुँच, दिखता हुआ फ़ोकस, और पास होने वाला कंट्रास्ट। उस पर स्क्रीन रीडर और एक जाँचने वाला टूल चलाइए और पाँच गड़बड़ियाँ ठीक कीजिए। पेज और गड़बड़ियों का हिसाब जमा कीजिए।">Set in week 4. Due at the end of week 2. Take the page from week 1 and rebuild it to the accessibility standard: semantic HTML, headings in order, labelled form fields, keyboard access throughout, visible focus, and contrast that passes. Run a screen reader and a checker over it and fix five faults. Hand in the page and the fault record.</p>
 <ul class="syllabus-list">
-            <li>Deliverable: An accessible page and a five-fault record.</li>
-            <li>Marked on: Every fault is real and fixed; keyboard access works; the record shows before and after.</li>
-            <li>Time: 3.5 hours.</li>
+            <li data-hi="जमा करना है: सुगम पेज और पाँच गड़बड़ियों का हिसाब।">Deliverable: An accessible page and a five-fault record.</li>
+            <li data-hi="अंक इन पर: हर गड़बड़ी असली है और ठीक हुई है; कीबोर्ड से पहुँच चलती है; हिसाब पहले और बाद दिखाता है।">Marked on: Every fault is real and fixed; keyboard access works; the record shows before and after.</li>
+            <li data-hi="समय: 3.5 घंटे।">Time: 3.5 hours.</li>
           </ul>
-          <p class="practice"><strong>P3:</strong> <span>The application with a login</span></p>
-          <p>Set in week 7. Due at the end of week 3. Build a small web application with a registration page, a login, a dashboard and one data-entry form that stores what is entered and reads it back. Use AI for each part, and keep a log of every prompt that produced code you kept. Hand in the working application and the prompt log.</p>
+          <p class="practice"><strong data-hi="P3:">P3:</strong> <span data-hi="लॉगिन वाला ऐप">The application with a login</span></p>
+          <p data-hi="हफ़्ता 7 में दिया जाता है। हफ़्ता 3 के अंत तक जमा करना है। एक छोटा वेब ऐप बनाइए जिसमें रजिस्ट्रेशन पेज, एक लॉगिन, एक डैशबोर्ड और एक डेटा भरने वाला फ़ॉर्म हो जो भरी हुई जानकारी सहेजे और वापस पढ़े। हर हिस्से के लिए AI का इस्तेमाल कीजिए, और हर उस प्रॉम्प्ट का हिसाब रखिए जिससे कोड मिला जो आपने रखा। चलता हुआ ऐप और प्रॉम्प्ट का हिसाब जमा कीजिए।">Set in week 7. Due at the end of week 3. Build a small web application with a registration page, a login, a dashboard and one data-entry form that stores what is entered and reads it back. Use AI for each part, and keep a log of every prompt that produced code you kept. Hand in the working application and the prompt log.</p>
 <ul class="syllabus-list">
-            <li>Deliverable: A working application with a login and stored data.</li>
-            <li>Marked on: Registration and login work; data persists; the prompt log is honest.</li>
-            <li>Time: 4 hours.</li>
+            <li data-hi="जमा करना है: लॉगिन और सहेजा हुआ डेटा वाला चलता ऐप।">Deliverable: A working application with a login and stored data.</li>
+            <li data-hi="अंक इन पर: रजिस्ट्रेशन और लॉगिन चलते हैं; डेटा बना रहता है; प्रॉम्प्ट का हिसाब सच्चा है।">Marked on: Registration and login work; data persists; the prompt log is honest.</li>
+            <li data-hi="समय: 4 घंटे।">Time: 4 hours.</li>
           </ul>
-          <p class="practice"><strong>P4:</strong> <span>The debugged application</span></p>
-          <p>Set in week 10. Due at the end of week 4. Break your application on purpose in three ways: a syntax error, a runtime error and a logical error. Find each from the error message, explain it in plain words, fix it, and say how you would have prevented it. Hand in the three fault reports.</p>
+          <p class="practice"><strong data-hi="P4:">P4:</strong> <span data-hi="डीबग किया हुआ ऐप">The debugged application</span></p>
+          <p data-hi="हफ़्ता 10 में दिया जाता है। हफ़्ता 4 के अंत तक जमा करना है। अपने ऐप को जान-बूझकर तीन तरह से बिगाड़िए: एक syntax एरर, एक runtime एरर और एक logical एरर। हर एक को एरर मैसेज से ढूँढिए, सादे शब्दों में समझाइए, ठीक कीजिए, और बताइए कि आप उसे रोक कैसे सकते थे। तीनों गड़बड़ियों की रिपोर्ट जमा कीजिए।">Set in week 10. Due at the end of week 4. Break your application on purpose in three ways: a syntax error, a runtime error and a logical error. Find each from the error message, explain it in plain words, fix it, and say how you would have prevented it. Hand in the three fault reports.</p>
 <ul class="syllabus-list">
-            <li>Deliverable: Three fault reports with the fix and the prevention.</li>
-            <li>Marked on: All three kinds are covered; the explanations are plain; the prevention is practical.</li>
-            <li>Time: 3.5 hours.</li>
+            <li data-hi="जमा करना है: तीनों गड़बड़ियों की रिपोर्ट, ठीक करने और रोकने के तरीक़े के साथ।">Deliverable: Three fault reports with the fix and the prevention.</li>
+            <li data-hi="अंक इन पर: तीनों तरह की ग़लतियाँ शामिल हैं; समझाना सादा है; रोकना काम का है।">Marked on: All three kinds are covered; the explanations are plain; the prevention is practical.</li>
+            <li data-hi="समय: 3.5 घंटे।">Time: 3.5 hours.</li>
           </ul>
-          <p class="practice"><strong>P5:</strong> <span>The AI-powered feature</span></p>
-          <p>Set in week 13. Due at the end of week 5. Add one AI feature to the application through an API: a summary, a chatbot or a document reader. Keep the key out of the code, handle the failure when the API is down or over its limit, and test it with ten inputs. Hand in the feature, the ten tests and a note on what it cost to run.</p>
+          <p class="practice"><strong data-hi="P5:">P5:</strong> <span data-hi="AI वाली सुविधा">The AI-powered feature</span></p>
+          <p data-hi="हफ़्ता 13 में दिया जाता है। हफ़्ता 5 के अंत तक जमा करना है। ऐप में API से एक AI सुविधा जोड़िए: एक सार, एक चैटबॉट या एक दस्तावेज़ पढ़ने वाला टूल। key को कोड से बाहर रखिए, API के बंद होने या सीमा पार होने पर गड़बड़ी सँभालिए, और उसे दस इनपुट से जाँचिए। सुविधा, दस जाँच और उसे चलाने के ख़र्च की टिप्पणी जमा कीजिए।">Set in week 13. Due at the end of week 5. Add one AI feature to the application through an API: a summary, a chatbot or a document reader. Keep the key out of the code, handle the failure when the API is down or over its limit, and test it with ten inputs. Hand in the feature, the ten tests and a note on what it cost to run.</p>
 <ul class="syllabus-list">
-            <li>Deliverable: A working AI feature, ten tests and a cost note.</li>
-            <li>Marked on: The key is not in the code; failures are handled; the cost is measured.</li>
-            <li>Time: 4 hours.</li>
+            <li data-hi="जमा करना है: चलती हुई AI सुविधा, दस जाँच और ख़र्च की टिप्पणी।">Deliverable: A working AI feature, ten tests and a cost note.</li>
+            <li data-hi="अंक इन पर: key कोड में नहीं है; गड़बड़ियाँ सँभाली गई हैं; ख़र्च मापा गया है।">Marked on: The key is not in the code; failures are handled; the cost is measured.</li>
+            <li data-hi="समय: 4 घंटे।">Time: 4 hours.</li>
           </ul>
-          <p class="practice"><strong>P6:</strong> <span>The deployed product</span></p>
-          <p>Set in week 16. Set in the last module, due within ten days of the course ending. Deliver the final course project: one complete working application with a problem statement, requirements, the AI-generated structure, a frontend, a backend and database where it needs one, accessibility testing, debugging, deployment, documentation and a presentation. Record a five-minute walkthrough for someone who will maintain it. Hand in the repository, the live address, the documentation and the recording.</p>
+          <p class="practice"><strong data-hi="P6:">P6:</strong> <span data-hi="डिप्लॉय किया हुआ प्रोडक्ट">The deployed product</span></p>
+          <p data-hi="हफ़्ता 16 में दिया जाता है। आख़िरी मॉड्यूल में दिया जाता है, और कोर्स ख़त्म होने के दस दिन के अंदर जमा करना है। आख़िरी कोर्स प्रोजेक्ट दीजिए: एक पूरा चलता हुआ ऐप, जिसमें समस्या का बयान, ज़रूरतें, AI से बना ढाँचा, एक frontend, और जहाँ ज़रूरत हो वहाँ backend और डेटाबेस, सुगम्यता की जाँच, डीबगिंग, डिप्लॉयमेंट, दस्तावेज़ और एक प्रेज़ेंटेशन हो। जो इसे आगे सँभालेगा उसके लिए पाँच मिनट का वॉकथ्रू रिकॉर्ड कीजिए। रिपॉज़िटरी, लाइव पता, दस्तावेज़ और रिकॉर्डिंग जमा कीजिए।">Set in week 16. Set in the last module, due within ten days of the course ending. Deliver the final course project: one complete working application with a problem statement, requirements, the AI-generated structure, a frontend, a backend and database where it needs one, accessibility testing, debugging, deployment, documentation and a presentation. Record a five-minute walkthrough for someone who will maintain it. Hand in the repository, the live address, the documentation and the recording.</p>
 <ul class="syllabus-list">
-            <li>Deliverable: A deployed application, documentation and a five-minute recording.</li>
-            <li>Marked on: It runs in public; a visually impaired user can operate it; the documentation would let someone else take it on.</li>
-            <li>Time: 6 hours.</li>
+            <li data-hi="जमा करना है: डिप्लॉय किया हुआ ऐप, दस्तावेज़ और पाँच मिनट की रिकॉर्डिंग।">Deliverable: A deployed application, documentation and a five-minute recording.</li>
+            <li data-hi="अंक इन पर: यह सबके सामने चलता है; दृष्टिबाधित यूज़र इसे चला सकता है; दस्तावेज़ से कोई दूसरा इसे आगे ले सके।">Marked on: It runs in public; a visually impaired user can operate it; the documentation would let someone else take it on.</li>
+            <li data-hi="समय: 6 घंटे।">Time: 6 hours.</li>
           </ul>
-          <h3 id="final-course-project">Final course project</h3>
-          <p>Every student builds one complete working application using AI-assisted development, alone or with one other student. It must include:</p>
+          <h3 id="final-course-project" data-hi="कोर्स का आख़िरी प्रोजेक्ट">Final course project</h3>
+          <p data-hi="हर छात्र AI की मदद से एक पूरा चलता हुआ ऐप बनाता है, अकेले या एक और छात्र के साथ। उसमें ये होना चाहिए:">Every student builds one complete working application using AI-assisted development, alone or with one other student. It must include:</p>
 <ul class="syllabus-list">
-            <li>a clearly defined problem statement;</li>
-            <li>application planning and requirements;</li>
-            <li>AI-generated application structure;</li>
-            <li>frontend development;</li>
-            <li>backend and database integration where the application needs it;</li>
-            <li>accessibility testing;</li>
-            <li>error identification and debugging;</li>
-            <li>application deployment;</li>
-            <li>project documentation;</li>
-            <li>a final presentation of the project.</li>
+            <li data-hi="समस्या का साफ़ लिखा हुआ बयान;">a clearly defined problem statement;</li>
+            <li data-hi="ऐप की योजना और ज़रूरतें;">application planning and requirements;</li>
+            <li data-hi="AI से बना ऐप का ढाँचा;">AI-generated application structure;</li>
+            <li data-hi="frontend डेवलपमेंट;">frontend development;</li>
+            <li data-hi="backend और डेटाबेस जोड़ना, जहाँ ऐप को उसकी ज़रूरत हो;">backend and database integration where the application needs it;</li>
+            <li data-hi="सुगम्यता की जाँच;">accessibility testing;</li>
+            <li data-hi="ग़लतियाँ पहचानना और डीबग करना;">error identification and debugging;</li>
+            <li data-hi="ऐप डिप्लॉय करना;">application deployment;</li>
+            <li data-hi="प्रोजेक्ट का दस्तावेज़;">project documentation;</li>
+            <li data-hi="प्रोजेक्ट का अंतिम प्रेज़ेंटेशन।">a final presentation of the project.</li>
           </ul>
-          <p class="back-to-contents"><a href="#on-this-page">Back to contents</a></p>
+          <p class="back-to-contents"><a href="#on-this-page" data-hi="विषय-सूची पर वापस">Back to contents</a></p>
         </div>
         <div class="tabpanel" role="tabpanel" id="panel-assignments" aria-labelledby="tab-assignments" tabindex="0">
-          <h2 id="assignments">Assignments</h2>
-          <h3 id="assessment-and-certificate">Assessment and certificate</h3>
-          <p>Weights:</p>
+          <h2 id="assignments" data-hi="असाइनमेंट">Assignments</h2>
+          <h3 id="assessment-and-certificate" data-hi="आकलन और सर्टिफ़िकेट">Assessment and certificate</h3>
+          <p data-hi="भार:">Weights:</p>
 <ul class="syllabus-list">
-            <li>Coursework, meaning the six projects and the weekly work: 40 percent.</li>
-            <li>Final practical, a task done live or recorded with a time limit: 30 percent.</li>
-            <li>Spoken walkthrough and questions on one project: 20 percent.</li>
-            <li>Attendance and participation: 10 percent.</li>
+            <li data-hi="कोर्सवर्क, यानी छह प्रोजेक्ट और हर हफ़्ते का काम: 40 प्रतिशत।">Coursework, meaning the six projects and the weekly work: 40 percent.</li>
+            <li data-hi="अंतिम प्रैक्टिकल, समय की सीमा में लाइव या रिकॉर्ड करके किया गया काम: 30 प्रतिशत।">Final practical, a task done live or recorded with a time limit: 30 percent.</li>
+            <li data-hi="एक प्रोजेक्ट पर बोलकर किया गया वॉकथ्रू और उस पर सवाल: 20 प्रतिशत।">Spoken walkthrough and questions on one project: 20 percent.</li>
+            <li data-hi="हाज़िरी और भागीदारी: 10 प्रतिशत।">Attendance and participation: 10 percent.</li>
           </ul>
-          <p>The pass rule:</p>
+          <p data-hi="पास होने का नियम:">The pass rule:</p>
 <ul class="syllabus-list">
-            <li>40 percent or more overall, and</li>
-            <li>at least 40 percent on the final practical, and</li>
-            <li>all six projects submitted.</li>
+            <li data-hi="कुल मिलाकर 40 प्रतिशत या ज़्यादा, और">40 percent or more overall, and</li>
+            <li data-hi="अंतिम प्रैक्टिकल में कम से कम 40 प्रतिशत, और">at least 40 percent on the final practical, and</li>
+            <li data-hi="छहों प्रोजेक्ट जमा किए गए हों।">all six projects submitted.</li>
           </ul>
-          <p>Grades: Pass 40 to 54. Merit 55 to 69. Distinction 70 and above. The score is printed on the certificate, not only the grade. Feedback is spoken and comes within three days of each piece of work. The final practical is a 60-minute unseen task: given a one-line description of a small tool, write the prompt, produce a working first version, and name the two accessibility checks you would run before showing it to anyone. The certificate states the course name and level, the length and total hours, the date of completion, the overall score and grade, the assessment method in one line, the six project titles, a certificate ID, and the address accessiblestudyhub@gmail.com for an employer to verify it.</p>
-          <p>Accessibility</p>
+          <p data-hi="ग्रेड: पास 40 से 54। मेरिट 55 से 69। डिस्टिंक्शन 70 और उससे ऊपर। सर्टिफ़िकेट पर सिर्फ़ ग्रेड नहीं, अंक भी छपते हैं। टिप्पणी बोलकर दी जाती है और हर काम के तीन दिन के अंदर आती है। अंतिम प्रैक्टिकल 60 मिनट का बिना देखा हुआ काम है: एक छोटे टूल का एक पंक्ति में बयान मिलने पर प्रॉम्प्ट लिखिए, चलता हुआ पहला संस्करण बनाइए, और उन दो सुगम्यता जाँचों के नाम बताइए जो आप किसी को दिखाने से पहले चलाएँगे। सर्टिफ़िकेट पर कोर्स का नाम और स्तर, अवधि और कुल घंटे, पूरा होने की तारीख़, कुल अंक और ग्रेड, एक पंक्ति में आकलन का तरीक़ा, छहों प्रोजेक्ट के नाम, सर्टिफ़िकेट की एक आईडी, और नियोक्ता के जाँचने के लिए accessiblestudyhub@gmail.com लिखा होता है।">Grades: Pass 40 to 54. Merit 55 to 69. Distinction 70 and above. The score is printed on the certificate, not only the grade. Feedback is spoken and comes within three days of each piece of work. The final practical is a 60-minute unseen task: given a one-line description of a small tool, write the prompt, produce a working first version, and name the two accessibility checks you would run before showing it to anyone. The certificate states the course name and level, the length and total hours, the date of completion, the overall score and grade, the assessment method in one line, the six project titles, a certificate ID, and the address accessiblestudyhub@gmail.com for an employer to verify it.</p>
+          <p data-hi="सुगम्यता">Accessibility</p>
 <ul class="syllabus-list">
-            <li>The screen reader is on from the first minute of the first class. No lesson begins with “look at the screen”.</li>
-            <li>NVDA is the default; the JAWS route is given wherever the keys or the announcements differ.</li>
-            <li>Every task is keyboard only, taught as keys named aloud in order.</li>
-            <li>The student is taught to hear the context: the page title, the form field or button that has focus, and whether the code is in the editor or the preview.</li>
-            <li>Every handout is a tagged PDF or a Word file with real headings. Every chart, image or diagram that carries meaning has alt text, and the course teaches the student to write it.</li>
-            <li>Versions are pinned: Windows 11, NVDA 2024 or later, Chrome or Edge current version, an AI assistant account that can write code.</li>
-            <li>Extra time of 25 percent is given in every assessment by default, and more on request.</li>
-            <li>The final practical is done in the tool itself, with the examiner hearing the screen reader output. No task needs a mouse, colour, drag and drop, or an image-only question.</li>
-            <li>Class recordings and a written summary of each class are provided.</li>
+            <li data-hi="स्क्रीन रीडर पहली क्लास के पहले मिनट से चालू है। कोई पाठ “स्क्रीन देखिए” से शुरू नहीं होता।">The screen reader is on from the first minute of the first class. No lesson begins with “look at the screen”.</li>
+            <li data-hi="डिफ़ॉल्ट NVDA है; जहाँ कुंजियाँ या घोषणाएँ अलग हैं वहाँ JAWS का रास्ता दिया जाता है।">NVDA is the default; the JAWS route is given wherever the keys or the announcements differ.</li>
+            <li data-hi="हर काम सिर्फ़ कीबोर्ड से है, कुंजियाँ क्रम से बोलकर सिखाई जाती हैं।">Every task is keyboard only, taught as keys named aloud in order.</li>
+            <li data-hi="छात्र को आस-पास की बात सुनकर समझना सिखाया जाता है: पेज का शीर्षक, जिस फ़ॉर्म खाने या बटन पर फ़ोकस है, और यह कि कोड एडिटर में है या प्रीव्यू में।">The student is taught to hear the context: the page title, the form field or button that has focus, and whether the code is in the editor or the preview.</li>
+            <li data-hi="हर हैंडआउट टैग किया हुआ PDF या असली हेडिंग वाली Word फ़ाइल है। हर chart, तस्वीर या डायग्राम जिसमें कोई अर्थ है, उसका alt text होता है, और कोर्स छात्र को वह लिखना सिखाता है।">Every handout is a tagged PDF or a Word file with real headings. Every chart, image or diagram that carries meaning has alt text, and the course teaches the student to write it.</li>
+            <li data-hi="वर्ज़न तय हैं: Windows 11, NVDA 2024 या उसके बाद का, Chrome या Edge का मौजूदा वर्ज़न, एक AI असिस्टेंट अकाउंट जो कोड लिख सके।">Versions are pinned: Windows 11, NVDA 2024 or later, Chrome or Edge current version, an AI assistant account that can write code.</li>
+            <li data-hi="हर आकलन में डिफ़ॉल्ट रूप से 25 प्रतिशत अतिरिक्त समय दिया जाता है, और माँगने पर उससे ज़्यादा।">Extra time of 25 percent is given in every assessment by default, and more on request.</li>
+            <li data-hi="अंतिम प्रैक्टिकल टूल में ही किया जाता है, परीक्षक स्क्रीन रीडर का आउटपुट सुनता रहता है। किसी काम में माउस, रंग, ड्रैग और ड्रॉप, या सिर्फ़ तस्वीर वाला सवाल नहीं होता।">The final practical is done in the tool itself, with the examiner hearing the screen reader output. No task needs a mouse, colour, drag and drop, or an image-only question.</li>
+            <li data-hi="क्लास की रिकॉर्डिंग और हर क्लास का लिखित सार दिया जाता है।">Class recordings and a written summary of each class are provided.</li>
           </ul>
-          <p>Accessible Study Hub exists to teach this subject to visually impaired people, low vision people and people with disabilities. Every class in this course is built so that a visually impaired or low vision student can follow it from the first minute without asking for an exception: the screen reader is on, the keyboard does the work, and the material is written to be heard.</p>
-          <p class="back-to-contents"><a href="#on-this-page">Back to contents</a></p>
+          <p data-hi="Accessible Study Hub इस विषय को दृष्टिबाधित लोगों, कम दृष्टि वाले लोगों और अक्षमता वाले लोगों को पढ़ाने के लिए है। इस कोर्स की हर क्लास ऐसे बनाई गई है कि दृष्टिबाधित या कम दृष्टि वाला छात्र पहले मिनट से बिना कोई छूट माँगे उसे पूरा कर सके: स्क्रीन रीडर चालू है, काम कीबोर्ड करता है, और सामग्री सुनने के लिए लिखी गई है।">Accessible Study Hub exists to teach this subject to visually impaired people, low vision people and people with disabilities. Every class in this course is built so that a visually impaired or low vision student can follow it from the first minute without asking for an exception: the screen reader is on, the keyboard does the work, and the material is written to be heard.</p>
+          <p class="back-to-contents"><a href="#on-this-page" data-hi="विषय-सूची पर वापस">Back to contents</a></p>
         </div>
       </div>
-      <h2 id="contact-and-credits">Contact and credits</h2>
-          <p>Accessible Study Hub. Email: accessiblestudyhub@gmail.com Prepared by Vishal Jain.</p>
-      <p class="back-to-contents"><a href="#on-this-page">Back to contents</a></p>
+      <h2 id="contact-and-credits" data-hi="संपर्क और श्रेय">Contact and credits</h2>
+          <p data-hi="Accessible Study Hub। ईमेल: accessiblestudyhub@gmail.com तैयार किया: Vishal Jain।">Accessible Study Hub. Email: accessiblestudyhub@gmail.com Prepared by Vishal Jain.</p>
+      <p class="back-to-contents"><a href="#on-this-page" data-hi="विषय-सूची पर वापस">Back to contents</a></p>
       </div>
-      <p><a href="courses.html">Back to all courses</a></p>  </div>
+      <p><a href="courses.html" data-hi="सारे कोर्स पर वापस">Back to all courses</a></p>  </div>
 </main>
 <footer class="site-footer">
   <div class="wrap">
