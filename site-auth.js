@@ -225,25 +225,26 @@ function ensureUserDocument(user, extra) {
          extra key fails the whole create, which is how a signup used to end
          with a session and no profile. Nothing is added here that the rules
          do not name. */
-      var countryField = document.getElementById('create-country');
-      var countryCode = countryField && countryField.selectedOptions && countryField.selectedOptions[0]
-        ? (countryField.selectedOptions[0].getAttribute('data-code') || '') : '';
-      var countryName = countryField ? countryField.value : (chosen.country || '');
-      var record = {
-        uid: user.uid,
-        name: chosen.fullName || user.displayName || '',
-        email: user.email || '',
-        mobile: chosen.mobile || '',
-        gender: chosen.gender || '',
-        country: chosen.countryCode || countryCode,
-        countryName: chosen.countryName || countryName,
-        state: chosen.state || '',
-        accountType: chosen.accountType || 'personal',
-        accountStatus: (chosen.accountType === 'organization' || chosen.accountType === 'instructor') ? 'pending' : 'active',
-        createdAt: mod.serverTimestamp(),
-        updatedAt: mod.serverTimestamp()
-      };
-      return mod.setDoc(ref, record);
+      if (!extra) {
+        /* This is a sign-in, not a sign-up: the account already exists somewhere
+           else, such as the app or an account an administrator made. Its type is
+           not mine to guess, so an account the database already treats as staff
+           is left alone rather than given a personal profile. */
+        return mod.getDoc(mod.doc(db, 'staff', user.uid)).then(function (staffDoc) {
+          if (staffDoc.exists()) { return null; }
+          return writeUserDocument(store, user, chosen, ref);
+        }).catch(function (error) {
+          /* Fails open on purpose. A refused read means "not staff", and any
+             other failure, a dropped network or a changed rule, must not leave
+             the account without a profile: the person still gets exactly the
+             document this page has always written for them. */
+          if (typeof console !== 'undefined' && console.warn) {
+            console.warn('staff check failed, profile written', error && error.code ? error.code : error);
+          }
+          return writeUserDocument(store, user, chosen, ref);
+        });
+      }
+      return writeUserDocument(store, user, chosen, ref);
     });
   }).catch(function (error) {
     if (typeof console !== 'undefined' && console.warn) {
@@ -251,6 +252,30 @@ function ensureUserDocument(user, extra) {
     }
     return { failed: true };
   });
+}
+
+/* Writes the users/{uid} document, with exactly the keys the database accepts. */
+function writeUserDocument(store, user, chosen, ref) {
+  var mod = store.mod;
+  var countryField = document.getElementById('create-country');
+  var countryCode = countryField && countryField.selectedOptions && countryField.selectedOptions[0]
+    ? (countryField.selectedOptions[0].getAttribute('data-code') || '') : '';
+  var countryName = countryField ? countryField.value : (chosen.country || '');
+  var record = {
+    uid: user.uid,
+    name: chosen.fullName || user.displayName || '',
+    email: user.email || '',
+    mobile: chosen.mobile || '',
+    gender: chosen.gender || '',
+    country: chosen.countryCode || countryCode,
+    countryName: chosen.countryName || countryName,
+    state: chosen.state || '',
+    accountType: chosen.accountType || 'personal',
+    accountStatus: (chosen.accountType === 'organization' || chosen.accountType === 'instructor') ? 'pending' : 'active',
+    createdAt: mod.serverTimestamp(),
+    updatedAt: mod.serverTimestamp()
+  };
+  return mod.setDoc(ref, record);
 }
 
 function prefill(account) {

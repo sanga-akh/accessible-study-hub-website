@@ -129,7 +129,10 @@ onAuthStateChanged(auth, function (user) {
   Promise.all([readAccount(user.uid), readStaff(user.uid)]).then(function (results) {
     var account = results[0] || {};
     var staff = results[1];
-    var type = account.accountType || 'personal';
+    /* A missing users document does not make someone a personal account. The
+       staff document is the database's own statement that this person is staff,
+       and when there is no profile it is the only statement there is. */
+    var type = account.accountType || (staff && staff.role ? staff.role : 'personal');
     var expected = (type === 'instructor') ? 'instructor' : (type === 'student' ? 'student' : 'personal');
     if (pageKind !== expected) { showWrongDoor(type); return; }
     if (pageKind === 'instructor') { showInstructor(user, account, staff); return; }
@@ -424,6 +427,11 @@ function saveEdit(event) {
     selfPrice: number('edit-self'),
     syllabusUrl: byId('edit-url').value.trim(),
     listed: byId('edit-listed').checked,
+    /* Ticking Listed on a course that was soft-deleted puts it back on the
+       Courses page. Without this the document keeps archived: true and the
+       course stays hidden however many times the box is ticked, which makes the
+       undo of a delete impossible from the page that did the delete. */
+    archived: byId('edit-listed').checked ? false : (editingCourse.archived === true),
     updatedAt: serverTimestamp()
   }).then(function () {
     editingCourse.title = title;
