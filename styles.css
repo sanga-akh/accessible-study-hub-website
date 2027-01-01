@@ -782,6 +782,7 @@ textarea:focus-visible, summary:focus-visible, [tabindex]:focus-visible,
    its order and a reader can jump straight into a group. */
 .group-links { list-style: none; margin: var(--space-3) 0 0; padding: 0; display: flex; flex-wrap: wrap; gap: var(--space-2) var(--space-4); }
 .group-links li { margin: 0; }
+.group-links a { display: inline-block; min-height: 24px; min-width: 24px; }
 .group-links .group-count { color: var(--text-body); font-size: 0.9375rem; }
 
 /* Nothing may scroll sideways. Long unbroken strings (a URL, an email, a long
