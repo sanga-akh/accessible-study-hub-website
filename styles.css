@@ -448,7 +448,7 @@ fieldset { min-width: 0; }
 
 /* ---------- Accessibility menu ---------- */
 .a11y-toggle {
-  min-height: 44px; padding: 0 var(--space-3);
+  min-height: 48px; padding: 0 var(--space-3);
   font: inherit; font-size: var(--label-large);
   color: var(--on-surface); background: var(--card);
   border: 2px solid var(--card-border); border-radius: var(--radius);
@@ -720,12 +720,13 @@ textarea:focus-visible, summary:focus-visible, [tabindex]:focus-visible,
   .menu-panel { display: flex; align-items: center; flex-wrap: wrap; gap: var(--space-2) var(--space-3); }
   .menu-panel .nav-list { order: 1; flex: 0 1 auto; flex-wrap: wrap; min-width: 0; }
   .menu-panel .nav-list a { min-height: 40px; padding: var(--space-1) var(--space-2); }
+  .menu-panel .header-tools { order: 2; flex: 0 0 auto; display: flex; align-items: center; gap: 0 var(--space-2); }
   .menu-panel .lang-switch { order: 3; flex: 0 0 auto; flex-wrap: nowrap; }
-  .menu-panel .site-search { order: 2; flex: 1 1 16rem; display: flex; align-items: center; gap: var(--space-2); margin: 0; }
+  .menu-panel .site-search { order: 4; flex: 1 1 16rem; display: flex; align-items: center; gap: var(--space-2); margin: 0; }
   .menu-panel .site-search-label { margin: 0; white-space: nowrap; }
   .menu-panel .site-search-row { display: flex; align-items: center; gap: var(--space-2); flex: 1 1 auto; }
   .menu-panel .site-search-row input { flex: 1 1 auto; }
-  .a11y-toggle { min-height: 40px; }
+  .a11y-toggle { min-height: 48px; }
 }
 
 /* Phone: the wordmark, Accessibility and the Menu button in one row. */
