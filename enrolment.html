@@ -92,15 +92,12 @@
 <main id="main" tabindex="-1">
   <div class="wrap">
             <div class="page-header">
-<h1 data-hi="कोर्स में दाख़िला">Course enrolment</h1>
+<h1 data-hi="कोर्स के लिए रजिस्टर कीजिए">Register for a course</h1>
       <p class="lead" data-hi="किसी कोर्स के लिए रजिस्टर करें। आप कोर्स चुनते हैं, अपना नाम, फ़ोन नंबर और ईमेल पता देते हैं, और बताते हैं कि आप लाइव कोर्स चाहते हैं या रिकॉर्डेड।">Register for a course. You pick the course, give your name, phone number and email address, and say whether you want the live course or the recorded course.</p>
             </div>
-<noscript>
-        <p><span data-hi="इस फ़ॉर्म को आपके जवाब जाँचने के लिए JavaScript चाहिए। इसके बिना आप ">This form needs JavaScript to check your answers. Without it, write to </span><a href="mailto:accessiblestudyhub@gmail.com">accessiblestudyhub@gmail.com</a><span data-hi=" पर लिखकर अपना नाम, फ़ोन नंबर, ईमेल पता, कोर्स और यह बताएँ कि आप लाइव कोर्स चाहते हैं या रिकॉर्डेड।"> with your name, phone number, email address, the course, and whether you want the live or the recorded course.</span></p>
-      </noscript>
-      <p><span data-hi="खाता ज़रूरी नहीं है। अगर आप साइन इन हैं, तो आपका नाम और ईमेल पहले से भर जाता है और दाख़िला आपके खाते में सुरक्षित हो जाता है। ">You do not need an account. If you are signed in, your name and email are filled in for you and the enrolment is saved to your account. </span><a href="registrations.html" data-hi="सभी रजिस्ट्रेशन पर वापस जाएँ">Back to all registrations</a><span data-hi="।">.</span></p>
+<p><span data-hi="खाता ज़रूरी नहीं है। ">You do not need an account. </span><a href="registrations.html" data-hi="सभी रजिस्ट्रेशन पर वापस जाएँ">Back to all registrations</a><span data-hi="।">.</span></p>
 
-      <form class="mailto-form" id="enrol-form" action="mailto:accessiblestudyhub@gmail.com" method="post" enctype="text/plain" data-kind="Course enrolment" data-subject="Course enrolment" data-extra-course="yes" novalidate>
+      <div id="enrol-chooser">
         <p class="error-summary" role="alert" tabindex="-1" hidden></p>
 
         <div class="form-field">
@@ -175,25 +172,6 @@
           <span class="field-error" id="enrol-course-error" hidden></span>
         </div>
 
-        <div class="form-field">
-          <label for="enrol-name" data-hi="आपका नाम">Your name</label>
-          <input type="text" id="enrol-name" name="name" autocomplete="name" data-validate="required" data-label="Name" data-error-id="enrol-name-error" data-message="Enter your name." data-message-hi="अपना नाम लिखें।" required maxlength="80">
-          <span class="field-error" id="enrol-name-error" hidden></span>
-        </div>
-
-        <div class="form-field">
-          <label for="enrol-phone" data-hi="फ़ोन नंबर">Phone number</label>
-          <input type="tel" id="enrol-phone" name="phone" autocomplete="tel" data-validate="phone" data-label="Phone" data-error-id="enrol-phone-error" data-message="Enter a phone number we can reach you on, using digits only." data-message-hi="वह फ़ोन नंबर लिखें जिस पर हम आपसे संपर्क कर सकें, सिर्फ़ अंकों में।" required maxlength="20">
-          <span class="hint" id="enrol-phone-hint" data-hi="भारत से बाहर हैं तो देश का कोड भी लिखें।">Include the country code if you are outside India.</span>
-          <span class="field-error" id="enrol-phone-error" hidden></span>
-        </div>
-
-        <div class="form-field">
-          <label for="enrol-email" data-hi="ईमेल पता">Email address</label>
-          <input type="email" id="enrol-email" name="email" autocomplete="email" spellcheck="false" data-validate="email" data-label="Email" data-error-id="enrol-email-error" data-message="Enter an email address, for example name@example.com." data-message-hi="ईमेल पता लिखें, जैसे name@example.com।" required maxlength="254">
-          <span class="field-error" id="enrol-email-error" hidden></span>
-        </div>
-
         <fieldset tabindex="-1" data-validate="group" data-group-name="enrol-format" data-label="Course format" data-error-id="enrol-format-error" data-message="Choose whether you want the live course or the recorded course." data-message-hi="चुनें कि आप लाइव कोर्स चाहते हैं या रिकॉर्डेड कोर्स।">
           <legend data-hi="आप कौन सा चाहते हैं?">Which do you want?</legend>
           <div class="radio-row">
@@ -205,10 +183,12 @@
           <span class="field-error" id="enrol-format-error" hidden></span>
         </fieldset>
 
-        <p data-hi="इसके बाद क्या होता है: अगर आप साइन इन हैं, तो दाख़िला आपके खाते में सुरक्षित हो जाता है और आपको इसी पेज पर संदर्भ संख्या दिखती है। अगर आप साइन इन नहीं हैं, तो आपका ईमेल ऐप आपके जवाबों के साथ खुलता है और आप वहाँ भेजें दबाते हैं। दोनों तरह से हम आपके दिए ईमेल पते पर भुगतान और जुड़ने की जानकारी के साथ जवाब देते हैं। इस पेज पर हम भुगतान नहीं लेते और कोई फ़ाइल अपलोड करने को नहीं कहते।">What happens after you send this: if you are signed in, the enrolment is saved to your account and you see a reference number on this page. If you are not signed in, your email app opens with your answers already written, and you press Send there to send it to us. Either way we reply to the email address you give, with the payment and joining details. We do not take payment on this page and we do not ask you to upload anything.</p>
-        <p><button type="submit" data-hi="मेरा दाख़िला भेजें">Send my enrolment</button></p>
-        <p class="form-status" role="status"></p>
-      </form>
+        <p><a class="button" id="enrol-open" href="https://docs.google.com/forms/d/e/1FAIpQLSdNVCs5HFpzv0Tp7RQEWMUuMq0UYc9gA-TileQ_kd0VLTt6FA/viewform" data-form="https://docs.google.com/forms/d/e/1FAIpQLSdNVCs5HFpzv0Tp7RQEWMUuMq0UYc9gA-TileQ_kd0VLTt6FA/viewform" data-entry-course="entry.47087026" data-entry-format="entry.2018734340" data-hi="रजिस्ट्रेशन फ़ॉर्म खोलिए">Open the registration form</a></p>
+        <p id="enrol-open-note" data-hi="फ़ॉर्म नए पेज में खुलेगा। वहाँ कुछ भुगतान नहीं होता।">The form opens in a new page. Nothing is paid there.</p>
+        <p data-hi="फ़ॉर्म न खुले तो accessiblestudyhub@gmail.com पर लिखिए।">If the form does not open, write to accessiblestudyhub@gmail.com.</p>
+
+        <p data-hi="फ़ॉर्म में अपना नाम, फ़ोन नंबर और ईमेल पता भरना होगा, और यह भी कि आप लाइव कोर्स चाहते हैं या रिकॉर्डेड। फ़ॉर्म भेजने के बाद टीम आपके दिए ईमेल पते पर भुगतान और जुड़ने की जानकारी के साथ जवाब देती है। इस पेज पर हम भुगतान नहीं लेते और कोई फ़ाइल अपलोड करने को नहीं कहते।">The form asks for your name, phone number and email address, and whether you want the live course or the recorded course. After you send it, the team replies to the email address you give with the payment and joining details. We do not take payment on this page and we do not ask you to upload anything.</p>
+      </div>
   </div>
 </main>
 <footer class="site-footer">

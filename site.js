@@ -1084,4 +1084,46 @@
     select(start >= 0 ? start : 0, false, false);
   });
 
+  /* ---------- Enrolment: the chooser builds the form's prefill ---------- */
+
+  /* The course and the format chosen on the page are carried into the Google
+     Form's own prefill, so the visitor answers them once. The link keeps a
+     plain href in the page, so it still opens the form with nothing chosen if
+     this script never runs. */
+  (function () {
+    var open = document.getElementById('enrol-open');
+    var course = document.getElementById('enrol-course');
+    if (!open || !course) { return; }
+
+    var formUrl = open.getAttribute('data-form');
+    var courseEntry = open.getAttribute('data-entry-course');
+    var formatEntry = open.getAttribute('data-entry-format');
+    /* The form's own wording for its two choices; nothing is invented here. */
+    var FORMAT = { live: 'Live with a group', recorded: 'Recorded' };
+
+    var build = function () {
+      var url = formUrl + '?usp=pp_url';
+      if (course.value) {
+        url += '&' + courseEntry + '=' + encodeURIComponent(course.value);
+      }
+      var chosen = document.querySelector('input[name="enrol-format"]:checked');
+      var word = chosen ? (FORMAT[chosen.value] || '') : '';
+      if (word) {
+        url += '&' + formatEntry + '=' + encodeURIComponent(word);
+      }
+      open.setAttribute('href', url);
+    };
+
+    course.addEventListener('change', build);
+    Array.prototype.forEach.call(
+      document.querySelectorAll('input[name="enrol-format"]'),
+      function (radio) { radio.addEventListener('change', build); }
+    );
+    /* Building on focus as well as on change means a keyboard visitor who tabs
+       to the link and presses Enter gets the answers they have already given. */
+    open.addEventListener('focus', build);
+    open.addEventListener('click', build);
+    build();
+  }());
+
 }());
