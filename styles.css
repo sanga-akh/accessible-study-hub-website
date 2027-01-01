@@ -899,6 +899,6 @@ img, svg, video, iframe { max-width: 100%; }
 @media (max-width: 60em) {
   /* The header has three things on one line at phone width, so the label is
      kept on one line and the padding gives way before the word does. */
-  .header-search { display: inline-flex; align-items: center; margin-left: auto; margin-right: var(--space-2); white-space: nowrap; padding: 0.4em 0.7em; }
+  .header-top .header-search { display: inline-flex; align-items: center; margin-left: auto; margin-right: var(--space-2); white-space: nowrap; padding: 0.4em 0.7em; }
   .header-top .site-name { min-width: 0; }
 }
