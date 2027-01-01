@@ -722,7 +722,12 @@ textarea:focus-visible, summary:focus-visible, [tabindex]:focus-visible,
   .menu-panel .nav-list a { min-height: 40px; padding: var(--space-1) var(--space-2); }
   .menu-panel .header-tools { order: 2; flex: 0 0 auto; display: flex; align-items: center; gap: 0 var(--space-2); }
   .menu-panel .lang-switch { order: 3; flex: 0 0 auto; flex-wrap: nowrap; }
-  .menu-panel .site-search { order: 4; flex: 1 1 16rem; display: flex; align-items: center; gap: var(--space-2); margin: 0; }
+  /* The search takes its own full row, which is what this layout was built
+     for: with the Blog tab added, the nine menu items, the wordmark and the
+     tools no longer fit beside a search that shares their row, and the menu
+     broke in the middle instead. Nothing is hidden to make it fit. */
+  .menu-panel .site-search { order: 4; flex: 1 1 100%; display: flex; align-items: center; gap: var(--space-2); margin: 0; }
+  .menu-panel .nav-list { gap: 0; }
   .menu-panel .site-search-label { margin: 0; white-space: nowrap; }
   .menu-panel .site-search-row { display: flex; align-items: center; gap: var(--space-2); flex: 1 1 auto; }
   .menu-panel .site-search-row input { flex: 1 1 auto; }
