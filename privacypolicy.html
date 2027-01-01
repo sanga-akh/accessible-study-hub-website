@@ -45,7 +45,20 @@
 </script>
 </head>
 <body>
-<a class="skip-link" href="#main">Skip to main content</a>
+<a class="skip-link" href="#main" data-hi="मुख्य सामग्री पर जाएँ">Skip to main content</a>
+<a class="skip-link skip-link-second" href="#site-search" data-hi="खोज पर जाएँ">Skip to search</a>
+<div class="utility-bar">
+  <div class="wrap utility-inner">
+    <div class="lang-switch">
+      <label class="lang-label" for="lang-select" data-hi="भाषा">Language</label>
+      <select id="lang-select" name="language">
+        <option value="en" lang="en">English</option>
+        <option value="hi" lang="hi">हिंदी</option>
+      </select>
+    </div>
+    <noscript><p class="lang-noscript">The Hindi choice needs JavaScript. Without it these pages are in English.</p></noscript>      <button type="button" id="a11y-toggle" class="a11y-toggle" aria-expanded="false" aria-controls="a11y-panel" data-hi="सुगमता">Accessibility</button>
+  </div>
+</div>
 <header class="site-header">
   <div class="wrap">
     <div class="header-top">
@@ -68,16 +81,9 @@
         <li><a href="contactus.html" data-hi="संपर्क करें">Contact us</a></li>
         <li id="menu-dashboard" hidden><a href="account.html" data-hi="डैशबोर्ड">Dashboard</a></li>
           </ul>
-      <button type="button" id="a11y-toggle" class="a11y-toggle" aria-expanded="false" aria-controls="a11y-panel" data-hi="सुगमता">Accessibility</button>
+
       <div class="header-row-two">
-    <div class="lang-switch">
-      <label class="lang-label" for="lang-select" data-hi="भाषा">Language</label>
-      <select id="lang-select" name="language">
-        <option value="en" lang="en">English</option>
-        <option value="hi" lang="hi">हिंदी</option>
-      </select>
-    </div>
-    <noscript><p class="lang-noscript">The Hindi choice needs JavaScript. Without it these pages are in English.</p></noscript>        <form class="site-search" role="search" action="search.html" method="get">
+        <form class="site-search" role="search" action="search.html" method="get">
           <label class="site-search-label" for="site-search" data-hi="इस साइट में खोजें">Search this site</label>
           <div class="site-search-row">
             <input id="site-search" name="q" type="search" autocomplete="off" data-aria-hi="इस साइट में खोजें">
@@ -99,8 +105,8 @@
 <p data-hi="यह वह गोपनीयता सूचना है जो डिजिटल पर्सनल डेटा प्रोटेक्शन अधिनियम, 2023 हमें आपको देनी होती है। सरल भाषा में: हम क्या इकट्ठा करते हैं, क्यों कर सकते हैं, वह कहाँ जाता है, कितने समय रखा जाता है, और उसे ठीक या मिटवाने के लिए कैसे कहें।">This is the privacy notice the Digital Personal Data Protection Act, 2023 asks us to give you. In plain language it says what we collect, why we are allowed to collect it, where it goes, how long we keep it, and how to have it corrected or deleted.</p>
 
       <h2 id="who-we-are" data-hi="हम कौन हैं">Who we are</h2>
-      <p><span data-hi="Accessible Study Hub दृष्टिबाधित और कम दृष्टि वाले शिक्षार्थियों के लिए एक शिक्षा मंच है, जिसका केंद्र भारत में है। गोपनीयता के सवालों और शिकायतों का पता है ">Accessible Study Hub is an education platform for blind and low-vision learners, based in India. The contact address for privacy questions and for grievances is </span><a href="mailto:accessiblestudyhub@gmail.com">accessiblestudyhub@gmail.com</a><span data-hi="।">.</span></p>
-      <p data-hi="यह पेज सड़क के पते की जगह एक संपर्क ईमेल देता है। अगर किसी कानूनी सूचना के लिए सड़क का पता चाहिए, तो उसी ईमेल पर लिखें, हम दे देंगे।">This page names a contact email rather than a street address. If you need a street address for a legal notice, write to that email address and we will give it to you.</p>
+      <p data-hi="Accessible Study Hub दृष्टिबाधित और कम दृष्टि वाले शिक्षार्थियों के लिए एक शिक्षा मंच है। शिकायत अधिकारी हैं विशाल जैन, Accessible Study Hub, सिकंदराबाद, हैदराबाद, तेलंगाना 500003, और गोपनीयता के सवालों तथा शिकायतों का ईमेल है accessiblestudyhub@gmail.com। हम हर शिकायत की पुष्टि 24 घंटे में करते हैं और 15 दिन में जवाब देते हैं। अगर आप संतुष्ट नहीं हैं, तो आप भारतीय डेटा संरक्षण बोर्ड के पास जा सकते हैं।">Accessible Study Hub is an education platform for blind and low-vision learners. The Grievance Officer is Vishal Jain, Accessible Study Hub, Secunderabad, Hyderabad, Telangana 500003, and the email for privacy questions and grievances is accessiblestudyhub@gmail.com. We acknowledge a grievance within 24 hours and answer within 15 days. If you are not satisfied, you can go to the Data Protection Board of India.</p>
+      
 
       <h2 id="what-this-website-collects" data-hi="यह वेबसाइट क्या इकट्ठा करती है">What this website collects</h2>
       <ul>
@@ -135,7 +141,7 @@
       <p data-hi="आपको साइन इन कराने, रजिस्ट्रेशन के फ़ॉर्म में आपका नाम और ईमेल पहले से भरने, आपको आपके ही रजिस्ट्रेशन और सबमिशन दिखाने, और आपको जवाब देने के लिए। हम इसका उपयोग विज्ञापन के लिए नहीं करते और आपकी कोई प्रोफ़ाइल नहीं बनाते।">To sign you in, to fill your name and email into the registration forms for you, to show you your own registrations and submissions, and to answer you. We do not use it for advertising, and we do not build a profile of you.</p>
       <p data-hi="इस वेबसाइट के लिए आपके बारे में कुछ पाने वाली बाहरी सेवाएँ ये हैं: GitHub, जो पेज परोसता है; Google Firebase Authentication, जो साइन इन संभालता है; और Cloudflare Workers, जो ईमेल पर छह अंकों वाला साइन-इन कोड भेजते हैं, आपका भेजा हुआ फ़ीडबैक ले जाते हैं, और खाता मिटाने का अनुरोध आगे भेजते हैं। हमारा जाने वाला ईमेल Cloudflare के ईमेल रिले से जाता है। हम आपका व्यक्तिगत डेटा किसी और के साथ साझा नहीं करते, सिवाय जहाँ कोई कानून, अदालत या वैध सरकारी अनुरोध इसकी माँग करे।">For this website, the outside services that receive anything about you are GitHub, which serves the pages; Google Firebase Authentication, which handles signing in; and Cloudflare Workers, which send the six-digit sign-in code by email, carry the feedback you send us, and pass on an account deletion request. Our outgoing email goes through Cloudflare's email relay. We do not share your personal data with anyone else, except where a law, a court or a lawful government request requires it.</p>
 
-      <p data-hi="Android ऐप में बाहरी सेवाएँ ये हैं: साइन इन, डेटाबेस और ऐप जाँच के लिए Google Firebase; एक बार वाले कोड के ईमेल, फ़ीडबैक के ईमेल और खाता मिटाने के अनुरोध के लिए Cloudflare Workers; मौसम के लिए Open-Meteo, जिसे आपकी जगह या आपका लिखा शहर मिलता है; YouTube, सिर्फ़ तब जब आप किसी लाइव क्लास में शामिल होते हैं और उसका प्लेयर चलता है; Wikipedia, सिर्फ़ तब जब आप कोई विषय खोजते हैं; और GitHub, जिससे ऐप का वेबसाइट वाला संस्करण पूछता है कि कोई नया संस्करण आया है या नहीं, और उस पूछताछ में आपके बारे में कुछ नहीं जाता। ऐप कोई AI सेवा इस्तेमाल नहीं करता, और आपका लिखा या स्कैन किया हुआ पाठ किसी AI सेवा को नहीं भेजता। इसके अलावा किसी को नहीं। आपकी जानकारी बेची नहीं जाती और विज्ञापन के लिए इस्तेमाल नहीं होती।">In the Android app, the outside services are: Google Firebase for signing in, the database and the app check; Cloudflare Workers for the one-time code emails, the feedback email and account deletion requests; Open-Meteo for the weather, which gets your location or the town you type; YouTube, only when you join a live class and its player runs; Wikipedia, only when you look up a topic; and GitHub, which the website copy of the app asks whether a newer version exists, a request that carries nothing about you. The app does not use any AI service, and it does not send the text you type or scan to one. Nobody else. Your data is not sold and is not used for advertising.</p>
+      <p data-hi="Android ऐप में बाहरी सेवाएँ ये हैं: साइन इन और डेटाबेस के लिए Google Firebase; जब आप Google खाते से साइन इन करते हैं तब Google Sign-In; और Google का ML Kit, जो आपके फ़ोन पर तस्वीर का पाठ पढ़ता है और वह पढ़ाई फ़ोन पर ही होती है; मौसम के लिए और किसी जगह के नाम को स्थान में बदलने के लिए Open-Meteo; आपके माँगे हुए संदर्भों के लिए Wikipedia; लाइव क्लास का वीडियो के लिए YouTube, जो सिर्फ़ तब खुलता है जब आप कोई लाइव क्लास खोलते हैं; और Cloudflare पर हमारा छोटा वर्कर, जो साइन-इन कोड जिस ईमेल पते पर भेजा जाता है वह लेता है और फ़ीडबैक तथा खाता मिटाने का अनुरोध आगे पहुँचाता है। हमारी साइट से डाउनलोड हुआ संस्करण GitHub से यह भी पूछता है कि कोई नया संस्करण आया है या नहीं, और उस पूछताछ में आपके बारे में कुछ नहीं जाता; Google Play से लगाया गया संस्करण GitHub से कभी संपर्क नहीं करता। ऐप कोई AI सेवा इस्तेमाल नहीं करता। इसके अलावा किसी को कुछ नहीं मिलता। आपकी जानकारी बेची नहीं जाती और विज्ञापन के लिए इस्तेमाल नहीं होती।">In the Android app, the outside services are: Google Firebase for signing in and the database; Google Sign-In when you sign in with a Google account; and Google's ML Kit, which reads the text in a picture on your phone, with the reading done on the phone itself; Open-Meteo for the weather and for turning a place name into a location; Wikipedia for reference lookups you ask for; YouTube for the live class video, which loads only when you open a live class; and our own small worker on Cloudflare, which takes the email address a sign-in code is sent to and passes on feedback and an account-deletion request. The copy downloaded from our own site also asks GitHub whether a newer version exists, a request that carries nothing about you; the copy installed from Google Play never contacts GitHub. The app uses no AI service. Nobody else receives anything. Your data is not sold and is not used for advertising.</p>
 
       <h2 id="why-we-are-allowed-to-process-it" data-hi="हम इसे संसाधित करने के लिए अधिकृत क्यों हैं">Why we are allowed to process it</h2>
       <ul>
@@ -146,12 +152,13 @@
 
       <h2 id="how-long-we-keep-it" data-hi="हम इसे कितने समय रखते हैं">How long we keep it</h2>
       <ul>
-        <li data-hi="खाते का डेटा: जब तक आपका खाता है। जब आप ऐप में अपना खाता मिटवाते हैं, तो खाता और उसके रिकॉर्ड उसी समय हट जाते हैं, और उसके बाद कुछ नहीं रखा जाता, सिवाय उसके जो कानून के हिसाब से रखना ज़रूरी हो।">Account data: while your account exists. When you delete your account in the app, the account and its records are removed at that moment, and nothing is kept afterwards apart from what the law requires us to keep.</li>
+        <li data-hi="खाते का डेटा: जब तक आपका खाता है। जब आप ऐप में अपना खाता मिटवाते हैं, तो खाता और उसके अपने रिकॉर्ड उसी समय हट जाते हैं; समुदाय के लिए आपने जो लिखा वह आपके नाम के साथ प्रकाशित रहता है और माँगने पर हटाया जा सकता है; सिर्फ़ वही रखा जाता है जो कानून कहता है।">Account data: while your account exists. When you delete your account in the app, the account and its own records are removed at that moment; anything you wrote for the community stays published with your name on it and can be taken down on request; only what the law requires is kept.</li>
         <li data-hi="आपके भेजे रजिस्ट्रेशन और आवेदन: जब तक आपको जवाब देने और जिस कोर्स, वर्कशॉप या इंटर्नशिप के लिए आपने आवेदन किया उसे चलाने के लिए ज़रूरी हो।">Registrations and applications you email us: for as long as needed to answer you and to run the course, workshop or internship you applied for.</li>
         <li data-hi="आपके फ़ोन पर सेटिंग्स और बाकी स्थानीय डेटा: जब तक आप ऐप का डेटा साफ़ नहीं करते या ऐप अनइंस्टॉल नहीं करते।">Settings and other local data on your phone: until you clear the app's data or uninstall the app.</li>
       </ul>
             <p><span data-hi="आप अपना खाता कभी भी हटा सकते हैं, और ">You can delete your account at any time, and </span><a href="deleteaccount.html" data-hi="यहाँ ठीक-ठीक लिखा है कि क्या हटता है और क्या रहता है">here is exactly what is deleted and what stays</a><span data-hi="।">.</span></p>
 <p><span data-hi="अगर आप ऐप में नहीं हैं, तो खाता हटवाने के लिए हमें लिखिए; कोई व्यक्ति वह अनुरोध पढ़कर खाता और उसके रिकॉर्ड हटा देता है। हटाने के दोनों तरीके ">If you are not in the app, write to us to have the account deleted; a person reads the request and removes the account and its records. Both ways to delete are set out on the </span><a href="deleteaccount.html" data-hi="खाता हटाने वाले पेज">page about deleting your account</a><span data-hi=" पर लिखे हैं।">.</span></p>
+      <p data-hi="जब आप ऐप में अपना खाता मिटवाते हैं, तो आपका खाता और आपके अपने रिकॉर्ड उसी समय हट जाते हैं, और आपका साइन-इन अलग चरण में हटता है। समुदाय के लिए आपने जो लिखा, जैसे कोई ब्लॉग पोस्ट या इंटरव्यू फ़ॉर्म, वह आपके नाम के साथ प्रकाशित रहता है; अगर आप उसे हटवाना चाहते हैं तो accessiblestudyhub@gmail.com पर लिखिए और हम उसे हटा देंगे। जो रिकॉर्ड हमें कर, लेखा या कानूनी कारणों से रखने पड़ते हैं, वे सिर्फ़ उतने समय तक रखे जाते हैं जितना कानून कहता है।">When you delete your account in the app, your account and your own records are deleted at that moment, and your sign-in is removed as a separate step. Anything you wrote for the community, such as a blog post or an interview form, stays published with your name on it; write to accessiblestudyhub@gmail.com if you want that taken down and we will remove it. Records we must keep for tax, accounting or legal reasons are kept only for as long as the law requires.</p>
 
       <h2 id="your-choices" data-hi="आपके विकल्प">Your choices</h2>
       <p><span data-hi="आप कभी भी साइन आउट कर सकते हैं, और साइट की भाषा कभी भी बदल सकते हैं। अपना खाता और उससे जुड़ा डेटा हटवाने के दो तरीके ">You can sign out at any time, and switch the site between English and Hindi at any time. The two ways to have your account and the data attached to it deleted are on the </span><a href="deleteaccount.html" data-hi="खाता हटाने वाले पेज">page about deleting your account</a><span data-hi=" पर लिखे हैं।">.</span></p>
@@ -211,6 +218,7 @@
         </ul>
       </div>
     </div>
+    <p class="footer-stamp"><span data-hi="वेबसाइट का स्वामित्व और रखरखाव Accessible Study Hub, हैदराबाद के पास है। अंतिम अद्यतन: 02 Jan 2027। सुगम्यता की समस्याओं की पुष्टि 24 घंटे में की जाती है।">Website owned and maintained by Accessible Study Hub, Hyderabad. Last updated: 02 Jan 2027. Accessibility issues acknowledged in 24 hours.</span></p>
   </div>
 </footer>
     <section id="a11y-panel" class="a11y-panel" aria-labelledby="a11y-panel-title" hidden>
