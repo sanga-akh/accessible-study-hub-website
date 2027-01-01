@@ -119,6 +119,10 @@ if (form) {
         if (!existing.exists()) { break; }
         slug = base + '-' + attempt;
       }
+      /* The slug is written inside the document as well as used as its id: the
+         rule refuses a create where the two disagree, and the app reads the
+         field. It is set here because the id may have moved in the loop above. */
+      data.slug = slug;
       await setDoc(doc(db, 'blog_posts', slug), data);
       form.reset();
       status('Saved. It is on the Blog page now.', 'सहेज दिया। अब वह ब्लॉग पेज पर है।');
