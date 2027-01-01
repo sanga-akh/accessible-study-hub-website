@@ -135,23 +135,25 @@ a:focus { background: var(--focus-bg); color: var(--on-surface); }
 
 .site-header { background: var(--surface); border-bottom: 1px solid var(--divider); padding: var(--space-3) 0 var(--space-2); }
 .site-name { margin: 0 0 var(--space-1); font-size: var(--title-large); font-weight: 500; max-width: none; }
+/* The logo carries the name in its alt text, so nothing is said twice. It is
+   capped rather than set to its natural 335px, which would push the menu. */
+.site-name img { display: block; max-width: 220px; height: auto; }
+@media (max-width: 30em) { .site-name img { max-width: 160px; } }
 .site-name a { display: inline-flex; align-items: center; min-height: 48px; color: var(--on-surface); text-decoration: none; }
 .site-name a:hover, .site-name a:focus { text-decoration: underline; color: var(--primary); }
 
 .header-top { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 0 var(--space-4); }
 .header-top .site-name, .header-top .account-bar, .header-top .lang-switch { margin: 0; }
-.header-tools { display: flex; flex-wrap: wrap; align-items: center; gap: 0 var(--space-3); }
 @media (max-width: 60em) {
   /* One compact row: the site name and the Menu button. The sign-in link, the
      Accessibility button and the language choice sit on a second line that is
      only as tall as those controls need, so the header stops eating the screen. */
   .header-top { row-gap: var(--space-1); }
   .header-top .site-name { flex: 0 1 auto; }
-  .header-tools { flex: 1 1 100%; justify-content: flex-start; gap: 0 var(--space-2); }
-  .header-tools .lang-switch { flex: 0 1 auto; flex-wrap: nowrap; }
+  .menu-panel .lang-switch { flex: 0 1 auto; flex-wrap: nowrap; }
   /* The language select is full width in a form; in the header it only needs
      to be as wide as its own two words, so the row stays one line tall. */
-  .header-tools .lang-switch select { width: auto; min-width: 6.5rem; }
+  .menu-panel .lang-switch select { width: auto; min-width: 6.5rem; }
   /* The menu folds behind its button on a tablet as well as a phone: twelve
      links wrapped over four lines is harder to scan than one button. */
   .js .menu-toggle {
@@ -712,24 +714,29 @@ textarea:focus-visible, summary:focus-visible, [tabindex]:focus-visible,
    input rather than above it, which is where the height came from. */
 @media (min-width: 75em) {
   .site-header { padding: var(--space-2) 0; }
-  .site-header > .wrap { display: flex; align-items: flex-start; flex-wrap: wrap; gap: var(--space-2) var(--space-4); }
+  /* The header may use the full width of the screen. Nine links, the logo and the
+     Accessibility button cannot share a 1140px column at the brief's own type
+     sizes, and the third document asks for all three on one row; the page below
+     keeps its reading width. */
+  .site-header > .wrap { max-width: 84rem; display: flex; align-items: flex-start; flex-wrap: wrap; gap: var(--space-2) var(--space-3); }
   .header-top { flex: 0 0 auto; order: 1; }
   .header-top .site-name { font-size: 1.25rem; }
   .site-name a { min-height: 40px; }
   .site-header nav { flex: 1 1 0; min-width: 0; order: 2; }
   .menu-panel { display: flex; align-items: center; flex-wrap: wrap; gap: var(--space-2) var(--space-3); }
   .menu-panel .nav-list { order: 1; flex: 0 1 auto; flex-wrap: wrap; min-width: 0; }
-  .menu-panel .nav-list a { min-height: 40px; padding: var(--space-1) var(--space-2); }
-  .menu-panel .header-tools { order: 2; flex: 0 0 auto; display: flex; align-items: center; gap: 0 var(--space-2); }
-  .menu-panel .lang-switch { order: 3; flex: 0 0 auto; flex-wrap: nowrap; }
-  /* The search takes its own full row, which is what this layout was built
-     for: with the Blog tab added, the nine menu items, the wordmark and the
-     tools no longer fit beside a search that shares their row, and the menu
-     broke in the middle instead. Nothing is hidden to make it fit. */
-  .menu-panel .site-search { order: 4; flex: 1 1 100%; display: flex; align-items: center; gap: var(--space-2); margin: 0; }
+  .menu-panel .nav-list a { min-height: 40px; padding: var(--space-1) var(--space-1); }
+  /* Row one: the logo, the links, and Accessibility pushed to the right edge so
+     it reads as a tool rather than a tenth link. Row two: the language choice
+     and the search together, right-aligned, on every page. */
+  .menu-panel .a11y-toggle { order: 2; margin-left: auto; }
+  .menu-panel .header-row-two { order: 3; flex: 1 1 100%; display: flex; align-items: center; justify-content: flex-end; gap: var(--space-2) var(--space-3); }
+  .menu-panel .lang-switch { flex: 0 0 auto; flex-wrap: nowrap; }
+  .menu-panel .site-search { flex: 0 1 auto; display: flex; align-items: center; gap: var(--space-2); margin: 0; }
   .menu-panel .nav-list { gap: 0; }
   .menu-panel .site-search-label { margin: 0; white-space: nowrap; }
-  .menu-panel .site-search-row { display: flex; align-items: center; gap: var(--space-2); flex: 1 1 auto; }
+  .menu-panel .site-search-row { display: flex; align-items: center; gap: var(--space-2); flex: 0 1 auto; flex-wrap: nowrap; }
+  .menu-panel .site-search-row input { flex: 0 1 12rem; }
   .menu-panel .site-search-row input { flex: 1 1 auto; }
   .a11y-toggle { min-height: 48px; }
 }
@@ -738,7 +745,7 @@ textarea:focus-visible, summary:focus-visible, [tabindex]:focus-visible,
 @media (max-width: 60em) {
   .site-header { padding: var(--space-2) 0; }
   .header-top { flex-wrap: nowrap; gap: 0 var(--space-2); }
-  .header-tools { flex: 0 0 auto; }
+  .menu-panel .header-row-two { flex-wrap: wrap; justify-content: flex-start; }
   .site-name { font-size: 1.25rem; min-width: 0; }
   .site-name a { min-height: 44px; }
 }
