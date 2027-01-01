@@ -72,6 +72,15 @@
     --error-container: #93000A;
     --focus: #FFFFFF;
     --focus-bg: #2D4578;
+    /* The text tokens have to follow the surface they sit on. Without these a
+       device in dark mode kept the paper colours and the headings vanished. */
+    --ink: #E8E9EE;
+    --text-body: #D7D9E0;
+    --text-muted: #B4B7C4;
+    --accent: #F5B571;
+    --badge-open: #7FE3B4;
+    --card-surface: #1A1B20;
+    --border: #3A3C44;
   }
 }
 
@@ -148,7 +157,9 @@ a:focus { background: var(--focus-bg); color: var(--on-surface); }
    every page, so a visitor reaches them before the menu rather than after the
    whole page. They are the same controls as before, with the same ids. */
 .utility-bar {
-  background: var(--surface-alt, #f4f6fa);
+  /* A token that does not exist falls back to its literal, which is how this
+     bar stayed light in every theme. --card follows the theme. */
+  background: var(--card);
   border-bottom: 1px solid var(--border);
   position: sticky;
   top: 0;
@@ -556,6 +567,9 @@ fieldset { min-width: 0; }
    person override it either way, and the third is a maximum-contrast scheme. */
 :root[data-theme="light"] {
   color-scheme: light;
+  --ink: #17181D; --text-body: #2B2D36; --text-muted: #55586A;
+  --primary: #123A9E; --accent: #B45309; --badge-open: #0F3D2E;
+  --card-surface: #FFFFFF; --border: #E2E0DA;
   --primary: #1550BE; --on-primary: #FFFFFF; --primary-container: #D9E2FF; --on-primary-container: #2D4578;
   --secondary: #575E71; --secondary-container: #DBE2F9; --on-secondary-container: #404759;
   --tertiary: #725573; --surface: #FAF8FF; --on-surface: #1A1B20; --card: #F3F3FA; --card-high: #E2E2E9;
@@ -564,6 +578,9 @@ fieldset { min-width: 0; }
 }
 :root[data-theme="dark"] {
   color-scheme: dark;
+  --ink: #E8E9EE; --text-body: #D7D9E0; --text-muted: #B4B7C4;
+  --accent: #F5B571; --badge-open: #7FE3B4;
+  --card-surface: #1A1B20; --border: #3A3C44;
   --primary: #AFC6FF; --on-primary: #142F60; --primary-container: #2D4578; --on-primary-container: #D9E2FF;
   --secondary: #BFC6DC; --secondary-container: #404759; --on-secondary-container: #DBE2F9;
   --tertiary: #DEBBDF; --surface: #121318; --on-surface: #E2E2E9; --card: #1A1B20; --card-high: #33353A;
@@ -572,14 +589,25 @@ fieldset { min-width: 0; }
 }
 :root[data-theme="contrast"] {
   color-scheme: dark;
+  --ink: #FFFFFF; --text-body: #FFFFFF; --text-muted: #FFFFFF;
+  --accent: #FFFF00; --badge-open: #FFFF00;
+  --card-surface: #000000; --border: #FFFFFF;
   --primary: #FFFF00; --on-primary: #000000; --primary-container: #000000; --on-primary-container: #FFFF00;
   --secondary: #FFFFFF; --secondary-container: #000000; --on-secondary-container: #FFFFFF;
   --tertiary: #FFFF00; --surface: #000000; --on-surface: #FFFFFF; --card: #000000; --card-high: #1A1A1A;
   --muted: #FFFFFF; --outline: #FFFFFF; --divider: #FFFFFF; --card-border: #FFFFFF;
   --error: #FF8080; --error-container: #000000; --focus: #FFFF00; --focus-bg: #000000;
 }
-:root[data-theme="contrast"] a { color: #FFFF00; }
-:root[data-theme="contrast"] a:visited { color: #FFFF00; }
+:root[data-theme="contrast"] a:not(.button):not(.skip-link) { color: #FFFF00; }
+:root[data-theme="contrast"] a:not(.button):not(.skip-link):visited { color: #FFFF00; }
+/* A button is a filled shape: its own colour has to win, or the label is
+   yellow on a yellow background. */
+:root[data-theme="contrast"] a.button,
+:root[data-theme="contrast"] a.button:visited,
+:root[data-theme="contrast"] .button { color: #000000; background: #FFFF00; border-color: #FFFF00; }
+:root[data-theme="contrast"] a.button.secondary,
+:root[data-theme="contrast"] .button.secondary { color: #FFFF00; background: #000000; border-color: #FFFF00; }
+:root[data-theme="contrast"] .button.secondary:hover { background: #1A1A1A; }
 :root[data-theme="contrast"] .a11y-choice,
 :root[data-theme="contrast"] .a11y-toggle,
 :root[data-theme="contrast"] .lang-switch select { border-color: #FFFFFF; }
@@ -697,15 +725,11 @@ fieldset { min-width: 0; }
    ========================================================================== */
 
 :root {
-  /* Ink, body and muted text, each measured on the paper #FAF8FF. */
-  --ink: #17181D;            /* 17:1 */
-  --text-body: #2B2D36;      /* 13.1:1 */
-  --text-muted: #55586A;     /* 6.7:1 */
-  --primary: #123A9E;        /* 9.5:1 on paper, 9.9:1 for white on it */
-  --accent: #B45309;         /* 4.8:1, the featured card and small highlights */
-  --badge-open: #0F3D2E;     /* 11.7:1, the Available Now badge */
-  --card-surface: #FFFFFF;
-  --border: #E2E0DA;
+  /* Measurements and type, not colour. A colour set here would be set for
+     every theme at once, because this block comes after the theme blocks and
+     the same selector later wins: that is exactly how the headings went
+     invisible in dark and high contrast. Colour belongs in the theme blocks
+     above and in the device-dark block, one set per background. */
   --wrap: 71.25rem;          /* 1,140px */
   --prose: 45rem;            /* 720px, 65 to 70 characters at 20px */
   --radius: 16px;            /* cards */
