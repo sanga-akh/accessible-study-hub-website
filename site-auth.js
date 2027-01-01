@@ -653,6 +653,11 @@ function showSignedOut() {
     (!document.activeElement || document.activeElement === document.body || document.activeElement.closest('[hidden]'));
   if (signedInBox) { signedInBox.hidden = true; }
   if (signedOutBox) { signedOutBox.hidden = false; }
+  /* The sign-in section has to be shown again on the way out. It is hidden
+     while the create form is open, and signing out from that state used to
+     leave the page with nothing on it but "You are not signed in". */
+  if (signInSection) { signInSection.hidden = false; }
+  if (createSection) { createSection.hidden = true; }
   if (hadFocus) {
     var firstField = document.getElementById('signin-email');
     if (firstField) {
