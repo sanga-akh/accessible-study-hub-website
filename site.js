@@ -303,7 +303,18 @@
       if (!element.hasAttribute('data-en')) {
         element.setAttribute('data-en', element.textContent);
       }
-      element.textContent = hindi ? element.getAttribute('data-hi') : element.getAttribute('data-en');
+      var value = hindi ? element.getAttribute('data-hi') : element.getAttribute('data-en');
+      /* A Hindi value may carry an English term in double braces, for example
+         a glossary word followed by its English form in brackets. Those become
+         a span marked lang="en-IN", so the screen reader switches voice for the
+         English word. Values without the marker keep the textContent path. */
+      if (value && value.indexOf('[[en:') !== -1) {
+        element.innerHTML = String(value)
+          .replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;')
+          .replace(/\[\[en:([^\[\]]*)\]\]/g, '<span lang="en-IN">$1</span>');
+      } else {
+        element.textContent = value;
+      }
     });
 
     /* A group inside a dropdown is a label attribute, not text, so it is swapped
@@ -361,6 +372,7 @@
     }
 
     tagEnglishBlocks(hindi);
+    document.dispatchEvent(new CustomEvent('ash:language', { detail: { language: language } }));
   };
 
   /* The skip link is the first thing a keyboard or screen-reader user meets, so
