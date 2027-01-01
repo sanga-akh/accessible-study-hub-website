@@ -184,19 +184,29 @@ function ensureUserDocument(user, extra) {
     return mod.getDoc(ref).then(function (snapshot) {
       if (snapshot.exists()) { return null; }
       var record = {
-        name: user.displayName || '',
+        name: chosen.fullName || user.displayName || '',
+        fullName: chosen.fullName || user.displayName || '',
         email: user.email || '',
         accountType: chosen.accountType || 'personal',
         accountStatus: 'active',
         createdAt: mod.serverTimestamp(),
         source: 'web'
       };
-      if (chosen.state) { record.state = chosen.state; }
-      if (chosen.country) { record.country = chosen.country; }
+      // Every field the person filled in is written, not only the two that
+      // were here first: a sign-up that silently drops what someone typed is
+      // worse than one that refuses it.
+      ['mobile', 'state', 'city', 'country', 'gender'].forEach(function (key) {
+        if (chosen[key]) { record[key] = chosen[key]; }
+      });
       return mod.setDoc(ref, record);
     });
-  }).catch(function () {
-    return null;
+  }).catch(function (error) {
+    // The write can be refused by the database. Silence here is how a person
+    // ends up signed in with nothing saved, so the caller is told.
+    if (typeof console !== 'undefined' && console.warn) {
+      console.warn('profile write failed', error && error.code ? error.code : error);
+    }
+    return { failed: true };
   });
 }
 
@@ -769,10 +779,14 @@ if (createForm) {
     createUserWithEmailAndPassword(auth, email, password).then(function (result) {
       return updateProfile(result.user, { displayName: name })
         .then(function () { return ensureUserDocument(result.user, { accountType: accountType, state: state, city: city, country: country, mobile: mobile, gender: gender, fullName: name }); })
-        .then(function () {
+        .then(function (saved) {
         createForm.removeAttribute('aria-busy');
         prefill({ email: email, name: name });
-        say(createNote, say2('Your account is created and you are signed in. The forms below will use your details.', 'आपका खाता बन गया और आप साइन इन हैं। नीचे के फ़ॉर्म आपकी जानकारी इस्तेमाल करेंगे।'));
+        if (saved && saved.failed) {
+          say(createNote, say2('Your account is created and you are signed in, but your details could not be saved just now. Open your account page in a moment and add them again.', 'आपका खाता बन गया और आप साइन इन हैं, लेकिन आपकी जानकारी अभी सहेजी नहीं जा सकी। थोड़ी देर में अपना खाता पेज खोलिए और जानकारी दोबारा भरिए।'));
+        } else {
+          say(createNote, say2('Your account is created and you are signed in. The forms below will use your details.', 'आपका खाता बन गया और आप साइन इन हैं। नीचे के फ़ॉर्म आपकी जानकारी इस्तेमाल करेंगे।'));
+        }
         createForm.reset();
       });
     }).catch(function (error) {
