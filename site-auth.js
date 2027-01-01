@@ -393,16 +393,14 @@ function accountTypeOf(mod, db, uid) {
   });
 }
 
-/* An admin is admins/{uid}, or users/{uid}.role set to admin: the same two
-   documents the rules read for that word, and the same pair blog-roles.js
-   reads for the blog. A moderator is not an admin. */
+/* An admin is admins/{uid} and nothing else, because the owner appoints the
+   admin once, in the app, and the web shows the same person without a second
+   act. The rules read that one document for the word admin, so the site reads
+   it too: a users/{uid}.role of admin no longer counts here, and a moderator
+   never did. blog-roles.js uses the same single source. */
 function isAdminAccount(mod, db, uid) {
   return mod.getDoc(mod.doc(db, 'admins', uid)).then(function (snapshot) {
-    if (snapshot.exists()) { return true; }
-    return mod.getDoc(mod.doc(db, 'users', uid)).then(function (userDoc) {
-      var data = userDoc.exists() ? (userDoc.data() || {}) : {};
-      return data.role === 'admin';
-    });
+    return snapshot.exists();
   }).catch(function () { return false; });
 }
 

@@ -26,13 +26,21 @@ async function read(db, collectionName, uid) {
   }
 }
 
-export async function mayWritePosts(db, uid) {
+/* An admin, by the one document the rules read for that word: admins/{uid}
+ * exists. The owner appoints the admin once, in the app, and the web shows the
+ * same person without a second act, so a users/{uid}.role of admin is not a
+ * second way in. No moderator here: a moderator writes the blog and does not
+ * decide courses. The admin dashboard and the rules use this one definition. */
+export async function isAdmin(db, uid) {
   if (!uid) { return false; }
   const admin = await read(db, 'admins', uid);
-  if (admin !== null) { return true; }
+  return admin !== null;
+}
+
+export async function mayWritePosts(db, uid) {
+  if (!uid) { return false; }
+  if (await isAdmin(db, uid)) { return true; }
   const staff = await read(db, 'staff', uid);
   if (staff && staff.role === 'moderator') { return true; }
-  const user = await read(db, 'users', uid);
-  if (user && user.role === 'admin') { return true; }
   return false;
 }
