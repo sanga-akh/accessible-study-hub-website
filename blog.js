@@ -110,7 +110,6 @@ function sortNewestFirst(posts) {
 
 async function loadPosts(db) {
   var list = document.getElementById('blog-list');
-  var empty = document.getElementById('blog-empty');
   if (!list) { return; }
   var posts = [];
   try {
@@ -126,11 +125,10 @@ async function loadPosts(db) {
   }
   list.innerHTML = '';
   if (posts.length === 0) {
-    status('No posts yet.', 'अभी कोई लेख नहीं है।');
-    if (empty) { empty.hidden = false; }
+    status('No posts yet. New writing will appear here.',
+           'अभी कोई लेख नहीं है। नए लेख यहाँ आएँगे।');
     return;
   }
-  if (empty) { empty.hidden = true; }
   sortNewestFirst(posts).forEach(function (post) { list.appendChild(render(post)); });
   status(posts.length === 1 ? '1 post.' : posts.length + ' posts.',
          posts.length === 1 ? '1 लेख।' : posts.length + ' लेख।');
