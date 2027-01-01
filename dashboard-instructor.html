@@ -94,7 +94,7 @@
   <div class="wrap">
       <div class="page-header">
         <h1 id="dashboard-title" tabindex="-1" data-dashboard="instructor" data-hi="प्रशिक्षक डैशबोर्ड">Instructor dashboard</h1>
-        <p class="lead" data-hi="आपके कोर्स, उनकी क़ीमतें और हर कोर्स में दाख़िल सीखने वाले।">Your courses, their prices, and the learners enrolled on each one.</p>
+        <p class="lead" data-hi="हर कोर्स, उसकी क़ीमतें और हर कोर्स में दाख़िल सीखने वाले।">Every course, its prices, and the learners enrolled on each one.</p>
       </div>
 
       <p class="dash-status" id="dash-status" role="status" data-hi="डैशबोर्ड तैयार हो रहा है।">Loading the dashboard.</p>
@@ -124,8 +124,8 @@
 
       <div id="dash-content" hidden>
         <section class="dash-panel" aria-labelledby="panel-courses-title">
-          <h2 id="panel-courses-title" data-hi="आपके कोर्स">Your courses</h2>
-          <p id="courses-summary" data-hi="कोर्स गिने जा रहे हैं।">Counting your courses.</p>
+          <h2 id="panel-courses-title" data-hi="कोर्स">Courses</h2>
+          <p id="courses-summary" data-hi="कोर्स गिने जा रहे हैं।">Counting the courses.</p>
           <p><button type="button" id="courses-refresh" class="button" data-hi="फिर से पढ़ें">Refresh</button></p>
           <p class="dash-table-caption" id="courses-table-caption" data-hi="आपके कोर्स, उनका समूह, स्तर, क़ीमतें और सूची में होने की हालत।">Your courses, with their group, level, prices and whether they are listed.</p>
           <div class="table-scroll" role="region" aria-labelledby="courses-table-caption" tabindex="0">
@@ -145,7 +145,28 @@
               </table>
           </div>
           </div>
-          <p id="courses-note" data-hi="कोर्स जोड़ना एडमिन का काम है। नया कोर्स जोड़ने के लिए accessiblestudyhub@gmail.com पर लिखिए।">Adding a course is an admin job. To add one, write to accessiblestudyhub@gmail.com.</p>
+          <p><button type="button" class="button" id="request-course-open" data-hi="नया कोर्स माँगिए">Request a new course</button></p>
+        </section>
+
+        <section class="dash-panel" id="requests-panel" aria-labelledby="requests-panel-title">
+          <h2 id="requests-panel-title" data-hi="आपके अनुरोध">Your requests</h2>
+          <p id="requests-summary" data-hi="अनुरोध पढ़े जा रहे हैं।">Reading your requests.</p>
+          <p class="dash-table-caption" id="requests-table-caption" data-hi="आपके भेजे अनुरोध, नए पहले।">The requests you have sent, newest first.</p>
+          <div class="table-scroll" role="region" aria-labelledby="requests-table-caption" tabindex="0">
+            <table id="requests-table" class="dash-table" aria-labelledby="requests-table-caption">
+              <thead>
+                <tr>
+                  <th scope="col" data-hi="कोर्स">Course</th>
+                  <th scope="col" data-hi="भेजा">Sent</th>
+                  <th scope="col" data-hi="स्थिति">Status</th>
+                  <th scope="col" data-hi="टिप्पणी">Note</th>
+                </tr>
+              </thead>
+              <tbody id="requests-body"></tbody>
+            </table>
+          </div>
+          <p id="requests-empty" data-hi="अभी कोई अनुरोध नहीं।">No requests yet.</p>
+          <p data-hi="अनुरोध बदलना हो तो नया भेजिए।">To change a request, send a new one.</p>
         </section>
 
         <section class="dash-panel" aria-labelledby="panel-enrolments-title">
@@ -173,6 +194,62 @@
             <tbody id="enrolments-body"></tbody>
           </table>
           <p id="enrolments-not-paid"></p>
+        </section>
+
+        <section class="dash-panel" id="request-panel" aria-labelledby="request-panel-title" hidden>
+          <h2 id="request-panel-title" data-hi="नया कोर्स माँगिए">Request a new course</h2>
+          <p id="request-panel-note" data-hi="आपका अनुरोध एडमिन के पास जाएगा। कोर्स तभी साइट पर आएगा जब एडमिन उसे मंज़ूर करेगा और उसकी क़ीमत तय करेगा।">Your request goes to the admin. The course appears on the site only when the admin approves it and sets its price.</p>
+          <p class="error-summary" id="request-error" role="alert" tabindex="-1" hidden></p>
+          <form id="request-form" novalidate>
+            <div class="form-field">
+              <label for="request-title" data-hi="कोर्स का नाम">Course name</label>
+              <input type="text" id="request-title" name="title" maxlength="120" required>
+            </div>
+            <div class="form-field">
+              <label for="request-slug" data-hi="पेज का नाम">Page name</label>
+              <input type="text" id="request-slug" name="slug" maxlength="60" pattern="[a-z0-9-]+" required aria-describedby="request-slug-hint">
+              <p class="field-hint" id="request-slug-hint" data-hi="छोटे अक्षर, अंक और हाइफ़न, जैसे python-basic. इससे course-python-basic.html बनेगा।">Lower case letters, numbers and hyphens, for example python-basic. This becomes course-python-basic.html.</p>
+            </div>
+            <div class="form-field">
+              <label for="request-group" data-hi="समूह">Group</label>
+              <select id="request-group" name="group">              <option value="Microsoft Office" data-hi="Microsoft Office">Microsoft Office</option>
+              <option value="Data and Programming" data-hi="डेटा और प्रोग्रामिंग">Data and Programming</option>
+              <option value="Computer Basics" data-hi="कंप्यूटर बेसिक्स">Computer Basics</option>
+              <option value="Screen Readers and Accessibility" data-hi="स्क्रीन रीडर और सुगम्यता">Screen Readers and Accessibility</option>
+              <option value="AI" data-hi="AI">AI</option>
+              <option value="Digital Marketing and Earning" data-hi="डिजिटल मार्केटिंग और कमाई">Digital Marketing and Earning</option>
+              <option value="Finance and Stock Market" data-hi="फ़ाइनेंस और शेयर बाज़ार">Finance and Stock Market</option>
+              <option value="Career" data-hi="करियर">Career</option>
+              <option value="Business" data-hi="व्यवसाय">Business</option>
+</select>
+            </div>
+            <div class="form-field">
+              <label for="request-level" data-hi="स्तर">Level</label>
+              <select id="request-level" name="level">              <option value="Basic" data-hi="बुनियादी">Basic</option>
+              <option value="Foundation" data-hi="आधार">Foundation</option>
+              <option value="Advanced" data-hi="उन्नत">Advanced</option>
+              <option value="Complete" data-hi="पूर्ण">Complete</option>
+              <option value="Mastery" data-hi="निपुणता">Mastery</option>
+              <option value="Career Pack" data-hi="करियर पैक">Career Pack</option>
+</select>
+            </div>
+            <div class="form-field">
+              <label for="request-length" data-hi="अवधि">Length</label>
+              <input type="text" id="request-length" name="length" maxlength="40">
+            </div>
+            <div class="form-field">
+              <label for="request-url" data-hi="सिलेबस पेज का पता">Syllabus page</label>
+              <input type="text" id="request-url" name="syllabusUrl" maxlength="120">
+            </div>
+            <div class="form-field">
+              <label for="request-note" data-hi="यह कोर्स क्यों">Why this course</label>
+              <textarea id="request-note" name="note" maxlength="600" rows="4"></textarea>
+            </div>
+            <p>
+              <button type="submit" class="button" id="request-save" data-hi="अनुरोध भेजिए">Send the request</button>
+              <button type="button" class="button" id="request-cancel" data-hi="रद्द कीजिए">Cancel</button>
+            </p>
+          </form>
         </section>
 
         <section class="dash-panel" id="edit-panel" aria-labelledby="edit-panel-title" hidden>
@@ -211,18 +288,15 @@
               <label for="edit-length" data-hi="अवधि">Length</label>
               <input type="text" id="edit-length" name="length" maxlength="40">
             </div>
-            <div class="form-field">
-              <label for="edit-live" data-hi="लाइव क़ीमत, रुपये में">Live price, in rupees</label>
-              <input type="number" id="edit-live" name="livePrice" min="0" step="1" inputmode="numeric">
-            </div>
-            <div class="form-field">
-              <label for="edit-recorded" data-hi="रिकॉर्डेड क़ीमत, रुपये में">Recorded price, in rupees</label>
-              <input type="number" id="edit-recorded" name="recordedPrice" min="0" step="1" inputmode="numeric">
-            </div>
-            <div class="form-field">
-              <label for="edit-self" data-hi="सेल्फ कोचिंग क़ीमत, रुपये में">Self-coaching price, in rupees</label>
-              <input type="number" id="edit-self" name="selfPrice" min="0" step="1" inputmode="numeric">
-            </div>
+            <p class="dash-note" data-hi="क़ीमत सिर्फ़ एडमिन बदल सकता है।">Only the admin can change a price.</p>
+            <dl class="dash-prices" id="edit-prices">
+              <dt data-hi="लाइव क़ीमत">Live price</dt>
+              <dd id="edit-live-text">—</dd>
+              <dt data-hi="रिकॉर्डेड क़ीमत">Recorded price</dt>
+              <dd id="edit-recorded-text">—</dd>
+              <dt data-hi="सेल्फ कोचिंग क़ीमत">Self-coaching price</dt>
+              <dd id="edit-self-text">—</dd>
+            </dl>
             <div class="form-field">
               <label for="edit-url" data-hi="सिलेबस पेज का पता">Syllabus page address</label>
               <input type="text" id="edit-url" name="syllabusUrl" maxlength="120">

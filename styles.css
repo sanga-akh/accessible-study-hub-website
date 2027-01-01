@@ -860,6 +860,24 @@ textarea:focus-visible, summary:focus-visible, [tabindex]:focus-visible,
   .dash-table th, .dash-table td { padding: var(--space-1) var(--space-2); }
   .table-scroll .dash-table { min-width: 34rem; }
 }
+
+/* On a phone a seven-column table cannot show the buttons that act on a row,
+   and a sideways swipe is not a way to find Approve. Below 48rem each row is
+   rendered again as a stacked block, its fields as label and value lines, with
+   its own buttons inside the block. Both renderings come from the same data in
+   the same script, and only one of them is displayed, so a screen reader meets
+   one list of rows, never two. */
+.dash-cards { display: none; }
+.dash-card { border: 1px solid var(--card-border); border-radius: var(--radius); padding: var(--space-3); margin: var(--space-3) 0; background: var(--card); }
+.dash-card h3 { margin-top: 0; }
+.dash-card dl { margin: 0 0 var(--space-2); }
+.dash-card dt { font-weight: 500; margin-top: var(--space-2); }
+.dash-card dd { margin: 0; }
+.dash-card .button { margin-top: var(--space-2); }
+@media (max-width: 48rem) {
+  .dash-cards { display: block; }
+  .dash-panel .table-scroll { display: none; }
+}
 }
 
 /* Nothing may scroll sideways. Long unbroken strings (a URL, an email, a long

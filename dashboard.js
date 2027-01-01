@@ -13,7 +13,7 @@ import { firebaseConfig } from './firebase-config.js';
 import { initializeApp, getApps } from 'https://www.gstatic.com/firebasejs/11.6.0/firebase-app.js';
 import { getAuth, onAuthStateChanged } from 'https://www.gstatic.com/firebasejs/11.6.0/firebase-auth.js';
 import {
-  getFirestore, doc, getDoc, getDocs, collection, query, where, updateDoc, serverTimestamp
+  getFirestore, doc, getDoc, getDocs, collection, query, where, updateDoc, setDoc, serverTimestamp
 } from 'https://www.gstatic.com/firebasejs/11.6.0/firebase-firestore.js';
 
 var app = getApps().length ? getApps()[0] : initializeApp(firebaseConfig);
@@ -159,17 +159,15 @@ function showInstructor(user, account, staff) {
     if (heading) { heading.focus(); }
     return;
   }
-  var slugs = staff && staff.courses ? staff.courses : [];
-  if (!slugs.length) {
-    show(gates.noCourses);
-    announce(say('No course has been given to you yet.', 'अभी आपको कोई कोर्स नहीं सौंपा गया।'));
-    if (heading) { heading.focus(); }
-    return;
-  }
+  /* An approved instructor sees every course on the site, so the assigned
+     list is a hint about who teaches what, not the list they may open. */
+  var assigned = staff && staff.courses ? staff.courses : [];
   show(gates.content);
-  loadCourses(user, slugs).then(function () {
-    return loadEnrolments(user, slugs);
+  loadCourses(user, assigned).then(function () {
+    var slugs = instructorCourses.map(function (course) { return course.slug; });
+    return loadEnrolments(user, slugs.length ? slugs : assigned);
   }).then(function () {
+    return loadRequests(user);
     announce(say('Dashboard loaded.', 'डैशबोर्ड खुल गया।'));
   }).catch(function (error) {
     announce(say('The courses could not be loaded. Please reload the page.',
@@ -178,13 +176,14 @@ function showInstructor(user, account, staff) {
   });
 }
 
-function loadCourses(user, slugs) {
-  return Promise.all(slugs.map(function (slug) {
-    return getDoc(doc(db, 'courses', slug)).then(function (snapshot) {
-      return snapshot.exists() ? Object.assign({ slug: slug }, snapshot.data()) : { slug: slug, missing: true };
+function loadCourses(user, assigned) {
+  return getDocs(collection(db, 'courses')).then(function (snapshot) {
+    var rows = [];
+    snapshot.forEach(function (item) {
+      rows.push(Object.assign({ slug: item.id }, item.data() || {}));
     });
-  })).then(function (rows) {
-    instructorCourses = rows.filter(function (row) { return !row.missing; });
+    rows.sort(function (a, b) { return String(a.title || a.slug).localeCompare(String(b.title || b.slug)); });
+    instructorCourses = rows;
     renderCourses();
     fillCourseChooser();
   });
@@ -392,9 +391,9 @@ function openEdit(course) {
   byId('edit-group').value = course.group || '';
   byId('edit-level').value = course.level || '';
   byId('edit-length').value = course.length || '';
-  byId('edit-live').value = course.livePrice === undefined || course.livePrice === null ? '' : course.livePrice;
-  byId('edit-recorded').value = course.recordedPrice === undefined || course.recordedPrice === null ? '' : course.recordedPrice;
-  byId('edit-self').value = course.selfPrice === undefined || course.selfPrice === null ? '' : course.selfPrice;
+  text(byId('edit-live-text'), formatRupees(course.livePrice));
+  text(byId('edit-recorded-text'), formatRupees(course.recordedPrice));
+  text(byId('edit-self-text'), formatRupees(course.selfPrice));
   byId('edit-url').value = course.syllabusUrl || '';
   byId('edit-listed').checked = course.listed !== false;
   hide(byId('edit-error'));
@@ -409,10 +408,6 @@ function saveEdit(event) {
   var title = byId('edit-title').value.trim();
   var errors = [];
   if (!title) { errors.push(say('A title is needed.', 'कोर्स का नाम ज़रूरी है।')); }
-  ['edit-live', 'edit-recorded', 'edit-self'].forEach(function (id) {
-    var value = byId(id).value.trim();
-    if (value && (!/^\d+$/.test(value))) { errors.push(say('Prices are whole rupees.', 'क़ीमतें पूरे रुपयों में लिखिए।')); }
-  });
   if (errors.length) {
     var box = byId('edit-error');
     box.textContent = errors.join(' ');
@@ -420,18 +415,11 @@ function saveEdit(event) {
     box.focus();
     return;
   }
-  var number = function (id) {
-    var value = byId(id).value.trim();
-    return value === '' ? null : Number(value);
-  };
   updateDoc(doc(db, 'courses', editingCourse.slug), {
     title: title,
     group: byId('edit-group').value,
     level: byId('edit-level').value,
     length: byId('edit-length').value.trim(),
-    livePrice: number('edit-live'),
-    recordedPrice: number('edit-recorded'),
-    selfPrice: number('edit-self'),
     syllabusUrl: byId('edit-url').value.trim(),
     listed: byId('edit-listed').checked,
     /* Ticking Listed on a course that was soft-deleted puts it back on the
@@ -577,6 +565,131 @@ function showOrganisationPanel(user, account) {
   }
 }
 
+/* ------------------------------------------------------------ course requests */
+
+var requestRows = [];
+
+var STATUS_WORDS = {
+  pending: ['Pending', 'बाक़ी'],
+  approved: ['Approved', 'मंज़ूर'],
+  rejected: ['Rejected', 'नामंज़ूर']
+};
+
+function statusWords(status) {
+  var pair = STATUS_WORDS[status] || [String(status || ''), String(status || '')];
+  return say(pair[0], pair[1]);
+}
+
+function loadRequests(user) {
+  var body = byId('requests-body');
+  if (!body || !user) { return Promise.resolve(); }
+  return getDocs(query(collection(db, 'course_requests'), where('requestedBy', '==', user.uid)))
+    .then(function (snapshot) {
+      requestRows = [];
+      snapshot.forEach(function (item) { requestRows.push(Object.assign({ id: item.id }, item.data() || {})); });
+      requestRows.sort(function (a, b) {
+        var ta = a.requestedAt && a.requestedAt.toMillis ? a.requestedAt.toMillis() : 0;
+        var tb = b.requestedAt && b.requestedAt.toMillis ? b.requestedAt.toMillis() : 0;
+        return tb - ta;
+      });
+      renderRequests();
+    })
+    .catch(function (error) {
+      text(byId('requests-summary'), say('Your requests could not be read just now.',
+                                        'आपके अनुरोध अभी पढ़े नहीं जा सके।'));
+      if (window.console && console.warn) { console.warn('requests failed', error && error.code ? error.code : error); }
+    });
+}
+
+function renderRequests() {
+  var body = byId('requests-body');
+  if (!body) { return; }
+  body.innerHTML = '';
+  requestRows.forEach(function (row) {
+    var tr = document.createElement('tr');
+    var title = make('th', null, row.title || row.slug || '');
+    title.setAttribute('scope', 'row');
+    tr.appendChild(title);
+    tr.appendChild(make('td', null, formatDate(row.requestedAt)));
+    tr.appendChild(make('td', null, statusWords(row.status)));
+    tr.appendChild(make('td', null, row.status === 'rejected' ? (row.reason || '') : ''));
+    body.appendChild(tr);
+  });
+  var empty = byId('requests-empty');
+  if (empty) { empty.hidden = requestRows.length > 0; }
+  var total = requestRows.length;
+  text(byId('requests-summary'), total === 0
+    ? say('No requests yet.', 'अभी कोई अनुरोध नहीं।')
+    : say(total === 1 ? '1 request.' : total + ' requests.',
+          total === 1 ? '1 अनुरोध।' : total + ' अनुरोध।'));
+}
+
+function openRequest() {
+  var panel = byId('request-panel');
+  if (!panel) { return; }
+  hide(byId('request-error'));
+  show(panel);
+  announce(say('Request a new course.', 'नया कोर्स माँगिए।'));
+  var first = byId('request-title');
+  if (first) { first.focus(); }
+}
+
+function closeRequest() {
+  hide(byId('request-panel'));
+  var button = byId('request-course-open');
+  if (button) { button.focus(); }
+}
+
+function sendRequest(event) {
+  if (event) { event.preventDefault(); }
+  var user = auth.currentUser;
+  if (!user) { return; }
+  var title = byId('request-title').value.trim();
+  var slug = byId('request-slug').value.trim().toLowerCase();
+  var errors = [];
+  if (!title) { errors.push(say('A course name is needed.', 'कोर्स का नाम ज़रूरी है।')); }
+  if (!slug) { errors.push(say('A page name is needed.', 'पेज का नाम ज़रूरी है।')); }
+  else if (!/^[a-z0-9-]+$/.test(slug)) {
+    errors.push(say('The page name uses lower case letters, numbers and hyphens only.',
+                    'पेज के नाम में सिर्फ़ छोटे अक्षर, अंक और हाइफ़न चलेंगे।'));
+  }
+  if (errors.length) {
+    var box = byId('request-error');
+    box.textContent = errors.join(' ');
+    show(box);
+    box.focus();
+    return;
+  }
+  var data = {
+    title: title,
+    slug: slug,
+    group: byId('request-group').value,
+    level: byId('request-level').value,
+    length: byId('request-length').value.trim(),
+    syllabusUrl: byId('request-url').value.trim(),
+    note: byId('request-note').value.trim(),
+    status: 'pending',
+    requestedBy: user.uid,
+    requestedByName: user.displayName || String(user.email || '').split('@')[0],
+    requestedAt: serverTimestamp()
+  };
+  setDoc(doc(db, 'course_requests', user.uid + '-' + slug + '-' + Date.now()), data).then(function () {
+    byId('request-form').reset();
+    hide(byId('request-panel'));
+    announce(say('Request sent. The admin will review it.', 'अनुरोध भेज दिया गया। एडमिन उसे देखेगा।'));
+    var line = byId('dash-status');
+    if (line) { line.focus(); }
+    return loadRequests(user);
+  }).catch(function (error) {
+    var box = byId('request-error');
+    box.textContent = say('The request could not be sent. Please try again.',
+                          'अनुरोध भेजा नहीं जा सका। फिर कोशिश कीजिए।');
+    show(box);
+    box.focus();
+    if (window.console && console.warn) { console.warn('request failed', error && error.code ? error.code : error); }
+  });
+}
+
 /* ---------------------------------------------------------------- the wiring */
 
 (function wire() {
@@ -584,9 +697,10 @@ function showOrganisationPanel(user, account) {
   if (refresh) {
     refresh.addEventListener('click', function () {
       announce(say('Loading the courses.', 'कोर्स पढ़े जा रहे हैं।'));
-      var slugs = instructorCourses.map(function (course) { return course.slug; });
-      if (!slugs.length) { return; }
-      loadCourses(auth.currentUser, slugs).then(function () { return loadEnrolments(auth.currentUser, slugs); })
+      loadCourses(auth.currentUser, []).then(function () {
+        var slugs = instructorCourses.map(function (course) { return course.slug; });
+        return loadEnrolments(auth.currentUser, slugs);
+      }).then(function () { return loadRequests(auth.currentUser); })
         .then(function () { announce(say('The courses are up to date.', 'कोर्स ताज़ा हैं।')); });
     });
   }
@@ -607,6 +721,12 @@ function showOrganisationPanel(user, account) {
   }
   var editForm = byId('edit-form');
   if (editForm) { editForm.addEventListener('submit', saveEdit); }
+  var requestOpen = byId('request-course-open');
+  if (requestOpen) { requestOpen.addEventListener('click', openRequest); }
+  var requestCancel = byId('request-cancel');
+  if (requestCancel) { requestCancel.addEventListener('click', closeRequest); }
+  var requestForm = byId('request-form');
+  if (requestForm) { requestForm.addEventListener('submit', sendRequest); }
   var editCancel = byId('edit-cancel');
   if (editCancel) {
     editCancel.addEventListener('click', function () {
