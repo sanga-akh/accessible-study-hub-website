@@ -3,8 +3,8 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Power BI Advanced - Accessible Study Hub</title>
-<meta name="description" content="Power BI Advanced: a 1.5-month course at Advanced level for blind and low vision learners in India. Modules, weeks, projects and fees on one page.">
+<title data-hi="Power BI Advanced: कोर्स सिलेबस - Accessible Study Hub">Power BI Advanced - Accessible Study Hub</title>
+<meta name="description" content="Power BI Advanced: a 1.5-month course at Advanced level for blind and low vision learners in India. Modules, weeks, projects and fees on one page." data-hi="Power BI Advanced का पूरा सिलेबस: 16 मॉड्यूल, हर मॉड्यूल का अभ्यास, आठ प्रोजेक्ट, आकलन और फ़ीस। स्क्रीन रीडर से dashboard बनाना सीखिए।">
 <meta name="referrer" content="strict-origin-when-cross-origin">
 <link rel="canonical" href="https://accessiblestudyhub.in/course-power-bi-advanced.html">
 <link rel="icon" href="favicon.svg" type="image/svg+xml">
@@ -114,7 +114,14 @@
       <div class="header-tools">
       <button type="button" id="a11y-toggle" class="a11y-toggle" aria-expanded="false" aria-controls="a11y-panel" data-hi="सुगमता">Accessibility</button>
       </div>
-        <form class="site-search" role="search" action="search.html" method="get">
+    <div class="lang-switch">
+      <label class="lang-label" for="lang-select" data-hi="भाषा">Language</label>
+      <select id="lang-select" name="language">
+        <option value="en" lang="en">English</option>
+        <option value="hi" lang="hi">हिंदी</option>
+      </select>
+    </div>
+    <noscript><p class="lang-noscript">The Hindi choice needs JavaScript. Without it these pages are in English.</p></noscript>        <form class="site-search" role="search" action="search.html" method="get">
           <label class="site-search-label" for="site-search" data-hi="इस साइट में खोजें">Search this site</label>
           <div class="site-search-row">
             <input id="site-search" name="q" type="search" autocomplete="off" data-aria-hi="इस साइट में खोजें">
@@ -125,12 +132,12 @@
     </nav>
   </div>
 </header>
-
+<p id="lang-status" class="visually-hidden" role="status"></p>
 <main id="main" tabindex="-1">
   <div class="wrap">
       <div class="page-header">
-        <h1>Power BI Advanced</h1>
-        <p class="lead">Power BI at professional depth: modelling, advanced DAX, Power Query, the Service, performance and accessible reporting, in the sixteen modules, ending in a governed and accessible dashboard.</p>
+        <h1 data-hi="Power BI Advanced">Power BI Advanced</h1>
+        <p class="lead" data-hi="Power BI पेशेवर गहराई में: data modelling, उन्नत DAX, Power Query, Service, परफ़ॉर्मेंस और सुगम रिपोर्टिंग, सोलह मॉड्यूल में, अंत में एक governed और सुगम dashboard।">Power BI at professional depth: modelling, advanced DAX, Power Query, the Service, performance and accessible reporting, in the sixteen modules, ending in a governed and accessible dashboard.</p>
       </div>
       <div class="enrol-block">
         <h2 id="enrol-on-this-course" class="enrol-heading" data-hi="इस कोर्स में दाख़िला">Enrol on this course</h2>
@@ -139,11 +146,11 @@
           <li><span class="format-name" data-hi="रिकॉर्डेड">Recorded</span> <span class="format-price"><span class="visually-hidden" data-hi="रुपये ">Rupees </span><span aria-hidden="true" data-hi="रु ">Rs&nbsp;</span>4,000</span></li>
         </ul>
         <ul class="enrol-facts" role="list">
-          <li><span class="fact-label" data-hi="कुल घंटे">Total hours</span> <span class="fact-value">about 105 hours of student work, of which 30 are live class hours</span></li>
-          <li><span class="fact-label" data-hi="क्लास">Classes</span> <span class="fact-value">five one-hour classes a week, Monday to Friday, so 5 live hours a week</span></li>
-          <li><span class="fact-label" data-hi="मॉड्यूल">Modules</span> <span class="fact-value">16, with the integration slot inside the last module, about three a week across six weeks</span></li>
-          <li><span class="fact-label" data-hi="क्लास का आकार">Class size</span> <span class="fact-value">12 to 15 students</span></li>
-          <li><span class="fact-label" data-hi="कोर्सवर्क">Coursework</span> <span class="fact-value">one piece of assessed work every week, taken from the practical exercise attached to that week’s modules, and eight projects of which the student completes at least one</span></li>
+          <li><span class="fact-label" data-hi="कुल घंटे">Total hours</span> <span class="fact-value" data-hi="लगभग 105 घंटे का छात्र-कार्य, जिसमें 30 घंटे लाइव क्लास के हैं">about 105 hours of student work, of which 30 are live class hours</span></li>
+          <li><span class="fact-label" data-hi="क्लास">Classes</span> <span class="fact-value" data-hi="हफ़्ते में पाँच एक घंटे की क्लास, सोमवार से शुक्रवार, यानी हफ़्ते में 5 लाइव घंटे">five one-hour classes a week, Monday to Friday, so 5 live hours a week</span></li>
+          <li><span class="fact-label" data-hi="मॉड्यूल">Modules</span> <span class="fact-value" data-hi="17, आख़िरी वाला जोड़ने का मॉड्यूल, छह हफ़्तों में हफ़्ते में लगभग तीन">17, the last one the integration module, about three a week across six weeks</span></li>
+          <li><span class="fact-label" data-hi="क्लास का आकार">Class size</span> <span class="fact-value" data-hi="12 से 15 छात्र">12 to 15 students</span></li>
+          <li><span class="fact-label" data-hi="कोर्सवर्क">Coursework</span> <span class="fact-value" data-hi="हर हफ़्ते मूल्यांकन वाला एक काम, जो उस हफ़्ते के मॉड्यूल के साथ दिए अभ्यास से लिया जाता है, और आठ प्रोजेक्ट, जिनमें से छात्र कम से कम एक पूरा करता है">one piece of assessed work every week, taken from the practical exercise attached to that week’s modules, and eight projects of which the student completes at least one</span></li>
         </ul>
           <p class="enrol-status" data-hi="यह कोर्स अभी खुला है।">This course is open now.</p>
           <p class="enrol-action"><a class="button" href="https://docs.google.com/forms/d/e/1FAIpQLSdNVCs5HFpzv0Tp7RQEWMUuMq0UYc9gA-TileQ_kd0VLTt6FA/viewform?usp=pp_url&amp;entry.47087026=Power+BI+Advanced" rel="noopener" data-hi="Power BI Advanced में दाख़िला लें">Enrol in Power BI Advanced</a></p>
@@ -151,471 +158,471 @@
       </div>
       <div class="syllabus">
       <nav class="on-this-page" id="on-this-page" aria-labelledby="on-this-page-title">
-        <h2 id="on-this-page-title">On this page</h2>
+        <h2 id="on-this-page-title" data-hi="इस पेज पर">On this page</h2>
         <ul>
-          <li><a href="#about-this-course" data-tab="overview" data-target="about-this-course">About this course</a></li>
-          <li><a href="#course-at-a-glance" data-tab="overview" data-target="course-at-a-glance">Course at a glance</a></li>
-          <li><a href="#three-ways-to-take-this-course" data-tab="overview" data-target="three-ways-to-take-this-course">Three ways to take this course</a></li>
-          <li><a href="#what-you-will-be-able-to-do" data-tab="overview" data-target="what-you-will-be-able-to-do">What you will be able to do</a></li>
-          <li><a href="#how-the-course-is-taught" data-tab="overview" data-target="how-the-course-is-taught">How the course is taught</a></li>
-          <li><a href="#what-comes-next" data-tab="overview" data-target="what-comes-next">What comes next</a></li>
-          <li><a href="#the-eight-projects" data-tab="projects" data-target="the-eight-projects">The eight projects</a></li>
-          <li><a href="#assessment-and-certificate" data-tab="assignments" data-target="assessment-and-certificate">Assessment and certificate</a></li>
-          <li><a href="#the-final-assessment-set-out" data-tab="assignments" data-target="the-final-assessment-set-out">The final assessment, set out</a></li>
-          <li><a href="#contact-and-credits" data-target="contact-and-credits">Contact and credits</a></li>
+          <li><a href="#about-this-course" data-tab="overview" data-target="about-this-course" data-hi="इस कोर्स के बारे में">About this course</a></li>
+          <li><a href="#course-at-a-glance" data-tab="overview" data-target="course-at-a-glance" data-hi="एक नज़र में कोर्स">Course at a glance</a></li>
+          <li><a href="#three-ways-to-take-this-course" data-tab="overview" data-target="three-ways-to-take-this-course" data-hi="यह कोर्स तीन तरीक़ों से लिया जा सकता है">Three ways to take this course</a></li>
+          <li><a href="#what-you-will-be-able-to-do" data-tab="overview" data-target="what-you-will-be-able-to-do" data-hi="आप क्या-क्या कर सकेंगे">What you will be able to do</a></li>
+          <li><a href="#how-the-course-is-taught" data-tab="overview" data-target="how-the-course-is-taught" data-hi="कोर्स कैसे पढ़ाया जाता है">How the course is taught</a></li>
+          <li><a href="#what-comes-next" data-tab="overview" data-target="what-comes-next" data-hi="आगे क्या है">What comes next</a></li>
+          <li><a href="#the-eight-projects" data-tab="projects" data-target="the-eight-projects" data-hi="आठ प्रोजेक्ट">The eight projects</a></li>
+          <li><a href="#assessment-and-certificate" data-tab="assignments" data-target="assessment-and-certificate" data-hi="आकलन और सर्टिफ़िकेट">Assessment and certificate</a></li>
+          <li><a href="#the-final-assessment-set-out" data-tab="assignments" data-target="the-final-assessment-set-out" data-hi="अंतिम आकलन, पूरा लिखा हुआ">The final assessment, set out</a></li>
+          <li><a href="#contact-and-credits" data-target="contact-and-credits" data-hi="संपर्क और श्रेय">Contact and credits</a></li>
         </ul>
       </nav>
       <div class="course-tabs" data-course-tabs>
         <div class="tablist" role="tablist" aria-label="Course sections">
-          <button type="button" role="tab" id="tab-overview" aria-controls="panel-overview" aria-selected="true" tabindex="0">Overview</button>
-          <button type="button" role="tab" id="tab-content" aria-controls="panel-content" aria-selected="false" tabindex="-1">Content</button>
-          <button type="button" role="tab" id="tab-projects" aria-controls="panel-projects" aria-selected="false" tabindex="-1">Projects</button>
-          <button type="button" role="tab" id="tab-assignments" aria-controls="panel-assignments" aria-selected="false" tabindex="-1">Assignments</button>
+          <button type="button" role="tab" id="tab-overview" aria-controls="panel-overview" aria-selected="true" tabindex="0" data-hi="अवलोकन">Overview</button>
+          <button type="button" role="tab" id="tab-content" aria-controls="panel-content" aria-selected="false" tabindex="-1" data-hi="सामग्री">Content</button>
+          <button type="button" role="tab" id="tab-projects" aria-controls="panel-projects" aria-selected="false" tabindex="-1" data-hi="प्रोजेक्ट">Projects</button>
+          <button type="button" role="tab" id="tab-assignments" aria-controls="panel-assignments" aria-selected="false" tabindex="-1" data-hi="असाइनमेंट">Assignments</button>
         </div>
         <div class="tabpanel" role="tabpanel" id="panel-overview" aria-labelledby="tab-overview" tabindex="0">
-          <h2 id="overview">Overview</h2>
-          <h3 id="about-this-course">About this course</h3>
-          <p>This course covers Power BI Advanced, the complete professional course. It runs in the sixteen modules in this order: advanced fundamentals, data connections, Power Query, data modelling, advanced DAX, visualisation, dashboard design, the Power BI Service, advanced analytics, performance optimization, integrations, accessibility for persons with disabilities, the M language, business intelligence case studies, the eight real-world projects and the career section. Module 12, accessibility, and module 16, career preparation, are kept whole. The eight projects and the six final-assessment items are named rather than written out, so they are built out here to the standard of the other courses. The whole course is taught keyboard-first with a screen reader.</p>
-          <h3 id="course-at-a-glance">Course at a glance</h3>
+          <h2 id="overview" data-hi="अवलोकन">Overview</h2>
+          <h3 id="about-this-course" data-hi="इस कोर्स के बारे में">About this course</h3>
+          <p data-hi="यह कोर्स Power BI Advanced है, पूरा पेशेवर कोर्स। यह सत्रह मॉड्यूल में इसी क्रम से चलता है: उन्नत बुनियाद, data connections, Power Query, data modelling, उन्नत DAX, विज़ुअलाइज़ेशन, dashboard डिज़ाइन, Power BI Service, उन्नत एनालिटिक्स, परफ़ॉर्मेंस सुधारना, दूसरे टूल के साथ जोड़ना, अक्षमता वाले लोगों के लिए सुगम्यता, M language, business intelligence केस स्टडी, आठ असली प्रोजेक्ट और करियर वाला हिस्सा। मॉड्यूल 12, सुगम्यता, और मॉड्यूल 16, करियर की तैयारी, पूरे रखे गए हैं। आठ प्रोजेक्ट और अंतिम आकलन के छह हिस्सों के सिर्फ़ नाम दिए गए थे, इसलिए उन्हें यहाँ बाकी कोर्सों के स्तर पर पूरा लिखा गया है। पूरा कोर्स कीबोर्ड पहले और स्क्रीन रीडर के साथ पढ़ाया जाता है।">This course covers Power BI Advanced, the complete professional course. It runs in the seventeen modules in this order: advanced fundamentals, data connections, Power Query, data modelling, advanced DAX, visualisation, dashboard design, the Power BI Service, advanced analytics, performance optimization, integrations, accessibility for persons with disabilities, the M language, business intelligence case studies, the eight real-world projects and the career section. Module 12, accessibility, and module 16, career preparation, are kept whole. The eight projects and the six final-assessment items are named rather than written out, so they are built out here to the standard of the other courses. The whole course is taught keyboard-first with a screen reader.</p>
+          <h3 id="course-at-a-glance" data-hi="एक नज़र में कोर्स">Course at a glance</h3>
 <ul class="syllabus-list">
-            <li>Course: Power BI Advanced</li>
-            <li>Group: Data and Programming</li>
-            <li>Provider: Accessible Study Hub</li>
-            <li>Level: Advanced</li>
-            <li>Length: 1.5 months, 6 weeks</li>
-            <li>Total hours: about 105 hours of student work, of which 30 are live class hours</li>
-            <li>Classes: five one-hour classes a week, Monday to Friday, so 5 live hours a week</li>
-            <li>Weekend: Saturday and Sunday are for the week’s assignment. There are no classes at the weekend.</li>
-            <li>Class length: one hour</li>
-            <li>Modules: 16, with the integration slot inside the last module, about three a week across six weeks</li>
-            <li>Format: taught screen-reader first and keyboard only, and taken live, recorded, or one to one</li>
-            <li>Screen readers: NVDA 2024 or later on Windows 11, with the JAWS 2024 route given wherever the keys differ</li>
-            <li>Class size: 12 to 15 students</li>
-            <li>Teacher ratio: one teacher to 12 students, plus a teaching assistant above 12</li>
-            <li>Coursework: one piece of assessed work every week, taken from the practical exercise attached to that week’s modules, and eight projects of which the student completes at least one</li>
-            <li>Fee: <span class="visually-hidden" data-hi="रुपये ">Rupees </span><span aria-hidden="true">Rs </span>5,000 live</li>
-            <li>Recorded: <span class="visually-hidden" data-hi="रुपये ">Rupees </span><span aria-hidden="true">Rs </span>4,000</li>
+            <li data-hi="कोर्स: Power BI Advanced">Course: Power BI Advanced</li>
+            <li data-hi="समूह: डेटा और प्रोग्रामिंग">Group: Data and Programming</li>
+            <li data-hi="प्रदाता: Accessible Study Hub">Provider: Accessible Study Hub</li>
+            <li data-hi="स्तर: उन्नत">Level: Advanced</li>
+            <li data-hi="अवधि: 1.5 महीने, 6 हफ़्ते">Length: 1.5 months, 6 weeks</li>
+            <li data-hi="कुल घंटे: लगभग 105 घंटे का छात्र-कार्य, जिसमें 30 घंटे लाइव क्लास के हैं">Total hours: about 105 hours of student work, of which 30 are live class hours</li>
+            <li data-hi="क्लास: हफ़्ते में पाँच एक घंटे की क्लास, सोमवार से शुक्रवार, यानी हफ़्ते में 5 लाइव घंटे">Classes: five one-hour classes a week, Monday to Friday, so 5 live hours a week</li>
+            <li data-hi="सप्ताहांत: शनिवार और रविवार हफ़्ते के असाइनमेंट के लिए हैं। सप्ताहांत में क्लास नहीं होती।">Weekend: Saturday and Sunday are for the week’s assignment. There are no classes at the weekend.</li>
+            <li data-hi="क्लास की अवधि: एक घंटा">Class length: one hour</li>
+            <li data-hi="मॉड्यूल: 17, आख़िरी वाला जोड़ने का मॉड्यूल, छह हफ़्तों में हफ़्ते में लगभग तीन">Modules: 17, the last one the integration module, about three a week across six weeks</li>
+            <li data-hi="तरीका: स्क्रीन रीडर पहले और सिर्फ़ कीबोर्ड से सिखाया जाता है, और कोर्स लाइव, रिकॉर्डेड या वन-टू-वन लिया जा सकता है">Format: taught screen-reader first and keyboard only, and taken live, recorded, or one to one</li>
+            <li data-hi="स्क्रीन रीडर: Windows 11 पर NVDA 2024 या उसके बाद का, और जहाँ कुंजियाँ अलग हों वहाँ JAWS 2024 का रास्ता भी बताया जाता है">Screen readers: NVDA 2024 or later on Windows 11, with the JAWS 2024 route given wherever the keys differ</li>
+            <li data-hi="क्लास का आकार: 12 से 15 छात्र">Class size: 12 to 15 students</li>
+            <li data-hi="शिक्षक अनुपात: एक शिक्षक पर 12 छात्र, और 12 से ज़्यादा होने पर एक टीचिंग असिस्टेंट">Teacher ratio: one teacher to 12 students, plus a teaching assistant above 12</li>
+            <li data-hi="कोर्सवर्क: हर हफ़्ते मूल्यांकन वाला एक काम, जो उस हफ़्ते के मॉड्यूल के साथ दिए अभ्यास से लिया जाता है, और आठ प्रोजेक्ट, जिनमें से छात्र कम से कम एक पूरा करता है">Coursework: one piece of assessed work every week, taken from the practical exercise attached to that week’s modules, and eight projects of which the student completes at least one</li>
+            <li data-hi="फ़ीस: रुपये 5,000 लाइव">Fee: <span class="visually-hidden" data-hi="रुपये ">Rupees </span><span aria-hidden="true">Rs </span>5,000 live</li>
+            <li data-hi="रिकॉर्डेड: रुपये 4,000">Recorded: <span class="visually-hidden" data-hi="रुपये ">Rupees </span><span aria-hidden="true">Rs </span>4,000</li>
           </ul>
-          <h3 id="three-ways-to-take-this-course">Three ways to take this course</h3>
+          <h3 id="three-ways-to-take-this-course" data-hi="यह कोर्स तीन तरीक़ों से लिया जा सकता है">Three ways to take this course</h3>
 <ul class="syllabus-list">
-            <li>Recorded. The classes are watched at any time, to suit the student’s own schedule.</li>
-            <li>Live stream with other members. The class runs live with a group, and the timing is decided by what suits the majority of that group.</li>
-            <li>Self coaching, one to one. The student works at a time they choose, to their own schedule, with the teacher to themselves.</li>
+            <li data-hi="रिकॉर्डेड। क्लासें कभी भी देखी जा सकती हैं, छात्र के अपने समय के हिसाब से।">Recorded. The classes are watched at any time, to suit the student’s own schedule.</li>
+            <li data-hi="दूसरे सदस्यों के साथ लाइव स्ट्रीम। क्लास एक समूह के साथ लाइव चलती है, और समय वही तय होता है जो उस समूह के ज़्यादातर लोगों को सूट करे।">Live stream with other members. The class runs live with a group, and the timing is decided by what suits the majority of that group.</li>
+            <li data-hi="सेल्फ कोचिंग, वन-टू-वन। छात्र अपने चुने हुए समय पर, अपने हिसाब से काम करता है, और शिक्षक पूरा उसी का होता है।">Self coaching, one to one. The student works at a time they choose, to their own schedule, with the teacher to themselves.</li>
           </ul>
-          <p>The three fees are in Course at a glance.</p>
-          <p>Course objectives</p>
-          <p>The objective:</p>
+          <p data-hi="तीनों फ़ीस ऊपर एक नज़र में कोर्स में दी गई हैं।">The three fees are in Course at a glance.</p>
+          <p data-hi="कोर्स के मक़सद">Course objectives</p>
+          <p data-hi="मक़सद:">The objective:</p>
 <ul class="syllabus-list">
-            <li>Develop professional skills in Power BI, data modelling, DAX, Power Query, business intelligence, dashboard development, reporting automation, Power BI Service and accessible data analytics.</li>
+            <li data-hi="Power BI, data modelling, DAX, Power Query, business intelligence, dashboard बनाने, रिपोर्टिंग अपने आप चलाने, Power BI Service और सुगम डेटा एनालिटिक्स में पेशेवर हुनर बनाना।">Develop professional skills in Power BI, data modelling, DAX, Power Query, business intelligence, dashboard development, reporting automation, Power BI Service and accessible data analytics.</li>
           </ul>
-          <h3 id="what-you-will-be-able-to-do">What you will be able to do</h3>
+          <h3 id="what-you-will-be-able-to-do" data-hi="आप क्या-क्या कर सकेंगे">What you will be able to do</h3>
 <ul class="syllabus-list">
-            <li>Students will be able to connect and transform data, develop data models, write advanced DAX, create interactive reports, publish reports, optimize performance, apply security and build accessible business intelligence solutions.</li>
+            <li data-hi="छात्र डेटा जोड़कर उसे बदल सकेंगे, data model बना सकेंगे, उन्नत DAX लिख सकेंगे, इंटरैक्टिव रिपोर्ट बना सकेंगे, रिपोर्ट पब्लिश कर सकेंगे, परफ़ॉर्मेंस सुधार सकेंगे, सुरक्षा लगा सकेंगे और सुगम business intelligence के हल बना सकेंगे।">Students will be able to connect and transform data, develop data models, write advanced DAX, create interactive reports, publish reports, optimize performance, apply security and build accessible business intelligence solutions.</li>
           </ul>
-          <p>Prerequisites</p>
+          <p data-hi="शुरू करने से पहले क्या चाहिए">Prerequisites</p>
 <ul class="syllabus-list">
-            <li>You have built Power BI reports before, or you have passed Power BI Basic.</li>
-            <li>You can write a calculated column and a measure, and you know what filter context is.</li>
-            <li>You have Windows 11 and permission to install Power BI Desktop.</li>
-            <li>You have a Power BI Pro or Fabric trial licence for the Service modules.</li>
-            <li>You have NVDA, JAWS or Windows Narrator installed, and you can move around Windows with it.</li>
+            <li data-hi="आपने पहले Power BI रिपोर्ट बनाई है, या आपने Power BI Basic किया है।">You have built Power BI reports before, or you have passed Power BI Basic.</li>
+            <li data-hi="आप calculated column और measure लिख सकते हैं, और आप जानते हैं filter context क्या होता है।">You can write a calculated column and a measure, and you know what filter context is.</li>
+            <li data-hi="आपके पास Windows 11 है और Power BI Desktop इंस्टॉल करने की अनुमति है।">You have Windows 11 and permission to install Power BI Desktop.</li>
+            <li data-hi="Service वाले मॉड्यूल के लिए आपके पास Power BI Pro या Fabric ट्रायल लाइसेंस है।">You have a Power BI Pro or Fabric trial licence for the Service modules.</li>
+            <li data-hi="आपके पास NVDA, JAWS या Windows Narrator इंस्टॉल है, और आप उससे Windows में घूम सकते हैं।">You have NVDA, JAWS or Windows Narrator installed, and you can move around Windows with it.</li>
           </ul>
-          <h3 id="how-the-course-is-taught">How the course is taught</h3>
+          <h3 id="how-the-course-is-taught" data-hi="कोर्स कैसे पढ़ाया जाता है">How the course is taught</h3>
 <ul class="syllabus-list">
-            <li>Every class is demonstrated live with the screen reader speaking, and the student follows along on their own machine.</li>
-            <li>Every task is taught from the keyboard, with the keys named aloud in order. Nothing depends on a mouse, on colour, or on seeing the screen.</li>
-            <li>NVDA is the default screen reader. Where JAWS needs a different key or a different setting, both routes are given.</li>
-            <li>Every module carries a practice task in the tool. The modules in a week give that week’s practice, and the week’s single piece of assessed work is set out separately below them.</li>
-            <li>Every week carries one piece of assessed work. It is marked within three days with spoken feedback that names one thing to keep and one thing to change.</li>
-            <li>A failed project may be resubmitted once, within a week, and the resubmission is marked rather than the first attempt.</li>
-            <li>The student receives every handout as a tagged PDF or a Word file with real headings, so it can be navigated by heading with a screen reader.</li>
+            <li data-hi="हर क्लास लाइव दिखाई जाती है, स्क्रीन रीडर बोलते हुए, और छात्र अपनी मशीन पर साथ-साथ करता चलता है।">Every class is demonstrated live with the screen reader speaking, and the student follows along on their own machine.</li>
+            <li data-hi="हर काम कीबोर्ड से सिखाया जाता है, कुंजियाँ क्रम से बोलकर बताई जाती हैं। कुछ भी माउस पर, रंग पर या स्क्रीन देखने पर निर्भर नहीं है।">Every task is taught from the keyboard, with the keys named aloud in order. Nothing depends on a mouse, on colour, or on seeing the screen.</li>
+            <li data-hi="डिफ़ॉल्ट स्क्रीन रीडर NVDA है। जहाँ JAWS के लिए अलग कुंजी या अलग सेटिंग चाहिए, वहाँ दोनों रास्ते बताए जाते हैं।">NVDA is the default screen reader. Where JAWS needs a different key or a different setting, both routes are given.</li>
+            <li data-hi="हर मॉड्यूल में टूल के अंदर अभ्यास का एक काम है। हफ़्ते के मॉड्यूल उस हफ़्ते का अभ्यास देते हैं, और हफ़्ते का मूल्यांकन वाला एक काम उनके नीचे अलग से लिखा होता है।">Every module carries a practice task in the tool. The modules in a week give that week’s practice, and the week’s single piece of assessed work is set out separately below them.</li>
+            <li data-hi="हर हफ़्ते मूल्यांकन वाला एक काम होता है। तीन दिन के अंदर उस पर नंबर मिलते हैं, बोली हुई टिप्पणी के साथ, जिसमें एक बात बताई जाती है जो बनी रहे और एक जो बदलनी है।">Every week carries one piece of assessed work. It is marked within three days with spoken feedback that names one thing to keep and one thing to change.</li>
+            <li data-hi="प्रोजेक्ट में फेल होने पर एक हफ़्ते के अंदर एक बार दोबारा दे सकते हैं, और नंबर दोबारा दिए गए काम पर लगते हैं, पहले वाले पर नहीं।">A failed project may be resubmitted once, within a week, and the resubmission is marked rather than the first attempt.</li>
+            <li data-hi="छात्र को हर हैंडआउट टैग किया हुआ PDF या असली हेडिंग वाली Word फ़ाइल मिलती है, ताकि स्क्रीन रीडर से हेडिंग-दर-हेडिंग पढ़ा जा सके।">The student receives every handout as a tagged PDF or a Word file with real headings, so it can be navigated by heading with a screen reader.</li>
           </ul>
-          <p>Course outline</p>
-          <p>The course runs for 6 weeks and 30 one-hour classes, and the 17 modules run about three a week across six weeks, so the outline below shows the week each module starts. Classes run Monday to Friday, and Saturday and Sunday are for the week’s assignment. Module 1 is the introduction and starts from zero; the last module is integration, where no new technique is taught and the hardest task is done end to end.</p>
-            <h4>Week 1</h4>
-            <h5>Module 1: Advanced Power BI fundamentals</h5>
+          <p data-hi="कोर्स का ढाँचा">Course outline</p>
+          <p data-hi="कोर्स 6 हफ़्ते का है और इसमें 30 एक घंटे की क्लास हैं, और 17 मॉड्यूल छह हफ़्तों में हफ़्ते में लगभग तीन चलते हैं, इसलिए नीचे का ढाँचा बताता है कि हर मॉड्यूल किस हफ़्ते शुरू होता है। क्लास सोमवार से शुक्रवार चलती हैं, और शनिवार-रविवार हफ़्ते के असाइनमेंट के लिए हैं। मॉड्यूल 1 शुरुआत है और शून्य से चलता है; आख़िरी मॉड्यूल जोड़ने वाला है, जिसमें कोई नई तकनीक नहीं सिखाई जाती और सबसे कठिन काम शुरू से आख़िर तक किया जाता है।">The course runs for 6 weeks and 30 one-hour classes, and the 17 modules run about three a week across six weeks, so the outline below shows the week each module starts. Classes run Monday to Friday, and Saturday and Sunday are for the week’s assignment. Module 1 is the introduction and starts from zero; the last module is integration, where no new technique is taught and the hardest task is done end to end.</p>
+            <h4 data-hi="हफ़्ता 1">Week 1</h4>
+            <h5 data-hi="मॉड्यूल 1: Power BI की उन्नत बुनियाद">Module 1: Advanced Power BI fundamentals</h5>
 <ul class="syllabus-list">
-            <li>introduction to business intelligence</li>
-            <li>Power BI architecture</li>
-            <li>Power BI Desktop interface</li>
-            <li>Power BI Service</li>
-            <li>Power BI Mobile</li>
-            <li>Power BI Report Server</li>
-            <li>import mode</li>
-            <li>DirectQuery mode</li>
-            <li>live connections</li>
-            <li>composite models</li>
-            <li>Power BI licensing overview</li>
-            <li>end-to-end reporting workflow</li>
+            <li data-hi="business intelligence का परिचय">introduction to business intelligence</li>
+            <li data-hi="Power BI architecture">Power BI architecture</li>
+            <li data-hi="Power BI Desktop interface">Power BI Desktop interface</li>
+            <li data-hi="Power BI Service">Power BI Service</li>
+            <li data-hi="Power BI Mobile">Power BI Mobile</li>
+            <li data-hi="Power BI Report Server">Power BI Report Server</li>
+            <li data-hi="import mode">import mode</li>
+            <li data-hi="DirectQuery mode">DirectQuery mode</li>
+            <li data-hi="live connections">live connections</li>
+            <li data-hi="composite models">composite models</li>
+            <li data-hi="Power BI licensing का परिचय">Power BI licensing overview</li>
+            <li data-hi="शुरू से आख़िर तक रिपोर्टिंग का काम">end-to-end reporting workflow</li>
           </ul>
-          <p class="practice"><strong>Practice in the tool:</strong></p>
-          <p>draw the end-to-end workflow for one report from the data source to the</p>
-          <p>published report, naming the mode used at each step</p>
-            <h5>Module 2: Advanced data connections</h5>
+          <p class="practice"><strong data-hi="टूल में अभ्यास:">Practice in the tool:</strong></p>
+          <p data-hi="एक रिपोर्ट का शुरू से आख़िर तक का काम बनाइए, data source से लेकर">draw the end-to-end workflow for one report from the data source to the</p>
+          <p data-hi="पब्लिश हुई रिपोर्ट तक, और लिखिए कि हर कदम पर कौन सा mode इस्तेमाल हुआ">published report, naming the mode used at each step</p>
+            <h5 data-hi="मॉड्यूल 2: उन्नत data connections">Module 2: Advanced data connections</h5>
 <ul class="syllabus-list">
-            <li>Excel data sources</li>
-            <li>CSV and text files</li>
-            <li>SQL Server</li>
-            <li>MySQL</li>
-            <li>PostgreSQL</li>
-            <li>SharePoint</li>
-            <li>web data sources</li>
-            <li>folder connections</li>
-            <li>APIs and JSON</li>
-            <li>cloud data sources</li>
-            <li>data source credentials</li>
-            <li>data gateway fundamentals</li>
+            <li data-hi="Excel data sources">Excel data sources</li>
+            <li data-hi="CSV और text फ़ाइलें">CSV and text files</li>
+            <li data-hi="SQL Server">SQL Server</li>
+            <li data-hi="MySQL">MySQL</li>
+            <li data-hi="PostgreSQL">PostgreSQL</li>
+            <li data-hi="SharePoint">SharePoint</li>
+            <li data-hi="web data sources">web data sources</li>
+            <li data-hi="folder connections">folder connections</li>
+            <li data-hi="API और JSON">APIs and JSON</li>
+            <li data-hi="cloud data sources">cloud data sources</li>
+            <li data-hi="data source credentials">data source credentials</li>
+            <li data-hi="data gateway की बुनियाद">data gateway fundamentals</li>
           </ul>
-          <p class="practice"><strong>Practice in the tool:</strong></p>
-          <p>connect one workbook, one CSV and one database table, and write down</p>
-          <p>which mode and which credentials each connection uses</p>
-            <h5>Module 3: Advanced Power Query</h5>
+          <p class="practice"><strong data-hi="टूल में अभ्यास:">Practice in the tool:</strong></p>
+          <p data-hi="एक workbook, एक CSV और database की एक table से जोड़िए, और लिखिए">connect one workbook, one CSV and one database table, and write down</p>
+          <p data-hi="कि हर connection कौन सा mode और कौन से credentials इस्तेमाल करता है">which mode and which credentials each connection uses</p>
+            <h5 data-hi="मॉड्यूल 3: उन्नत Power Query">Module 3: Advanced Power Query</h5>
 <ul class="syllabus-list">
-            <li>Power Query Editor</li>
-            <li>data profiling</li>
-            <li>data cleaning</li>
-            <li>removing duplicates</li>
-            <li>handling missing values</li>
-            <li>changing data types</li>
-            <li>splitting and merging columns</li>
-            <li>pivot and unpivot</li>
-            <li>merge queries</li>
-            <li>append queries</li>
-            <li>Group By</li>
-            <li>conditional columns</li>
-            <li>custom columns</li>
-            <li>parameters</li>
-            <li>query dependencies</li>
-            <li>query folding</li>
-            <li>error handling</li>
-            <li>Advanced Editor</li>
-            <li>introduction to M language</li>
-            <li>reusable transformation functions</li>
+            <li data-hi="Power Query Editor">Power Query Editor</li>
+            <li data-hi="data profiling">data profiling</li>
+            <li data-hi="डेटा साफ़ करना">data cleaning</li>
+            <li data-hi="duplicate हटाना">removing duplicates</li>
+            <li data-hi="ख़ाली values संभालना">handling missing values</li>
+            <li data-hi="data types बदलना">changing data types</li>
+            <li data-hi="columns को तोड़ना और जोड़ना">splitting and merging columns</li>
+            <li data-hi="pivot और unpivot">pivot and unpivot</li>
+            <li data-hi="queries merge करना">merge queries</li>
+            <li data-hi="queries append करना">append queries</li>
+            <li data-hi="Group By">Group By</li>
+            <li data-hi="conditional columns">conditional columns</li>
+            <li data-hi="custom columns">custom columns</li>
+            <li data-hi="parameters">parameters</li>
+            <li data-hi="query dependencies">query dependencies</li>
+            <li data-hi="query folding">query folding</li>
+            <li data-hi="error संभालना">error handling</li>
+            <li data-hi="Advanced Editor">Advanced Editor</li>
+            <li data-hi="M language का परिचय">introduction to M language</li>
+            <li data-hi="दोबारा काम आने वाले transformation functions">reusable transformation functions</li>
           </ul>
-          <p class="practice"><strong>Practice in the tool:</strong></p>
-          <p>take a messy sales export and produce one clean query with a parameter,</p>
-          <p>a merge, a Group By and a documented step list</p>
-          <p class="practice"><strong>This week’s assessed work:</strong> <span>Practical exercises one to three.</span></p>
-          <p>Draw the end-to-end workflow</p>
-          <p>for one report. Connect a workbook, a CSV and a database table. Then take a messy sales export and produce one clean query with a parameter, a merge, a Group By and a documented step list. Deliverable: The finished work and a one-line note on what it taught you. Marked on: It is complete; it works with a screen reader; the note is honest.</p>
-            <h4>Week 2</h4>
-            <h5>Module 4: Data modelling</h5>
+          <p class="practice"><strong data-hi="टूल में अभ्यास:">Practice in the tool:</strong></p>
+          <p data-hi="बिक्री का एक बिखरा हुआ export लीजिए और एक साफ़ query बनाइए, जिसमें parameter,">take a messy sales export and produce one clean query with a parameter,</p>
+          <p data-hi="merge, Group By और लिखा हुआ step list हो">a merge, a Group By and a documented step list</p>
+          <p class="practice"><strong data-hi="इस हफ़्ते का मूल्यांकन वाला काम:">This week’s assessed work:</strong> <span data-hi="अभ्यास एक से तीन।">Practical exercises one to three.</span></p>
+          <p data-hi="एक रिपोर्ट का शुरू से आख़िर तक का काम बनाइए।">Draw the end-to-end workflow</p>
+          <p data-hi="एक workbook, एक CSV और database की एक table जोड़िए। फिर बिक्री का एक बिखरा हुआ export लेकर parameter, merge, Group By और लिखे हुए step list के साथ एक साफ़ query बनाइए। जो जमा करना है: पूरा किया हुआ काम और एक लाइन का नोट कि उससे क्या सीखा। नंबर किस पर: काम पूरा हो; वह स्क्रीन रीडर से चले; नोट सच्चा हो।">for one report. Connect a workbook, a CSV and a database table. Then take a messy sales export and produce one clean query with a parameter, a merge, a Group By and a documented step list. Deliverable: The finished work and a one-line note on what it taught you. Marked on: It is complete; it works with a screen reader; the note is honest.</p>
+            <h4 data-hi="हफ़्ता 2">Week 2</h4>
+            <h5 data-hi="मॉड्यूल 4: data modelling">Module 4: Data modelling</h5>
 <ul class="syllabus-list">
-            <li>database fundamentals</li>
-            <li>fact tables</li>
-            <li>dimension tables</li>
-            <li>star schema</li>
-            <li>snowflake schema</li>
-            <li>relationships</li>
-            <li>one-to-many relationships</li>
-            <li>many-to-many relationships</li>
-            <li>active and inactive relationships</li>
-            <li>cross-filter direction</li>
-            <li>role-playing dimensions</li>
-            <li>date tables</li>
-            <li>hierarchies</li>
-            <li>bridge tables</li>
-            <li>model optimization</li>
+            <li data-hi="database की बुनियाद">database fundamentals</li>
+            <li data-hi="fact table">fact tables</li>
+            <li data-hi="dimension table">dimension tables</li>
+            <li data-hi="star schema">star schema</li>
+            <li data-hi="snowflake schema">snowflake schema</li>
+            <li data-hi="relationships">relationships</li>
+            <li data-hi="one-to-many relationship">one-to-many relationships</li>
+            <li data-hi="many-to-many relationship">many-to-many relationships</li>
+            <li data-hi="active और inactive relationships">active and inactive relationships</li>
+            <li data-hi="cross-filter direction">cross-filter direction</li>
+            <li data-hi="role-playing dimension">role-playing dimensions</li>
+            <li data-hi="date tables">date tables</li>
+            <li data-hi="hierarchies">hierarchies</li>
+            <li data-hi="bridge table">bridge tables</li>
+            <li data-hi="model का अनुकूलन">model optimization</li>
           </ul>
-          <p class="practice"><strong>Practice in the tool:</strong></p>
-          <p>build a star schema with a date table, one inactive relationship activated</p>
-          <p>by USERELATIONSHIP, and a bridge table, then explain each choice</p>
-            <h5>Module 5: Advanced DAX</h5>
+          <p class="practice"><strong data-hi="टूल में अभ्यास:">Practice in the tool:</strong></p>
+          <p data-hi="date table के साथ एक star schema बनाइए, एक inactive relationship जिसे">build a star schema with a date table, one inactive relationship activated</p>
+          <p data-hi="USERELATIONSHIP से चालू किया जाए, और एक bridge table, फिर हर चुनाव की वजह बताइए">by USERELATIONSHIP, and a bridge table, then explain each choice</p>
+            <h5 data-hi="मॉड्यूल 5: उन्नत DAX">Module 5: Advanced DAX</h5>
 <ul class="syllabus-list">
-            <li>introduction to DAX</li>
-            <li>calculated columns</li>
-            <li>measures</li>
-            <li>implicit and explicit measures</li>
-            <li>SUM</li>
-            <li>SUMX</li>
-            <li>AVERAGE</li>
-            <li>COUNTROWS</li>
-            <li>DISTINCTCOUNT</li>
-            <li>CALCULATE</li>
-            <li>FILTER</li>
-            <li>ALL</li>
-            <li>REMOVEFILTERS</li>
-            <li>ALLEXCEPT</li>
-            <li>RELATED</li>
-            <li>RELATEDTABLE</li>
-            <li>VALUES</li>
-            <li>SELECTEDVALUE</li>
-            <li>IF and SWITCH</li>
-            <li>DIVIDE</li>
-            <li>variables using VAR</li>
-            <li>context transition</li>
-            <li>row context</li>
-            <li>filter context</li>
-            <li>evaluation context</li>
-            <li>time intelligence</li>
-            <li>SAMEPERIODLASTYEAR</li>
-            <li>DATEADD</li>
-            <li>DATESYTD</li>
-            <li>TOTALYTD</li>
-            <li>rolling averages</li>
-            <li>running totals</li>
-            <li>ranking using RANKX</li>
-            <li>dynamic measures</li>
-            <li>calculation groups fundamentals</li>
+            <li data-hi="DAX का परिचय">introduction to DAX</li>
+            <li data-hi="calculated column">calculated columns</li>
+            <li data-hi="measure">measures</li>
+            <li data-hi="implicit और explicit measures">implicit and explicit measures</li>
+            <li data-hi="SUM">SUM</li>
+            <li data-hi="SUMX">SUMX</li>
+            <li data-hi="AVERAGE">AVERAGE</li>
+            <li data-hi="COUNTROWS">COUNTROWS</li>
+            <li data-hi="DISTINCTCOUNT">DISTINCTCOUNT</li>
+            <li data-hi="CALCULATE">CALCULATE</li>
+            <li data-hi="FILTER">FILTER</li>
+            <li data-hi="ALL">ALL</li>
+            <li data-hi="REMOVEFILTERS">REMOVEFILTERS</li>
+            <li data-hi="ALLEXCEPT">ALLEXCEPT</li>
+            <li data-hi="RELATED">RELATED</li>
+            <li data-hi="RELATEDTABLE">RELATEDTABLE</li>
+            <li data-hi="VALUES">VALUES</li>
+            <li data-hi="SELECTEDVALUE">SELECTEDVALUE</li>
+            <li data-hi="IF और SWITCH">IF and SWITCH</li>
+            <li data-hi="DIVIDE">DIVIDE</li>
+            <li data-hi="VAR से variables">variables using VAR</li>
+            <li data-hi="context transition">context transition</li>
+            <li data-hi="row context">row context</li>
+            <li data-hi="filter context">filter context</li>
+            <li data-hi="evaluation context">evaluation context</li>
+            <li data-hi="time intelligence">time intelligence</li>
+            <li data-hi="SAMEPERIODLASTYEAR">SAMEPERIODLASTYEAR</li>
+            <li data-hi="DATEADD">DATEADD</li>
+            <li data-hi="DATESYTD">DATESYTD</li>
+            <li data-hi="TOTALYTD">TOTALYTD</li>
+            <li data-hi="rolling average">rolling averages</li>
+            <li data-hi="running total">running totals</li>
+            <li data-hi="RANKX से ranking">ranking using RANKX</li>
+            <li data-hi="dynamic measure">dynamic measures</li>
+            <li data-hi="calculation groups की बुनियाद">calculation groups fundamentals</li>
           </ul>
-          <p class="practice"><strong>Practice in the tool:</strong></p>
-          <p>write ten measures of your own, including one with VAR, one time-</p>
-          <p>intelligence measure, one RANKX ranking and one that uses CALCULATE with a filter argument, and explain the context of each</p>
-            <h5>Module 6: Advanced visualization</h5>
+          <p class="practice"><strong data-hi="टूल में अभ्यास:">Practice in the tool:</strong></p>
+          <p data-hi="अपने दस measures लिखिए, जिनमें एक VAR वाला, एक time intelligence वाला,">write ten measures of your own, including one with VAR, one time-</p>
+          <p data-hi="एक RANKX वाली ranking और एक जो filter argument के साथ CALCULATE इस्तेमाल करता हो, और हर एक का context समझाइए">intelligence measure, one RANKX ranking and one that uses CALCULATE with a filter argument, and explain the context of each</p>
+            <h5 data-hi="मॉड्यूल 6: उन्नत visualization">Module 6: Advanced visualization</h5>
 <ul class="syllabus-list">
-            <li>bar charts</li>
-            <li>column charts</li>
-            <li>line charts</li>
-            <li>area charts</li>
-            <li>pie and donut charts</li>
-            <li>scatter charts</li>
-            <li>waterfall charts</li>
-            <li>funnel charts</li>
-            <li>treemaps</li>
-            <li>maps</li>
-            <li>KPI visuals</li>
-            <li>cards</li>
-            <li>matrix visuals</li>
-            <li>tables</li>
-            <li>decomposition tree</li>
-            <li>key influencers</li>
-            <li>small multiples</li>
-            <li>drill-down</li>
-            <li>drill-through</li>
-            <li>report page tooltips</li>
-            <li>bookmarks</li>
-            <li>buttons and navigation</li>
-            <li>conditional formatting</li>
-            <li>dynamic titles</li>
-            <li>custom visual fundamentals</li>
+            <li data-hi="bar charts">bar charts</li>
+            <li data-hi="column charts">column charts</li>
+            <li data-hi="line charts">line charts</li>
+            <li data-hi="area charts">area charts</li>
+            <li data-hi="pie और donut charts">pie and donut charts</li>
+            <li data-hi="scatter charts">scatter charts</li>
+            <li data-hi="waterfall charts">waterfall charts</li>
+            <li data-hi="funnel charts">funnel charts</li>
+            <li data-hi="treemaps">treemaps</li>
+            <li data-hi="maps">maps</li>
+            <li data-hi="KPI visuals">KPI visuals</li>
+            <li data-hi="cards">cards</li>
+            <li data-hi="matrix visuals">matrix visuals</li>
+            <li data-hi="tables">tables</li>
+            <li data-hi="decomposition tree">decomposition tree</li>
+            <li data-hi="key influencers">key influencers</li>
+            <li data-hi="small multiples">small multiples</li>
+            <li data-hi="drill-down">drill-down</li>
+            <li data-hi="drill-through">drill-through</li>
+            <li data-hi="report page tooltips">report page tooltips</li>
+            <li data-hi="bookmarks">bookmarks</li>
+            <li data-hi="buttons और navigation">buttons and navigation</li>
+            <li data-hi="conditional formatting">conditional formatting</li>
+            <li data-hi="dynamic titles">dynamic titles</li>
+            <li data-hi="custom visual की बुनियाद">custom visual fundamentals</li>
           </ul>
-          <p class="practice"><strong>Practice in the tool:</strong></p>
-          <p>build one report page that uses a matrix, a decomposition tree, a</p>
-          <p>bookmark and a custom tooltip, and check it keyboard-only</p>
-          <p class="practice"><strong>This week’s assessed work:</strong> <span>Practical exercises four to six.</span></p>
-          <p>Build a star schema with a date</p>
-          <p>table, an inactive relationship and a bridge table. Write ten DAX measures including VAR, time intelligence, RANKX and CALCULATE with a filter argument. Then build one report page with a matrix, a decomposition tree, a bookmark and a custom tooltip. Deliverable: The finished work and a one-line note on what it taught you. Marked on: It is complete; it works with a screen reader; the note is honest.</p>
-            <h4>Week 3</h4>
-            <h5>Module 7: Advanced dashboard design</h5>
+          <p class="practice"><strong data-hi="टूल में अभ्यास:">Practice in the tool:</strong></p>
+          <p data-hi="एक report page बनाइए जिसमें matrix, decomposition tree,">build one report page that uses a matrix, a decomposition tree, a</p>
+          <p data-hi="bookmark और custom tooltip हों, और उसे सिर्फ़ कीबोर्ड से जाँचिए">bookmark and a custom tooltip, and check it keyboard-only</p>
+          <p class="practice"><strong data-hi="इस हफ़्ते का मूल्यांकन वाला काम:">This week’s assessed work:</strong> <span data-hi="अभ्यास चार से छह।">Practical exercises four to six.</span></p>
+          <p data-hi="date table के साथ एक star schema बनाइए,">Build a star schema with a date</p>
+          <p data-hi="एक inactive relationship और एक bridge table भी। दस DAX measures लिखिए, जिनमें VAR, time intelligence, RANKX और filter argument के साथ CALCULATE हों। फिर एक report page बनाइए, जिसमें matrix, decomposition tree, bookmark और custom tooltip हों। जो जमा करना है: पूरा किया हुआ काम और एक लाइन का नोट कि उससे क्या सीखा। नंबर किस पर: काम पूरा हो; वह स्क्रीन रीडर से चले; नोट सच्चा हो।">table, an inactive relationship and a bridge table. Write ten DAX measures including VAR, time intelligence, RANKX and CALCULATE with a filter argument. Then build one report page with a matrix, a decomposition tree, a bookmark and a custom tooltip. Deliverable: The finished work and a one-line note on what it taught you. Marked on: It is complete; it works with a screen reader; the note is honest.</p>
+            <h4 data-hi="हफ़्ता 3">Week 3</h4>
+            <h5 data-hi="मॉड्यूल 7: उन्नत dashboard डिज़ाइन">Module 7: Advanced dashboard design</h5>
 <ul class="syllabus-list">
-            <li>dashboard planning</li>
-            <li>business requirements</li>
-            <li>KPI identification</li>
-            <li>user experience principles</li>
-            <li>visual hierarchy</li>
-            <li>dashboard layouts</li>
-            <li>colour selection</li>
-            <li>consistent formatting</li>
-            <li>executive dashboards</li>
-            <li>financial dashboards</li>
-            <li>sales dashboards</li>
-            <li>HR dashboards</li>
-            <li>operations dashboards</li>
-            <li>interactive reporting</li>
+            <li data-hi="dashboard की योजना">dashboard planning</li>
+            <li data-hi="कारोबार की ज़रूरतें">business requirements</li>
+            <li data-hi="KPI पहचानना">KPI identification</li>
+            <li data-hi="user experience के सिद्धांत">user experience principles</li>
+            <li data-hi="visual hierarchy">visual hierarchy</li>
+            <li data-hi="dashboard के लेआउट">dashboard layouts</li>
+            <li data-hi="रंग चुनना">colour selection</li>
+            <li data-hi="एक जैसी फ़ॉर्मेटिंग">consistent formatting</li>
+            <li data-hi="executive dashboards">executive dashboards</li>
+            <li data-hi="financial dashboards">financial dashboards</li>
+            <li data-hi="sales dashboards">sales dashboards</li>
+            <li data-hi="HR dashboards">HR dashboards</li>
+            <li data-hi="operations dashboards">operations dashboards</li>
+            <li data-hi="interactive reporting">interactive reporting</li>
           </ul>
-          <p class="practice"><strong>Practice in the tool:</strong></p>
-          <p>write the requirements for one dashboard in half a page, then build the</p>
-          <p>layout with the KPI hierarchy it implies</p>
-            <h5>Module 8: Power BI Service</h5>
+          <p class="practice"><strong data-hi="टूल में अभ्यास:">Practice in the tool:</strong></p>
+          <p data-hi="एक dashboard की ज़रूरतें आधे पेज में लिखिए, फिर उसका">write the requirements for one dashboard in half a page, then build the</p>
+          <p data-hi="layout बनाइए, उसी KPI hierarchy के साथ जो उनसे बनती है">layout with the KPI hierarchy it implies</p>
+            <h5 data-hi="मॉड्यूल 8: Power BI Service">Module 8: Power BI Service</h5>
 <ul class="syllabus-list">
-            <li>publishing reports</li>
-            <li>workspaces</li>
-            <li>semantic models</li>
-            <li>reports and dashboards</li>
-            <li>apps</li>
-            <li>sharing reports</li>
-            <li>workspace roles</li>
-            <li>row-level security</li>
-            <li>object-level security</li>
-            <li>scheduled refresh</li>
-            <li>on-premises data gateway</li>
-            <li>deployment pipelines</li>
-            <li>subscriptions</li>
-            <li>usage metrics</li>
-            <li>endorsement and certification</li>
-            <li>sensitivity labels and governance</li>
+            <li data-hi="रिपोर्ट पब्लिश करना">publishing reports</li>
+            <li data-hi="workspace">workspaces</li>
+            <li data-hi="semantic model">semantic models</li>
+            <li data-hi="reports और dashboards">reports and dashboards</li>
+            <li data-hi="app">apps</li>
+            <li data-hi="रिपोर्ट शेयर करना">sharing reports</li>
+            <li data-hi="workspace role">workspace roles</li>
+            <li data-hi="row-level security">row-level security</li>
+            <li data-hi="object-level security">object-level security</li>
+            <li data-hi="scheduled refresh">scheduled refresh</li>
+            <li data-hi="on-premises data gateway">on-premises data gateway</li>
+            <li data-hi="deployment pipeline">deployment pipelines</li>
+            <li data-hi="subscription">subscriptions</li>
+            <li data-hi="usage metric">usage metrics</li>
+            <li data-hi="endorsement और certification">endorsement and certification</li>
+            <li data-hi="sensitivity labels और governance">sensitivity labels and governance</li>
           </ul>
-          <p class="practice"><strong>Practice in the tool:</strong></p>
-          <p>publish a report to a workspace, apply a row-level security role, schedule</p>
-          <p>a refresh and show the role filtering a real user</p>
-          <p class="practice"><strong>This week’s assessed work:</strong> <span>P1, Sales performance dashboard.</span></p>
-          <p>The brief, the deliverable</p>
-          <p>and the marking criteria are set out in full under The eight projects.</p>
-            <h4>Week 4</h4>
-            <h5>Module 9: Advanced data analytics</h5>
+          <p class="practice"><strong data-hi="टूल में अभ्यास:">Practice in the tool:</strong></p>
+          <p data-hi="एक रिपोर्ट को workspace में पब्लिश कीजिए, row-level security role लगाइए,">publish a report to a workspace, apply a row-level security role, schedule</p>
+          <p data-hi="refresh शेड्यूल कीजिए और दिखाइए कि वह role एक असली user का डेटा छान रहा है">a refresh and show the role filtering a real user</p>
+          <p class="practice"><strong data-hi="इस हफ़्ते का मूल्यांकन वाला काम:">This week’s assessed work:</strong> <span data-hi="P1, Sales performance dashboard।">P1, Sales performance dashboard.</span></p>
+          <p data-hi="काम का ब्यौरा, जो चीज़ जमा करनी है">The brief, the deliverable</p>
+          <p data-hi="और नंबर देने के नियम, सब आठ प्रोजेक्ट वाले हिस्से में पूरे लिखे हैं।">and the marking criteria are set out in full under The eight projects.</p>
+            <h4 data-hi="हफ़्ता 4">Week 4</h4>
+            <h5 data-hi="मॉड्यूल 9: उन्नत डेटा एनालिटिक्स">Module 9: Advanced data analytics</h5>
 <ul class="syllabus-list">
-            <li>descriptive analytics</li>
-            <li>diagnostic analytics</li>
-            <li>predictive analytics fundamentals</li>
-            <li>prescriptive analytics fundamentals</li>
-            <li>trend analysis</li>
-            <li>variance analysis</li>
-            <li>forecasting</li>
-            <li>statistical analysis</li>
-            <li>outlier detection</li>
-            <li>business performance analysis</li>
-            <li>root cause analysis</li>
-            <li>what-if parameters</li>
-            <li>scenario analysis</li>
+            <li data-hi="descriptive analytics">descriptive analytics</li>
+            <li data-hi="diagnostic analytics">diagnostic analytics</li>
+            <li data-hi="predictive analytics की बुनियाद">predictive analytics fundamentals</li>
+            <li data-hi="prescriptive analytics की बुनियाद">prescriptive analytics fundamentals</li>
+            <li data-hi="trend analysis">trend analysis</li>
+            <li data-hi="variance analysis">variance analysis</li>
+            <li data-hi="forecasting">forecasting</li>
+            <li data-hi="statistical analysis">statistical analysis</li>
+            <li data-hi="outlier पकड़ना">outlier detection</li>
+            <li data-hi="कारोबारी प्रदर्शन का विश्लेषण">business performance analysis</li>
+            <li data-hi="जड़ तक जाकर वजह ढूँढना">root cause analysis</li>
+            <li data-hi="what-if parameter">what-if parameters</li>
+            <li data-hi="scenario analysis">scenario analysis</li>
           </ul>
-          <p class="practice"><strong>Practice in the tool:</strong></p>
-          <p>build one what-if parameter and one scenario comparison, and write three</p>
-          <p>sentences on what the variance analysis shows</p>
-            <h5>Module 10: Performance optimization</h5>
+          <p class="practice"><strong data-hi="टूल में अभ्यास:">Practice in the tool:</strong></p>
+          <p data-hi="एक what-if parameter और एक scenario comparison बनाइए, और तीन">build one what-if parameter and one scenario comparison, and write three</p>
+          <p data-hi="वाक्य लिखिए कि variance analysis क्या दिखाता है">sentences on what the variance analysis shows</p>
+            <h5 data-hi="मॉड्यूल 10: परफ़ॉर्मेंस सुधारना">Module 10: Performance optimization</h5>
 <ul class="syllabus-list">
-            <li>Performance Analyzer</li>
-            <li>DAX optimization</li>
-            <li>model size reduction</li>
-            <li>cardinality</li>
-            <li>VertiPaq fundamentals</li>
-            <li>aggregations</li>
-            <li>query performance</li>
-            <li>import versus DirectQuery optimization</li>
-            <li>incremental refresh</li>
-            <li>efficient data modelling</li>
-            <li>troubleshooting slow reports</li>
+            <li data-hi="Performance Analyzer">Performance Analyzer</li>
+            <li data-hi="DAX का अनुकूलन">DAX optimization</li>
+            <li data-hi="model का आकार घटाना">model size reduction</li>
+            <li data-hi="cardinality">cardinality</li>
+            <li data-hi="VertiPaq की बुनियाद">VertiPaq fundamentals</li>
+            <li data-hi="aggregation">aggregations</li>
+            <li data-hi="query परफ़ॉर्मेंस">query performance</li>
+            <li data-hi="import बनाम DirectQuery का अनुकूलन">import versus DirectQuery optimization</li>
+            <li data-hi="incremental refresh">incremental refresh</li>
+            <li data-hi="कुशल data modelling">efficient data modelling</li>
+            <li data-hi="धीमी रिपोर्ट की गड़बड़ ढूँढना">troubleshooting slow reports</li>
           </ul>
-          <p class="practice"><strong>Practice in the tool:</strong></p>
-          <p>record a slow page in Performance Analyzer, find the slowest visual and</p>
-          <p>the slowest query, fix one of them and show the before and after</p>
-            <h5>Module 11: Advanced integrations</h5>
+          <p class="practice"><strong data-hi="टूल में अभ्यास:">Practice in the tool:</strong></p>
+          <p data-hi="Performance Analyzer में एक धीमा page रिकॉर्ड कीजिए, सबसे धीमा visual और">record a slow page in Performance Analyzer, find the slowest visual and</p>
+          <p data-hi="सबसे धीमी query ढूँढिए, उनमें से एक ठीक कीजिए और पहले तथा बाद का फ़र्क़ दिखाइए">the slowest query, fix one of them and show the before and after</p>
+            <h5 data-hi="मॉड्यूल 11: दूसरे टूल के साथ जोड़ना">Module 11: Advanced integrations</h5>
 <ul class="syllabus-list">
-            <li>Power BI with Excel</li>
-            <li>Power BI with SQL</li>
-            <li>Power BI with SharePoint</li>
-            <li>Power BI with Microsoft Teams</li>
-            <li>Power BI with Power Automate</li>
-            <li>Power BI with Power Apps</li>
-            <li>Power BI with Python</li>
-            <li>Power BI with R</li>
-            <li>REST API fundamentals</li>
-            <li>embedded analytics fundamentals</li>
+            <li data-hi="Power BI के साथ Excel">Power BI with Excel</li>
+            <li data-hi="Power BI के साथ SQL">Power BI with SQL</li>
+            <li data-hi="Power BI के साथ SharePoint">Power BI with SharePoint</li>
+            <li data-hi="Power BI के साथ Microsoft Teams">Power BI with Microsoft Teams</li>
+            <li data-hi="Power BI के साथ Power Automate">Power BI with Power Automate</li>
+            <li data-hi="Power BI के साथ Power Apps">Power BI with Power Apps</li>
+            <li data-hi="Power BI के साथ Python">Power BI with Python</li>
+            <li data-hi="Power BI के साथ R">Power BI with R</li>
+            <li data-hi="REST API की बुनियाद">REST API fundamentals</li>
+            <li data-hi="embedded analytics की बुनियाद">embedded analytics fundamentals</li>
           </ul>
-          <p class="practice"><strong>Practice in the tool:</strong></p>
-          <p>connect Power BI to one other tool in this list and show the data moving in</p>
-          <p>one direction with a written note on what breaks it</p>
-          <p class="practice"><strong>This week’s assessed work:</strong> <span>P2, Financial analysis dashboard and P3, HR analytics</span></p>
-          <p>dashboard.</p>
-          <p>The brief, the deliverable and the marking criteria are set out in full under The eight</p>
-          <p>projects.</p>
-            <h4>Week 5</h4>
-            <h5>Module 12: Accessibility for persons with disabilities</h5>
+          <p class="practice"><strong data-hi="टूल में अभ्यास:">Practice in the tool:</strong></p>
+          <p data-hi="Power BI को इस सूची के किसी एक टूल से जोड़िए और दिखाइए कि डेटा एक">connect Power BI to one other tool in this list and show the data moving in</p>
+          <p data-hi="दिशा में चल रहा है, और लिखकर बताइए कि उसे क्या तोड़ता है">one direction with a written note on what breaks it</p>
+          <p class="practice"><strong data-hi="इस हफ़्ते का मूल्यांकन वाला काम:">This week’s assessed work:</strong> <span data-hi="P2, Financial analysis dashboard और P3, HR analytics">P2, Financial analysis dashboard and P3, HR analytics</span></p>
+          <p data-hi="dashboard।">dashboard.</p>
+          <p data-hi="काम का ब्यौरा, जो चीज़ जमा करनी है और नंबर देने के नियम, सब आठ">The brief, the deliverable and the marking criteria are set out in full under The eight</p>
+          <p data-hi="प्रोजेक्ट वाले हिस्से में पूरे लिखे हैं।">projects.</p>
+            <h4 data-hi="हफ़्ता 5">Week 5</h4>
+            <h5 data-hi="मॉड्यूल 12: अक्षमता वाले लोगों के लिए सुगम्यता">Module 12: Accessibility for persons with disabilities</h5>
 <ul class="syllabus-list">
-            <li>introduction to accessible business intelligence</li>
-            <li>accessibility for blind users</li>
-            <li>accessibility for low-vision users</li>
-            <li>accessibility for screen-reader users</li>
-            <li>Windows Narrator</li>
-            <li>JAWS</li>
-            <li>NVDA</li>
-            <li>keyboard-only navigation</li>
-            <li>Tab and Shift and Tab navigation</li>
-            <li>keyboard shortcuts</li>
-            <li>accessible report structure</li>
-            <li>alternative text for visuals</li>
-            <li>screen-reader-friendly visual titles</li>
-            <li>high-contrast report design</li>
-            <li>colour contrast</li>
-            <li>avoiding colour-only communication</li>
-            <li>accessible tables and matrices</li>
-            <li>accessible filters and slicers</li>
-            <li>accessible report navigation</li>
-            <li>logical reading order</li>
-            <li>focus indicators</li>
-            <li>accessible charts and labels</li>
-            <li>testing with screen readers</li>
-            <li>accessibility limitations and workarounds</li>
-            <li>creating reports usable by people with different disabilities</li>
+            <li data-hi="सुगम business intelligence का परिचय">introduction to accessible business intelligence</li>
+            <li data-hi="दृष्टिबाधित users के लिए सुगम्यता">accessibility for blind users</li>
+            <li data-hi="कम दृष्टि वाले users के लिए सुगम्यता">accessibility for low-vision users</li>
+            <li data-hi="स्क्रीन रीडर users के लिए सुगम्यता">accessibility for screen-reader users</li>
+            <li data-hi="Windows Narrator">Windows Narrator</li>
+            <li data-hi="JAWS">JAWS</li>
+            <li data-hi="NVDA">NVDA</li>
+            <li data-hi="सिर्फ़ कीबोर्ड से घूमना">keyboard-only navigation</li>
+            <li data-hi="Tab और Shift और Tab से घूमना">Tab and Shift and Tab navigation</li>
+            <li data-hi="keyboard shortcuts">keyboard shortcuts</li>
+            <li data-hi="सुगम report structure">accessible report structure</li>
+            <li data-hi="visuals के लिए alternative text">alternative text for visuals</li>
+            <li data-hi="स्क्रीन रीडर से पढ़े जाने लायक visual titles">screen-reader-friendly visual titles</li>
+            <li data-hi="ज़्यादा contrast वाला report design">high-contrast report design</li>
+            <li data-hi="रंगों का contrast">colour contrast</li>
+            <li data-hi="सिर्फ़ रंग से बात न बताना">avoiding colour-only communication</li>
+            <li data-hi="सुगम tables और matrices">accessible tables and matrices</li>
+            <li data-hi="सुगम filters और slicers">accessible filters and slicers</li>
+            <li data-hi="सुगम report navigation">accessible report navigation</li>
+            <li data-hi="पढ़ने का तर्क के हिसाब से क्रम">logical reading order</li>
+            <li data-hi="focus indicator">focus indicators</li>
+            <li data-hi="सुगम charts और labels">accessible charts and labels</li>
+            <li data-hi="स्क्रीन रीडर से जाँचना">testing with screen readers</li>
+            <li data-hi="सुगम्यता की सीमाएँ और उनके तोड़">accessibility limitations and workarounds</li>
+            <li data-hi="अलग-अलग अक्षमताओं वाले लोगों के काम आने वाली रिपोर्ट बनाना">creating reports usable by people with different disabilities</li>
           </ul>
-          <p class="practice"><strong>Practice in the tool:</strong></p>
-          <p>take one report you built and make it accessible: alt text, reading order,</p>
-          <p>accessible tables, high contrast, and a keyboard-only pass with NVDA and with JAWS, then list what still does not work</p>
-            <h5>Module 13: Advanced M language</h5>
+          <p class="practice"><strong data-hi="टूल में अभ्यास:">Practice in the tool:</strong></p>
+          <p data-hi="अपनी बनाई एक रिपोर्ट लीजिए और उसे सुगम बनाइए: alt text, reading order,">take one report you built and make it accessible: alt text, reading order,</p>
+          <p data-hi="सुगम tables, ज़्यादा contrast, और NVDA तथा JAWS के साथ सिर्फ़ कीबोर्ड से एक बार पूरी जाँच, फिर लिखिए कि क्या अब भी नहीं चलता">accessible tables, high contrast, and a keyboard-only pass with NVDA and with JAWS, then list what still does not work</p>
+            <h5 data-hi="मॉड्यूल 13: उन्नत M language">Module 13: Advanced M language</h5>
 <ul class="syllabus-list">
-            <li>M language syntax</li>
-            <li>let expressions</li>
-            <li>variables</li>
-            <li>lists</li>
-            <li>records</li>
-            <li>tables</li>
-            <li>functions</li>
-            <li>error handling</li>
-            <li>reusable functions</li>
-            <li>custom data transformations</li>
+            <li data-hi="M language का syntax">M language syntax</li>
+            <li data-hi="let expression">let expressions</li>
+            <li data-hi="variable">variables</li>
+            <li data-hi="list">lists</li>
+            <li data-hi="record">records</li>
+            <li data-hi="table">tables</li>
+            <li data-hi="function">functions</li>
+            <li data-hi="error संभालना">error handling</li>
+            <li data-hi="दोबारा काम आने वाले functions">reusable functions</li>
+            <li data-hi="अपने custom data transformations">custom data transformations</li>
           </ul>
-          <p class="practice"><strong>Practice in the tool:</strong></p>
-          <p>write one reusable M function in the Advanced Editor and call it from two</p>
-          <p>queries</p>
-            <h5>Module 14: Business intelligence case studies</h5>
+          <p class="practice"><strong data-hi="टूल में अभ्यास:">Practice in the tool:</strong></p>
+          <p data-hi="Advanced Editor में एक दोबारा काम आने वाला M function लिखिए और उसे दो">write one reusable M function in the Advanced Editor and call it from two</p>
+          <p data-hi="queries से बुलाइए">queries</p>
+            <h5 data-hi="मॉड्यूल 14: business intelligence की केस स्टडी">Module 14: Business intelligence case studies</h5>
 <ul class="syllabus-list">
-            <li>retail sales analysis</li>
-            <li>banking performance analysis</li>
-            <li>mutual fund portfolio analysis</li>
-            <li>stock market performance analysis</li>
-            <li>HR employee analytics</li>
-            <li>recruitment analytics</li>
-            <li>financial performance analysis</li>
-            <li>customer analytics</li>
-            <li>inventory management</li>
-            <li>marketing performance analytics</li>
+            <li data-hi="retail बिक्री का विश्लेषण">retail sales analysis</li>
+            <li data-hi="बैंकिंग के प्रदर्शन का विश्लेषण">banking performance analysis</li>
+            <li data-hi="mutual fund पोर्टफ़ोलियो का विश्लेषण">mutual fund portfolio analysis</li>
+            <li data-hi="शेयर बाज़ार के प्रदर्शन का विश्लेषण">stock market performance analysis</li>
+            <li data-hi="HR कर्मचारी एनालिटिक्स">HR employee analytics</li>
+            <li data-hi="भर्ती की एनालिटिक्स">recruitment analytics</li>
+            <li data-hi="वित्तीय प्रदर्शन का विश्लेषण">financial performance analysis</li>
+            <li data-hi="ग्राहक एनालिटिक्स">customer analytics</li>
+            <li data-hi="inventory मैनेजमेंट">inventory management</li>
+            <li data-hi="मार्केटिंग के प्रदर्शन की एनालिटिक्स">marketing performance analytics</li>
           </ul>
-          <p class="practice"><strong>Practice in the tool:</strong></p>
-          <p>take one case study from this module and write the three measures a</p>
-          <p>manager would ask for first, with the model they need</p>
-          <p class="practice"><strong>This week’s assessed work:</strong> <span>P4, Mutual fund portfolio dashboard, P5, Stock market</span></p>
-          <p>analytics dashboard and P6, Recruitment dashboard.</p>
-          <p>The brief, the deliverable and the</p>
-          <p>marking criteria are set out in full under The eight projects.</p>
-            <h4>Week 6</h4>
-            <h5>Module 15: Real-world projects</h5>
-          <p>15.1 The eight projects, each set out from its own subject, with the brief, the deliverable</p>
-          <p class="practice"><strong>and the marking criteria set out in full under The eight projects:</strong> <span>Project 1, sales</span></p>
-          <p>performance dashboard</p>
+          <p class="practice"><strong data-hi="टूल में अभ्यास:">Practice in the tool:</strong></p>
+          <p data-hi="इस मॉड्यूल से एक केस स्टडी लीजिए और वे तीन measures लिखिए जो एक">take one case study from this module and write the three measures a</p>
+          <p data-hi="manager सबसे पहले माँगेगा, और साथ में वह model लिखिए जो उनके लिए चाहिए">manager would ask for first, with the model they need</p>
+          <p class="practice"><strong data-hi="इस हफ़्ते का मूल्यांकन वाला काम:">This week’s assessed work:</strong> <span data-hi="P4, Mutual fund portfolio dashboard, P5, Stock market">P4, Mutual fund portfolio dashboard, P5, Stock market</span></p>
+          <p data-hi="analytics dashboard और P6, Recruitment dashboard।">analytics dashboard and P6, Recruitment dashboard.</p>
+          <p data-hi="काम का ब्यौरा, जो चीज़ जमा करनी है और">The brief, the deliverable and the</p>
+          <p data-hi="नंबर देने के नियम, सब आठ प्रोजेक्ट वाले हिस्से में पूरे लिखे हैं।">marking criteria are set out in full under The eight projects.</p>
+            <h4 data-hi="हफ़्ता 6">Week 6</h4>
+            <h5 data-hi="मॉड्यूल 15: असली दुनिया के प्रोजेक्ट">Module 15: Real-world projects</h5>
+          <p data-hi="15.1 आठ प्रोजेक्ट, हर एक अपने विषय से बना, जिसमें काम का ब्यौरा, जो चीज़ जमा करनी है">15.1 The eight projects, each set out from its own subject, with the brief, the deliverable</p>
+          <p class="practice"><strong data-hi="और नंबर देने के नियम आठ प्रोजेक्ट वाले हिस्से में पूरे लिखे हैं:">and the marking criteria set out in full under The eight projects:</strong> <span data-hi="प्रोजेक्ट 1, sales">Project 1, sales</span></p>
+          <p data-hi="performance dashboard">performance dashboard</p>
 <ul class="syllabus-list">
-            <li>Project 2, financial analysis dashboard</li>
-            <li>Project 3, HR analytics dashboard</li>
-            <li>Project 4, mutual fund portfolio dashboard</li>
-            <li>Project 5, stock market analytics dashboard</li>
-            <li>Project 6, recruitment dashboard</li>
-            <li>Project 7, customer behaviour dashboard</li>
-            <li>Project 8, accessible executive dashboard</li>
+            <li data-hi="प्रोजेक्ट 2, financial analysis dashboard">Project 2, financial analysis dashboard</li>
+            <li data-hi="प्रोजेक्ट 3, HR analytics dashboard">Project 3, HR analytics dashboard</li>
+            <li data-hi="प्रोजेक्ट 4, mutual fund portfolio dashboard">Project 4, mutual fund portfolio dashboard</li>
+            <li data-hi="प्रोजेक्ट 5, stock market analytics dashboard">Project 5, stock market analytics dashboard</li>
+            <li data-hi="प्रोजेक्ट 6, recruitment dashboard">Project 6, recruitment dashboard</li>
+            <li data-hi="प्रोजेक्ट 7, customer behaviour dashboard">Project 7, customer behaviour dashboard</li>
+            <li data-hi="प्रोजेक्ट 8, Accessible executive dashboard">Project 8, accessible executive dashboard</li>
           </ul>
-          <p class="practice"><strong>Practice in the tool:</strong></p>
-          <p>complete at least one of the eight projects end to end, and present it with</p>
-          <p>the examiner hearing the screen reader output</p>
-            <h5>Module 16: Professional and career preparation</h5>
+          <p class="practice"><strong data-hi="टूल में अभ्यास:">Practice in the tool:</strong></p>
+          <p data-hi="आठ प्रोजेक्ट में से कम से कम एक शुरू से आख़िर तक पूरा कीजिए, और उसे ऐसे रखिए कि">complete at least one of the eight projects end to end, and present it with</p>
+          <p data-hi="परीक्षक स्क्रीन रीडर की आवाज़ सुन सके">the examiner hearing the screen reader output</p>
+            <h5 data-hi="मॉड्यूल 16: पेशेवर तैयारी और करियर">Module 16: Professional and career preparation</h5>
 <ul class="syllabus-list">
-            <li>data analyst job responsibilities</li>
-            <li>Power BI developer responsibilities</li>
-            <li>business intelligence analyst responsibilities</li>
-            <li>real-world business requirements</li>
-            <li>building a professional portfolio</li>
-            <li>GitHub project documentation</li>
-            <li>writing project descriptions</li>
-            <li>resume preparation</li>
-            <li>LinkedIn portfolio</li>
-            <li>interview preparation</li>
-            <li>DAX interview questions</li>
-            <li>SQL and Power BI interview questions</li>
-            <li>practical assessment</li>
-            <li>freelancing opportunities</li>
-            <li>remote work opportunities</li>
+            <li data-hi="data analyst की ज़िम्मेदारियाँ">data analyst job responsibilities</li>
+            <li data-hi="Power BI developer की ज़िम्मेदारियाँ">Power BI developer responsibilities</li>
+            <li data-hi="business intelligence analyst की ज़िम्मेदारियाँ">business intelligence analyst responsibilities</li>
+            <li data-hi="असली कारोबार की ज़रूरतें">real-world business requirements</li>
+            <li data-hi="पेशेवर पोर्टफ़ोलियो बनाना">building a professional portfolio</li>
+            <li data-hi="GitHub पर प्रोजेक्ट का दस्तावेज़">GitHub project documentation</li>
+            <li data-hi="प्रोजेक्ट का ब्यौरा लिखना">writing project descriptions</li>
+            <li data-hi="रिज़्यूमे तैयार करना">resume preparation</li>
+            <li data-hi="LinkedIn पोर्टफ़ोलियो">LinkedIn portfolio</li>
+            <li data-hi="इंटरव्यू की तैयारी">interview preparation</li>
+            <li data-hi="DAX के इंटरव्यू सवाल">DAX interview questions</li>
+            <li data-hi="SQL और Power BI के इंटरव्यू सवाल">SQL and Power BI interview questions</li>
+            <li data-hi="प्रैक्टिकल आकलन">practical assessment</li>
+            <li data-hi="फ़्रीलांसिंग के मौक़े">freelancing opportunities</li>
+            <li data-hi="दूर से काम करने के मौक़े">remote work opportunities</li>
           </ul>
-          <p class="practice"><strong>Practice in the tool:</strong></p>
-          <p>write your own project description and resume line for the project you</p>
-          <p>completed, and answer five DAX interview questions aloud</p>
-            <h5>Module 17: Integration: the governed model defended</h5>
+          <p class="practice"><strong data-hi="टूल में अभ्यास:">Practice in the tool:</strong></p>
+          <p data-hi="जो प्रोजेक्ट आपने पूरा किया उसका अपना project description और resume लाइन लिखिए,">write your own project description and resume line for the project you</p>
+          <p data-hi="और पाँच DAX इंटरव्यू सवालों के जवाब बोलकर दीजिए">completed, and answer five DAX interview questions aloud</p>
+            <h5 data-hi="मॉड्यूल 17: जोड़ना: governed model का बचाव">Module 17: Integration: the governed model defended</h5>
 <ul class="syllabus-list">
-            <li>no new technique is taught here. The model, the measures, the security, the refresh, the accessibility work and the performance tuning are brought together and defended end to end, with the examiner hearing the screen reader output</li>
+            <li data-hi="यहाँ कोई नई तकनीक नहीं सिखाई जाती। model, measures, security, refresh, सुगम्यता का काम और परफ़ॉर्मेंस ठीक करना, सब एक साथ जोड़कर शुरू से आख़िर तक उसका बचाव कीजिए, और परीक्षक स्क्रीन रीडर की आवाज़ सुने">no new technique is taught here. The model, the measures, the security, the refresh, the accessibility work and the performance tuning are brought together and defended end to end, with the examiner hearing the screen reader output</li>
           </ul>
-          <p class="practice"><strong>This week’s assessed work:</strong> <span>P7, Customer behaviour dashboard and P8, Accessible</span></p>
-          <p>executive dashboard.</p>
-          <p>The brief, the deliverable and the marking criteria are set out in full</p>
-          <p>under The eight projects.</p>
-          <h3 id="what-comes-next">What comes next</h3>
-          <p>Power BI Complete is the broader programme covering this ground alongside the basics. Power BI Basic is the entry point. SQL Complete is the natural next step for anyone who wants to fix the data before it reaches the model.</p>
-          <p>Disclaimer</p>
-          <p>This course is for education. It is not advice, and nothing in it is a recommendation to act in any particular way. Every decision a student takes with what they learn here is their own.</p>
+          <p class="practice"><strong data-hi="इस हफ़्ते का मूल्यांकन वाला काम:">This week’s assessed work:</strong> <span data-hi="P7, Customer behaviour dashboard और P8, सुगम">P7, Customer behaviour dashboard and P8, Accessible</span></p>
+          <p data-hi="executive dashboard।">executive dashboard.</p>
+          <p data-hi="काम का ब्यौरा, जो चीज़ जमा करनी है और नंबर देने के नियम आठ">The brief, the deliverable and the marking criteria are set out in full</p>
+          <p data-hi="प्रोजेक्ट वाले हिस्से में पूरे लिखे हैं।">under The eight projects.</p>
+          <h3 id="what-comes-next" data-hi="आगे क्या है">What comes next</h3>
+          <p data-hi="Power BI Complete इसी ज़मीन को बुनियाद के साथ कवर करने वाला बड़ा प्रोग्राम है। Power BI Basic शुरुआत की जगह है। SQL Complete उस हर व्यक्ति के लिए स्वाभाविक अगला कदम है जो डेटा को model तक पहुँचने से पहले ठीक करना चाहता है।">Power BI Complete is the broader programme covering this ground alongside the basics. Power BI Basic is the entry point. SQL Complete is the natural next step for anyone who wants to fix the data before it reaches the model.</p>
+          <p data-hi="अस्वीकरण">Disclaimer</p>
+          <p data-hi="यह कोर्स पढ़ाई के लिए है। यह सलाह नहीं है, और इसमें कुछ भी किसी ख़ास तरीक़े से काम करने की सिफ़ारिश नहीं है। छात्र यहाँ जो सीखता है उससे जो भी फ़ैसला लेता है, वह उसका अपना है।">This course is for education. It is not advice, and nothing in it is a recommendation to act in any particular way. Every decision a student takes with what they learn here is their own.</p>
       <div class="enrol-block">
         <h2 id="enrol-on-this-course-2" class="enrol-heading" data-hi="इस कोर्स में दाख़िला">Enrol on this course</h2>
         <ul class="enrol-formats" role="list">
@@ -623,135 +630,135 @@
           <li><span class="format-name" data-hi="रिकॉर्डेड">Recorded</span> <span class="format-price"><span class="visually-hidden" data-hi="रुपये ">Rupees </span><span aria-hidden="true" data-hi="रु ">Rs&nbsp;</span>4,000</span></li>
         </ul>
         <ul class="enrol-facts" role="list">
-          <li><span class="fact-label" data-hi="कुल घंटे">Total hours</span> <span class="fact-value">about 105 hours of student work, of which 30 are live class hours</span></li>
-          <li><span class="fact-label" data-hi="क्लास">Classes</span> <span class="fact-value">five one-hour classes a week, Monday to Friday, so 5 live hours a week</span></li>
-          <li><span class="fact-label" data-hi="मॉड्यूल">Modules</span> <span class="fact-value">16, with the integration slot inside the last module, about three a week across six weeks</span></li>
-          <li><span class="fact-label" data-hi="क्लास का आकार">Class size</span> <span class="fact-value">12 to 15 students</span></li>
-          <li><span class="fact-label" data-hi="कोर्सवर्क">Coursework</span> <span class="fact-value">one piece of assessed work every week, taken from the practical exercise attached to that week’s modules, and eight projects of which the student completes at least one</span></li>
+          <li><span class="fact-label" data-hi="कुल घंटे">Total hours</span> <span class="fact-value" data-hi="लगभग 105 घंटे का छात्र-कार्य, जिसमें 30 घंटे लाइव क्लास के हैं">about 105 hours of student work, of which 30 are live class hours</span></li>
+          <li><span class="fact-label" data-hi="क्लास">Classes</span> <span class="fact-value" data-hi="हफ़्ते में पाँच एक घंटे की क्लास, सोमवार से शुक्रवार, यानी हफ़्ते में 5 लाइव घंटे">five one-hour classes a week, Monday to Friday, so 5 live hours a week</span></li>
+          <li><span class="fact-label" data-hi="मॉड्यूल">Modules</span> <span class="fact-value" data-hi="17, आख़िरी वाला जोड़ने का मॉड्यूल, छह हफ़्तों में हफ़्ते में लगभग तीन">17, the last one the integration module, about three a week across six weeks</span></li>
+          <li><span class="fact-label" data-hi="क्लास का आकार">Class size</span> <span class="fact-value" data-hi="12 से 15 छात्र">12 to 15 students</span></li>
+          <li><span class="fact-label" data-hi="कोर्सवर्क">Coursework</span> <span class="fact-value" data-hi="हर हफ़्ते मूल्यांकन वाला एक काम, जो उस हफ़्ते के मॉड्यूल के साथ दिए अभ्यास से लिया जाता है, और आठ प्रोजेक्ट, जिनमें से छात्र कम से कम एक पूरा करता है">one piece of assessed work every week, taken from the practical exercise attached to that week’s modules, and eight projects of which the student completes at least one</span></li>
         </ul>
           <p class="enrol-status" data-hi="यह कोर्स अभी खुला है।">This course is open now.</p>
           <p class="enrol-action"><a class="button" href="https://docs.google.com/forms/d/e/1FAIpQLSdNVCs5HFpzv0Tp7RQEWMUuMq0UYc9gA-TileQ_kd0VLTt6FA/viewform?usp=pp_url&amp;entry.47087026=Power+BI+Advanced" rel="noopener" data-hi="Power BI Advanced में दाख़िला लें">Enrol in Power BI Advanced</a></p>
         <p class="enrol-email"><span data-hi="या ईमेल कीजिए ">Or email </span><a href="mailto:accessiblestudyhub@gmail.com">accessiblestudyhub@gmail.com</a><span data-hi=" और हम आपको जवाब देंगे।"> and we will answer.</span></p>
       </div>
-          <p class="back-to-contents"><a href="#on-this-page">Back to contents</a></p>
+          <p class="back-to-contents"><a href="#on-this-page" data-hi="विषय-सूची पर वापस">Back to contents</a></p>
         </div>
         <div class="tabpanel" role="tabpanel" id="panel-content" aria-labelledby="tab-content" tabindex="0">
-          <h2 id="content">Content</h2>
-          <p>Nothing is listed under this heading for this course yet.</p>
-          <p class="back-to-contents"><a href="#on-this-page">Back to contents</a></p>
+          <h2 id="content" data-hi="सामग्री">Content</h2>
+          <p data-hi="इस कोर्स में इस शीर्षक के नीचे अभी कुछ नहीं है।">Nothing is listed under this heading for this course yet.</p>
+          <p class="back-to-contents"><a href="#on-this-page" data-hi="विषय-सूची पर वापस">Back to contents</a></p>
         </div>
         <div class="tabpanel" role="tabpanel" id="panel-projects" aria-labelledby="tab-projects" tabindex="0">
-          <h2 id="projects">Projects</h2>
-          <h3 id="the-eight-projects">The eight projects</h3>
-          <p>The eight projects are a ladder. Each one removes a support and adds a demand, and the eight together become the portfolio an employer sees.</p>
-          <p class="practice"><strong>P1:</strong> <span>Sales performance dashboard</span></p>
-          <p>Set in week 3. Due at the end of week 5. Build a sales dashboard on a supplied sales workbook: a star schema with a date table, measures for revenue, margin and growth against the previous period, a region and product breakdown, and a page a manager can read in one minute.</p>
+          <h2 id="projects" data-hi="प्रोजेक्ट">Projects</h2>
+          <h3 id="the-eight-projects" data-hi="आठ प्रोजेक्ट">The eight projects</h3>
+          <p data-hi="आठ प्रोजेक्ट एक सीढ़ी हैं। हर एक एक सहारा हटाता है और एक माँग जोड़ता है, और आठ मिलकर वही पोर्टफ़ोलियो बन जाते हैं जो नियोक्ता देखता है।">The eight projects are a ladder. Each one removes a support and adds a demand, and the eight together become the portfolio an employer sees.</p>
+          <p class="practice"><strong data-hi="P1:">P1:</strong> <span data-hi="Sales performance dashboard">Sales performance dashboard</span></p>
+          <p data-hi="हफ़्ते 3 में दिया जाता है। हफ़्ते 5 के अंत तक जमा करना है। दी हुई sales workbook पर एक sales dashboard बनाइए: date table के साथ star schema, revenue, margin और पिछले समय के मुक़ाबले बढ़ोतरी के measures, region और product का बँटवारा, और एक ऐसा page जिसे manager एक मिनट में पढ़ ले।">Set in week 3. Due at the end of week 5. Build a sales dashboard on a supplied sales workbook: a star schema with a date table, measures for revenue, margin and growth against the previous period, a region and product breakdown, and a page a manager can read in one minute.</p>
 <ul class="syllabus-list">
-            <li>Deliverable: The model, the measures, the report page and a one-page note on the modelling choices.</li>
-            <li>Marked on: The figures reconcile; the model is a star schema; the measures use CALCULATE and time intelligence; the page opens keyboard-only.</li>
-            <li>Time: 12 hours.</li>
+            <li data-hi="जो जमा करना है: model, measures, report page और modelling के चुनावों पर एक पेज का नोट।">Deliverable: The model, the measures, the report page and a one-page note on the modelling choices.</li>
+            <li data-hi="नंबर किस पर: आँकड़े मिलते हों; model star schema हो; measures CALCULATE और time intelligence इस्तेमाल करें; page सिर्फ़ कीबोर्ड से खुले।">Marked on: The figures reconcile; the model is a star schema; the measures use CALCULATE and time intelligence; the page opens keyboard-only.</li>
+            <li data-hi="समय: 12 घंटे।">Time: 12 hours.</li>
           </ul>
-          <p class="practice"><strong>P2:</strong> <span>Financial analysis dashboard</span></p>
-          <p>Set in week 3. Due at the end of week 5. Build a financial dashboard on a supplied ledger extract: profit and loss by month, budget against actual, variance analysis with a what-if parameter, and a drill-through to the transactions behind any figure.</p>
+          <p class="practice"><strong data-hi="P2:">P2:</strong> <span data-hi="Financial analysis dashboard">Financial analysis dashboard</span></p>
+          <p data-hi="हफ़्ते 3 में दिया जाता है। हफ़्ते 5 के अंत तक जमा करना है। दिए हुए ledger extract पर एक financial dashboard बनाइए: महीने के हिसाब से लाभ और हानि, बजट बनाम असली, what-if parameter के साथ variance analysis, और किसी भी आँकड़े के पीछे के transactions तक drill-through।">Set in week 3. Due at the end of week 5. Build a financial dashboard on a supplied ledger extract: profit and loss by month, budget against actual, variance analysis with a what-if parameter, and a drill-through to the transactions behind any figure.</p>
 <ul class="syllabus-list">
-            <li>Deliverable: The model, the variance measures, the report and the drill-through page.</li>
-            <li>Marked on: The variance is computed correctly; the what-if parameter works; the drill-through returns the right rows.</li>
-            <li>Time: 12 hours.</li>
+            <li data-hi="जो जमा करना है: model, variance वाले measures, report और drill-through page।">Deliverable: The model, the variance measures, the report and the drill-through page.</li>
+            <li data-hi="नंबर किस पर: variance सही निकाला गया हो; what-if parameter चलता हो; drill-through सही rows लौटाए।">Marked on: The variance is computed correctly; the what-if parameter works; the drill-through returns the right rows.</li>
+            <li data-hi="समय: 12 घंटे।">Time: 12 hours.</li>
           </ul>
-          <p class="practice"><strong>P3:</strong> <span>HR analytics dashboard</span></p>
-          <p>Set in week 4. Due at the end of week 5. Build an HR dashboard on a supplied employee table: headcount, attrition, average tenure, department and grade breakdown, and a row-level security role that shows a manager only their own department.</p>
+          <p class="practice"><strong data-hi="P3:">P3:</strong> <span data-hi="HR analytics dashboard">HR analytics dashboard</span></p>
+          <p data-hi="हफ़्ते 4 में दिया जाता है। हफ़्ते 5 के अंत तक जमा करना है। दी हुई employee table पर एक HR dashboard बनाइए: headcount, attrition, औसत कार्यकाल, department और grade का बँटवारा, और एक row-level security role जो manager को सिर्फ़ उसका अपना department दिखाए।">Set in week 4. Due at the end of week 5. Build an HR dashboard on a supplied employee table: headcount, attrition, average tenure, department and grade breakdown, and a row-level security role that shows a manager only their own department.</p>
 <ul class="syllabus-list">
-            <li>Deliverable: The model, the measures, the report and the security role demonstrated.</li>
-            <li>Marked on: The security role filters correctly; the attrition measure is defined and defended; the page is accessible.</li>
-            <li>Time: 12 hours.</li>
+            <li data-hi="जो जमा करना है: model, measures, report और दिखाया गया security role।">Deliverable: The model, the measures, the report and the security role demonstrated.</li>
+            <li data-hi="नंबर किस पर: security role सही छानता हो; attrition का measure तय किया गया हो और उसका बचाव हो; page सुगम हो।">Marked on: The security role filters correctly; the attrition measure is defined and defended; the page is accessible.</li>
+            <li data-hi="समय: 12 घंटे।">Time: 12 hours.</li>
           </ul>
-          <p class="practice"><strong>P4:</strong> <span>Mutual fund portfolio dashboard</span></p>
-          <p>Set in week 4. Due at the end of week 5. Build a dashboard on supplied scheme and NAV data: portfolio value over time, scheme-wise allocation, returns against benchmark, and expense ratio against category average. Educational only, not investment advice.</p>
+          <p class="practice"><strong data-hi="P4:">P4:</strong> <span data-hi="Mutual fund portfolio dashboard">Mutual fund portfolio dashboard</span></p>
+          <p data-hi="हफ़्ते 4 में दिया जाता है। हफ़्ते 5 के अंत तक जमा करना है। दिए हुए scheme और NAV डेटा पर एक dashboard बनाइए: समय के साथ पोर्टफ़ोलियो की वैल्यू, scheme के हिसाब से बँटवारा, benchmark के मुक़ाबले returns, और category औसत के मुक़ाबले expense ratio। सिर्फ़ पढ़ाई के लिए, निवेश की सलाह नहीं।">Set in week 4. Due at the end of week 5. Build a dashboard on supplied scheme and NAV data: portfolio value over time, scheme-wise allocation, returns against benchmark, and expense ratio against category average. Educational only, not investment advice.</p>
 <ul class="syllabus-list">
-            <li>Deliverable: The model, the return measures, the report and the data-source note.</li>
-            <li>Marked on: The returns are computed correctly; the allocation reconciles; the disclaimer is printed.</li>
-            <li>Time: 12 hours.</li>
+            <li data-hi="जो जमा करना है: model, return वाले measures, report और data-source नोट।">Deliverable: The model, the return measures, the report and the data-source note.</li>
+            <li data-hi="नंबर किस पर: returns सही निकाले गए हों; allocation का हिसाब मिलता हो; disclaimer छपा हो।">Marked on: The returns are computed correctly; the allocation reconciles; the disclaimer is printed.</li>
+            <li data-hi="समय: 12 घंटे।">Time: 12 hours.</li>
           </ul>
-          <p class="practice"><strong>P5:</strong> <span>Stock market analytics dashboard</span></p>
-          <p>Set in week 4. Due at the end of week 5. Build a dashboard on supplied daily price data: OHLC charts, moving averages, volume, volatility, and a watchlist page that updates from a parameter. Educational only.</p>
+          <p class="practice"><strong data-hi="P5:">P5:</strong> <span data-hi="Stock market analytics dashboard">Stock market analytics dashboard</span></p>
+          <p data-hi="हफ़्ते 4 में दिया जाता है। हफ़्ते 5 के अंत तक जमा करना है। दिए हुए रोज़ के भाव के डेटा पर एक dashboard बनाइए: OHLC charts, moving averages, volume, volatility, और एक watchlist page जो parameter से बदलता है। सिर्फ़ पढ़ाई के लिए।">Set in week 4. Due at the end of week 5. Build a dashboard on supplied daily price data: OHLC charts, moving averages, volume, volatility, and a watchlist page that updates from a parameter. Educational only.</p>
 <ul class="syllabus-list">
-            <li>Deliverable: The model, the indicator measures, the report and the parameter.</li>
-            <li>Marked on: The indicators are computed correctly; the parameter drives the page; the charts have accessible tables behind them.</li>
-            <li>Time: 12 hours.</li>
+            <li data-hi="जो जमा करना है: model, indicator वाले measures, report और parameter।">Deliverable: The model, the indicator measures, the report and the parameter.</li>
+            <li data-hi="नंबर किस पर: indicators सही निकाले गए हों; parameter page को चलाता हो; charts के पीछे सुगम tables हों।">Marked on: The indicators are computed correctly; the parameter drives the page; the charts have accessible tables behind them.</li>
+            <li data-hi="समय: 12 घंटे।">Time: 12 hours.</li>
           </ul>
-          <p class="practice"><strong>P6:</strong> <span>Recruitment dashboard</span></p>
-          <p>Set in week 5. Due at the end of week 6. Build a recruitment dashboard on supplied applicant data: applications by source, time to hire, funnel conversion at each stage, and offer acceptance.</p>
+          <p class="practice"><strong data-hi="P6:">P6:</strong> <span data-hi="Recruitment dashboard">Recruitment dashboard</span></p>
+          <p data-hi="हफ़्ते 5 में दिया जाता है। हफ़्ते 6 के अंत तक जमा करना है। दिए हुए applicant डेटा पर एक recruitment dashboard बनाइए: स्रोत के हिसाब से आवेदन, भर्ती में लगा समय, हर stage पर funnel का बदलाव, और offer स्वीकार होना।">Set in week 5. Due at the end of week 6. Build a recruitment dashboard on supplied applicant data: applications by source, time to hire, funnel conversion at each stage, and offer acceptance.</p>
 <ul class="syllabus-list">
-            <li>Deliverable: The model, the funnel measures, the report and the source note.</li>
-            <li>Marked on: The funnel arithmetic is right; the stage definitions are stated; the page is keyboard-only.</li>
-            <li>Time: 10 hours.</li>
+            <li data-hi="जो जमा करना है: model, funnel वाले measures, report और source नोट।">Deliverable: The model, the funnel measures, the report and the source note.</li>
+            <li data-hi="नंबर किस पर: funnel का हिसाब सही हो; हर stage की परिभाषा लिखी हो; page सिर्फ़ कीबोर्ड से चले।">Marked on: The funnel arithmetic is right; the stage definitions are stated; the page is keyboard-only.</li>
+            <li data-hi="समय: 10 घंटे।">Time: 10 hours.</li>
           </ul>
-          <p class="practice"><strong>P7:</strong> <span>Customer behaviour dashboard</span></p>
-          <p>Set in week 5. Due at the end of week 6. Build a customer dashboard on supplied transaction data: segments, repeat purchase, basket size, churn indicators and a key-influencers or decomposition tree analysis.</p>
+          <p class="practice"><strong data-hi="P7:">P7:</strong> <span data-hi="Customer behaviour dashboard">Customer behaviour dashboard</span></p>
+          <p data-hi="हफ़्ते 5 में दिया जाता है। हफ़्ते 6 के अंत तक जमा करना है। दिए हुए transaction डेटा पर एक customer dashboard बनाइए: segments, दोबारा खरीदना, basket size, churn के संकेत, और key-influencers या decomposition tree से एक विश्लेषण।">Set in week 5. Due at the end of week 6. Build a customer dashboard on supplied transaction data: segments, repeat purchase, basket size, churn indicators and a key-influencers or decomposition tree analysis.</p>
 <ul class="syllabus-list">
-            <li>Deliverable: The model, the segment measures, the report and the analysis note.</li>
-            <li>Marked on: The segments are defined and reproducible; the analysis is explained in plain English; the page is accessible.</li>
-            <li>Time: 10 hours.</li>
+            <li data-hi="जो जमा करना है: model, segment वाले measures, report और विश्लेषण का नोट।">Deliverable: The model, the segment measures, the report and the analysis note.</li>
+            <li data-hi="नंबर किस पर: segments तय हों और दोहराए जा सकें; विश्लेषण सीधी भाषा में समझाया गया हो; page सुगम हो।">Marked on: The segments are defined and reproducible; the analysis is explained in plain English; the page is accessible.</li>
+            <li data-hi="समय: 10 घंटे।">Time: 10 hours.</li>
           </ul>
-          <p class="practice"><strong>P8:</strong> <span>Accessible executive dashboard</span></p>
-          <p>Set in week 5. Due at the end of week 6. The project the course is built around: an executive dashboard on any one of the earlier datasets, built to be used by a screen-reader user. Alt text, reading order, accessible tables behind every visual, high contrast, keyboard-only navigation, and a written note on what Power BI still cannot do.</p>
+          <p class="practice"><strong data-hi="P8:">P8:</strong> <span data-hi="Accessible executive dashboard">Accessible executive dashboard</span></p>
+          <p data-hi="हफ़्ते 5 में दिया जाता है। हफ़्ते 6 के अंत तक जमा करना है। वह प्रोजेक्ट जिसके चारों तरफ़ यह कोर्स बना है: पहले के किसी एक डेटासेट पर एक executive dashboard, जो स्क्रीन रीडर इस्तेमाल करने वाले के लिए बना हो। alt text, reading order, हर visual के पीछे सुगम tables, ज़्यादा contrast, सिर्फ़ कीबोर्ड से चलना, और एक लिखित नोट कि Power BI में अब भी क्या नहीं हो सकता।">Set in week 5. Due at the end of week 6. The project the course is built around: an executive dashboard on any one of the earlier datasets, built to be used by a screen-reader user. Alt text, reading order, accessible tables behind every visual, high contrast, keyboard-only navigation, and a written note on what Power BI still cannot do.</p>
 <ul class="syllabus-list">
-            <li>Deliverable: The published dashboard, the accessible tables, and the accessibility note.</li>
-            <li>Marked on: Every figure is right; the dashboard is usable keyboard-only with NVDA and JAWS; the note names the limitations honestly.</li>
-            <li>Time: 15 hours.</li>
+            <li data-hi="जो जमा करना है: पब्लिश किया हुआ dashboard, सुगम tables और सुगम्यता का नोट।">Deliverable: The published dashboard, the accessible tables, and the accessibility note.</li>
+            <li data-hi="नंबर किस पर: हर आँकड़ा सही हो; dashboard NVDA और JAWS के साथ सिर्फ़ कीबोर्ड से चले; नोट में सीमाएँ सच बताई गई हों।">Marked on: Every figure is right; the dashboard is usable keyboard-only with NVDA and JAWS; the note names the limitations honestly.</li>
+            <li data-hi="समय: 15 घंटे।">Time: 15 hours.</li>
           </ul>
-          <p class="back-to-contents"><a href="#on-this-page">Back to contents</a></p>
+          <p class="back-to-contents"><a href="#on-this-page" data-hi="विषय-सूची पर वापस">Back to contents</a></p>
         </div>
         <div class="tabpanel" role="tabpanel" id="panel-assignments" aria-labelledby="tab-assignments" tabindex="0">
-          <h2 id="assignments">Assignments</h2>
-          <h3 id="assessment-and-certificate">Assessment and certificate</h3>
-          <p>Weights:</p>
+          <h2 id="assignments" data-hi="असाइनमेंट">Assignments</h2>
+          <h3 id="assessment-and-certificate" data-hi="आकलन और सर्टिफ़िकेट">Assessment and certificate</h3>
+          <p data-hi="वज़न:">Weights:</p>
 <ul class="syllabus-list">
-            <li>Coursework, meaning the weekly practical work and the projects: 40 percent.</li>
-            <li>Final practical, a task done live or recorded with a time limit: 30 percent.</li>
-            <li>Spoken walkthrough and questions on one project: 20 percent.</li>
-            <li>Attendance and participation: 10 percent.</li>
-            <li>Total: 100 percent.</li>
+            <li data-hi="कोर्सवर्क, यानी हर हफ़्ते का प्रैक्टिकल काम और प्रोजेक्ट: 40 प्रतिशत।">Coursework, meaning the weekly practical work and the projects: 40 percent.</li>
+            <li data-hi="अंतिम प्रैक्टिकल, यानी समय की सीमा में लाइव या रिकॉर्ड करके किया गया एक काम: 30 प्रतिशत।">Final practical, a task done live or recorded with a time limit: 30 percent.</li>
+            <li data-hi="एक प्रोजेक्ट पर बोलकर दिया गया वॉकथ्रू और सवाल: 20 प्रतिशत।">Spoken walkthrough and questions on one project: 20 percent.</li>
+            <li data-hi="उपस्थिति और भागीदारी: 10 प्रतिशत।">Attendance and participation: 10 percent.</li>
+            <li data-hi="कुल: 100 प्रतिशत।">Total: 100 percent.</li>
           </ul>
-          <p>The pass rule:</p>
+          <p data-hi="पास होने का नियम:">The pass rule:</p>
 <ul class="syllabus-list">
-            <li>40 percent or more overall, and</li>
-            <li>at least 40 percent on the final practical, and</li>
-            <li>at least one of the eight projects completed and presented.</li>
+            <li data-hi="कुल मिलाकर 40 प्रतिशत या ज़्यादा, और">40 percent or more overall, and</li>
+            <li data-hi="अंतिम प्रैक्टिकल में कम से कम 40 प्रतिशत, और">at least 40 percent on the final practical, and</li>
+            <li data-hi="आठ में से कम से कम एक प्रोजेक्ट पूरा और सामने रखा गया हो।">at least one of the eight projects completed and presented.</li>
           </ul>
-          <p>Grades: Pass 40 to 54. Merit 55 to 69. Distinction 70 and above. The score is printed on the certificate, not only the grade. Feedback is spoken and comes within three days of each piece of work. The final practical is a 60-minute unseen task on a supplied model: fix a measure that returns the wrong total, apply a security role, make one visual accessible and explain each fix, with the examiner hearing the screen reader output. The certificate states the course name and level, the length and total hours, the date of completion, the overall score and grade, the assessment method in one line, the eight project titles, a certificate ID, and the address accessiblestudyhub@gmail.com for an employer to verify it.</p>
-          <p>Accessibility</p>
+          <p data-hi="ग्रेड: पास 40 से 54. मेरिट 55 से 69. डिस्टिंक्शन 70 और उससे ऊपर। सर्टिफ़िकेट पर स्कोर छपता है, सिर्फ़ ग्रेड नहीं। टिप्पणी बोलकर दी जाती है और हर काम के तीन दिन के अंदर आती है। अंतिम प्रैक्टिकल 60 मिनट का बिना देखा हुआ काम है, दिए हुए model पर: ऐसा measure ठीक कीजिए जो ग़लत जोड़ लौटाता है, एक security role लगाइए, एक visual सुगम बनाइए और हर बदलाव की वजह बताइए, और परीक्षक स्क्रीन रीडर की आवाज़ सुने। सर्टिफ़िकेट पर कोर्स का नाम और स्तर, अवधि और कुल घंटे, पूरा होने की तारीख़, कुल स्कोर और ग्रेड, एक लाइन में आकलन का तरीक़ा, आठ प्रोजेक्ट के नाम, सर्टिफ़िकेट आईडी, और नियोक्ता के जाँचने के लिए पता accessiblestudyhub@gmail.com लिखा होता है।">Grades: Pass 40 to 54. Merit 55 to 69. Distinction 70 and above. The score is printed on the certificate, not only the grade. Feedback is spoken and comes within three days of each piece of work. The final practical is a 60-minute unseen task on a supplied model: fix a measure that returns the wrong total, apply a security role, make one visual accessible and explain each fix, with the examiner hearing the screen reader output. The certificate states the course name and level, the length and total hours, the date of completion, the overall score and grade, the assessment method in one line, the eight project titles, a certificate ID, and the address accessiblestudyhub@gmail.com for an employer to verify it.</p>
+          <p data-hi="सुगम्यता">Accessibility</p>
 <ul class="syllabus-list">
-            <li>The screen reader is on from the first minute of the first class. No lesson begins with “look at the screen”.</li>
-            <li>NVDA is the default; the JAWS route is given wherever the keys or the announcements differ.</li>
-            <li>Every task is keyboard only, taught as keys named aloud in order.</li>
-            <li>The student is taught to hear the context: the table and column name, the measure name, the filter context, and the visual or tile that has focus</li>
-            <li>Every handout is a tagged PDF or a Word file with real headings. Every chart, image or diagram that carries meaning has alt text, and the course teaches the student to write it.</li>
-            <li>Versions are pinned: Windows 11, Microsoft Power BI Desktop (current monthly release), the Power BI Service with a Pro or Fabric trial licence, SQL Server or another supported database, Microsoft Excel, NVDA 2024 or later, JAWS 2024 or later, Windows Narrator and Windows Magnifier.</li>
-            <li>Extra time of 25 percent is given in every assessment by default, and more on request.</li>
-            <li>The final practical is done in the tool itself, with the examiner hearing the screen reader output. No task needs a mouse, colour, drag and drop, or an image-only question.</li>
-            <li>Class recordings and a written summary of each class are provided.</li>
+            <li data-hi="स्क्रीन रीडर पहली क्लास के पहले मिनट से चालू होता है। कोई पाठ स्क्रीन देखने की बात से शुरू नहीं होता।">The screen reader is on from the first minute of the first class. No lesson begins with “look at the screen”.</li>
+            <li data-hi="डिफ़ॉल्ट NVDA है; जहाँ कुंजियाँ या सूचनाएँ अलग हों वहाँ JAWS का रास्ता भी बताया जाता है।">NVDA is the default; the JAWS route is given wherever the keys or the announcements differ.</li>
+            <li data-hi="हर काम सिर्फ़ कीबोर्ड से है, और कुंजियाँ क्रम से बोलकर बताई जाती हैं।">Every task is keyboard only, taught as keys named aloud in order.</li>
+            <li data-hi="छात्र को संदर्भ सुनना सिखाया जाता है: table और column का नाम, measure का नाम, filter context, और वह visual या tile जिस पर focus है">The student is taught to hear the context: the table and column name, the measure name, the filter context, and the visual or tile that has focus</li>
+            <li data-hi="हर हैंडआउट टैग किया हुआ PDF या असली हेडिंग वाली Word फ़ाइल है। हर chart, तस्वीर या आरेख जिसमें कोई अर्थ है, उसका alt text होता है, और कोर्स छात्र को उसे लिखना सिखाता है।">Every handout is a tagged PDF or a Word file with real headings. Every chart, image or diagram that carries meaning has alt text, and the course teaches the student to write it.</li>
+            <li data-hi="वर्ज़न तय हैं: Windows 11, Microsoft Power BI Desktop (हर महीने आने वाला नया रिलीज़), Power BI Service Pro या Fabric ट्रायल लाइसेंस के साथ, SQL Server या कोई और सही database, Microsoft Excel, NVDA 2024 या उसके बाद का, JAWS 2024 या उसके बाद का, Windows Narrator और Windows Magnifier।">Versions are pinned: Windows 11, Microsoft Power BI Desktop (current monthly release), the Power BI Service with a Pro or Fabric trial licence, SQL Server or another supported database, Microsoft Excel, NVDA 2024 or later, JAWS 2024 or later, Windows Narrator and Windows Magnifier.</li>
+            <li data-hi="हर आकलन में डिफ़ॉल्ट रूप से 25 प्रतिशत ज़्यादा समय मिलता है, और माँगने पर उससे भी ज़्यादा।">Extra time of 25 percent is given in every assessment by default, and more on request.</li>
+            <li data-hi="अंतिम प्रैक्टिकल टूल के अंदर ही होता है, और परीक्षक स्क्रीन रीडर की आवाज़ सुनता है। किसी काम में माउस, रंग, drag and drop या सिर्फ़ तस्वीर वाला सवाल नहीं है।">The final practical is done in the tool itself, with the examiner hearing the screen reader output. No task needs a mouse, colour, drag and drop, or an image-only question.</li>
+            <li data-hi="क्लास की रिकॉर्डिंग और हर क्लास का लिखित सार दिया जाता है।">Class recordings and a written summary of each class are provided.</li>
           </ul>
-          <p>Accessible Study Hub exists to teach this subject to visually impaired people, low vision people and people with disabilities. Every class in this course is built so that a visually impaired or low vision student can follow it from the first minute without asking for an exception: the screen reader is on, the keyboard does the work, and the material is written to be heard.</p>
-          <h3 id="the-final-assessment-set-out">The final assessment, set out</h3>
-          <p>The six assessment components, each turned into a real assessment with its marks.</p>
+          <p data-hi="Accessible Study Hub इस विषय को दृष्टिबाधित लोगों, कम दृष्टि वाले लोगों और अक्षमता वाले लोगों को पढ़ाने के लिए है। इस कोर्स की हर क्लास ऐसे बनी है कि दृष्टिबाधित या कम दृष्टि वाला छात्र बिना कोई छूट माँगे पहले मिनट से उसे फ़ॉलो कर सके: स्क्रीन रीडर चालू है, कीबोर्ड काम करता है, और सामग्री सुनने के लिए लिखी गई है।">Accessible Study Hub exists to teach this subject to visually impaired people, low vision people and people with disabilities. Every class in this course is built so that a visually impaired or low vision student can follow it from the first minute without asking for an exception: the screen reader is on, the keyboard does the work, and the material is written to be heard.</p>
+          <h3 id="the-final-assessment-set-out" data-hi="अंतिम आकलन, पूरा लिखा हुआ">The final assessment, set out</h3>
+          <p data-hi="आकलन के छह हिस्से, हर एक अपने अंकों के साथ असली आकलन में बदला हुआ।">The six assessment components, each turned into a real assessment with its marks.</p>
 <ul class="syllabus-list">
-            <li>Power Query practical examination, 20 marks: a supplied messy export cleaned to a stated schema with a parameter and a documented step list, in 45 minutes.</li>
-            <li>Data modelling assessment, 15 marks: a star schema with a date table and an inactive relationship, with the modelling choices defended in writing.</li>
-            <li>DAX practical examination, 20 marks: ten measures written against a supplied model, including time intelligence, RANKX and a CALCULATE with a filter argument.</li>
-            <li>Dashboard development assignment, 15 marks: one report page built to a written brief, published to a workspace.</li>
-            <li>Accessibility testing, 15 marks: one report made accessible and tested keyboard-only with NVDA and with JAWS, with the limitations listed.</li>
-            <li>Final business intelligence project, 15 marks: one of the eight projects, presented and defended.</li>
-            <li>Total: 100 marks.</li>
+            <li data-hi="Power Query का प्रैक्टिकल इम्तिहान, 20 अंक: दिया हुआ एक बिखरा export, 45 मिनट में बताए हुए schema में साफ़ किया हुआ, parameter और लिखे हुए step list के साथ।">Power Query practical examination, 20 marks: a supplied messy export cleaned to a stated schema with a parameter and a documented step list, in 45 minutes.</li>
+            <li data-hi="data modelling का आकलन, 15 अंक: date table और एक inactive relationship के साथ star schema, और modelling के चुनावों का लिखित बचाव।">Data modelling assessment, 15 marks: a star schema with a date table and an inactive relationship, with the modelling choices defended in writing.</li>
+            <li data-hi="DAX का प्रैक्टिकल इम्तिहान, 20 अंक: दिए हुए model पर दस measures, जिनमें time intelligence, RANKX और filter argument के साथ एक CALCULATE हो।">DAX practical examination, 20 marks: ten measures written against a supplied model, including time intelligence, RANKX and a CALCULATE with a filter argument.</li>
+            <li data-hi="dashboard बनाने का असाइनमेंट, 15 अंक: लिखे हुए ब्यौरे पर बना एक report page, workspace में पब्लिश किया हुआ।">Dashboard development assignment, 15 marks: one report page built to a written brief, published to a workspace.</li>
+            <li data-hi="सुगम्यता की जाँच, 15 अंक: एक रिपोर्ट सुगम बनाई हुई और NVDA तथा JAWS के साथ सिर्फ़ कीबोर्ड से जाँची हुई, सीमाएँ लिखी हुई।">Accessibility testing, 15 marks: one report made accessible and tested keyboard-only with NVDA and with JAWS, with the limitations listed.</li>
+            <li data-hi="अंतिम business intelligence प्रोजेक्ट, 15 अंक: आठ में से एक प्रोजेक्ट, सामने रखा और उसका बचाव किया हुआ।">Final business intelligence project, 15 marks: one of the eight projects, presented and defended.</li>
+            <li data-hi="कुल: 100 अंक।">Total: 100 marks.</li>
           </ul>
-          <p class="back-to-contents"><a href="#on-this-page">Back to contents</a></p>
+          <p class="back-to-contents"><a href="#on-this-page" data-hi="विषय-सूची पर वापस">Back to contents</a></p>
         </div>
       </div>
-      <h2 id="contact-and-credits">Contact and credits</h2>
-          <p>Accessible Study Hub. Email: accessiblestudyhub@gmail.com Prepared by Vishal Jain.</p>
-      <p class="back-to-contents"><a href="#on-this-page">Back to contents</a></p>
+      <h2 id="contact-and-credits" data-hi="संपर्क और श्रेय">Contact and credits</h2>
+          <p data-hi="Accessible Study Hub. ईमेल: accessiblestudyhub@gmail.com तैयार किया: Vishal Jain।">Accessible Study Hub. Email: accessiblestudyhub@gmail.com Prepared by Vishal Jain.</p>
+      <p class="back-to-contents"><a href="#on-this-page" data-hi="विषय-सूची पर वापस">Back to contents</a></p>
       </div>
-      <p><a href="courses.html">Back to all courses</a></p>  </div>
+      <p><a href="courses.html" data-hi="सारे कोर्स पर वापस">Back to all courses</a></p>  </div>
 </main>
 <footer class="site-footer">
   <div class="wrap">
