@@ -674,7 +674,7 @@ var POLICY_VERSION = '2027-01-01';
 var PROFILE_LABELS = {
   name: 'Name', displayName: 'Name', fullName: 'Name',
   email: 'Email', phone: 'Phone', mobile: 'Phone', mobileNumber: 'Phone',
-  state: 'State', city: 'City', country: 'Country', gender: 'Gender', dob: 'Date of birth',
+  state: 'State', city: 'City', country: 'Country', countryName: 'Country name', gender: 'Gender', dob: 'Date of birth',
   dateOfBirth: 'Date of birth', accountType: 'Account type', role: 'Role',
   language: 'Language'
 };
@@ -682,12 +682,28 @@ var PROFILE_LABELS = {
 var PROFILE_LABELS_HI = {
   name: 'नाम', displayName: 'नाम', fullName: 'नाम',
   email: 'ईमेल', phone: 'फ़ोन', mobile: 'फ़ोन', mobileNumber: 'फ़ोन',
-  state: 'राज्य', city: 'शहर', country: 'देश', gender: 'लिंग', dob: 'जन्म तिथि',
+  state: 'राज्य', city: 'शहर', country: 'देश', countryName: 'देश का नाम', gender: 'लिंग', dob: 'जन्म तिथि',
   dateOfBirth: 'जन्म तिथि', accountType: 'खाते का प्रकार', role: 'भूमिका',
   language: 'भाषा'
 };
 
 var PROFILE_SKIP = ['uid', 'id', 'token', 'fcmToken', 'password', 'createdAt', 'updatedAt'];
+
+/* A stored field with no label of its own is turned into words rather than shown
+   as the key it is stored under: countryName reads as "Country name", never as
+   "countryName". A screen reader must never be handed a database field name, and
+   a field added to an account later must not be able to reach the screen
+   unlabelled just because nobody remembered to add a label for it. */
+function humanKey(key) {
+  var words = String(key || '')
+    .replace(/[_-]+/g, ' ')
+    .replace(/([a-z0-9])([A-Z])/g, '$1 $2')
+    .replace(/\s+/g, ' ')
+    .trim();
+  if (!words) { return 'Detail'; }
+  words = words.toLowerCase();
+  return words.charAt(0).toUpperCase() + words.slice(1);
+}
 
 /* Turns one stored profile value into words. Never throws: an odd value must
    not empty the whole profile panel, and it must never be read aloud as
@@ -749,7 +765,7 @@ function renderProfile(records) {
       var value = readField(record[key]);
       if (!value) { return; }
       seen[key] = true;
-      var label = ownWord(PROFILE_LABELS, key, key);
+      var label = ownWord(PROFILE_LABELS, key, humanKey(key));
       var dt = document.createElement('dt');
       sayBoth(dt, label, ownWord(PROFILE_LABELS_HI, key, label));
       var dd = document.createElement('dd');
