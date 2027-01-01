@@ -125,13 +125,16 @@ async function loadPosts(db) {
   }
   list.innerHTML = '';
   if (posts.length === 0) {
-    status('No posts yet. New writing will appear here.',
-           'अभी कोई लेख नहीं है। नए लेख यहाँ आएँगे।');
+    status('No posts yet.', 'अभी कोई लेख नहीं है।');
+    var none = document.getElementById('blog-empty');
+    if (none) { none.hidden = false; }
     return;
   }
   sortNewestFirst(posts).forEach(function (post) { list.appendChild(render(post)); });
   status(posts.length === 1 ? '1 post.' : posts.length + ' posts.',
          posts.length === 1 ? '1 लेख।' : posts.length + ' लेख।');
+  var empty = document.getElementById('blog-empty');
+  if (empty) { empty.hidden = posts.length > 0; }
 }
 
 var app = getApps().length ? getApps()[0] : initializeApp(firebaseConfig);
