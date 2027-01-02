@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title data-hi="एक्सेसिबल स्टडी हब - साइन इन करें या खाता बनाएँ">Accessible Study Hub - Sign in or create an account</title>
+<title data-hi="एक्सेसिबल स्टडी हब - Accessible Study Hub में आपका स्वागत है">Accessible Study Hub - Welcome to Accessible Study Hub</title>
 <meta name="description" content="Sign in to Accessible Study Hub with Google or an email address, or create an account. One account works on this website and in the Android app." data-hi="Accessible Study Hub में Google या ईमेल पते से साइन इन करें, या नया खाता बनाएँ। एक ही खाता इस वेबसाइट और Android ऐप में चलता है।">
 <meta name="referrer" content="strict-origin-when-cross-origin">
 <link rel="canonical" href="https://accessiblestudyhub.in/account.html">
@@ -12,7 +12,7 @@
 <link rel="apple-touch-icon" href="apple-touch-icon.png">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="Accessible Study Hub">
-<meta property="og:title" content="Accessible Study Hub - Sign in or create an account">
+<meta property="og:title" content="Accessible Study Hub - Welcome to Accessible Study Hub">
 <meta property="og:description" content="Sign in to Accessible Study Hub with Google or an email address, or create an account. One account works on this website and in the Android app.">
 <meta property="og:url" content="https://accessiblestudyhub.in/account.html">
 <meta property="og:image" content="https://accessiblestudyhub.in/share.png">
@@ -20,7 +20,7 @@
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
 <meta name="twitter:card" content="summary_large_image">
-<meta name="twitter:title" content="Accessible Study Hub - Sign in or create an account">
+<meta name="twitter:title" content="Accessible Study Hub - Welcome to Accessible Study Hub">
 <meta name="twitter:description" content="Sign in to Accessible Study Hub with Google or an email address, or create an account. One account works on this website and in the Android app.">
 <meta name="twitter:image" content="https://accessiblestudyhub.in/share.png">
 <link rel="stylesheet" href="styles.css">
@@ -92,8 +92,7 @@
 <main id="main" tabindex="-1">
   <div class="wrap">
       <div class="page-header">
-        <h1 id="account-panel-title" tabindex="-1" data-hi="साइन इन करें या खाता बनाएँ">Sign in or create an account</h1>
-        <p class="lead" data-hi="एक ही खाता इस वेबसाइट और Android ऐप में चलता है। अगर आप ऐप में पहले से हैं, तो उसी ईमेल पते और पासवर्ड से यहाँ साइन इन करें।">One account works on this website and in the Android app. If you are already in the app, sign in here with the same email address and password.</p>
+        <h1 id="account-panel-title" tabindex="-1" data-hi="Accessible Study Hub में आपका स्वागत है">Welcome to Accessible Study Hub</h1>
       </div>
       <section id="account-app" class="account-panel account-page" aria-labelledby="account-panel-title">
 
@@ -116,11 +115,25 @@
             <label for="edit-full" data-hi="पूरा नाम">Full name</label>
             <input type="text" id="edit-full" name="name" autocomplete="name" maxlength="80" required>
           </div>
-          <div class="form-field">
-            <label for="edit-dob" data-hi="जन्म तिथि">Date of birth</label>
-            <input type="date" id="edit-dob" name="dob" min="1900-01-01" aria-describedby="edit-dob-hint" required>
-            <span class="hint" id="edit-dob-hint" data-hi="तारीख़ चुनने के लिए कैलेंडर खोलिए।">Open the calendar to choose the date.</span>
-          </div>
+          <fieldset class="form-field dob-group" id="edit-dob-group">
+            <legend data-hi="जन्म तिथि">Date of birth</legend>
+            <div class="dob-row">
+              <span class="dob-part">
+                <label for="edit-dob-day" data-hi="दिन">Day</label>
+                <input type="text" id="edit-dob-day" inputmode="numeric" maxlength="2" autocomplete="bday-day" required>
+              </span>
+              <span class="dob-part">
+                <label for="edit-dob-month" data-hi="महीना">Month</label>
+                <input type="text" id="edit-dob-month" inputmode="numeric" maxlength="2" autocomplete="bday-month" required>
+              </span>
+              <span class="dob-part">
+                <label for="edit-dob-year" data-hi="साल">Year</label>
+                <input type="text" id="edit-dob-year" inputmode="numeric" maxlength="4" autocomplete="bday-year" required>
+              </span>
+            </div>
+            <span class="hint" data-hi="तीनों खानों में सिर्फ़ अंक। जैसे 05 08 2004।">Numbers only, in all three boxes. For example 05 08 2004.</span>
+            <input type="hidden" id="edit-dob" name="dob">
+          </fieldset>
           <div class="form-field">
             <label for="edit-gender" data-hi="लिंग">Gender</label>
             <select id="edit-gender" name="gender" required>
@@ -128,7 +141,6 @@
               <option value="female" data-hi="महिला">Female</option>
               <option value="male" data-hi="पुरुष">Male</option>
               <option value="other" data-hi="अन्य">Other</option>
-              <option value="undisclosed" data-hi="नहीं बताना">Prefer not to say</option>
             </select>
           </div>
           <div class="form-field">
@@ -412,14 +424,7 @@
 
       <div id="account-signin-section">
       <div id="account-signed-out">
-        <h2 id="sign-in-with-google" data-hi="Google से साइन इन करें">Sign in with Google</h2>
-        <p data-hi="अगर आप Accessible Study Hub ऐप में Google इस्तेमाल करते हैं, तो यहाँ उसी Google खाते से साइन इन करें। यह वही खाता है, नया नहीं।">If you already use Google with the Accessible Study Hub app, sign in here with that same Google account. It is the same account, not a new one.</p>
-        <p><button type="button" id="google-signin" class="secondary" aria-describedby="google-note" data-hi="Google से साइन इन करें">Sign in with Google</button></p>
-        <p id="google-note" role="status"></p>
-
-        <h2 id="sign-in-with-your-email-address" data-hi="अपने ईमेल पते से साइन इन करें">Sign in with your email address</h2>
-        <p data-hi="ऐप में जो खाता आपके पास पहले से है वही इस्तेमाल करें: वही ईमेल पता और पासवर्ड यहाँ भी चलता है।">Use the account you already have in the Android app: the same email address and password work here.</p>
-        <form id="signin-form" class="account-form" novalidate>
+        <form id="signin-form" class="account-form" novalidate aria-label="Log in" data-aria-hi="लॉग इन करें">
           <p class="error-summary" id="signin-error" role="alert" tabindex="-1" hidden></p>
           <div class="form-field">
             <label for="signin-email" data-hi="ईमेल पता">Email address</label>
@@ -429,108 +434,98 @@
             <label for="signin-password" data-hi="पासवर्ड">Password</label>
             <input type="password" id="signin-password" name="password" autocomplete="current-password" required>
           </div>
-          <p><button type="submit" data-hi="साइन इन करें">Sign in</button></p>
+          <div class="form-field check-field">
+            <input type="checkbox" id="signin-remember" name="remember" checked>
+            <label for="signin-remember" data-hi="मुझे याद रखें">Remember me</label>
+          </div>
+          <p><button type="submit" data-hi="लॉग इन करें">Log in</button></p>
           <p><button type="button" class="secondary" id="reset-password" data-hi="पासवर्ड भूल गए?">Forgot your password?</button></p>
           <p id="signin-note" role="status"></p>
         </form>
-
-        <details class="code-details" id="code-details">
-        <summary data-hi="कोड से साइन इन करें">Sign in with a code instead</summary>
-        <p data-hi="पासवर्ड की ज़रूरत नहीं। हम आपके ईमेल पते पर छह अंकों का कोड भेजेंगे, और आप उसे यहाँ लिखेंगे।">No password needed. We email you a six digit code, and you type it here.</p>
-        <p class="error-summary" id="code-error" role="alert" tabindex="-1" hidden></p>
-        <form id="code-form" class="account-form" novalidate>
-          <div class="form-field">
-            <label for="code-email" data-hi="ईमेल पता">Email address</label>
-            <input type="email" id="code-email" name="email" autocomplete="email" spellcheck="false" maxlength="254" required>
-          </div>
-          <p><button type="submit" data-hi="मुझे कोड ईमेल करें">Email me a code</button></p>
-        </form>
-        <form id="code-verify-form" class="account-form" novalidate hidden>
-          <div class="form-field">
-            <label for="code-value" data-hi="ईमेल में मिला छह अंकों का कोड">The six digit code from the email</label>
-            <input type="text" id="code-value" name="code" inputmode="numeric" autocomplete="one-time-code" maxlength="6" pattern="[0-9]{6}" aria-describedby="code-hint" required>
-            <span class="hint" id="code-hint" data-hi="छह अंक, बिना स्पेस।">Six digits, no spaces.</span>
-          </div>
-          <p><button type="submit" data-hi="इस कोड से साइन इन करें">Sign in with this code</button></p>
-          <p><button type="button" class="secondary" id="code-again" data-hi="दूसरा कोड माँगें">Ask for another code</button></p>
-        </form>
-        </details>
-
-        <h2 id="is-this-your-first-time-here" data-hi="पहली बार यहाँ आए हैं?">Is this your first time here?</h2>
-        <p data-hi="इस साइट का पूरा इस्तेमाल करने के लिए पहले खाता बनाना होता है। एक ही खाता वेबसाइट और Android ऐप में चलता है।">To use this site in full you first need to create an account. One account works on this website and in the Android app.</p>
-        <p><button type="button" id="account-switch-create" data-hi="नया खाता बनाएँ">Create new account</button></p>
+        <p><button type="button" class="secondary" id="google-signin" data-hi="Google से लॉग इन करें">Log in with Google</button></p>
+        <p id="google-note" role="status"></p>
+        <h2 id="no-account-yet" data-hi="खाता नहीं है?">No account yet?</h2>
+        <p><button type="button" id="account-switch-create" data-hi="खाता बनाइए">Create an account</button></p>
       </div>
-      </div>
+
       <div id="account-create-section" hidden>
-        <p><a href="registrations.html" data-hi="रजिस्ट्रेशन पेज: किसी कोर्स में दाख़िले की जानकारी और फ़ॉर्म">Registrations page: what enrolling on a course involves, and the form</a></p>
-        <h2 id="create-new-account" data-hi="नया खाता बनाएँ">Create new account</h2>
-        <p data-hi="पहले से खाता है?">Already have an account?</p>
-        <p><button type="button" class="secondary" id="account-switch-signin" data-hi="साइन इन करें">Sign in</button></p>
-        <p data-hi="नए हैं? एक खाता बनाएँ और उसे वेबसाइट और ऐप दोनों में इस्तेमाल करें।">New here? Create one account and use it on the website and in the app.</p>
-                <!-- The order of these fields is fixed by the shared account specification:
-             name, account type, the organization note, date of birth, gender, mobile,
-             email, confirm email, password, confirm password, country, state, the age
-             box and the terms box. Both the website and the app follow that order. -->
-        <form id="create-form" class="account-form" novalidate>
+        <p class="tagline" data-hi="हमें खुशी है कि आप यहाँ हैं।">We are glad you are here.</p>
+        <form id="create-form" class="account-form" novalidate aria-label="Create an account" data-aria-hi="खाता बनाइए">
           <p class="error-summary" id="create-error" role="alert" tabindex="-1" hidden></p>
+
           <div class="form-field">
             <label for="create-full" id="create-full-label" data-hi="पूरा नाम">Full name</label>
             <input type="text" id="create-full" name="name" autocomplete="name" maxlength="80" required>
           </div>
+
           <div class="form-field">
             <label for="create-type" data-hi="खाते का प्रकार">Account type</label>
-            <select id="create-type" name="accountType">
+            <select id="create-type" name="accountType" aria-describedby="create-org-note">
               <option value="personal" data-hi="व्यक्तिगत">Personal</option>
               <option value="student" data-hi="विद्यार्थी">Student</option>
-              <option value="organization" data-hi="संस्था">Organization</option>
+              <option value="organization" data-hi="संस्था">Organisation</option>
               <option value="instructor" data-hi="प्रशिक्षक">Instructor</option>
             </select>
+            <span class="hint" id="create-org-note" hidden data-hi="संस्था का सत्यापन खाता बनने के बाद ऐप में पूरा होता है।">An organisation is verified in the app after the account is made.</span>
           </div>
-          <!-- The one deliberate difference between the two forms. An organization
-               gives its registration number and its certificate in the app, because
-               a file upload is an app capability; the website says so here and asks
-               for neither, rather than asking for something it cannot finish. -->
-          <p class="hint" id="create-org-note" hidden data-hi="संस्था का सत्यापन, जिसमें प्रमाणपत्र की तस्वीर भी शामिल है, खाता बनने के बाद ऐप में पूरा होता है। जब तक वह पूरा न हो, आपकी प्रोफ़ाइल में यह &quot;बाक़ी&quot; दिखेगा।">Verification of an organisation, including the certificate image, is completed in the app after you sign up. Until it is done, your profile shows it as pending.</p>
-          <div class="form-field">
-            <label for="create-dob" data-hi="जन्म तिथि">Date of birth</label>
-            <input type="date" id="create-dob" name="dob" min="1900-01-01" aria-describedby="create-dob-hint" required>
-            <span class="hint" id="create-dob-hint" data-hi="तारीख़ चुनने के लिए कैलेंडर खोलिए।">Open the calendar to choose the date.</span>
-          </div>
+
+          <fieldset class="form-field dob-group" id="create-dob-group">
+            <legend data-hi="जन्म तिथि">Date of birth</legend>
+            <div class="dob-row">
+              <span class="dob-part">
+                <label for="create-dob-day" data-hi="दिन">Day</label>
+                <input type="text" id="create-dob-day" inputmode="numeric" maxlength="2" autocomplete="bday-day" required>
+              </span>
+              <span class="dob-part">
+                <label for="create-dob-month" data-hi="महीना">Month</label>
+                <input type="text" id="create-dob-month" inputmode="numeric" maxlength="2" autocomplete="bday-month" required>
+              </span>
+              <span class="dob-part">
+                <label for="create-dob-year" data-hi="साल">Year</label>
+                <input type="text" id="create-dob-year" inputmode="numeric" maxlength="4" autocomplete="bday-year" required>
+              </span>
+            </div>
+            <span class="hint" data-hi="तीनों खानों में सिर्फ़ अंक। जैसे 05 08 2004।">Numbers only, in all three boxes. For example 05 08 2004.</span>
+            <input type="hidden" id="create-dob" name="dob">
+          </fieldset>
+
           <div class="form-field" id="create-gender-field">
             <label for="create-gender" data-hi="लिंग">Gender</label>
-            <select id="create-gender" name="gender" aria-describedby="create-gender-hint" required>
+            <select id="create-gender" name="gender" required>
               <option value="" data-hi="चुनिए">Choose</option>
               <option value="female" data-hi="महिला">Female</option>
               <option value="male" data-hi="पुरुष">Male</option>
               <option value="other" data-hi="अन्य">Other</option>
-              <option value="undisclosed" data-hi="नहीं बताना">Prefer not to say</option>
             </select>
-            <span class="hint" id="create-gender-hint" data-hi="&quot;नहीं बताना&quot; भी पूरा जवाब है।">Prefer not to say is a complete answer.</span>
           </div>
+
           <div class="form-field">
             <label for="create-mobile" data-hi="मोबाइल नंबर">Mobile number</label>
             <input type="tel" id="create-mobile" name="mobile" autocomplete="tel" maxlength="20" aria-describedby="create-mobile-hint" required>
-            <span class="hint" id="create-mobile-hint" data-hi="कम से कम दस अंक। देश कोड लिखना ज़रूरी नहीं, पर लिख सकते हैं, जैसे +91 98765 43210।">At least ten digits. A country code is welcome but not needed, for example +91 98765 43210.</span>
+            <span class="hint" id="create-mobile-hint" data-hi="जैसे +91 98765 43210।">For example +91 98765 43210.</span>
           </div>
+
           <div class="form-field">
-            <label for="create-email" data-hi="ईमेल पता">Email ID</label>
+            <label for="create-email" data-hi="ईमेल पता">Email address</label>
             <input type="email" id="create-email" name="email" autocomplete="email" spellcheck="false" maxlength="254" required>
           </div>
+
           <div class="form-field">
-            <label for="create-email2" data-hi="ईमेल पता दोबारा">Confirm email</label>
-            <input type="email" id="create-email2" name="email2" autocomplete="email" spellcheck="false" maxlength="254" aria-describedby="create-email2-hint" required>
-            <span class="hint" id="create-email2-hint" data-hi="दोनों बार वही पता लिखें, ताकि लिखने की ग़लती पकड़ी जाए।">Type the same address in both boxes so a typing mistake is caught.</span>
+            <label for="create-email2" data-hi="ईमेल पता दोबारा">Email address again</label>
+            <input type="email" id="create-email2" name="email2" autocomplete="email" spellcheck="false" maxlength="254" required>
           </div>
+
           <div class="form-field">
             <label for="create-password" data-hi="पासवर्ड चुनें">Choose a password</label>
             <input type="password" id="create-password" name="password" autocomplete="new-password" maxlength="128" aria-describedby="create-password-hint" required>
-            <span class="hint" id="create-password-hint" data-hi="कम से कम 8 अक्षर, जिनमें एक अंक, एक छोटा अक्षर, एक बड़ा अक्षर और एक चिह्न हो।">At least 8 characters, with a number, a lower case letter, an upper case letter and a symbol.</span>
+            <span class="hint" id="create-password-hint" data-hi="कम से कम 8 अक्षर, जिनमें एक अंक, एक छोटा अक्षर, एक बड़ा अक्षर और एक चिह्न हो।">At least 8 characters, with a number, a small letter, a capital letter and a symbol.</span>
           </div>
+
           <div class="form-field">
-            <label for="create-password2" data-hi="पासवर्ड दोबारा">Confirm password</label>
-            <input type="password" id="create-password2" name="password2" autocomplete="new-password" maxlength="128" aria-describedby="create-password2-hint" required>
-            <span class="hint" id="create-password2-hint" data-hi="दोनों बार वही पासवर्ड लिखें।">Type the same password in both boxes.</span>
+            <label for="create-password2" data-hi="पासवर्ड दोबारा">Password again</label>
+            <input type="password" id="create-password2" name="password2" autocomplete="new-password" maxlength="128" required>
           </div>
+
           <div class="form-field">
             <label for="create-country" data-hi="देश">Country</label>
             <select id="create-country" name="country" autocomplete="country-name" required>
@@ -786,24 +781,36 @@
               <option value="Zimbabwe" data-code="ZW">Zimbabwe</option>
             </select>
           </div>
+
           <div class="form-field">
             <label for="create-state" data-hi="राज्य">State</label>
             <input type="text" id="create-state" name="state" autocomplete="address-level1" maxlength="60" required>
           </div>
+
           <div class="form-field check-field">
-            <input type="checkbox" id="create-age" name="ageConfirm" aria-describedby="create-age-hint" required>
+            <input type="checkbox" id="create-age" name="ageConfirm" required>
             <label for="create-age" data-hi="मैं 18 साल या उससे बड़ा हूँ">I am 18 or older</label>
-            <span class="hint" id="create-age-hint" data-hi="इस मंच का खाता 18 साल या उससे बड़ा व्यक्ति ही बना सकता है। 18 साल से छोटे पाठक का खाता माता-पिता या अभिभावक बनाते हैं।">Only a person of 18 or over can make an account here. A learner under 18 has the account made by a parent or guardian.</span>
           </div>
+
           <div class="form-field check-field">
-            <input type="checkbox" id="create-consent" name="consent" aria-describedby="create-consent-hint" required>
+            <input type="checkbox" id="create-consent" name="consent" required>
             <label for="create-consent" data-hi="मैं शर्तें और गोपनीयता नीति स्वीकार करता हूँ">I accept the Terms and the Privacy Policy</label>
-            <span class="hint" id="create-consent-hint" data-hi="आपकी सहमति की तारीख़ आपके खाते के साथ दर्ज होती है।">The date you agree is recorded with your account.</span>
-            <p class="hint"><a href="termsandconditions.html" data-hi="शर्तें">Terms</a> · <a href="privacypolicy.html" data-hi="गोपनीयता नीति">Privacy Policy</a></p>
+            <span class="hint"><a href="termsandconditions.html" data-hi="शर्तें">Terms</a> · <a href="privacypolicy.html" data-hi="गोपनीयता नीति">Privacy Policy</a></span>
           </div>
-          <p><button type="submit" data-hi="मेरा खाता बनाएँ">Create my account</button></p>
+
+          <p><button type="submit" data-hi="मेरा खाता बनाइए">Create my account</button></p>
           <p id="create-note" role="status"></p>
         </form>
+        <p><button type="button" class="secondary" id="account-switch-signin" data-hi="लॉग इन करें">Log in</button></p>
+      </div>
+
+      <div id="account-thanks" hidden>
+        <h2 id="thanks-heading" tabindex="-1" data-hi="धन्यवाद">Thank you</h2>
+        <p id="thanks-line" data-hi="आपका खाता बन गया।">Your account is ready.</p>
+        <p id="thanks-note" role="status"></p>
+        <p><button type="button" id="thanks-login" data-hi="लॉग इन करें">Log in</button></p>
+      </div>
+
       </div>
           </section>
   </div>

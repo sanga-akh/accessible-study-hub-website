@@ -16,7 +16,10 @@ import {
   GoogleAuthProvider,
   signInWithPopup,
   signInWithCustomToken,
-  sendEmailVerification
+  sendEmailVerification,
+  setPersistence,
+  browserLocalPersistence,
+  browserSessionPersistence
 } from 'https://www.gstatic.com/firebasejs/11.6.0/firebase-auth.js';
 import { describeCourses, describeRegistrations, describeSubmissions } from './account-format.js';
 import { courseTitles } from './course-titles.js';
@@ -346,6 +349,17 @@ function setDashboardLink(type) {
   var anchor = link.querySelector('a');
   if (anchor) { anchor.setAttribute('href', target); }
   link.hidden = false;
+
+  /* On the home page the two buttons are for a visitor. Signed in, the first
+     one becomes the way into the person's own dashboard and the second one is
+     no longer needed. */
+  var homeLogin = document.getElementById('home-login');
+  var homeRegister = document.getElementById('home-register');
+  if (homeLogin) {
+    homeLogin.setAttribute('href', target);
+    sayBoth(homeLogin, 'Go to my dashboard', 'मेरा डैशबोर्ड खोलिए');
+  }
+  if (homeRegister) { homeRegister.hidden = true; }
 }
 
 function updateDashboardLink(user) {
@@ -553,7 +567,7 @@ function wireEditForm(user, record) {
       if (name === '') { problems.push(pair('Enter your full name.', 'अपना पूरा नाम लिखें।')); }
       var dobProblem = dateOfBirthProblem(dob);
       if (dobProblem) { problems.push(dobProblem); }
-      if (gender === '') { problems.push(pair('Choose an answer for gender, or choose Prefer not to say.', 'लिंग के लिए एक जवाब चुनिए, या नहीं बताना चुनिए।')); }
+      if (gender === '') { problems.push(pair('Choose an answer for gender.', 'लिंग के लिए एक जवाब चुनिए।')); }
       var mobileProblem = mobileProblemFor(mobile);
       if (mobileProblem) { problems.push(mobileProblem); }
       if (countryName === '') { problems.push(pair('Choose your country from the list.', 'सूची में से अपना देश चुनिए।')); }
@@ -1056,13 +1070,17 @@ if (signInForm) {
     var email = document.getElementById('signin-email').value.trim();
     var password = document.getElementById('signin-password').value;
 
-    if (email === '') { showError(signInError, pair('Enter your email address.', 'अपना ईमेल पता लिखें।')); return; }
-    if (password === '') { showError(signInError, pair('Enter your password.', 'अपना पासवर्ड लिखें।')); return; }
+    if (email === '') { showError(signInError, pair('Enter your email address.', 'अपना ईमेल पता लिखें।')); markEmptyFields(signInForm, signInError); return; }
+    if (password === '') { showError(signInError, pair('Enter your password.', 'अपना पासवर्ड लिखें।')); markEmptyFields(signInForm, signInError); return; }
 
     if (signInForm.getAttribute('aria-busy') === 'true') { return; }
     signInForm.setAttribute('aria-busy', 'true');
     say(signInNote, say2('Signing in.', 'साइन इन किया जा रहा है।'));
-    signInWithEmailAndPassword(auth, email, password).then(function () {
+    var rememberBox = document.getElementById('signin-remember');
+    var keep = rememberBox ? rememberBox.checked : true;
+    setPersistence(auth, keep ? browserLocalPersistence : browserSessionPersistence).then(function () {
+      return signInWithEmailAndPassword(auth, email, password);
+    }).then(function () {
       signInForm.removeAttribute('aria-busy');
       say(signInNote, say2('You are signed in.', 'आप साइन इन हैं।'));
       signInForm.reset();
@@ -1073,6 +1091,24 @@ if (signInForm) {
       showError(signInError, explain(error.code));
     });
   });
+}
+
+/* The summary is announced once; this makes the field itself carry the error,
+   so coming back to it says what is wrong. */
+function markEmptyFields(form, summary) {
+  if (!form || !summary || summary.hidden) { return; }
+  Array.prototype.forEach.call(
+    form.querySelectorAll('input[required], select[required], textarea[required]'),
+    function (field) {
+      var empty = field.type === 'checkbox' ? !field.checked : !String(field.value || '').trim();
+      if (empty) {
+        field.setAttribute('aria-invalid', 'true');
+        field.setAttribute('aria-describedby', summary.id);
+      } else {
+        field.removeAttribute('aria-invalid');
+        field.removeAttribute('aria-describedby');
+      }
+    });
 }
 
 /* The password rules the form states, in one place, so the page and the check
@@ -1129,7 +1165,6 @@ function setDateLimits() {
     var field = document.getElementById(id);
     if (!field) { return; }
     field.setAttribute('max', todayIso());
-    if (id === 'create-dob' && !field.value) { field.value = opening; }
   });
 }
 
@@ -1171,7 +1206,33 @@ function localizeCountries() {
 
 document.addEventListener('ash:language', localizeCountries);
 if (document.readyState === 'loading') { document.addEventListener('DOMContentLoaded', localizeCountries); } else { localizeCountries(); }
+/* Three boxes are what a person types; the hidden field is what the page reads,
+   in the same YYYY-MM-DD shape the old date box produced. */
+function wireDateOfBirth(groupId, hiddenId) {
+  var group = document.getElementById(groupId);
+  var hidden = document.getElementById(hiddenId);
+  if (!group || !hidden) { return; }
+  var day = group.querySelector('input[id$="-day"]');
+  var month = group.querySelector('input[id$="-month"]');
+  var year = group.querySelector('input[id$="-year"]');
+  var pad = function (v) { return v.length === 1 ? '0' + v : v; };
+  var sync = function () {
+    var d = (day.value || '').replace(/\D/g, '');
+    var m = (month.value || '').replace(/\D/g, '');
+    var y = (year.value || '').replace(/\D/g, '');
+    hidden.value = (d && m && y && y.length === 4) ? y + '-' + pad(m) + '-' + pad(d) : '';
+  };
+  [day, month, year].forEach(function (field) {
+    if (!field) { return; }
+    field.addEventListener('input', sync);
+    field.addEventListener('change', sync);
+  });
+  sync();
+}
+
 if (document.readyState === 'loading') { document.addEventListener('DOMContentLoaded', setDateLimits); } else { setDateLimits(); }
+wireDateOfBirth('create-dob-group', 'create-dob');
+wireDateOfBirth('edit-dob-group', 'edit-dob');
 
 if (createForm) {
   var typeSelect = document.getElementById('create-type');
@@ -1227,7 +1288,7 @@ if (createForm) {
     if (name === '') { problems.push(pair('Enter your full name.', 'अपना पूरा नाम लिखें।')); }
     var dobProblem = dateOfBirthProblem(dob);
     if (dobProblem) { problems.push(dobProblem); }
-    if (gender === '') { problems.push(pair('Choose an answer for gender, or choose Prefer not to say.', 'लिंग के लिए एक जवाब चुनिए, या नहीं बताना चुनिए।')); }
+    if (gender === '') { problems.push(pair('Choose an answer for gender.', 'लिंग के लिए एक जवाब चुनिए।')); }
     var mobileProblem = mobileProblemFor(mobile);
     if (mobileProblem) { problems.push(mobileProblem); }
     if (email === '') { problems.push(pair('Enter your email address.', 'अपना ईमेल पता लिखें।')); }
@@ -1253,7 +1314,7 @@ if (createForm) {
     if (!consentBox || !consentBox.checked) {
       problems.push(pair('Accept the Terms and the Privacy Policy to create the account.', 'खाता बनाने के लिए शर्तें और गोपनीयता नीति स्वीकार कीजिए।'));
     }
-    if (problems.length) { showError(createError, problems); return; }
+    if (problems.length) { showError(createError, problems); markEmptyFields(createForm, createError); return; }
 
     if (createForm.getAttribute('aria-busy') === 'true') { return; }
     createForm.setAttribute('aria-busy', 'true');
@@ -1282,15 +1343,39 @@ if (createForm) {
         createInFlight = false;
         createForm.removeAttribute('aria-busy');
         prefill({ email: email, name: name });
-        if (outcome.saved && outcome.saved.failed) {
-          say(createNote, say2('Your account is created and you are signed in, but your details could not be saved just now. Open your account page in a moment and add them again.', 'आपका खाता बन गया और आप साइन इन हैं, लेकिन आपकी जानकारी अभी सहेजी नहीं जा सकी। थोड़े समय में अपना खाता पेज खोलिए और जानकारी दोबारा भरिए।'));
-        } else if (outcome.consented === false) {
-          say(createNote, say2('Your account is created and you are signed in, but your consent could not be saved. Please write to accessiblestudyhub@gmail.com so we can record it.', 'आपका खाता बन गया और आप साइन इन हैं, लेकिन आपकी सहमति सहेजी नहीं जा सकी। कृपया accessiblestudyhub@gmail.com पर लिखिए ताकि हम उसे दर्ज कर सकें।'));
-        } else {
-          say(createNote, say2('Your account is created and you are signed in. The forms below will use your details.', 'आपका खाता बन गया और आप साइन इन हैं। नीचे के फ़ॉर्म आपकी जानकारी इस्तेमाल करेंगे।'));
-        }
         createForm.reset();
         setDateLimits();
+
+        /* The thank-you names the account in the person's own words, and then
+           hands them to the login form, so the first thing they do as a member
+           is the same thing they will do every time they come back. */
+        var word = accountType === 'student' ? say2('student', 'विद्यार्थी')
+          : accountType === 'instructor' ? say2('instructor', 'प्रशिक्षक')
+          : accountType === 'organization' ? say2('organisation', 'संस्था')
+          : say2('personal', 'व्यक्तिगत');
+        var thanks = document.getElementById('account-thanks');
+        var thanksLine = document.getElementById('thanks-line');
+        var thanksNote = document.getElementById('thanks-note');
+        var createSection = document.getElementById('account-create-section');
+        var signinSection = document.getElementById('account-signin-section');
+        var showThanks = function () {
+          if (!thanks) { return; }
+          say(thanksLine, say2('Thank you, ' + name + '. Your ' + word + ' account is ready.',
+            'धन्यवाद, ' + name + '। आपका ' + word + ' खाता बन गया।'));
+          if (outcome.saved && outcome.saved.failed) {
+            say(thanksNote, say2('Your details could not be saved just now. Log in in a moment and add them again.',
+              'आपकी जानकारी अभी सहेजी नहीं जा सकी। थोड़े समय में लॉग इन करके जानकारी दोबारा भरिए।'));
+          } else if (outcome.consented === false) {
+            say(thanksNote, say2('Your consent could not be saved. Please write to accessiblestudyhub@gmail.com so we can record it.',
+              'आपकी सहमति सहेजी नहीं जा सकी। कृपया accessiblestudyhub@gmail.com पर लिखिए ताकि हम उसे दर्ज कर सकें।'));
+          }
+          if (createSection) { createSection.hidden = true; }
+          if (signinSection) { signinSection.hidden = true; }
+          thanks.hidden = false;
+          var heading = document.getElementById('thanks-heading');
+          if (heading) { heading.focus(); }
+        };
+        signOut(auth).then(showThanks, showThanks);
       });
     }).catch(function (error) {
       createInFlight = false;
@@ -1298,6 +1383,18 @@ if (createForm) {
       say(createNote, '');
       showError(createError, explain(error.code));
     });
+  });
+}
+
+var thanksLogin = document.getElementById('thanks-login');
+if (thanksLogin) {
+  thanksLogin.addEventListener('click', function () {
+    var thanks = document.getElementById('account-thanks');
+    var signinSection = document.getElementById('account-signin-section');
+    if (thanks) { thanks.hidden = true; }
+    if (signinSection) { signinSection.hidden = false; }
+    var emailField = document.getElementById('signin-email');
+    if (emailField) { emailField.focus(); }
   });
 }
 
