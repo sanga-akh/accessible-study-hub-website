@@ -23,6 +23,7 @@ function announce(message) { text(byId('dash-status'), message); }
 /* The search boxes register their filter here so the count beside each box can
    be rewritten whenever the rows change, not only when someone types. */
 var searchAppliers = [];
+var chipPaints = [];
 
 /* ---------------------------------------------------------------- the app shell
 
@@ -181,6 +182,7 @@ function updateCounts() {
   // "0 rows" over a full table: the count beside it is written from the rows,
   // so it is rewritten whenever the rows change.
   if (searchAppliers) { searchAppliers.forEach(function (apply) { apply(); }); }
+  if (chipPaints) { chipPaints.forEach(function (paint) { paint(); }); }
   // The instructor and admin pages hold tables, not lists: a course, an
   // enrolment or a request is a row there. Whichever shape the page has, the
   // number on screen is the number of real rows, read from the page itself.
@@ -365,7 +367,13 @@ function wireSearch(input) {
     var shown = 0;
     rowsOf(bodyId).forEach(function (row) {
       var match = !needle || row.textContent.toLowerCase().indexOf(needle) !== -1;
-      if (match) { row.removeAttribute('hidden'); shown += 1; }
+      if (match) { row.removeAttribute('data-search-miss'); }
+      else { row.setAttribute('data-search-miss', 'no'); }
+    });
+    rowsOf(bodyId).forEach(function (row) {
+      var bySearch = !row.hasAttribute('data-search-miss');
+      var byChip = row.getAttribute('data-chip-match') !== 'no';
+      if (bySearch && byChip) { row.removeAttribute('hidden'); shown += 1; }
       else { row.setAttribute('hidden', ''); }
     });
     if (status) {
@@ -412,9 +420,80 @@ function wireCsv(button) {
   });
 }
 
+/* Status chips. The values are read from the column itself, never written into
+   the page: a chip exists because a row in that state exists, so a chip can
+   never offer a state the table has never held, and one that disappears from
+   the data disappears from the chips. The markup says which column to read:
+   data-chips="<tbody id>" data-chip-col="<1-based column>". */
+function wireChips(holder) {
+  var bodyId = holder.getAttribute('data-chips');
+  var column = parseInt(holder.getAttribute('data-chip-col'), 10) - 1;
+  if (!bodyId || isNaN(column)) { return; }
+  var current = '';
+
+  function cellText(row) {
+    var cells = row.querySelectorAll('td');
+    return cells[column] ? cells[column].textContent.trim() : '';
+  }
+
+  function paint() {
+    var rows = rowsOf(bodyId);
+    var counts = {};
+    var order = [];
+    rows.forEach(function (row) {
+      var value = cellText(row);
+      if (!value) { return; }
+      if (!(value in counts)) { order.push(value); counts[value] = 0; }
+      counts[value] += 1;
+    });
+    if (current && !(current in counts)) { current = ''; }
+    holder.innerHTML = '';
+    var all = document.createElement('button');
+    all.type = 'button';
+    all.className = 'button secondary ash-chip';
+    all.setAttribute('aria-pressed', current === '' ? 'true' : 'false');
+    all.textContent = say('All (' + rows.length + ')', 'सभी (' + rows.length + ')');
+    all.addEventListener('click', function () { current = ''; paint(); });
+    holder.appendChild(all);
+    order.forEach(function (value) {
+      var chip = document.createElement('button');
+      chip.type = 'button';
+      chip.className = 'button secondary ash-chip';
+      chip.setAttribute('aria-pressed', current === value ? 'true' : 'false');
+      chip.textContent = value + ' (' + counts[value] + ')';
+      chip.addEventListener('click', function () { current = current === value ? '' : value; paint(); });
+      holder.appendChild(chip);
+    });
+    rows.forEach(function (row) {
+      var match = !current || cellText(row) === current;
+      row.setAttribute('data-chip-hidden', match ? 'false' : 'true');
+      if (match) { row.removeAttribute('data-chip-match'); } else { row.setAttribute('data-chip-match', 'no'); }
+    });
+    applyRowVisibility(bodyId);
+  }
+
+  chipPaints.push(paint);
+  paint();
+}
+
+/* A row is shown only when both the search box and the chips accept it. Two
+   filters, one decision, so neither can quietly undo the other. */
+function applyRowVisibility(bodyId) {
+  rowsOf(bodyId).forEach(function (row) {
+    // The search verdict is the attribute, not the current hidden state: the
+    // hidden state is this function's own output, so reading it back would make
+    // one filter's decision outlive the other's change.
+    var bySearch = !row.hasAttribute('data-search-miss');
+    var byChip = row.getAttribute('data-chip-match') !== 'no';
+    if (bySearch && byChip) { row.removeAttribute('hidden'); }
+    else { row.setAttribute('hidden', ''); }
+  });
+}
+
 function wireTableTools() {
   Array.prototype.forEach.call(document.querySelectorAll('input[data-filters]'), wireSearch);
   Array.prototype.forEach.call(document.querySelectorAll('button[data-csv]'), wireCsv);
+  Array.prototype.forEach.call(document.querySelectorAll('[data-chips]'), wireChips);
 }
 
 if (document.readyState === 'loading') {

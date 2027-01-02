@@ -998,6 +998,9 @@ img, svg, video, iframe { max-width: 100%; }
 .ash-actions { list-style: none; display: flex; flex-wrap: wrap; gap: var(--space-2); margin: var(--space-2) 0 0; padding: 0; }
 .ash-actions .button, .ash-actions a { min-height: 44px; display: inline-flex; align-items: center; }
 .ash-setting-group { border-top: 1px solid var(--divider); padding-top: var(--space-3); margin-top: var(--space-3); }
+.ash-chips { display: flex; flex-wrap: wrap; gap: var(--space-2); margin: var(--space-2) 0; }
+.ash-chip { min-height: 44px; }
+.ash-chip[aria-pressed="true"] { background: var(--primary-container); color: var(--on-primary-container); border-color: var(--card-border); font-weight: 600; }
 .table-tools { display: flex; flex-wrap: wrap; align-items: flex-end; gap: var(--space-2) var(--space-4); margin: var(--space-2) 0; }
 .table-tools .form-field { margin: 0; }
 .table-tools input[type="search"] { min-height: 44px; min-width: 14rem; }
