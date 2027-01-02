@@ -25,7 +25,7 @@
 <meta name="twitter:description" content="Course requests from instructors, waiting for your decision.">
 <meta name="twitter:image" content="https://accessiblestudyhub.in/share.png">
 <meta name="robots" content="noindex, follow">
-<link rel="stylesheet" href="styles.css?v=0cf19cada1">
+<link rel="stylesheet" href="styles.css?v=f3047ec48b">
 
 <script>
 /* Applied before the page paints, so a saved choice never flashes the wrong
@@ -198,7 +198,7 @@
             </table>
           </div>
           <div class="dash-cards" id="requests-cards"></div>
-          <p id="requests-empty" data-hi="अभी कोई अनुरोध नहीं है।">No course requests are waiting.</p>
+          <p id="requests-empty" data-empty-for="requests-body" data-hi="अभी कोई अनुरोध नहीं है।">No course requests are waiting.</p>
         <section class="dash-panel" id="approve-panel" aria-labelledby="approve-panel-title" hidden>
           <h2 id="approve-panel-title" data-hi="अनुरोध मंज़ूर कीजिए">Approve the request</h2>
           <p id="approve-note" data-hi="क़ीमतें एडमिन तय करता है। मंज़ूर करने पर कोर्स साइट पर आ जाएगा।">The admin sets the prices. Approving publishes the course on the site.</p>
@@ -269,7 +269,7 @@
             </table>
           </div>
           <div class="dash-cards" id="reports-cards"></div>
-          <p id="reports-empty" data-hi="अभी कोई रिपोर्ट नहीं है।">No reports have been sent.</p>
+          <p id="reports-empty" data-empty-for="reports-body" data-hi="अभी कोई रिपोर्ट नहीं है।">No reports have been sent.</p>
         </section>
 
         <section class="dash-panel" data-tab-panel="accounts" id="accounts-panel" aria-labelledby="panel-accounts-title">
@@ -304,7 +304,7 @@
               <button type="button" class="secondary" id="account-reject-cancel" data-hi="रद्द कीजिए">Cancel</button>
             </p>
           </form>
-          <p id="accounts-empty" hidden data-hi="अभी कोई खाता मंज़ूरी का इंतज़ार नहीं कर रहा।">No account is waiting for approval.</p>
+          <p id="accounts-empty" data-empty-for="accounts-body" hidden data-hi="अभी कोई खाता मंज़ूरी का इंतज़ार नहीं कर रहा।">No account is waiting for approval.</p>
 
           <h3 id="account-detail-title" data-hi="खाते की जानकारी">Account details</h3>
           <form id="account-search-form" class="dash-form" role="search">
@@ -367,7 +367,7 @@
               <tbody id="messages-body"></tbody>
             </table>
           </div>
-          <p id="messages-empty" data-hi="अभी कोई संदेश नहीं आया है।">No messages have arrived.</p>
+          <p id="messages-empty" data-empty-for="messages-body" data-hi="अभी कोई संदेश नहीं आया है।">No messages have arrived.</p>
         </section>
             <section data-tab-panel="settings" aria-labelledby="panel-settings-title" hidden>
               <h2 class="ash-panel-heading" id="panel-settings-title" tabindex="-1" data-hi="सेटिंग">Settings</h2>
@@ -475,10 +475,10 @@
       <p><button type="button" class="secondary" id="a11y-reset" data-hi="सब सामान्य करें">Reset these settings</button></p>
       <p id="a11y-status" role="status"></p>
     </section>
-<script src="site.js?v=0cf19cada1"></script>
-<script type="module" src="site-auth.js?v=0cf19cada1"></script>
+<script src="site.js?v=f3047ec48b"></script>
+<script type="module" src="site-auth.js?v=f3047ec48b"></script>
 
-<script type="module" src="dashboard-admin.js?v=0cf19cada1"></script>
-<script type="module" src="dash-shell.js?v=0cf19cada1"></script>
+<script type="module" src="dashboard-admin.js?v=f3047ec48b"></script>
+<script type="module" src="dash-shell.js?v=f3047ec48b"></script>
 </body>
 </html>

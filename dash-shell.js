@@ -154,7 +154,25 @@ function countRows(id) {
   return body ? body.querySelectorAll('tr').length : 0;
 }
 
+/* An empty state follows the rows it speaks for, and nothing else. The page's
+   own script also hides and shows these, but that is a second opinion: if the
+   two ever disagree, the rows win, because the rows are what the person can
+   count. This is the check that stops "No course requests are waiting" sitting
+   under two requests. */
+function syncEmptyStates() {
+  Array.prototype.forEach.call(document.querySelectorAll('[data-empty-for]'), function (empty) {
+    var target = byId(empty.getAttribute('data-empty-for'));
+    if (!target) { return; }
+    var count = target.tagName === 'TBODY'
+      ? target.querySelectorAll('tr').length
+      : target.querySelectorAll('li').length;
+    if (count > 0) { empty.setAttribute('hidden', ''); }
+    else { empty.removeAttribute('hidden'); }
+  });
+}
+
 function updateCounts() {
+  syncEmptyStates();
   // The instructor and admin pages hold tables, not lists: a course, an
   // enrolment or a request is a row there. Whichever shape the page has, the
   // number on screen is the number of real rows, read from the page itself.
@@ -314,3 +332,84 @@ if (document.readyState === 'loading') {
 /* The member pages build the account lines in dashboard.js, which calls this
    one after it has read the account document. */
 window.ASH_SHELL = { fillProfile: fillProfile, activateTab: activateTab, updateCounts: updateCounts };
+
+/* ---------------------------------------------------------- table tools (Doc 5)
+
+   Two small things over a table the page has already filled: a search box that
+   hides rows, and a CSV of what is left. Both work on the rendered rows, so
+   neither can show a row that is not there, and neither asks Firebase for
+   anything.
+
+   The markup opts in: an input with data-filters="<tbody id>" filters that body,
+   and a button with data-csv="<table id>" downloads it. Nothing is wired by
+   guesswork, so a table without the markup behaves exactly as before. */
+
+function rowsOf(bodyId) {
+  var body = byId(bodyId);
+  return body ? Array.prototype.slice.call(body.querySelectorAll('tr')) : [];
+}
+
+function wireSearch(input) {
+  var bodyId = input.getAttribute('data-filters');
+  var status = document.getElementById(input.id + '-status');
+  var apply = function () {
+    var needle = (input.value || '').trim().toLowerCase();
+    var shown = 0;
+    rowsOf(bodyId).forEach(function (row) {
+      var match = !needle || row.textContent.toLowerCase().indexOf(needle) !== -1;
+      if (match) { row.removeAttribute('hidden'); shown += 1; }
+      else { row.setAttribute('hidden', ''); }
+    });
+    if (status) {
+      var total = rowsOf(bodyId).length;
+      status.textContent = needle
+        ? say(shown + ' of ' + total + ' rows match.', total + ' में से ' + shown + ' पंक्तियाँ मिलीं।')
+        : say(total === 1 ? '1 row.' : total + ' rows.', total === 1 ? '1 पंक्ति।' : total + ' पंक्तियाँ।');
+    }
+  };
+  input.addEventListener('input', apply);
+  input.addEventListener('search', apply);
+  apply();
+}
+
+function csvCell(value) {
+  var clean = String(value === null || value === undefined ? '' : value).replace(/\s+/g, ' ').trim();
+  if (/[",\n]/.test(clean)) { return '"' + clean.replace(/"/g, '""') + '"'; }
+  return clean;
+}
+
+function wireCsv(button) {
+  var table = byId(button.getAttribute('data-csv'));
+  if (!table) { return; }
+  button.addEventListener('click', function () {
+    var lines = [];
+    Array.prototype.forEach.call(table.querySelectorAll('tr'), function (row) {
+      if (row.hasAttribute('hidden')) { return; }
+      var cells = Array.prototype.slice.call(row.querySelectorAll('th, td'));
+      if (!cells.length) { return; }
+      lines.push(cells.map(function (cell) { return csvCell(cell.textContent); }).join(','));
+    });
+    var name = button.getAttribute('data-csv-name') || 'accessible-study-hub.csv';
+    var blob = new Blob([lines.join('\r\n') + '\r\n'], { type: 'text/csv;charset=utf-8' });
+    var url = URL.createObjectURL(blob);
+    var link = document.createElement('a');
+    link.href = url;
+    link.download = name;
+    document.body.appendChild(link);
+    link.click();
+    document.body.removeChild(link);
+    setTimeout(function () { URL.revokeObjectURL(url); }, 1000);
+    announce(say('The table was downloaded as a CSV file.', 'तालिका CSV फ़ाइल में डाउनलोड हो गई।'));
+  });
+}
+
+function wireTableTools() {
+  Array.prototype.forEach.call(document.querySelectorAll('input[data-filters]'), wireSearch);
+  Array.prototype.forEach.call(document.querySelectorAll('button[data-csv]'), wireCsv);
+}
+
+if (document.readyState === 'loading') {
+  document.addEventListener('DOMContentLoaded', wireTableTools);
+} else {
+  wireTableTools();
+}
