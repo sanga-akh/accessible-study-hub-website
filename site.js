@@ -251,15 +251,25 @@
     var startQuery = params.get('q') || '';
     if (params.get('scope')) { setSearchScope(params.get('scope')); }
     if (startQuery) { searchInput.value = startQuery; }
-    fetch('search-index.json').then(function (response) { return response.json(); }).then(function (data) {
-      searchIndex = data;
-      if (startQuery) { runSearch(startQuery); }
-    }).catch(function () {
-      if (searchStatus) {
-        searchStatus.textContent = say('The search index could not be loaded. The full list below still works.',
-          'खोज सूची लोड नहीं हो सकी। नीचे दी गई पूरी सूची अभी भी काम करती है।');
+    /* The index is not fetched until someone types: the page opens with the
+       "Type a word or a phrase, then press Enter" line and nothing else. */
+    var loadIndex = function () {
+      if (!loadIndex.started) {
+        loadIndex.started = fetch('search-index.json').then(function (response) { return response.json(); }).then(function (data) {
+          searchIndex = data;
+          return data;
+        }).catch(function () {
+          if (searchStatus) {
+            searchStatus.textContent = say('The search index could not be loaded. The full list below still works.',
+              'खोज सूची लोड नहीं हो सकी। नीचे दी गई पूरी सूची अभी भी काम करती है।');
+          }
+          return null;
+        });
       }
-    });
+      return loadIndex.started;
+    };
+    if (startQuery) { searchInput.value = startQuery; loadIndex().then(function () { runSearch(startQuery); }); }
+    searchInput.addEventListener('input', function () { loadIndex(); });
     var addressFor = function (query) {
       var parts = [];
       if (query) { parts.push('q=' + encodeURIComponent(query)); }
@@ -272,7 +282,7 @@
         var query = searchInput.value.trim();
         var url = addressFor(query);
         if (window.history && window.history.replaceState) { window.history.replaceState(null, '', url); }
-        runSearch(query);
+        loadIndex().then(function () { runSearch(query); });
       });
     }
     if (searchScopeBox) {
@@ -280,7 +290,7 @@
         box.addEventListener('change', function () {
           var query = searchInput.value.trim();
           if (window.history && window.history.replaceState) { window.history.replaceState(null, '', addressFor(query)); }
-          if (query) { runSearch(query); }
+          if (query) { loadIndex().then(function () { runSearch(query); }); }
         });
       });
     }
@@ -404,6 +414,29 @@
     if (title && title.hasAttribute('data-hi')) {
       if (!title.hasAttribute('data-en')) { title.setAttribute('data-en', title.textContent); }
       document.title = hindi ? title.getAttribute('data-hi') : title.getAttribute('data-en');
+    }
+
+    /* The description and the shared-link title follow the language too, from
+       the same data-hi text the page already carries. */
+    var descMeta = document.querySelector('meta[name="description"]');
+    if (descMeta && descMeta.hasAttribute('data-hi')) {
+      /* Its own attribute, because the generic loop above fills data-en from
+         textContent and a meta element has none. */
+      if (!descMeta.hasAttribute('data-desc-en')) { descMeta.setAttribute('data-desc-en', descMeta.getAttribute('content') || ''); }
+      var wantedDesc = hindi ? descMeta.getAttribute('data-hi') : descMeta.getAttribute('data-desc-en');
+      if (wantedDesc) { descMeta.setAttribute('content', wantedDesc); }
+    }
+    var ogTitleMeta = document.querySelector('meta[property="og:title"]');
+    if (ogTitleMeta) {
+      if (!ogTitleMeta.hasAttribute('data-en')) { ogTitleMeta.setAttribute('data-en', ogTitleMeta.getAttribute('content') || ''); }
+      var titleHi = title && title.getAttribute('data-hi');
+      ogTitleMeta.setAttribute('content', hindi && titleHi ? titleHi : ogTitleMeta.getAttribute('data-en'));
+    }
+    var ogDescMeta = document.querySelector('meta[property="og:description"]');
+    if (ogDescMeta && descMeta && descMeta.hasAttribute('data-hi')) {
+      if (!ogDescMeta.hasAttribute('data-desc-en')) { ogDescMeta.setAttribute('data-desc-en', ogDescMeta.getAttribute('content') || ''); }
+      var wantedOg = hindi ? descMeta.getAttribute('data-hi') : (ogDescMeta.getAttribute('data-desc-en') || ogDescMeta.getAttribute('data-en'));
+      if (wantedOg) { ogDescMeta.setAttribute('content', wantedOg); }
     }
 
     Array.prototype.forEach.call(document.querySelectorAll('.lang-option'), function (option) {

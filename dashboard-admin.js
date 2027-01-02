@@ -356,6 +356,41 @@ function loadReports() {
   });
 }
 
+function loadMessages() {
+  var body = byId('messages-body');
+  if (!body) { return Promise.resolve(); }
+  return getDocs(collection(db, 'website_messages')).then(function (snapshot) {
+    var rows = [];
+    snapshot.forEach(function (item) { rows.push(Object.assign({ id: item.id }, item.data() || {})); });
+    rows.sort(function (a, b) {
+      var ta = a.sentAt && a.sentAt.toMillis ? a.sentAt.toMillis() : 0;
+      var tb = b.sentAt && b.sentAt.toMillis ? b.sentAt.toMillis() : 0;
+      return tb - ta;
+    });
+    body.innerHTML = '';
+    rows.forEach(function (row) {
+      var tr = document.createElement('tr');
+      var name = make('th', null, row.name || '');
+      name.setAttribute('scope', 'row');
+      tr.appendChild(name);
+      tr.appendChild(make('td', null, row.mobile || ''));
+      tr.appendChild(make('td', null, row.email || ''));
+      tr.appendChild(make('td', null, row.message || ''));
+      tr.appendChild(make('td', null, formatDate(row.sentAt)));
+      body.appendChild(tr);
+    });
+    var empty = byId('messages-empty');
+    if (empty) { empty.hidden = rows.length > 0; }
+    text(byId('messages-summary'), rows.length
+      ? say(rows.length + (rows.length === 1 ? ' message.' : ' messages.'), rows.length + ' संदेश।')
+      : say('No messages have arrived.', 'अभी कोई संदेश नहीं आया है।'));
+  }).catch(function (error) {
+    text(byId('messages-summary'), say('The messages could not be read just now.',
+                                       'संदेश अभी पढ़े नहीं जा सके।'));
+    if (window.console && console.warn) { console.warn('messages failed', error && error.code ? error.code : error); }
+  });
+}
+
 function renderReports() {
   var body = byId('reports-body');
   if (!body) { return; }
@@ -442,7 +477,7 @@ onAuthStateChanged(auth, function (user) {
   isAdmin(db, user.uid).then(function (allowed) {
     if (!allowed) { wrongDoor(); return; }
     show(byId('dash-content'));
-    return loadRequests().then(loadReports).then(function () {
+    return loadRequests().then(loadReports).then(loadMessages).then(function () {
       announce(say('Dashboard loaded.', 'डैशबोर्ड खुल गया।'));
     });
   }).catch(function (error) {
@@ -458,6 +493,13 @@ onAuthStateChanged(auth, function (user) {
     refresh.addEventListener('click', function () {
       announce(say('Reading the requests.', 'अनुरोध पढ़े जा रहे हैं।'));
       loadRequests().then(function () { announce(say('The requests are up to date.', 'अनुरोध ताज़ा हैं।')); });
+    });
+  }
+  var messagesRefresh = byId('messages-refresh');
+  if (messagesRefresh) {
+    messagesRefresh.addEventListener('click', function () {
+      announce(say('Reading the messages.', 'संदेश पढ़े जा रहे हैं।'));
+      loadMessages().then(function () { announce(say('The messages are up to date.', 'संदेश ताज़ा हैं।')); });
     });
   }
   var reportsRefresh = byId('reports-refresh');

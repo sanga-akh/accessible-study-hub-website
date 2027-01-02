@@ -24,7 +24,7 @@
 <meta name="twitter:description" content="Course requests from instructors, waiting for your decision.">
 <meta name="twitter:image" content="https://accessiblestudyhub.in/share.png">
 <meta name="robots" content="noindex">
-<link rel="stylesheet" href="styles.css?v=a28f587fed">
+<link rel="stylesheet" href="styles.css?v=88ebf81a36">
 
 <script>
 /* Applied before the page paints, so a saved choice never flashes the wrong
@@ -70,6 +70,9 @@
         <ul class="nav-list" role="list">
           <li><a href="index.html" data-hi="होम">Home</a></li>
           <li><a href="courses.html" data-hi="कोर्स">Courses</a></li>
+          <li><a href="registrations.html" data-hi="रजिस्ट्रेशन">Registrations</a></li>
+          <li><a href="categories.html" data-hi="श्रेणियाँ">Categories</a></li>
+          <li><a href="blog.html" data-hi="ब्लॉग">Blog</a></li>
           <li><a href="workshop.html" data-hi="वर्कशॉप">Workshops</a></li>
           <li><a href="internship.html" data-hi="इंटर्नशिप">Internships</a></li>
           <li><a href="contactus.html" data-hi="संपर्क करें">Contact us</a></li>
@@ -202,9 +205,31 @@
           <div class="dash-cards" id="reports-cards"></div>
           <p id="reports-empty" data-hi="अभी कोई रिपोर्ट नहीं है।">No reports have been sent.</p>
         </section>
+
+        <section class="dash-panel" id="messages-panel" aria-labelledby="panel-messages-title">
+          <h2 id="panel-messages-title" data-hi="संपर्क फ़ॉर्म के संदेश">Messages from the contact form</h2>
+          <p id="messages-summary" data-hi="संदेश पढ़े जा रहे हैं।">Reading the messages.</p>
+          <p><button type="button" id="messages-refresh" class="button" data-hi="फिर से पढ़ें">Refresh</button></p>
+          <p class="dash-table-caption" id="messages-table-caption" data-hi="संपर्क फ़ॉर्म से भेजे संदेश, नए पहले।">Messages sent from the contact form, newest first.</p>
+          <div class="table-scroll" role="region" aria-labelledby="messages-table-caption" tabindex="0">
+            <table id="messages-table" class="dash-table" aria-labelledby="messages-table-caption">
+              <thead>
+                <tr>
+                  <th scope="col" data-hi="नाम">Name</th>
+                  <th scope="col" data-hi="मोबाइल">Mobile</th>
+                  <th scope="col" data-hi="ईमेल">Email</th>
+                  <th scope="col" data-hi="संदेश">Message</th>
+                  <th scope="col" data-hi="कब">When</th>
+                </tr>
+              </thead>
+              <tbody id="messages-body"></tbody>
+            </table>
+          </div>
+          <p id="messages-empty" data-hi="अभी कोई संदेश नहीं आया है।">No messages have arrived.</p>
+        </section>
       </div>
 
-      <script type="module" src="dashboard-admin.js?v=a28f587fed"></script>
+      <script type="module" src="dashboard-admin.js?v=88ebf81a36"></script>
   </div>
 </main>
 <footer class="site-footer">
@@ -212,6 +237,9 @@
     <ul class="footer-links footer-row" role="list">
       <li><a href="aboutus.html" data-hi="हमारे बारे में">About us</a></li>
       <li><a href="contactus.html" data-hi="संपर्क करें">Contact us</a></li>
+      <li><a href="registrations.html" data-hi="रजिस्ट्रेशन">Registrations</a></li>
+      <li><a href="categories.html" data-hi="श्रेणियाँ">Categories</a></li>
+      <li><a href="blog.html" data-hi="ब्लॉग">Blog</a></li>
       <li><a href="downloadtheapp.html" data-hi="ऐप डाउनलोड कीजिए">Download the app</a></li>
       <li><a href="mailto:accessiblestudyhub@gmail.com" data-hi="ईमेल कीजिए">Email us</a></li>
       <li><a href="https://www.linkedin.com/in/vishal-jain-analyst" rel="noopener">LinkedIn followers<span class="visually-hidden"> <span data-hi="बाहरी साइट">(external site)</span></span></a></li>
@@ -260,8 +288,8 @@
       <p><button type="button" class="secondary" id="a11y-reset" data-hi="सब सामान्य करें">Reset these settings</button></p>
       <p id="a11y-status" role="status"></p>
     </section>
-<script src="site.js?v=a28f587fed"></script>
-<script type="module" src="site-auth.js?v=a28f587fed"></script>
+<script src="site.js?v=88ebf81a36"></script>
+<script type="module" src="site-auth.js?v=88ebf81a36"></script>
 
 </body>
 </html>
