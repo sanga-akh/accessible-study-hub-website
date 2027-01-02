@@ -24,7 +24,7 @@
 <meta name="twitter:description" content="Course requests from instructors, waiting for your decision.">
 <meta name="twitter:image" content="https://accessiblestudyhub.in/share.png">
 <meta name="robots" content="noindex">
-<link rel="stylesheet" href="styles.css?v=8c79a6f2f5">
+<link rel="stylesheet" href="styles.css?v=59bf14d181">
 
 <script>
 /* Applied before the page paints, so a saved choice never flashes the wrong
@@ -250,6 +250,36 @@
           </form>
           <p id="account-detail-status" role="status"></p>
           <dl id="account-detail" class="account-facts" hidden></dl>
+
+          <div id="account-delete-area" hidden>
+            <h4 id="account-delete-heading" data-hi="इस खाते को मिटाना">Delete this account</h4>
+            <p data-hi="खाता मिटाने के बाद वह वापस नहीं आता।">Deleting an account cannot be undone.</p>
+            <p><button type="button" id="account-delete-start" class="secondary" data-hi="इस खाते को मिटाइए">Delete this account</button></p>
+          </div>
+
+          <div id="account-delete-first" hidden>
+            <h4 id="account-delete-first-title" tabindex="-1" data-hi="इस खाते को मिटाना है?">Delete this account?</h4>
+            <p id="account-delete-first-who"></p>
+            <p data-hi="यह वापस नहीं होगा: खाता, प्रोफ़ाइल, सहमतियाँ और उसके रिकॉर्ड मिट जाएँगे।">This cannot be undone: the account, the profile, the consent records and that person's records are deleted.</p>
+            <p>
+              <button type="button" id="account-delete-continue" data-hi="आगे बढ़िए">Continue</button>
+              <button type="button" class="secondary" id="account-delete-cancel" data-hi="रद्द कीजिए">Cancel</button>
+            </p>
+          </div>
+
+          <div id="account-delete-second" hidden>
+            <h4 id="account-delete-second-title" tabindex="-1" data-hi="आख़िरी पुष्टि">Last confirmation</h4>
+            <p id="account-delete-second-who"></p>
+            <div class="form-field">
+              <label for="account-delete-email" data-hi="पुष्टि के लिए इस खाते का ईमेल पता लिखिए">Type this account's email address to confirm</label>
+              <input type="email" id="account-delete-email" autocomplete="off" spellcheck="false" maxlength="200">
+            </div>
+            <p class="error-summary" id="account-delete-error" role="alert" tabindex="-1" hidden></p>
+            <p>
+              <button type="button" id="account-delete-confirm" data-hi="खाता हमेशा के लिए मिटाइए">Delete the account for good</button>
+              <button type="button" class="secondary" id="account-delete-cancel-two" data-hi="रद्द कीजिए">Cancel</button>
+            </p>
+          </div>
         </section>
 
         <section class="dash-panel" id="messages-panel" aria-labelledby="panel-messages-title">
@@ -275,7 +305,7 @@
         </section>
       </div>
 
-      <script type="module" src="dashboard-admin.js?v=8c79a6f2f5"></script>
+      <script type="module" src="dashboard-admin.js?v=59bf14d181"></script>
   </div>
 </main>
 <footer class="site-footer">
@@ -334,8 +364,8 @@
       <p><button type="button" class="secondary" id="a11y-reset" data-hi="सब सामान्य करें">Reset these settings</button></p>
       <p id="a11y-status" role="status"></p>
     </section>
-<script src="site.js?v=8c79a6f2f5"></script>
-<script type="module" src="site-auth.js?v=8c79a6f2f5"></script>
+<script src="site.js?v=59bf14d181"></script>
+<script type="module" src="site-auth.js?v=59bf14d181"></script>
 
 </body>
 </html>

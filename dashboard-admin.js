@@ -481,6 +481,101 @@ function saveRejectAccount(event) {
   });
 }
 
+var DELETE_ENDPOINT = 'https://ashub-otp.accessible-study-hub.workers.dev/delete-account';
+var detailAccount = null;
+
+function closeDeleteSteps() {
+  ['account-delete-first', 'account-delete-second'].forEach(function (id) { hide(byId(id)); });
+  var box = byId('account-delete-error');
+  if (box) { box.hidden = true; box.textContent = ''; }
+  var field = byId('account-delete-email');
+  if (field) { field.value = ''; }
+}
+
+function startDelete() {
+  if (!detailAccount) { return; }
+  var me = auth.currentUser ? auth.currentUser.uid : '';
+  if (detailAccount.id === me) { return; }
+  closeDeleteSteps();
+  var who = byId('account-delete-first-who');
+  if (who) {
+    who.textContent = say('Delete ' + (detailAccount.data.name || detailAccount.data.email || 'this account') + ' (' + (detailAccount.data.email || detailAccount.id) + ')?',
+                          (detailAccount.data.name || detailAccount.data.email || 'यह खाता') + ' (' + (detailAccount.data.email || detailAccount.id) + ') मिटाना है?');
+  }
+  var first = byId('account-delete-first');
+  if (first) { first.hidden = false; }
+  var title = byId('account-delete-first-title');
+  if (title) { title.focus(); }
+}
+
+function continueDelete() {
+  hide(byId('account-delete-first'));
+  var who = byId('account-delete-second-who');
+  if (who && detailAccount) {
+    who.textContent = say('You are about to delete ' + (detailAccount.data.email || detailAccount.id) + '. This cannot be undone.',
+                          'आप ' + (detailAccount.data.email || detailAccount.id) + ' को मिटाने वाले हैं। यह वापस नहीं होगा।');
+  }
+  var second = byId('account-delete-second');
+  if (second) { second.hidden = false; }
+  var field = byId('account-delete-email');
+  if (field) { field.focus(); }
+}
+
+function deleteError(message) {
+  var box = byId('account-delete-error');
+  if (box) { box.textContent = message; box.hidden = false; box.focus(); }
+  announce(message);
+}
+
+function confirmDelete() {
+  if (!detailAccount) { return; }
+  var me = auth.currentUser ? auth.currentUser.uid : '';
+  if (detailAccount.id === me) { deleteError(say('You cannot delete your own account here.', 'आप अपना खाता यहाँ से नहीं मिटा सकते।')); return; }
+  var field = byId('account-delete-email');
+  var typed = field ? field.value.trim().toLowerCase() : '';
+  var expected = String(detailAccount.data.email || '').trim().toLowerCase();
+  if (!expected || typed !== expected) {
+    deleteError(say('Type the account\'s email address exactly as it is shown, then press the button.',
+                    'इस खाते का ईमेल पता ठीक वैसा ही लिखिए जैसा दिख रहा है, फिर बटन दबाइए।'));
+    if (field) { field.focus(); }
+    return;
+  }
+  var button = byId('account-delete-confirm');
+  if (button) { button.disabled = true; }
+  var target = detailAccount.id;
+  var email = detailAccount.data.email || '';
+  auth.currentUser.getIdToken().then(function (token) {
+    return fetch(DELETE_ENDPOINT, {
+      method: 'POST',
+      headers: { 'content-type': 'application/json', authorization: 'Bearer ' + token },
+      body: JSON.stringify({ uid: target })
+    });
+  }).then(function (response) {
+    return response.json().catch(function () { return {}; }).then(function (body) {
+      if (response.ok && body && body.ok) {
+        announce(say('The account ' + email + ' and its records are deleted.', 'खाता ' + email + ' और उसके रिकॉर्ड मिटा दिए गए।'));
+        closeDeleteSteps();
+        hide(byId('account-delete-area'));
+        var list = byId('account-detail');
+        if (list) { list.hidden = true; list.innerHTML = ''; }
+        var status = byId('account-detail-status');
+        if (status) { status.textContent = say('That account is deleted.', 'वह खाता मिटा दिया गया है।'); }
+        detailAccount = null;
+        var search = byId('account-search');
+        if (search) { search.value = ''; }
+        return loadPendingAccounts();
+      }
+      deleteError((body && body.error && body.error.message) || say('The account could not be deleted just now.', 'खाता अभी मिटाया नहीं जा सका।'));
+    });
+  }).catch(function () {
+    deleteError(say('The account could not be deleted just now. Check your internet connection and try again.',
+                    'खाता अभी मिटाया नहीं जा सका। अपना इंटरनेट कनेक्शन जाँचें और दोबारा कोशिश कीजिए।'));
+  }).then(function () {
+    var b = byId('account-delete-confirm');
+    if (b) { b.disabled = false; }
+  });
+}
+
 var ACCOUNT_FIELDS = [
   ['name', 'Name', 'नाम'],
   ['email', 'Email', 'ईमेल'],
@@ -499,6 +594,11 @@ function showAccountDetail(record, id) {
   var list = byId('account-detail');
   var status = byId('account-detail-status');
   if (!list) { return; }
+  detailAccount = { id: id, data: record };
+  closeDeleteSteps();
+  var area = byId('account-delete-area');
+  var me = auth.currentUser ? auth.currentUser.uid : '';
+  if (area) { area.hidden = (id === me); }
   list.innerHTML = '';
   var shown = 0;
   ACCOUNT_FIELDS.forEach(function (field) {
@@ -710,6 +810,16 @@ onAuthStateChanged(auth, function (user) {
       loadPendingAccounts().then(function () { announce(say('The accounts are up to date.', 'खाते ताज़ा हैं।')); });
     });
   }
+  var deleteStart = byId('account-delete-start');
+  if (deleteStart) { deleteStart.addEventListener('click', startDelete); }
+  var deleteContinue = byId('account-delete-continue');
+  if (deleteContinue) { deleteContinue.addEventListener('click', continueDelete); }
+  var deleteCancel = byId('account-delete-cancel');
+  if (deleteCancel) { deleteCancel.addEventListener('click', closeDeleteSteps); }
+  var deleteCancelTwo = byId('account-delete-cancel-two');
+  if (deleteCancelTwo) { deleteCancelTwo.addEventListener('click', closeDeleteSteps); }
+  var deleteConfirm = byId('account-delete-confirm');
+  if (deleteConfirm) { deleteConfirm.addEventListener('click', confirmDelete); }
   var accountSearch = byId('account-search-form');
   if (accountSearch) { accountSearch.addEventListener('submit', findAccount); }
   var rejectForm = byId('account-reject-form');
