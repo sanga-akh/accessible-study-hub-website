@@ -25,7 +25,7 @@
 <meta name="twitter:description" content="Course requests from instructors, waiting for your decision.">
 <meta name="twitter:image" content="https://accessiblestudyhub.in/share.png">
 <meta name="robots" content="noindex, follow">
-<link rel="stylesheet" href="styles.css?v=32119c7d08">
+<link rel="stylesheet" href="styles.css?v=0cf19cada1">
 
 <script>
 /* Applied before the page paints, so a saved choice never flashes the wrong
@@ -116,7 +116,70 @@
       </section>
 
       <div id="dash-content" hidden>
-        <section class="dash-panel" aria-labelledby="panel-requests-title">
+        <div class="ash-app-shell">
+          <aside class="ash-sidebar" id="dash-sidebar" aria-labelledby="dash-sidebar-title">
+            <p class="ash-sidebar-brand" id="dash-sidebar-title" data-hi="एडमिन कंसोल">Admin console</p>
+            <span class="ash-role-pill" data-hi="एडमिन खाता">Admin account</span>
+            <nav aria-label="Dashboard sections" data-aria-hi="डैशबोर्ड के भाग">
+              <ul class="ash-tab-list" role="list">
+                <li><button type="button" class="ash-tab" data-tab-button="overview" aria-current="page" data-hi="डैशबोर्ड">Dashboard</button></li>
+                <li><button type="button" class="ash-tab" data-tab-button="requests" data-hi="कोर्स अनुरोध">Course requests</button></li>
+                <li><button type="button" class="ash-tab" data-tab-button="reports" data-hi="रिपोर्ट">Reports</button></li>
+                <li><button type="button" class="ash-tab" data-tab-button="accounts" data-hi="खाते">Accounts</button></li>
+                <li><button type="button" class="ash-tab" data-tab-button="messages" data-hi="संदेश">Messages</button></li>
+                <li><button type="button" class="ash-tab" data-tab-button="settings" data-hi="सेटिंग">Settings</button></li>
+              </ul>
+            </nav>
+            <div class="ash-sidebar-foot">
+              <a class="button secondary" href="index.html" data-hi="वेबसाइट पर वापस">Back to the website</a>
+              <button type="button" class="button" id="dash-signout" data-hi="साइन आउट करें">Sign out</button>
+            </div>
+          </aside>
+
+          <div class="ash-workspace">
+            <div class="ash-topbar">
+              <button type="button" class="button secondary ash-drawer-toggle" id="dash-drawer-toggle" aria-expanded="true" aria-controls="dash-sidebar" data-hi="मेन्यू">Menu</button>
+              <h2 id="dash-active-title" data-hi="डैशबोर्ड">Dashboard</h2>
+              <span class="ash-topbar-spacer"></span>
+              <span class="ash-avatar" id="dash-avatar" aria-hidden="true">&#8212;</span>
+              <span class="visually-hidden" id="dash-who"></span>
+            </div>
+
+            <section data-tab-panel="overview" aria-labelledby="panel-overview-title">
+              <h2 class="ash-panel-heading" id="panel-overview-title" tabindex="-1" data-hi="आपका कंसोल">Your console</h2>
+              <div class="ash-card">
+                <h3 id="dash-greeting" data-hi="वापसी पर स्वागत है">Welcome back</h3>
+                <p data-hi="अनुरोध, रिपोर्ट, खाते और संदेश एक जगह।">Requests, reports, accounts and messages, in one place.</p>
+              </div>
+              <ul class="ash-stat-strip" role="list" aria-label="Your totals" data-aria-hi="आपके कुल">
+                <li class="ash-stat">
+                  <p class="ash-stat-label" data-hi="कोर्स अनुरोध">Course requests</p>
+                  <p class="ash-stat-value" id="kpi-requests">0</p>
+                </li>
+                <li class="ash-stat">
+                  <p class="ash-stat-label" data-hi="रिपोर्ट">Reports</p>
+                  <p class="ash-stat-value" id="kpi-reports">0</p>
+                </li>
+                <li class="ash-stat">
+                  <p class="ash-stat-label" data-hi="खाते">Accounts</p>
+                  <p class="ash-stat-value" id="kpi-accounts">0</p>
+                </li>
+                <li class="ash-stat">
+                  <p class="ash-stat-label" data-hi="संदेश">Messages</p>
+                  <p class="ash-stat-value" id="kpi-messages">0</p>
+                </li>
+              </ul>
+              <div class="ash-card">
+                <h3 id="go-straight-there" data-hi="सीधे कहाँ जाएँ">Go straight there</h3>
+                <ul class="ash-actions" role="list">
+                  <li><a class="button secondary" href="#requests" data-tab-link="requests" data-hi="कोर्स अनुरोध">Course requests</a></li>
+                  <li><a class="button secondary" href="#reports" data-tab-link="reports" data-hi="रिपोर्ट">Reports</a></li>
+                  <li><a class="button secondary" href="#accounts" data-tab-link="accounts" data-hi="खाते">Accounts</a></li>
+                  <li><a class="button secondary" href="#messages" data-tab-link="messages" data-hi="संदेश">Messages</a></li>
+                </ul>
+              </div>
+            </section>
+        <section class="dash-panel" data-tab-panel="requests" aria-labelledby="panel-requests-title">
           <h2 id="panel-requests-title" data-hi="कोर्स अनुरोध">Course requests</h2>
           <p id="requests-summary" data-hi="अनुरोध पढ़े जा रहे हैं।">Reading the requests.</p>
           <p><button type="button" id="requests-refresh" class="button" data-hi="फिर से पढ़ें">Refresh</button></p>
@@ -136,8 +199,6 @@
           </div>
           <div class="dash-cards" id="requests-cards"></div>
           <p id="requests-empty" data-hi="अभी कोई अनुरोध नहीं है।">No course requests are waiting.</p>
-        </section>
-
         <section class="dash-panel" id="approve-panel" aria-labelledby="approve-panel-title" hidden>
           <h2 id="approve-panel-title" data-hi="अनुरोध मंज़ूर कीजिए">Approve the request</h2>
           <p id="approve-note" data-hi="क़ीमतें एडमिन तय करता है। मंज़ूर करने पर कोर्स साइट पर आ जाएगा।">The admin sets the prices. Approving publishes the course on the site.</p>
@@ -166,7 +227,6 @@
             </p>
           </form>
         </section>
-
         <section class="dash-panel" id="reject-panel" aria-labelledby="reject-panel-title" hidden>
           <h2 id="reject-panel-title" data-hi="अनुरोध नामंज़ूर कीजिए">Reject the request</h2>
           <p id="reject-note" data-hi="कारण प्रशिक्षक को दिखेगा।">The reason shows to the instructor.</p>
@@ -182,8 +242,13 @@
             </p>
           </form>
         </section>
+        </section>
 
-        <section class="dash-panel" id="reports-panel" aria-labelledby="panel-reports-title">
+
+
+
+
+        <section class="dash-panel" data-tab-panel="reports" id="reports-panel" aria-labelledby="panel-reports-title">
           <h2 id="panel-reports-title" data-hi="रिपोर्ट">Reports</h2>
           <p id="reports-summary" data-hi="रिपोर्ट पढ़ी जा रही हैं।">Reading the reports.</p>
           <p><button type="button" id="reports-refresh" class="button" data-hi="फिर से पढ़ें">Refresh</button></p>
@@ -207,7 +272,7 @@
           <p id="reports-empty" data-hi="अभी कोई रिपोर्ट नहीं है।">No reports have been sent.</p>
         </section>
 
-        <section class="dash-panel" id="accounts-panel" aria-labelledby="panel-accounts-title">
+        <section class="dash-panel" data-tab-panel="accounts" id="accounts-panel" aria-labelledby="panel-accounts-title">
           <h2 id="panel-accounts-title" data-hi="मंज़ूरी का इंतज़ार करते खाते">Accounts waiting for approval</h2>
           <p id="accounts-summary" data-hi="खाते पढ़े जा रहे हैं।">Reading the accounts.</p>
           <p><button type="button" id="accounts-refresh" class="button" data-hi="फिर से पढ़ें">Refresh</button></p>
@@ -283,7 +348,7 @@
           </div>
         </section>
 
-        <section class="dash-panel" id="messages-panel" aria-labelledby="panel-messages-title">
+        <section class="dash-panel" data-tab-panel="messages" id="messages-panel" aria-labelledby="panel-messages-title">
           <h2 id="panel-messages-title" data-hi="संपर्क फ़ॉर्म के संदेश">Messages from the contact form</h2>
           <p id="messages-summary" data-hi="संदेश पढ़े जा रहे हैं।">Reading the messages.</p>
           <p><button type="button" id="messages-refresh" class="button" data-hi="फिर से पढ़ें">Refresh</button></p>
@@ -304,6 +369,52 @@
           </div>
           <p id="messages-empty" data-hi="अभी कोई संदेश नहीं आया है।">No messages have arrived.</p>
         </section>
+            <section data-tab-panel="settings" aria-labelledby="panel-settings-title" hidden>
+              <h2 class="ash-panel-heading" id="panel-settings-title" tabindex="-1" data-hi="सेटिंग">Settings</h2>
+              <div class="ash-card">
+                <h3 id="display-and-accessibility" data-hi="दिखावट और सुगमता">Display and accessibility</h3>
+                <div class="ash-setting-group">
+                  <p id="dash-theme-label" data-hi="रंग">Colour</p>
+                  <ul class="ash-choice-row" role="list" aria-labelledby="dash-theme-label">
+                    <li><button type="button" class="button secondary" data-theme-choice="light" data-hi="हल्का">Light</button></li>
+                    <li><button type="button" class="button secondary" data-theme-choice="dark" data-hi="गहरा">Dark</button></li>
+                    <li><button type="button" class="button secondary" data-theme-choice="contrast" data-hi="अधिक कंट्रास्ट">High contrast</button></li>
+                  </ul>
+                </div>
+                <div class="ash-setting-group">
+                  <p id="dash-text-label" data-hi="अक्षरों का आकार">Text size</p>
+                  <ul class="ash-choice-row" role="list" aria-labelledby="dash-text-label">
+                    <li><button type="button" class="button secondary" data-text-choice="normal" data-hi="सामान्य">Normal</button></li>
+                    <li><button type="button" class="button secondary" data-text-choice="large" data-hi="बड़ा">Larger</button></li>
+                    <li><button type="button" class="button secondary" data-text-choice="largest" data-hi="सबसे बड़ा">Largest</button></li>
+                  </ul>
+                </div>
+                <div class="ash-setting-group">
+                  <p id="dash-spacing-label" data-hi="लिखाई का फैलाव">Text spacing</p>
+                  <ul class="ash-choice-row" role="list" aria-labelledby="dash-spacing-label">
+                    <li><button type="button" class="button secondary" data-spacing-choice="normal" data-hi="सामान्य">Normal</button></li>
+                    <li><button type="button" class="button secondary" data-spacing-choice="wide" data-hi="खुला">Wide</button></li>
+                  </ul>
+                </div>
+              </div>
+              <div class="ash-card">
+                <h3 id="language" data-hi="भाषा">Language</h3>
+                <p data-hi="भाषा ऊपर की पट्टी में भी बदली जा सकती है।">The language can also be changed in the bar at the top of the page.</p>
+                <ul class="ash-choice-row" role="list" aria-labelledby="panel-settings-title">
+                  <li><button type="button" class="button secondary" data-set-lang="en" lang="en">English</button></li>
+                  <li><button type="button" class="button secondary" data-set-lang="hi" lang="hi">हिंदी</button></li>
+                </ul>
+              </div>
+              <div class="ash-card">
+                <h3 id="account" data-hi="खाता">Account</h3>
+                <ul class="ash-actions" role="list">
+                  <li><a class="button secondary" href="account.html" data-hi="खाते की सेटिंग">Account settings</a></li>
+                </ul>
+                <p><button type="button" class="button" id="dash-signout-2" data-hi="साइन आउट करें">Sign out</button></p>
+              </div>
+            </section>
+          </div>
+        </div>
       </div>
 
   </div>
@@ -364,9 +475,10 @@
       <p><button type="button" class="secondary" id="a11y-reset" data-hi="सब सामान्य करें">Reset these settings</button></p>
       <p id="a11y-status" role="status"></p>
     </section>
-<script src="site.js?v=32119c7d08"></script>
-<script type="module" src="site-auth.js?v=32119c7d08"></script>
+<script src="site.js?v=0cf19cada1"></script>
+<script type="module" src="site-auth.js?v=0cf19cada1"></script>
 
-<script type="module" src="dashboard-admin.js?v=32119c7d08"></script>
+<script type="module" src="dashboard-admin.js?v=0cf19cada1"></script>
+<script type="module" src="dash-shell.js?v=0cf19cada1"></script>
 </body>
 </html>
