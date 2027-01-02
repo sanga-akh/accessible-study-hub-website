@@ -25,7 +25,7 @@
 <meta name="twitter:description" content="Course requests from instructors, waiting for your decision.">
 <meta name="twitter:image" content="https://accessiblestudyhub.in/share.png">
 <meta name="robots" content="noindex, follow">
-<link rel="stylesheet" href="styles.css?v=ec125e0f95">
+<link rel="stylesheet" href="styles.css?v=de660631d4">
 
 <script>
 /* Applied before the page paints, so a saved choice never flashes the wrong
@@ -208,7 +208,7 @@
           </div>
           <div class="dash-cards" id="requests-cards"></div>
           <p id="requests-empty" data-empty-for="requests-body" data-hi="अभी कोई अनुरोध नहीं है।">No course requests are waiting.</p>
-        <section class="dash-panel" id="approve-panel" aria-labelledby="approve-panel-title" hidden>
+        <dialog class="ash-drawer" id="approve-panel" aria-labelledby="approve-panel-title">
           <h2 id="approve-panel-title" data-hi="अनुरोध मंज़ूर कीजिए">Approve the request</h2>
           <p id="approve-note" data-hi="क़ीमतें एडमिन तय करता है। मंज़ूर करने पर कोर्स साइट पर आ जाएगा।">The admin sets the prices. Approving publishes the course on the site.</p>
           <dl class="dash-details" id="approve-details"></dl>
@@ -235,8 +235,8 @@
               <button type="button" class="button" id="approve-cancel" data-hi="रद्द कीजिए">Cancel</button>
             </p>
           </form>
-        </section>
-        <section class="dash-panel" id="reject-panel" aria-labelledby="reject-panel-title" hidden>
+        </dialog>
+        <dialog class="ash-drawer" id="reject-panel" aria-labelledby="reject-panel-title">
           <h2 id="reject-panel-title" data-hi="अनुरोध नामंज़ूर कीजिए">Reject the request</h2>
           <p id="reject-note" data-hi="कारण प्रशिक्षक को दिखेगा।">The reason shows to the instructor.</p>
           <p class="error-summary" id="reject-error" role="alert" tabindex="-1" hidden></p>
@@ -250,7 +250,7 @@
               <button type="button" class="button" id="reject-cancel" data-hi="रद्द कीजिए">Cancel</button>
             </p>
           </form>
-        </section>
+        </dialog>
         </section>
 
 
@@ -509,10 +509,10 @@
       <p><button type="button" class="secondary" id="a11y-reset" data-hi="सब सामान्य करें">Reset these settings</button></p>
       <p id="a11y-status" role="status"></p>
     </section>
-<script src="site.js?v=ec125e0f95"></script>
-<script type="module" src="site-auth.js?v=ec125e0f95"></script>
+<script src="site.js?v=de660631d4"></script>
+<script type="module" src="site-auth.js?v=de660631d4"></script>
 
-<script type="module" src="dashboard-admin.js?v=ec125e0f95"></script>
-<script type="module" src="dash-shell.js?v=ec125e0f95"></script>
+<script type="module" src="dashboard-admin.js?v=de660631d4"></script>
+<script type="module" src="dash-shell.js?v=de660631d4"></script>
 </body>
 </html>

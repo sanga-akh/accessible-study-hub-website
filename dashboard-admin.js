@@ -170,10 +170,39 @@ function renderRequests() {
           total === 1 ? '1 अनुरोध इंतज़ार में है।' : total + ' अनुरोध इंतज़ार में हैं।'));
 }
 
+/* The approve and reject panels are modal dialogs: the browser keeps focus
+   inside one, closes it on Escape and makes the page behind it inert. The
+   functions below only open and close them; everything else about them, the
+   details, the errors and the buttons, is unchanged. */
+function openDrawer(id) {
+  var panel = byId(id);
+  if (!panel) { return; }
+  if (typeof panel.showModal === 'function') {
+    if (!panel.open) { panel.showModal(); }
+    // Focus the first real control once the dialog has been laid out: an
+    // explicit focus() in the same tick as showModal() can land before the
+    // dialog is rendered and leave focus on the page behind it.
+    window.requestAnimationFrame(function () {
+      if (panel.contains(document.activeElement)) { return; }
+      var first = panel.querySelector('input:not([type="hidden"]), select, textarea, button');
+      if (first) { first.focus(); }
+    });
+  } else {
+    show(panel);
+  }
+}
+
+function closeDrawer(id) {
+  var panel = byId(id);
+  if (!panel) { return; }
+  if (typeof panel.close === 'function' && panel.open) { panel.close(); }
+  else { hide(panel); }
+}
+
 function openApprove(row) {
   approving = row;
   rejecting = null;
-  hide(byId('reject-panel'));
+  closeDrawer('reject-panel');
   var details = byId('approve-details');
   details.innerHTML = '';
   [['Course', 'कोर्स', row.title || ''], ['Page name', 'पेज का नाम', row.slug || ''],
@@ -185,13 +214,23 @@ function openApprove(row) {
     details.appendChild(make('dd', null, pair[2]));
   });
   hide(byId('approve-error'));
-  show(byId('approve-panel'));
+  openDrawer('approve-panel');
   announce(say('Approving ' + (row.title || row.slug) + '.', (row.title || row.slug) + ' मंज़ूर किया जा रहा है।'));
   byId('approve-live').focus();
 }
 
+['approve-panel', 'reject-panel'].forEach(function (id) {
+  var panel = byId(id);
+  if (!panel) { return; }
+  panel.addEventListener('close', function () {
+    if (id === 'approve-panel') { approving = null; } else { rejecting = null; }
+    var heading = byId('panel-requests-title');
+    if (heading) { heading.setAttribute('tabindex', '-1'); heading.focus(); }
+  });
+});
+
 function closeApprove() {
-  hide(byId('approve-panel'));
+  closeDrawer('approve-panel');
   approving = null;
   var heading = byId('panel-requests-title');
   if (heading) { heading.setAttribute('tabindex', '-1'); heading.focus(); }
@@ -200,16 +239,16 @@ function closeApprove() {
 function openReject(row) {
   rejecting = row;
   approving = null;
-  hide(byId('approve-panel'));
+  closeDrawer('approve-panel');
   hide(byId('reject-error'));
   byId('reject-reason').value = '';
-  show(byId('reject-panel'));
+  openDrawer('reject-panel');
   announce(say('Rejecting ' + (row.title || row.slug) + '.', (row.title || row.slug) + ' नामंज़ूर किया जा रहा है।'));
   byId('reject-reason').focus();
 }
 
 function closeReject() {
-  hide(byId('reject-panel'));
+  closeDrawer('reject-panel');
   rejecting = null;
   var heading = byId('panel-requests-title');
   if (heading) { heading.setAttribute('tabindex', '-1'); heading.focus(); }
@@ -267,7 +306,7 @@ function saveApprove(event) {
     return batch.commit();
   }).then(function (done) {
     if (!done) { return; }
-    hide(byId('approve-panel'));
+    closeDrawer('approve-panel');
     approving = null;
     announce(say((request.title || slug) + ' approved and published.',
                  (request.title || slug) + ' मंज़ूर हो गया और साइट पर आ गया।'));
@@ -294,7 +333,7 @@ function saveReject(event) {
     reviewedAt: serverTimestamp()
   });
   batch.commit().then(function () {
-    hide(byId('reject-panel'));
+    closeDrawer('reject-panel');
     rejecting = null;
     announce(say('The request was rejected and the reason saved.',
                  'अनुरोध नामंज़ूर कर दिया गया और कारण सहेज दिया गया।'));

@@ -998,6 +998,13 @@ img, svg, video, iframe { max-width: 100%; }
 .ash-actions { list-style: none; display: flex; flex-wrap: wrap; gap: var(--space-2); margin: var(--space-2) 0 0; padding: 0; }
 .ash-actions .button, .ash-actions a { min-height: 44px; display: inline-flex; align-items: center; }
 .ash-setting-group { border-top: 1px solid var(--divider); padding-top: var(--space-3); margin-top: var(--space-3); }
+/* A drawer is the browser's own modal dialog: focus stays inside it, Escape
+   closes it and the page behind it is inert, which is three accessibility
+   promises the platform keeps better than hand-written code does. */
+.ash-drawer { border: 1px solid var(--card-border); border-radius: var(--radius); background: var(--surface); color: var(--on-surface); padding: var(--space-5); max-width: 40rem; width: calc(100% - 2rem); max-height: calc(100vh - 4rem); overflow: auto; }
+.ash-drawer::backdrop { background: rgba(0, 0, 0, 0.55); }
+.ash-drawer h2 { margin-top: 0; }
+.ash-drawer .dialog-actions, .ash-drawer p:last-child { margin-bottom: 0; }
 .ash-chips { display: flex; flex-wrap: wrap; gap: var(--space-2); margin: var(--space-2) 0; }
 .ash-chip { min-height: 44px; }
 .ash-chip[aria-pressed="true"] { background: var(--primary-container); color: var(--on-primary-container); border-color: var(--card-border); font-weight: 600; }
