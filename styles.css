@@ -812,11 +812,11 @@ textarea:focus-visible, summary:focus-visible, [tabindex]:focus-visible,
   .site-header > .wrap { max-width: 84rem; display: flex; align-items: flex-start; flex-wrap: wrap; gap: var(--space-2) var(--space-3); }
   .header-top { flex: 0 0 auto; order: 1; }
   .header-top .site-name { font-size: 1.25rem; }
-  .site-name a { min-height: 40px; }
+  .site-name a { min-height: 48px; }
   .site-header nav { flex: 1 1 0; min-width: 0; order: 2; }
   .menu-panel { display: flex; align-items: center; flex-wrap: wrap; gap: var(--space-2) var(--space-3); }
   .menu-panel .nav-list { order: 1; flex: 0 1 auto; flex-wrap: wrap; min-width: 0; }
-  .menu-panel .nav-list a { min-height: 40px; padding: var(--space-1) var(--space-1); }
+  .menu-panel .nav-list a { min-height: 48px; padding: var(--space-1) var(--space-1); }
   /* Row one: the logo, the links, and Accessibility pushed to the right edge so
      it reads as a tool rather than a tenth link. Row two: the language choice
      and the search together, right-aligned, on every page. */
@@ -1075,3 +1075,5 @@ img, svg, video, iframe { max-width: 100%; }
 .course-gate { display: none; }
 .course-locked .course-gate { display: block; }
 .course-locked #course-body { display: none; }
+
+#lang-select { min-height: 48px; }

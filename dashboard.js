@@ -175,6 +175,8 @@ function showInstructor(user, account, staff) {
      list is a hint about who teaches what, not the list they may open. */
   var assigned = staff && staff.courses ? staff.courses : [];
   show(gates.content);
+  show(byId('requests-panel'));
+  show(byId('enrolments-panel'));
   loadCourses(user, assigned).then(function () {
     var slugs = instructorCourses.map(function (course) { return course.slug; });
     return loadEnrolments(user, slugs.length ? slugs : assigned);

@@ -1151,12 +1151,26 @@
 
     var fromHash = function () {
       var name = (window.location.hash || '').replace('#', '');
+      if (!name) { return -1; }
       var found = -1;
       tabs.forEach(function (tab, i) { if (tab.id === 'tab-' + name) { found = i; } });
+      if (found >= 0) { return found; }
+      /* A link can name any heading inside a section, not only the section, so
+         open the panel that holds it. */
+      var target = document.getElementById(name);
+      if (!target) { return -1; }
+      tabs.forEach(function (tab, i) {
+        var panel = document.getElementById(tab.getAttribute('aria-controls'));
+        if (panel && panel.contains(target)) { found = i; }
+      });
       return found;
     };
     var start = fromHash();
     select(start >= 0 ? start : 0, false, false);
+    if (window.location.hash && window.location.hash.length > 1) {
+      var jump = document.getElementById(window.location.hash.slice(1));
+      if (jump) { jump.scrollIntoView(); }
+    }
   });
 
   /* ---------- Enrolment: the chooser builds the form's prefill ---------- */
