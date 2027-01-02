@@ -176,14 +176,20 @@
     var found = [];
     (searchIndex.pages || []).forEach(function (page, index) {
       if (scope !== 'all' && (page[6] || 'site') !== scope) { return; }
-      var en = (page[1] + ' ' + page[2]).toLowerCase();
-      var hi = ((page[4] || '') + ' ' + (page[5] || '')).toLowerCase();
+      var en = (page[1] + ' ' + page[2] + ' ' + (page[3] || '')).toLowerCase();
+      var hi = ((page[4] || '') + ' ' + (page[5] || '') + ' ' + (page[7] || '')).toLowerCase();
       var mine = hindi ? hi : en;
       var other = hindi ? en : hi;
       var inMine = words.every(function (w) { return mine.indexOf(w) >= 0; });
       var inBoth = words.every(function (w) { return (mine + ' ' + other).indexOf(w) >= 0; });
       if (inBoth) {
-        found.push({ score: inMine ? 2 : 1, page: page, heading: '', anchor: '' });
+        /* A page whose title carries the words outranks a section that only
+           mentions them, in either language. */
+        var title = (hindi ? (page[4] || '') : page[1]).toLowerCase();
+        var asked = query.toLowerCase().trim();
+        var pageScore = inMine ? 2 : 1;
+        if (title.indexOf(asked) >= 0) { pageScore = title === asked ? 12 : 9; }
+        found.push({ score: pageScore, page: page, heading: '', anchor: '' });
       }
       (searchIndex.sections || []).forEach(function (section) {
         if (section[0] !== index) { return; }
@@ -412,6 +418,7 @@
     }
 
     tagEnglishBlocks(hindi);
+    keepLanguageInLinks(hindi);
     document.dispatchEvent(new CustomEvent('ash:language', { detail: { language: language } }));
   };
 
@@ -436,6 +443,25 @@
     if (asked === 'hi' || asked === 'en') { urlLanguage = asked; }
   } catch (error) { urlLanguage = null; }
   if (urlLanguage) { saved = urlLanguage; }
+
+  /* A Hindi reader who copies the address should send a Hindi page, so the
+     language travels in the links as it does in the address bar. */
+  var keepLanguageInLinks = function (hindi) {
+    Array.prototype.forEach.call(document.querySelectorAll('a[href]'), function (link) {
+      var href = link.getAttribute('href');
+      var elsewhere = /^(https?:|mailto:|tel:|javascript:)/i.test(href);
+      if (!href || href.charAt(0) === '#' || elsewhere) { return; }
+      var hash = '';
+      var cut = href.indexOf('#');
+      if (cut >= 0) { hash = href.slice(cut); href = href.slice(0, cut); }
+      var clean = href.replace(/([?&])lang=hi(?=&|$)/, '$1').replace(/[?&]$/, '');
+      if (hindi) {
+        link.setAttribute('href', clean + (clean.indexOf('?') >= 0 ? '&' : '?') + 'lang=hi' + hash);
+      } else if (clean !== href) {
+        link.setAttribute('href', clean + hash);
+      }
+    });
+  };
 
   var rememberInUrl = function (language) {
     try {
@@ -719,6 +745,9 @@
       var parts = [];
       if (groupSelect.value !== 'all') { parts.push('group=' + slugOf(groupSelect.value)); }
       if (levelSelect.value !== 'all') { parts.push('level=' + slugOf(levelSelect.value)); }
+      /* The language is part of the address too, so a Hindi reader who copies
+         it sends a Hindi page. The filters must not drop it. */
+      if (document.documentElement.getAttribute('data-lang') === 'hi') { parts.push('lang=hi'); }
       var address = window.location.pathname + (parts.length ? '?' + parts.join('&') : '') + window.location.hash;
       try { window.history.replaceState(null, '', address); } catch (error) { /* file: */ }
     };
