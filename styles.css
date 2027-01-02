@@ -332,6 +332,7 @@ button.secondary { background: transparent; color: var(--primary); border-color:
 .course-facts dt { font-weight: 500; color: var(--muted); }
 .course-facts dd { margin: 0; }
 .course-note { margin-top: var(--space-2); color: var(--muted); }
+.course-summary { margin: var(--space-2) 0 0; }
 .course-action { margin-top: var(--space-2); font-weight: 500; }
 
 .filter-panel { border: 1px solid var(--card-border); border-radius: var(--radius); background: var(--card); padding: var(--space-4); margin: var(--space-4) 0; }
