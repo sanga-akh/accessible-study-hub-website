@@ -1054,7 +1054,7 @@ if (switchSignIn) {
 if (switchCreate) {
   switchCreate.addEventListener('click', function () {
     showSection('create');
-    var field = document.getElementById('create-email');
+    var field = document.getElementById('create-full');
     if (field) { window.setTimeout(function () { field.focus(); }, 0); }
   });
 }
