@@ -319,7 +319,10 @@ function goToDashboard(user) {
 function dashboardFor(type) {
   if (type === 'admin') { return 'dashboard-admin.html'; }
   if (type === 'instructor') { return 'dashboard-instructor.html'; }
-  if (type === 'student') { return 'dashboard-student.html'; }
+  /* A volunteer sits where a student sits: the app gives a volunteer the
+     student dashboard with the scribe card on it, so the website sends them to
+     the same page rather than making a fifth dashboard of its own. */
+  if (type === 'student' || type === 'volunteer_scribe') { return 'dashboard-student.html'; }
   return 'dashboard-personal.html';
 }
 

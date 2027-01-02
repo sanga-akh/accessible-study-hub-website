@@ -29,15 +29,60 @@
  "@context": "https://schema.org",
  "@graph": [
   {
-   "@context": null,
+   "@context": "https://schema.org",
    "@type": "EducationalOrganization",
+   "@id": "https://accessiblestudyhub.in/#organisation",
    "name": "Accessible Study Hub",
    "url": "https://accessiblestudyhub.in/",
    "email": "accessiblestudyhub@gmail.com",
    "description": "Teaches screen reader and keyboard skills to visually impaired, low vision and disabled learners in India.",
+   "logo": {
+    "@type": "ImageObject",
+    "url": "https://accessiblestudyhub.in/logo.svg"
+   },
+   "founder": [
+    {
+     "@type": "Person",
+     "name": "Vishal Jain",
+     "sameAs": "https://www.linkedin.com/in/vishal-jain-analyst"
+    },
+    {
+     "@type": "Person",
+     "name": "Sanga Ram Chaudhary"
+    }
+   ],
+   "sameAs": [
+    "https://youtube.com/@accessiblestudyhub"
+   ],
    "address": {
     "@type": "PostalAddress",
+    "addressLocality": "Hyderabad",
+    "addressRegion": "Telangana",
     "addressCountry": "IN"
+   },
+   "areaServed": [
+    {
+     "@type": "City",
+     "name": "Hyderabad"
+    },
+    {
+     "@type": "AdministrativeArea",
+     "name": "Telangana"
+    },
+    {
+     "@type": "Country",
+     "name": "India"
+    }
+   ],
+   "contactPoint": {
+    "@type": "ContactPoint",
+    "contactType": "customer support",
+    "email": "accessiblestudyhub@gmail.com",
+    "areaServed": "IN",
+    "availableLanguage": [
+     "English",
+     "Hindi"
+    ]
    }
   },
   {
@@ -53,7 +98,7 @@
  ]
 }
 </script>
-<link rel="stylesheet" href="styles.css?v=623fb6f842">
+<link rel="stylesheet" href="styles.css?v=c99737a37b">
 
 <script>
 /* Applied before the page paints, so a saved choice never flashes the wrong
@@ -203,8 +248,8 @@
       <p><button type="button" class="secondary" id="a11y-reset" data-hi="सब सामान्य करें">Reset these settings</button></p>
       <p id="a11y-status" role="status"></p>
     </section>
-<script src="site.js?v=623fb6f842"></script>
-<script type="module" src="site-auth.js?v=623fb6f842"></script>
+<script src="site.js?v=c99737a37b"></script>
+<script type="module" src="site-auth.js?v=c99737a37b"></script>
 
 </body>
 </html>

@@ -1,9 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-  <url><loc>https://accessiblestudyhub.in/404.html</loc></url>
   <url><loc>https://accessiblestudyhub.in/aboutus.html</loc></url>
   <url><loc>https://accessiblestudyhub.in/accessibilitystatement.html</loc></url>
-  <url><loc>https://accessiblestudyhub.in/account.html</loc></url>
   <url><loc>https://accessiblestudyhub.in/blog.html</loc></url>
   <url><loc>https://accessiblestudyhub.in/categories.html</loc></url>
   <url><loc>https://accessiblestudyhub.in/contactus.html</loc></url>
@@ -53,14 +51,11 @@
   <url><loc>https://accessiblestudyhub.in/course-vibe-coding.html</loc></url>
   <url><loc>https://accessiblestudyhub.in/course-wordpress-complete.html</loc></url>
   <url><loc>https://accessiblestudyhub.in/courses.html</loc></url>
-  <url><loc>https://accessiblestudyhub.in/deleteaccount.html</loc></url>
   <url><loc>https://accessiblestudyhub.in/downloadtheapp.html</loc></url>
-  <url><loc>https://accessiblestudyhub.in/enrolment.html</loc></url>
   <url><loc>https://accessiblestudyhub.in/</loc></url>
   <url><loc>https://accessiblestudyhub.in/internship.html</loc></url>
   <url><loc>https://accessiblestudyhub.in/privacypolicy.html</loc></url>
   <url><loc>https://accessiblestudyhub.in/registrations.html</loc></url>
-  <url><loc>https://accessiblestudyhub.in/search.html</loc></url>
   <url><loc>https://accessiblestudyhub.in/termsandconditions.html</loc></url>
   <url><loc>https://accessiblestudyhub.in/workshop.html</loc></url>
 </urlset>

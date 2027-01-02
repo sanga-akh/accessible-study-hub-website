@@ -146,7 +146,7 @@ onAuthStateChanged(auth, function (user) {
     isAdmin = results[2] === true;
     var shared = window.ASH && window.ASH.resolveAccountType;
     var type = shared ? shared(account, staff) : (account.accountType || 'personal');
-    var expected = (type === 'instructor') ? 'instructor' : (type === 'student' ? 'student' : 'personal');
+    var expected = (type === 'instructor') ? 'instructor' : ((type === 'student' || type === 'volunteer_scribe') ? 'student' : 'personal');
     if (pageKind !== expected) { showWrongDoor(type); return; }
     if (pageKind === 'instructor') { showInstructor(user, account, staff); return; }
     showMember(user, account);
