@@ -391,6 +391,10 @@ function wireSearch(input) {
 
 function csvCell(value) {
   var clean = String(value === null || value === undefined ? '' : value).replace(/\s+/g, ' ').trim();
+  // A cell that starts with = + - or @ is a formula to a spreadsheet, so a
+  // course title beginning with a minus sign would run as one. The apostrophe
+  // makes it text, and it is quoted so the apostrophe is not stripped.
+  if (/^[=+\-@\t\r]/.test(clean)) { return '"\'' + clean.replace(/"/g, '""') + '"'; }
   if (/[",\n]/.test(clean)) { return '"' + clean.replace(/"/g, '""') + '"'; }
   return clean;
 }
