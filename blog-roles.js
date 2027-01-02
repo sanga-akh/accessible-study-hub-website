@@ -5,10 +5,9 @@
  * write to everyone else whatever the page shows. This only decides whether to
  * offer the form at all.
  *
- * Three documents grant it, exactly as the rule reads them:
+ * Two documents grant it here, which is what this page offers:
  *   admins/{uid} exists                      an admin, and the owner is one
  *   staff/{uid}.role == 'moderator'          a moderator
- *   users/{uid}.role == 'admin'              an admin granted on the user record
  * An instructor is not in that list. A teacher writes courses, not posts.
  *
  * A read that fails counts as no: the vault of permissions is the database, and
