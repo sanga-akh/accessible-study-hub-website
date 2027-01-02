@@ -25,7 +25,7 @@
 <meta name="twitter:description" content="The courses you teach, their prices and whether they are listed, and the learners enrolled on each one.">
 <meta name="twitter:image" content="https://accessiblestudyhub.in/share.png">
 <meta name="robots" content="noindex, follow">
-<link rel="stylesheet" href="styles.css?v=f3047ec48b">
+<link rel="stylesheet" href="styles.css?v=ca3fdf419c">
 
 <script>
 /* Applied before the page paints, so a saved choice never flashes the wrong
@@ -195,6 +195,14 @@
           <p id="courses-summary" data-hi="कोर्स गिने जा रहे हैं।">Counting the courses.</p>
           <p><button type="button" id="courses-refresh" class="button" data-hi="फिर से पढ़ें">Refresh</button></p>
           <p class="dash-table-caption" id="courses-table-caption" data-hi="आपके कोर्स, उनका समूह, स्तर, क़ीमतें और सूची में होने की हालत।">Your courses, with their group, level, prices and whether they are listed.</p>
+          <div class="table-tools">
+            <p class="form-field">
+              <label for="courses-search" data-hi="इन पंक्तियों में खोजें">Search these rows</label>
+              <input type="search" id="courses-search" data-filters="courses-body" autocomplete="off">
+            </p>
+            <p class="dash-table-caption" id="courses-search-status" role="status"></p>
+            <p><button type="button" class="button secondary" data-csv="courses-table" data-csv-name="my-courses.csv" data-hi="CSV में डाउनलोड करें">Download as CSV</button></p>
+          </div>
           <div class="table-scroll" role="region" aria-labelledby="courses-table-caption" tabindex="0">
             <table id="courses-table" class="dash-table" aria-labelledby="courses-table-caption">
             <thead>
@@ -302,6 +310,14 @@
           <h2 id="requests-panel-title" data-hi="आपके अनुरोध">Your requests</h2>
           <p id="requests-summary" data-hi="अनुरोध पढ़े जा रहे हैं।">Reading your requests.</p>
           <p class="dash-table-caption" id="requests-table-caption" data-hi="आपके भेजे अनुरोध, नए पहले।">The requests you have sent, newest first.</p>
+          <div class="table-tools">
+            <p class="form-field">
+              <label for="requests-search" data-hi="इन पंक्तियों में खोजें">Search these rows</label>
+              <input type="search" id="requests-search" data-filters="requests-body" autocomplete="off">
+            </p>
+            <p class="dash-table-caption" id="requests-search-status" role="status"></p>
+            <p><button type="button" class="button secondary" data-csv="requests-table" data-csv-name="my-course-requests.csv" data-hi="CSV में डाउनलोड करें">Download as CSV</button></p>
+          </div>
           <div class="table-scroll" role="region" aria-labelledby="requests-table-caption" tabindex="0">
             <table id="requests-table" class="dash-table" aria-labelledby="requests-table-caption">
               <thead>
@@ -384,6 +400,14 @@
             </select>
           </div>
           <p class="dash-table-caption" id="enrolments-table-caption" data-hi="चुने हुए कोर्स के दाख़िले, नए पहले।">The enrolments for the chosen course, newest first.</p>
+          <div class="table-tools">
+            <p class="form-field">
+              <label for="enrolments-search" data-hi="इन पंक्तियों में खोजें">Search these rows</label>
+              <input type="search" id="enrolments-search" data-filters="enrolments-body" autocomplete="off">
+            </p>
+            <p class="dash-table-caption" id="enrolments-search-status" role="status"></p>
+            <p><button type="button" class="button secondary" data-csv="enrolments-table" data-csv-name="enrolments.csv" data-hi="CSV में डाउनलोड करें">Download as CSV</button></p>
+          </div>
           <div class="table-scroll" role="region" aria-labelledby="enrolments-table-caption" tabindex="0">
             <table id="enrolments-table" class="dash-table" aria-labelledby="enrolments-table-caption">
             <thead>
@@ -529,10 +553,10 @@
       <p><button type="button" class="secondary" id="a11y-reset" data-hi="सब सामान्य करें">Reset these settings</button></p>
       <p id="a11y-status" role="status"></p>
     </section>
-<script src="site.js?v=f3047ec48b"></script>
-<script type="module" src="site-auth.js?v=f3047ec48b"></script>
+<script src="site.js?v=ca3fdf419c"></script>
+<script type="module" src="site-auth.js?v=ca3fdf419c"></script>
 
-<script type="module" src="dashboard.js?v=f3047ec48b"></script>
-<script type="module" src="dash-shell.js?v=f3047ec48b"></script>
+<script type="module" src="dashboard.js?v=ca3fdf419c"></script>
+<script type="module" src="dash-shell.js?v=ca3fdf419c"></script>
 </body>
 </html>

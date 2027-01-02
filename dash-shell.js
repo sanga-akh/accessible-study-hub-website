@@ -20,6 +20,10 @@ function byId(id) { return document.getElementById(id); }
 function text(node, value) { if (node) { node.textContent = value; } }
 function announce(message) { text(byId('dash-status'), message); }
 
+/* The search boxes register their filter here so the count beside each box can
+   be rewritten whenever the rows change, not only when someone types. */
+var searchAppliers = [];
+
 /* ---------------------------------------------------------------- the app shell
 
    Doc 4 turns the two member dashboards into a sidebar-and-tabs workspace. The
@@ -173,6 +177,10 @@ function syncEmptyStates() {
 
 function updateCounts() {
   syncEmptyStates();
+  // A search box opened before the rows arrived would otherwise keep saying
+  // "0 rows" over a full table: the count beside it is written from the rows,
+  // so it is rewritten whenever the rows change.
+  if (searchAppliers) { searchAppliers.forEach(function (apply) { apply(); }); }
   // The instructor and admin pages hold tables, not lists: a course, an
   // enrolment or a request is a row there. Whichever shape the page has, the
   // number on screen is the number of real rows, read from the page itself.
@@ -369,6 +377,7 @@ function wireSearch(input) {
   };
   input.addEventListener('input', apply);
   input.addEventListener('search', apply);
+  searchAppliers.push(apply);
   apply();
 }
 
