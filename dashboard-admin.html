@@ -24,7 +24,7 @@
 <meta name="twitter:description" content="Course requests from instructors, waiting for your decision.">
 <meta name="twitter:image" content="https://accessiblestudyhub.in/share.png">
 <meta name="robots" content="noindex">
-<link rel="stylesheet" href="styles.css?v=a7380ab274">
+<link rel="stylesheet" href="styles.css?v=66b32ab1c2">
 
 <script>
 /* Applied before the page paints, so a saved choice never flashes the wrong
@@ -239,6 +239,17 @@
             </p>
           </form>
           <p id="accounts-empty" hidden data-hi="अभी कोई खाता मंज़ूरी का इंतज़ार नहीं कर रहा।">No account is waiting for approval.</p>
+
+          <h3 id="account-detail-title" data-hi="खाते की जानकारी">Account details</h3>
+          <form id="account-search-form" class="dash-form" role="search">
+            <div class="form-field">
+              <label for="account-search" data-hi="ईमेल पते या मोबाइल नंबर से खोजिए">Find an account by email address or mobile number</label>
+              <input type="search" id="account-search" autocomplete="off" maxlength="200">
+            </div>
+            <p><button type="submit" data-hi="खोजिए">Find</button></p>
+          </form>
+          <p id="account-detail-status" role="status"></p>
+          <dl id="account-detail" class="account-facts" hidden></dl>
         </section>
 
         <section class="dash-panel" id="messages-panel" aria-labelledby="panel-messages-title">
@@ -264,7 +275,7 @@
         </section>
       </div>
 
-      <script type="module" src="dashboard-admin.js?v=a7380ab274"></script>
+      <script type="module" src="dashboard-admin.js?v=66b32ab1c2"></script>
   </div>
 </main>
 <footer class="site-footer">
@@ -323,8 +334,8 @@
       <p><button type="button" class="secondary" id="a11y-reset" data-hi="सब सामान्य करें">Reset these settings</button></p>
       <p id="a11y-status" role="status"></p>
     </section>
-<script src="site.js?v=a7380ab274"></script>
-<script type="module" src="site-auth.js?v=a7380ab274"></script>
+<script src="site.js?v=66b32ab1c2"></script>
+<script type="module" src="site-auth.js?v=66b32ab1c2"></script>
 
 </body>
 </html>

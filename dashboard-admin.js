@@ -371,8 +371,12 @@ function renderPendingAccounts() {
   body.innerHTML = '';
   pendingAccounts.forEach(function (row) {
     var tr = document.createElement('tr');
-    var name = make('th', null, row.name || '');
+    var name = make('th');
     name.setAttribute('scope', 'row');
+    var open = make('button', 'link-button', row.name || row.email || '');
+    open.type = 'button';
+    open.addEventListener('click', function () { openAccount(row.id); });
+    name.appendChild(open);
     tr.appendChild(name);
     tr.appendChild(make('td', null, row.email || ''));
     tr.appendChild(make('td', null, row.mobile || ''));
@@ -474,6 +478,89 @@ function saveRejectAccount(event) {
     announce(say('That account could not be rejected just now. Try again in a minute.',
                  'यह खाता अभी नामंज़ूर नहीं हो सका। एक मिनट बाद दोबारा कोशिश कीजिए।'));
     if (window.console && console.warn) { console.warn('reject failed', error && error.code ? error.code : error); }
+  });
+}
+
+var ACCOUNT_FIELDS = [
+  ['name', 'Name', 'नाम'],
+  ['email', 'Email', 'ईमेल'],
+  ['mobile', 'Mobile', 'मोबाइल'],
+  ['gender', 'Gender', 'लिंग'],
+  ['dob', 'Date of birth', 'जन्म तिथि'],
+  ['country', 'Country', 'देश'],
+  ['countryName', 'Country name', 'देश का नाम'],
+  ['state', 'State', 'राज्य'],
+  ['accountType', 'Account type', 'खाते का प्रकार'],
+  ['accountStatus', 'Account status', 'खाते की स्थिति'],
+  ['createdAt', 'Signed up', 'कब जुड़े']
+];
+
+function showAccountDetail(record, id) {
+  var list = byId('account-detail');
+  var status = byId('account-detail-status');
+  if (!list) { return; }
+  list.innerHTML = '';
+  var shown = 0;
+  ACCOUNT_FIELDS.forEach(function (field) {
+    var value = record[field[0]];
+    if (value === undefined || value === null || value === '') { return; }
+    var term = document.createElement('dt');
+    term.textContent = say(field[1], field[2]);
+    var def = document.createElement('dd');
+    def.textContent = field[0] === 'createdAt' ? formatDate(value) : String(value);
+    list.appendChild(term);
+    list.appendChild(def);
+    shown += 1;
+  });
+  list.hidden = shown === 0;
+  if (status) {
+    status.textContent = shown
+      ? say('Showing the account ' + (record.name || record.email || id) + '.',
+            'खाता दिख रहा है: ' + (record.name || record.email || id) + '।')
+      : say('No details are saved against that account.', 'उस खाते के साथ कोई जानकारी सहेजी नहीं है।');
+  }
+}
+
+function openAccount(uid) {
+  return getDoc(doc(db, 'users', uid)).then(function (snap) {
+    if (!snap.exists()) {
+      var status = byId('account-detail-status');
+      if (status) { status.textContent = say('That account has no details saved.', 'उस खाते की कोई जानकारी सहेजी नहीं है।'); }
+      return;
+    }
+    showAccountDetail(snap.data() || {}, uid);
+  }).catch(function (error) {
+    var status = byId('account-detail-status');
+    if (status) { status.textContent = say('That account could not be read just now.', 'वह खाता अभी पढ़ा नहीं जा सका।'); }
+    if (window.console && console.warn) { console.warn('account detail failed', error && error.code ? error.code : error); }
+  });
+}
+
+function findAccount(event) {
+  event.preventDefault();
+  var box = byId('account-search');
+  var status = byId('account-detail-status');
+  var term = box ? box.value.trim() : '';
+  if (!term) {
+    if (status) { status.textContent = say('Type an email address or a mobile number first.', 'पहले ईमेल पता या मोबाइल नंबर लिखिए।'); }
+    return;
+  }
+  if (status) { status.textContent = say('Looking for that account.', 'वह खाता खोजा जा रहा है।'); }
+  var byEmail = getDocs(query(collection(db, 'users'), where('email', '==', term)));
+  var byMobile = getDocs(query(collection(db, 'users'), where('mobile', '==', term)));
+  Promise.all([byEmail, byMobile]).then(function (results) {
+    var hit = null;
+    results.forEach(function (snapshot) { snapshot.forEach(function (item) { if (!hit) { hit = { id: item.id, data: item.data() || {} }; } }); });
+    if (!hit) {
+      if (status) { status.textContent = say('No account has that email address or mobile number.', 'उस ईमेल पते या मोबाइल नंबर से कोई खाता नहीं मिला।'); }
+      var list = byId('account-detail');
+      if (list) { list.hidden = true; list.innerHTML = ''; }
+      return;
+    }
+    showAccountDetail(hit.data, hit.id);
+  }).catch(function (error) {
+    if (status) { status.textContent = say('The account could not be found just now.', 'खाता अभी नहीं मिला।'); }
+    if (window.console && console.warn) { console.warn('account search failed', error && error.code ? error.code : error); }
   });
 }
 
@@ -623,6 +710,8 @@ onAuthStateChanged(auth, function (user) {
       loadPendingAccounts().then(function () { announce(say('The accounts are up to date.', 'खाते ताज़ा हैं।')); });
     });
   }
+  var accountSearch = byId('account-search-form');
+  if (accountSearch) { accountSearch.addEventListener('submit', findAccount); }
   var rejectForm = byId('account-reject-form');
   if (rejectForm) { rejectForm.addEventListener('submit', saveRejectAccount); }
   var rejectCancel = byId('account-reject-cancel');
