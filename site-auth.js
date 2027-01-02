@@ -293,17 +293,6 @@ function prefill(account) {
   });
 }
 
-/* Sign up in the menu points at account.html#create, so the page opens on the
-   create form rather than the sign-in form. */
-if (panel && window.location.hash === '#create') {
-  var createSection = document.getElementById('account-create-section');
-  var signinSection = document.getElementById('account-signin-section');
-  if (createSection && signinSection) {
-    createSection.hidden = false;
-    signinSection.hidden = true;
-  }
-}
-
 /* After a sign-in the person goes to their own dashboard, as the second change
    instruction asks. The account panel stays reachable from the menu, so this is
    not a trap: My account still opens account.html, which holds the profile and
@@ -911,6 +900,12 @@ function focusTarget() {
   }
   if (window.location.hash === '#account') {
     openPanel(window.ASH_ACCOUNT ? null : 'signin-email');
+  }
+  if (window.location.hash === '#create') {
+    showSection('create');
+    var firstField = document.getElementById('create-full');
+    if (firstField) { firstField.focus(); }
+    return;
   }
 }
 
