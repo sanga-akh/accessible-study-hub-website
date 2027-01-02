@@ -920,6 +920,12 @@ onAuthStateChanged(auth, function (user) {
   } else {
     showSignedOut();
   }
+  /* A course page opens for an account and stays shut for everyone else. Only
+     a page that carries the gate is touched; every other page keeps its own
+     class list. */
+  if (document.getElementById('course-gate')) {
+    document.documentElement.classList.toggle('course-locked', !user);
+  }
   focusTarget();
 });
 

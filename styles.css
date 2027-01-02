@@ -1071,3 +1071,7 @@ img, svg, video, iframe { max-width: 100%; }
 .dob-part { display: flex; flex-direction: column; gap: var(--space-1); }
 .dob-part label { font-weight: 500; }
 .dob-part input { max-width: 6rem; }
+
+.course-gate { display: none; }
+.course-locked .course-gate { display: block; }
+.course-locked #course-body { display: none; }
