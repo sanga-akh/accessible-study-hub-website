@@ -958,6 +958,59 @@ img, svg, video, iframe { max-width: 100%; }
 .proof-band { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 1px; background: var(--border); border: 1px solid var(--border); border-radius: 10px; overflow: hidden; }
 .proof-band li { margin: 0; padding: var(--space-3) var(--space-4); background: var(--surface, #fff); font-weight: 600; line-height: 1.35; }
 .proof-stamp { margin: var(--space-2) 0 0; font-size: 0.9rem; color: var(--muted); }
+
+/* ---------- The app shell: the dashboards after sign-in (Doc 4) ----------
+   Two columns on a desktop: a sidebar of tabs and one workspace that shows a
+   single panel at a time. Every colour is a token, so light, dark and high
+   contrast come from the theme blocks and nothing here needs its own theme.
+   The panels are hidden with the `hidden` attribute, which keeps the inactive
+   ones out of the browse order for NVDA and JAWS as well as off the screen. */
+.ash-app-shell { display: grid; grid-template-columns: 15.5rem minmax(0, 1fr); gap: var(--space-5); align-items: start; margin: var(--space-4) 0 var(--space-6); }
+.ash-sidebar { border: 1px solid var(--card-border); background: var(--card); border-radius: var(--radius); padding: var(--space-3); }
+.ash-sidebar-brand { margin: 0; font-weight: 500; }
+.ash-role-pill, .ash-badge { display: inline-block; border: 1px solid var(--card-border); border-radius: 999px; padding: 0.125rem var(--space-2); font-size: var(--label-large); color: var(--muted); background: var(--surface); }
+.ash-tab-list { list-style: none; margin: var(--space-3) 0 0; padding: 0; display: grid; gap: var(--space-1); }
+.ash-tab { display: block; width: 100%; min-height: 44px; text-align: left; background: transparent; border: 1px solid transparent; border-radius: var(--radius); padding: var(--space-2) var(--space-3); font: inherit; font-size: var(--body-medium); color: var(--on-surface); cursor: pointer; }
+.ash-tab:hover { background: var(--card-high); }
+.ash-tab[aria-current="page"] { background: var(--primary-container); color: var(--on-primary-container); border-color: var(--card-border); font-weight: 600; }
+.ash-sidebar-foot { border-top: 1px solid var(--divider); margin-top: var(--space-3); padding-top: var(--space-3); display: grid; gap: var(--space-2); }
+.ash-sidebar-foot .button, .ash-sidebar-foot a { min-height: 44px; display: inline-flex; align-items: center; justify-content: center; }
+.ash-workspace { min-width: 0; }
+.ash-topbar { display: flex; align-items: center; flex-wrap: wrap; gap: var(--space-3); border: 1px solid var(--card-border); background: var(--card); border-radius: var(--radius); padding: var(--space-2) var(--space-3); margin: 0 0 var(--space-4); }
+.ash-topbar h2 { margin: 0; font-size: var(--title-large); }
+.ash-topbar-spacer { flex: 1 1 auto; }
+.ash-drawer-toggle { display: none; min-height: 44px; }
+.ash-avatar { display: inline-flex; align-items: center; justify-content: center; width: 2.5rem; height: 2.5rem; border-radius: 999px; border: 1px solid var(--card-border); background: var(--primary-container); color: var(--on-primary-container); font-weight: 600; }
+.ash-panel-heading { margin: var(--space-4) 0 var(--space-2); font-size: var(--headline-small); }
+.ash-stat-strip { list-style: none; display: grid; grid-template-columns: repeat(auto-fit, minmax(11rem, 1fr)); gap: var(--space-3); margin: var(--space-4) 0; padding: 0; }
+.ash-stat { border: 1px solid var(--card-border); background: var(--card); border-radius: var(--radius); padding: var(--space-3); }
+.ash-stat-label { margin: 0; color: var(--muted); font-size: var(--label-large); }
+.ash-stat-value { margin: var(--space-1) 0 0; font-size: var(--headline-small); font-weight: 600; }
+.ash-card { border: 1px solid var(--card-border); background: var(--card); border-radius: var(--radius); padding: var(--space-4); margin: 0 0 var(--space-3); }
+.ash-card h3 { margin: 0 0 var(--space-2); font-size: var(--title-medium); }
+.ash-card p:last-child { margin-bottom: 0; }
+.ash-list, .dash-list { list-style: none; margin: 0; padding: 0; display: grid; gap: var(--space-2); }
+.ash-list > li, .dash-list > li { border: 1px solid var(--card-border); border-radius: var(--radius); background: var(--surface); padding: var(--space-3); }
+.ash-list .ash-item-title { margin: 0 0 var(--space-1); font-weight: 600; }
+.ash-list .ash-item-meta { margin: 0; color: var(--muted); font-size: var(--body-medium); }
+.ash-empty-state { border: 1px dashed var(--outline); border-radius: var(--radius); padding: var(--space-4); background: var(--surface); }
+.ash-empty-state p { margin: 0 0 var(--space-2); }
+.ash-actions { list-style: none; display: flex; flex-wrap: wrap; gap: var(--space-2); margin: var(--space-2) 0 0; padding: 0; }
+.ash-actions .button, .ash-actions a { min-height: 44px; display: inline-flex; align-items: center; }
+.ash-setting-group { border-top: 1px solid var(--divider); padding-top: var(--space-3); margin-top: var(--space-3); }
+.ash-setting-group:first-of-type { border-top: 0; padding-top: 0; margin-top: 0; }
+.ash-choice-row { display: flex; flex-wrap: wrap; gap: var(--space-2); margin: var(--space-2) 0 0; padding: 0; list-style: none; }
+.ash-choice-row button { min-height: 44px; }
+.ash-choice-row button[aria-pressed="true"] { background: var(--primary-container); color: var(--on-primary-container); border-color: var(--card-border); font-weight: 600; }
+
+/* Below 56rem the shell is one column and the sidebar becomes a drawer the
+   Menu button opens. The sidebar is only hidden when the script itself has set
+   data-open="false", so a page whose script did not run still shows its tabs. */
+@media (max-width: 56rem) {
+  .ash-app-shell { grid-template-columns: minmax(0, 1fr); }
+  .ash-drawer-toggle { display: inline-flex; align-items: center; }
+  .ash-sidebar[data-open="false"] { display: none; }
+}
 @media (max-width: 60em) { .proof-band { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
 @media (max-width: 30em) { .proof-band { grid-template-columns: minmax(0, 1fr); } }
 .proof-list { list-style: none; margin: var(--space-3) 0; padding: 0; display: flex; flex-wrap: wrap; gap: var(--space-2) var(--space-4); }

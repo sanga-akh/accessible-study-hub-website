@@ -25,7 +25,7 @@
 <meta name="twitter:description" content="The courses you are enrolled in, the work you have sent, and the registrations you have made from this website.">
 <meta name="twitter:image" content="https://accessiblestudyhub.in/share.png">
 <meta name="robots" content="noindex, follow">
-<link rel="stylesheet" href="styles.css?v=6ec372cdca">
+<link rel="stylesheet" href="styles.css?v=a139c0eb37">
 
 <script>
 /* Applied before the page paints, so a saved choice never flashes the wrong
@@ -103,42 +103,196 @@
 
       <p class="dash-status" id="dash-status" role="status" data-hi="डैशबोर्ड तैयार हो रहा है।">Loading the dashboard.</p>
 
-      <section class="dash-gate" id="dash-signed-out" hidden aria-labelledby="dash-signed-out-title">
+      <section class="dash-gate ash-card" id="dash-signed-out" hidden aria-labelledby="dash-signed-out-title">
         <h2 id="dash-signed-out-title" data-hi="साइन इन करें">Sign in</h2>
         <p data-hi="यह पेज आपके खाते के साथ खुलता है। पहले साइन इन कीजिए, फिर यहाँ वापस आइए।">This page opens with your account. Sign in first, then come back here.</p>
-        <p><a href="account.html" data-hi="साइन इन करें या खाता बनाएँ">Sign in or create an account</a></p>
+        <p><a class="button" href="account.html" data-hi="साइन इन करें या खाता बनाएँ">Sign in or create an account</a></p>
       </section>
 
-      <section class="dash-gate" id="dash-wrong-door" hidden aria-labelledby="dash-wrong-door-title">
+      <section class="dash-gate ash-card" id="dash-wrong-door" hidden aria-labelledby="dash-wrong-door-title">
         <h2 id="dash-wrong-door-title" data-hi="यह विद्यार्थी डैशबोर्ड है">This is the student dashboard</h2>
         <p id="dash-wrong-door-text" data-hi="यह विद्यार्थी डैशबोर्ड है। आपका डैशबोर्ड दूसरा है।">This is the student dashboard. Your dashboard is a different one.</p>
-        <p><a id="dash-wrong-door-link" href="dashboard-personal.html" data-hi="अपने डैशबोर्ड पर जाएँ">Go to your dashboard</a></p>
+        <p><a class="button" id="dash-wrong-door-link" href="dashboard-personal.html" data-hi="अपने डैशबोर्ड पर जाएँ">Go to your dashboard</a></p>
       </section>
 
       <div id="dash-content" hidden>
-        <section class="dash-panel" aria-labelledby="panel-courses-title">
-          <h2 id="panel-courses-title" data-hi="आपके कोर्स">Your courses</h2>
-          <p id="panel-courses-empty" hidden data-hi="आपने अभी कोई कोर्स नहीं लिया है। सारे कोर्स कोर्स पेज पर हैं।">You are not enrolled in any course yet. The courses are on the Courses page.</p>
-          <ul id="panel-courses-list" class="dash-list" role="list"></ul>
-        </section>
+        <div class="ash-app-shell">
+          <aside class="ash-sidebar" id="dash-sidebar" aria-labelledby="dash-sidebar-title">
+            <p class="ash-sidebar-brand" id="dash-sidebar-title" data-hi="विद्यार्थी पोर्टल">Student portal</p>
+            <span class="ash-role-pill" data-hi="विद्यार्थी खाता">Student account</span>
+            <nav aria-label="Dashboard sections" data-aria-hi="डैशबोर्ड के भाग">
+              <ul class="ash-tab-list" role="list">
+                <li><button type="button" class="ash-tab" data-tab-button="overview" aria-current="page" data-hi="डैशबोर्ड">Dashboard</button></li>
+                <li><button type="button" class="ash-tab" data-tab-button="courses" data-hi="मेरे कोर्स">My courses</button></li>
+                <li><button type="button" class="ash-tab" data-tab-button="assignments" data-hi="असाइनमेंट">Assignments</button></li>
+                <li><button type="button" class="ash-tab" data-tab-button="registrations" data-hi="रजिस्ट्रेशन">Registrations</button></li>
+                <li><button type="button" class="ash-tab" data-tab-button="certificates" data-hi="प्रमाणपत्र">Certificates</button></li>
+                <li><button type="button" class="ash-tab" data-tab-button="schedule" data-hi="क्लास और सूचनाएँ">Schedule and notices</button></li>
+                <li><button type="button" class="ash-tab" data-tab-button="profile" data-hi="प्रोफ़ाइल">Profile</button></li>
+                <li><button type="button" class="ash-tab" data-tab-button="settings" data-hi="सेटिंग">Settings</button></li>
+              </ul>
+            </nav>
+            <div class="ash-sidebar-foot">
+              <a class="button secondary" href="index.html" data-hi="वेबसाइट पर वापस">Back to the website</a>
+              <button type="button" class="button" id="dash-signout" data-hi="साइन आउट करें">Sign out</button>
+            </div>
+          </aside>
 
-        <section class="dash-panel" aria-labelledby="panel-work-title">
-          <h2 id="panel-work-title" data-hi="आपका भेजा हुआ काम">Your assignments</h2>
-          <p id="panel-work-empty" hidden data-hi="आपने अभी कोई काम नहीं भेजा है।">You have not sent any work yet.</p>
-          <ul id="panel-work-list" class="dash-list" role="list"></ul>
-        </section>
+          <div class="ash-workspace">
+            <div class="ash-topbar">
+              <button type="button" class="button secondary ash-drawer-toggle" id="dash-drawer-toggle" aria-expanded="true" aria-controls="dash-sidebar" data-hi="मेन्यू">Menu</button>
+              <h2 id="dash-active-title" data-hi="डैशबोर्ड">Dashboard</h2>
+              <span class="ash-topbar-spacer"></span>
+              <span class="ash-avatar" id="dash-avatar" aria-hidden="true">&#8212;</span>
+              <span class="visually-hidden" id="dash-who"></span>
+            </div>
 
-        <section class="dash-panel" aria-labelledby="panel-regs-title">
-          <h2 id="panel-regs-title" data-hi="आपके रजिस्ट्रेशन">Your registrations</h2>
-          <p id="panel-regs-empty" hidden data-hi="आपने इस वेबसाइट से अभी कोई रजिस्ट्रेशन नहीं भेजा है।">You have not sent a registration from this website yet.</p>
-          <ul id="panel-regs-list" class="dash-list" role="list"></ul>
-        </section>
+            <section data-tab-panel="overview" aria-labelledby="panel-overview-title">
+              <h2 class="ash-panel-heading" id="panel-overview-title" tabindex="-1" data-hi="आपका डैशबोर्ड">Your dashboard</h2>
+              <div class="ash-card">
+                <h3 id="dash-greeting" data-hi="वापसी पर स्वागत है">Welcome back</h3>
+                <p id="dash-greeting-line" data-hi="यहाँ आपके कोर्स, आपका काम और आपके रजिस्ट्रेशन एक जगह दिखते हैं।">Your courses, your work and your registrations, in one place.</p>
+              </div>
+              <ul class="ash-stat-strip" role="list" aria-label="Your totals" data-aria-hi="आपके कुल">
+                <li class="ash-stat">
+                  <p class="ash-stat-label" data-hi="कोर्स">Courses</p>
+                  <p class="ash-stat-value" id="kpi-courses">0</p>
+                </li>
+                <li class="ash-stat">
+                  <p class="ash-stat-label" data-hi="भेजा हुआ काम">Work sent</p>
+                  <p class="ash-stat-value" id="kpi-work">0</p>
+                </li>
+                <li class="ash-stat">
+                  <p class="ash-stat-label" data-hi="रजिस्ट्रेशन">Registrations</p>
+                  <p class="ash-stat-value" id="kpi-regs">0</p>
+                </li>
+                <li class="ash-stat">
+                  <p class="ash-stat-label" data-hi="खाते की स्थिति">Account</p>
+                  <p class="ash-stat-value" id="kpi-account" data-hi="चालू">Active</p>
+                </li>
+              </ul>
+              <div class="ash-card">
+                <h3 id="continue-learning" data-hi="सीखना जारी रखें">Continue learning</h3>
+                <p id="dash-continue-line" data-hi="आपका पहला कोर्स यहाँ दिखेगा। अभी सारे कोर्स देखिए।">Your first course will show here. For now, browse the catalogue.</p>
+                <ul class="ash-actions" role="list">
+                  <li><a class="button" id="dash-continue-link" href="courses.html" data-hi="सारे कोर्स देखें">Browse all courses</a></li>
+                  <li><a class="button secondary" href="#courses" data-tab-link="courses" data-hi="मेरे कोर्स देखें">See my courses</a></li>
+                </ul>
+              </div>
+              <div class="ash-card">
+                <h3 id="go-straight-there" data-hi="सीधे कहाँ जाएँ">Go straight there</h3>
+                <ul class="ash-actions" role="list">
+                  <li><a class="button secondary" href="#assignments" data-tab-link="assignments" data-hi="असाइनमेंट">Assignments</a></li>
+                  <li><a class="button secondary" href="#registrations" data-tab-link="registrations" data-hi="रजिस्ट्रेशन">Registrations</a></li>
+                  <li><a class="button secondary" href="#settings" data-tab-link="settings" data-hi="सुगमता की सेटिंग">Accessibility settings</a></li>
+                  <li><a class="button secondary" href="contactus.html" data-hi="टीम से संपर्क">Contact the team</a></li>
+                </ul>
+              </div>
+            </section>
 
-        <section class="dash-panel" aria-labelledby="panel-account-title">
-          <h2 id="panel-account-title" data-hi="आपका खाता">Your account</h2>
-          <p><a href="account.html" data-hi="प्रोफ़ाइल और साइन आउट">Your profile and Sign out</a></p>
-          <p id="panel-account-type"></p>
-        </section>
+            <section data-tab-panel="courses" aria-labelledby="panel-courses-title" hidden>
+              <h2 class="ash-panel-heading" id="panel-courses-title" tabindex="-1" data-hi="आपके कोर्स">Your courses</h2>
+              <p class="ash-empty-state" id="panel-courses-empty" hidden data-hi="आपने अभी कोई कोर्स नहीं लिया है। सारे कोर्स कोर्स पेज पर हैं।">You are not enrolled in any course yet. The courses are on the Courses page.</p>
+              <ul id="panel-courses-list" class="ash-list" role="list"></ul>
+            </section>
+
+            <section data-tab-panel="assignments" aria-labelledby="panel-work-title" hidden>
+              <h2 class="ash-panel-heading" id="panel-work-title" tabindex="-1" data-hi="आपका भेजा हुआ काम">Your assignments</h2>
+              <p class="ash-empty-state" id="panel-work-empty" hidden data-hi="आपने अभी कोई काम नहीं भेजा है।">You have not sent any work yet.</p>
+              <ul id="panel-work-list" class="ash-list" role="list"></ul>
+            </section>
+
+            <section data-tab-panel="registrations" aria-labelledby="panel-regs-title" hidden>
+              <h2 class="ash-panel-heading" id="panel-regs-title" tabindex="-1" data-hi="आपके रजिस्ट्रेशन">Your registrations</h2>
+              <p class="ash-empty-state" id="panel-regs-empty" hidden data-hi="आपने इस वेबसाइट से अभी कोई रजिस्ट्रेशन नहीं भेजा है।">You have not sent a registration from this website yet.</p>
+              <ul id="panel-regs-list" class="ash-list" role="list"></ul>
+            </section>
+
+            <section data-tab-panel="certificates" aria-labelledby="panel-certificates-title" hidden>
+              <h2 class="ash-panel-heading" id="panel-certificates-title" tabindex="-1" data-hi="प्रमाणपत्र">Certificates</h2>
+              <div class="ash-card">
+                <p data-hi="इस खाते पर अभी कोई प्रमाणपत्र दर्ज नहीं है।">No certificate is listed on this account yet.</p>
+                <p data-hi="हर कोर्स का आकलन उसी कोर्स के पेज पर लिखा है, और उसी में बताया है कि कोर्स पूरा होने पर क्या मिलता है।">Each course page's assessment section says what that course asks for and what it gives at the end.</p>
+                <ul class="ash-actions" role="list">
+                  <li><a class="button secondary" href="courses.html" data-hi="कोर्स के पेज देखें">Open the course pages</a></li>
+                </ul>
+              </div>
+            </section>
+
+            <section data-tab-panel="schedule" aria-labelledby="panel-schedule-title" hidden>
+              <h2 class="ash-panel-heading" id="panel-schedule-title" tabindex="-1" data-hi="क्लास और सूचनाएँ">Schedule and notices</h2>
+              <div class="ash-card">
+                <h3 id="your-class-time" data-hi="आपकी क्लास का समय">Your class time</h3>
+                <p data-hi="इस पेज पर अभी आपकी क्लास का समय नहीं दिखता। समय आपके कोर्स के पेज पर लिखा है, और रजिस्ट्रेशन के बाद टीम आपसे संपर्क करके समय तय करती है।">Your class time is not shown on this page yet. It is written on your course page, and the team confirms it with you after you register.</p>
+                <ul class="ash-actions" role="list">
+                  <li><a class="button secondary" href="#courses" data-tab-link="courses" data-hi="अपने कोर्स खोलें">Open your courses</a></li>
+                </ul>
+              </div>
+              <div class="ash-card">
+                <h3 id="notices" data-hi="सूचनाएँ">Notices</h3>
+                <p data-hi="अभी कोई सूचना नहीं है।">There is no notice for you right now.</p>
+              </div>
+            </section>
+
+            <section data-tab-panel="profile" aria-labelledby="panel-account-title" hidden>
+              <h2 class="ash-panel-heading" id="panel-account-title" tabindex="-1" data-hi="आपका खाता">Your account</h2>
+              <div class="ash-card">
+                <h3 id="panel-profile-name" data-hi="नाम">Name</h3>
+                <p id="panel-profile-email" data-hi="ईमेल">Email</p>
+                <p id="panel-account-type"></p>
+                <ul class="ash-actions" role="list">
+                  <li><a class="button" href="account.html" data-hi="प्रोफ़ाइल और साइन आउट">Your profile and Sign out</a></li>
+                </ul>
+              </div>
+            </section>
+
+            <section data-tab-panel="settings" aria-labelledby="panel-settings-title" hidden>
+              <h2 class="ash-panel-heading" id="panel-settings-title" tabindex="-1" data-hi="सेटिंग">Settings</h2>
+              <div class="ash-card">
+                <h3 id="display-and-accessibility" data-hi="दिखावट और सुगमता">Display and accessibility</h3>
+                <div class="ash-setting-group">
+                  <p id="dash-theme-label" data-hi="रंग">Colour</p>
+                  <ul class="ash-choice-row" role="list" aria-labelledby="dash-theme-label">
+                    <li><button type="button" class="button secondary" data-theme-choice="light" data-hi="हल्का">Light</button></li>
+                    <li><button type="button" class="button secondary" data-theme-choice="dark" data-hi="गहरा">Dark</button></li>
+                    <li><button type="button" class="button secondary" data-theme-choice="contrast" data-hi="अधिक कंट्रास्ट">High contrast</button></li>
+                  </ul>
+                </div>
+                <div class="ash-setting-group">
+                  <p id="dash-text-label" data-hi="अक्षरों का आकार">Text size</p>
+                  <ul class="ash-choice-row" role="list" aria-labelledby="dash-text-label">
+                    <li><button type="button" class="button secondary" data-text-choice="normal" data-hi="सामान्य">Normal</button></li>
+                    <li><button type="button" class="button secondary" data-text-choice="large" data-hi="बड़ा">Larger</button></li>
+                    <li><button type="button" class="button secondary" data-text-choice="largest" data-hi="सबसे बड़ा">Largest</button></li>
+                  </ul>
+                </div>
+                <div class="ash-setting-group">
+                  <p id="dash-spacing-label" data-hi="लिखाई का फैलाव">Text spacing</p>
+                  <ul class="ash-choice-row" role="list" aria-labelledby="dash-spacing-label">
+                    <li><button type="button" class="button secondary" data-spacing-choice="normal" data-hi="सामान्य">Normal</button></li>
+                    <li><button type="button" class="button secondary" data-spacing-choice="wide" data-hi="खुला">Wide</button></li>
+                  </ul>
+                </div>
+              </div>
+              <div class="ash-card">
+                <h3 id="language" data-hi="भाषा">Language</h3>
+                <p data-hi="भाषा ऊपर की पट्टी में भी बदली जा सकती है।">The language can also be changed in the bar at the top of the page.</p>
+                <ul class="ash-choice-row" role="list" aria-labelledby="panel-settings-title">
+                  <li><button type="button" class="button secondary" data-set-lang="en" lang="en">English</button></li>
+                  <li><button type="button" class="button secondary" data-set-lang="hi" lang="hi">हिंदी</button></li>
+                </ul>
+              </div>
+              <div class="ash-card">
+                <h3 id="account" data-hi="खाता">Account</h3>
+                <ul class="ash-actions" role="list">
+                  <li><a class="button secondary" href="deleteaccount.html" data-hi="खाता हटाएँ">Delete this account</a></li>
+                  <li><a class="button secondary" href="account.html" data-hi="खाते की सेटिंग">Account settings</a></li>
+                </ul>
+                <p><button type="button" class="button" id="dash-signout-2" data-hi="साइन आउट करें">Sign out</button></p>
+              </div>
+            </section>
+          </div>
+        </div>
       </div>
   </div>
 </main>
@@ -198,9 +352,9 @@
       <p><button type="button" class="secondary" id="a11y-reset" data-hi="सब सामान्य करें">Reset these settings</button></p>
       <p id="a11y-status" role="status"></p>
     </section>
-<script src="site.js?v=6ec372cdca"></script>
-<script type="module" src="site-auth.js?v=6ec372cdca"></script>
+<script src="site.js?v=a139c0eb37"></script>
+<script type="module" src="site-auth.js?v=a139c0eb37"></script>
 
-<script type="module" src="dashboard.js?v=6ec372cdca"></script>
+<script type="module" src="dashboard.js?v=a139c0eb37"></script>
 </body>
 </html>
