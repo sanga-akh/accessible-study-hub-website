@@ -356,6 +356,127 @@ function loadReports() {
   });
 }
 
+var pendingAccounts = [];
+var rejectingUid = '';
+
+function accountTypeWord(type) {
+  if (type === 'instructor') { return say('Instructor', 'प्रशिक्षक'); }
+  if (type === 'organization') { return say('Organisation', 'संस्था'); }
+  return say('Personal', 'व्यक्तिगत');
+}
+
+function renderPendingAccounts() {
+  var body = byId('accounts-body');
+  if (!body) { return; }
+  body.innerHTML = '';
+  pendingAccounts.forEach(function (row) {
+    var tr = document.createElement('tr');
+    var name = make('th', null, row.name || '');
+    name.setAttribute('scope', 'row');
+    tr.appendChild(name);
+    tr.appendChild(make('td', null, row.email || ''));
+    tr.appendChild(make('td', null, row.mobile || ''));
+    tr.appendChild(make('td', null, accountTypeWord(row.accountType)));
+    tr.appendChild(make('td', null, formatDate(row.createdAt)));
+    var cell = make('td');
+    var approve = make('button', 'button', say('Approve', 'मंज़ूर कीजिए'));
+    approve.type = 'button';
+    approve.addEventListener('click', function () { approveAccount(row.id, row.name); });
+    var reject = make('button', 'button secondary', say('Reject', 'नामंज़ूर कीजिए'));
+    reject.type = 'button';
+    reject.addEventListener('click', function () { openRejectAccount(row.id, row.name); });
+    cell.appendChild(approve);
+    cell.appendChild(document.createTextNode(' '));
+    cell.appendChild(reject);
+    tr.appendChild(cell);
+    body.appendChild(tr);
+  });
+  var empty = byId('accounts-empty');
+  if (empty) { empty.hidden = pendingAccounts.length > 0; }
+  text(byId('accounts-summary'), pendingAccounts.length
+    ? say(pendingAccounts.length + (pendingAccounts.length === 1 ? ' account waiting.' : ' accounts waiting.'),
+          pendingAccounts.length + ' खाते इंतज़ार में।')
+    : say('No account is waiting for approval.', 'अभी कोई खाता मंज़ूरी का इंतज़ार नहीं कर रहा।'));
+}
+
+function loadPendingAccounts() {
+  var body = byId('accounts-body');
+  if (!body) { return Promise.resolve(); }
+  return getDocs(query(collection(db, 'users'), where('accountStatus', '==', 'pending'))).then(function (snapshot) {
+    pendingAccounts = [];
+    snapshot.forEach(function (item) { pendingAccounts.push(Object.assign({ id: item.id }, item.data() || {})); });
+    pendingAccounts.sort(function (a, b) {
+      var ta = a.createdAt && a.createdAt.toMillis ? a.createdAt.toMillis() : 0;
+      var tb = b.createdAt && b.createdAt.toMillis ? b.createdAt.toMillis() : 0;
+      return tb - ta;
+    });
+    renderPendingAccounts();
+  }).catch(function (error) {
+    text(byId('accounts-summary'), say('The accounts could not be read just now.',
+                                       'खाते अभी पढ़े नहीं जा सके।'));
+    if (window.console && console.warn) { console.warn('accounts failed', error && error.code ? error.code : error); }
+  });
+}
+
+function approveAccount(uid, name) {
+  return updateDoc(doc(db, 'users', uid), {
+    accountStatus: 'active',
+    approvedAt: serverTimestamp(),
+    approvedBy: auth.currentUser ? auth.currentUser.uid : ''
+  }).then(function () {
+    announce(say('Approved: ' + (name || 'the account') + '.', 'मंज़ूर किया गया: ' + (name || 'खाता') + '।'));
+    return loadPendingAccounts();
+  }).catch(function (error) {
+    announce(say('That account could not be approved just now. Try again in a minute.',
+                 'यह खाता अभी मंज़ूर नहीं हो सका। एक मिनट बाद दोबारा कोशिश कीजिए।'));
+    if (window.console && console.warn) { console.warn('approve failed', error && error.code ? error.code : error); }
+  });
+}
+
+function openRejectAccount(uid, name) {
+  rejectingUid = uid;
+  var form = byId('account-reject-form');
+  if (!form) { return; }
+  text(byId('account-reject-who'), say('Reject this account: ' + (name || '') + '.', 'इस खाते को नामंज़ूर कीजिए: ' + (name || '') + '।'));
+  hide(byId('account-reject-error'));
+  var reason = byId('account-reject-reason');
+  if (reason) { reason.value = ''; }
+  form.hidden = false;
+  if (reason) { reason.focus(); }
+}
+
+function closeRejectAccount() {
+  rejectingUid = '';
+  var form = byId('account-reject-form');
+  if (form) { form.hidden = true; }
+}
+
+function saveRejectAccount(event) {
+  event.preventDefault();
+  if (!rejectingUid) { return; }
+  var reason = byId('account-reject-reason');
+  var why = reason ? reason.value.trim() : '';
+  if (!why) {
+    var box = byId('account-reject-error');
+    if (box) { box.textContent = say('Type the reason, so the person knows why.', 'कारण लिखिए ताकि व्यक्ति को पता हो क्यों।'); box.hidden = false; box.focus(); }
+    return;
+  }
+  updateDoc(doc(db, 'users', rejectingUid), {
+    accountStatus: 'rejected',
+    approvalReason: why,
+    approvedAt: serverTimestamp(),
+    approvedBy: auth.currentUser ? auth.currentUser.uid : ''
+  }).then(function () {
+    announce(say('Rejected, with the reason saved.', 'नामंज़ूर किया गया, कारण सहेजा गया।'));
+    closeRejectAccount();
+    return loadPendingAccounts();
+  }).catch(function (error) {
+    announce(say('That account could not be rejected just now. Try again in a minute.',
+                 'यह खाता अभी नामंज़ूर नहीं हो सका। एक मिनट बाद दोबारा कोशिश कीजिए।'));
+    if (window.console && console.warn) { console.warn('reject failed', error && error.code ? error.code : error); }
+  });
+}
+
 function loadMessages() {
   var body = byId('messages-body');
   if (!body) { return Promise.resolve(); }
@@ -477,7 +598,7 @@ onAuthStateChanged(auth, function (user) {
   isAdmin(db, user.uid).then(function (allowed) {
     if (!allowed) { wrongDoor(); return; }
     show(byId('dash-content'));
-    return loadRequests().then(loadReports).then(loadMessages).then(function () {
+    return loadRequests().then(loadReports).then(loadMessages).then(loadPendingAccounts).then(function () {
       announce(say('Dashboard loaded.', 'डैशबोर्ड खुल गया।'));
     });
   }).catch(function (error) {
@@ -495,6 +616,17 @@ onAuthStateChanged(auth, function (user) {
       loadRequests().then(function () { announce(say('The requests are up to date.', 'अनुरोध ताज़ा हैं।')); });
     });
   }
+  var accountsRefresh = byId('accounts-refresh');
+  if (accountsRefresh) {
+    accountsRefresh.addEventListener('click', function () {
+      announce(say('Reading the accounts.', 'खाते पढ़े जा रहे हैं।'));
+      loadPendingAccounts().then(function () { announce(say('The accounts are up to date.', 'खाते ताज़ा हैं।')); });
+    });
+  }
+  var rejectForm = byId('account-reject-form');
+  if (rejectForm) { rejectForm.addEventListener('submit', saveRejectAccount); }
+  var rejectCancel = byId('account-reject-cancel');
+  if (rejectCancel) { rejectCancel.addEventListener('click', closeRejectAccount); }
   var messagesRefresh = byId('messages-refresh');
   if (messagesRefresh) {
     messagesRefresh.addEventListener('click', function () {

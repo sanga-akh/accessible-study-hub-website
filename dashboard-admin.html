@@ -24,7 +24,7 @@
 <meta name="twitter:description" content="Course requests from instructors, waiting for your decision.">
 <meta name="twitter:image" content="https://accessiblestudyhub.in/share.png">
 <meta name="robots" content="noindex">
-<link rel="stylesheet" href="styles.css?v=88ebf81a36">
+<link rel="stylesheet" href="styles.css?v=a7380ab274">
 
 <script>
 /* Applied before the page paints, so a saved choice never flashes the wrong
@@ -206,6 +206,41 @@
           <p id="reports-empty" data-hi="अभी कोई रिपोर्ट नहीं है।">No reports have been sent.</p>
         </section>
 
+        <section class="dash-panel" id="accounts-panel" aria-labelledby="panel-accounts-title">
+          <h2 id="panel-accounts-title" data-hi="मंज़ूरी का इंतज़ार करते खाते">Accounts waiting for approval</h2>
+          <p id="accounts-summary" data-hi="खाते पढ़े जा रहे हैं।">Reading the accounts.</p>
+          <p><button type="button" id="accounts-refresh" class="button" data-hi="फिर से पढ़ें">Refresh</button></p>
+          <p class="dash-table-caption" id="accounts-table-caption" data-hi="इंस्ट्रक्टर और संस्था के खाते जो मंज़ूरी का इंतज़ार कर रहे हैं, नए पहले।">Instructor and organisation accounts waiting for approval, newest first.</p>
+          <div class="table-scroll" role="region" aria-labelledby="accounts-table-caption" tabindex="0">
+            <table id="accounts-table" class="dash-table" aria-labelledby="accounts-table-caption">
+              <thead>
+                <tr>
+                  <th scope="col" data-hi="नाम">Name</th>
+                  <th scope="col" data-hi="ईमेल">Email</th>
+                  <th scope="col" data-hi="मोबाइल">Mobile</th>
+                  <th scope="col" data-hi="खाते का प्रकार">Account type</th>
+                  <th scope="col" data-hi="कब जुड़े">Signed up</th>
+                  <th scope="col" data-hi="काम">Action</th>
+                </tr>
+              </thead>
+              <tbody id="accounts-body"></tbody>
+            </table>
+          </div>
+          <form id="account-reject-form" class="dash-form" hidden>
+            <p class="error-summary" id="account-reject-error" role="alert" tabindex="-1" hidden></p>
+            <p id="account-reject-who" data-hi="इस खाते को नामंज़ूर कीजिए:">Reject this account:</p>
+            <div class="form-field">
+              <label for="account-reject-reason" data-hi="कारण, जो व्यक्ति को दिखेगा">Reason, which the person will see</label>
+              <textarea id="account-reject-reason" rows="3" maxlength="400" required></textarea>
+            </div>
+            <p>
+              <button type="submit" data-hi="नामंज़ूर कीजिए">Reject</button>
+              <button type="button" class="secondary" id="account-reject-cancel" data-hi="रद्द कीजिए">Cancel</button>
+            </p>
+          </form>
+          <p id="accounts-empty" hidden data-hi="अभी कोई खाता मंज़ूरी का इंतज़ार नहीं कर रहा।">No account is waiting for approval.</p>
+        </section>
+
         <section class="dash-panel" id="messages-panel" aria-labelledby="panel-messages-title">
           <h2 id="panel-messages-title" data-hi="संपर्क फ़ॉर्म के संदेश">Messages from the contact form</h2>
           <p id="messages-summary" data-hi="संदेश पढ़े जा रहे हैं।">Reading the messages.</p>
@@ -229,7 +264,7 @@
         </section>
       </div>
 
-      <script type="module" src="dashboard-admin.js?v=88ebf81a36"></script>
+      <script type="module" src="dashboard-admin.js?v=a7380ab274"></script>
   </div>
 </main>
 <footer class="site-footer">
@@ -288,8 +323,8 @@
       <p><button type="button" class="secondary" id="a11y-reset" data-hi="सब सामान्य करें">Reset these settings</button></p>
       <p id="a11y-status" role="status"></p>
     </section>
-<script src="site.js?v=88ebf81a36"></script>
-<script type="module" src="site-auth.js?v=88ebf81a36"></script>
+<script src="site.js?v=a7380ab274"></script>
+<script type="module" src="site-auth.js?v=a7380ab274"></script>
 
 </body>
 </html>
