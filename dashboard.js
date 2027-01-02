@@ -165,9 +165,31 @@ var courseTitlesBySlug = {};
 
 function showInstructor(user, account, staff) {
   closeAllGates();
-  if (account.accountStatus === 'pending') {
+  /* Only an active account may use the dashboard. Anything else - pending,
+     rejected, or a value this page has never heard of - keeps it shut, so an
+     account can never fall through to the dashboard by being set to a state
+     the page does not know. Each state says its own sentence. */
+  var status = account.accountStatus || 'active';
+  if (status !== 'active') {
     show(gates.pending);
-    announce(say('Your instructor account is waiting for approval.', 'आपका प्रशिक्षक खाता मंज़ूरी का इंतज़ार कर रहा है।'));
+    var gateTitle = byId('dash-pending-title');
+    var gateText = gateTitle && gateTitle.nextElementSibling ? gateTitle.nextElementSibling : null;
+    if (status === 'rejected') {
+      var reason = account.approvalReason || '';
+      if (gateTitle) {
+        gateTitle.textContent = say('Your instructor account was not approved', 'आपका प्रशिक्षक खाता मंज़ूर नहीं हुआ');
+        gateTitle.setAttribute('data-hi', 'आपका प्रशिक्षक खाता मंज़ूर नहीं हुआ');
+      }
+      if (gateText) {
+        gateText.textContent = reason
+          ? say('Reason given: ' + reason, 'कारण बताया गया: ' + reason)
+          : say('Write to accessiblestudyhub@gmail.com if you think this is wrong.',
+                'अगर आपको लगता है कि यह ग़लत है, तो accessiblestudyhub@gmail.com पर लिखिए।');
+      }
+      announce(say('Your instructor account was not approved.', 'आपका प्रशिक्षक खाता मंज़ूर नहीं हुआ।'));
+    } else {
+      announce(say('Your instructor account is waiting for approval.', 'आपका प्रशिक्षक खाता मंज़ूरी का इंतज़ार कर रहा है।'));
+    }
     if (heading) { heading.focus(); }
     return;
   }
