@@ -444,7 +444,7 @@ function updateBar(account) {
       sayBoth(loginLink, 'My account', 'मेरा खाता');
     } else {
       loginLink.setAttribute('href', 'account.html');
-      sayBoth(loginLink, 'Login', 'लॉगिन');
+      sayBoth(loginLink, 'Log in', 'लॉग इन करें');
     }
   }
   updateDashboardLink(account);
@@ -452,11 +452,11 @@ function updateBar(account) {
     if (account) {
       signupLink.setAttribute('href', 'account.html');
       signupLink.setAttribute('data-signout', 'true');
-      sayBoth(signupLink, 'Sign out', 'साइन आउट करें');
+      sayBoth(signupLink, 'Log out', 'लॉग आउट करें');
     } else {
       signupLink.setAttribute('href', 'account.html#create');
       signupLink.removeAttribute('data-signout');
-      sayBoth(signupLink, 'Sign up', 'साइन अप');
+      sayBoth(signupLink, 'Create an account', 'खाता बनाइए');
     }
   }
 }

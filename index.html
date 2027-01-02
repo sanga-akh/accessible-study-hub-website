@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title data-hi="एक्सेसिबल स्टडी हब - स्क्रीन रीडर के साथ सीखिए">Accessible Study Hub - Learn with a screen reader</title>
-<meta name="description" content="Accessible Study Hub teaches screen reader and keyboard skills to blind, low vision and disabled learners in India: 45 courses, live or recorded." data-hi="Accessible Study Hub भारत में दृष्टिबाधित और कम दृष्टि वाले शिक्षार्थियों के लिए सीखने का मंच है, जो स्क्रीन रीडर और कीबोर्ड से चलाने के लिए बनाया गया है।">
+<meta name="description" content="Accessible Study Hub teaches computer skills to blind, low vision and disabled learners in India: 45 courses, live or recorded, with the screen reader on from the first lesson." data-hi="Accessible Study Hub भारत में दृष्टिबाधित और कम दृष्टि वाले शिक्षार्थियों के लिए सीखने का मंच है, जो स्क्रीन रीडर और कीबोर्ड से चलाने के लिए बनाया गया है।">
 <meta name="referrer" content="strict-origin-when-cross-origin">
 <link rel="canonical" href="https://accessiblestudyhub.in/">
 <link rel="icon" href="favicon.svg" type="image/svg+xml">
@@ -13,7 +13,7 @@
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="Accessible Study Hub">
 <meta property="og:title" content="Accessible Study Hub - Learn with a screen reader">
-<meta property="og:description" content="Accessible Study Hub teaches screen reader and keyboard skills to blind, low vision and disabled learners in India: 45 courses, live or recorded.">
+<meta property="og:description" content="Accessible Study Hub teaches computer skills to blind, low vision and disabled learners in India: 45 courses, live or recorded, with the screen reader on from the first lesson.">
 <meta property="og:url" content="https://accessiblestudyhub.in/">
 <meta property="og:image" content="https://accessiblestudyhub.in/share.png">
 <meta property="og:image:alt" content="Accessible Study Hub: learn with a screen reader, from basics to mastery">
@@ -21,7 +21,7 @@
 <meta property="og:image:height" content="630">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:title" content="Accessible Study Hub - Learn with a screen reader">
-<meta name="twitter:description" content="Accessible Study Hub teaches screen reader and keyboard skills to blind, low vision and disabled learners in India: 45 courses, live or recorded.">
+<meta name="twitter:description" content="Accessible Study Hub teaches computer skills to blind, low vision and disabled learners in India: 45 courses, live or recorded, with the screen reader on from the first lesson.">
 <meta name="twitter:image" content="https://accessiblestudyhub.in/share.png">
 <script type="application/ld+json">
 {
@@ -75,7 +75,6 @@
 </head>
 <body>
 <a class="skip-link" href="#main" data-hi="मुख्य सामग्री पर जाएँ">Skip to main content</a>
-<a class="skip-link skip-link-second" href="#site-search" data-hi="खोज पर जाएँ">Skip to search</a>
 <section class="utility-bar" aria-label="Language and accessibility" data-aria-hi="भाषा और सुगमता">
   <div class="wrap utility-inner">
     <div class="lang-switch">
@@ -91,27 +90,22 @@
 <header class="site-header">
   <div class="wrap">
     <div class="header-top">
-    <p class="site-name"><a href="index.html"><img src="logo.svg" alt="Accessible Study Hub" width="335" height="36"></a></p>
-    <a class="button secondary header-search" href="search.html" data-hi="खोजें">Search</a>
-    <button type="button" id="menu-toggle" class="menu-toggle" aria-expanded="true" aria-controls="main-menu" data-hi="मेन्यू">Menu</button>
+      <p class="site-name"><a href="index.html"><img src="logo.svg" alt="Accessible Study Hub" width="335" height="36"></a></p>
+      <button type="button" id="menu-toggle" class="menu-toggle" aria-expanded="false" aria-controls="main-menu" data-hi="मेन्यू">Menu</button>
     </div>
     <nav aria-label="Main" data-aria-hi="मुख्य मेन्यू">
-      <div id="main-menu" class="menu-panel">
-          <ul class="nav-list" role="list">
-        <li><a href="index.html" aria-current="page" data-hi="होम">Home</a></li>
-        <li><a href="courses.html" data-hi="कोर्स">Courses</a></li>
-        <li><a href="registrations.html" data-hi="रजिस्ट्रेशन">Registrations</a></li>
-        <li><a href="workshop.html" data-hi="वर्कशॉप">Workshops</a></li>
-        <li><a href="categories.html" data-hi="श्रेणियाँ">Categories</a></li>
-        <li><a href="blog.html" data-hi="ब्लॉग">Blog</a></li>
-        <li><a href="account.html" id="menu-login" data-hi="लॉगिन">Login</a></li>
-        <li><a href="account.html#create" id="menu-signup" data-hi="साइन अप">Sign up</a></li>
-        <li><a href="aboutus.html" data-hi="हमारे बारे में">About us</a></li>
-        <li><a href="contactus.html" data-hi="संपर्क करें">Contact us</a></li>
-        <li id="menu-dashboard" hidden><a href="account.html" data-hi="डैशबोर्ड">Dashboard</a></li>
-          </ul>
-
-      <div class="header-row-two">
+      <div id="main-menu" class="menu-panel" hidden>
+        <ul class="nav-list" role="list">
+          <li><a href="index.html" aria-current="page" data-hi="होम">Home</a></li>
+          <li><a href="courses.html" data-hi="कोर्स">Courses</a></li>
+          <li><a href="workshop.html" data-hi="वर्कशॉप">Workshops</a></li>
+          <li><a href="internship.html" data-hi="इंटर्नशिप">Internships</a></li>
+          <li><a href="contactus.html" data-hi="संपर्क करें">Contact us</a></li>
+          <li><a href="privacypolicy.html" data-hi="गोपनीयता नीति">Privacy policy</a></li>
+          <li id="menu-login-item"><a href="account.html" id="menu-login" data-hi="लॉग इन करें">Log in</a></li>
+          <li id="menu-signup-item"><a href="account.html#create" id="menu-signup" data-hi="खाता बनाइए">Create an account</a></li>
+          <li id="menu-dashboard" hidden><a href="account.html" data-hi="डैशबोर्ड">Dashboard</a></li>
+        </ul>
         <form class="site-search" role="search" action="search.html" method="get" aria-label="Search this site" data-aria-hi="इस साइट में खोजें">
           <label class="site-search-label" for="site-search" data-hi="इस साइट में खोजें">Search this site</label>
           <div class="site-search-row">
@@ -120,221 +114,51 @@
           </div>
         </form>
       </div>
-      </div>
     </nav>
   </div>
 </header>
 <p id="lang-status" class="visually-hidden" role="status"></p>
 <main id="main" tabindex="-1">
   <div class="wrap">
-            <div class="page-header">
-<h1 data-hi="भारत में दृष्टिबाधित और कम दृष्टि वाले सीखने वालों के लिए कंप्यूटर कोर्स">Computer courses for blind and low-vision learners in India</h1>
-      <p class="tagline" data-hi="JAWS, NVDA, Microsoft Office, डेटा, AI और बहुत कुछ सीखिए, अपनी गति से, और आख़िर में सर्टिफ़िकेट पाइए।">Learn JAWS, NVDA, Microsoft Office, data, AI and more, at your own pace, with a certificate at the end.</p>
-      <p class="lead" data-hi="हर पेज, हर कोर्स और हर फ़ॉर्म स्क्रीन रीडर और कीबोर्ड से चलने के लिए बना है, और कोर्स पूरे भारत में ऑनलाइन पढ़ाए जाते हैं।">Every page, course and form is built to be used with a screen reader and a keyboard, and the courses are taught online across India.</p>
-            </div>
-<p class="price-line" data-hi="कोर्स ₹500 से शुरू। रजिस्टर करने में लगभग दो मिनट लगते हैं।">Courses from ₹500. Registering takes about two minutes.</p>
-      <div class="proof-band-block">
-        <ul class="proof-band" role="list">
-          <li data-hi="अप्रैल 2021 से 4,500 से ज़्यादा लोग">More than 4,500 learners since April 2021</li>
-          <li data-hi="45 खुले सिलेबस, नौ विषय समूह">45 open syllabi, in nine subject groups</li>
-          <li data-hi="₹500 से ₹10,000 तक, लाइव या रिकॉर्डेड">₹500 to ₹10,000, live or recorded</li>
-          <li data-hi="WCAG 2.2 स्तर AA का लक्ष्य">Built to WCAG 2.2 Level AA</li>
-        </ul>
-        <p class="proof-stamp" data-hi="आँकड़े जनवरी 2027 तक">Figures as of Jan 2027</p>
+      <div class="page-header">
+        <h1 data-hi="Accessible Study Hub में आपका स्वागत है">Welcome to Accessible Study Hub</h1>
+        <p class="tagline" data-hi="भारत में दिव्यांग लोगों के लिए सबसे अच्छी वेबसाइट, और स्क्रीन रीडर से सीखने वालों के लिए सबसे अच्छा ई-लर्निंग प्लेटफ़ॉर्म।">The best website for people with disabilities in India, and the best e-learning platform for learners who work with a screen reader.</p>
+        <p class="lead" data-hi="Accessible Study Hub दृष्टिबाधित, कम दृष्टि वाले और दिव्यांग शिक्षार्थियों को पूरे भारत में ऑनलाइन कंप्यूटर सिखाता है, अंग्रेज़ी और हिंदी में, पहली क्लास से स्क्रीन रीडर चालू और कीबोर्ड से काम करते हुए।">Accessible Study Hub teaches computer skills to blind, low-vision and disabled learners across India, online, in English and in Hindi, with the screen reader on and the keyboard doing the work from the first lesson.</p>
       </div>
 
       <div class="button-row">
-        <a class="button" href="courses.html" data-hi="सभी 45 कोर्स और उनकी कीमतें देखिए">See the 45 courses and their prices</a>
-        <a class="button secondary" href="https://youtube.com/@accessiblestudyhub" rel="noopener" data-hi="YouTube पर हमें फ़ॉलो कीजिए, 97 मुफ़्त वीडियो">Follow us on YouTube, 97 free videos</a>
+        <a class="button" id="home-login" href="account.html" data-hi="लॉग इन करें">Log in</a>
+        <a class="button secondary" id="home-register" href="account.html#create" data-hi="रजिस्टर करें">Register</a>
       </div>
 
-      <section class="section" aria-labelledby="by-need-heading">
-        <h2 id="by-need-heading" data-hi="आपको किस चीज़ की ज़रूरत है, वहीं से शुरू कीजिए">Start by what you need</h2>
-        <p data-hi="चार रास्ते। हर कार्ड कोर्स पेज को उसी समूह के साथ खोलता है, और उस लिंक को कॉपी कर किसी को भेजा भी जा सकता है।">Four ways in. Each card opens the Courses page with that group already chosen, and the link can be copied and sent to someone.</p>
-        <ul class="card-grid role-grid" role="list">
-          <li class="role-card">
-            <h3 id="total-beginner" data-hi="पहली बार कंप्यूटर चलाने वाले">Total beginner</h3>
-            <p data-hi="कभी कंप्यूटर नहीं चलाया? मशीन से शुरू कीजिए: उसे चालू करना, कीबोर्ड और डेस्कटॉप।">Never used a computer? Start at the machine itself: switching it on, the keyboard and the desktop.</p>
-            <ul class="role-links" role="list">
-            <li><a href="courses.html?group=computer-basics" data-hi="कंप्यूटर बेसिक्स">Computer Basics, 2 courses</a></li>
-            </ul>
-          </li>
-          <li class="role-card">
-            <h3 id="screen-reader-user" data-hi="स्क्रीन रीडर इस्तेमाल करने वाले">Screen reader user</h3>
-            <p data-hi="JAWS, NVDA या TalkBack पहले से इस्तेमाल करते हैं? स्क्रीन रीडर को और गहराई से सीखिए, अपनी गति से।">Already using JAWS, NVDA or TalkBack? Go further with the screen reader itself, at your own pace.</p>
-            <ul class="role-links" role="list">
-            <li><a href="courses.html?group=screen-readers-and-accessibility" data-hi="स्क्रीन रीडर और सुगम्यता">Screen readers, 4 courses</a></li>
-            </ul>
-          </li>
-          <li class="role-card">
-            <h3 id="office-and-data-jobs" data-hi="ऑफ़िस और डेटा के काम">Office and data jobs</h3>
-            <p data-hi="नौकरी में सचमुच माँगे जाने वाले हुनर: Word, Excel, Power BI, SQL और Python।">The skills a job actually asks for: Word, Excel, Power BI, SQL and Python.</p>
-            <ul class="role-links" role="list">
-            <li><a href="courses.html?group=microsoft-office" data-hi="Microsoft Office">Microsoft Office, 8 courses</a></li>
-            <li><a href="courses.html?group=data-and-programming" data-hi="डेटा और प्रोग्रामिंग">Data and programming, 8 courses</a></li>
-            </ul>
-          </li>
-          <li class="role-card">
-            <h3 id="ai-and-career-growth" data-hi="AI और करियर">AI and career growth</h3>
-            <p data-hi="AI टूल, और काम के साथ नौकरी और इंटरव्यू का पक्ष।">AI tools, and the job and interview side of the work.</p>
-            <ul class="role-links" role="list">
-            <li><a href="courses.html?group=ai" data-hi="AI">AI, 6 courses</a></li>
-            <li><a href="courses.html?group=career" data-hi="करियर">Career, 4 courses</a></li>
-            </ul>
-          </li>
-        </ul>
+      <section class="section" aria-labelledby="what-the-site-does">
+        <h2 id="what-the-site-does" data-hi="साइट क्या करती है">What the site does</h2>
+        <p data-hi="45 कोर्स नौ विषय समूहों में: स्क्रीन रीडर (JAWS, NVDA और TalkBack), Microsoft Office, कंप्यूटर की बुनियाद, डेटा और प्रोग्रामिंग, AI, डिजिटल मार्केटिंग, फ़ाइनेंस और शेयर बाज़ार, करियर और बिज़नेस। हर कोर्स समूह के साथ लाइव या रिकॉर्डेड चलता है, ₹500 से ₹10,000 तक का है, और आख़िर में सर्टिफ़िकेट देता है।">45 courses in nine subject groups: the screen readers themselves (JAWS, NVDA and TalkBack), Microsoft Office, computer basics, data and programming, AI, digital marketing, finance and the stock market, career skills, and business. Every course runs live with a group or recorded, costs ₹500 to ₹10,000, and ends with a certificate.</p>
+        <p><a href="courses.html" data-hi="सभी 45 कोर्स और उनकी कीमतें देखिए">See all 45 courses and their prices</a></p>
       </section>
 
-      <section class="section" aria-labelledby="start-heading">
-        <h2 id="start-heading" data-hi="यहाँ से शुरू कीजिए">Start here</h2>
-        <p data-hi="शुरुआत करने की तीन आसान जगहें। हर कार्ड बताता है कि कोर्स के बाद आप क्या कर सकेंगे और उसकी क़ीमत क्या है।">Three easy places to begin. Each card says what you will be able to do afterwards and what it costs.</p>
-        <ul class="card-grid" role="list">
-        <li class="course home-card">
-          <h3 id="jaws-mastery"><a href="course-jaws-mastery.html">JAWS Mastery</a></h3>
-            <p class="course-outcome" data-hi="JAWS के साथ Windows को अपने दम पर चलाना।">Operate Windows independently with JAWS.</p>
-            <p class="course-facts-inline"><span data-hi="निपुणता">Mastery</span> · <span data-hi="1.5 महीने">1.5 months</span></p>
-            <p class="course-price"><span class="visually-hidden" data-hi="रुपये ">Rupees </span><span aria-hidden="true" data-hi="रु ">Rs&nbsp;</span>1,000 <span class="price-mode" data-hi="समूह के साथ लाइव">live with a group</span></p>        </li>
-        <li class="course home-card">
-          <h3 id="basic-computer"><a href="course-basic-computer.html">Basic Computer</a></h3>
-            <p class="course-outcome" data-hi="कंप्यूटर को अपने दम पर चलाना, उसे चालू करने से लेकर फ़ाइलें सहेजने तक।">Operate a computer independently, from switching it on to shutting it down.</p>
-            <p class="course-facts-inline"><span data-hi="बुनियादी">Basic</span> · <span data-hi="1.5 महीने">1.5 months</span></p>
-            <p class="course-price"><span class="visually-hidden" data-hi="रुपये ">Rupees </span><span aria-hidden="true" data-hi="रु ">Rs&nbsp;</span>1,500 <span class="price-mode" data-hi="समूह के साथ लाइव">live with a group</span></p>        </li>
-        <li class="course home-card">
-          <h3 id="microsoft-word-basic"><a href="course-microsoft-word-basic.html">Microsoft Word Basic</a></h3>
-            <p class="course-outcome" data-hi="Word का इंटरफ़ेस समझना और उस पर कोई भी कमांड ढूँढना।">Understand the Word interface and find any command on it.</p>
-            <p class="course-facts-inline"><span data-hi="बुनियादी">Basic</span> · <span data-hi="1.5 महीने">1.5 months</span></p>
-            <p class="course-price"><span class="visually-hidden" data-hi="रुपये ">Rupees </span><span aria-hidden="true" data-hi="रु ">Rs&nbsp;</span>1,500 <span class="price-mode" data-hi="समूह के साथ लाइव">live with a group</span></p>        </li>
-        </ul>
-        <p><a href="courses.html" data-hi="सभी 45 कोर्स और उनकी कीमतें देखिए">See the 45 courses and their prices</a></p>
-        <h3 id="browse-by-subject" data-hi="विषय के हिसाब से देखिए">Browse by subject</h3>
-        <ul class="group-links" role="list">
-          <li><a href="courses.html?group=microsoft-office" data-hi="Microsoft Office">Microsoft Office</a> <span class="group-count" data-hi="8 इस समूह में">8 in this group</span></li>
-          <li><a href="courses.html?group=data-and-programming" data-hi="डेटा और प्रोग्रामिंग">Data and Programming</a> <span class="group-count" data-hi="8 इस समूह में">8 in this group</span></li>
-          <li><a href="courses.html?group=computer-basics" data-hi="कंप्यूटर बेसिक्स">Computer Basics</a> <span class="group-count" data-hi="2 इस समूह में">2 in this group</span></li>
-          <li><a href="courses.html?group=screen-readers-and-accessibility" data-hi="स्क्रीन रीडर और सुगम्यता">Screen Readers and Accessibility</a> <span class="group-count" data-hi="4 इस समूह में">4 in this group</span></li>
-          <li><a href="courses.html?group=ai" data-hi="AI">AI</a> <span class="group-count" data-hi="6 इस समूह में">6 in this group</span></li>
-          <li><a href="courses.html?group=digital-marketing-and-earning" data-hi="डिजिटल मार्केटिंग और कमाई">Digital Marketing and Earning</a> <span class="group-count" data-hi="6 इस समूह में">6 in this group</span></li>
-          <li><a href="courses.html?group=finance-and-stock-market" data-hi="फ़ाइनेंस और शेयर बाज़ार">Finance and Stock Market</a> <span class="group-count" data-hi="6 इस समूह में">6 in this group</span></li>
-          <li><a href="courses.html?group=career" data-hi="करियर">Career</a> <span class="group-count" data-hi="4 इस समूह में">4 in this group</span></li>
-          <li><a href="courses.html?group=business" data-hi="व्यवसाय">Business</a> <span class="group-count" data-hi="1 इस समूह में">1 in this group</span></li>
-        </ul>
+      <section class="section" aria-labelledby="how-it-started">
+        <h2 id="how-it-started" data-hi="शुरुआत कैसे हुई">How it started</h2>
+        <p data-hi="अप्रैल 2021 में यह 20 लोगों के एक WhatsApp समूह से शुरू हुआ, जहाँ लोग उस डिजिटल दुनिया की तरकीबें बाँटते थे जो उनके लिए नहीं बनी थी। तब से 4,500 से ज़्यादा लोग जुड़ चुके हैं। इसे विशाल जैन चलाते हैं, जो दृष्टिबाधित हैं और स्क्रीन रीडर से पढ़ाते हैं, और संगाराम चौधरी।">It started in April 2021 as a WhatsApp group of 20 people sharing tips about a digital world that was not built for them. More than 4,500 people have joined since. It is run by Vishal Jain, who is blind and teaches with a screen reader, and Sanga Ram Chaudhary.</p>
       </section>
-
-      <section class="section" aria-labelledby="what-you-get">
-        <h2 id="what-you-get" data-hi="आपको क्या मिलता है">What you get</h2>
-        <ul role="list">
-          <li data-hi="JAWS, NVDA और TalkBack के साथ पढ़ाए जाने वाले कोर्स, शुरुआत से काम के लायक हुनर तक।">Courses taught with JAWS, NVDA and TalkBack, from first steps to work-ready skills.</li>
-          <li><span data-hi="हर पेज, हर कोर्स और हर फ़ॉर्म स्क्रीन रीडर और कीबोर्ड से चलता है, और साइट WCAG 2.2 स्तर AA पर बनी है। ">Every page, course and form works with a screen reader and a keyboard, and the site is built to WCAG 2.2 Level AA. </span><a href="accessibilitystatement.html" data-hi="एक्सेसिबिलिटी स्टेटमेंट पढ़िए">Read the accessibility statement</a><span data-hi="।">.</span></li>
-          <li data-hi="हर सिलेबस खुला है: सभी 45 बिना नाम, ईमेल या फ़ोन नंबर दिए पूरे पढ़े जा सकते हैं।">Every syllabus is open: all 45 can be read in full without giving a name, an email address or a phone number.</li>
-          <li data-hi="एक ही खाता वेबसाइट और Android ऐप में चलता है, और कोर्स 100 प्रतिशत पूरा होने पर ऐप सर्टिफ़िकेट देता है।">One account works on the website and in the Android app, and the app issues your certificate when a course reaches 100 percent.</li>
-        </ul>
-      </section>
-
-
-      <section class="section" aria-labelledby="how-heading">
-        <h2 id="how-heading" data-hi="यह कैसे काम करता है">How it works</h2>
-        <ol>
-          <li data-hi="कोर्स पेज पर कोर्स चुनें और उसका स्तर, अवधि और कीमत देखें।">Choose a course on the Courses page and check its level, its length and its price.</li>
-          <li data-hi="कोर्स पेज पर रजिस्टर कीजिए, लगभग दो मिनट में। खाता बनाना ज़रूरी नहीं।">Register on the course page, in about two minutes. You do not need an account.</li>
-          <li data-hi="अपनी गति से सीखें, कोर्स सामग्री और ऐप में अभ्यास के साथ।">Learn at your own pace, with the course material and the practice in the app.</li>
-          <li data-hi="कोर्स 100 प्रतिशत पूरा होने पर ऐप आपको प्रमाणपत्र देता है।">When a course reaches 100 percent, the app issues your certificate.</li>
-        </ol>
-      </section>
-
-      <section class="section" aria-labelledby="app-heading">
-        <h2 id="app-heading" data-hi="Android ऐप">The Android app</h2>
-        <p data-hi="कोर्स, अभ्यास क्विज़ और ब्लॉग Android के लिए Accessible Study Hub ऐप में हैं। ऐप अभी Google Play पर नहीं है। आप मौजूदा वर्ज़न सीधे आज इंस्टॉल कर सकते हैं, और पब्लिश होने पर यह Google Play पर मिलेगा।">Courses, practice quizzes and the blog live in the Accessible Study Hub app for Android. The app is not on Google Play yet. You can install the current version directly today, and it will be on Google Play once it is published.</p>
-        <div class="button-row">
-          <a class="button secondary" href="downloadtheapp.html" data-hi="ऐप डाउनलोड करें">Download the app</a>
-        </div>
-        <figure class="app-shot">
-          <img src="app-jaws-en.png" data-src-hi="app-jaws-hi.png" width="720" height="800" alt="The top of the JAWS Mastery course page in the Android app: the course name, the level, the length, Available Now, the live and recorded prices and the two format choices." data-alt-hi="Android ऐप में JAWS मास्टरी के कोर्स पेज का ऊपरी हिस्सा: कोर्स का नाम, स्तर, अवधि, अभी उपलब्ध, लाइव और रिकॉर्डेड कीमतें, और दोनों तरीके।">
-          <figcaption>This is a render of the app's own screen at phone size, made from the app's widget tree, not a photograph of a phone. <a href="downloadtheapp.html" data-hi="ऐप डाउनलोड करें और इंस्टॉल करने का तरीका पढ़ें">Download the app and read how to install it</a>.</figcaption>
-        </figure>
-      </section>
-
-      <section class="section" aria-labelledby="whats-new">
-        <h2 id="whats-new" data-hi="नया क्या है">What's new</h2>
-        <div class="update-board" data-aria-tabs>
-          <div class="tablist" role="tablist" aria-label="What's new" data-aria-label-hi="नया क्या है">
-            <button type="button" role="tab" id="tab-new-courses" aria-controls="panel-new-courses" aria-selected="true" data-hi="नए कोर्स">New courses</button>
-            <button type="button" role="tab" id="tab-workshops" aria-controls="panel-workshops" aria-selected="false" tabindex="-1" data-hi="वर्कशॉप">Workshops</button>
-            <button type="button" role="tab" id="tab-site-updates" aria-controls="panel-site-updates" aria-selected="false" tabindex="-1" data-hi="साइट अपडेट">Site updates</button>
-          </div>
-          <div class="tabpanel" role="tabpanel" id="panel-new-courses" aria-labelledby="tab-new-courses" data-active="true" tabindex="0">
-            <p data-hi="नए कोर्स यहाँ उस तारीख़ के साथ आएँगे जिस दिन वे जुड़े। इस बोर्ड के बनने के बाद से कोई कोर्स नहीं जुड़ा है। सभी 45 कोर्स अभी रजिस्ट्रेशन के लिए खुले हैं, हर एक के स्तर, अवधि और फ़ीस के साथ।">New courses appear here with the date they were added. None has been added since this board was built, and all 45 courses are open to register for now, each with its level, its length and its fee.</p>
-            <p><a href="courses.html" data-hi="सभी 45 कोर्स देखिए">See all 45 courses</a></p>
-          </div>
-          <div class="tabpanel" role="tabpanel" id="panel-workshops" aria-labelledby="tab-workshops" data-active="false" tabindex="0">
-            <p data-hi="अभी कोई वर्कशॉप तय नहीं हुई है। जब कोई तय होगी, उसकी तारीख़ के साथ घोषणा यहाँ और वर्कशॉप पेज पर होगी।">No workshop is scheduled yet. When one is scheduled, it will be announced here with its date, and on the Workshops page.</p>
-            <p><a href="workshop.html" data-hi="वर्कशॉप पेज देखिए">See the Workshops page</a></p>
-          </div>
-          <div class="tabpanel" role="tabpanel" id="panel-site-updates" aria-labelledby="tab-site-updates" data-active="false" tabindex="0">
-            <ul role="list" class="update-list">
-              <li><p class="update-line"><span class="update-date">2 Jan 2027</span> <span data-hi="हर पेज अब मुख्य सामग्री के लिंक से शुरू होता है और दूसरा लिंक खोज पर ले जाता है। भाषा और सुगमता के विकल्प हेडर के ऊपर एक पट्टी में हैं।">Every page now opens with a link to the main content and a second link to search, and the language switch and accessibility options sit in a bar above the header.</span></p></li>
-              <li><p class="update-line"><span class="update-date">2 Jan 2027</span> <span data-hi="कोर्स की छँटाई अब लिंक से भेजी जा सकती है: समूह या स्तर चुनने पर वह पेज के पते में जुड़ जाता है, और वही लिंक वैसी ही छँटी हुई सूची खोलता है।">Course filters can be sent as a link: choosing a group or a level writes it into the page address, and the link opens with the same filter.</span></p></li>
-              <li><p class="update-line"><span class="update-date">2 Jan 2027</span> <span data-hi="खोज अब सिर्फ़ कोर्स, वर्कशॉप, ब्लॉग या नीतियों तक सीमित की जा सकती है, ताकि नतीजा खोलने से पहले पता चले कि वह किस तरह का पेज है।">Search can now be limited to courses, workshops, the blog or the policies, so a result says what kind of page it is before you open it.</span></p></li>
-              <li><p class="update-line"><span class="update-date">2 Jan 2027</span> <span data-hi="गोपनीयता नीति और खाता हटाने का पेज अब वेबसाइट के साथ Android ऐप के बारे में भी बताते हैं, जिसमें यह भी शामिल है कि क्या हटता है और क्या प्रकाशित रहता है।">The privacy policy and the account deletion page now describe the Android app as well as the website, including what is deleted and what stays published.</span></p></li>
-              <li><p class="update-line"><span class="update-date">2 Jan 2027</span> <span data-hi="फुटर अब बताता है कि साइट आख़िरी बार कब अद्यतन हुई और सुगमता की समस्या कहाँ बतानी है, और उसमें चारों तरह के लिंक एक ही जगह हैं।">The footer now says when the site was last updated and where to report an accessibility problem, and it carries the four groups of links in one grid.</span></p></li>
-            </ul>
-          </div>
-        </div>
-      </section>
-
-      <section class="section" aria-labelledby="cta-heading">
-        <h2 id="cta-heading" data-hi="सभी कोर्स देखिए">See all the courses</h2>
-        <p data-hi="सभी 45 सिलेबस, हर कोर्स का स्तर, अवधि, लाइव कीमत और रिकॉर्डेड कीमत, बिना कुछ भरे पढ़िए।">All 45 syllabi, with each course's level, length, live price and recorded price, readable without giving anything.</p>
-        <div class="button-row">
-          <a class="button" href="courses.html" data-hi="सभी 45 कोर्स और उनकी कीमतें देखिए">See the 45 courses and their prices</a>
-        </div>
-      </section>
-
   </div>
 </main>
 <footer class="site-footer">
   <div class="wrap">
-    <div class="footer-grid">
-      <div>
-        <h2 id="explore" class="footer-heading" data-hi="देखिए">Explore</h2>
-        <ul role="list" class="footer-links">
-          <li><a href="index.html" data-hi="होम">Home</a></li>
-          <li><a href="courses.html" data-hi="कोर्स">Courses</a></li>
-          <li><a href="categories.html" data-hi="श्रेणियाँ">Categories</a></li>
-          <li><a href="workshop.html" data-hi="वर्कशॉप">Workshops</a></li>
-          <li><a href="blog.html" data-hi="ब्लॉग">Blog</a></li>
-        </ul>
-      </div>
-      <div>
-        <h2 id="your-account" class="footer-heading" data-hi="आपका खाता">Your account</h2>
-        <ul role="list" class="footer-links">
-          <li><a href="account.html" data-hi="लॉग इन">Log in</a></li>
-          <li><a href="account.html#create" data-hi="साइन अप">Sign up</a></li>
-          <li><a href="registrations.html" data-hi="रजिस्ट्रेशन">Registrations</a></li>
-          <li><a href="downloadtheapp.html" data-hi="ऐप डाउनलोड करें">Download the app</a></li>
-        </ul>
-      </div>
-      <div>
-        <h2 id="policies-and-accessibility" class="footer-heading" data-hi="नीति और सुगम्यता">Policies and accessibility</h2>
-        <ul role="list" class="footer-links">
-          <li><a href="accessibilitystatement.html" data-hi="एक्सेसिबिलिटी विवरण">Accessibility Statement</a></li>
-          <li><a href="privacypolicy.html" data-hi="गोपनीयता नीति">Privacy Policy</a></li>
-          <li><a href="termsandconditions.html" data-hi="नियम और शर्तें">Terms and Conditions</a></li>
-          <li><a href="deleteaccount.html" data-hi="अपना खाता मिटाइए">Delete your account</a></li>
-        </ul>
-        <p data-hi="यह साइट WCAG 2.2 स्तर AA को पूरा करने का लक्ष्य रखती है।">This site aims to meet WCAG 2.2 Level AA.</p>
-      </div>
-      <div>
-        <h2 id="connect-and-support" class="footer-heading" data-hi="संपर्क और सहायता">Connect and support</h2>
-        <ul role="list" class="footer-links">
-          <li><a class="footer-email" href="mailto:accessiblestudyhub@gmail.com">accessiblestudyhub@gmail.com</a></li>
-          <li><a href="contactus.html" data-hi="संपर्क करें">Contact us</a></li>
-          <li><a href="https://youtube.com/@accessiblestudyhub" rel="noopener">YouTube<span class="visually-hidden"> <span data-hi="बाहरी साइट">(external site)</span></span></a></li>
-          <li><a href="https://www.linkedin.com/in/vishal-jain-analyst" rel="noopener">LinkedIn<span class="visually-hidden"> <span data-hi="बाहरी साइट">(external site)</span></span></a></li>
-        </ul>
-        <p data-hi="हैदराबाद, तेलंगाना, भारत। भारत भर में ऑनलाइन।">Hyderabad, Telangana, India. Online across India.</p>
-      </div>
-    </div>
-    <p class="footer-stamp"><span data-hi="वेबसाइट का स्वामित्व और रखरखाव Accessible Study Hub, हैदराबाद के पास है। अंतिम अद्यतन: 02 Jan 2027। सुगम्यता की समस्याओं की पुष्टि 24 घंटे में की जाती है।">Website owned and maintained by Accessible Study Hub, Hyderabad. Last updated: 02 Jan 2027. Accessibility issues acknowledged in 24 hours.</span></p>
+    <ul class="footer-links footer-row" role="list">
+      <li><a href="aboutus.html" data-hi="हमारे बारे में">About us</a></li>
+      <li><a href="contactus.html" data-hi="संपर्क करें">Contact us</a></li>
+      <li><a href="downloadtheapp.html" data-hi="ऐप डाउनलोड कीजिए">Download the app</a></li>
+      <li><a href="mailto:accessiblestudyhub@gmail.com" data-hi="ईमेल कीजिए">Email us</a></li>
+      <li><a href="https://www.linkedin.com/in/vishal-jain-analyst" rel="noopener">LinkedIn followers<span class="visually-hidden"> <span data-hi="बाहरी साइट">(external site)</span></span></a></li>
+      <li><a href="https://youtube.com/@accessiblestudyhub" rel="noopener">YouTube followers<span class="visually-hidden"> <span data-hi="बाहरी साइट">(external site)</span></span></a></li>
+    </ul>
+    <ul class="footer-links footer-row" role="list">
+      <li><a href="privacypolicy.html" data-hi="गोपनीयता नीति">Privacy policy</a></li>
+      <li><a href="termsandconditions.html" data-hi="नियम और शर्तें">Terms and conditions</a></li>
+      <li><a href="accessibilitystatement.html" data-hi="सुगमता का विवरण">Accessibility statement</a></li>
+    </ul>
+    <p class="footer-stamp" data-hi="© 2027 Accessible Study Hub, हैदराबाद।">© 2027 Accessible Study Hub, Hyderabad.</p>
   </div>
 </footer>
     <section id="a11y-panel" class="a11y-panel" aria-labelledby="a11y-panel-title" hidden>

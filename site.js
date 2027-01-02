@@ -82,38 +82,42 @@
     }, 2000);
   }
 
-  /* ---------- Menu: one button below 60em, the full menu above it ---------- */
+  /* ---------- Menu: one button at every width ----------
+     The menu is a toggle everywhere now, so the button says what it will do:
+     Menu when closed, Close menu when open, in the language on screen. Escape
+     closes it and leaves the cursor on the button. */
 
   var menuButton = document.getElementById('menu-toggle');
   var menuPanel = document.getElementById('main-menu');
-  var phoneQuery = window.matchMedia('(max-width: 60em)');
+
+  function menuLabel(open) {
+    if (!menuButton) { return; }
+    var hindi = document.documentElement.getAttribute('data-lang') === 'hi';
+    var words = open ? ['Close menu', 'मेन्यू बंद करें'] : ['Menu', 'मेन्यू'];
+    menuButton.setAttribute('data-hi', words[1]);
+    menuButton.textContent = hindi ? words[1] : words[0];
+  }
 
   function setMenuOpen(open) {
     if (!menuButton || !menuPanel) { return; }
     menuButton.setAttribute('aria-expanded', open ? 'true' : 'false');
-    menuPanel.hidden = phoneQuery.matches ? !open : false;
+    menuPanel.hidden = !open;
+    menuLabel(open);
   }
 
   if (menuButton && menuPanel) {
-    setMenuOpen(!phoneQuery.matches);
+    setMenuOpen(false);
 
     menuButton.addEventListener('click', function () {
       setMenuOpen(menuButton.getAttribute('aria-expanded') !== 'true');
     });
 
     document.addEventListener('keydown', function (event) {
-      if (event.key !== 'Escape' || !phoneQuery.matches) { return; }
+      if (event.key !== 'Escape') { return; }
       if (menuButton.getAttribute('aria-expanded') !== 'true') { return; }
       setMenuOpen(false);
       menuButton.focus();
     });
-
-    var onQueryChange = function () { setMenuOpen(!phoneQuery.matches); };
-    if (phoneQuery.addEventListener) {
-      phoneQuery.addEventListener('change', onQueryChange);
-    } else if (phoneQuery.addListener) {
-      phoneQuery.addListener(onQueryChange);
-    }
   }
 
   /* ---------- Search: one field in the menu, one results page ----------

@@ -94,7 +94,6 @@
 </head>
 <body data-course="jaws-mastery">
 <a class="skip-link" href="#main" data-hi="मुख्य सामग्री पर जाएँ">Skip to main content</a>
-<a class="skip-link skip-link-second" href="#site-search" data-hi="खोज पर जाएँ">Skip to search</a>
 <section class="utility-bar" aria-label="Language and accessibility" data-aria-hi="भाषा और सुगमता">
   <div class="wrap utility-inner">
     <div class="lang-switch">
@@ -110,27 +109,22 @@
 <header class="site-header">
   <div class="wrap">
     <div class="header-top">
-    <p class="site-name"><a href="index.html"><img src="logo.svg" alt="Accessible Study Hub" width="335" height="36"></a></p>
-    <a class="button secondary header-search" href="search.html" data-hi="खोजें">Search</a>
-    <button type="button" id="menu-toggle" class="menu-toggle" aria-expanded="true" aria-controls="main-menu" data-hi="मेन्यू">Menu</button>
+      <p class="site-name"><a href="index.html"><img src="logo.svg" alt="Accessible Study Hub" width="335" height="36"></a></p>
+      <button type="button" id="menu-toggle" class="menu-toggle" aria-expanded="false" aria-controls="main-menu" data-hi="मेन्यू">Menu</button>
     </div>
     <nav aria-label="Main" data-aria-hi="मुख्य मेन्यू">
-      <div id="main-menu" class="menu-panel">
-          <ul class="nav-list" role="list">
-        <li><a href="index.html" data-hi="होम">Home</a></li>
-        <li><a href="courses.html" aria-current="page" data-hi="कोर्स">Courses</a></li>
-        <li><a href="registrations.html" data-hi="रजिस्ट्रेशन">Registrations</a></li>
-        <li><a href="workshop.html" data-hi="वर्कशॉप">Workshops</a></li>
-        <li><a href="categories.html" data-hi="श्रेणियाँ">Categories</a></li>
-        <li><a href="blog.html" data-hi="ब्लॉग">Blog</a></li>
-        <li><a href="account.html" id="menu-login" data-hi="लॉगिन">Login</a></li>
-        <li><a href="account.html#create" id="menu-signup" data-hi="साइन अप">Sign up</a></li>
-        <li><a href="aboutus.html" data-hi="हमारे बारे में">About us</a></li>
-        <li><a href="contactus.html" data-hi="संपर्क करें">Contact us</a></li>
-        <li id="menu-dashboard" hidden><a href="account.html" data-hi="डैशबोर्ड">Dashboard</a></li>
-          </ul>
-
-      <div class="header-row-two">
+      <div id="main-menu" class="menu-panel" hidden>
+        <ul class="nav-list" role="list">
+          <li><a href="index.html" data-hi="होम">Home</a></li>
+          <li><a href="courses.html" aria-current="page" data-hi="कोर्स">Courses</a></li>
+          <li><a href="workshop.html" data-hi="वर्कशॉप">Workshops</a></li>
+          <li><a href="internship.html" data-hi="इंटर्नशिप">Internships</a></li>
+          <li><a href="contactus.html" data-hi="संपर्क करें">Contact us</a></li>
+          <li><a href="privacypolicy.html" data-hi="गोपनीयता नीति">Privacy policy</a></li>
+          <li id="menu-login-item"><a href="account.html" id="menu-login" data-hi="लॉग इन करें">Log in</a></li>
+          <li id="menu-signup-item"><a href="account.html#create" id="menu-signup" data-hi="खाता बनाइए">Create an account</a></li>
+          <li id="menu-dashboard" hidden><a href="account.html" data-hi="डैशबोर्ड">Dashboard</a></li>
+        </ul>
         <form class="site-search" role="search" action="search.html" method="get" aria-label="Search this site" data-aria-hi="इस साइट में खोजें">
           <label class="site-search-label" for="site-search" data-hi="इस साइट में खोजें">Search this site</label>
           <div class="site-search-row">
@@ -138,7 +132,6 @@
             <button type="submit" class="secondary" data-hi="खोजें">Search</button>
           </div>
         </form>
-      </div>
       </div>
     </nav>
   </div>
@@ -622,48 +615,20 @@
 </main>
 <footer class="site-footer">
   <div class="wrap">
-    <div class="footer-grid">
-      <div>
-        <h2 id="explore" class="footer-heading" data-hi="देखिए">Explore</h2>
-        <ul role="list" class="footer-links">
-          <li><a href="index.html" data-hi="होम">Home</a></li>
-          <li><a href="courses.html" data-hi="कोर्स">Courses</a></li>
-          <li><a href="categories.html" data-hi="श्रेणियाँ">Categories</a></li>
-          <li><a href="workshop.html" data-hi="वर्कशॉप">Workshops</a></li>
-          <li><a href="blog.html" data-hi="ब्लॉग">Blog</a></li>
-        </ul>
-      </div>
-      <div>
-        <h2 id="your-account" class="footer-heading" data-hi="आपका खाता">Your account</h2>
-        <ul role="list" class="footer-links">
-          <li><a href="account.html" data-hi="लॉग इन">Log in</a></li>
-          <li><a href="account.html#create" data-hi="साइन अप">Sign up</a></li>
-          <li><a href="registrations.html" data-hi="रजिस्ट्रेशन">Registrations</a></li>
-          <li><a href="downloadtheapp.html" data-hi="ऐप डाउनलोड करें">Download the app</a></li>
-        </ul>
-      </div>
-      <div>
-        <h2 id="policies-and-accessibility" class="footer-heading" data-hi="नीति और सुगम्यता">Policies and accessibility</h2>
-        <ul role="list" class="footer-links">
-          <li><a href="accessibilitystatement.html" data-hi="एक्सेसिबिलिटी विवरण">Accessibility Statement</a></li>
-          <li><a href="privacypolicy.html" data-hi="गोपनीयता नीति">Privacy Policy</a></li>
-          <li><a href="termsandconditions.html" data-hi="नियम और शर्तें">Terms and Conditions</a></li>
-          <li><a href="deleteaccount.html" data-hi="अपना खाता मिटाइए">Delete your account</a></li>
-        </ul>
-        <p data-hi="यह साइट WCAG 2.2 स्तर AA को पूरा करने का लक्ष्य रखती है।">This site aims to meet WCAG 2.2 Level AA.</p>
-      </div>
-      <div>
-        <h2 id="connect-and-support" class="footer-heading" data-hi="संपर्क और सहायता">Connect and support</h2>
-        <ul role="list" class="footer-links">
-          <li><a class="footer-email" href="mailto:accessiblestudyhub@gmail.com">accessiblestudyhub@gmail.com</a></li>
-          <li><a href="contactus.html" data-hi="संपर्क करें">Contact us</a></li>
-          <li><a href="https://youtube.com/@accessiblestudyhub" rel="noopener">YouTube<span class="visually-hidden"> <span data-hi="बाहरी साइट">(external site)</span></span></a></li>
-          <li><a href="https://www.linkedin.com/in/vishal-jain-analyst" rel="noopener">LinkedIn<span class="visually-hidden"> <span data-hi="बाहरी साइट">(external site)</span></span></a></li>
-        </ul>
-        <p data-hi="हैदराबाद, तेलंगाना, भारत। भारत भर में ऑनलाइन।">Hyderabad, Telangana, India. Online across India.</p>
-      </div>
-    </div>
-    <p class="footer-stamp"><span data-hi="वेबसाइट का स्वामित्व और रखरखाव Accessible Study Hub, हैदराबाद के पास है। अंतिम अद्यतन: 02 Jan 2027। सुगम्यता की समस्याओं की पुष्टि 24 घंटे में की जाती है।">Website owned and maintained by Accessible Study Hub, Hyderabad. Last updated: 02 Jan 2027. Accessibility issues acknowledged in 24 hours.</span></p>
+    <ul class="footer-links footer-row" role="list">
+      <li><a href="aboutus.html" data-hi="हमारे बारे में">About us</a></li>
+      <li><a href="contactus.html" data-hi="संपर्क करें">Contact us</a></li>
+      <li><a href="downloadtheapp.html" data-hi="ऐप डाउनलोड कीजिए">Download the app</a></li>
+      <li><a href="mailto:accessiblestudyhub@gmail.com" data-hi="ईमेल कीजिए">Email us</a></li>
+      <li><a href="https://www.linkedin.com/in/vishal-jain-analyst" rel="noopener">LinkedIn followers<span class="visually-hidden"> <span data-hi="बाहरी साइट">(external site)</span></span></a></li>
+      <li><a href="https://youtube.com/@accessiblestudyhub" rel="noopener">YouTube followers<span class="visually-hidden"> <span data-hi="बाहरी साइट">(external site)</span></span></a></li>
+    </ul>
+    <ul class="footer-links footer-row" role="list">
+      <li><a href="privacypolicy.html" data-hi="गोपनीयता नीति">Privacy policy</a></li>
+      <li><a href="termsandconditions.html" data-hi="नियम और शर्तें">Terms and conditions</a></li>
+      <li><a href="accessibilitystatement.html" data-hi="सुगमता का विवरण">Accessibility statement</a></li>
+    </ul>
+    <p class="footer-stamp" data-hi="© 2027 Accessible Study Hub, हैदराबाद।">© 2027 Accessible Study Hub, Hyderabad.</p>
   </div>
 </footer>
     <section id="a11y-panel" class="a11y-panel" aria-labelledby="a11y-panel-title" hidden>
