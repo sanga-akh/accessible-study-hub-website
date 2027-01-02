@@ -817,6 +817,8 @@ function sendRequest(event) {
 
 var TAB_NAMES = {
   overview: ['Dashboard', 'डैशबोर्ड'],
+  enrolments: ['Enrolments', 'दाख़िले'],
+  requests: ['Course requests', 'कोर्स अनुरोध'],
   courses: ['My courses', 'मेरे कोर्स'],
   assignments: ['Assignments', 'असाइनमेंट'],
   payments: ['Payments and requests', 'भुगतान और अनुरोध'],
@@ -920,12 +922,26 @@ function firstCourseLink() {
   return list.querySelector('li a');
 }
 
+function countRows(id) {
+  var body = byId(id);
+  return body ? body.querySelectorAll('tr').length : 0;
+}
+
 function updateCounts() {
+  // The instructor and admin pages hold tables, not lists: a course, an
+  // enrolment or a request is a row there. Whichever shape the page has, the
+  // number on screen is the number of real rows, read from the page itself.
+  if (byId('courses-body')) { text(byId('kpi-courses'), String(countRows('courses-body'))); }
+  if (byId('enrolments-body')) { text(byId('kpi-enrolments'), String(countRows('enrolments-body'))); }
+  if (byId('requests-body')) { text(byId('kpi-requests'), String(countRows('requests-body'))); }
   var courses = countItems('panel-courses-list');
   var work = countItems('panel-work-list');
   var payments = countItems('panel-payments-list');
   var regs = countItems('panel-regs-list');
-  text(byId('kpi-courses'), String(courses));
+  // A page has either lists or tables, never both. Writing the list count on a
+  // table page would put a zero over a real number, so it is written only where
+  // the list exists.
+  if (byId('panel-courses-list')) { text(byId('kpi-courses'), String(courses)); }
   text(byId('kpi-work'), String(work));
   text(byId('kpi-payments'), String(payments));
   text(byId('kpi-regs'), String(regs));
@@ -1039,7 +1055,8 @@ function initShell() {
   wireSignOut();
   wireLanguageButtons();
 
-  ['panel-courses-list', 'panel-work-list', 'panel-payments-list', 'panel-regs-list'].forEach(function (id) {
+  ['panel-courses-list', 'panel-work-list', 'panel-payments-list', 'panel-regs-list',
+   'courses-body', 'enrolments-body', 'requests-body'].forEach(function (id) {
     var list = byId(id);
     if (!list) { return; }
     if (window.MutationObserver) {
