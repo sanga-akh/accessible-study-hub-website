@@ -72,7 +72,7 @@
 ]
 </script>
 <script>document.documentElement.className += ' course-locked';</script>
-<link rel="stylesheet" href="styles.css?v=25f963e771">
+<link rel="stylesheet" href="styles.css?v=ab4eb1d619">
 
 <script>
 /* Applied before the page paints, so a saved choice never flashes the wrong
@@ -144,16 +144,6 @@
         <h1 data-hi="Microsoft Word Basic">Microsoft Word Basic</h1>
         <p class="lead" data-hi="दस्तावेज़ बनाना, सजाना और ऐसे सहेजना कि स्क्रीन रीडर उनमें चल सके।">Microsoft Word from the first keystroke to a letter, a resume, a report and an accessible document, all from the keyboard.</p>
       </div>
-      <section class="course-gate" id="course-gate" aria-labelledby="course-gate-title">
-        <h2 id="course-gate-title" data-hi="इस कोर्स को खोलने के लिए खाता चाहिए">This course needs an account</h2>
-        <p data-hi="खाता बनाइए या लॉग इन कीजिए, और पूरा कोर्स खुल जाएगा: सिलेबस, क्लास, प्रोजेक्ट और सर्टिफ़िकेट।">Create an account, or log in, and the whole course opens: the syllabus, the classes, the projects and the certificate.</p>
-        <p class="button-row">
-          <a class="button" href="account.html#create" data-hi="खाता बनाइए">Create an account</a>
-          <a class="button secondary" href="account.html" data-hi="लॉग इन करें">Log in</a>
-        </p>
-        <p class="hint" data-hi="साइन इन करने के लिए JavaScript चालू होना चाहिए। अगर आपके ब्राउज़र में वह बंद है, तो उसे चालू कीजिए और कोर्स खुल जाएगा।">Signing in needs JavaScript. If it is turned off in your browser, turn it on and the course will open.</p>
-      </section>
-      <div id="course-body">
       <div class="enrol-block">
         <h2 id="register-for-this-course" class="enrol-heading" data-hi="इस कोर्स के लिए रजिस्टर करें">Register for this course</h2>
         <ul class="enrol-formats" role="list">
@@ -263,7 +253,17 @@
           </ul>
           <p data-hi="कोर्स का ढाँचा">Course outline</p>
           <p data-hi="कोर्स 6 हफ़्ते, हफ़्ते में तीन मॉड्यूल और 30 एक घंटे की क्लासों का है। क्लासें सोमवार से शुक्रवार चलती हैं, और शनिवार-रविवार हफ़्ते के assignment के लिए हैं। मॉड्यूल 1 शुरुआत है और शून्य से चलता है; आख़िरी मॉड्यूल सब जोड़ने वाला है, जहाँ कोई नई तकनीक नहीं सिखाई जाती और सबसे कठिन काम शुरू से अंत तक किया जाता है।">The course runs for 6 weeks, three modules a week, and 30 one-hour classes. Classes run Monday to Friday, and Saturday and Sunday are for the week’s assignment. Module 1 is the introduction and starts from zero; the last module is integration, where no new technique is taught and the hardest task is done end to end.</p>
-            <h4 data-hi="हफ़्ता 1">Week 1</h4>
+        <section class="course-gate" id="course-gate" aria-labelledby="course-gate-title">
+            <h3 id="course-gate-title" data-hi="हफ़्ते-दर-हफ़्ते पढ़ाई के लिए खाता चाहिए">The week-by-week lessons need an account</h3>
+            <p data-hi="कोर्स का नाम, उसकी जानकारी, कीमत, रजिस्ट्रेशन और सिलेबस सबके लिए खुला है। हर हफ़्ते की पढ़ाई खाते से खुलती है।">The course name, the description, the price, the register block and what the course covers are open to everyone. The lessons, week by week, open with an account.</p>
+            <p class="button-row">
+              <a class="button" href="account.html#create" data-hi="खाता बनाइए">Create an account</a>
+              <a class="button secondary" href="account.html" data-hi="लॉग इन करें">Log in</a>
+            </p>
+            <p class="hint" data-hi="साइन इन करने के लिए JavaScript चालू होना चाहिए। अगर आपके ब्राउज़र में वह बंद है, तो हर हफ़्ते की पढ़ाई सबको दिखती है।">Signing in needs JavaScript. If it is turned off in your browser, the lessons are shown to everyone.</p>
+          </section>
+          <div id="course-lessons">
+          <h4 data-hi="हफ़्ता 1">Week 1</h4>
             <h5 data-hi="मॉड्यूल 1: Microsoft Word की शुरुआत">Module 1: Introduction to Microsoft Word</h5>
 <ul class="syllabus-list">
             <li data-hi="Word क्या है">what Word is</li>
@@ -581,6 +581,7 @@
           <p data-hi="पाँचों बड़े प्रोजेक्ट पूरे कीजिए, अपने ही काम पर सुगम्यता का practical चलाइए, और portfolio उसके एक पन्ने की गाइड के साथ सौंपिए">finish the five major projects, run the accessibility practical on your own work, and hand over the portfolio with its one-page guide</p>
           <p class="practice"><strong data-hi="इस हफ़्ते का मूल्यांकन वाला काम:">This week’s assessed work:</strong> <span data-hi="अभ्यास, बारह practical assignments।">Exercise, the twelve practical assignments.</span></p>
           <p data-hi="बारह practical assignments पूरे कीजिए: अपना परिचय, छात्र की जानकारी, resume, छुट्टी का आवेदन, कारोबारी पत्र, marksheet की तालिका, दो पन्नों की रिपोर्ट, bullets वाला दस्तावेज़, alt text वाली तस्वीर, headers और footers, DOCX और PDF की जोड़ी, और सुगम दस्तावेज़। एक फ़ोल्डर में जमा कीजिए, हर एक पर एक पंक्ति का नोट लिखकर। जमा करना है: बारह दस्तावेज़ और बारह नोट। जाँचा जाएगा: हर एक बताए हुए स्तर का है; सुगम वाला checker पास करता है।">Complete the twelve practical assignments: the personal introduction, the student profile, the resume, the leave application, the business letter, the marksheet table, the two-page report, the bulleted document, the image with alt text, the headers and footers, the DOCX and PDF pair, and the accessible document. Hand them in as one folder with a one-line note on each. Deliverable: Twelve documents and twelve notes. Marked on: Each is to the standard described; the accessible one passes the checker.</p>
+          </div>
           <h3 id="what-comes-next" data-hi="आगे क्या">What comes next</h3>
           <p data-hi="यह कोर्स Word का शुरुआती रास्ता है। आगे Microsoft Word Mastery है, जो उसी विषय को styles, references, mail merge, forms, review और लंबे दस्तावेज़ बनाने तक ले जाता है, या दफ़्तर के अगले application के लिए Microsoft Excel Basic।">This course is the beginner route through Word. What comes next is Microsoft Word Mastery, which takes the same subject through styles, references, mail merge, forms, review and long-document production, or Microsoft Excel Basic for the next application in the office.</p>
           <p data-hi="अस्वीकरण">Disclaimer</p>
@@ -747,9 +748,9 @@
       <p><button type="button" class="secondary" id="a11y-reset" data-hi="सब सामान्य करें">Reset these settings</button></p>
       <p id="a11y-status" role="status"></p>
     </section>
-<script src="site.js?v=25f963e771"></script>
-<script type="module" src="site-auth.js?v=25f963e771"></script>
+<script src="site.js?v=ab4eb1d619"></script>
+<script type="module" src="site-auth.js?v=ab4eb1d619"></script>
 
-<script type="module" src="live-class.js?v=25f963e771"></script>
+<script type="module" src="live-class.js?v=ab4eb1d619"></script>
 </body>
 </html>

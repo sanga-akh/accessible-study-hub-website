@@ -72,7 +72,7 @@
 ]
 </script>
 <script>document.documentElement.className += ' course-locked';</script>
-<link rel="stylesheet" href="styles.css?v=25f963e771">
+<link rel="stylesheet" href="styles.css?v=ab4eb1d619">
 
 <script>
 /* Applied before the page paints, so a saved choice never flashes the wrong
@@ -144,16 +144,6 @@
         <h1 data-hi="Power BI Advanced">Power BI Advanced</h1>
         <p class="lead" data-hi="Power BI पेशेवर गहराई में: data modelling, उन्नत DAX, Power Query, Service, परफ़ॉर्मेंस और सुगम रिपोर्टिंग, सोलह मॉड्यूल में, अंत में एक governed और सुगम dashboard।">Power BI at professional depth: modelling, advanced DAX, Power Query, the Service, performance and accessible reporting, in the sixteen modules, ending in a governed and accessible dashboard.</p>
       </div>
-      <section class="course-gate" id="course-gate" aria-labelledby="course-gate-title">
-        <h2 id="course-gate-title" data-hi="इस कोर्स को खोलने के लिए खाता चाहिए">This course needs an account</h2>
-        <p data-hi="खाता बनाइए या लॉग इन कीजिए, और पूरा कोर्स खुल जाएगा: सिलेबस, क्लास, प्रोजेक्ट और सर्टिफ़िकेट।">Create an account, or log in, and the whole course opens: the syllabus, the classes, the projects and the certificate.</p>
-        <p class="button-row">
-          <a class="button" href="account.html#create" data-hi="खाता बनाइए">Create an account</a>
-          <a class="button secondary" href="account.html" data-hi="लॉग इन करें">Log in</a>
-        </p>
-        <p class="hint" data-hi="साइन इन करने के लिए JavaScript चालू होना चाहिए। अगर आपके ब्राउज़र में वह बंद है, तो उसे चालू कीजिए और कोर्स खुल जाएगा।">Signing in needs JavaScript. If it is turned off in your browser, turn it on and the course will open.</p>
-      </section>
-      <div id="course-body">
       <div class="enrol-block">
         <h2 id="register-for-this-course" class="enrol-heading" data-hi="इस कोर्स के लिए रजिस्टर करें">Register for this course</h2>
         <ul class="enrol-formats" role="list">
@@ -255,7 +245,17 @@
           </ul>
           <p data-hi="कोर्स का ढाँचा">Course outline</p>
           <p data-hi="कोर्स 6 हफ़्ते का है और इसमें 30 एक घंटे की क्लास हैं, और 17 मॉड्यूल छह हफ़्तों में हफ़्ते में लगभग तीन चलते हैं, इसलिए नीचे का ढाँचा बताता है कि हर मॉड्यूल किस हफ़्ते शुरू होता है। क्लास सोमवार से शुक्रवार चलती हैं, और शनिवार-रविवार हफ़्ते के असाइनमेंट के लिए हैं। मॉड्यूल 1 शुरुआत है और शून्य से चलता है; आख़िरी मॉड्यूल जोड़ने वाला है, जिसमें कोई नई तकनीक नहीं सिखाई जाती और सबसे कठिन काम शुरू से आख़िर तक किया जाता है।">The course runs for 6 weeks and 30 one-hour classes, and the 17 modules run about three a week across six weeks, so the outline below shows the week each module starts. Classes run Monday to Friday, and Saturday and Sunday are for the week’s assignment. Module 1 is the introduction and starts from zero; the last module is integration, where no new technique is taught and the hardest task is done end to end.</p>
-            <h4 data-hi="हफ़्ता 1">Week 1</h4>
+        <section class="course-gate" id="course-gate" aria-labelledby="course-gate-title">
+            <h3 id="course-gate-title" data-hi="हफ़्ते-दर-हफ़्ते पढ़ाई के लिए खाता चाहिए">The week-by-week lessons need an account</h3>
+            <p data-hi="कोर्स का नाम, उसकी जानकारी, कीमत, रजिस्ट्रेशन और सिलेबस सबके लिए खुला है। हर हफ़्ते की पढ़ाई खाते से खुलती है।">The course name, the description, the price, the register block and what the course covers are open to everyone. The lessons, week by week, open with an account.</p>
+            <p class="button-row">
+              <a class="button" href="account.html#create" data-hi="खाता बनाइए">Create an account</a>
+              <a class="button secondary" href="account.html" data-hi="लॉग इन करें">Log in</a>
+            </p>
+            <p class="hint" data-hi="साइन इन करने के लिए JavaScript चालू होना चाहिए। अगर आपके ब्राउज़र में वह बंद है, तो हर हफ़्ते की पढ़ाई सबको दिखती है।">Signing in needs JavaScript. If it is turned off in your browser, the lessons are shown to everyone.</p>
+          </section>
+          <div id="course-lessons">
+          <h4 data-hi="हफ़्ता 1">Week 1</h4>
             <h5 data-hi="मॉड्यूल 1: Power BI की उन्नत बुनियाद">Module 1: Advanced Power BI fundamentals</h5>
 <ul class="syllabus-list">
             <li data-hi="business intelligence का परिचय">introduction to business intelligence</li>
@@ -613,6 +613,7 @@
           <p class="practice"><strong data-hi="इस हफ़्ते का मूल्यांकन वाला काम:">This week’s assessed work:</strong> <span data-hi="P7, Customer behaviour dashboard और P8, सुगम">P7, Customer behaviour dashboard and P8, Accessible</span></p>
           <p data-hi="executive dashboard।">executive dashboard.</p>
           <p data-hi="काम का ब्यौरा, जो चीज़ जमा करनी है और नंबर देने के नियम आठ प्रोजेक्ट वाले हिस्से में पूरे लिखे हैं।">The brief, the deliverable and the marking criteria are set out in full under The eight projects.</p>
+          </div>
           <h3 id="what-comes-next" data-hi="आगे क्या है">What comes next</h3>
           <p data-hi="Power BI Complete इसी ज़मीन को बुनियाद के साथ कवर करने वाला बड़ा प्रोग्राम है। Power BI Basic शुरुआत की जगह है। SQL Complete उस हर व्यक्ति के लिए स्वाभाविक अगला कदम है जो डेटा को model तक पहुँचने से पहले ठीक करना चाहता है।">Power BI Complete is the broader programme covering this ground alongside the basics. Power BI Basic is the entry point. SQL Complete is the natural next step for anyone who wants to fix the data before it reaches the model.</p>
           <p data-hi="अस्वीकरण">Disclaimer</p>
@@ -808,9 +809,9 @@
       <p><button type="button" class="secondary" id="a11y-reset" data-hi="सब सामान्य करें">Reset these settings</button></p>
       <p id="a11y-status" role="status"></p>
     </section>
-<script src="site.js?v=25f963e771"></script>
-<script type="module" src="site-auth.js?v=25f963e771"></script>
+<script src="site.js?v=ab4eb1d619"></script>
+<script type="module" src="site-auth.js?v=ab4eb1d619"></script>
 
-<script type="module" src="live-class.js?v=25f963e771"></script>
+<script type="module" src="live-class.js?v=ab4eb1d619"></script>
 </body>
 </html>

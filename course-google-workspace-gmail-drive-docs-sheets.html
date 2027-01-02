@@ -72,7 +72,7 @@
 ]
 </script>
 <script>document.documentElement.className += ' course-locked';</script>
-<link rel="stylesheet" href="styles.css?v=25f963e771">
+<link rel="stylesheet" href="styles.css?v=ab4eb1d619">
 
 <script>
 /* Applied before the page paints, so a saved choice never flashes the wrong
@@ -144,16 +144,6 @@
         <h1 data-hi="Google Workspace (Gmail, Drive, Docs, Sheets)">Google Workspace (Gmail, Drive, Docs, Sheets)</h1>
         <p class="lead" data-hi="पूरा Google Workspace, शुरुआत से लेकर उन्नत तक और सुगम्यता पहले, सौ मॉड्यूल में: Google अकाउंट से लेकर एक स्क्रिप्ट वाले, जुड़े हुए और सुगम सिस्टम तक।">Google Workspace - Complete Professional Certification Training. The whole of Google Workspace, beginner to advanced and accessibility first, in one hundred modules, from a Google account to a scripted, integrated and accessible system.</p>
       </div>
-      <section class="course-gate" id="course-gate" aria-labelledby="course-gate-title">
-        <h2 id="course-gate-title" data-hi="इस कोर्स को खोलने के लिए खाता चाहिए">This course needs an account</h2>
-        <p data-hi="खाता बनाइए या लॉग इन कीजिए, और पूरा कोर्स खुल जाएगा: सिलेबस, क्लास, प्रोजेक्ट और सर्टिफ़िकेट।">Create an account, or log in, and the whole course opens: the syllabus, the classes, the projects and the certificate.</p>
-        <p class="button-row">
-          <a class="button" href="account.html#create" data-hi="खाता बनाइए">Create an account</a>
-          <a class="button secondary" href="account.html" data-hi="लॉग इन करें">Log in</a>
-        </p>
-        <p class="hint" data-hi="साइन इन करने के लिए JavaScript चालू होना चाहिए। अगर आपके ब्राउज़र में वह बंद है, तो उसे चालू कीजिए और कोर्स खुल जाएगा।">Signing in needs JavaScript. If it is turned off in your browser, turn it on and the course will open.</p>
-      </section>
-      <div id="course-body">
       <div class="enrol-block">
         <h2 id="register-for-this-course" class="enrol-heading" data-hi="इस कोर्स के लिए रजिस्टर करें">Register for this course</h2>
         <ul class="enrol-formats" role="list">
@@ -262,7 +252,17 @@
           </ul>
           <p data-hi="कोर्स की रूपरेखा">Course outline</p>
           <p data-hi="कोर्स 20 हफ़्तों और 100 एक घंटे की क्लास का है, और 100 मॉड्यूल बीस हफ़्तों में हफ़्ते में पाँच चलते हैं, इसलिए नीचे की रूपरेखा में वह हफ़्ता दिखता है जब हर मॉड्यूल शुरू होता है। क्लास सोमवार से शुक्रवार चलती हैं, और शनिवार और रविवार हफ़्ते के असाइनमेंट के लिए हैं। मॉड्यूल 1 परिचय है और शून्य से शुरू होता है; आख़िरी मॉड्यूल इंटीग्रेशन है, जहाँ कोई नई तकनीक नहीं सिखाई जाती और सबसे कठिन काम शुरू से आख़िर तक किया जाता है।">The course runs for 20 weeks and 100 one-hour classes, and the 100 modules run five a week across twenty weeks, so the outline below shows the week each module starts. Classes run Monday to Friday, and Saturday and Sunday are for the week’s assignment. Module 1 is the introduction and starts from zero; the last module is integration, where no new technique is taught and the hardest task is done end to end.</p>
-            <h4 data-hi="हफ़्ता 1">Week 1</h4>
+        <section class="course-gate" id="course-gate" aria-labelledby="course-gate-title">
+            <h3 id="course-gate-title" data-hi="हफ़्ते-दर-हफ़्ते पढ़ाई के लिए खाता चाहिए">The week-by-week lessons need an account</h3>
+            <p data-hi="कोर्स का नाम, उसकी जानकारी, कीमत, रजिस्ट्रेशन और सिलेबस सबके लिए खुला है। हर हफ़्ते की पढ़ाई खाते से खुलती है।">The course name, the description, the price, the register block and what the course covers are open to everyone. The lessons, week by week, open with an account.</p>
+            <p class="button-row">
+              <a class="button" href="account.html#create" data-hi="खाता बनाइए">Create an account</a>
+              <a class="button secondary" href="account.html" data-hi="लॉग इन करें">Log in</a>
+            </p>
+            <p class="hint" data-hi="साइन इन करने के लिए JavaScript चालू होना चाहिए। अगर आपके ब्राउज़र में वह बंद है, तो हर हफ़्ते की पढ़ाई सबको दिखती है।">Signing in needs JavaScript. If it is turned off in your browser, the lessons are shown to everyone.</p>
+          </section>
+          <div id="course-lessons">
+          <h4 data-hi="हफ़्ता 1">Week 1</h4>
             <h5 data-hi="मॉड्यूल 1: Google Workspace का परिचय">Module 1: Introduction to Google Workspace</h5>
           <p class="practice"><strong data-hi="टूल में अभ्यास:">Practice in the tool:</strong></p>
           <p data-hi="Google अकाउंट खोलिए और इंटरफ़ेस से Workspace के पाँच ऐप के नाम और हर एक किस काम का है, बताइए">open a Google account and name, from the interface, five Workspace applications and what each is for</p>
@@ -622,6 +622,7 @@
           <p data-hi="कैपस्टोन पूरा कीजिए: एक छोटी संस्था के लिए सुगम Workspace सिस्टम, जिसमें सुरक्षा, एडमिन, एक ऑटोमेशन और एक Apps Script हो, और उसे पेश कीजिए">complete the capstone: an accessible Workspace system for a small organisation, covering security, administration, one automation and one Apps Script, and present it</p>
           <p class="practice"><strong data-hi="इस हफ़्ते का मूल्यांकन वाला काम:">This week’s assessed work:</strong> <span data-hi="P6, कैपस्टोन: सुगम Workspace सिस्टम।">P6, The capstone: an accessible Workspace system.</span></p>
           <p data-hi="काम, जमा करने की चीज़ और अंक देने के नियम छह प्रोजेक्ट वाले हिस्से में पूरे लिखे हैं।">The brief, the deliverable and the marking criteria are set out in full under The six projects.</p>
+          </div>
           <h3 id="what-comes-next" data-hi="आगे क्या">What comes next</h3>
           <p data-hi="Google Workspace, Microsoft Office के कोर्सों के साथ चलता है: MS Office Complete वही काम Microsoft के ऐप में कवर करता है, और Outlook Complete डाक और कैलेंडर को गहराई से कवर करता है। जो कीबोर्ड और स्क्रीन रीडर में नए हैं, उनके लिए Basic Computer शुरुआत है।">Google Workspace sits beside the Microsoft Office courses: MS Office Complete covers the same work in the Microsoft applications, and Outlook Complete covers mail and calendar in depth. Basic Computer is the entry point for anyone new to a keyboard and a screen reader.</p>
           <p data-hi="अस्वीकरण">Disclaimer</p>
@@ -999,9 +1000,9 @@
       <p><button type="button" class="secondary" id="a11y-reset" data-hi="सब सामान्य करें">Reset these settings</button></p>
       <p id="a11y-status" role="status"></p>
     </section>
-<script src="site.js?v=25f963e771"></script>
-<script type="module" src="site-auth.js?v=25f963e771"></script>
+<script src="site.js?v=ab4eb1d619"></script>
+<script type="module" src="site-auth.js?v=ab4eb1d619"></script>
 
-<script type="module" src="live-class.js?v=25f963e771"></script>
+<script type="module" src="live-class.js?v=ab4eb1d619"></script>
 </body>
 </html>

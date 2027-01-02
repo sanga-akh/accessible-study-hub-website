@@ -72,7 +72,7 @@
 ]
 </script>
 <script>document.documentElement.className += ' course-locked';</script>
-<link rel="stylesheet" href="styles.css?v=25f963e771">
+<link rel="stylesheet" href="styles.css?v=ab4eb1d619">
 
 <script>
 /* Applied before the page paints, so a saved choice never flashes the wrong
@@ -144,16 +144,6 @@
         <h1 data-hi="Advanced Stock Market">Advanced Stock Market</h1>
         <p class="lead" data-hi="ऑर्डर, जोखिम और रिकॉर्ड: भावना से नहीं, लिखी हुई योजना से ट्रेड करना।">Orders, risk and records: how to trade a plan instead of a feeling.</p>
       </div>
-      <section class="course-gate" id="course-gate" aria-labelledby="course-gate-title">
-        <h2 id="course-gate-title" data-hi="इस कोर्स को खोलने के लिए खाता चाहिए">This course needs an account</h2>
-        <p data-hi="खाता बनाइए या लॉग इन कीजिए, और पूरा कोर्स खुल जाएगा: सिलेबस, क्लास, प्रोजेक्ट और सर्टिफ़िकेट।">Create an account, or log in, and the whole course opens: the syllabus, the classes, the projects and the certificate.</p>
-        <p class="button-row">
-          <a class="button" href="account.html#create" data-hi="खाता बनाइए">Create an account</a>
-          <a class="button secondary" href="account.html" data-hi="लॉग इन करें">Log in</a>
-        </p>
-        <p class="hint" data-hi="साइन इन करने के लिए JavaScript चालू होना चाहिए। अगर आपके ब्राउज़र में वह बंद है, तो उसे चालू कीजिए और कोर्स खुल जाएगा।">Signing in needs JavaScript. If it is turned off in your browser, turn it on and the course will open.</p>
-      </section>
-      <div id="course-body">
       <div class="enrol-block">
         <h2 id="register-for-this-course" class="enrol-heading" data-hi="इस कोर्स के लिए रजिस्टर करें">Register for this course</h2>
         <ul class="enrol-formats" role="list">
@@ -255,7 +245,17 @@
           </ul>
           <p data-hi="कोर्स का ढाँचा">Course outline</p>
           <p data-hi="कोर्स 8 हफ़्ते चलता है, हफ़्ते में दो मॉड्यूल, और 40 एक घंटे की क्लासें। क्लासें सोमवार से शुक्रवार चलती हैं, और शनिवार-रविवार हफ़्ते के assignment के लिए हैं। मॉड्यूल 1 से शुरू होकर हर मॉड्यूल औज़ार में अभ्यास के साथ ख़त्म होता है, और हर हफ़्ते का मूल्यांकन वाला काम छह प्रोजेक्ट में से एक है।">The course runs for 8 weeks, two modules a week, and 40 one-hour classes. Classes run Monday to Friday, and Saturday and Sunday are for the week’s assignment. Module 1 is the introduction and starts from zero; the last module is integration, where no new technique is taught and the hardest task is done end to end.</p>
-            <h4 data-hi="हफ़्ता 1">Week 1</h4>
+        <section class="course-gate" id="course-gate" aria-labelledby="course-gate-title">
+            <h3 id="course-gate-title" data-hi="हफ़्ते-दर-हफ़्ते पढ़ाई के लिए खाता चाहिए">The week-by-week lessons need an account</h3>
+            <p data-hi="कोर्स का नाम, उसकी जानकारी, कीमत, रजिस्ट्रेशन और सिलेबस सबके लिए खुला है। हर हफ़्ते की पढ़ाई खाते से खुलती है।">The course name, the description, the price, the register block and what the course covers are open to everyone. The lessons, week by week, open with an account.</p>
+            <p class="button-row">
+              <a class="button" href="account.html#create" data-hi="खाता बनाइए">Create an account</a>
+              <a class="button secondary" href="account.html" data-hi="लॉग इन करें">Log in</a>
+            </p>
+            <p class="hint" data-hi="साइन इन करने के लिए JavaScript चालू होना चाहिए। अगर आपके ब्राउज़र में वह बंद है, तो हर हफ़्ते की पढ़ाई सबको दिखती है।">Signing in needs JavaScript. If it is turned off in your browser, the lessons are shown to everyone.</p>
+          </section>
+          <div id="course-lessons">
+          <h4 data-hi="हफ़्ता 1">Week 1</h4>
             <h5 data-hi="मॉड्यूल 1: शुरुआत: trading क्या है, क्या नहीं है, और यह कोर्स आपको क्या करने लायक़ बनाएगा">Module 1: Introduction: what trading is, what it is not, and what this course will make you able to do</h5>
 <ul class="syllabus-list">
             <li data-hi="trading क्या है: अनिश्चितता के बीच लिए गए फ़ैसलों की एक कड़ी, जहाँ कई ट्रेडों में तरीक़ा नतीजा तय करता है और कोई एक ट्रेड लगभग कुछ भी तय नहीं करता">what trading is: a series of decisions made under uncertainty, where the process decides the outcome over many trades and any single trade decides almost nothing</li>
@@ -449,6 +449,7 @@
             <h4 data-hi="हफ़्ता 8">Week 8</h4>
           <p class="practice"><strong data-hi="इस हफ़्ते का मूल्यांकन वाला काम:">This week’s assessed work:</strong> <span data-hi="अभ्यास, पढ़ने का दौर।">Exercise, the reading pass.</span></p>
           <p data-hi="कोर्स की पढ़ने की सूची में risk of ruin और position sizing वाले दो अध्याय पढ़िए और एक पन्ना लिखिए उस एक आँकड़े पर जो आपकी अपनी योजना में है और पढ़ने से पता चलता है कि बहुत बड़ा है। जमा करना है: एक पन्ने का पढ़ने का उत्तर। जाँचा जाएगा: पढ़ा हुआ इस्तेमाल हुआ है; आँकड़ा छात्र की अपनी योजना से पहचाना गया है; सुधार लिखा गया है।">Read the two chapters in the course reading list on risk of ruin and position sizing and write one page on the one number in your own plan that the reading says is too large. Deliverable: A one-page reading response. Marked on: The reading is used; the number is identified from the student’s own plan; the correction is written.</p>
+          </div>
           <h3 id="what-comes-next" data-hi="आगे क्या">What comes next</h3>
           <p data-hi="Fundamental and Technical Analysis सिखाता है कि कोई राय कैसे बनाएँ। Basics of Stock Market शुरू से तकनीकी बातें सिखाता है। Mutual Funds, REITs, InvITs and ETFs एक शेयर के बजाय एक टोकरी का रास्ता है। यह कोर्स इनमें से कोई दोहराता नहीं।">Fundamental and Technical Analysis teaches how to form a view. Basics of Stock Market covers the mechanics from the beginning. Mutual Funds, REITs, InvITs and ETFs is the route for a basket rather than single shares. This course does not repeat any of them.</p>
           <p data-hi="अस्वीकरण">Disclaimer</p>
@@ -618,9 +619,9 @@
       <p><button type="button" class="secondary" id="a11y-reset" data-hi="सब सामान्य करें">Reset these settings</button></p>
       <p id="a11y-status" role="status"></p>
     </section>
-<script src="site.js?v=25f963e771"></script>
-<script type="module" src="site-auth.js?v=25f963e771"></script>
+<script src="site.js?v=ab4eb1d619"></script>
+<script type="module" src="site-auth.js?v=ab4eb1d619"></script>
 
-<script type="module" src="live-class.js?v=25f963e771"></script>
+<script type="module" src="live-class.js?v=ab4eb1d619"></script>
 </body>
 </html>

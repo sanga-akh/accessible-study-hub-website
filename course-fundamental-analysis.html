@@ -72,7 +72,7 @@
 ]
 </script>
 <script>document.documentElement.className += ' course-locked';</script>
-<link rel="stylesheet" href="styles.css?v=25f963e771">
+<link rel="stylesheet" href="styles.css?v=ab4eb1d619">
 
 <script>
 /* Applied before the page paints, so a saved choice never flashes the wrong
@@ -144,16 +144,6 @@
         <h1 data-hi="Fundamental Analysis">Fundamental Analysis</h1>
         <p class="lead" data-hi="अर्थव्यवस्था और कंपनी के हिसाब-किताब से लेकर इन्ट्रिन्सिक वैल्यू तक: पूरा फ़ंडामेंटल एनालिसिस कोर्स, उसी ढाँचे में।">From the economy and the company&#x27;s accounts to an intrinsic value: the complete fundamental analysis course, in the structure.</p>
       </div>
-      <section class="course-gate" id="course-gate" aria-labelledby="course-gate-title">
-        <h2 id="course-gate-title" data-hi="इस कोर्स को खोलने के लिए खाता चाहिए">This course needs an account</h2>
-        <p data-hi="खाता बनाइए या लॉग इन कीजिए, और पूरा कोर्स खुल जाएगा: सिलेबस, क्लास, प्रोजेक्ट और सर्टिफ़िकेट।">Create an account, or log in, and the whole course opens: the syllabus, the classes, the projects and the certificate.</p>
-        <p class="button-row">
-          <a class="button" href="account.html#create" data-hi="खाता बनाइए">Create an account</a>
-          <a class="button secondary" href="account.html" data-hi="लॉग इन करें">Log in</a>
-        </p>
-        <p class="hint" data-hi="साइन इन करने के लिए JavaScript चालू होना चाहिए। अगर आपके ब्राउज़र में वह बंद है, तो उसे चालू कीजिए और कोर्स खुल जाएगा।">Signing in needs JavaScript. If it is turned off in your browser, turn it on and the course will open.</p>
-      </section>
-      <div id="course-body">
       <div class="enrol-block">
         <h2 id="register-for-this-course" class="enrol-heading" data-hi="इस कोर्स के लिए रजिस्टर करें">Register for this course</h2>
         <ul class="enrol-formats" role="list">
@@ -259,7 +249,17 @@
           </ul>
           <p data-hi="कोर्स का ढाँचा">Course outline</p>
           <p data-hi="कोर्स 8 हफ़्ते का है, हफ़्ते में दो मॉड्यूल, और 40 एक घंटे की क्लास। क्लास सोमवार से शुक्रवार चलती हैं, और शनिवार-रविवार हफ़्ते के असाइनमेंट के लिए हैं। मॉड्यूल 1 शुरुआत है और शून्य से चलता है; आख़िरी मॉड्यूल जोड़ने वाला है, जिसमें कोई नई तकनीक नहीं सिखाई जाती और सबसे कठिन काम शुरू से आख़िर तक किया जाता है।">The course runs for 8 weeks, two modules a week, and 40 one-hour classes. Classes run Monday to Friday, and Saturday and Sunday are for the week’s assignment. Module 1 is the introduction and starts from zero; the last module is integration, where no new technique is taught and the hardest task is done end to end.</p>
-            <h4 data-hi="हफ़्ता 1">Week 1</h4>
+        <section class="course-gate" id="course-gate" aria-labelledby="course-gate-title">
+            <h3 id="course-gate-title" data-hi="हफ़्ते-दर-हफ़्ते पढ़ाई के लिए खाता चाहिए">The week-by-week lessons need an account</h3>
+            <p data-hi="कोर्स का नाम, उसकी जानकारी, कीमत, रजिस्ट्रेशन और सिलेबस सबके लिए खुला है। हर हफ़्ते की पढ़ाई खाते से खुलती है।">The course name, the description, the price, the register block and what the course covers are open to everyone. The lessons, week by week, open with an account.</p>
+            <p class="button-row">
+              <a class="button" href="account.html#create" data-hi="खाता बनाइए">Create an account</a>
+              <a class="button secondary" href="account.html" data-hi="लॉग इन करें">Log in</a>
+            </p>
+            <p class="hint" data-hi="साइन इन करने के लिए JavaScript चालू होना चाहिए। अगर आपके ब्राउज़र में वह बंद है, तो हर हफ़्ते की पढ़ाई सबको दिखती है।">Signing in needs JavaScript. If it is turned off in your browser, the lessons are shown to everyone.</p>
+          </section>
+          <div id="course-lessons">
+          <h4 data-hi="हफ़्ता 1">Week 1</h4>
             <h5 data-hi="मॉड्यूल 1: Fundamental Analysis का परिचय">Module 1: Introduction to Fundamental Analysis</h5>
 <ul class="syllabus-list">
             <li data-hi="अर्थ और परिभाषा">meaning and definition</li>
@@ -585,6 +585,7 @@
             <h4 data-hi="हफ़्ता 8">Week 8</h4>
           <p class="practice"><strong data-hi="इस हफ़्ते का मूल्यांकन वाला काम:">This week’s assessed work:</strong> <span data-hi="अभ्यास, पोर्टफ़ोलियो और केस स्टडी का बचाव।">Exercise, the portfolio and the case study defence.</span></p>
           <p data-hi="पाँच शेयरों का एक नमूना पोर्टफ़ोलियो बनाइए, सेक्टर के वज़न और हर शेयर की लिखी हुई वजह के साथ, फिर अलग-अलग तरह की दो कंपनियों की केस स्टडी शुरू से आख़िर तक कीजिए और एक थीसिस का बचाव क्लास के सामने कीजिए। वे दो सवाल लिखिए जिनका जवाब आप नहीं दे पाए और जवाब जो आपने ढूँढे। जो जमा करना है: एक नमूना पोर्टफ़ोलियो, दो केस स्टडी और दो सवालों के जवाब। नंबर किस पर: वजहें फ़ंडामेंटल हों; दोनों केस स्टडी पूरी हों; जवाब स्रोत से हों।">Build a five-stock sample portfolio with sector weights and a written reason for each, then work two case studies of different company types end to end and defend one thesis in front of the class. Write the two questions you could not answer and the answers you found. Deliverable: A sample portfolio, two case studies and two answered questions. Marked on: The reasons are fundamental; both case studies are complete; the answers are sourced.</p>
+          </div>
           <h3 id="what-comes-next" data-hi="आगे क्या है">What comes next</h3>
           <p><span data-hi="Technical Analysis इस काम का दूसरा हिस्सा है और अलग मिलता है, या इस कोर्स के साथ बंडल में। Advanced Stock Market में ऑर्डर, position sizing और रिकॉर्ड आते हैं। Basics of Stock Market में बुनियादी कामकाज आता है। Mutual Funds, REITs, InvITs और ETFs एक टोकरी का रास्ता है। यह कोर्स इनमें से कुछ दोहराता नहीं। Fundamental Analysis और Technical Analysis साथ में एक बंडल के रूप में भी मिलते हैं, ">Technical Analysis is the other half of the work and is sold separately, or with this course as a bundle. Advanced Stock Market covers orders, position sizing and records. Basics of Stock Market covers the mechanics. Mutual Funds, REITs, InvITs and ETFs is the route for a basket. This course does not repeat any of them. Fundamental Analysis and Technical Analysis are also sold together as one bundle for </span><span class="visually-hidden" data-hi="रुपये ">Rupees </span><span aria-hidden="true">Rs </span>5,000<span data-hi=" लाइव और रुपये 4,500 रिकॉर्डेड। अलग-अलग खरीदने पर ये रुपये 6,000 लाइव और रुपये 5,000 रिकॉर्डेड होते हैं, यानी बंडल से रुपये 1,000 लाइव और रुपये 500 रिकॉर्डेड बचते हैं। बंडल में दोनों कोर्स पूरे आते हैं, सर्टिफ़िकेट पर दोनों के नाम होते हैं, और छात्र चाहे तो इनमें से कोई एक कोर्स अलग भी ले सकता है।"> live and Rs 4,500 recorded. Bought separately they come to Rs 6,000 live and Rs 5,000 recorded, so the bundle saves Rs 1,000 live and Rs 500 recorded. The bundle covers both courses in full, the certificate names both, and a student may take either course on its own instead.</span></p>
           <p data-hi="अस्वीकरण">Disclaimer</p>
@@ -774,9 +775,9 @@
       <p><button type="button" class="secondary" id="a11y-reset" data-hi="सब सामान्य करें">Reset these settings</button></p>
       <p id="a11y-status" role="status"></p>
     </section>
-<script src="site.js?v=25f963e771"></script>
-<script type="module" src="site-auth.js?v=25f963e771"></script>
+<script src="site.js?v=ab4eb1d619"></script>
+<script type="module" src="site-auth.js?v=ab4eb1d619"></script>
 
-<script type="module" src="live-class.js?v=25f963e771"></script>
+<script type="module" src="live-class.js?v=ab4eb1d619"></script>
 </body>
 </html>

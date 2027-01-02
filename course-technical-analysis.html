@@ -72,7 +72,7 @@
 ]
 </script>
 <script>document.documentElement.className += ' course-locked';</script>
-<link rel="stylesheet" href="styles.css?v=25f963e771">
+<link rel="stylesheet" href="styles.css?v=ab4eb1d619">
 
 <script>
 /* Applied before the page paints, so a saved choice never flashes the wrong
@@ -144,16 +144,6 @@
         <h1 data-hi="टेक्निकल एनालिसिस">Technical Analysis</h1>
         <p class="lead" data-hi="कीमत, वॉल्यूम और स्ट्रक्चर से बाज़ार पढ़ना: chart, कैंडलस्टिक, इंडिकेटर, रणनीतियाँ और जोखिम, भारतीय बाज़ारों में, कीबोर्ड से।">Reading the market from price, volume and structure: charts, candlesticks, indicators, strategies and risk, on Indian markets, from the keyboard.</p>
       </div>
-      <section class="course-gate" id="course-gate" aria-labelledby="course-gate-title">
-        <h2 id="course-gate-title" data-hi="इस कोर्स को खोलने के लिए खाता चाहिए">This course needs an account</h2>
-        <p data-hi="खाता बनाइए या लॉग इन कीजिए, और पूरा कोर्स खुल जाएगा: सिलेबस, क्लास, प्रोजेक्ट और सर्टिफ़िकेट।">Create an account, or log in, and the whole course opens: the syllabus, the classes, the projects and the certificate.</p>
-        <p class="button-row">
-          <a class="button" href="account.html#create" data-hi="खाता बनाइए">Create an account</a>
-          <a class="button secondary" href="account.html" data-hi="लॉग इन करें">Log in</a>
-        </p>
-        <p class="hint" data-hi="साइन इन करने के लिए JavaScript चालू होना चाहिए। अगर आपके ब्राउज़र में वह बंद है, तो उसे चालू कीजिए और कोर्स खुल जाएगा।">Signing in needs JavaScript. If it is turned off in your browser, turn it on and the course will open.</p>
-      </section>
-      <div id="course-body">
       <div class="enrol-block">
         <h2 id="register-for-this-course" class="enrol-heading" data-hi="इस कोर्स के लिए रजिस्टर करें">Register for this course</h2>
         <ul class="enrol-formats" role="list">
@@ -276,7 +266,17 @@
           </ul>
           <p data-hi="कोर्स का ढाँचा">Course outline</p>
           <p data-hi="कोर्स 8 हफ़्ते का है, हफ़्ते में तीन मॉड्यूल, और 40 एक घंटे की क्लास। क्लास सोमवार से शुक्रवार चलती हैं, और शनिवार-रविवार हफ़्ते के असाइनमेंट के लिए हैं। मॉड्यूल 1 शुरुआत है और शून्य से चलता है; आख़िरी मॉड्यूल जोड़ने वाला है, जिसमें कोई नई तकनीक नहीं सिखाई जाती और सबसे कठिन काम शुरू से आख़िर तक किया जाता है।">The course runs for 8 weeks, three modules a week, and 40 one-hour classes. Classes run Monday to Friday, and Saturday and Sunday are for the week’s assignment. Module 1 is the introduction and starts from zero; the last module is integration, where no new technique is taught and the hardest task is done end to end.</p>
-            <h4 data-hi="हफ़्ता 1">Week 1</h4>
+        <section class="course-gate" id="course-gate" aria-labelledby="course-gate-title">
+            <h3 id="course-gate-title" data-hi="हफ़्ते-दर-हफ़्ते पढ़ाई के लिए खाता चाहिए">The week-by-week lessons need an account</h3>
+            <p data-hi="कोर्स का नाम, उसकी जानकारी, कीमत, रजिस्ट्रेशन और सिलेबस सबके लिए खुला है। हर हफ़्ते की पढ़ाई खाते से खुलती है।">The course name, the description, the price, the register block and what the course covers are open to everyone. The lessons, week by week, open with an account.</p>
+            <p class="button-row">
+              <a class="button" href="account.html#create" data-hi="खाता बनाइए">Create an account</a>
+              <a class="button secondary" href="account.html" data-hi="लॉग इन करें">Log in</a>
+            </p>
+            <p class="hint" data-hi="साइन इन करने के लिए JavaScript चालू होना चाहिए। अगर आपके ब्राउज़र में वह बंद है, तो हर हफ़्ते की पढ़ाई सबको दिखती है।">Signing in needs JavaScript. If it is turned off in your browser, the lessons are shown to everyone.</p>
+          </section>
+          <div id="course-lessons">
+          <h4 data-hi="हफ़्ता 1">Week 1</h4>
             <h5 data-hi="मॉड्यूल 1: टेक्निकल एनालिसिस का परिचय">Module 1: Introduction to technical analysis</h5>
 <ul class="syllabus-list">
             <li data-hi="अर्थ">meaning</li>
@@ -689,6 +689,7 @@
           <p class="practice"><strong data-hi="इस हफ़्ते का मूल्यांकन वाला काम:">This week’s assessed work:</strong> <span data-hi="प्रैक्टिकल असाइनमेंट, तीस दिन का पेपर ट्रेडिंग">Practical assignment, maintain a thirty-day paper-trading</span></p>
           <p data-hi="जर्नल रखिए।">journal.</p>
           <p data-hi="तीस दिन तक बिना असली पैसे के जर्नल रखिए: एंट्री, एग्ज़िट, वजह, नतीजा, और आप क्या अलग करते। डिलीवरेबल: पूरा किया हुआ विश्लेषण और एक पंक्ति का नोट कि उससे आपको क्या सीख मिली। नंबर किस पर: वह पूरा हो; सोच लिखी हुई हो; नोट सच्चा हो।">Keep the journal for thirty days with no real money: entry, exit, reason, result, and what you would do differently. Deliverable: The finished analysis and a one-line note on what it taught you. Marked on: It is complete; the reasoning is written down; the note is honest.</p>
+          </div>
           <h3 id="what-comes-next" data-hi="आगे क्या">What comes next</h3>
           <p data-hi="टेक्निकल एनालिसिस बाज़ार की जोड़ी का एक हिस्सा है। दूसरा फ़ंडामेंटल एनालिसिस है, और दोनों मिलकर फ़ंडामेंटल और टेक्निकल एनालिसिस का बंडल हैं। जो छात्र बाज़ार की बड़ी तस्वीर चाहता है, उसे पहले या साथ में Basics of Stock Market लेना चाहिए।">Technical Analysis is one half of the market pair. Fundamental Analysis is the other, and the two together are the Fundamental and Technical Analysis bundle. A student who wants the wider market picture should take Basics of Stock Market first or alongside.</p>
           <p data-hi="अस्वीकरण">Disclaimer</p>
@@ -834,9 +835,9 @@
       <p><button type="button" class="secondary" id="a11y-reset" data-hi="सब सामान्य करें">Reset these settings</button></p>
       <p id="a11y-status" role="status"></p>
     </section>
-<script src="site.js?v=25f963e771"></script>
-<script type="module" src="site-auth.js?v=25f963e771"></script>
+<script src="site.js?v=ab4eb1d619"></script>
+<script type="module" src="site-auth.js?v=ab4eb1d619"></script>
 
-<script type="module" src="live-class.js?v=25f963e771"></script>
+<script type="module" src="live-class.js?v=ab4eb1d619"></script>
 </body>
 </html>

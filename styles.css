@@ -1074,6 +1074,6 @@ img, svg, video, iframe { max-width: 100%; }
 
 .course-gate { display: none; }
 .course-locked .course-gate { display: block; }
-.course-locked #course-body { display: none; }
+.course-locked #course-lessons { display: none; }
 
 #lang-select { min-height: 48px; }

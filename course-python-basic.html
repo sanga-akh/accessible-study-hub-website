@@ -72,7 +72,7 @@
 ]
 </script>
 <script>document.documentElement.className += ' course-locked';</script>
-<link rel="stylesheet" href="styles.css?v=25f963e771">
+<link rel="stylesheet" href="styles.css?v=ab4eb1d619">
 
 <script>
 /* Applied before the page paints, so a saved choice never flashes the wrong
@@ -144,16 +144,6 @@
         <h1 data-hi="Python बेसिक">Python Basic</h1>
         <p class="lead" data-hi="Python की पहली कोड पंक्ति से लेकर अपने कैपस्टोन तक: बासठ मॉड्यूल, शुरू से कीबोर्ड और स्क्रीन रीडर के साथ, और कोड एक-एक पंक्ति सुनाई देता है।">Python from the first line of code to a finished capstone, sixty-two modules, keyboard-first and screen-reader first, with the code read aloud line by line.</p>
       </div>
-      <section class="course-gate" id="course-gate" aria-labelledby="course-gate-title">
-        <h2 id="course-gate-title" data-hi="इस कोर्स को खोलने के लिए खाता चाहिए">This course needs an account</h2>
-        <p data-hi="खाता बनाइए या लॉग इन कीजिए, और पूरा कोर्स खुल जाएगा: सिलेबस, क्लास, प्रोजेक्ट और सर्टिफ़िकेट।">Create an account, or log in, and the whole course opens: the syllabus, the classes, the projects and the certificate.</p>
-        <p class="button-row">
-          <a class="button" href="account.html#create" data-hi="खाता बनाइए">Create an account</a>
-          <a class="button secondary" href="account.html" data-hi="लॉग इन करें">Log in</a>
-        </p>
-        <p class="hint" data-hi="साइन इन करने के लिए JavaScript चालू होना चाहिए। अगर आपके ब्राउज़र में वह बंद है, तो उसे चालू कीजिए और कोर्स खुल जाएगा।">Signing in needs JavaScript. If it is turned off in your browser, turn it on and the course will open.</p>
-      </section>
-      <div id="course-body">
       <div class="enrol-block">
         <h2 id="register-for-this-course" class="enrol-heading" data-hi="इस कोर्स के लिए रजिस्टर करें">Register for this course</h2>
         <ul class="enrol-formats" role="list">
@@ -266,7 +256,17 @@
           </ul>
           <p data-hi="कोर्स की रूपरेखा">Course outline</p>
           <p data-hi="कोर्स 20 हफ़्तों और 100 एक घंटे की क्लास का है, और 63 मॉड्यूल बीस हफ़्तों में हफ़्ते में तीन चलते हैं, आख़िरी तीन हफ़्तों में हफ़्ते में चार, इसलिए नीचे की रूपरेखा में वह हफ़्ता दिखता है जब हर मॉड्यूल शुरू होता है। क्लास सोमवार से शुक्रवार चलती हैं, और शनिवार और रविवार हफ़्ते के असाइनमेंट के लिए हैं। मॉड्यूल 1 परिचय है और शून्य से शुरू होता है; आख़िरी मॉड्यूल इंटीग्रेशन है, जहाँ कोई नई तकनीक नहीं सिखाई जाती और सबसे कठिन काम शुरू से आख़िर तक किया जाता है।">The course runs for 20 weeks and 100 one-hour classes, and the 63 modules run three a week across twenty weeks, with four a week in the last three weeks, so the outline below shows the week each module starts. Classes run Monday to Friday, and Saturday and Sunday are for the week’s assignment. Module 1 is the introduction and starts from zero; the last module is integration, where no new technique is taught and the hardest task is done end to end.</p>
-            <h4 data-hi="हफ़्ता 1">Week 1</h4>
+        <section class="course-gate" id="course-gate" aria-labelledby="course-gate-title">
+            <h3 id="course-gate-title" data-hi="हफ़्ते-दर-हफ़्ते पढ़ाई के लिए खाता चाहिए">The week-by-week lessons need an account</h3>
+            <p data-hi="कोर्स का नाम, उसकी जानकारी, कीमत, रजिस्ट्रेशन और सिलेबस सबके लिए खुला है। हर हफ़्ते की पढ़ाई खाते से खुलती है।">The course name, the description, the price, the register block and what the course covers are open to everyone. The lessons, week by week, open with an account.</p>
+            <p class="button-row">
+              <a class="button" href="account.html#create" data-hi="खाता बनाइए">Create an account</a>
+              <a class="button secondary" href="account.html" data-hi="लॉग इन करें">Log in</a>
+            </p>
+            <p class="hint" data-hi="साइन इन करने के लिए JavaScript चालू होना चाहिए। अगर आपके ब्राउज़र में वह बंद है, तो हर हफ़्ते की पढ़ाई सबको दिखती है।">Signing in needs JavaScript. If it is turned off in your browser, the lessons are shown to everyone.</p>
+          </section>
+          <div id="course-lessons">
+          <h4 data-hi="हफ़्ता 1">Week 1</h4>
             <h5 data-hi="मॉड्यूल 1: प्रोग्रामिंग का परिचय">Module 1: Introduction to programming</h5>
           <p class="practice"><strong data-hi="टूल में अभ्यास:">Practice in the tool:</strong></p>
           <p data-hi="अपने शब्दों में लिखिए कि प्रोग्राम, सोर्स कोड फ़ाइल और इंटरप्रेटर क्या होते हैं, फिर तीन सॉफ़्टवेयर के नाम लिखिए जो आप इस्तेमाल करते हैं और हर एक कौन सी समस्या हल करता है">write down, in your own words, what a program, a source code file and an interpreter are, then name three pieces of software you use and the problem each solves</p>
@@ -520,6 +520,7 @@
           <p data-hi="कैपस्टोन शुरू से आख़िर तक पेश कीजिए, परीक्षक स्क्रीन रीडर की आवाज़ सुनता रहे और आपके साथ कोड पढ़ता रहे">present the capstone end to end, with the examiner hearing the screen reader output and reading the code alongside you</p>
           <p class="practice"><strong data-hi="इस हफ़्ते का मूल्यांकन वाला काम:">This week’s assessed work:</strong> <span data-hi="हफ़्ते का प्रैक्टिकल काम।">The week’s practical work.</span></p>
           <p data-hi="पूरा प्रोग्राम लिखिए और चलाइए NVDA या JAWS से, कोड को एक-एक पंक्ति पढ़ते हुए। एडिटर को ज़ूम और हाई कंट्रास्ट पर सेट कीजिए और एक प्रोग्राम उसी तरह पूरा कीजिए। एक प्रोग्राम सिर्फ़ कीबोर्ड के इनपुट से और उसी सहायक तरीक़े से पूरा कीजिए जो आप असल में इस्तेमाल करेंगे। जमा करना है: पूरा किया हुआ काम और एक पंक्ति की टिप्पणी कि उससे क्या सीखा। अंक इन पर: काम पूरा है; यह स्क्रीन रीडर के साथ चलता है; टिप्पणी सच्ची है।">Write and run a program entirely with NVDA or JAWS, reading the code line by line. Set the editor for magnification and high contrast and complete one program that way. Complete one program with keyboard-only input and the assistive method you will actually use. Deliverable: The finished work and a one-line note on what it taught you. Marked on: It is complete; it works with a screen reader; the note is honest.</p>
+          </div>
           <h3 id="what-comes-next" data-hi="आगे क्या">What comes next</h3>
           <p data-hi="Python Advanced उसी भाषा को फ़ंक्शन, मॉड्यूल, फ़ाइल, ऑब्जेक्ट और स्टैंडर्ड लाइब्रेरी तक प्रोफ़ेशनल रफ़्तार से ले जाता है, और Python Complete पूरा विषय एक ही प्रोग्राम में सिखाता है। जो डेटा के साथ काम करना चाहते हैं, उनके लिए SQL Complete सही साथी है।">Python Advanced takes the same language into functions, modules, files, objects and the standard library at a professional pace, and Python Complete covers the whole subject in one programme. SQL Complete is the natural companion for anyone who wants to work with data.</p>
           <p data-hi="अस्वीकरण">Disclaimer</p>
@@ -714,9 +715,9 @@
       <p><button type="button" class="secondary" id="a11y-reset" data-hi="सब सामान्य करें">Reset these settings</button></p>
       <p id="a11y-status" role="status"></p>
     </section>
-<script src="site.js?v=25f963e771"></script>
-<script type="module" src="site-auth.js?v=25f963e771"></script>
+<script src="site.js?v=ab4eb1d619"></script>
+<script type="module" src="site-auth.js?v=ab4eb1d619"></script>
 
-<script type="module" src="live-class.js?v=25f963e771"></script>
+<script type="module" src="live-class.js?v=ab4eb1d619"></script>
 </body>
 </html>
