@@ -362,6 +362,7 @@ var rejectingUid = '';
 function accountTypeWord(type) {
   if (type === 'instructor') { return say('Instructor', 'प्रशिक्षक'); }
   if (type === 'organization') { return say('Organisation', 'संस्था'); }
+  if (type === 'volunteer_scribe') { return say('Volunteer', 'स्वयंसेवक'); }
   return say('Personal', 'व्यक्तिगत');
 }
 

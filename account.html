@@ -24,7 +24,7 @@
 <meta name="twitter:title" content="Accessible Study Hub - Your account">
 <meta name="twitter:description" content="Sign in to Accessible Study Hub with Google or an email address, or create an account. One account works on this website and in the Android app.">
 <meta name="twitter:image" content="https://accessiblestudyhub.in/share.png">
-<link rel="stylesheet" href="styles.css?v=59bf14d181">
+<link rel="stylesheet" href="styles.css?v=623fb6f842">
 
 <script>
 /* Applied before the page paints, so a saved choice never flashes the wrong
@@ -409,7 +409,45 @@
           </div>
           <div class="form-field">
             <label for="edit-state" data-hi="राज्य">State</label>
-            <input type="text" id="edit-state" name="state" autocomplete="address-level1" maxlength="60" required>
+            <select id="edit-state" name="state" autocomplete="address-level1" required>
+              <option value="" data-hi="अपना राज्य या केंद्र शासित प्रदेश चुनिए">Choose your state or union territory</option>
+              <option value="Andaman and Nicobar Islands" data-hi="अंडमान और निकोबार द्वीपसमूह">Andaman and Nicobar Islands</option>
+              <option value="Andhra Pradesh" data-hi="आंध्र प्रदेश">Andhra Pradesh</option>
+              <option value="Arunachal Pradesh" data-hi="अरुणाचल प्रदेश">Arunachal Pradesh</option>
+              <option value="Assam" data-hi="असम">Assam</option>
+              <option value="Bihar" data-hi="बिहार">Bihar</option>
+              <option value="Chandigarh" data-hi="चंडीगढ़">Chandigarh</option>
+              <option value="Chhattisgarh" data-hi="छत्तीसगढ़">Chhattisgarh</option>
+              <option value="Dadra and Nagar Haveli and Daman and Diu" data-hi="दादरा और नगर हवेली तथा दमन और दीव">Dadra and Nagar Haveli and Daman and Diu</option>
+              <option value="Delhi" data-hi="दिल्ली">Delhi</option>
+              <option value="Goa" data-hi="गोवा">Goa</option>
+              <option value="Gujarat" data-hi="गुजरात">Gujarat</option>
+              <option value="Haryana" data-hi="हरियाणा">Haryana</option>
+              <option value="Himachal Pradesh" data-hi="हिमाचल प्रदेश">Himachal Pradesh</option>
+              <option value="Jammu and Kashmir" data-hi="जम्मू और कश्मीर">Jammu and Kashmir</option>
+              <option value="Jharkhand" data-hi="झारखंड">Jharkhand</option>
+              <option value="Karnataka" data-hi="कर्नाटक">Karnataka</option>
+              <option value="Kerala" data-hi="केरल">Kerala</option>
+              <option value="Ladakh" data-hi="लद्दाख">Ladakh</option>
+              <option value="Lakshadweep" data-hi="लक्षद्वीप">Lakshadweep</option>
+              <option value="Madhya Pradesh" data-hi="मध्य प्रदेश">Madhya Pradesh</option>
+              <option value="Maharashtra" data-hi="महाराष्ट्र">Maharashtra</option>
+              <option value="Manipur" data-hi="मणिपुर">Manipur</option>
+              <option value="Meghalaya" data-hi="मेघालय">Meghalaya</option>
+              <option value="Mizoram" data-hi="मिज़ोरम">Mizoram</option>
+              <option value="Nagaland" data-hi="नागालैंड">Nagaland</option>
+              <option value="Odisha" data-hi="ओडिशा">Odisha</option>
+              <option value="Puducherry" data-hi="पुदुचेरी">Puducherry</option>
+              <option value="Punjab" data-hi="पंजाब">Punjab</option>
+              <option value="Rajasthan" data-hi="राजस्थान">Rajasthan</option>
+              <option value="Sikkim" data-hi="सिक्किम">Sikkim</option>
+              <option value="Tamil Nadu" data-hi="तमिलनाडु">Tamil Nadu</option>
+              <option value="Telangana" data-hi="तेलंगाना">Telangana</option>
+              <option value="Tripura" data-hi="त्रिपुरा">Tripura</option>
+              <option value="Uttar Pradesh" data-hi="उत्तर प्रदेश">Uttar Pradesh</option>
+              <option value="Uttarakhand" data-hi="उत्तराखंड">Uttarakhand</option>
+              <option value="West Bengal" data-hi="पश्चिम बंगाल">West Bengal</option>
+            </select>
           </div>
           <p><button type="submit" data-hi="बदलाव सहेजें">Save my changes</button></p>
           <p id="edit-note" role="status"></p>
@@ -470,6 +508,7 @@
               <option value="student" data-hi="विद्यार्थी">Student</option>
               <option value="organization" data-hi="संस्था">Organisation</option>
               <option value="instructor" data-hi="प्रशिक्षक">Instructor</option>
+              <option value="volunteer_scribe" data-hi="स्वयंसेवक">Volunteer</option>
             </select>
             <span class="hint" id="create-org-note" hidden data-hi="संस्था का सत्यापन खाता बनने के बाद ऐप में पूरा होता है।">An organisation is verified in the app after the account is made.</span>
           </div>
@@ -789,7 +828,45 @@
 
           <div class="form-field">
             <label for="create-state" data-hi="राज्य">State</label>
-            <input type="text" id="create-state" name="state" autocomplete="address-level1" maxlength="60" required>
+            <select id="create-state" name="state" autocomplete="address-level1" required>
+              <option value="" data-hi="अपना राज्य या केंद्र शासित प्रदेश चुनिए">Choose your state or union territory</option>
+              <option value="Andaman and Nicobar Islands" data-hi="अंडमान और निकोबार द्वीपसमूह">Andaman and Nicobar Islands</option>
+              <option value="Andhra Pradesh" data-hi="आंध्र प्रदेश">Andhra Pradesh</option>
+              <option value="Arunachal Pradesh" data-hi="अरुणाचल प्रदेश">Arunachal Pradesh</option>
+              <option value="Assam" data-hi="असम">Assam</option>
+              <option value="Bihar" data-hi="बिहार">Bihar</option>
+              <option value="Chandigarh" data-hi="चंडीगढ़">Chandigarh</option>
+              <option value="Chhattisgarh" data-hi="छत्तीसगढ़">Chhattisgarh</option>
+              <option value="Dadra and Nagar Haveli and Daman and Diu" data-hi="दादरा और नगर हवेली तथा दमन और दीव">Dadra and Nagar Haveli and Daman and Diu</option>
+              <option value="Delhi" data-hi="दिल्ली">Delhi</option>
+              <option value="Goa" data-hi="गोवा">Goa</option>
+              <option value="Gujarat" data-hi="गुजरात">Gujarat</option>
+              <option value="Haryana" data-hi="हरियाणा">Haryana</option>
+              <option value="Himachal Pradesh" data-hi="हिमाचल प्रदेश">Himachal Pradesh</option>
+              <option value="Jammu and Kashmir" data-hi="जम्मू और कश्मीर">Jammu and Kashmir</option>
+              <option value="Jharkhand" data-hi="झारखंड">Jharkhand</option>
+              <option value="Karnataka" data-hi="कर्नाटक">Karnataka</option>
+              <option value="Kerala" data-hi="केरल">Kerala</option>
+              <option value="Ladakh" data-hi="लद्दाख">Ladakh</option>
+              <option value="Lakshadweep" data-hi="लक्षद्वीप">Lakshadweep</option>
+              <option value="Madhya Pradesh" data-hi="मध्य प्रदेश">Madhya Pradesh</option>
+              <option value="Maharashtra" data-hi="महाराष्ट्र">Maharashtra</option>
+              <option value="Manipur" data-hi="मणिपुर">Manipur</option>
+              <option value="Meghalaya" data-hi="मेघालय">Meghalaya</option>
+              <option value="Mizoram" data-hi="मिज़ोरम">Mizoram</option>
+              <option value="Nagaland" data-hi="नागालैंड">Nagaland</option>
+              <option value="Odisha" data-hi="ओडिशा">Odisha</option>
+              <option value="Puducherry" data-hi="पुदुचेरी">Puducherry</option>
+              <option value="Punjab" data-hi="पंजाब">Punjab</option>
+              <option value="Rajasthan" data-hi="राजस्थान">Rajasthan</option>
+              <option value="Sikkim" data-hi="सिक्किम">Sikkim</option>
+              <option value="Tamil Nadu" data-hi="तमिलनाडु">Tamil Nadu</option>
+              <option value="Telangana" data-hi="तेलंगाना">Telangana</option>
+              <option value="Tripura" data-hi="त्रिपुरा">Tripura</option>
+              <option value="Uttar Pradesh" data-hi="उत्तर प्रदेश">Uttar Pradesh</option>
+              <option value="Uttarakhand" data-hi="उत्तराखंड">Uttarakhand</option>
+              <option value="West Bengal" data-hi="पश्चिम बंगाल">West Bengal</option>
+            </select>
           </div>
 
           <div class="form-field check-field">
@@ -874,8 +951,8 @@
       <p><button type="button" class="secondary" id="a11y-reset" data-hi="सब सामान्य करें">Reset these settings</button></p>
       <p id="a11y-status" role="status"></p>
     </section>
-<script src="site.js?v=59bf14d181"></script>
-<script type="module" src="site-auth.js?v=59bf14d181"></script>
-<script type="module" src="forms.js?v=59bf14d181"></script>
+<script src="site.js?v=623fb6f842"></script>
+<script type="module" src="site-auth.js?v=623fb6f842"></script>
+<script type="module" src="forms.js?v=623fb6f842"></script>
 </body>
 </html>

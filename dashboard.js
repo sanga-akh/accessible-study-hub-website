@@ -516,7 +516,8 @@ function showMember(user, account) {
     var names = {
       personal: say('personal account.', 'व्यक्तिगत खाता।'),
       student: say('student account.', 'विद्यार्थी खाता।'),
-      organization: say('organisation account.', 'संस्था खाता।')
+      organization: say('organisation account.', 'संस्था खाता।'),
+      volunteer_scribe: say('volunteer account.', 'स्वयंसेवक खाता।')
     };
     accountLine.textContent = label + (names[type] || names.personal);
   }

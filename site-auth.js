@@ -560,7 +560,7 @@ function wireEditForm(user, record) {
       var mobileProblem = mobileProblemFor(mobile);
       if (mobileProblem) { problems.push(mobileProblem); }
       if (countryName === '') { problems.push(pair('Choose your country from the list.', 'सूची में से अपना देश चुनिए।')); }
-      if (state === '') { problems.push(pair('Enter your state or region.', 'अपना राज्य या क्षेत्र लिखें।')); }
+      if (state === '') { problems.push(pair('Choose your state or union territory.', 'सूची में से अपना राज्य या केंद्र शासित प्रदेश चुनिए।')); }
       if (problems.length) { showError(error, problems); return; }
       error.hidden = true;
       firestore().then(function (store) {
@@ -590,7 +590,7 @@ function wireEditForm(user, record) {
     set('edit-full', record.name || record.fullName);
     set('edit-dob', record.dob);
     set('edit-mobile', record.mobile);
-    set('edit-state', record.state);
+    selectState(record);
     selectCountry(record);
     keepGender(record.gender);
   }
@@ -602,6 +602,25 @@ function wireEditForm(user, record) {
    somewhere else may hold only a code, or a name this list does not carry; that
    value is kept as an option of its own and shown, so saving the form can never
    silently clear a country it could not display. */
+/* The state box in the edit form is the same list the sign-up uses. A saved
+   state this list does not carry (a spelling from the app, or a value typed
+   before the box became a list) is kept as an option of its own and shown, so
+   saving the form can never silently clear a state it could not display. */
+function selectState(record) {
+  var select = document.getElementById('edit-state');
+  if (!select || !record || !record.state) { return; }
+  var saved = record.state;
+  var options = Array.prototype.slice.call(select.options);
+  var match = options.filter(function (option) { return option.value === saved; })[0] || null;
+  if (!match) {
+    match = document.createElement('option');
+    match.value = saved;
+    match.textContent = saved;
+    select.appendChild(match);
+  }
+  select.value = saved;
+}
+
 function selectCountry(record) {
   var select = document.getElementById('edit-country');
   if (!select) { return; }
@@ -1308,7 +1327,7 @@ if (createForm) {
       problems.push(pair('The two passwords are not the same. Type the same password in both boxes.', 'दोनों पासवर्ड एक जैसे नहीं हैं। दोनों खानों में वही पासवर्ड लिखें।'));
     }
     if (country === '') { problems.push(pair('Choose your country from the list.', 'सूची में से अपना देश चुनिए।')); }
-    if (state === '') { problems.push(pair('Enter your state or region.', 'अपना राज्य या क्षेत्र लिखें।')); }
+    if (state === '') { problems.push(pair('Choose your state or union territory.', 'सूची में से अपना राज्य या केंद्र शासित प्रदेश चुनिए।')); }
     if (!ageBox || !ageBox.checked) {
       problems.push(pair('Confirm that you are 18 or older before creating the account.', 'खाता बनाने से पहले पुष्टि कीजिए कि आप 18 साल या उससे बड़े हैं।'));
     }
@@ -1353,6 +1372,7 @@ if (createForm) {
         var word = accountType === 'student' ? say2('student', 'विद्यार्थी')
           : accountType === 'instructor' ? say2('instructor', 'प्रशिक्षक')
           : accountType === 'organization' ? say2('organisation', 'संस्था')
+          : accountType === 'volunteer_scribe' ? say2('volunteer', 'स्वयंसेवक')
           : say2('personal', 'व्यक्तिगत');
         var thanks = document.getElementById('account-thanks');
         var thanksLine = document.getElementById('thanks-line');
